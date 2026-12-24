@@ -1,4 +1,4 @@
-// Kıble penceresi: telefon pencere gibi döner, Kâbe denizin ucunda kıble yönünde durur. index.html'deki yardımcıları kullanır.
+// Kıble penceresi: telefonun kendisi pencere. Telefon nereye dönerse manzara gerçek yönüyle kayar, Kâbe kıble yönünde sabit durur.
 // Tek üçgenlik çizim yüzeyi. ciz({ad:sayı|dizi}) bir kare basar.
 const tuval=(cv,fs,ks)=>{const g=cv.getContext('webgl',{antialias:false,alpha:false,powerPreference:'high-performance'});if(!g)return null;
  const sh=(k,s)=>{const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))console.error(g.getShaderInfoLog(o));return o},pr=g.createProgram();
@@ -9,21 +9,39 @@ const tuval=(cv,fs,ks)=>{const g=cv.getContext('webgl',{antialias:false,alpha:fa
 const renkler=()=>{const i=Math.min(3,Math.floor(S.n)),k=S.n-i;return P[i].map((v,j)=>lerp(v,P[i+1][j],k))};
 
 const FS_K=`
-uniform vec2 R;uniform float T,yaw,pit,on,gece,disk,fazA;uniform vec3 top,hor,wal,lig,gun;
+uniform vec2 R;uniform float T,on,gece,disk,alt;uniform vec3 sg,yk,ile,top,hor,wal,lig,gun;
 float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float no(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
 float fb(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*no(p);p=p*2.03+vec2(7.1,3.7);a*=.5;}return s;}
 mat2 ro(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
 const vec3 KM=vec3(0.,7.6,47.);const vec3 KB=vec3(5.6,6.5,6.);
+// Dört yanın manzarası, açı uzayında: arkada şehir, yanlarda kıyı, yelkenliler, fener. Martılar kıbleye uçar.
+float sar(float a){return mod(a+3.14159,6.28318)-3.14159;}
+float yel(vec2 q){float g=max(abs(q.x)-.62+.35*max(.18-q.y,0.)*2.,abs(q.y-.09)-.09);float a=max(max(-(q.x-.04),q.y-1.5+q.x*2.0),.26-q.y);float b=max(max(q.x+.04,q.y-1.25-q.x*2.1),.30-q.y);return min(g,min(a,b));}
+vec3 manzara(vec3 c,float az,vec3 d){float e=d.y,k=abs(az);vec3 uz=mix(hor,mix(top*.55,wal,.35),.42)*mix(1.,.72,gece),yz=mix(hor,mix(top*.32,wal*.6,.4),.66)*mix(1.,.62,gece);float px=1.6/R.y;
+ vec2 y=vec2(d.x,d.z)*3.1;float s=smoothstep(1.15,2.0,k);float h1_=s*(.018+.085*fb(y+4.)),h2_=smoothstep(1.7,2.5,k)*(.006+.055*fb(y*2.3+11.));
+ c=mix(c,uz,smoothstep(px,-px,e-h1_));c=mix(c,yz,smoothstep(px,-px,e-h2_));
+ // arkadaki şehir: kubbeler ve minareler
+ float x=sar(az-3.14159);if(abs(x)<.42){float m=abs(x),v=length(vec2(x,(e-.058)*1.05))-.052;v=min(v,length(vec2(m-.062,e-.046))-.026);v=min(v,max(m-.092,e-.060));v=min(v,length(vec2(m-.098,e-.034))-.016);
+  float n=min(abs(m-.108),abs(m-.158));float t=max(n-.0042,e-.165);t=min(t,max(n-.0042+(e-.165)*.16,max(e-.190,.165-e)));t=min(t,max(n-.0068,abs(e-.120)-.0028));t=min(t,max(n-.0068,abs(e-.145)-.0024));v=min(v,t);v=min(v,max(abs(x)-.0014,abs(e-.118)-.014));
+  float ev=.018+.026*h1(vec2(floor(x*46.),3.));v=min(v,e-ev*smoothstep(.42,.25,m));c=mix(c,yz*.86,smoothstep(px,-px,v));
+  float w=step(.62,h1(floor(vec2(x*150.,e*190.))))*step(e,ev*.8)*step(.006,e);c+=vec3(1.,.70,.32)*w*gece*.55;}
+ // yelkenliler
+ for(int i=0;i<4;i++){float f=float(i);float a0=i==0?.72:i==1?-.98:i==2?1.62:-2.12;float o=i==0?.052:i==1?.034:i==2?.040:.046;vec2 q=vec2(sar(az-a0-.012*sin(T*.05+f*2.)),e+.002)/o;float ro_=.05*sin(T*.7+f*1.9);q.x+=q.y*ro_;if(abs(q.x)<1.2&&q.y<2.){float v=yel(q);vec3 b=q.y<.22?mix(vec3(.30,.13,.08),hor,.18):mix(vec3(1.,.97,.90),hor,.16)*(q.x>0.?1.:.84);c=mix(c,b*mix(1.,.40,gece),smoothstep(px/o,-px/o,v));}}
+ // fener
+ {float a=sar(az+1.52);if(abs(a)<.3){float v=max(abs(a)-.0085+e*.028,e-.098);float ka=e-.020*smoothstep(.065,.0,abs(a))*(.7+.6*no(vec2(a*70.,2.)));vec3 b=mix(vec3(.92,.90,.86),vec3(.72,.16,.12),step(.5,fract(e*30.)));c=mix(c,mix(b,hor,.2)*mix(1.,.36,gece),smoothstep(px,-px,v));c=mix(c,yz*.8,smoothstep(px,-px,ka));float ya=.35+.65*pow(max(sin(T*1.1),0.),6.);float r=length(vec2(a,e-.104));c=mix(c,vec3(.25,.20,.18),smoothstep(px,-px,r-.0075));c+=vec3(1.,.84,.5)*(exp(-r*90.)*1.2+exp(-r*18.)*.3)*ya*mix(.25,1.,gece);}}
+ // martılar: iki yandan kıbleye doğru süzülür
+ for(int i=0;i<6;i++){float f=float(i),yn=mod(f,2.)<.5?1.:-1.,u=fract(T*.022+f*.37);float a0=yn*mix(2.3,.12,u),e0=.17+.05*sin(f*2.3)+.018*sin(T*.6+f*3.);vec2 q=vec2(sar(az-a0),e-e0)/(.036+.010*sin(f*1.7));float m=abs(q.x);if(m<1.1){float kn=.42*sin(T*(3.2+f*.2)+f*2.)*smoothstep(.2,.9,sin(T*.45+f))+.16;float g=abs(q.y-(m*kn*1.6-m*m*kn*1.1))-.075*(1.-m);c=mix(c,mix(vec3(.97),hor,.12)*mix(.9,.5,gece)*(m<.12?.8:1.),smoothstep(.05,-.03,max(g,m-1.))*smoothstep(0.,.08,u)*smoothstep(1.,.92,u));}}
+ return c;}
 // gök: renk, bulut, yıldız, güneş ya da ay, kıbleden gelen ışık
 vec3 gok(vec3 d,float ay){float e=max(d.y,0.);vec3 c=mix(hor,top,pow(clamp(e*1.55,0.,1.),.62));
- float az=atan(d.x,d.z);vec2 q=vec2(az*3.2,e*9.);float b=smoothstep(.46,.86,fb(q+vec2(T*.012,0.)))*smoothstep(.0,.12,e)*smoothstep(.75,.2,e);
+ float az=atan(d.x,d.z);vec2 q=d.xz/(e+.16)*1.15;float b=smoothstep(.50,.92,fb(q+vec2(T*.010,T*.004)))*smoothstep(.0,.13,e)*smoothstep(1.1,.5,e);
  c=mix(c,mix(hor*1.08+lig*.12,vec3(1.),.28*(1.-gece)),b*mix(.62,.22,gece));
  if(ay>.5){vec2 g=vec2(az,e)*34.;vec2 i=floor(g);float r=h1(i);vec2 o=fract(g)-vec2(h1(i+3.),h1(i+9.))*.7-.15;c+=gece*step(.80,r)*smoothstep(.075,.0,length(o))*(.6+.4*sin(T*1.4+r*40.))*smoothstep(.02,.3,e);}
  float s=max(dot(d,gun),0.);c+=lig*(pow(s,18.)*.22+pow(s,240.)*.5)*step(.5,disk)*mix(1.,.45,gece);
  if(ay>.5){float a=acos(min(s,1.));c=mix(c,mix(vec3(1.,.95,.82),vec3(1.,.97,.88),gece),smoothstep(.034,.029,a)*step(.5,disk));}
  float k=abs(az);c+=vec3(1.,.74,.36)*(.34*exp(-k*2.1)*exp(-e*5.5)+on*ay*.34*exp(-k*8.)*exp(-e*1.3));
- return c;}
+ return manzara(c,az,d);}
 // Kâbe: kısa kutu testi. Dönen: uzaklık, normal yerel eksende
 float kab(vec3 o,vec3 d,out vec3 n,out vec3 p){o-=KM;o.xz=ro(.62)*o.xz;d.xz=ro(.62)*d.xz;vec3 m=1./d,k=abs(m)*KB,t1=-m*o-k,t2=-m*o+k;float a=max(max(t1.x,t1.y),t1.z),b=min(min(t2.x,t2.y),t2.z);
  if(a>b||b<0.)return -1.;n=-sign(d)*step(t1.yzx,t1.xyz)*step(t1.zxy,t1.xyz);p=o+d*a;return a;}
@@ -47,83 +65,72 @@ vec3 dunya(vec3 o,vec3 d,float ay){vec3 n,p,q;float t=kab(o,d,n,p);if(t>0.)retur
  // kaidenin yan yüzü
  vec2 oc=o.xz-KM.xz;float a=dot(d.xz,d.xz),b=dot(oc,d.xz),c=dot(oc,oc)-225.,h=b*b-a*c;if(h>0.){float s=(-b-sqrt(h))/a;float y=o.y+d.y*s;if(s>0.&&y>0.&&y<1.1)return mix(vec3(.70,.66,.60),hor,.3)*mix(.72,.36,gece)*(.7+.3*step(.12,abs(y-.75)));}
  return gok(d,ay);}
-float kemer(vec2 p,vec2 b){ // sivri kemer: b.x yarı en, b.y omuz yüksekliği; p.y=0 taban
- float r=b.x*1.42,cx=r-b.x;float a=length(vec2(abs(p.x)+cx,p.y-b.y))-r;float s=max(abs(p.x)-b.x,-p.y);return p.y>b.y?a:s;}
-void main(){vec2 f=gl_FragCoord.xy,u=(f-.5*R)/R.x; // yarı en .5
- float H=R.y/R.x;float alt=-.5*H+.205*H,om=min(.31*H-.425*1.345,.2*H);vec2 w=vec2(.425,om-alt);vec2 pp=u-vec2(0.,alt);
- float ic=kemer(pp,w),px=1./R.x;
- vec3 col;
- vec2 e=u-vec2(0.,alt+.33*(om+.42-alt));
- vec3 d=normalize(vec3(e,1.02));d.yz=ro(-pit)*d.yz;d.xz=ro(yaw)*d.xz;d.xz=d.xz;
- vec3 o=vec3(0.,3.4,0.);
- if(ic<.004){
-  if(d.y>-.0005)col=dunya(o,d,1.);
-  else{vec3 n,p,q;float tk=kab(o,d,n,p),tm=mey(o,d,q);float t=-o.y/d.y;vec2 z=(o+d*t).xz;
-   vec2 oc=o.xz-KM.xz;float aa=dot(d.xz,d.xz),bb=dot(oc,d.xz),cc=dot(oc,oc)-225.,hh=bb*bb-aa*cc;float ty=hh>0.?(-bb-sqrt(hh))/aa:-1.;
-   if(tk>0.||tm>0.||(ty>0.&&ty<t&&o.y+d.y*ty<1.1))col=dunya(o,d,1.);
-   else{float u1=exp(-t*.012);vec2 a=vec2(0.);vec2 k=z*.55;
-    a+=vec2(.8,.6)*cos(dot(k,vec2(.8,.6))*1.1+T*1.1)*.5;a+=vec2(-.5,.86)*cos(dot(k,vec2(-.5,.86))*1.9-T*1.3)*.42;a+=vec2(.96,-.28)*cos(dot(k,vec2(.96,-.28))*3.3+T*1.9)*.36;
-    vec2 g=vec2(no(z*2.1+T*.5),no(z*2.1+31.-T*.4))-.5;a+=g*.8*smoothstep(40.,3.,t);
-    vec3 N=normalize(vec3(a.x*.050*u1,1.,a.y*.085*u1));vec3 r=reflect(d,N);r.y=abs(r.y)+.004;float fr=.05+.95*pow(1.-max(dot(-d,N),0.),4.);
-    vec3 dip=mix(top*.42,vec3(.02,.16,.19),.45)*mix(1.,.35,gece);vec3 y=dunya(vec3(z.x,0.02,z.y),normalize(r),0.);
-    col=mix(dip,y,clamp(fr,0.,1.));
-    float s=max(dot(normalize(r),gun),0.);col+=lig*pow(s,160.)*1.4*disk;
-    float az=atan(d.x,d.z);col+=vec3(1.,.76,.40)*(.10+on*.42)*exp(-abs(az)*mix(6.,14.,on))*smoothstep(.35,.9,no(z*vec2(1.6,.5)+T*.7))*smoothstep(140.,20.,t);
-    col=mix(hor*.94+vec3(1.,.74,.36)*.2*exp(-abs(az)*2.1),col,exp(-t*.0042));}}
-  // nur sütunu
-  float az=atan(d.x,d.z);float yk=smoothstep(-.02,.10,d.y);col+=on*vec3(1.,.82,.50)*exp(-pow(az*7.,2.))*yk*.16*(.85+.15*sin(T*.9+az*30.));
-  // camın iç kenarında gölge
-  col*=mix(.62,1.,smoothstep(-.0,-.045,ic));
- }
- // duvar: kesme taş, pencereden yayılan ışık, mermer pervaz
- vec3 isik=mix(hor,lig,.35)+on*vec3(.35,.22,.08);
- vec2 s=u*vec2(4.2,7.6);s.x+=.5*mod(floor(s.y),2.);vec2 ss=fract(s)-.5;float derz=smoothstep(.5,.485,abs(ss.x))*smoothstep(.5,.47,abs(ss.y));
- float tas=.86+.22*fb(u*9.+floor(s)*3.1)+.05*(no(u*170.)-.5);
- vec3 wc=wal*.42*tas*mix(.72,1.,derz)*mix(.9,1.06,h1(floor(s)));wc*=.42+1.15*exp(-max(ic,0.)*5.5);wc+=isik*wal*.65*exp(-max(ic,0.)*15.);
- float yer=smoothstep(alt,alt-.42,u.y);wc+=isik*wal*.30*yer*exp(-abs(u.x)*2.2);
- float dis=ic-.050;vec3 pc=vec3(.80,.73,.64)*mix(.55,.36,gece)+isik*.10;float eg=clamp(ic/.050,0.,1.);
- vec2 yon=normalize(vec2(kemer(pp+vec2(.004,0.),w)-kemer(pp-vec2(.004,0.),w),kemer(pp+vec2(0.,.004),w)-kemer(pp-vec2(0.,.004),w))+1e-5);
- pc*=.66+.42*dot(yon,normalize(vec2(-gun.x*.4,-1.)))*.5+.5*smoothstep(.55,.0,eg);pc*=.93+.14*fb(u*vec2(16.,30.));pc*=1.-.35*smoothstep(.10,.0,abs(eg-.62));pc+=vec3(1.,.8,.5)*smoothstep(.10,.0,eg)*(.16+.35*on);
- vec3 dv=mix(wc*(1.-.45*exp(-max(dis,0.)*26.)),pc,smoothstep(px,-px,dis));
- // denizlik
- vec2 ep=vec2(abs(u.x)-.482,abs(u.y-alt+.020)-.022);float dn=max(ep.x,ep.y);vec3 mc=vec3(.90,.84,.76)*mix(.74,.46,gece)*(.90+.18*fb(u*vec2(7.,40.)));mc*=mix(.62,1.12,smoothstep(alt-.040,alt+.0,u.y));mc+=isik*.16*exp(-abs(u.x)*3.)*(1.+on);
- dv*=1.-.42*smoothstep(.07,.0,max(ep.x,alt-.042-u.y))*step(u.y,alt-.040);
- col=mix(dv,col,smoothstep(px,-px,ic));col=mix(col,mc,smoothstep(px,-px,dn));
+void main(){vec2 f=gl_FragCoord.xy,u=(f-.5*R)/R.x;float H=R.y/R.x,px=1./R.x;
+ vec3 d=normalize(sg*u.x+yk*u.y+ile*1.02),o=vec3(0.,3.4,0.),col;
+ if(d.y>-.0005)col=dunya(o,d,1.);
+ else{vec3 n,p,q;float tk=kab(o,d,n,p),tm=mey(o,d,q);float t=-o.y/d.y;vec2 z=(o+d*t).xz;
+  vec2 oc=o.xz-KM.xz;float aa=dot(d.xz,d.xz),bb=dot(oc,d.xz),cc=dot(oc,oc)-225.,hh=bb*bb-aa*cc;float ty=hh>0.?(-bb-sqrt(hh))/aa:-1.;
+  if(tk>0.||tm>0.||(ty>0.&&ty<t&&o.y+d.y*ty<1.1))col=dunya(o,d,1.);
+  else{float u1=exp(-t*.012);vec2 a=vec2(0.);vec2 k=z*.55;
+   a+=vec2(.8,.6)*cos(dot(k,vec2(.8,.6))*1.1+T*1.1)*.5;a+=vec2(-.5,.86)*cos(dot(k,vec2(-.5,.86))*1.9-T*1.3)*.42;a+=vec2(.96,-.28)*cos(dot(k,vec2(.96,-.28))*3.3+T*1.9)*.36;
+   vec2 g=vec2(no(z*2.1+T*.5),no(z*2.1+31.-T*.4))-.5;a+=g*.8*smoothstep(40.,3.,t);
+   // dalga eğimi bakış yönüne göre: yansıma her yanda aynı davranır
+   vec2 yo=normalize(d.xz),ya=vec2(yo.y,-yo.x);vec2 sl=ya*dot(a,ya)*.050+yo*dot(a,yo)*.085;
+   vec3 N=normalize(vec3(sl.x*u1,1.,sl.y*u1));vec3 r=reflect(d,N);r.y=abs(r.y)+.004;float fr=.05+.95*pow(1.-max(dot(-d,N),0.),4.);
+   vec3 dip=mix(top*.42,vec3(.02,.16,.19),.45)*mix(1.,.35,gece);vec3 y=dunya(vec3(z.x,0.02,z.y),normalize(r),0.);
+   col=mix(dip,y,clamp(fr,0.,1.));float s=max(dot(normalize(r),gun),0.);col+=lig*pow(s,160.)*1.4*disk;
+   float az=atan(d.x,d.z);col+=vec3(1.,.76,.40)*(.16+on*.16)*exp(-abs(az)*mix(3.6,9.,on))*smoothstep(.45,.9,no(z*vec2(5.,2.2)+T*.9))*smoothstep(140.,20.,t);
+   col=mix(hor*.94+vec3(1.,.74,.36)*.2*exp(-abs(az)*2.1),col,exp(-t*.0042));}}
+ float az=atan(d.x,d.z);col+=on*vec3(1.,.82,.50)*exp(-pow(az*7.,2.))*smoothstep(-.02,.10,d.y)*.16*(.85+.15*sin(T*.9+az*30.));
+ // telefonun kenarı pencerenin mermer pervazı. Altta denizlik, düğme onun üstünde
+ float ab=-.5*H+alt,ub=.5*H-.022;vec2 m=vec2(0.,(ab+ub)*.5),b=vec2(.478,(ub-ab)*.5);vec2 g=u-m;float r0=g.y>0.?.30:.012;vec2 z=abs(g)-b+r0;float ic=length(max(z,0.))+min(max(z.x,z.y),0.)-r0;
+ vec3 isik=mix(hor,lig,.35)+on*vec3(.35,.22,.08);col*=mix(.55,1.,smoothstep(.0,-.050,ic));
+ if(ic>-px){float eg=clamp(ic/.022,0.,1.);vec2 yn=z.x>z.y?vec2(sign(g.x),0.):vec2(0.,sign(g.y));if(z.x>0.&&z.y>0.)yn=normalize(z)*sign(g);
+  vec3 pc=vec3(.86,.79,.70)*mix(.62,.40,gece)*(.92+.16*fb(u*vec2(14.,26.)));pc*=.80-.24*yn.x*sign(gun.x+.01)*.5-.26*yn.y;pc+=vec3(1.,.8,.5)*(1.-eg)*(.10+.40*on)+isik*.08;pc*=1.-.30*smoothstep(.16,.0,abs(eg-.86));
+  if(u.y<ab){float y=(ab-u.y)/alt;pc=vec3(.90,.84,.76)*mix(.72,.44,gece)*(.88+.22*fb(u*vec2(6.,34.)));pc*=mix(1.12,.62,smoothstep(0.,1.,y));pc*=1.-.5*smoothstep(.02,.0,abs(y-.14));pc+=isik*.20*exp(-abs(u.x)*2.6)*exp(-y*3.)*(1.+on);}
+  col=mix(col,pc,smoothstep(-px,px,ic));}
  col=col/(1.+.18*col);col+=(h1(f+fract(T))-.5)*.012;gl_FragColor=vec4(pow(max(col,0.),vec3(1./1.12)),1.);}`;
 
-let pen=null,ky=0,kv=0,kp=0,kon=0,kSon=0,kRaf=0,kK=null,kOff=null,kPus=0,kTam=0,kSes='',kBak=null,kPit=0,surX=null,kElle=0,kBekT=0,slK=16;
+let pen=null,ky=0,kp=0,kr=0,kv=0,kon=0,kSon=0,kRaf=0,kK=null,kOff=null,kPus=0,kTam=0,kSes='',kHam=null,kPit=0,kRol=0,surX=null,kBekT=0,slK=16,kHal='ara',kGor=0;
+// kHal: ara (izin ve ilk ölçü bekleniyor), var (telefon yön veriyor), kalib (dönüş var, pusula henüz yok), izin (izin verilmedi), yok (bu cihazda pusula yok)
 const kAcik=()=>$('kb').open;
-// Telefonun baktığı yön: üst kenar ile arka yüzün toplamı, yatık da dik de tutulsa aynı yönü verir
+// Telefonun üç açısından yön (derece, kuzeyden saat yönünde), eğim ve yatma (radyan). Üst kenarla arka yüzün toplamı yatık tutulsa da dik tutulsa da aynı yönü verir.
 const bakis=(al,be,ga)=>{const a=al*DR,b=be*DR,g=ga*DR,sA=Math.sin(a),cA=Math.cos(a),sB=Math.sin(b),cB=Math.cos(b),sG=Math.sin(g),cG=Math.cos(g);
- return mod(Math.atan2(-cB*sA-(cA*sG+sA*sB*cG),cB*cA-(sA*sG-cA*sB*cG))/DR,360)};
-const pusula=e=>{if(e.alpha==null)return;const be=e.beta??60,ga=e.gamma??0,y=bakis(e.alpha,be,ga),w=e.webkitCompassHeading;
- if(w!=null){if(e.webkitCompassAccuracy<0)return;const f=fark(w,y);if(kOff==null)kOff=f;else if(be<70&&be>-10&&Math.abs(ga)<35)kOff+=fark(f,kOff)*.06}
- else{if(!e.absolute&&e.type!='deviceorientationabsolute')return;kOff=0}
- const h=mod(y+kOff+SAP,360);kBak=kBak==null?h:mod(kBak+fark(h,kBak)*.22,360);kPit=lerp(kPit,Math.max(-.16,Math.min(.2,(be-78)*DR*.45)),.15);if(!kPus){kPus=1;kv=0;kElle=0;clearTimeout(kBekT)}};
+ const dik=Math.hypot(cB*sG,sB);return{yon:mod(Math.atan2(-cB*sA-(cA*sG+sA*sB*cG),cB*cA-(sA*sG-cA*sB*cG))/DR,360),egim:Math.asin(Math.max(-1,Math.min(1,-cB*cG))),yat:Math.atan2(-cB*sG,sB)*Math.max(0,Math.min(1,(dik-.35)/.35))}};
+const pusula=e=>{if(e.alpha==null||e.beta==null)return;const be=e.beta,ga=e.gamma??0,b=bakis(e.alpha,be,ga),w=e.webkitCompassHeading;
+ if(w!=null){if(!(e.webkitCompassAccuracy<0)&&w>=0){const f=fark(w+SAP,b.yon);if(kOff==null)kOff=f;else if(be<70&&be>-10&&Math.abs(ga)<35)kOff+=fark(f,kOff)*.05}}
+ else{if(!e.absolute&&e.type!='deviceorientationabsolute')return;kOff=SAP}
+ const ilk=!kPus;kHam=b.yon;kPit=Math.max(-.42,Math.min(.5,b.egim*.5));kRol=Math.max(-.7,Math.min(.7,b.yat));kPus=1;clearTimeout(kBekT);kHal=kOff==null?'kalib':'var';
+ if(ilk){ky=kBak();kp=kPit;kr=kRol}}; // ilk ölçüde süzülmeden gerçek yöne geçer
+// pencerenin baktığı yön, kıbleye göre radyan. Pusula gelene kadar kişinin arkasından başlar
+const kBak=()=>fark(kHam+(kOff??0),kOff==null?kK.y+110:kK.y)*DR;
 const kKonus=k=>{if(typeof anlat=='function'&&kSes!=k){kSes=k;anlat('k-'+k)}};
-const kYaz=()=>{if(!kK)return;const q=kPus?fark(kK.y,kBak):-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n;
- if(kPus){const tam=kTam?a<9:a<5;if(tam&&!kTam){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;
-  b=tam?'Kıble burası':a<20?`Az daha ${q>0?'sağa':'sola'}`:a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Yüzün Kâbe’ye dönük':'Telefonu dik tut, yavaşça dön'}
- else{b=!kBekle&&kK.c?kibYaz(kK):'Kıble';n=kBekle?'Telefonu dik tut, yavaşça dön':'Pusula yok. Parmağınla kaydırıp bakabilirsin.'}
- if(h.textContent!=b)h.textContent=b;if(p.textContent!=n)p.textContent=n;$('kb').classList.toggle('tam',!!kTam);$('kb').classList.toggle('uzun',b.length>18);
- $('sol').classList.toggle('var',!kTam&&kPus&&q<=-5);$('sag').classList.toggle('var',!kTam&&kPus&&q>=5);$('ktu').setAttribute('aria-label',kTam?'Pencerede Kâbe görünüyor':'Pencereden deniz görünüyor')};
-let kBekle=0;
+const kYaz=()=>{if(!kK)return;const q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
+ const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
+ if(kHal=='var'){b=tam?'Kıble burası':gor?'Kâbe’yi ortala':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Yüzün Kâbe’ye dönük':gor?`Az daha ${q>0?'sağa':'sola'}`:'Kâbe’yi pencerende ara'}
+ else if(kHal=='ara'){b='Pencereyi kaldır';n='Telefonu yüzünün önünde dik tut'}
+ else if(kHal=='kalib'){b='Pusula uyanıyor';n='Telefonu havada 8 çizer gibi çevir'}
+ else if(kHal=='izin'){b='Hareket izni kapalı';n='Uygulamayı kapatıp yeniden aç, Kıble’ye dokun ve izin ver'}
+ else{b=gor?'Kâbe burada':'Kâbe’yi ara';n=!gor?'Manzarayı sağa sola kaydır':navigator.maxTouchPoints>0&&kK.c?`Bu telefonda pusula yok. ${kibYaz(kK)}`:'Gerçek yönü telefonunda gösterir'}
+ if(h.textContent!=b)h.textContent=b;if(p.textContent!=n)p.textContent=n;$('kb').classList.toggle('tam',!!kTam);
+ const ok=kHal=='var'&&!tam;$('sol').classList.toggle('var',ok&&q<0);$('sag').classList.toggle('var',ok&&q>0);$('ktu').setAttribute('aria-label',gor?'Pencerede Kâbe görünüyor':'Pencereden deniz görünüyor')};
 const kCiz=()=>{if(!pen)return;const r=renkler(),c=kK.c,az=c?fark(c[1],kK.y)*DR:2,yu=c?.[0]=='yıldız'?.72:c?.[0]=='ay'?.42:kK.yuk??.4;
- pen.ciz({T:kSon/1e3%900,yaw:ky,pit:kp,on:kon,gece:Math.max(0,Math.min(1,-(kK.yuk/DR)/11)),disk:c&&c[0]!='yıldız'?1:0,top:r.slice(0,3),hor:r.slice(3,6),wal:r.slice(6,9),lig:r.slice(9,12),gun:[Math.sin(az)*Math.cos(yu),Math.sin(yu),Math.cos(az)*Math.cos(yu)]})};
+ const sy=Math.sin(ky),cy=Math.cos(ky),sp=Math.sin(kp),cp=Math.cos(kp),sr=Math.sin(kr),cr=Math.cos(kr),S0=[cy,0,-sy],Y0=[-sy*sp,cp,-cy*sp],kar=(a,b,x,y)=>a.map((v,i)=>v*x+b[i]*y);
+ pen.ciz({T:kSon/1e3%900,sg:kar(S0,Y0,cr,sr),yk:kar(S0,Y0,-sr,cr),ile:[sy*cp,sp,cy*cp],on:kon,alt:(document.documentElement.classList.contains('buyuk')||document.body.classList.contains('buyuk')?112:102)/$('ktu').clientWidth,gece:Math.max(0,Math.min(1,-(kK.yuk/DR)/11)),disk:c&&c[0]!='yıldız'?1:0,top:r.slice(0,3),hor:r.slice(3,6),wal:r.slice(6,9),lig:r.slice(9,12),gun:[Math.sin(az)*Math.cos(yu),Math.sin(yu),Math.cos(az)*Math.cos(yu)]})};
 const kDon=n=>{if(!kAcik())return;const h=n-kSon,d=Math.min(.05,h/1e3),z=s=>1-Math.exp(-d*s);kSon=n;
- if(kPus){const hd=-fark(kK.y,kBak)*DR;ky+=fark(hd/DR,ky/DR)*DR*(still?1:z(9))}
- else if(surX==null){if(!kElle&&!kBekle)ky=still?0:ky*Math.exp(-d*.95);else ky+=kv*d,kv*=Math.exp(-d*3)}
- kp=lerp(kp,kPus?kPit:0,z(5));kon=lerp(kon,Math.max(0,1-Math.abs(ky)/(9*DR))*(kPus?kTam:.8),z(2.4));
+ if(kPus){ky+=fark(kBak()/DR,ky/DR)*DR*z(16);kp=lerp(kp,kPit,z(12));kr=lerp(kr,kRol,z(12))}
+ else{kp=lerp(kp,0,z(4));kr=lerp(kr,0,z(4));if(surX==null){ky+=kv*d;kv*=Math.exp(-d*3.4)}}
+ ky=fark(ky/DR,0)*DR;kon=lerp(kon,kTam||kHal=='yok'&&Math.abs(ky)<8*DR?1:0,z(2.4));
  kYaz();kCiz();if(h<200&&pen){slK=slK*.92+h*.08;if(slK>24&&pen.k>.55){pen.k*=.86;slK=16}}
  kRaf=requestAnimationFrame(kDon)};
 const kAc=()=>{kK=kible();const il=IL.find(x=>x[0]==S.il)||IL[0],o=gokte(Date.now(),+il[1],+il[2]);kK.yuk=o.g[1]*DR;
- kBak=null;kOff=null;kPus=0;kTam=0;kSes='';kElle=0;kv=0;kon=0;ky=-62*DR;kBekle=1;$('kb').showModal();document.body.classList.add('dur');
+ kOff=null;kHam=null;kPus=0;kTam=0;kGor=0;kSes='';kv=0;kon=0;ky=-1.35;kp=kr=0;kHal='ara';$('kb').showModal();document.body.classList.add('dur');
  pen=pen||tuval($('ktu'),FS_K,Math.min(devicePixelRatio||1,1.5));kSon=performance.now();sesDurum();
- const D=window.DeviceOrientationEvent,dinle=()=>{for(const a of['deviceorientation','deviceorientationabsolute'])addEventListener(a,pusula)},yok=()=>{kBekle=0;if(typeof anlatSus=='function')anlatSus()},bek=()=>{dinle();clearTimeout(kBekT);kBekT=setTimeout(yok,1800)};
- if(D&&navigator.maxTouchPoints>0)kKonus('ara');
- if(!D||!(navigator.maxTouchPoints>0))yok();else if(D.requestPermission)D.requestPermission().then(r=>r=='denied'?yok():bek()).catch(yok);else bek();
+ const D=window.DeviceOrientationEvent,dinle=()=>{for(const a of['deviceorientation','deviceorientationabsolute'])addEventListener(a,pusula)},yok=k=>{kHal=k;if(typeof anlatSus=='function')anlatSus()},bek=()=>{if(!kAcik())return;dinle();clearTimeout(kBekT);kBekT=setTimeout(()=>yok('yok'),2500)};
+ if(!D||!(navigator.maxTouchPoints>0))yok('yok');else{kKonus('ara');if(D.requestPermission)D.requestPermission().then(r=>r=='denied'?yok('izin'):bek()).catch(()=>yok('izin'));else bek()}
  cancelAnimationFrame(kRaf);kRaf=requestAnimationFrame(kDon)};
 $('kib').onclick=kAc;$('kbt').onclick=()=>$('kb').close();
 $('kb').addEventListener('close',()=>{cancelAnimationFrame(kRaf);clearTimeout(kBekT);document.body.classList.remove('dur');for(const a of['deviceorientation','deviceorientationabsolute'])removeEventListener(a,pusula);if(typeof anlatSus=='function')anlatSus();sesDurum();kick()});
-{const t=$('ktu');let sx=0,sz=0;t.onpointerdown=e=>{if(kPus)return;surX=sx=e.clientX;sz=e.timeStamp;kElle=1;kBekle=0;kv=0;t.setPointerCapture(e.pointerId)};
- t.onpointermove=e=>{if(surX==null)return;const g=-(e.clientX-sx)/t.clientWidth*.86;ky=fark((ky+g)/DR,0)*DR;kv=.6*g/Math.max(.008,(e.timeStamp-sz)/1e3);sx=e.clientX;sz=e.timeStamp};t.onpointerup=t.onpointercancel=()=>{surX=null}}
+{const t=$('ktu');let sx=0,sz=0;t.onpointerdown=e=>{if(kPus)return;surX=sx=e.clientX;sz=e.timeStamp;kv=0;t.setPointerCapture(e.pointerId)};
+ t.onpointermove=e=>{if(surX==null)return;const g=-(e.clientX-sx)/t.clientWidth*.92;ky+=g;kv=.6*g/Math.max(.008,(e.timeStamp-sz)/1e3);sx=e.clientX;sz=e.timeStamp};t.onpointerup=t.onpointercancel=()=>{surX=null};
+ addEventListener('keydown',e=>{if(kAcik()&&!kPus&&(e.key=='ArrowLeft'||e.key=='ArrowRight'))kv=e.key=='ArrowLeft'?-1.1:1.1})}
