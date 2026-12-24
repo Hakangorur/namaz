@@ -7,4 +7,6 @@ Tek sayfalık web uygulaması. Derleme adımı yok, dosyalar olduğu gibi sunulu
 - `sw.js`: internet yokken son kopyayı açar
 - `*.mp3`: Freesound kayıtları. Müzikler Xavier Serra, CC BY 4.0. Tam liste uygulamada Ayarlar, "Kayıtlar ve lisans" altında.
 
-Kayıtlar yalnız kullanıcının telefonunda durur, sunucuya bir şey gönderilmez. İl koordinatları GeoNames verisinden alındı (CC BY 4.0).
+- `sunucu/`: vakit hatırlatmasını gönderen Cloudflare Worker (henüz kurulmadı)
+
+Kayıtlar yalnız kullanıcının telefonunda durur. Hatırlatma açılırsa sunucuya yalnız bildirim adresi ve bildirim saatleri gider. İl koordinatları GeoNames verisinden alındı (CC BY 4.0).

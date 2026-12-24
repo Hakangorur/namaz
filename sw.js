@@ -13,3 +13,12 @@ self.addEventListener('fetch', e => {
   e.respondWith(yazi ? caches.match(e.request).then(r => r || agdan())
     : agdan().catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || caches.match('./'))));
 });
+// vakit hatırlatması: yenisi eskisinin yerine geçer, dokununca uygulama açılır
+self.addEventListener('push', e => {
+  let v = {}; try { v = e.data.json(); } catch {}
+  e.waitUntil(self.registration.showNotification(v.b || 'Vakit girdi', { body: v.y || '', tag: 'vakit', renotify: true, lang: 'tr', icon: 'simge-192.png' }));
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(l => l[0] ? l[0].focus() : self.clients.openWindow('./')));
+});

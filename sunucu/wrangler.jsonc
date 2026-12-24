@@ -1,0 +1,11 @@
+{
+  "name": "namaz-bildirim",
+  "main": "index.js",
+  "compatibility_date": "2026-10-01",
+  "vars": {
+    // Bildirim istemesine izin verilen uygulama adresi
+    "KAYNAK": "https://hakangorur.github.io"
+  },
+  "durable_objects": { "bindings": [{ "name": "ABONE", "class_name": "Abone" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Abone"] }]
+}
