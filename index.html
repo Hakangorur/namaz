@@ -529,7 +529,7 @@ function ui(){const m=S.m,b=S.b,B=[],iste=()=>B.push(['Kalkıyorum',kalk,'ana'],
  else{const kc=S.d.filter(Boolean).length;if(S.yeni){h='Allah kabul etsin';p=kc==5?'Bugün beş vakti de kıldın':kc>1?`Bugün ${kc} vakit kıldın`:'Bugünün ilk vakti'}else p=S.t==S.n?(S.t<4?`Kılındı. Sıradaki ${V[S.t+1].toLocaleLowerCase('tr')}, ${Z[S.t+1]}`:'Kılındı. Bugün tamam, sıradaki sabah'):'Kılındı';if(S.yeni)B.push(['Tesbih çek',()=>tAc(1),'iki']);B.push(['Geri al',()=>{S.d[S.t]=0;cik(S.t);nq=0;go('sor')},'met'])}
  if(!b&&kandil()&&(S.oz||m=='sor'&&S.t==S.n||m=='oldu'))ip=`Bu gece ${kandil()}`+(orucYaz()&&!S.oz&&m=='sor'?'. '+orucYaz():'');
  const sz=!b&&!S.oz&&m=='oldu'?SZ[S.s[S.t]]:null;$('soz').hidden=!sz;if(sz)$('soz').innerHTML=`${sz[0]}<cite>${sz[1]}</cite>`;
- const kv=!b&&(S.oz||m=='sor'||m=='oldu'&&!S.yeni);$('yol').hidden=!kv;{const o=ramG()&&!S.oz&&Date.now()>=IF[1],v=S.or.includes(S.gun);$('oru').hidden=!o;$('hat').hidden=!!(S.bi||S.oz||o||!bilVar());$('oru').textContent=anah(new Date)>S.gun?(v?'Dünkü oruç tutuldu':'Dün oruç tuttum'):v?'Oruç tutuldu':'Oruç tuttum';$('oru').className=v?'tut':'';if(m=='oldu'&&!S.yeni&&S.t==S.n&&!S.oz&&orucYaz())ip=orucYaz()}
+ const kv=!b&&(S.oz||m=='sor'||m=='oldu'&&!S.yeni);$('yol').hidden=!kv;{const o=ramG()&&!S.oz&&Date.now()>=IF[1],v=S.or.includes(S.gun);$('oru').hidden=!o;$('hat').hidden=!!(S.bi||S.oz||o||!bilDur());$('oru').textContent=anah(new Date)>S.gun?(v?'Dünkü oruç tutuldu':'Dün oruç tuttum'):v?'Oruç tutuldu':'Oruç tuttum';$('oru').className=v?'tut':'';if(m=='oldu'&&!S.yeni&&S.t==S.n&&!S.oz&&orucYaz())ip=orucYaz()}
  $('scl').hidden=!sc;if(sc)$('scl').replaceChildren(...sc.map(([i,dun],j)=>{const b=document.createElement('button');b.setAttribute('aria-pressed',sec.includes(j));b.innerHTML=`<svg viewBox="0 0 36 52" aria-hidden="true"><path d="${AR}" fill="${sec.includes(j)?'#ffe3ab':CR[i]}"/><path class="tk" d="M10 31l6 6 11-13"/></svg><span>${dun?'Dün ':''}${dun?V[i].toLocaleLowerCase('tr'):V[i]}</span>`;b.onclick=()=>{sec=sec.includes(j)?sec.filter(x=>x!=j):[...sec,j];sesle('isik');buzz(8);ui()};return b}));
  $('h').textContent=h;$('h').className=S.kl||S.gz?'saat':h.length>15?'cok':h.length>12?'uzun':'';$('p').textContent=p;
  $('rek').innerHTML=R.map(([n,a,f])=>`<li class="${f||a=='farz'||a=='vitir'||a=='kazaya yazılı'?'':'so'}"><b>${n}</b>${a}</li>`).join('');$('rek').hidden=!R.length;$('ipu').textContent=ip;$('ipu').hidden=!ip;$('bil').hidden=!bl;if(bl)$('bil').innerHTML=(bl[2]?mini():`<svg viewBox="0 0 36 52" aria-hidden="true"><path d="${AR}" fill="${CR[S.t]}"/><path d="M8 52V24C8 17 12 12 18 9C24 12 28 17 28 24V52Z" fill="#ffe9c4"/></svg>`)+`<span class="ic"><b>${bl[0]}</b><span>${bl[1]}</span></span>`;const pa=b==1;$('pano').hidden=!pa;$('alt').style.marginTop=pa?'0':'';if(pa)pano();$('rek').className=R.length>3?'dar':'';
@@ -592,7 +592,12 @@ addEventListener('pointermove',e=>{if(x0){const dx=e.clientX-xs;xs=e.clientX;if(
 const son=()=>{x0=null;Kt=[0,0];kick()};addEventListener('pointerup',son);addEventListener('pointercancel',son);
 // Vakit hatırlatması: telefon gelecek 30 günün bildirim saatlerini sunucuya yollar, kılınan vakit listeden çıkar.
 // SU boşken ayar görünmez. Sunucunun kodu sunucu/ klasöründe.
-const SU='https://namaz-bildirim.doga-hakan-gorur.workers.dev',bilVar=()=>SU&&'serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window;
+const SU='https://namaz-bildirim.doga-hakan-gorur.workers.dev',bilVar=()=>SU&&'serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window,
+ // iPhone bildirimi yalnız ana ekrandaki simgeden açılınca verir. Düğme kaybolmaz, ne yapılacağını söyler
+ bilDur=()=>bilVar()?'var':!SU||!('standalone'in navigator&&navigator.maxTouchPoints>1)?'':navigator.standalone?'eski':'ekle',
+ bilNe={ekle:'Önce ana ekrana ekle, sonra oradan aç',eski:'iPhone’un yazılımını güncelleyince açılır, en az iOS 16.4 gerekir'};
+const EKR=[$('eb').textContent,$('ekr').querySelector('p').textContent,$('ekt').textContent],ekrAc=v=>{const[a,b,c]=v?v:EKR;$('eb').textContent=a;$('ekr').querySelector('p').textContent=b;$('ekt').textContent=c;$('ekr').dataset.v=v?1:'';$('ekr').showModal()};
+const bilAnlat=()=>ekrAc(bilDur()=='eski'?['Önce iPhone’unu güncelle','Vakit hatırlatması için en az iOS 16.4 gerekir. Ayarlar’da Genel’e, sonra Yazılım Güncelleme’ye dokun.','Tamam']:['Hatırlatma ana ekrandan çalışır','Bu sayfayı Safari’de aç, Paylaş’a, sonra Ana Ekrana Ekle’ye dokun. Uygulamayı ana ekrandaki simgeden açıp yine Hatırlat’a dokun. Kayıtların oraya kendiliğinden geçmeyebilir, önce Ayarlar’da yedeğini kaydet.','Tamam']);
 const bilListe=()=>{const L=[],x=Date.now(),[y,m,d]=S.gun.split('-').map(Number);if(S.oz)return L;
  for(let k=0;k<30;k++){const g=new Date(y,m-1,d+k,12),v=hesapla(S.il,g),bas=[v[0],v[2],v[3],v[4],v[5]],son=[v[1],v[3],v[4],v[5]],koy=(t,b,y)=>{if(t>x)L.push([t,b,y])};
   for(let i=0;i<5;i++){if(!k&&(i<S.bas||S.d[i]||S.z[i]))continue;const ne='Kıldıysan uygulamada işaretle.';
@@ -608,7 +613,7 @@ const bilYaz=x=>$('bi-y').textContent=x||'Vakit başına en fazla iki bildirim, 
 const bilAc=async ac=>{try{if(!ac){S.bi=0;S.bh='';sakla();const a=await abn(0);if(a){await yolla(a,[]).catch(()=>{});await a.unsubscribe()}bilYaz();return}
   bilYaz('Açılıyor');if(await Notification.requestPermission()!='granted')throw 0;await yolla(await abn(1),[[Date.now()+6000,'Vakit hatırlatması açık','Vakit girince böyle haber vereceğim.'],...bilListe()]);S.bi=1;S.bh=bilIz();sakla();bilYaz()}
  catch(e){S.bi=0;$('a-bi').checked=false;bilYaz(e===0?'Telefon ayarlarından bu uygulamanın bildirimine izin ver':'Bağlanamadı, biraz sonra yeniden dene')}};
-$('bi-s').hidden=!bilVar();$('a-bi').onchange=e=>bilAc(e.target.checked);$('hat').onclick=async()=>{$('hat').textContent='Açılıyor';await bilAc(1);$('hat').textContent='Hatırlat';ui();if(!S.bi)$('ses').click()};
+$('bi-s').hidden=!bilDur();if(bilNe[bilDur()])bilYaz(bilNe[bilDur()]);$('a-bi').onchange=e=>{if(!bilVar()){e.target.checked=false;bilAnlat();return}bilAc(e.target.checked)};$('hat').onclick=async()=>{if(!bilVar()){bilAnlat();return}$('hat').textContent='Açılıyor';await bilAc(1);$('hat').textContent='Hatırlat';ui();if(!S.bi)$('ses').click()};
 const boy=()=>document.documentElement.classList.toggle('buyuk',!!S.by);
 const SK='namaz-1',KY=['il','gun','bas','dun','kr','kg','pn','c','d','z','s','gs','bo','oz','vi','k','bi','bh','cin','ez','yon','tb','du','krY','ozB','sor','or','by','ses','mu','h','ok','oy','yb'];
 const sakla=()=>{if(!S.il)return;try{localStorage.setItem(SK,JSON.stringify(Object.fromEntries(KY.map(k=>[k,S[k]]))))}catch{}esle()};
@@ -635,8 +640,8 @@ $('a-il').onchange=e=>ilSec(e.target.value);$('ilk').oncancel=e=>e.preventDefaul
 try{Object.assign(S,JSON.parse(localStorage.getItem(SK)||'{}'))}catch{}boy();
 const ilkMi=!S.il;if(ilkMi)S.il='İstanbul';saatBak();if(ilkMi){S.gun='';S.bas=0;S.il=''}
 [$('yil').value,$('oran').value,$('muaf').value]=S.h;t=sahne();cnt=0;ui();new ResizeObserver(fit).observe(cv);fit();
-const sehirSor=()=>{$('i-il').value='İstanbul';$('ilk').showModal()};$('ekr').oncancel=e=>e.preventDefault();$('ekt').onclick=()=>{$('ekr').close();sehirSor()};
-if(ilkMi){if('standalone'in navigator&&!navigator.standalone&&navigator.maxTouchPoints>1)$('ekr').showModal();else sehirSor()}else{if(sorMu())S.m='soru';ui()}
+const sehirSor=()=>{$('i-il').value='İstanbul';$('ilk').showModal()};$('ekr').oncancel=e=>e.preventDefault();$('ekt').onclick=()=>{$('ekr').close();if(!$('ekr').dataset.v)sehirSor()};
+if(ilkMi){if('standalone'in navigator&&!navigator.standalone&&navigator.maxTouchPoints>1)ekrAc();else sehirSor()}else{if(sorMu())S.m='soru';ui()}
 setInterval(()=>tazele(),20000);document.addEventListener('visibilitychange',tazele);
 if('serviceWorker'in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js');
 </script><script src="anlatim.js"></script><script src="kible.js"></script><script src="hoca.js"></script><script src="tesbih.js"></script><script src="dua.js"></script><script src="yedek.js"></script></body></html>
