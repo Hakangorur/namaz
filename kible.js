@@ -1,15 +1,16 @@
-// Kıble penceresi: telefonun kendisi pencere. Telefon nereye dönerse manzara gerçek yönüyle kayar, Kâbe kıble yönünde sabit durur.
+// Kıble: ana ekrandaki denize bakan kapıya yaklaşılır. Telefon döndükçe kapıdan görünen manzara gerçek yönüyle kayar, Kâbe kıble yönünde sabit durur.
+// Manzara ana sahnenin GL bağlamında bir dokuya çizilir, sahnenin gölgelendiricisi onu kapının içine koyar.
 // Tek üçgenlik çizim yüzeyi. ciz({ad:sayı|dizi}) bir kare basar.
-const tuval=(cv,fs,ks)=>{const g=cv.getContext('webgl',{antialias:false,alpha:false,powerPreference:'high-performance'});if(!g)return null;
- const sh=(k,s)=>{const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))console.error(g.getShaderInfoLog(o));return o},pr=g.createProgram();
+const prog=(g,fs)=>{const sh=(k,s)=>{const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);if(!g.getShaderParameter(o,g.COMPILE_STATUS))console.error(g.getShaderInfoLog(o));return o},pr=g.createProgram();
  g.attachShader(pr,sh(g.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));g.attachShader(pr,sh(g.FRAGMENT_SHADER,'precision highp float;'+fs));g.bindAttribLocation(pr,0,'a');g.linkProgram(pr);if(!g.getProgramParameter(pr,g.LINK_STATUS))return null;
- g.useProgram(pr);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,2,g.FLOAT,false,0,0);
- const y={},o={k:ks,boy(){const w=Math.round(cv.clientWidth*o.k),h=Math.round(cv.clientHeight*o.k);if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h}g.viewport(0,0,w,h)},
-  ciz(d){o.boy();d.R=[cv.width,cv.height];for(const n in d){const v=d[n],l=n in y?y[n]:y[n]=g.getUniformLocation(pr,n);if(l)typeof v=='number'?g.uniform1f(l,v):v.length==2?g.uniform2fv(l,v):v.length==3?g.uniform3fv(l,v):g.uniform3fv(l,v)}g.drawArrays(g.TRIANGLES,0,3)}};return o};
+ const y={};return{ciz(d){g.useProgram(pr);for(const n in d){const v=d[n],l=n in y?y[n]:y[n]=g.getUniformLocation(pr,n);if(l)typeof v=='number'?g.uniform1f(l,v):v.length==2?g.uniform2fv(l,v):g.uniform3fv(l,v)}g.drawArrays(g.TRIANGLES,0,3)}}};
+const tuval=(cv,fs,ks)=>{const g=cv.getContext('webgl',{antialias:false,alpha:false,powerPreference:'high-performance'});if(!g)return null;const p=prog(g,fs);if(!p)return null;
+ g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,2,g.FLOAT,false,0,0);
+ const o={k:ks,ciz(d){const w=Math.round(cv.clientWidth*o.k),h=Math.round(cv.clientHeight*o.k);if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h}g.viewport(0,0,w,h);d.R=[w,h];p.ciz(d)}};return o};
 const renkler=()=>{const i=Math.min(3,Math.floor(S.n)),k=S.n-i;return P[i].map((v,j)=>lerp(v,P[i+1][j],k))};
 
 const FS_K=`
-uniform vec2 R;uniform float T,on,gece,disk,alt;uniform vec3 sg,yk,ile,top,hor,wal,lig,gun;
+uniform vec2 R;uniform float T,on,gece,disk;uniform vec3 sg,yk,ile,top,hor,wal,lig,gun;
 float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float no(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
 float fb(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*no(p);p=p*2.03+vec2(7.1,3.7);a*=.5;}return s;}
@@ -65,7 +66,7 @@ vec3 dunya(vec3 o,vec3 d,float ay){vec3 n,p,q;float t=kab(o,d,n,p);if(t>0.)retur
  // kaidenin yan yüzü
  vec2 oc=o.xz-KM.xz;float a=dot(d.xz,d.xz),b=dot(oc,d.xz),c=dot(oc,oc)-225.,h=b*b-a*c;if(h>0.){float s=(-b-sqrt(h))/a;float y=o.y+d.y*s;if(s>0.&&y>0.&&y<1.1)return mix(vec3(.70,.66,.60),hor,.3)*mix(.72,.36,gece)*(.7+.3*step(.12,abs(y-.75)));}
  return gok(d,ay);}
-void main(){vec2 f=gl_FragCoord.xy,u=(f-.5*R)/R.x;float H=R.y/R.x,px=1./R.x;
+void main(){vec2 f=gl_FragCoord.xy,u=(f-.5*R)/R.x;
  vec3 d=normalize(sg*u.x+yk*u.y+ile*1.02),o=vec3(0.,3.4,0.),col;
  if(d.y>-.0005)col=dunya(o,d,1.);
  else{vec3 n,p,q;float tk=kab(o,d,n,p),tm=mey(o,d,q);float t=-o.y/d.y;vec2 z=(o+d*t).xz;
@@ -82,18 +83,12 @@ void main(){vec2 f=gl_FragCoord.xy,u=(f-.5*R)/R.x;float H=R.y/R.x,px=1./R.x;
    float az=atan(d.x,d.z);col+=vec3(1.,.76,.40)*(.16+on*.16)*exp(-abs(az)*mix(3.6,9.,on))*smoothstep(.45,.9,no(z*vec2(5.,2.2)+T*.9))*smoothstep(140.,20.,t);
    col=mix(hor*.94+vec3(1.,.74,.36)*.2*exp(-abs(az)*2.1),col,exp(-t*.0042));}}
  float az=atan(d.x,d.z);col+=on*vec3(1.,.82,.50)*exp(-pow(az*7.,2.))*smoothstep(-.02,.10,d.y)*.16*(.85+.15*sin(T*.9+az*30.));
- // telefonun kenarı pencerenin mermer pervazı. Altta denizlik, düğme onun üstünde
- float ab=-.5*H+alt,ub=.5*H-.022;vec2 m=vec2(0.,(ab+ub)*.5),b=vec2(.478,(ub-ab)*.5);vec2 g=u-m;float r0=g.y>0.?.30:.012;vec2 z=abs(g)-b+r0;float ic=length(max(z,0.))+min(max(z.x,z.y),0.)-r0;
- vec3 isik=mix(hor,lig,.35)+on*vec3(.35,.22,.08);col*=mix(.55,1.,smoothstep(.0,-.050,ic));
- if(ic>-px){float eg=clamp(ic/.022,0.,1.);vec2 yn=z.x>z.y?vec2(sign(g.x),0.):vec2(0.,sign(g.y));if(z.x>0.&&z.y>0.)yn=normalize(z)*sign(g);
-  vec3 pc=vec3(.86,.79,.70)*mix(.62,.40,gece)*(.92+.16*fb(u*vec2(14.,26.)));pc*=.80-.24*yn.x*sign(gun.x+.01)*.5-.26*yn.y;pc+=vec3(1.,.8,.5)*(1.-eg)*(.10+.40*on)+isik*.08;pc*=1.-.30*smoothstep(.16,.0,abs(eg-.86));
-  if(u.y<ab){float y=(ab-u.y)/alt;pc=vec3(.90,.84,.76)*mix(.72,.44,gece)*(.88+.22*fb(u*vec2(6.,34.)));pc*=mix(1.12,.62,smoothstep(0.,1.,y));pc*=1.-.5*smoothstep(.02,.0,abs(y-.14));pc+=isik*.20*exp(-abs(u.x)*2.6)*exp(-y*3.)*(1.+on);}
-  col=mix(col,pc,smoothstep(-px,px,ic));}
  col=col/(1.+.18*col);col+=(h1(f+fract(T))-.5)*.012;gl_FragColor=vec4(pow(max(col,0.),vec3(1./1.12)),1.);}`;
 
-let pen=null,ky=0,kp=0,kr=0,kv=0,kon=0,kSon=0,kRaf=0,kK=null,kOff=null,kPus=0,kTam=0,kSes='',kHam=null,kPit=0,kRol=0,surX=null,kBekT=0,slK=16,kHal='ara',kGor=0;
+// Manzaranın dokusu: kapının ölçüsünde, 512x776
+const DKG=512,DKY=776;let pen=null,ky=0,kp=0,kr=0,kv=0,kon=0,kK=null,kOff=null,kPus=0,kTam=0,kSes='',kHam=null,kPit=0,kRol=0,surX=null,kBekT=0,kHal='ara',kGor=0;
 // kHal: ara (izin ve ilk ölçü bekleniyor), var (telefon yön veriyor), kalib (dönüş var, pusula henüz yok), izin (izin verilmedi), yok (bu cihazda pusula yok)
-const kAcik=()=>$('kb').open;
+const kAcik=()=>$('kb').open;window.kAcik_=1;
 // Telefonun üç açısından yön (derece, kuzeyden saat yönünde), eğim ve yatma (radyan). Üst kenarla arka yüzün toplamı yatık tutulsa da dik tutulsa da aynı yönü verir.
 const bakis=(al,be,ga)=>{const a=al*DR,b=be*DR,g=ga*DR,sA=Math.sin(a),cA=Math.cos(a),sB=Math.sin(b),cB=Math.cos(b),sG=Math.sin(g),cG=Math.cos(g);
  const dik=Math.hypot(cB*sG,sB);return{yon:mod(Math.atan2(-cB*sA-(cA*sG+sA*sB*cG),cB*cA-(sA*sG-cA*sB*cG))/DR,360),egim:Math.asin(Math.max(-1,Math.min(1,-cB*cG))),yat:Math.atan2(-cB*sG,sB)*Math.max(0,Math.min(1,(dik-.35)/.35))}};
@@ -107,30 +102,32 @@ const kBak=()=>fark(kHam+(kOff??0),kOff==null?kK.y+110:kK.y)*DR;
 const kKonus=k=>{if(typeof anlat=='function'&&kSes!=k){kSes=k;anlat('k-'+k)}};
 const kYaz=()=>{if(!kK)return;const q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
  const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
- if(kHal=='var'){b=tam?'Kıble burası':gor?'Kâbe’yi ortala':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Yüzün Kâbe’ye dönük':gor?`Az daha ${q>0?'sağa':'sola'}`:'Kâbe’yi pencerende ara'}
- else if(kHal=='ara'){b='Pencereyi kaldır';n='Telefonu yüzünün önünde dik tut'}
+ if(kHal=='var'){b=tam?'Kıble burası':gor?'Kâbe’yi ortala':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Yüzün Kâbe’ye dönük':gor?`Az daha ${q>0?'sağa':'sola'}`:'Kâbe’yi pencerede ara'}
+ else if(kHal=='ara'){b='Kâbe’yi ara';n='Telefonu dik tut, yavaşça dön'}
  else if(kHal=='kalib'){b='Pusula uyanıyor';n='Telefonu havada 8 çizer gibi çevir'}
  else if(kHal=='izin'){b='Hareket izni kapalı';n='Uygulamayı kapatıp yeniden aç, Kıble’ye dokun ve izin ver'}
  else{b=gor?'Kâbe burada':'Kâbe’yi ara';n=!gor?'Manzarayı sağa sola kaydır':navigator.maxTouchPoints>0&&kK.c?`Bu telefonda pusula yok. ${kibYaz(kK)}`:'Gerçek yönü telefonunda gösterir'}
  if(h.textContent!=b)h.textContent=b;if(p.textContent!=n)p.textContent=n;$('kb').classList.toggle('tam',!!kTam);
  const ok=kHal=='var'&&!tam;$('sol').classList.toggle('var',ok&&q<0);$('sag').classList.toggle('var',ok&&q>0);$('ktu').setAttribute('aria-label',gor?'Pencerede Kâbe görünüyor':'Pencereden deniz görünüyor')};
-const kCiz=()=>{if(!pen)return;const r=renkler(),c=kK.c,az=c?fark(c[1],kK.y)*DR:2,yu=c?.[0]=='yıldız'?.72:c?.[0]=='ay'?.42:kK.yuk??.4;
+const kKur=()=>{if(pen||!U)return;const p=prog(gl,FS_K);if(!p)return;const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,DKG,DKY,0,gl.RGBA,gl.UNSIGNED_BYTE,null);for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);
+ const f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,x,0);gl.bindFramebuffer(gl.FRAMEBUFFER,null);pen={p,f};gl.useProgram(ANA)};
+// ana sahne çizilmeden önce çağrılır, işi bitince ana programı geri bağlar
+const kCiz=()=>{if(!pen||!kK)return;const r=renkler(),c=kK.c,az=c?fark(c[1],kK.y)*DR:2,yu=c?.[0]=='yıldız'?.72:c?.[0]=='ay'?.42:kK.yuk??.4;
  const sy=Math.sin(ky),cy=Math.cos(ky),sp=Math.sin(kp),cp=Math.cos(kp),sr=Math.sin(kr),cr=Math.cos(kr),S0=[cy,0,-sy],Y0=[-sy*sp,cp,-cy*sp],kar=(a,b,x,y)=>a.map((v,i)=>v*x+b[i]*y);
- pen.ciz({T:kSon/1e3%900,sg:kar(S0,Y0,cr,sr),yk:kar(S0,Y0,-sr,cr),ile:[sy*cp,sp,cy*cp],on:kon,alt:(document.documentElement.classList.contains('buyuk')||document.body.classList.contains('buyuk')?112:102)/$('ktu').clientWidth,gece:Math.max(0,Math.min(1,-(kK.yuk/DR)/11)),disk:c&&c[0]!='yıldız'?1:0,top:r.slice(0,3),hor:r.slice(3,6),wal:r.slice(6,9),lig:r.slice(9,12),gun:[Math.sin(az)*Math.cos(yu),Math.sin(yu),Math.cos(az)*Math.cos(yu)]})};
-const kDon=n=>{if(!kAcik())return;const h=n-kSon,d=Math.min(.05,h/1e3),z=s=>1-Math.exp(-d*s);kSon=n;
- if(kPus){ky+=fark(kBak()/DR,ky/DR)*DR*z(16);kp=lerp(kp,kPit,z(12));kr=lerp(kr,kRol,z(12))}
+ gl.bindFramebuffer(gl.FRAMEBUFFER,pen.f);gl.viewport(0,0,DKG,DKY);
+ pen.p.ciz({R:[DKG,DKY],T:T%900,sg:kar(S0,Y0,cr,sr),yk:kar(S0,Y0,-sr,cr),ile:[sy*cp,sp,cy*cp],on:kon,gece:Math.max(0,Math.min(1,-(kK.yuk/DR)/11)),disk:c&&c[0]!='yıldız'?1:0,top:r.slice(0,3),hor:r.slice(3,6),wal:r.slice(6,9),lig:r.slice(9,12),gun:[Math.sin(az)*Math.cos(yu),Math.sin(yu),Math.cos(az)*Math.cos(yu)]});gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,cv.width,cv.height);gl.useProgram(ANA)};
+// ana döngünün her karesinde: kapıya yaklaş, telefonun yönünü izle
+const kAdim=d=>{const z=s=>still?1:1-Math.exp(-d*s),ac=kAcik();kg=lerp(kg,ac?1:0,z(ac?2.6:3.4));if(kg<.004&&!ac)kg=0;if(!ac)return;
+ if(kPus){ky+=fark(kBak()/DR,ky/DR)*DR*(1-Math.exp(-d*16));kp=lerp(kp,kPit,1-Math.exp(-d*12));kr=lerp(kr,kRol,1-Math.exp(-d*12))}
  else{kp=lerp(kp,0,z(4));kr=lerp(kr,0,z(4));if(surX==null){ky+=kv*d;kv*=Math.exp(-d*3.4)}}
- ky=fark(ky/DR,0)*DR;kon=lerp(kon,kTam||kHal=='yok'&&Math.abs(ky)<8*DR?1:0,z(2.4));
- kYaz();kCiz();if(h<200&&pen){slK=slK*.92+h*.08;if(slK>24&&pen.k>.55){pen.k*=.86;slK=16}}
- kRaf=requestAnimationFrame(kDon)};
+ ky=fark(ky/DR,0)*DR;kon=lerp(kon,kTam||kHal=='yok'&&Math.abs(ky)<8*DR?1:0,z(2.4));kYaz()};
 const kAc=()=>{kK=kible();const il=IL.find(x=>x[0]==S.il)||IL[0],o=gokte(Date.now(),+il[1],+il[2]);kK.yuk=o.g[1]*DR;
- kOff=null;kHam=null;kPus=0;kTam=0;kGor=0;kSes='';kv=0;kon=0;ky=-1.35;kp=kr=0;kHal='ara';$('kb').showModal();document.body.classList.add('dur');
- pen=pen||tuval($('ktu'),FS_K,Math.min(devicePixelRatio||1,1.5));kSon=performance.now();sesDurum();
+ kOff=null;kHam=null;kPus=0;kTam=0;kGor=0;kSes='';kv=0;kon=0;ky=-1.35;kp=kr=0;kHal='ara';$('kb').showModal();document.body.classList.add('kib');
+ kKur();sesDurum();kick();
  const D=window.DeviceOrientationEvent,dinle=()=>{for(const a of['deviceorientation','deviceorientationabsolute'])addEventListener(a,pusula)},yok=k=>{kHal=k;if(typeof anlatSus=='function')anlatSus()},bek=()=>{if(!kAcik())return;dinle();clearTimeout(kBekT);kBekT=setTimeout(()=>yok('yok'),2500)};
- if(!D||!(navigator.maxTouchPoints>0))yok('yok');else{kKonus('ara');if(D.requestPermission)D.requestPermission().then(r=>r=='denied'?yok('izin'):bek()).catch(()=>yok('izin'));else bek()}
- cancelAnimationFrame(kRaf);kRaf=requestAnimationFrame(kDon)};
+ if(!D||!(navigator.maxTouchPoints>0))yok('yok');else{kKonus('ara');if(D.requestPermission)D.requestPermission().then(r=>r=='denied'?yok('izin'):bek()).catch(()=>yok('izin'));else bek()}};
 $('kib').onclick=kAc;$('kbt').onclick=()=>$('kb').close();
-$('kb').addEventListener('close',()=>{cancelAnimationFrame(kRaf);clearTimeout(kBekT);document.body.classList.remove('dur');for(const a of['deviceorientation','deviceorientationabsolute'])removeEventListener(a,pusula);if(typeof anlatSus=='function')anlatSus();sesDurum();kick()});
+$('kb').addEventListener('close',()=>{clearTimeout(kBekT);document.body.classList.remove('kib');for(const a of['deviceorientation','deviceorientationabsolute'])removeEventListener(a,pusula);if(typeof anlatSus=='function')anlatSus();sesDurum();kick()});
 {const t=$('ktu');let sx=0,sz=0;t.onpointerdown=e=>{if(kPus)return;surX=sx=e.clientX;sz=e.timeStamp;kv=0;t.setPointerCapture(e.pointerId)};
  t.onpointermove=e=>{if(surX==null)return;const g=-(e.clientX-sx)/t.clientWidth*.92;ky+=g;kv=.6*g/Math.max(.008,(e.timeStamp-sz)/1e3);sx=e.clientX;sz=e.timeStamp};t.onpointerup=t.onpointercancel=()=>{surX=null};
  addEventListener('keydown',e=>{if(kAcik()&&!kPus&&(e.key=='ArrowLeft'||e.key=='ArrowRight'))kv=e.key=='ArrowLeft'?-1.1:1.1})}
