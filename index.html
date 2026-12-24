@@ -5,7 +5,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Namaz"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="simge-180.png"><link rel="icon" href="simge-192.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Marcellus&family=Amiri&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--ink:#fff;--soft:#ffffffd1;--btn:#ffe9c9;--on:#2b1408;--ground:#3a1c10;--veil:#00000038;--lamp:#ffb35c;--damar:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='120'%3E%3Cfilter id='a' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006 .022' numOctaves='4' seed='11'/%3E%3CfeColorMatrix values='0 0 0 0 .62 0 0 0 0 .42 0 0 0 0 .26 1.9 0 0 0 -.78'/%3E%3C/filter%3E%3Crect width='420' height='120' filter='url(%23a)'/%3E%3C/svg%3E") center/420px 120px;--show:Marcellus,Georgia,serif;--body:"Hanken Grotesk",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -27,7 +27,7 @@ h1.uzun{font-size:clamp(29px,min(10.6vw,5.4vh),46px)}h1.cok{font-size:clamp(27px
 header p{margin:8px auto 0;font-size:17px;color:var(--soft);max-width:38ch;text-wrap:balance}
 #ipu{margin:0 auto;text-align:center;max-width:34ch;text-wrap:balance;text-shadow:0 1px 10px #0009}
 #soz{margin:0 auto;text-align:center;max-width:24ch;font:400 clamp(20px,3vh,25px)/1.3 var(--show);text-wrap:balance;text-shadow:0 1px 14px #000b,0 0 3px #0006}#soz cite{display:block;margin-top:8px;font:400 15px/1.3 var(--body);color:var(--soft)}
-#kib{justify-self:center;min-height:44px;padding:0 12px;margin:-10px 0 -8px;color:var(--soft);text-shadow:0 1px 10px #0009;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:#ffffff73}
+#yol{display:flex;justify-content:center;gap:10px;margin:-10px 0 -8px}#yol button{min-height:44px;padding:0 10px;color:var(--soft);text-shadow:0 1px 10px #0009;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:#ffffff73}
 #pano{flex:1;min-height:0;display:grid;place-items:center;margin:6px 0 10px}#pano svg{height:100%;max-width:100%;filter:drop-shadow(0 14px 26px #0009)}
 #pano .yeni{transform-box:fill-box;transform-origin:center;animation:kon 1.1s cubic-bezier(.05,.7,.1,1) .35s both}@keyframes kon{from{opacity:0;transform:scale(2.6) rotate(45deg)}}
 .ucan{position:fixed;left:0;top:0;width:76px;height:76px;z-index:5;pointer-events:none;will-change:transform;filter:drop-shadow(0 0 16px #ffe7ad)}.ucan svg{display:block;width:100%;height:100%}
@@ -47,9 +47,9 @@ h1.saat{font-size:clamp(58px,10vh,84px);letter-spacing:.01em}
  box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px #ffffff52,inset 0 -10px 22px -14px var(--lamp),0 1px 0 #0003}
 #is .ana::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--damar);mix-blend-mode:multiply;opacity:.30}
 #is .ana::after{content:"";position:absolute;inset:26% 4% -34%;z-index:-2;border-radius:50%;background:var(--btn);filter:blur(22px);opacity:.42;transition:opacity .14s}
-#is .ana:active{transform:translateY(2px);filter:brightness(1.12)}#is .ana:active::after{opacity:.8}
+#is button{transition:transform .45s cubic-bezier(.3,1.9,.5,1),filter .14s,background-color .3s}#is button:active{transition-duration:.08s}#is .ana:active{transform:scale(.955);filter:brightness(1.12)}#is .ana:active::after{opacity:.8}
 #is .iki{min-height:50px;background:#0000001f;box-shadow:inset 0 0 0 1px #ffffff57,inset 0 2px 5px #0000003d,0 1px 0 #ffffff1f}
-#is .iki:active{transform:translateY(1px);background:#ffffff24}
+#is .iki:active{transform:scale(.965);background:#ffffff24}
 #is .yar{grid-column:auto}
 #is .met{justify-self:center;min-height:44px;padding:0 16px;font-size:16px;font-weight:500;color:var(--soft);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:#ffffff73}
 #is .met:active{color:#fff}
@@ -78,7 +78,19 @@ dialog label small{grid-column:1;font-size:14px;font-weight:400;color:var(--soft
 dialog input:not([type=checkbox]),dialog select{grid-area:1/2/3/3;width:100%;height:48px;border:1.5px solid #ffffff4d;border-radius:14px;background:#0d1431;color:#fff;font:500 17px var(--body);padding:0 12px}
 .anah{grid-template-columns:minmax(0,1fr) 58px!important}.anah input{grid-area:1/2/3/3;appearance:none;-webkit-appearance:none;width:58px;height:34px;margin:0;border-radius:17px;background:#ffffff2e;position:relative;cursor:pointer;transition:background-color .25s}.anah input::after{content:"";position:absolute;left:4px;top:4px;width:26px;height:26px;border-radius:13px 13px 6px 6px;background:#fff;transition:transform .25s cubic-bezier(.2,0,0,1)}.anah input:checked{background:#d79a45}.anah input:checked::after{transform:translateX(24px)}
 #sonuc{margin:14px 0 20px!important;color:#fff!important;font-size:17px;min-height:98px}#sonuc b{font:400 34px/1.15 var(--show);display:block}
-#kim{font-size:14px;margin:8px 0 14px}#kim summary{min-height:44px;display:flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffffff66}#kim p{margin:0 0 10px}#kim a{color:#fff;text-underline-offset:3px}#kad svg{display:block;width:min(100%,250px);margin:0 auto;overflow:visible}#kad.tam .ku{filter:drop-shadow(0 0 12px #ffd98a)}#kad{margin:-6px 0 0}#kbn{font-size:15px}#kbo{margin-bottom:10px}#kbo:not([hidden])+#kbt{background:none;color:#fff;box-shadow:inset 0 0 0 1px #ffffff57}
+#kim{font-size:14px;margin:8px 0 14px}#kim summary{min-height:44px;display:flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffffff66}#kim p{margin:0 0 10px}#kim a{color:#fff;text-underline-offset:3px}#kad svg{display:block;width:min(100%,250px);margin:0 auto;overflow:visible}#kad.tam .ku{filter:drop-shadow(0 0 12px #ffd98a)}#og[open]{display:flex;flex-direction:column;height:calc(100% - env(safe-area-inset-top));max-height:none;padding:14px 20px calc(14px + env(safe-area-inset-bottom));overflow:hidden}
+#ogu{display:flex;justify-content:space-between;align-items:center}#ogu>div,#cin{display:inline-flex;gap:4px;padding:4px;border-radius:16px;background:#0d1431}#ogu>div button,#cin button{min-height:44px;padding:0 18px;border-radius:12px;font-weight:500;color:var(--soft);transition:background-color .2s}#ogu [aria-pressed=true],#cin [aria-pressed=true]{background:#33427f;color:#fff}
+#ogk{width:44px;height:44px;display:grid;place-items:center}#ogk svg{width:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#fg{flex:none;margin:10px 0 6px}#fg svg{display:block;height:clamp(120px,24vh,210px);margin:0 auto}
+#ogi{flex:1;overflow:auto;outline:0;user-select:text;-webkit-user-select:text;padding:6px 0 14px;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(#000 calc(100% - 22px),#0000)}#ogi>h2{text-align:center}#ogi>p{margin:0 auto 14px;max-width:38ch;text-align:center;text-wrap:pretty;color:#ffffffe0}#ogi ol{margin:0 auto 14px;padding-left:24px;max-width:36ch;line-height:1.6}#ogi b{font-weight:600;color:#ffe3ab}#ogi .not{font-size:14px;color:var(--soft)}
+#cin{display:flex;width:max-content;margin:0 auto 14px}
+.oku{padding:14px 16px;border-radius:18px;background:#0d1431;margin-bottom:10px;text-align:center}.oku h3{margin:0 0 6px;font:500 14px/1.3 var(--body);color:var(--soft)}.oku p{margin:0!important;color:#fff}.oku .ar{font:400 23px/1.85 Amiri,"Geeza Pro","Noto Naskh Arabic",serif;color:#ffe9c4}.oku .ok_{font-size:18px;font-weight:500;line-height:1.45}.oku .an{margin-top:6px!important;font-size:15px;color:var(--soft)}
+.ay_{display:block;width:100%}.ay_ .ar,.ay_ .ok_{transition:filter .35s,opacity .35s}.ay_.giz .ar,.ay_.giz .ok_{filter:blur(9px);opacity:.5}
+#sl{display:grid;gap:10px}#sl button{display:flex;align-items:center;gap:14px;min-height:68px;padding:0 16px;border-radius:18px;background:#0d1431;text-align:left;font-size:19px;font-weight:500}#sl svg{width:34px;height:34px;flex:none}#sl small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+#nok{display:flex;justify-content:center;gap:6px;padding:6px 0 12px}#nok i{width:8px;height:11px;border-radius:5px 5px 2px 2px;background:#ffffff33;transition:background-color .3s}#nok .y{background:#ffd98a}
+#ogd{display:flex;gap:10px}#ogd button{flex:1;min-height:54px;border-radius:18px;font-weight:600;font-size:17px;transition:transform .45s cubic-bezier(.3,1.9,.5,1)}#ogd button:active{transform:scale(.96);transition-duration:.08s}#ogd .ana{flex:2;background:#dbe5ff;color:#101b40}#ogd .iki{box-shadow:inset 0 0 0 1px #ffffff57}
+@media(max-height:700px){#fg svg{height:112px}#fg{margin:4px 0}}
+#kad{margin:-6px 0 0}#kbn{font-size:15px}#kbo{margin-bottom:10px}#kbo:not([hidden])+#kbt{background:none;color:#fff;box-shadow:inset 0 0 0 1px #ffffff57}
 #tamam,#ayt,#ilt,#ekt,#kbo,#kbt{width:100%;min-height:54px;border-radius:18px;background:#dbe5ff;color:#101b40;font-weight:600;font-size:17px}
 #den{display:flex;justify-content:center;gap:2px;margin:2px 0 -6px}#den button{font-size:13px;color:#ffffffb8;min-height:32px;padding:0 7px}#den u{text-underline-offset:3px;text-decoration-color:#ffffff66}
 #tamam,#ayt,#ilt,#ekt,#kbo,#kbt{display:block}#kbo[hidden]{display:none}
@@ -93,7 +105,7 @@ dialog input:not([type=checkbox]),dialog select{grid-area:1/2/3/3;width:100%;hei
 <button id="ses" aria-label="Ayarlar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.500h9M19 7.500h1M4 16.500h1M11 16.500h9"/><circle cx="16" cy="7.500" r="2.700"/><circle cx="8" cy="16.500" r="2.700"/></svg></button></div>
 <header aria-live="polite"><h1 id="h">İkindi</h1><p id="p">Akşama 2 saat 22 dakika var</p></header>
 <div id="pano" hidden></div>
-<div id="alt"><button id="bil" hidden></button><p id="soz" hidden></p><p id="ipu" hidden></p><ul id="rek" aria-label="Rekâtlar"></ul><button id="kib" hidden></button><div id="is"></div>
+<div id="alt"><button id="bil" hidden></button><p id="soz" hidden></p><p id="ipu" hidden></p><ul id="rek" aria-label="Rekâtlar"></ul><div id="yol" hidden><button id="nas">Nasıl kılınır?</button><button id="kib">Kıble ne yanda?</button></div><div id="is"></div>
 <nav id="nav" aria-label="Vakitler"></nav>
 </div>
 </main>
@@ -104,6 +116,9 @@ dialog input:not([type=checkbox]),dialog select{grid-area:1/2/3/3;width:100%;hei
 <label class="anah" id="bi-s" hidden>Vakit hatırlatması<small id="bi-y">Vakit başına en fazla iki bildirim, kılınca susar</small><input id="a-bi" type="checkbox"></label>
 <label class="anah">Özür günündeyim<small>Namaz sorulmaz, kazaya yazılmaz</small><input id="a-ozr" type="checkbox"></label>
 <details id="kim"><summary>Kayıtlar ve lisans</summary><p>Rekâtlar Hanefî uygulamasına göredir. Vakitler il merkezine göre hesaplanır, Diyanet takviminden bir iki dakika ayrılabilir.</p><p>Sözler âyet ve hadislerin kısa anlamıdır, kelimesi kelimesine çeviri değildir. Hadis numaraları sunnah.com sıralamasına göredir. Metinleri henüz bir din görevlisi okumadı.</p><p id="kimler"></p><p>Müzikleri Xavier Serra kaydetti, <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a> ile paylaştı. Bütün kayıtların gürültüsü azaltıldı, sesi kısıldı ve bir kısmı kısaltıldı, müziklere yankı eklendi.</p></details><button id="ayt">Tamam</button></dialog>
+<dialog id="og" aria-label="Nasıl kılınır?"><div id="ogu"><div role="group" aria-label="Bölüm"><button id="on">Namaz</button><button id="os">Sureler</button></div><button id="ogk" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div id="fg"><svg viewBox="14 0 172 160" aria-hidden="true"><path d="M30 153V70C30 40 60 22 100 2C140 22 170 40 170 70V153Z" fill="#1d2a5c"/><path d="M34 153h132" stroke="#d79a45" stroke-width="4" stroke-linecap="round"/><g id="figu" fill="none" stroke="#ffe3ab" stroke-linecap="round" stroke-linejoin="round"></g></svg></div>
+<div id="ogi" tabindex="-1"></div><div id="nok" role="img"></div><div id="ogd"></div></dialog>
 <dialog id="kb" aria-labelledby="kbb"><h2 id="kbb">Kıble</h2><p id="kbp"></p><div id="kad"></div><p id="kbn"></p><button id="kbo" hidden>Telefonu pusula yap</button><button id="kbt">Tamam</button></dialog>
 <dialog id="ekr" aria-labelledby="eb"><h2 id="eb">Önce ana ekrana ekle</h2><p>Safari’de Paylaş’a, sonra Ana Ekrana Ekle’ye dokun ve uygulamayı oradan aç. Kayıtların o zaman yerinde durur.</p><button id="ekt">Şimdilik böyle dene</button></dialog>
 <dialog id="ilk" aria-labelledby="ib"><h2 id="ib">Hangi şehirdesin?</h2><p>Namaz vakitleri buna göre hesaplanır. Kayıtların yalnız bu telefonda durur.</p><label>Şehir<select id="i-il"></select></label><button id="ilt">Başla</button></dialog>
@@ -115,7 +130,7 @@ dialog input:not([type=checkbox]),dialog select{grid-area:1/2/3/3;width:100%;hei
 <script id="fs" type="x-shader/x-fragment">
 precision highp float;
 uniform vec2 R,K;uniform float av,kn,yil,yag,T,wet,nur,dim,ram,moon,cnt,star,soft,beam,disk,sh,fo,hz,hy;
-uniform float dar,yan[5];
+uniform float dar,yan[5],su,cal,eg;
 uniform vec3 top,hor,wal,lig,L,rip;
 float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+1.),f.x),f.y);}
@@ -140,7 +155,7 @@ vec3 sky(vec3 d){
  for(int i=0;i<8;i++){float f=float(i);if(f>=yil)break;vec2 q=vec2(d.x,e)-vec2(-.068+.019*mod(f*3.,5.),.082+.030*mod(f*2.,3.)-.0022*f);float l=length(q);float tw=.85+.15*sin(T*1.3+f*2.);
   c+=vec3(1.,.80,.42)*star*tw*(.0000085/(l*l+.0000035)+.00030/(abs(q.x)+.0012)*exp(-l*150.)+.00030/(abs(q.y)+.0012)*exp(-l*150.));}
  // ay
- float mr=mix(.024,.050,ram);vec2 mc=vec2(mix(.038,0.,ram),mix(.066,.088,ram));vec2 m=(vec2(d.x,e)-mc)/mr;float ml=length(m);float mv=smoothstep(.35,.95,max(star,ram));
+ float mr=mix(.024,.050,ram);vec2 mc=vec2(0.,mix(.094,.088,ram));vec2 m=(vec2(d.x,e)-mc)/mr;float ml=length(m);float mv=smoothstep(.35,.95,max(star,ram));
  if(mv>.02){if(ml<1.03){vec3 n=vec3(m,sqrt(max(0.,1.-ml*ml)));float a=moon*6.28318;float lt=smoothstep(-.06,.22,dot(n,vec3(sin(a),.12*sin(a),-cos(a))));
    float cr=fb(m*2.1+4.)*.6+fb(m*5.+9.)*.25;vec3 mm=vec3(1.,.965,.89)*(.42+.52*(1.-cr))*lt+c*1.12*(1.-lt);c=mix(c,mm,mv*smoothstep(1.02,.98,ml));}
   float il=.5-.5*cos(moon*6.28318);c+=vec3(.75,.82,1.)*mv*il*(.10*exp(-max(0.,ml-1.)*1.6)+.05*exp(-ml*.4));}
@@ -182,7 +197,20 @@ vec3 room(vec3 o,vec3 d,out float dist){
   if(b>no){float ed=b-no;vec3 c=mix(wal,mix(wal,hor,.42),.35+.5*s)*(.70+.30*s)+wal*bounce*(.25+.55*exp(-ed*9.))*(1.+2.2*fl)*(.7+.6*s);
    c+=wal*bounce*.35*exp(-p2.y*1.6);return c*grain;}
   off=no;}
- dist=60.;vec3 sc=sky(d)*mix(1.75,1.5,max(star,ram));sc=mix(sc,sc*1.25+vec3(1.,.93,.76)*.75,fl);return sc;}
+ dist=60.;vec3 sc=sky(d)*mix(1.75,1.5,max(star,ram));
+ // kapının denizi: kılınan her vakitle yükselir, dokununca çalkalanır
+ if(su>.01){float y0=su+eg*p.x+(.016+cal*.085)*sin(p.x*5.2+T*1.9)+(.010+cal*.045)*sin(p.x*11.-T*3.1+1.),b=y0-p.y;
+  float y1=su+.035-eg*p.x*.6+(.014+cal*.06)*sin(p.x*6.1-T*1.5+2.);vec3 al=mix(vec3(1.,.70,.32),lig,.25);float dl=clamp(su/1.62,0.,1.);
+  if(p.y<y1)sc=mix(sc,vec3(1.05,.62,.20),.50+.2*dl);
+  if(b>0.){float k=clamp(b/max(.35,su),0.,1.);vec3 bal=vec3(1.25,.66,.15),dip=mix(top*.9,vec3(.62,.17,.05),.25+.5*dl);
+   vec3 w=mix(bal,dip,pow(k,.8)*(.92-.25*dl));
+   float hz_=.5+.5*sin(p.x*9.+sin(p.y*2.2+T*.35)*1.6+T*.25);w+=vec3(1.,.66,.22)*hz_*hz_*.22*(1.-k);
+   w+=vec3(1.,.72,.30)*.55*exp(-p.x*p.x*9.)*(.35+.65*dl)*(1.-k*.6);
+   vec2 g=vec2(p.x*6.+sin(p.y*4.+T)*.2,p.y*4.4-T*(.45+cal));vec2 id=floor(g);float kk=h1(id);vec2 q=fract(g)-.5-(vec2(h1(id+1.),h1(id+5.))-.5)*.6;float l=length(q),rr=.05+.07*fract(kk*7.);
+   w+=vec3(1.,.86,.55)*step(.74-.2*cal,kk)*(smoothstep(rr,rr-.03,l)*.25+smoothstep(.028,.0,abs(l-rr))*.45);
+   sc=mix(sc,w,.93);}
+  sc+=vec3(1.,.86,.55)*(.8*exp(-b*b*6000.)+.20*exp(-abs(b)*20.));}
+sc=mix(sc,sc*1.25+vec3(1.,.93,.76)*.75,fl);return sc;}
 vec3 lamps(vec3 o,vec3 d,float mx){ // Ramazan kandilleri: halka avize
  vec3 c=vec3(0.);if(av<.02)return c;
  vec3 C=vec3(0.,2.25,1.4);float rr=1.;
@@ -277,7 +305,7 @@ void main(){
 function sesKur(c){
  const R=Math.random,ef=c.createGain();ef.gain.value=1.6;ef.connect(c.destination);const now=()=>c.currentTime+.04;
  function damla(t,a){const o=c.createOscillator(),g=c.createGain(),f=420+R()*760,d=.05+R()*.07;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*(1.5+R()*.8),t+d);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(a,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(ef);o.start(t);o.stop(t+d)}
- return{c,su(t=now()){damla(t,.08);damla(t+.24,.04)},isik(t=now()){damla(t,.08)}}}
+ return{c,su(t=now()){damla(t,.08);damla(t+.24,.04)},isik(t=now()){damla(t,.08)},dol(t=now()){for(let i=0;i<9;i++){const o=c.createOscillator(),g=c.createGain(),b=t+i*.075+R()*.02,f=300+i*62+R()*40;o.frequency.setValueAtTime(f,b);o.frequency.exponentialRampToValueAtTime(f*1.7,b+.07);g.gain.setValueAtTime(0,b);g.gain.linearRampToValueAtTime(.07-.004*i,b+.01);g.gain.exponentialRampToValueAtTime(.0001,b+.09);o.connect(g);g.connect(ef);o.start(b);o.stop(b+.1)}}}}
 </script>
 <script>{
 const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -303,27 +331,29 @@ const BT=[['#ffd9cb','#2a1a3d','#2e2f5e','#ff9f8a'],['#f4fbf4','#073a42','#0f465
 const RK=[[[2,'sünnet'],[2,'farz']],[[4,'sünnet'],[4,'farz'],[2,'son sünnet']],[[4,'sünnet'],[4,'farz']],[[3,'farz'],[2,'sünnet']],[[4,'sünnet'],[4,'farz'],[2,'son sünnet'],[3,'vitir']]],KR=[2,4,4,3,4,3];
 // nafile: [ad, kısa ad, ne zaman, rekât, sahne, renk]
 const KA=['Sabah','Öğle','İkindi','Akşam','Yatsı','Vitir'];
-let S={bi:0,bh:'',kal:1,s:[],gs:[],il:'',gun:'',bas:0,dun:[],gz:0,gc:'',kl:0,kr:0,kg:0,kt:0,kb:0,pn:0,yk:0,c:[],b:0,t:2,n:2,d:[0,0,0,0,0],z:[0,0,0,0,0],bo:[0,0,0,0,0,0],oz:0,vi:1,m:'sor',g:13,f:12,k:[0,0,0,0,0,0],ses:1,mu:1,h:[0,1,0]},t=2,wet=0,nur=0,nq=0,dim=0,ram=0,av=0,yag=0,cnt=12,dar=0,yan=[0,0,0,0,0],zm=0,gp=0,hz=0,hs=1,hy=1,K=[0,0],Kt=[0,0],T=20,rip=0,last=0;
+let S={cin:0,ez:[0,0,0],bi:0,bh:'',kal:1,s:[],gs:[],il:'',gun:'',bas:0,dun:[],gz:0,gc:'',kl:0,kr:0,kg:0,kt:0,kb:0,pn:0,yk:0,c:[],b:0,t:2,n:2,d:[0,0,0,0,0],z:[0,0,0,0,0],bo:[0,0,0,0,0,0],oz:0,vi:1,m:'sor',g:13,f:12,k:[0,0,0,0,0,0],ses:1,mu:1,h:[0,1,0]},t=2,wet=0,nur=0,nq=0,dim=0,ram=0,av=0,yag=0,cnt=12,dar=0,yan=[0,0,0,0,0],su=.14,sv=0,cal=0,eg=0,ev=0,zm=0,gp=0,hz=0,hs=1,hy=1,K=[0,0],Kt=[0,0],T=20,rip=0,last=0;
 const top_=()=>S.k.reduce((a,b)=>a+b,0),sahne=()=>S.b==1?4:S.m=='soru'?acik()[0]?.[0]??S.t:S.t,avz=()=>S.f;
 const cv=$('c'),gl=cv.getContext('webgl',{antialias:false,alpha:false,powerPreference:'high-performance'});let U=null,q=Math.min(devicePixelRatio||1,1.6);
 const lerp=(a,b,k)=>a+(b-a)*k;
 if(gl){const sh=(k,s)=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o},pr=gl.createProgram();
  gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,$('fs').textContent));gl.linkProgram(pr);
  if(gl.getProgramParameter(pr,gl.LINK_STATUS)){gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'a');gl.linkProgram(pr);gl.useProgram(pr);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
-  U={};for(const n of['R','K','T','wet','nur','dim','ram','moon','cnt','av','kn','yil','yag','star','soft','beam','disk','sh','fo','hz','hy','top','hor','wal','lig','L','rip','dar','yan'])U[n]=gl.getUniformLocation(pr,n)}}
+  U={};for(const n of['R','K','T','wet','nur','dim','ram','moon','cnt','av','kn','yil','yag','star','soft','beam','disk','sh','fo','hz','hy','top','hor','wal','lig','L','rip','dar','yan','su','cal','eg'])U[n]=gl.getUniformLocation(pr,n)}}
 if(!U)cv.hidden=true;
 const fit=()=>{cv.width=Math.round(cv.clientWidth*q);cv.height=Math.round(cv.clientHeight*q);gl?.viewport(0,0,cv.width,cv.height);render();kick()};
 function render(){if(!U)return;const i=Math.min(3,Math.floor(t)),k=t-i,e=k*k*(3-2*k),p=P[i].map((v,j)=>lerp(lerp(v,P[i+1][j],e),PR[j],ram));
  const n=Math.hypot(p[12],p[13],p[14]);gl.uniform2f(U.R,cv.width,cv.height);gl.uniform2f(U.K,...K);gl.uniform3f(U.L,p[12]/n,p[13]/n,p[14]/n);
  ['top','hor','wal','lig'].forEach((a,j)=>gl.uniform3fv(U[a],p.slice(j*3,j*3+3)));gl.uniform3f(U.rip,rip,0,0);
- const asp=cv.width/cv.height,f={T,wet,dar,nur,dim,ram,cnt,av,kn:29,yil:S.b==3?0:Math.min(8,S.pn),yag,moon:lerp(.17,S.g/29.5,ram),beam:p[15]*(1+.5*Math.sin(gp*3.1416)),soft:p[16],disk:p[17]*(1-ram),sh:p[18],hz,hy,star:p[19],fo:1.5*Math.min(1,Math.max(.8,asp/.46))*(1+zm+.07*Math.sin(gp*3.1416))};
+ const asp=cv.width/cv.height,f={T,wet,dar,su,cal,eg,nur,dim,ram,cnt,av,kn:29,yil:S.b==3?0:Math.min(8,S.pn),yag,moon:lerp(.17,S.g/29.5,ram),beam:p[15]*(1+.5*Math.sin(gp*3.1416)),soft:p[16],disk:p[17]*(1-ram),sh:p[18],hz,hy,star:p[19],fo:1.5*Math.min(1,Math.max(.8,asp/.46))*(1+zm+.07*Math.sin(gp*3.1416))};
  gl.uniform1fv(U.yan,yan);for(const a in f)gl.uniform1f(U[a],f[a]);gl.drawArrays(gl.TRIANGLES,0,3)}
-let ani=0,slow=16,fr=0,on=0;
+let bekSu=0,ani=0,slow=16,fr=0,on=0;
 function step(now){const raw=Math.max(1,now-last),d=Math.min(.05,raw/1000),z=s=>still?1:1-Math.exp(-d*s);last=now;if(!still)T+=d;
  t=lerp(t,sahne(),z(2.2));ram=lerp(ram,S.b==3?1:0,z(2.2));av=lerp(av,S.b==3?1:0,z(1.9));cnt=lerp(cnt,avz(),z(2));gp=still?0:Math.max(0,gp-d/1.5);hz=hz&&!still?hz+d/hs:0;if(hz>=1)hz=0;zm=lerp(zm,S.b?0:S.m=='abdest'?.05:S.m=='namaz'?.13:0,z(1.1));
  dar=lerp(dar,S.b||S.oz||S.t!=S.n||S.d[S.t]||S.m=='soru'?0:.6*(1-S.kal),z(1.2));yan=yan.map((v,i)=>lerp(v,!S.b&&(S.d[i]||S.z[i]==2)?1:0,z(i==S.t&&nq>0?.9:2.4)));
+ {const h=.14+.296*S.d.filter((x,i)=>x||S.z[i]==2).length;if(still){su=h}else if(!(bekSu>now)){sv+=((h-su)*26-sv*4.2)*d;su=Math.max(.05,su+sv*d);if(Math.abs(sv)>.12)cal=Math.min(1,cal+d*2.2)}
+  ev+=(-eg*30-ev*1.7)*d;eg+=ev*d;cal*=Math.exp(-d*.85)}
  const wg=!S.b&&S.m=='abdest'?1:0;wet=lerp(wet,wg,z(wg?1.1:1.8));dim=lerp(dim,S.b==1?.8:!S.b&&S.m=='namaz'?1:0,z(1.5));
- if(nq>0)nq-=d;ani=ani&&!still?Math.max(0,ani-d/.9):0;nur=still?0:ani?lerp(nur,1,z(7)):lerp(nur,nq>3.2?.8:S.m=='oldu'&&!S.b?.24:S.b?0:.045*S.d.filter(Boolean).length,z(nq>3.2?1.5:.8));yag=still?0:lerp(yag,nq>.9?1:0,z(nq>.9?1.5:1.1));
+ if(nq>0)nq-=d;ani=ani&&!still?Math.max(0,ani-d/.9):0;nur=still?0:ani?lerp(nur,.55,z(7)):lerp(nur,nq>3.2?.42:S.m=='oldu'&&!S.b?.24:S.b?0:.045*S.d.filter(Boolean).length,z(nq>3.2?1.5:.8));yag=still?0:lerp(yag,nq>.9?1:0,z(nq>.9?1.5:1.1));
  K=K.map((v,j)=>lerp(v,Kt[j]+(still||j?0:Math.sin(T*.13)*.045),z(2.6)));
  render();if(!still&&++fr>20&&raw<200){slow=slow*.92+raw*.08;if(slow>23&&q>.7&&fr%40==0){q*=.84;fit()}}}
 const loop=n=>{step(n);if(!still)requestAnimationFrame(loop);else on=0},kick=()=>{if(!on){on=1;last=performance.now();requestAnimationFrame(loop)}};
@@ -371,10 +401,14 @@ let ucan=null,dunT=0;const ucur=(renk,dugme)=>{ucan?.remove();ucan=null;if(still
  e.className='ucan';e.setAttribute('aria-hidden','true');e.innerHTML=`<svg viewBox="-24 -24 48 48"><path d="${yld(19.2,.765)}" fill="${renk}" stroke="#fdf6e4" stroke-width="1.4"/><path d="${yld(13.4,.62)}" fill="none" stroke="#fff8e8" stroke-opacity=".8"/><path d="${yld(7.2,.5)}" fill="#fff8e8"/></svg>`;document.body.append(e);ucan=e;
  const a=e.animate([{transform:yer(dugme.x,dugme.y,.3,0),opacity:0,easing:'cubic-bezier(.1,.7,.2,1)'},{transform:yer(w/2,y,1.25,180),opacity:1,offset:.40,easing:'ease-in-out'},{transform:yer(w/2,y-8,1.15,205),opacity:1,offset:.62,easing:'cubic-bezier(.6,0,.3,1)'},{transform:yer(hx,hy,.22,360),opacity:1}],{duration:UC,fill:'both'});
  a.onfinish=()=>{e.remove();if(ucan==e)ucan=null;hedef.animate([{transform:'scale(1)',filter:'brightness(1)'},{transform:'scale(1.4)',filter:'brightness(1.9)',offset:.3},{transform:'scale(1)',filter:'brightness(1)'}],{duration:620,easing:'ease-out'});buzz(10);sesle('isik')}};
+const dus=(renk,dugme)=>{ucan?.remove();ucan=null;if(still||!dugme)return;const e=document.createElement('div'),w=innerWidth,H=innerHeight,yer=(x,y,o,d)=>`translate(${x}px,${y}px) translate(-50%,-50%) scale(${o}) rotate(${d}deg)`,x1=w/2+(S.t-2)*H*.012,y1=H*(.56-.028*S.d.filter(Boolean).length);
+ e.className='ucan';e.setAttribute('aria-hidden','true');e.innerHTML=`<svg viewBox="-24 -24 48 48"><path d="${yld(19.2,.765)}" fill="${renk}" stroke="#fdf6e4" stroke-width="1.4"/><path d="${yld(7.2,.5)}" fill="#fff8e8"/></svg>`;document.body.append(e);ucan=e;bekSu=performance.now()+620;
+ const a=e.animate([{transform:yer(dugme.x,dugme.y,.4,0),opacity:1,easing:'cubic-bezier(.15,.7,.4,1)'},{transform:yer(x1,H*.27,1.1,150),opacity:1,offset:.52,easing:'cubic-bezier(.6,0,.9,.6)'},{transform:yer(x1,y1,.55,300),opacity:1}],{duration:640,fill:'both'});
+ a.onfinish=()=>{e.remove();if(ucan==e)ucan=null;bekSu=0;cal=1;ev+=(S.t<2?-1:1)*1.1;buzz([10,40,16]);sesle('dol');$('def').querySelector('svg')?.animate([{transform:'scale(1)'},{transform:'scale(1.35)',filter:'brightness(1.7)',offset:.3},{transform:'scale(1)'}],{duration:560,delay:500,easing:'ease-out'})}};
 const UC=2100,basilan=()=>{const b=[...$('is').children].find(b=>/ıldım|kılmıştım/.test(b.textContent))?.getBoundingClientRect();return b&&{x:b.left+b.width/2,y:b.top+b.height/2}};
 const isik=()=>{ani=1;buzz([14,50,24]);nq=6.2;hz=.001;hs=2.4;hy=-hy;agir=1;nefes()};
 const bilSil=()=>navigator.serviceWorker?.getRegistration?.().then(k=>k?.getNotifications?.()).then(l=>l?.forEach(b=>b.close())).catch(()=>{});
-const bitti=()=>{bilSil();S.uzun=0;const yer=basilan();if(S.kl)S.kl=3;ekle(S.t);sozSec(S.t);isik();silz(S.t);S.d[S.t]=1;S.m='oldu';S.yeni=1;ui();S.yeni=0;clearTimeout(dunT);dunT=setTimeout(()=>{if(S.m=='oldu'&&!S.b){if(acikVar())S.m='soru',gec();ui()}},8000);ucur(CR[S.t],yer)};
+const bitti=()=>{bilSil();S.uzun=0;const yer=basilan();if(S.kl)S.kl=3;ekle(S.t);sozSec(S.t);isik();silz(S.t);S.d[S.t]=1;S.m='oldu';S.yeni=1;ui();S.yeni=0;clearTimeout(dunT);dunT=setTimeout(()=>{if(S.m=='oldu'&&!S.b){if(acikVar())S.m='soru',gec();ui()}},8000);dus(CR[S.t],yer)};
 // kısa sözler: [anlamı, kaynak, varsa yalnız hangi vakitlerde]. Metinler kelimesi kelimesine çeviri değil, kısa anlamdır.
 const SZ=[
  ['Sabırla ve namazla yardım dileyin.','Bakara 45'],
@@ -436,16 +470,16 @@ function ui(){const m=S.m,b=S.b,B=[],iste=()=>B.push(['Kalkıyorum',kalk,'ana'],
  else if(m=='sor'&&S.t>S.n){p=`Vakti ${Z[S.t]}’${deEki(Z[S.t])} girecek`;R=RK[S.t]}
  else if(m=='sor'){p=KAL[S.t];R=RK[S.t];if(S.uzun)ip='Hoş geldin. Bugünden devam edelim.';else if(!S.pn&&!S.c.length)ip='Kılınca “Kıldım”a dokun, hepsi bu.';if(S.t==1&&new Date().getDay()==5)R=[],ip='Bugün cuma. Camide cumayı kılarsan öğlenin yerine geçer.';iste()}
  else if(m=='abdest'||m=='namaz'){if(m=='abdest')h='Abdest';else R=RK[S.t];p='Telefonu bırak, dönünce sorarım';B.push(['Kıldım',bitti,'ana'],['Geri',()=>go('sor'),'met'])}
- else{const kc=S.d.filter(Boolean).length;if(S.yeni){h='Allah kabul etsin';p=kc==5?'Bugün beş vakti de kıldın':kc>1?`Bugün ${kc} vakit kıldın`:'Günün ilk ışığı yandı'}else p=S.t==S.n?(S.t<4?`Kılındı. Sıradaki ${V[S.t+1].toLocaleLowerCase('tr')}, ${Z[S.t+1]}`:'Kılındı. Bugün tamam, sıradaki sabah'):'Kılındı';B.push(['Geri al',()=>{S.d[S.t]=0;cik(S.t);nq=0;go('sor')},'met'])}
+ else{const kc=S.d.filter(Boolean).length;if(S.yeni){h='Allah kabul etsin';p=kc==5?'Bugün beş vakti de kıldın':kc>1?`Bugün ${kc} vakit kıldın`:'Bugünün ilk vakti'}else p=S.t==S.n?(S.t<4?`Kılındı. Sıradaki ${V[S.t+1].toLocaleLowerCase('tr')}, ${Z[S.t+1]}`:'Kılındı. Bugün tamam, sıradaki sabah'):'Kılındı';B.push(['Geri al',()=>{S.d[S.t]=0;cik(S.t);nq=0;go('sor')},'met'])}
  const sz=!b&&!S.oz&&m=='oldu'?SZ[S.s[S.t]]:null;$('soz').hidden=!sz;if(sz)$('soz').innerHTML=`${sz[0]}<cite>${sz[1]}</cite>`;
- const kv=!b&&!S.oz&&m=='sor'&&S.t==S.n;$('kib').hidden=!kv;if(kv)$('kib').textContent=kibYaz(kible());
+ const kv=!b&&!S.oz&&m=='sor'&&S.t==S.n;$('yol').hidden=!kv;
  $('h').textContent=h;$('h').className=S.kl||S.gz?'saat':h.length>15?'cok':h.length>12?'uzun':'';$('p').textContent=p;
  $('rek').innerHTML=R.map(([n,a,f])=>`<li class="${f||a=='farz'||a=='vitir'||a=='kazaya yazılı'?'':'so'}"><b>${n}</b>${a}</li>`).join('');$('rek').hidden=!R.length;$('ipu').textContent=ip;$('ipu').hidden=!ip;$('bil').hidden=!bl;if(bl)$('bil').innerHTML=(bl[2]?mini():`<svg viewBox="0 0 36 52" aria-hidden="true"><path d="${AR}" fill="${CR[S.t]}"/><path d="M8 52V24C8 17 12 12 18 9C24 12 28 17 28 24V52Z" fill="#ffe9c4"/></svg>`)+`<span class="ic"><b>${bl[0]}</b><span>${bl[1]}</span></span>`;const pa=b==1;$('pano').hidden=!pa;$('alt').style.marginTop=pa?'0':'';if(pa)pano();$('rek').className=R.length>3?'dar':'';
  const yeniB=B.map(x=>x[0]).join('|'),degis=yeniB!=dugE;dugE=yeniB;$('is').replaceChildren(...B.map(([n,f,c])=>{const b=document.createElement('button');b.textContent=n;b.onclick=f;if(c)b.className=c;return b}));
  if(degis){$('is').style.pointerEvents='none';clearTimeout(kilT);kilT=setTimeout(()=>$('is').style.pointerEvents='',700)}
  const uz=S.kl||S.gz,ic=!b&&(m=='abdest'||m=='namaz');$('mod').className=ic||uz?'sus':'';$('nav').className=ic?'sus':'';$('nav').hidden=!!b||!!S.gz;
  if(!b)nav();$('def').innerHTML=b==1?'<svg class="ok" viewBox="0 0 10 18" aria-hidden="true"><path d="M8.500 1.500 1.500 9l7 7.500"/></svg>Bugün':mini()+'Defterim';
- const an=[S.gz,S.gc,S.kl,b,S.t,S.m,S.oz,S.z[S.t],S.n].join();if(an!=eski){eski=an;const M=document.querySelector('main');M.classList.toggle('agir',!!agir);for(const e of[$('h'),$('p'),$('rek'),$('ipu'),$('soz'),$('kib'),$('bil'),...$('is').children]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}}agir=0;
+ const an=[S.gz,S.gc,S.kl,b,S.t,S.m,S.oz,S.z[S.t],S.n].join();if(an!=eski){eski=an;const M=document.querySelector('main');M.classList.toggle('agir',!!agir);for(const e of[$('h'),$('p'),$('rek'),$('ipu'),$('soz'),$('yol'),$('bil'),...$('is').children]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}}agir=0;
  const c=BT[sahne()],q=document.documentElement.style;q.setProperty('--btn',c[0]);q.setProperty('--on',c[1]);q.setProperty('--ground',c[2]);q.setProperty('--lamp',c[3]);
  sesDurum();kick();sakla()}
 // Her vaktin kendi müziği ve ortam sesi: [dosya, çalgı, icracı, Freesound sayfası, kaydeden, yedek adres]
@@ -463,8 +497,49 @@ const nefes=()=>{if(!S.ses||!ses)return;if(!NF_.src)NF_.src='nefes.mp3';NF_.curr
 const kabar=()=>{kab=1;clearTimeout(kabT);kabT=setTimeout(()=>{kab=0;sesDurum()},4200)}; // vakit değişince ortam sesi bir an öne çıkar
 const sesDurum=()=>{const a=!S.b&&!S.kl&&S.m=='abdest',n=!S.b&&!S.kl&&S.m=='namaz',i=S.b==3?5:Math.round(sahne()),o=a?1:i==5?4:i;
  $('calan').textContent=`${VA[i]}: ${MU[i][0]}. Namazda susar.`;if(n)NF_.pause();if(!ses)return;
- MZ.ayar('m-'+VS[i],MU[i][3],!S.mu||n||bek?0:a?.22:.55);OZ.ayar('e-'+VS[o],OR[o][3],!S.ses||n||bek?0:a||kab?1:.34)};
+ MZ.ayar('m-'+VS[i],MU[i][3],!S.mu||n||bek||$('og').open?0:a?.22:.55);OZ.ayar('e-'+VS[o],OR[o][3],!S.ses||n||bek?0:a||kab?1:.34)};
 $('kimler').innerHTML=MU.map((m,i)=>`${VA[i]}: ${m[0]}, <a href="https://freesound.org/people/${m[2]}/">${m[1]}</a>.`).join(' ')+' Ortam: '+OR.map(o=>`${o[0]} <a href="https://freesound.org/people/${o[2]}/">${o[1]}</a>`).join(', ')+'.';
+// "Nasıl kılınır?": iki rekâtlık farzın adımları ve üç kısa sure. Tarif Hanefî uygulamasıdır, âyetler Kur'an metninden alındı.
+const OK={"sub": ["Sübhâneke", "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ", "Sübhânekellâhümme ve bi hamdik, ve tebârekesmük, ve teâlâ ceddük, ve lâ ilâhe ğayrük", "Allah’ım, seni överek tesbih ederim. Adın mübarektir, şanın yücedir, senden başka ilah yoktur."], "tek": ["Tekbir", "اللَّهُ أَكْبَرُ", "Allâhü ekber", "Allah en büyüktür."], "ruk": ["Üç kez", "سُبْحَانَ رَبِّيَ الْعَظِيمِ", "Sübhâne rabbiyel azîm", "Yüce Rabbim her eksiklikten uzaktır."], "sem": ["Doğrulurken", "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ", "Semiallâhü limen hamideh", "Allah kendisine hamd edeni işitir."], "reb": ["Ayakta", "رَبَّنَا لَكَ الْحَمْدُ", "Rabbenâ lekel hamd", "Rabbimiz, hamd sanadır."], "sec": ["Üç kez", "سُبْحَانَ رَبِّيَ الْأَعْلَى", "Sübhâne rabbiyel a’lâ", "En yüce Rabbim her eksiklikten uzaktır."], "tah": ["Tahiyyat", "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", "Ettehiyyâtü lillâhi vessalevâtü vettayyibât. Esselâmü aleyke eyyühen nebiyyü ve rahmetullâhi ve berekâtüh. Esselâmü aleynâ ve alâ ibâdillâhis sâlihîn. Eşhedü en lâ ilâhe illallâh ve eşhedü enne Muhammeden abdühû ve rasûlüh", "Bütün hürmetler, dualar ve güzel sözler Allah içindir. Ey Peygamber, Allah’ın selamı, rahmeti ve bereketi sana olsun. Selam bize ve Allah’ın iyi kullarına olsun. Allah’tan başka ilah olmadığına, Muhammed’in O’nun kulu ve elçisi olduğuna şahitlik ederim."], "sal": ["Allâhümme salli", "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ", "Allâhümme salli alâ Muhammedin ve alâ âli Muhammed. Kemâ salleyte alâ İbrâhîme ve alâ âli İbrâhîm. İnneke hamîdün mecîd", "Allah’ım, İbrâhim’e ve ailesine rahmet ettiğin gibi Muhammed’e ve ailesine de rahmet et. Sen övülmeye layıksın, şanı yüce olansın."], "bar": ["Allâhümme bârik", "اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ", "Allâhümme bârik alâ Muhammedin ve alâ âli Muhammed. Kemâ bârekte alâ İbrâhîme ve alâ âli İbrâhîm. İnneke hamîdün mecîd", "Allah’ım, İbrâhim’e ve ailesine bereket verdiğin gibi Muhammed’e ve ailesine de bereket ver. Sen övülmeye layıksın, şanı yüce olansın."], "sel": ["İki yana", "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ", "Esselâmü aleyküm ve rahmetullâh", "Allah’ın selamı ve rahmeti üzerinize olsun."], "rab": ["Rabbenâ", "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ", "Rabbenâ âtinâ fiddünyâ haseneten ve fil’âhırati haseneten ve kınâ azâbennâr", "Rabbimiz, bize dünyada da iyilik ver, âhirette de iyilik ver ve bizi ateşin azabından koru. (Bakara 201)"]},
+ SUR=[{"ad": "Fâtiha", "a": [["بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ", "Bismillâhirrahmânirrahîm", "Rahmân ve Rahîm olan Allah’ın adıyla"], ["الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ", "Elhamdü lillâhi rabbil’âlemîn", "Hamd, âlemlerin Rabbi Allah’adır"], ["الرَّحْمَٰنِ الرَّحِيمِ", "Errahmânirrahîm", "O Rahmân’dır, Rahîm’dir"], ["مَالِكِ يَوْمِ الدِّينِ", "Mâliki yevmiddîn", "Hesap gününün sahibidir"], ["إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "İyyâke na’büdü ve iyyâke nesteîn", "Yalnız sana kulluk eder, yalnız senden yardım dileriz"], ["اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ", "İhdinas sırâtal müstakîm", "Bizi doğru yola ilet"], ["صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ", "Sırâtallezîne en’amte aleyhim, ğayril mağdûbi aleyhim ve leddâllîn", "Nimet verdiklerinin yoluna; gazaba uğrayanların ve sapanların yoluna değil"]]}, {"ad": "İhlâs", "a": [["قُلْ هُوَ اللَّهُ أَحَدٌ", "Kul hüvallâhü ehad", "De ki: O Allah birdir"], ["اللَّهُ الصَّمَدُ", "Allâhüs samed", "Allah Samed’dir, her şey O’na muhtaçtır, O kimseye muhtaç değildir"], ["لَمْ يَلِدْ وَلَمْ يُولَدْ", "Lem yelid ve lem yûled", "Doğurmamış ve doğmamıştır"], ["وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ", "Ve lem yekün lehû küfüven ehad", "Hiçbir şey O’na denk değildir"]]}, {"ad": "Kevser", "a": [["إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ", "İnnâ a’taynâkel kevser", "Şüphesiz biz sana Kevser’i verdik"], ["فَصَلِّ لِرَبِّكَ وَانْحَرْ", "Fesalli li rabbike venhar", "Öyleyse Rabbin için namaz kıl ve kurban kes"], ["إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ", "İnne şânieke hüvel ebter", "Asıl soyu kesik olan, sana kin besleyendir"]]}];
+// duruşlar: [baş, boyun, dirsek, el, kalça, diz, ayak, parmak ucu], kişi sağa (kıbleye) bakar
+const DR_={ayakta:[98,22,96,42,92,64,98,84,95,84,97,116,95,147,108,147],tekbir:[98,22,96,42,113,54,109,29,95,84,97,116,95,147,108,147],tekbirK:[98,22,96,42,112,60,112,40,95,84,97,116,95,147,108,147],kiyam:[98,22,96,42,86,64,109,76,95,84,97,116,95,147,108,147],kiyamK:[98,22,96,42,92,65,110,58,95,84,97,116,95,147,108,147],
+ ruku:[151,76,130,78,121,98,103,115,88,80,95,113,95,147,108,147],rukuK:[139,54,122,64,120,88,107,106,87,84,98,115,95,147,108,147],secde:[131,137,115,124,101,134,117,147,76,108,90,144,54,147,49,141],secdeK:[122,137,107,126,98,143,114,147,72,122,92,145,56,147,51,142],otur:[92,72,88,92,90,114,107,132,80,133,116,143,78,147,71,140],oturK:[92,74,88,94,91,115,106,133,80,136,116,143,76,147,66,147]};
+const ADM=[
+ {h:'Hazırlık',p:'ayakta',ab:1},
+ {h:'Niyet',p:'ayakta',m:()=>`Kıbleye dön ve hangi namazı kılacağını kalbinden geçir. Örneğin: “Bugünkü ${V[S.t].toLocaleLowerCase('tr')} namazının farzını kılmaya niyet ettim.”`},
+ {h:'Başlama tekbiri',p:'tekbir',m:k=>`Ellerini ${k?'omuz':'kulak'} hizasına kaldır ve söyle. Namaz başladı.`,o:['tek']},
+ {h:'Ayakta duruş',p:'kiyam',m:k=>k?'Sağ elini sol elinin üstüne koy, göğsünün üzerinde tut. Gözün secde yerinde olsun.':'Sağ elinle sol bileğini tut, göbeğinin altında bağla. Gözün secde yerinde olsun.',o:['sub']},
+ {h:'Fâtiha ve bir sure',p:'kiyam',m:()=>'Önce “Eûzü billâhi mineşşeytânirracîm” de, sonra Fâtiha’yı oku ve içinden âmin de. Ardından kısa bir sure oku, burada Kevser var.',s:[0,2]},
+ {h:'Rükû',p:'ruku',m:k=>k?'“Allâhü ekber” diyerek öne eğil, ellerini dizlerinin üstüne koy.':'“Allâhü ekber” diyerek eğil, dizlerini tut. Sırtın düz olsun.',o:['ruk']},
+ {h:'Doğrulma',p:'ayakta',m:()=>'Rükûdan kalk, kollarını yanına sal ve kısa bir an dik dur.',o:['sem','reb']},
+ {h:'Secde',p:'secde',m:k=>'“Allâhü ekber” diyerek yere in. Alnın, burnun, ellerin, dizlerin ve ayak parmakların yere değsin. '+(k?'Kolların bedenine yakın dursun.':'Dirseklerin yere değmesin.'),o:['sec']},
+ {h:'İkinci secde',p:'secde',ara:'otur',m:()=>'Tekbirle doğrulup kısa bir an otur, sonra tekbirle yeniden secdeye var. Aynı sözü üç kez söyle. Bir rekât tamam.',o:['sec']},
+ {h:'İkinci rekât',p:'kiyam',m:()=>'Tekbirle ayağa kalk. Bu kez Sübhâneke okunmaz: besmele, Fâtiha ve bir sure okuyup rükû ve secdeleri aynı şekilde yap.'},
+ {h:'Oturuş',p:'otur',m:k=>'İkinci rekâtın secdelerinden sonra otur, ellerini uyluklarının üstüne koy. '+(k?'Ayaklarını sağ yana çıkar.':'Sol ayağını yatırıp üstüne otur, sağ ayağını dik tut.'),o:['tah']},
+ {h:'Salavatlar',p:'otur',m:()=>'Oturduğun yerde devam et.',o:['sal','bar']},
+ {h:'Dua',p:'otur',m:()=>'Selamdan önce bu duayı oku.',o:['rab']},
+ {h:'Selam',p:'otur',sl:1,m:()=>'Başını önce sağa, sonra sola çevir ve her birinde söyle. Namaz tamamlandı.',o:['sel']},
+ {h:()=>`${V[S.t]} kaç rekât?`,p:'ayakta',m:()=>{const n=KR[S.t],v=VC_[S.t];return n==2?`${v} farzı iki rekâttır, tam da öğrendiğin gibi.`:`${v} farzı ${n==3?'üç':'dört'} rekâttır. İkinci rekâtta yalnız Tahiyyat’ı okuyup kalk. ${n==3?'Üçüncü rekâtta':'Üçüncü ve dördüncü rekâtlarda'} yalnız Fâtiha oku. Salavatlar, dua ve selam son oturuştadır.`},m2:'Camide imama uyunca Fâtiha ve sureyi okumazsın, imamı dinlersin. Sünnetlerde ve vitirde küçük farklar vardır.'}];
+const VC_=['Sabahın','Öğlenin','İkindinin','Akşamın','Yatsının'];
+let oy='n',oi=0,oa=-1,gizli=null,PZ=DR_.ayakta.slice(),pzT=0,slT=0;const kad_=()=>S.cin==1,poz=a=>DR_[kad_()&&DR_[a+'K']?a+'K':a];
+const fig=(q,bas=0)=>{const g=$('figu');if(!g)return;const[a,b,c,d,e,f,h,i,j,k,l,m,n,o,x,y]=q;g.innerHTML=`<path d="M${j} ${k}L${l} ${m}L${n} ${o}L${x} ${y}" stroke-width="15"/><path d="M${c} ${d}Q${(c+j)/2-3} ${(d+k)/2} ${j} ${k}" stroke-width="23"/><path d="M${c} ${d+3}L${e} ${f}L${h} ${i}" stroke="#ffd58a" stroke-width="9"/><circle cx="${a+bas}" cy="${b}" r="12" fill="#fff3d2" stroke="none"/>`};
+// figür duruştan duruşa yaylanarak geçer
+const gecis=(hedef,ara)=>{cancelAnimationFrame(pzT);clearTimeout(slT);if(still){PZ=hedef.slice();fig(PZ);return}const yol=ara?[ara,hedef]:[hedef];let A=PZ.slice(),i=0,t0=0;const f=t=>{t0=t0||t;const u=Math.min(1,(t-t0)/(620)),e=1-Math.pow(1-u,3)*Math.cos(u*4.2);PZ=A.map((v,j)=>v+(yol[i][j]-v)*e);fig(PZ);if(u<1)pzT=requestAnimationFrame(f);else if(++i<yol.length){A=yol[i-1].slice();t0=0;slT=setTimeout(()=>pzT=requestAnimationFrame(f),500)}};pzT=requestAnimationFrame(f)};
+const selam=()=>{let i=0;const f=()=>{if(!$('og').open||oy!='n'||!ADM[oi].sl||still)return;fig(PZ,[7,0,-7,0][i++%4]);slT=setTimeout(f,900)};slT=setTimeout(f,900)};
+const okuma=(x,ad)=>`<section class="oku">${ad?`<h3>${ad}</h3>`:''}<p class="ok_">${x[1]}</p><p class="ar" lang="ar" dir="rtl">${x[0]}</p><p class="an">${x[2]}</p></section>`;
+const ogr=yeni=>{const G=$('ogi'),s=oy=='s';$('on').setAttribute('aria-pressed',!s);$('os').setAttribute('aria-pressed',s);$('fg').hidden=s;let B=[];
+ if(!s){const a=ADM[oi],k=kad_();G.innerHTML=`<h2>${typeof a.h=='string'?a.h:a.h()}</h2>`+(a.ab?`<div id="cin" role="group" aria-label="Tarif kime göre olsun?"><button aria-pressed="${!k}">Erkek</button><button aria-pressed="${k}">Kadın</button></div><p>Temiz bir yer, örtünmüş bir beden ve abdest gerekir. Abdest sırası:</p><ol><li>Niyet et, besmele çek, ellerini yıka</li><li>Ağzına ve burnuna su ver</li><li><b>Yüzünü yıka</b></li><li><b>Kollarını dirseklerinle birlikte yıka</b></li><li><b>Islak elinle başını mesh et</b>, kulaklarını ve enseni sil</li><li><b>Ayaklarını topuklarınla birlikte yıka</b></li></ol><p>Yıkamalar üçer kez, mesh bir kezdir. Koyu yazılı dördü farzdır.</p>`:`<p>${a.m(k)}</p>`)+(a.o||[]).map(x=>okuma(OK[x].slice(1),OK[x][0])).join('')+(a.s||[]).map(i=>okuma([0,1,2].map(j=>SUR[i].a.map(x=>x[j]).join(j?j==2?'. ':', ':' ۝ ')),SUR[i].ad)).join('')+(a.m2?`<p>${a.m2}</p>`:'')+(oi==0||oi==ADM.length-1?'<p class="not">Burası prova yeridir, namazda telefonu kenara koy. Tarif Hanefî uygulamasıdır. Metinleri henüz bir din görevlisi okumadı.</p>':'');
+  if(a.ab)[...$('cin').children].forEach((b,i)=>b.onclick=()=>{S.cin=i;sakla();ogr()});
+  $('nok').innerHTML=ADM.map((_,i)=>`<i class="${i<=oi?'y':''}"></i>`).join('');$('nok').setAttribute('aria-label',`${oi+1}. adım, toplam ${ADM.length}`);
+  B=[oi?['Geri',()=>{oi--;ogr(1)},'iki']:0,oi<ADM.length-1?[oi?'Sonraki':'Başlayalım',()=>{oi++;sesle('isik');ogr(1)},'ana']:['Bitti',()=>$('og').close(),'ana']];if(yeni){gecis(poz(a.p),a.ara&&poz(a.ara));if(a.sl)selam()}}
+ else if(oa<0){G.innerHTML='<h2>Kısa sureler</h2><p>Bu üçüyle başlayabilirsin. Okunuşu bir bilenden de dinle, Latin harfleri her sesi tam göstermez.</p><div id="sl">'+SUR.map((x,i)=>`<button><svg viewBox="-22 -22 44 44" aria-hidden="true"><path d="${yld(19,.765)}" fill="${S.ez[i]?'#ffd98a':'none'}" stroke="#ffd98a" stroke-width="1.6"/></svg><span>${x.ad}<small>${x.a.length} âyet${S.ez[i]?', ezberinde':''}</small></span></button>`).join('')+'</div>';[...$('sl').children].forEach((b,i)=>b.onclick=()=>{oa=i;gizli=null;ogr(1)})}
+ else{const x=SUR[oa];G.innerHTML=`<h2>${x.ad}</h2><p>${gizli?gizli.every(Boolean)?'Hepsi açıldı.':'Sıradaki âyeti içinden oku, sonra dokunup bak.':'Âyet âyet oku. Hazır olunca gizleyip dene.'}</p>`+x.a.map((y,i)=>`<button class="ay_${gizli&&!gizli[i]?' giz':''}" ${gizli&&!gizli[i]?`aria-label="${i+1}. âyeti göster"`:'aria-disabled="true"'}>${okuma(y)}</button>`).join('');
+  if(gizli)[...G.querySelectorAll('.ay_')].forEach((b,i)=>b.onclick=()=>{if(!gizli[i]){gizli[i]=1;sesle('isik');buzz(8);const y=G.scrollTop;ogr();G.scrollTop=y}});
+  B=[['Sureler',()=>{oa=-1;gizli=null;ogr(1)},'iki'],!gizli?['Gizle, deneyeyim',()=>{gizli=x.a.map(()=>0);ogr(1)},'ana']:gizli.every(Boolean)?['Ezberledim',()=>{S.ez[oa]=1;sakla();sesle('dol');buzz([10,40,16]);oa=-1;gizli=null;ogr(1)},'ana']:['Göster',()=>{gizli=null;ogr(1)},'iki']]}
+ $('nok').hidden=s;$('ogd').hidden=!B.length;$('ogd').replaceChildren(...B.filter(Boolean).map(([n,f,c])=>{const b=document.createElement('button');b.textContent=n;b.className=c;b.onclick=f;return b}));if(yeni)G.scrollTop=0};
+$('nas').onclick=()=>{oy='n';oi=0;oa=-1;PZ=poz('ayakta').slice();$('og').showModal();ogr(1);fig(PZ);sesDurum()};
+$('on').onclick=()=>{oy='n';ogr(1)};$('os').onclick=()=>{oy='s';oa=-1;gizli=null;ogr(1)};$('ogk').onclick=()=>$('og').close();$('og').addEventListener('close',()=>{cancelAnimationFrame(pzT);clearTimeout(slT);sesDurum();ui()});
 // kıble kadranı: üst taraf kişinin baktığı yöndür. Pusula yoksa kişi güneşe, aya ya da kuzeye bakar.
 let bak=null,uyar=0;const SAP=6; // Türkiye'de manyetik kuzey gerçek kuzeyin yaklaşık 6 derece doğusunda
 const kadran=()=>{const k=kible(),c=k.c||['kuzey',0],yon=bak??c[1],q=fark(k.y,yon),tam=bak!=null&&Math.abs(q)<5,kon=(a,r)=>[(120+Math.sin(a*DR)*r).toFixed(1),(120-Math.cos(a*DR)*r).toFixed(1)];
@@ -485,10 +560,10 @@ for(const i of['yil','oran','muaf'])$(i).oninput=hesap;let hDeg=0;for(const i of
 const sesAc=()=>{if((S.ses||S.mu)&&!ses){const C=window.AudioContext||window.webkitAudioContext;if(C){ses=sesKur(new C());sesDurum()}}ses?.c.resume?.()};
 addEventListener('pointerdown',sesAc);addEventListener('keydown',sesAc);
 $('ses').onclick=()=>{for(const[i,k]of[['a-ses','ses'],['a-ozr','oz']]){$(i).checked=!!S[k];$(i).onchange=e=>{S[k]=e.target.checked?1:0;if(k=='ses')S.mu=S.ses;else if(!S.oz)ozBit();else S.dun=[];S.gz=S.kl=0;sesAc();ui()}}$('a-bi').checked=!!S.bi;$('a-il').value=S.il;$('ay').showModal()};$('ayt').onclick=()=>$('ay').close();$('def').onclick=()=>{S.b=S.b?0:1;S.yk=S.kb=0;S.m=hal(S.t);nq=0;gec();ui()};$('bil').onclick=()=>{};
-for(const d of[$('ay'),$('hes'),$('kb')])d.addEventListener('click',e=>{if(e.target==d)d.close()});
+for(const d of[$('ay'),$('hes'),$('kb'),$('og')])d.addEventListener('click',e=>{if(e.target==d)d.close()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){ses?.c.suspend();MZ.dur();OZ.dur();NF_.pause()}else if(ses){ses.c.resume();sesDurum()}});
-let x0=null;cv.onpointerdown=e=>{x0=[e.clientX,e.clientY,Kt[0],Kt[1]]};
-addEventListener('pointermove',e=>{if(x0){Kt=[Math.max(-.7,Math.min(.7,x0[2]-(e.clientX-x0[0])/260)),Math.max(-.3,Math.min(.5,x0[3]+(e.clientY-x0[1])/500))];kick()}});
+const calka=(g,y)=>{if(still||S.b||S.m=='namaz')return;cal=Math.min(1,cal+g);ev+=y*g*1.1;kick()};let x0=null,xs=0;cv.onpointerdown=e=>{x0=[e.clientX,e.clientY,Kt[0],Kt[1]];xs=e.clientX;calka(.55,e.clientX<innerWidth/2?-1:1);sesle('isik');buzz(8)};
+addEventListener('pointermove',e=>{if(x0){const dx=e.clientX-xs;xs=e.clientX;if(Math.abs(dx)>2)calka(Math.min(.16,Math.abs(dx)/160),Math.sign(dx)*1.6);Kt=[Math.max(-.7,Math.min(.7,x0[2]-(e.clientX-x0[0])/260)),Math.max(-.3,Math.min(.5,x0[3]+(e.clientY-x0[1])/500))];kick()}});
 const son=()=>{x0=null;Kt=[0,0];kick()};addEventListener('pointerup',son);addEventListener('pointercancel',son);
 // Vakit hatırlatması: telefon gelecek 30 günün bildirim saatlerini sunucuya yollar, kılınan vakit listeden çıkar.
 // SU boşken ayar görünmez. Sunucunun kodu sunucu/ klasöründe.
@@ -509,7 +584,7 @@ const bilAc=async ac=>{try{if(!ac){S.bi=0;S.bh='';sakla();const a=await abn(0);i
   bilYaz('Açılıyor');if(await Notification.requestPermission()!='granted')throw 0;await yolla(await abn(1),bilListe());S.bi=1;S.bh=bilIz();sakla();bilYaz()}
  catch(e){S.bi=0;$('a-bi').checked=false;bilYaz(e===0?'Telefon ayarlarından bu uygulamanın bildirimine izin ver':'Bağlanamadı, biraz sonra yeniden dene')}};
 $('bi-s').hidden=!bilVar();$('a-bi').onchange=e=>bilAc(e.target.checked);
-const SK='namaz-1',KY=['il','gun','bas','dun','kr','kg','pn','c','d','z','s','gs','bo','oz','vi','k','bi','bh','ses','mu','h'];
+const SK='namaz-1',KY=['il','gun','bas','dun','kr','kg','pn','c','d','z','s','gs','bo','oz','vi','k','bi','bh','cin','ez','ses','mu','h'];
 const sakla=()=>{if(!S.il)return;try{localStorage.setItem(SK,JSON.stringify(Object.fromEntries(KY.map(k=>[k,S[k]]))))}catch{}esle()};
 // saati okur: hangi gün, hangi vakit. Yeni gün başlayınca dünden boş kalanları bir kez sormak üzere ayırır.
 const VC=['Sabahın','Öğlenin','İkindinin','Akşamın'];let vakit='',gunDeg=0;const saatBak=()=>{const x=Date.now(),b=new Date(x);let g=gunEk(b,0),v=hesapla(S.il,g);if(x<v[0]){g=gunEk(g,-1);v=hesapla(S.il,g)}
