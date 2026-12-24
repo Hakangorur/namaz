@@ -383,11 +383,15 @@ function render(){if(!U)return;const KB=kg;if(window.kAcik_&&pm>0)kCiz();const t
  ['top','hor','wal','lig'].forEach((a,j)=>gl.uniform3fv(U[a],p.slice(j*3,j*3+3)));gl.uniform3f(U.rip,rip,0,0);
  const asp=cv.width/cv.height,f={T,wet,dar,kg:KB,pm:window.kAcik_?pm:0,su:su*(1-KB)*(window.kAcik_?1-kYak:1),cal,eg,nur,dim,ram,cnt,av,kn:29,yil:S.b==3?0:Math.min(8,S.pn),yag,moon:ayE,beam:p[15]*(1+.5*Math.sin(gp*3.1416)),soft:p[16],disk:p[17]*(1-ram),sh:p[18],hz,hy,star:p[19],fo:1.5*Math.min(1,Math.max(.8,asp/.46))*(1+zm+1.2*KB*KB*(3-2*KB)+.07*Math.sin(gp*3.1416))};
  gl.uniform1fv(U.yan,yan.map(v=>v*(1-KB)*(window.kAcik_?1-kYak:1)));for(const a in f)gl.uniform1f(U[a],f[a]);gl.drawArrays(gl.TRIANGLES,0,3)}
+// Nurun yüksekliği: beş vakit pencereyi doldurur. Bugün kılınan her kaza da yükseltir, kalan boşluğun beşte biri kadar; böylece sonraki vakte hep yer kalır
+const nurH=()=>{const v=S.d.filter((x,i)=>x||S.z[i]==2).length,k=Math.max(0,S.kg-S.z.filter(x=>x==2).length);return .14+1.48*(1-(1-v/5)*.8**k)+(v>4?.3*(1-.8**k):0)};
+// Defterim'de kılınan kazanın nuru Bugün'e dönünce gözün önünde yükselir. Beş vakit tamamken kemerin içine doğru biraz daha çıkar
+let kazN=0;const kazYuksel=()=>{if(!kazN||S.b)return;kazN=0;setTimeout(()=>{if(S.b)return;cal=1;ev+=1.1;nq=Math.max(nq,2);sesle('dol');buzz([10,40,16]);kick()},350)};
 let ayE=.17,bekSu=0,ani=0,slow=16,fr=0,on=0;
 function step(now){const raw=Math.max(1,now-last),d=Math.min(.05,raw/1000),z=s=>still?1:1-Math.exp(-d*s);last=now;if(!still)T+=d;if(window.kAcik_)kAdim(d);
  t=lerp(t,sahne(),z(2.2));ram=lerp(ram,S.b==3?1:0,z(2.2));av=lerp(av,S.b==3?1:!S.b&&kandil()?.9:0,z(1.9));cnt=lerp(cnt,kandil()?29:avz(),z(2));gp=still?0:Math.max(0,gp-d/1.5);hz=hz&&!still?hz+d/hs:0;if(hz>=1)hz=0;zm=lerp(zm,S.b?0:S.m=='abdest'?.05:S.m=='namaz'?.13:0,z(1.1));
  dar=lerp(dar,S.b||S.oz||S.t!=S.n||S.d[S.t]||S.m=='soru'?0:.6*(1-S.kal),z(1.2));yan=yan.map((v,i)=>lerp(v,!S.b&&(S.d[i]||S.z[i]==2)?1:0,z(i==S.t&&nq>0?.9:2.4)));
- {const h=.14+.296*S.d.filter((x,i)=>x||S.z[i]==2).length;if(still){su=h}else if(!(bekSu>now)){sv+=((h-su)*26-sv*4.2)*d;su=Math.max(.05,su+sv*d);if(Math.abs(sv)>.12)cal=Math.min(1,cal+d*2.2)}
+ {const h=nurH();if(still){su=h}else if(!(bekSu>now)&&S.b!=1){sv+=((h-su)*26-sv*4.2)*d;su=Math.max(.05,su+sv*d);if(Math.abs(sv)>.12)cal=Math.min(1,cal+d*2.2)}
   ev+=(-eg*30-ev*1.7)*d;eg+=ev*d;cal*=Math.exp(-d*.85)}
  const wg=!S.b&&S.m=='abdest'?1:0;wet=lerp(wet,wg,z(wg?1.1:1.8));dim=lerp(dim,S.b==1?.8:!S.b&&S.m=='namaz'?1:0,z(1.5));
  if(nq>0)nq-=d;ani=ani&&!still?Math.max(0,ani-d/.9):0;nur=still?0:$('kb').open&&kTam?lerp(nur,.34,z(2)):ani?lerp(nur,.55,z(7)):lerp(nur,nq>3.2?.42:S.m=='oldu'&&!S.b?.24:S.b?0:.045*S.d.filter(Boolean).length,z(nq>3.2?1.5:.8));yag=still?0:lerp(yag,nq>.9?1:!S.b&&kandil()&&S.m!='namaz'?.34:0,z(nq>.9?1.5:1.1));
@@ -500,14 +504,14 @@ const SZ=[
 const sozSec=i=>{if(S.s[i]!=null)return;const uy=()=>{const a=SZ.map((x,j)=>j).filter(j=>!S.gs.includes(j)&&(!SZ[j][2]||SZ[j][2].includes(i)));return a.find(j=>SZ[j][2])??a[0]};let j=uy();if(j==null){S.gs=S.gs.slice(-8);j=uy()}S.gs.push(j);S.s[i]=j};
 const kalanK=()=>S.kr+S.bo.reduce((a,b)=>a+b,0);
 const siradaki=()=>{const i=S.bo.findIndex(Boolean);return i<0?S.krY%(5+S.vi):i};
-const kaza=i=>{const yer=S.b?null:basilan();S.kb=S.bo[i]>0?2:1;S.zg=0;if(S.kb==2){S.bo[i]--;if(S.z[i]==1&&!S.bo[i]){S.z[i]=2;S.zg=1}}S.k[i]++;S.kt=i;S.kg++;S.krD=S.kb==1&&S.kr>0?1:0;S.kr-=S.krD;S.krY+=S.krD;ekle(5);if(S.c.length==PB)isik();else{buzz(14);sesle('isik')}ui();ucur(CR[5],yer)};
+const kaza=i=>{const yer=S.b?null:basilan();S.kb=S.bo[i]>0?2:1;S.zg=0;if(S.kb==2){S.bo[i]--;if(S.z[i]==1&&!S.bo[i]){S.z[i]=2;S.zg=1}}S.k[i]++;S.kt=i;S.kg++;S.krD=S.kb==1&&S.kr>0?1:0;S.kr-=S.krD;S.krY+=S.krD;kazN=1;ekle(5);if(S.c.length==PB)isik();else{buzz(14);sesle('isik')}ui();ucur(CR[5],yer);kazYuksel()};
 const orucK=()=>{S.ok--;S.kb=3;ekle(6);buzz(14);sesle('isik');ui()};
 // Kaza kılınmayan vakitler (Din İşleri Yüksek Kurulu): güneş doğunca 40-50, öğleden önce 10, güneş batmadan 40-50 dakika. Uzun olanı alındı. Şu an onlardan birindeyse bitiş saati döner.
 const kerahat=()=>{const x=Date.now(),d=6e4,[gu,og,ak]=KH;return[[gu,gu+50*d],[og-10*d,og],[ak-50*d,ak]].find(([a,b])=>x>=a&&x<b)?.[1]||0};
 const bekEki=z=>{const[a,b]=z.split('.').map(Number),n=b||a,s=n%10?['','i','yi','ü','ü','i','yı','yi','i','u'][n%10]:['ı','u','yi','u','ı','yi'][n/10|0];return s};
 // bayramdan sonraki kırk gün, oruç işaretlemiş ama tamamı dolmamış ve henüz yazmamış olana bir kez hatırlatılır
 const orucSor=()=>{const r=RMZ.findLast(y=>y[0]<=S.gun);if(!r||S.oy==r[0]||ramG())return 0;const k=S.or.filter(x=>x>=r[0]&&x<=anah(gunEk(new Date(r[0]+'T12:00'),r[1]-1))).length;return k&&k<r[1]&&(Date.parse(S.gun)-Date.parse(r[0]))/864e5<r[1]+40};
-const kazaGeri=()=>{if(S.kb==3){S.ok++;S.kb=0;cik(6);ui();return}const i=S.kt;S.k[i]--;S.kg--;S.kr+=S.krD;S.krY-=S.krD;cik(5);if(S.kb==2)S.bo[i]++;if(S.zg){S.z[i]=1;S.zg=0}S.kb=0;nq=0;ui()};
+const kazaGeri=()=>{if(S.kb==3){S.ok++;S.kb=0;cik(6);ui();return}const i=S.kt;kazN=0;S.k[i]--;S.kg=Math.max(0,S.kg-1);S.kr+=S.krD;S.krY-=S.krD;cik(5);if(S.kb==2)S.bo[i]++;if(S.zg){S.z[i]=1;S.zg=0}S.kb=0;nq=0;ui()};
 let dugE='',kilT=0,suT=0;const kalk=()=>{S.kl=0;rip=T+.3;buzz(12);go('abdest',1);clearTimeout(suT);suT=setTimeout(()=>{if(S.m=='abdest')go('namaz',1)},6000)};
 function ui(){const m=S.m,b=S.b,B=[],iste=()=>B.push(['Kalkıyorum',kalk,'ana'],['Kıldım',bitti,'iki']);let h=V[S.t],p='',R=[],ip='',bl=null,sc=null;
  if(b==1){const n=S.c.length,i=siradaki();h='Defterim';const kh=kerahat();p=kalanK()||S.ok?[kalanK()?sayi(kalanK())+' kaza namazı':'',S.ok?S.ok+' kaza orucu':''].filter(Boolean).join(', ')+' kaldı':n>=PB?'Pano tamamlandı':n?`Bu panoda ${n} yıldız var`:'İlk namazınla ilk yıldız konacak';ip=S.kb==3?'Kaza orucu tutuldu':S.kb?S.kb==2||S.krD?`${KA[S.kt]} kazası kılındı`:'Kaza namazı kılındı':ramG()&&S.or.length&&!kalanK()?`Bu Ramazan ${S.or.filter(x=>x>=RMZ.findLast(y=>y[0]<=S.gun)[0]).length} oruç tuttun`:orucSor()?'Bu Ramazan tutamadığın gün varsa “Ne kadar kazam var?”a yaz.':kalanK()&&kh?`Şu an kaza kılınmaz, ${saat(kh)}’${bekEki(saat(kh))} bekle.`:kalanK()?`Sıradaki kaza: ${KA[i].toLocaleLowerCase('tr')}, ${KR[i]} rekât`:'Yazılı kazan yok';
@@ -580,7 +584,7 @@ document.addEventListener('visibilitychange',()=>{if(ses)document.hidden?ses.c.s
 // o vaktin sesleri açılışta, komşu vaktin müziği boş zamanda hazırlanır
 setTimeout(()=>{if(S.mu){sesAl(muAd());sesAl('e2-'+VS[Math.min(4,S.t)])}},600);
 addEventListener('pointerdown',sesAc);addEventListener('keydown',sesAc);
-$('ses').onclick=()=>{for(const[i,k]of[['a-ses','ses'],['a-ozr','oz'],['a-by','by'],['a-sor','sor']]){$(i).checked=!!S[k];$(i).onchange=e=>{S[k]=e.target.checked?1:0;if(k=='by'){boy();fit()}else if(k=='sor'){S.dun=[];S.bas=Math.max(S.bas,Math.ceil(S.n));if(S.m=='soru')S.m=hal(S.t)}else if(!S.oz)ozBit();else{S.ozB=[S.gun,S.dun];S.dun=[]}S.gz=S.kl=0;sesAc();ui()}}$('a-bi').checked=!!S.bi;$('a-il').value=S.il;$('kon').textContent=S.gun>'2027-12-31'?'Yeni yılın Ramazan ve kandil tarihleri henüz eklenmedi':'Vakitler buna göre hesaplanır';$('ay').showModal()};$('ayt').onclick=()=>$('ay').close();$('def').onclick=()=>{S.b=S.b?0:1;S.yk=S.kb=0;S.m=hal(S.t);nq=0;gec();ui()};$('bil').onclick=()=>{};
+$('ses').onclick=()=>{for(const[i,k]of[['a-ses','ses'],['a-ozr','oz'],['a-by','by'],['a-sor','sor']]){$(i).checked=!!S[k];$(i).onchange=e=>{S[k]=e.target.checked?1:0;if(k=='by'){boy();fit()}else if(k=='sor'){S.dun=[];S.bas=Math.max(S.bas,Math.ceil(S.n));if(S.m=='soru')S.m=hal(S.t)}else if(!S.oz)ozBit();else{S.ozB=[S.gun,S.dun];S.dun=[]}S.gz=S.kl=0;sesAc();ui()}}$('a-bi').checked=!!S.bi;$('a-il').value=S.il;$('kon').textContent=S.gun>'2027-12-31'?'Yeni yılın Ramazan ve kandil tarihleri henüz eklenmedi':'Vakitler buna göre hesaplanır';$('ay').showModal()};$('ayt').onclick=()=>$('ay').close();$('def').onclick=()=>{S.b=S.b?0:1;S.yk=S.kb=0;S.m=hal(S.t);nq=0;gec();ui();kazYuksel()};$('bil').onclick=()=>{};
 for(const d of[$('ay'),$('hes'),$('kb'),$('og')])d.addEventListener('click',e=>{if(e.target==d)d.close()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){ses?.c.suspend();MZ.dur();OZ.dur();NF_.pause()}else if(ses){ses.c.resume();sesDurum()}});
 const calka=(g,y)=>{if(still||S.b||S.m=='namaz')return;cal=Math.min(1,cal+g);ev+=y*g*1.1;kick()};let x0=null,xs=0;cv.onpointerdown=e=>{x0=[e.clientX,e.clientY,Kt[0],Kt[1]];xs=e.clientX;calka(.55,e.clientX<innerWidth/2?-1:1);buzz(8)};
