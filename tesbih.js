@@ -14,7 +14,7 @@ const tYaz=()=>{const b=tTb(),x=tSoz(),bit=tBit(),e=$('tsz');$('tls').hidden=!tS
  $('tba').hidden=!b.a;$('tde').textContent=bit?'Tamam':'Sözü değiştir';$('tde').className=bit?'ana':''};
 // ahşap tıkırtısı: iki tane birbirine değer
 const tTik=()=>{buzz(7);if(!S.ses)return;try{const c=(window.tAC||=new(window.AudioContext||webkitAudioContext)),t=c.currentTime;c.resume?.();for(const[f,g,s]of[[1500+Math.random()*260,.16,.030],[3100+Math.random()*400,.07,.014]]){const o=c.createOscillator(),a=c.createGain();o.type='triangle';o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*.72,t+s);a.gain.setValueAtTime(g,t);a.gain.exponentialRampToValueAtTime(.0001,t+s*1.7);o.connect(a);a.connect(c.destination);o.start(t);o.stop(t+s*2)}}catch{}};
-const tIn=()=>{const b=tTb();if(tBit())return 0;b.a++;tTik();if(b.a%33==0){sesle('isik');buzz([30,60,30])}tYaz();return 1};
+const tIn=()=>{const b=tTb();if(tBit())return 0;b.a++;tTik();if(b.a%33==0){sesle('isik');buzz([30,60,30])}tYaz();if(tY==null)sakla();return 1};
 const tKick=()=>{if(!tOn){tOn=1;tSon=performance.now();requestAnimationFrame(tDon)}};
 const tCiz=()=>{const cv=$('tcv'),k=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight;if(!W||!H)return;if(cv.width!=Math.round(W*k)||cv.height!=Math.round(H*k)){cv.width=Math.round(W*k);cv.height=Math.round(H*k)}
  const c=cv.getContext('2d'),b=tTb(),D=Math.max(50,Math.min(74,H/6.2)),G=D*1.05,yc=H*.47,e=tP*tP*(3-2*tP),X=y=>W/2+Math.sin((y-yc)/H*2.1)*W*.055,R=D*.5;
