@@ -108,7 +108,7 @@ dialog input:not([type=checkbox]),dialog select{grid-area:1/2/3/3;width:100%;hei
 <button id="ses" aria-label="Ayarlar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.500h9M19 7.500h1M4 16.500h1M11 16.500h9"/><circle cx="16" cy="7.500" r="2.700"/><circle cx="8" cy="16.500" r="2.700"/></svg></button></div>
 <header aria-live="polite"><h1 id="h">İkindi</h1><p id="p">Akşama 2 saat 22 dakika var</p></header>
 <div id="pano" hidden></div>
-<div id="alt"><button id="bil" hidden></button><p id="soz" hidden></p><p id="ipu" hidden></p><div id="scl" role="group" aria-label="Boş kalan vakitler" hidden></div><ul id="rek" aria-label="Rekâtlar"></ul><div id="yol" hidden><button id="oru" hidden></button><button id="nas">Nasıl kılınır?</button><button id="kib">Kıble</button></div><div id="is"></div>
+<div id="alt"><button id="bil" hidden></button><p id="soz" hidden></p><p id="ipu" hidden></p><div id="scl" role="group" aria-label="Boş kalan vakitler" hidden></div><ul id="rek" aria-label="Rekâtlar"></ul><div id="yol" hidden><button id="oru" hidden></button><button id="nas">Nasıl kılınır?</button><button id="hat" hidden>Hatırlat</button><button id="kib">Kıble</button></div><div id="is"></div>
 <nav id="nav" aria-label="Vakitler"></nav>
 </div>
 </main>
@@ -484,7 +484,7 @@ function ui(){const m=S.m,b=S.b,B=[],iste=()=>B.push(['Kalkıyorum',kalk,'ana'],
  else if(m=='abdest'||m=='namaz'){if(m=='abdest')h='Abdest';else R=RK[S.t];p='Telefonu bırak, dönünce sorarım';B.push(['Kıldım',bitti,'ana'],['Geri',()=>go('sor'),'met'])}
  else{const kc=S.d.filter(Boolean).length;if(S.yeni){h='Allah kabul etsin';p=kc==5?'Bugün beş vakti de kıldın':kc>1?`Bugün ${kc} vakit kıldın`:'Bugünün ilk vakti'}else p=S.t==S.n?(S.t<4?`Kılındı. Sıradaki ${V[S.t+1].toLocaleLowerCase('tr')}, ${Z[S.t+1]}`:'Kılındı. Bugün tamam, sıradaki sabah'):'Kılındı';B.push(['Geri al',()=>{S.d[S.t]=0;cik(S.t);nq=0;go('sor')},'met'])}
  const sz=!b&&!S.oz&&m=='oldu'?SZ[S.s[S.t]]:null;$('soz').hidden=!sz;if(sz)$('soz').innerHTML=`${sz[0]}<cite>${sz[1]}</cite>`;
- const kv=!b&&(S.oz||m=='sor'||m=='oldu'&&!S.yeni);$('yol').hidden=!kv;{const o=ramG()&&!S.oz&&Date.now()>=IF[1],v=S.or.includes(S.gun);$('oru').hidden=!o;$('oru').textContent=v?'Oruç tutuldu':'Oruç tuttum';$('oru').className=v?'tut':'';if(m=='oldu'&&!S.yeni&&S.t==S.n&&!S.oz&&orucYaz())ip=orucYaz()}
+ const kv=!b&&(S.oz||m=='sor'||m=='oldu'&&!S.yeni);$('yol').hidden=!kv;{const o=ramG()&&!S.oz&&Date.now()>=IF[1],v=S.or.includes(S.gun);$('oru').hidden=!o;$('hat').hidden=!!(S.bi||S.oz||o||!bilVar());$('oru').textContent=v?'Oruç tutuldu':'Oruç tuttum';$('oru').className=v?'tut':'';if(m=='oldu'&&!S.yeni&&S.t==S.n&&!S.oz&&orucYaz())ip=orucYaz()}
  $('scl').hidden=!sc;if(sc)$('scl').replaceChildren(...sc.map(([i,dun],j)=>{const b=document.createElement('button');b.setAttribute('aria-pressed',sec.includes(j));b.innerHTML=`<svg viewBox="0 0 36 52" aria-hidden="true"><path d="${AR}" fill="${sec.includes(j)?'#ffe3ab':CR[i]}"/><path class="tk" d="M10 31l6 6 11-13"/></svg><span>${dun?'Dün ':''}${dun?V[i].toLocaleLowerCase('tr'):V[i]}</span>`;b.onclick=()=>{sec=sec.includes(j)?sec.filter(x=>x!=j):[...sec,j];sesle('isik');buzz(8);ui()};return b}));
  $('h').textContent=h;$('h').className=S.kl||S.gz?'saat':h.length>15?'cok':h.length>12?'uzun':'';$('p').textContent=p;
  $('rek').innerHTML=R.map(([n,a,f])=>`<li class="${f||a=='farz'||a=='vitir'||a=='kazaya yazılı'?'':'so'}"><b>${n}</b>${a}</li>`).join('');$('rek').hidden=!R.length;$('ipu').textContent=ip;$('ipu').hidden=!ip;$('bil').hidden=!bl;if(bl)$('bil').innerHTML=(bl[2]?mini():`<svg viewBox="0 0 36 52" aria-hidden="true"><path d="${AR}" fill="${CR[S.t]}"/><path d="M8 52V24C8 17 12 12 18 9C24 12 28 17 28 24V52Z" fill="#ffe9c4"/></svg>`)+`<span class="ic"><b>${bl[0]}</b><span>${bl[1]}</span></span>`;const pa=b==1;$('pano').hidden=!pa;$('alt').style.marginTop=pa?'0':'';if(pa)pano();$('rek').className=R.length>3?'dar':'';
@@ -588,7 +588,7 @@ addEventListener('pointermove',e=>{if(x0){const dx=e.clientX-xs;xs=e.clientX;if(
 const son=()=>{x0=null;Kt=[0,0];kick()};addEventListener('pointerup',son);addEventListener('pointercancel',son);
 // Vakit hatırlatması: telefon gelecek 30 günün bildirim saatlerini sunucuya yollar, kılınan vakit listeden çıkar.
 // SU boşken ayar görünmez. Sunucunun kodu sunucu/ klasöründe.
-const SU='',bilVar=()=>SU&&'serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window;
+const SU='https://namaz-bildirim.doga-hakan-gorur.workers.dev',bilVar=()=>SU&&'serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window;
 const bilListe=()=>{const L=[],x=Date.now(),[y,m,d]=S.gun.split('-').map(Number);if(S.oz)return L;
  for(let k=0;k<30;k++){const g=new Date(y,m-1,d+k,12),v=hesapla(S.il,g),bas=[v[0],v[2],v[3],v[4],v[5]],son=[v[1],v[3],v[4],v[5]],koy=(t,b,y)=>{if(t>x)L.push([t,b,y])};
   for(let i=0;i<5;i++){if(!k&&(i<S.bas||S.d[i]||S.z[i]))continue;const ne='Kıldıysan dokun, işaretle.';
@@ -602,9 +602,9 @@ const esle=()=>{if(!S.bi||!bilVar())return;const iz=bilIz();if(iz==S.bh)return;c
  esT=setTimeout(async()=>{try{if(Notification.permission!='granted'){S.bi=0;S.bh='';sakla();return}await yolla(await abn(1),bilListe());S.bh=iz;sakla()}catch{}},900)};
 const bilYaz=x=>$('bi-y').textContent=x||'Vakit başına en fazla iki bildirim, kılınca susar';
 const bilAc=async ac=>{try{if(!ac){S.bi=0;S.bh='';sakla();const a=await abn(0);if(a){await yolla(a,[]).catch(()=>{});await a.unsubscribe()}bilYaz();return}
-  bilYaz('Açılıyor');if(await Notification.requestPermission()!='granted')throw 0;await yolla(await abn(1),bilListe());S.bi=1;S.bh=bilIz();sakla();bilYaz()}
+  bilYaz('Açılıyor');if(await Notification.requestPermission()!='granted')throw 0;await yolla(await abn(1),[[Date.now()+6000,'Vakit hatırlatması açık','Vakit girince böyle haber vereceğim.'],...bilListe()]);S.bi=1;S.bh=bilIz();sakla();bilYaz()}
  catch(e){S.bi=0;$('a-bi').checked=false;bilYaz(e===0?'Telefon ayarlarından bu uygulamanın bildirimine izin ver':'Bağlanamadı, biraz sonra yeniden dene')}};
-$('bi-s').hidden=!bilVar();$('a-bi').onchange=e=>bilAc(e.target.checked);
+$('bi-s').hidden=!bilVar();$('a-bi').onchange=e=>bilAc(e.target.checked);$('hat').onclick=async()=>{$('hat').textContent='Açılıyor';await bilAc(1);$('hat').textContent='Hatırlat';ui();if(!S.bi)$('ses').click()};
 const boy=()=>document.documentElement.classList.toggle('buyuk',!!S.by);
 const SK='namaz-1',KY=['il','gun','bas','dun','kr','kg','pn','c','d','z','s','gs','bo','oz','vi','k','bi','bh','cin','ez','krY','ozB','sor','or','by','ses','mu','h'];
 const sakla=()=>{if(!S.il)return;try{localStorage.setItem(SK,JSON.stringify(Object.fromEntries(KY.map(k=>[k,S[k]]))))}catch{}esle()};

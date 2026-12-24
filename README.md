@@ -5,8 +5,9 @@ Tek sayfalık web uygulaması. Derleme adımı yok, dosyalar olduğu gibi sunulu
 - `index.html`: ekran, sahne ve bütün mantık
 - `adhan.js`: vakit hesabı, [adhan-js](https://github.com/batoulapps/adhan-js) 4.4.6, MIT
 - `sw.js`: internet yokken son kopyayı açar
-- `*.mp3`: Freesound kayıtları. Müzikler Xavier Serra, CC BY 4.0. Tam liste uygulamada Ayarlar, "Kayıtlar ve lisans" altında.
+- `s-*.mp3`: sureler, okuyan Atcovi, Wikimedia Commons, CC BY-SA 4.0 (küçültüldü).
+- Öteki `*.mp3`: Freesound kayıtları. Müzikler Xavier Serra, CC BY 4.0. Tam liste uygulamada Ayarlar, "Kayıtlar ve lisans" altında.
 
-- `sunucu/`: vakit hatırlatmasını gönderen Cloudflare Worker (henüz kurulmadı)
+- `sunucu/`: vakit hatırlatmasını gönderen Cloudflare Worker
 
 Kayıtlar yalnız kullanıcının telefonunda durur. Hatırlatma açılırsa sunucuya yalnız bildirim adresi ve bildirim saatleri gider. İl koordinatları GeoNames verisinden alındı (CC BY 4.0).
