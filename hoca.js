@@ -91,7 +91,7 @@ const OT=EG(DZ,{legen:[-.33,.235,0],gogus:[-.30,.53,0],boyun:[-.285,.735,0],bas:
 const DU={ayakta:du(AYK),
  tekbir:du(EG(AYK,{dirsek:[-.36,1.20,.36],el:[-.31,1.45,.175]})),tekbirK:du(EG(AYK,{dirsek:[-.35,1.14,.25],el:[-.22,1.36,.15]})),
  kiyam:du(EG(AYK,{bas:[-.35,1.592,0],dirsek:[-.43,1.10,.27]}),{elL:[-.285,.975,.05],elR:[-.25,.995,-.055]}),kiyamK:du(EG(AYK,{bas:[-.35,1.592,0],dirsek:[-.38,1.11,.255]}),{elL:[-.255,1.19,.05],elR:[-.215,1.21,-.055]}),
- ruku:du(EG(AYK,{legen:[-.56,.90,0],gogus:[-.26,.965,0],boyun:[-.055,.985,0],bas:[.105,.965,0],omuz:[-.11,.955,.175],dirsek:[-.21,.70,.225],el:[-.335,.50,.12],kalca:[-.55,.87,.085],diz:[-.41,.47,.095]})),
+ ruku:du(EG(AYK,{legen:[-.565,.885,0],gogus:[-.27,.960,0],boyun:[-.045,1.0,0],bas:[.128,1.012,0],omuz:[-.105,.972,.172],dirsek:[-.21,.70,.225],el:[-.335,.50,.12],kalca:[-.55,.845,.085],diz:[-.41,.47,.095]})),
  rukuK:du(EG(AYK,{legen:[-.52,.88,0],gogus:[-.27,1.05,0],boyun:[-.10,1.165,0],bas:[.045,1.23,0],omuz:[-.145,1.12,.17],dirsek:[-.24,.86,.20],el:[-.29,.60,.12],kalca:[-.51,.85,.085],diz:[-.35,.48,.10]})),
  diz:du(DZ),
  secde:du(EG(DZ,{legen:[-.115,.475,0],gogus:[.16,.375,0],boyun:[.345,.275,0],bas:[.47,.150,0],omuz:[.29,.305,.175],dirsek:[.20,.36,.52],el:[.42,.045,.235],kalca:[-.105,.45,.09]})),
@@ -128,7 +128,7 @@ const hKare=n=>{if(!$('og').open||$('hc').hidden){hRaf=0;return}hRaf=requestAnim
  const K=hY.length>1?[...KM_.genel[0],...KM_.genel.slice(1)]:hCamD();hCam=hCam?hCam.map((v,i)=>lerp(v,K[i],z(2.1))):K;hCev=hSur==null?lerp(hCev,0,z(1.6)):hCev;hSu=lerp(hSu,hSuT&&!hY.length?1:0,z(6));
  const a=hb=='n'&&N_[hi].sl;if(a&&!still){const s=(n-hT0)/1e3%7.2;hBasT=s<1?0:s<3?68:s<4?0:s<6?-68:0}else hBasT=0;hBas=lerp(hBas,hBasT,z(4.5));
  hCiz(n/1e3%900);if(h<200){hK=hK*.92+h*.08;if(hK>42&&hpen&&hpen.k>.6){hpen.k*=.87;hK=30}}};
-const hCiz=T=>{if(!hpen)return;const c=hCam||hCamD(),r=renkler(),A=(Math.max(8,Math.min(118,c[3]+hCev))+(still?0:Math.sin(T*.35)*1.6))*DR,E=c[4]*DR,m=c[5],P=hJ.slice(),nf=still?0:Math.sin(T*1.5)*.005;for(const i of[1,2,3,4,7])P[i*3+1]+=nf;const J=eklem(P);
+const hCiz=T=>{if(!hpen)return;const c=hCam||hCamD(),r=renkler(),A=(Math.max(8,Math.min(118,c[3]+hCev))+(still?0:Math.sin(T*.35)*1.6))*DR,E=c[4]*DR,m=c[5]*Math.max(1,1.04*$('hc').clientWidth/Math.max(1,$('hc').clientHeight)),P=hJ.slice(),nf=still?0:Math.sin(T*1.5)*.005;for(const i of[1,2,3,4,7])P[i*3+1]+=nf;const J=eklem(P);
  hpen.ciz({T,kad:kad_()?1:0,bas:hBas*DR,su:hSu,odak:hOd,J:new Float32Array(J),hed:c.slice(0,3),kam:[c[0]+m*Math.cos(A)*Math.cos(E),c[1]+m*Math.sin(E),c[2]+m*Math.sin(A)*Math.cos(E)],suY:[(J[18]+J[27])/2,(J[19]+J[28])/2-.03,(J[20]+J[29])/2],isik:[1,.78,.5].map((v,i)=>v*.62+r[9+i]*.38),ufk:[.95,.72,.55].map((v,i)=>v*.35+r[3+i]*.65)})};
 const hSahne=(p,c='genel',o={})=>{hCamT=KM_[c];if((o.od||0)!=hOd||still)hOd=o.od||0;hSuT=o.su||0;hGec(p,o.ara);hT0=performance.now();$('hc').hidden=false;if(!hRaf){hSon=performance.now();hRaf=requestAnimationFrame(hKare)}};
 const dug=B=>{$('ogd').hidden=!B.length;$('ogd').replaceChildren(...B.map(([n,f,c])=>{const b=document.createElement('button');b.textContent=n;b.className=c;b.onclick=f;return b}))};
