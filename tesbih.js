@@ -3,18 +3,17 @@
 const TNZ=[['Sübhânallah','سُبْحَانَ ٱللَّٰهِ','Allah her eksiklikten uzaktır'],['Elhamdülillah','ٱلْحَمْدُ لِلَّٰهِ','Hamd Allah’a aittir'],['Allâhü ekber','ٱللَّٰهُ أَكْبَرُ','Allah en büyüktür']],
  TSZ=[...TNZ,['Lâ ilâhe illallah','لَا إِلَٰهَ إِلَّا ٱللَّٰهُ','Allah’tan başka ilah yoktur'],['Estağfirullah','أَسْتَغْفِرُ ٱللَّٰهَ','Allah’tan bağışlanma dilerim'],['Allâhümme salli alâ Muhammed','ٱللَّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ','Allah’ım, Muhammed’e rahmet et'],['Sübhânallâhi ve bihamdihî','سُبْحَانَ ٱللَّٰهِ وَبِحَمْدِهِ','Allah’ı hamd ile tesbih ederim']],
  TSON=['Lâ ilâhe illallâhü vahdehû lâ şerîke leh, lehül mülkü ve lehül hamdü ve hüve alâ külli şey’in kadîr','Allah’tan başka ilah yoktur, tektir, ortağı yoktur. Mülk O’nundur, hamd O’nadır, O’nun her şeye gücü yeter.'];
-let tP=0,tHiz=0,tOto=0,tY=null,tT0=0,tYol=0,tOn=0,tSon=0,tCan=[],tSecim=0;const tR={};
+let tP=0,tHiz=0,tOto=0,tY=null,tT0=0,tYol=0,tOn=0,tSon=0,tCan=[],tSecim=0,tGer=0;const tR={};
 for(const a of['tane','nisane','imame'])(tR[a]=new Image()).src=`tesbih-${a}.webp`;
 const tTb=()=>S.tb&&typeof S.tb=='object'?S.tb:S.tb={m:'n',a:0,s:''},tNz=()=>tTb().m=='n',tBit=()=>tNz()&&tTb().a>=99;
 const tSoz=()=>{const b=tTb();return b.m=='n'?TNZ[Math.min(2,Math.floor(b.a/33))]:b.m=='k'?[b.s,'','']:TSZ[b.m]||TSZ[0]};
-const tYaz=()=>{const b=tTb(),x=tSoz(),bit=tBit(),e=$('tsz');$('tls').hidden=!tSecim;$('tor').hidden=!!tSecim;$('tcv').hidden=!!tSecim||bit;$('tal').hidden=!!tSecim;
- if(tSecim)return;$('tor').classList.toggle('bit',bit);const ad=bit?TSON[0]:x[0];if(e.textContent!=ad){e.textContent=ad;for(const y of[e,$('tar'),$('tan')]){y.classList.remove('gir');void y.offsetWidth;y.classList.add('gir')}}
+const tYaz=()=>{const b=tTb(),x=tSoz(),bit=tBit(),e=$('tsz');$('tls').hidden=!tSecim;$('tor').hidden=!!tSecim;$('tcv').hidden=!!tSecim||bit;$('tde').hidden=!!tSecim||bit;$('tdu').hidden=!!tSecim||!bit;$('tka').textContent=tSecim?'Vazgeç':b.a?'Bitir':'Kapat';if(tSecim){$('tba').hidden=true;return}$('tor').classList.toggle('bit',bit);const ad=bit?TSON[0]:x[0];if(e.textContent!=ad){e.textContent=ad;for(const y of[e,$('tar'),$('tan')]){y.classList.remove('gir');void y.offsetWidth;y.classList.add('gir')}}
  e.className=(ad.length>40?'cok ':ad.length>17?'uzun ':'')+'gir';$('tar').textContent=bit?'':x[1];$('tan').textContent=bit?TSON[1]:x[2];
  $('tsy').innerHTML=bit?'Otuz üçer tamam. Bunu bir kez söyle.':b.a==0?'Taneyi aşağı çek':b.m=='n'?`<b>${b.a%33||33}</b> / 33`:`<b>${sayi(b.a)}</b>`;$('tsy').className=b.a&&!bit?'say':'';
- $('tba').hidden=!b.a;$('tde').textContent=bit?'Tamam':'Sözü değiştir';$('tde').className=bit?'ana':''};
+ $('tba').hidden=!b.a&&!tGer||bit;$('tba').textContent=tGer&&!b.a?'Geri al':'Baştan'};
 // ahşap tıkırtısı: iki tane birbirine değer
 const tTik=()=>{buzz(7);if(!S.ses)return;try{const c=(window.tAC||=new(window.AudioContext||webkitAudioContext)),t=c.currentTime;c.resume?.();for(const[f,g,s]of[[1500+Math.random()*260,.16,.030],[3100+Math.random()*400,.07,.014]]){const o=c.createOscillator(),a=c.createGain();o.type='triangle';o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*.72,t+s);a.gain.setValueAtTime(g,t);a.gain.exponentialRampToValueAtTime(.0001,t+s*1.7);o.connect(a);a.connect(c.destination);o.start(t);o.stop(t+s*2)}}catch{}};
-const tIn=()=>{const b=tTb();if(tBit())return 0;b.a++;tTik();if(b.a%33==0){sesle('isik');buzz([30,60,30])}tYaz();if(tY==null)sakla();return 1};
+const tIn=()=>{const b=tTb();if(tBit())return 0;b.a++;tGer=0;tTik();if(b.a%33==0){sesle('isik');buzz([30,60,30])}tYaz();if(tY==null)sakla();return 1};
 const tKick=()=>{if(!tOn){tOn=1;tSon=performance.now();requestAnimationFrame(tDon)}};
 const tCiz=()=>{const cv=$('tcv'),k=Math.min(2,devicePixelRatio||1),W=cv.clientWidth,H=cv.clientHeight;if(!W||!H)return;if(cv.width!=Math.round(W*k)||cv.height!=Math.round(H*k)){cv.width=Math.round(W*k);cv.height=Math.round(H*k)}
  const c=cv.getContext('2d'),b=tTb(),D=Math.max(50,Math.min(74,H/6.2)),G=D*1.05,yc=H*.47,e=tP*tP*(3-2*tP),X=y=>W/2+Math.sin((y-yc)/H*2.1)*W*.055,R=D*.5;
@@ -32,11 +31,13 @@ const tCiz=()=>{const cv=$('tcv'),k=Math.min(2,devicePixelRatio||1),W=cv.clientW
 const tDon=now=>{if(!$('tb').open||tSecim){tOn=0;return}const d=Math.min(.05,(now-tSon)/1e3);tSon=now;
  if(tY==null){if(tOto){tP+=d*6.5;if(tP>=1){tP=0;tOto=0;tIn()}}else if(tP>0)tP=Math.max(0,tP-d*5)}
  tCiz();if(tP>0||tY!=null||tOto)requestAnimationFrame(tDon);else tOn=0};
-const tAc=nz=>{const b=tTb();if(nz){const v=S.gun+S.t;if(b.m!='n'||b.a>=99||b.v!=v)S.tb={m:'n',a:0,s:b.s,v}}else if(tBit())b.a=0;tSecim=0;tP=0;tOto=0;$('tb').showModal();tYaz();tKick();kick()};
+const tAc=nz=>{const b=tTb();if(nz){const v=S.gun+S.t;if(b.m!='n'||b.a>=99||b.v!=v)S.tb={m:'n',a:0,s:b.s,v}}else if(tBit())b.a=0;tSecim=0;tGer=0;tP=0;tOto=0;$('tb').showModal();tYaz();tKick();kick()};
 const tSec=()=>{tSecim=1;const b=tTb();$('tls').replaceChildren(...[['n','Namaz tesbihi','33 Sübhânallah, 33 Elhamdülillah, 33 Allâhü ekber'],...TSZ.map((x,i)=>[i,x[0],x[2]])].map(([m,a,y])=>{const e=document.createElement('button');e.innerHTML=`<b>${a}</b><small>${y}</small>`;if(b.m===m)e.setAttribute('aria-current','true');e.onclick=()=>tBasla(m);return e}));
  const f=document.createElement('form');f.innerHTML='<label for="tke">Kendi sözün</label><div><input id="tke" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="Ne söylemek istersen"><button>Başla</button></div>';f.onsubmit=e=>{e.preventDefault();const s=$('tke').value.trim();if(s)tBasla('k',s)};$('tls').append(f);$('tke').value=b.s||'';tYaz();$('tls').scrollTop=0};
-const tBasla=(m,s)=>{const b=tTb();if(b.m!==m||m=='k'&&s!=b.s||tBit())b.a=0;b.m=m;if(s)b.s=s;delete b.v;tSecim=0;tP=0;sakla();tYaz();tKick()};
-$('tka').onclick=()=>{if(tSecim){tSecim=0;tYaz();tKick()}else $('tb').close()};$('tde').onclick=()=>tBit()?$('tb').close():tSec();$('tba').onclick=()=>{tTb().a=0;tP=0;sakla();tYaz();tKick()};
+const tBasla=(m,s)=>{const b=tTb();if(b.m!==m||m=='k'&&s!=b.s||tBit())b.a=0;b.m=m;tGer=0;if(s)b.s=s;delete b.v;tSecim=0;tP=0;sakla();tYaz();tKick()};
+$('tka').onclick=()=>{if(tSecim){tSecim=0;tYaz();tKick()}else $('tb').close()};$('tde').onclick=()=>tSec();$('tdu').onclick=()=>{$('tb').close();dAc()};
+// Baştan yanlışlıkla dokunulursa sayı geri alınır
+$('tba').onclick=()=>{const b=tTb();if(b.a){tGer=b.a;b.a=0}else{b.a=tGer;tGer=0}tP=0;sakla();tYaz();tKick()};
 $('tb').addEventListener('cancel',e=>{if(tSecim){e.preventDefault();$('tka').onclick()}});$('tb').addEventListener('close',()=>{sakla();kick()});
 {const c=$('tcv');c.onpointerdown=e=>{if(tBit()||tY!=null)return;if(tOto){tOto=0;tP=0;tIn()}tY=e.clientY;tYol=0;tT0=e.timeStamp;c.setPointerCapture(e.pointerId);tKick()};
  c.onpointermove=e=>{if(tY==null)return;const y=e.clientY-tY,D=Math.max(50,Math.min(74,c.clientHeight/6.2));tY=e.clientY;tYol+=Math.abs(y);tP=Math.max(0,tP+y/(D*1.75));while(tP>=1){tP-=1;if(!tIn()){tP=0;break}if(tBit()){tP=0;break}}};

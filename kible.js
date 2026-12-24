@@ -110,12 +110,13 @@ void main(){vec2 u=(gl_FragCoord.xy-.5*R)/R.x;vec3 d=normalize(sg*u.x+yk*u.y+ile
  // kıble bulununca gökten inen nur ve sudaki izi
  float ak=a.x*7.;c+=on*vec3(1.,.80,.46)*exp(-ak*ak)*(.13*smoothstep(-.02,.12,e)*(.85+.15*sin(T*.9+a.x*30.))+.10*smoothstep(.0,-.10,e)*smoothstep(-.6,-.1,e));
  gl_FragColor=vec4(c+(h1(gl_FragCoord.xy+fract(T))-.5)*.01,1.);}`;
-let kEl='';const MAN=['sabah','ogle','ikindi','aksam','yatsi'],man={};
+let kEl='',kOn='',kGec=1;const MAN=['sabah','ogle','ikindi','aksam','yatsi'],man={};
 // o vaktin manzarasını indirir; gelene kadar (ya da ağ yoksa) çizilen manzara görünür
-const manAd=()=>{const i=Math.max(0,Math.min(4,Math.floor(S.n)));return kK&&i==0&&kK.yuk<-.09?'yatsi':kK&&S.n==.5&&kK.yuk>.38?'ogle':MAN[i]};
+const kBu=()=>kAcik()||S.b||Math.round(sahne())==Math.ceil(S.n); // seçili vakit şimdiki vakit mi
+const manAd=()=>{if(!kBu())return MAN[Math.round(sahne())];const i=Math.max(0,Math.min(4,Math.floor(S.n)));return kK&&i==0&&kK.yuk<-.09?'yatsi':kK&&S.n==.5&&kK.yuk>.38?'ogle':MAN[i]};
 const manAl=ad=>{if(man[ad])return man[ad];const m=man[ad]={t:[],hazir:0};for(const[i,o]of['g','o'].entries()){const r=new Image();r.onload=()=>{gl.getError();const x=gl.createTexture();gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,x);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,r);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
   for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);gl.activeTexture(gl.TEXTURE0);m.t[i]=x;m.hazir=gl.getError()?-9:m.hazir+1};r.onerror=()=>{m.hazir=-9;setTimeout(()=>{if(man[ad]==m)delete man[ad]},2e4)};r.src=`manzara/${o}-${ad}.webp`}
- for(const k in man)if(k!=ad&&man[k].hazir==2&&kEl!=k){man[k].t.forEach(x=>gl.deleteTexture(x));delete man[k]}return m};
+ for(const k in man)if(k!=ad&&man[k].hazir==2&&kEl!=k&&kOn!=k){man[k].t.forEach(x=>gl.deleteTexture(x));delete man[k]}return m};
 
 // Manzaranın dokusu: kapının ölçüsünde. Hazır manzara ucuz olduğu için iki kat ince çizilir
 const DKG=1024,DKY=1552;let pen=null,ky=0,kp=0,kr=0,kv=0,kon=0,kK=null,kOff=null,kPus=0,kTam=0,kSes='',kHam=null,kPit=0,kRol=0,surX=null,kBekT=0,kHal='ara',kGor=0;
@@ -148,18 +149,20 @@ const kKur=()=>{if(pen||!U)return;const p=prog(gl,FS_K),h=prog(gl,FS_P);if(!p)re
 const kCiz=()=>{if(!pen||!kK)return;const yak=kg>.12;const r=renkler(),c=kK.c,az=c?fark(c[1],kK.y)*DR:2,yu=c?.[0]=='yıldız'?.72:c?.[0]=='ay'?.42:kK.yuk??.4;
  const sy=Math.sin(ky),cy=Math.cos(ky),sp=Math.sin(kp),cp=Math.cos(kp),sr=Math.sin(kr),cr=Math.cos(kr),S0=[cy,0,-sy],Y0=[-sy*sp,cp,-cy*sp],kar=(a,b,x,y)=>a.map((v,i)=>v*x+b[i]*y);
  // ana ekrandaki küçük pencerede manzara biraz daha yakındır
- const sgv=kar(S0,Y0,cr,sr),ykv=kar(S0,Y0,-sr,cr),yk_=1.45-.45*kg,ile=[sy*cp*yk_,sp*yk_,cy*cp*yk_],ad=manAd(),m=manAl(ad),hz=pen.h&&m.hazir==2;
+ const sgv=kar(S0,Y0,cr,sr),ykv=kar(S0,Y0,-sr,cr),yk_=1.45-.45*kg,ile=[sy*cp*yk_,sp*yk_,cy*cp*yk_],is_=manAd(),ye=manAl(is_).hazir==2,ad=!ye&&man[kEl]?.hazir==2?kEl:is_,m=man[ad]||manAl(ad),hz=pen.h&&m.hazir==2;
  // hazır manzara yoksa eski çizim yarı ölçüde
- if(hz)kEl=ad;const dw=hz&&yak?DKG:DKG/2,dh=hz&&yak?DKY:DKY/2;if(pen.w!=dw){pen.w=dw;gl.bindTexture(gl.TEXTURE_2D,pen.x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,dw,dh,0,gl.RGBA,gl.UNSIGNED_BYTE,null)}
+ if(hz&&kEl!=ad){kOn=man[kEl]?.hazir==2?kEl:'';kEl=ad;kGec=kOn&&!still?0:1}const dw=hz&&yak?DKG:DKG/2,dh=hz&&yak?DKY:DKY/2;if(pen.w!=dw){pen.w=dw;gl.bindTexture(gl.TEXTURE_2D,pen.x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,dw,dh,0,gl.RGBA,gl.UNSIGNED_BYTE,null)}
  gl.bindFramebuffer(gl.FRAMEBUFFER,pen.f);gl.viewport(0,0,dw,dh);
- if(hz){m.t.forEach((x,i)=>{gl.activeTexture(gl.TEXTURE1+i);gl.bindTexture(gl.TEXTURE_2D,x)});gl.activeTexture(gl.TEXTURE0);pen.h.ciz({R:[dw,dh],T:T%900,sg:sgv,yk:ykv,ile,on:kon,gece:ad=='yatsi'?1:0,isi:{yatsi:1,aksam:.8,sabah:.35}[ad]||0})}
+ // vakit değişirken iki manzara birbirine erir
+ const man_=a=>{man[a].t.forEach((x,i)=>{gl.activeTexture(gl.TEXTURE1+i);gl.bindTexture(gl.TEXTURE_2D,x)});gl.activeTexture(gl.TEXTURE0);pen.h.ciz({R:[dw,dh],T:T%900,sg:sgv,yk:ykv,ile,on:kon,gece:a=='yatsi'?1:0,isi:{yatsi:1,aksam:.8,sabah:.35}[a]||0})};
+ if(hz){if(kGec<1&&man[kOn]?.hazir==2){man_(kOn);gl.enable(gl.BLEND);gl.blendColor(0,0,0,kGec*kGec*(3-2*kGec));gl.blendFunc(gl.CONSTANT_ALPHA,gl.ONE_MINUS_CONSTANT_ALPHA);man_(ad);gl.disable(gl.BLEND)}else man_(ad)}
  else pen.p.ciz({R:[dw,dh],T:T%900,sg:sgv,yk:ykv,ile,on:kon,gece:Math.max(0,Math.min(1,-(kK.yuk/DR)/11)),disk:c&&c[0]!='yıldız'?1:0,top:r.slice(0,3),hor:r.slice(3,6),wal:r.slice(6,9),lig:r.slice(9,12),gun:[Math.sin(az)*Math.cos(yu),Math.sin(yu),Math.cos(az)*Math.cos(yu)]});gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,cv.width,cv.height);gl.useProgram(ANA)};
 // ana döngünün her karesinde: kapıya yaklaş, telefonun yönünü izle
 // kDur: telefon yön vermiyorken pencerenin baktığı yer, arkadaki şehre yakın deniz
 let pm=0,kYak=0;const kDur=-1.95,kCanli=()=>kPus&&kHal=='var';
 const kAdim=d=>{const z=s=>still?1:1-Math.exp(-d*s),ac=kAcik();kg=lerp(kg,ac?1:0,z(ac?2.6:3.4));if(kg<.004&&!ac)kg=0;
- // hazır manzara, seçili vakit şimdiki vakitse kapının içinde hep durur
- const var_=pen?.h&&man[manAd()]?.hazir==2;pm=lerp(pm,ac?1:var_&&S.b!=3&&(S.b||S.t==Math.ceil(S.n))?1:0,z(2.4));if(pm<.004)pm=0;
+ // hazır manzara her vakitte kapının içinde durur, vakit değişince yenisi yüklenene kadar eskisi görünür
+ if(!kBu())manAl(manAd());const var_=pen?.h&&(man[manAd()]?.hazir==2||man[kEl]?.hazir==2);kGec=Math.min(1,kGec+d/1.1);if(kGec==1)kOn='';pm=lerp(pm,ac||var_&&S.b!=3?1:0,z(2.4));if(pm<.004)pm=0;
  if(kPus){ky+=fark(kBak()/DR,ky/DR)*DR*(1-Math.exp(-d*16));kp=lerp(kp,kPit,1-Math.exp(-d*12));kr=lerp(kr,ac?kRol:kRol*.35,1-Math.exp(-d*12))}
  else{kp=lerp(kp,0,z(4));kr=lerp(kr,0,z(4));if(!ac)ky+=fark(kDur/DR,ky/DR)*DR*z(3);else if(surX==null){ky+=kv*d;kv*=Math.exp(-d*3.4)}}
  ky=fark(ky/DR,0)*DR;kon=lerp(kon,kTam||ac&&kHal=='yok'&&Math.abs(ky)<8*DR?1:0,z(2.4));
