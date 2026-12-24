@@ -331,7 +331,7 @@ const BT=[['#ffd9cb','#2a1a3d','#2e2f5e','#ff9f8a'],['#f4fbf4','#073a42','#0f465
 const RK=[[[2,'sünnet'],[2,'farz']],[[4,'sünnet'],[4,'farz'],[2,'son sünnet']],[[4,'sünnet'],[4,'farz']],[[3,'farz'],[2,'sünnet']],[[4,'sünnet'],[4,'farz'],[2,'son sünnet'],[3,'vitir']]],KR=[2,4,4,3,4,3];
 // nafile: [ad, kısa ad, ne zaman, rekât, sahne, renk]
 const KA=['Sabah','Öğle','İkindi','Akşam','Yatsı','Vitir'];
-let S={cin:0,ez:[0,0,0],bi:0,bh:'',kal:1,s:[],gs:[],il:'',gun:'',bas:0,dun:[],gz:0,gc:'',kl:0,kr:0,kg:0,kt:0,kb:0,pn:0,yk:0,c:[],b:0,t:2,n:2,d:[0,0,0,0,0],z:[0,0,0,0,0],bo:[0,0,0,0,0,0],oz:0,vi:1,m:'sor',g:13,f:12,k:[0,0,0,0,0,0],ses:1,mu:1,h:[0,1,0]},t=2,wet=0,nur=0,nq=0,dim=0,ram=0,av=0,yag=0,cnt=12,dar=0,yan=[0,0,0,0,0],su=.14,sv=0,cal=0,eg=0,ev=0,zm=0,gp=0,hz=0,hs=1,hy=1,K=[0,0],Kt=[0,0],T=20,rip=0,last=0;
+let S={krY:0,cin:0,ez:[0,0,0],bi:0,bh:'',kal:1,s:[],gs:[],il:'',gun:'',bas:0,dun:[],gz:0,gc:'',kl:0,kr:0,kg:0,kt:0,kb:0,pn:0,yk:0,c:[],b:0,t:2,n:2,d:[0,0,0,0,0],z:[0,0,0,0,0],bo:[0,0,0,0,0,0],oz:0,vi:1,m:'sor',g:13,f:12,k:[0,0,0,0,0,0],ses:1,mu:1,h:[0,1,0]},t=2,wet=0,nur=0,nq=0,dim=0,ram=0,av=0,yag=0,cnt=12,dar=0,yan=[0,0,0,0,0],su=.14,sv=0,cal=0,eg=0,ev=0,zm=0,gp=0,hz=0,hs=1,hy=1,K=[0,0],Kt=[0,0],T=20,rip=0,last=0;
 const top_=()=>S.k.reduce((a,b)=>a+b,0),sahne=()=>S.b==1?4:S.m=='soru'?acik()[0]?.[0]??S.t:S.t,avz=()=>S.f;
 const cv=$('c'),gl=cv.getContext('webgl',{antialias:false,alpha:false,powerPreference:'high-performance'});let U=null,q=Math.min(devicePixelRatio||1,1.6);
 const lerp=(a,b,k)=>a+(b-a)*k;
@@ -360,7 +360,7 @@ const loop=n=>{step(n);if(!still)requestAnimationFrame(loop);else on=0},kick=()=
 // arayüz
 const AR='M2 52V21C2 11 9 4 18 0C27 4 34 11 34 21V52Z',GR=[['#27468f','#8a7fb8','#f6b9ab'],['#2f7fc4','#8cc4dd','#e4f4f2'],['#5d9ac0','#e8cf9d','#ffc266'],['#4b3a86','#c4557a','#ff9a5c'],['#0a1230','#1c2f68','#4a6cb0'],['#050a20','#142253','#7a6fae']];
 const kemer=(it,sec)=>{$('nav').innerHTML=it.map((o,i)=>`<button data-i="${i}" aria-pressed="${i==sec}" aria-label="${o.a}" class="${o.ok?'ok':''}"><svg viewBox="0 0 36 52" aria-hidden="true"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="0" y2="1">${GR[o.g].map((c,j)=>`<stop offset="${j*.5}" stop-color="${c}"/>`).join('')}</linearGradient><linearGradient id="r${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98a" stop-opacity=".82"/><stop offset=".5" stop-color="#fff3cf"/></linearGradient><clipPath id="k${i}"><path d="${AR}"/></clipPath></defs><path d="${AR}" fill="url(#g${i})"/><g clip-path="url(#k${i})"><g class="dol"><path class="dalga" d="M-18 4q4.500-4 9 0t9 0t9 0t9 0t9 0t9 0t9 0V60H-18Z" fill="url(#r${i})"/></g></g><path class="cer" d="${AR}"/></svg><span>${o.n}<small>${o.s}</small></span></button>`).join('')};
-const nav=()=>{const it=V.map((n,i)=>({n,s:Z[i],ok:S.d[i],gec:!S.d[i]&&i<S.n,a:`${n} ${Z[i]}${S.d[i]?', kılındı':S.z[i]==1?', kazaya yazıldı':i<S.n?', vakti çıktı':''}`,g:i})),N=$('nav');
+const nav=()=>{const it=V.map((n,i)=>({n,s:Z[i],ok:S.d[i],gec:!S.d[i]&&i<S.n,a:`${n} ${Z[i]}${S.d[i]?', kılındı':S.z[i]==1?', kazaya yazıldı':S.z[i]==2?', kazası kılındı':i<S.n?', vakti çıktı':''}`,g:i})),N=$('nav');
  const sec=S.m=='soru'&&acikVar()?acik()[0][1]?-1:acik()[0][0]:S.t;if(!N.children.length)kemer(it,sec);else[...N.children].forEach((b,i)=>{b.setAttribute('aria-pressed',i==sec);b.classList.toggle('ok',!!it[i].ok);b.classList.toggle('gec',!!it[i].gec);b.setAttribute('aria-label',it[i].a)})};
 let ses=null;const sesle=(f,...a)=>{if(S.ses&&ses)ses[f](...a)};
 const buzz=n=>{try{navigator.vibrate?.(n)}catch{}},gec=(uz=1.15)=>{gp=1;hz=.001;hs=uz;hy=-hy;agir=1;kabar()};let agir=0,eski='';
@@ -390,9 +390,10 @@ const mini=()=>`<svg viewBox="-2 -2 54 84" aria-hidden="true"><rect x="-2" y="-2
 const acik=()=>S.oz||!S.il?[]:[...S.dun.map(i=>[i,1]),...[0,1,2,3,4].filter(i=>i<S.n&&i>=S.bas&&!S.d[i]&&!S.z[i]).map(i=>[i,0])],acikVar=()=>acik().length>0;
 const sorMu=()=>acikVar()&&(S.dun.length||S.d[S.t]||S.n==.5||S.t==4&&S.n==4);
 const cevap=kildi=>{const[i,dun]=acik()[0];S.sonC=[i,dun,kildi];if(dun){S.dun.shift();if(kildi)ekle(i);else{S.bo[i]++;if(i==4&&S.vi)S.bo[5]++}}else if(kildi){S.d[i]=1;ekle(i)}else yaz(i);
- buzz(12);if(kildi)sesle('isik');if(!acikVar()){S.m='cevap';setTimeout(()=>{if(S.m=='cevap'){S.sonC=0;S.m=hal(S.t);gec();ui()}},5000)}else gec();ui()};
+ buzz(12);if(kildi)sesle('isik');if(!acikVar()){S.m='cevap';setTimeout(()=>{if(S.m=='cevap'){S.sonC=0;yetis();S.m=hal(S.t);gec();ui()}},5000)}else gec();ui()};
 const cevapGeri=()=>{const[i,dun,k]=S.sonC;S.sonC=0;if(dun){S.dun.unshift(i);if(k)cik(i);else{S.bo[i]=Math.max(0,S.bo[i]-1);if(i==4&&S.vi)S.bo[5]=Math.max(0,S.bo[5]-1)}}else if(k){S.d[i]=0;cik(i)}else silz(i);S.m='soru';gec();ui()};
-const ozBit=()=>{S.oz=0;S.dun=[];S.bas=Math.ceil(S.n);S.m=hal(S.t)};
+let gecik=0;const yetis=()=>{if(gecik&&(S.m!='sor'||S.z[S.t]||S.t>=S.n)){gecik=0;S.t=Math.ceil(S.n);return 1}gecik=gecik&&S.t<S.n?1:0};
+const ozBit=()=>{S.oz=0;if(S.ozB&&S.ozB[0]==S.gun)S.dun=S.ozB[1];else{S.dun=[];S.bas=Math.ceil(S.n)}S.ozB=0;S.m=hal(S.t)};
 const ac=()=>{S.kl=S.gz=S.b=0;S.m=hal(S.t)};
 // kılınan namazın yıldızı: düğmeden kapıya yükselir, orada parlar, sonra panodaki yerine iner
 let ucan=null,dunT=0;const ucur=(renk,dugme)=>{ucan?.remove();ucan=null;if(still||!dugme)return;
@@ -408,7 +409,7 @@ const dus=(renk,dugme)=>{ucan?.remove();ucan=null;if(still||!dugme)return;const 
 const UC=2100,basilan=()=>{const b=[...$('is').children].find(b=>/ıldım|kılmıştım/.test(b.textContent))?.getBoundingClientRect();return b&&{x:b.left+b.width/2,y:b.top+b.height/2}};
 const isik=()=>{ani=1;buzz([14,50,24]);nq=6.2;hz=.001;hs=2.4;hy=-hy;agir=1;nefes()};
 const bilSil=()=>navigator.serviceWorker?.getRegistration?.().then(k=>k?.getNotifications?.()).then(l=>l?.forEach(b=>b.close())).catch(()=>{});
-const bitti=()=>{bilSil();S.uzun=0;const yer=basilan();if(S.kl)S.kl=3;ekle(S.t);sozSec(S.t);isik();silz(S.t);S.d[S.t]=1;S.m='oldu';S.yeni=1;ui();S.yeni=0;clearTimeout(dunT);dunT=setTimeout(()=>{if(S.m=='oldu'&&!S.b){if(acikVar())S.m='soru',gec();ui()}},8000);dus(CR[S.t],yer)};
+const bitti=()=>{bilSil();S.uzun=0;const yer=basilan();if(S.kl)S.kl=3;ekle(S.t);sozSec(S.t);isik();silz(S.t);S.d[S.t]=1;S.m='oldu';S.yeni=1;ui();S.yeni=0;clearTimeout(dunT);dunT=setTimeout(()=>{if(S.m=='oldu'&&!S.b){const y=yetis();if(y){S.m=hal(S.t);gec()}if(acikVar())S.m='soru',gec();ui()}},8000);dus(CR[S.t],yer)};
 // kısa sözler: [anlamı, kaynak, varsa yalnız hangi vakitlerde]. Metinler kelimesi kelimesine çeviri değil, kısa anlamdır.
 const SZ=[
  ['Sabırla ve namazla yardım dileyin.','Bakara 45'],
@@ -454,25 +455,25 @@ const SZ=[
 // her vakte bir söz: önce o vakte ait olanlar, sonra sıradakiler. Hepsi okunmadan aynı söz dönmez, geri alınca söz değişmez.
 const sozSec=i=>{if(S.s[i]!=null)return;const uy=()=>{const a=SZ.map((x,j)=>j).filter(j=>!S.gs.includes(j)&&(!SZ[j][2]||SZ[j][2].includes(i)));return a.find(j=>SZ[j][2])??a[0]};let j=uy();if(j==null){S.gs=S.gs.slice(-8);j=uy()}S.gs.push(j);S.s[i]=j};
 const kalanK=()=>S.kr+S.bo.reduce((a,b)=>a+b,0);
-const siradaki=()=>{const i=S.bo.findIndex(Boolean);return i<0?S.kg%5:i};
-const kaza=i=>{const yer=S.b?null:basilan();S.kb=S.bo[i]>0?2:1;S.zg=0;if(S.kb==2){S.bo[i]--;if(S.z[i]==1&&!S.bo[i]){S.z[i]=2;S.zg=1}}S.k[i]++;S.kt=i;S.kg++;S.krD=S.kb==1&&S.kr>0?1:0;S.kr-=S.krD;ekle(5);if(S.c.length==PB)isik();else{buzz(14);sesle('isik')}ui();ucur(CR[5],yer)};
-const kazaGeri=()=>{const i=S.kt;S.k[i]--;S.kg--;S.kr+=S.krD;cik(5);if(S.kb==2)S.bo[i]++;if(S.zg){S.z[i]=1;S.zg=0}S.kb=0;nq=0;ui()};
+const siradaki=()=>{const i=S.bo.findIndex(Boolean);return i<0?S.kg%(5+S.vi):i};
+const kaza=i=>{const yer=S.b?null:basilan();S.kb=S.bo[i]>0?2:1;S.zg=0;if(S.kb==2){S.bo[i]--;if(S.z[i]==1&&!S.bo[i]){S.z[i]=2;S.zg=1}}S.k[i]++;S.kt=i;S.kg++;S.krD=S.kb==1&&S.kr>0?1:0;S.kr-=S.krD;S.krY+=S.krD;ekle(5);if(S.c.length==PB)isik();else{buzz(14);sesle('isik')}ui();ucur(CR[5],yer)};
+const kazaGeri=()=>{const i=S.kt;S.k[i]--;S.kg--;S.kr+=S.krD;S.krY-=S.krD;cik(5);if(S.kb==2)S.bo[i]++;if(S.zg){S.z[i]=1;S.zg=0}S.kb=0;nq=0;ui()};
 let dugE='',kilT=0,suT=0;const kalk=()=>{S.kl=0;rip=T+.3;buzz(12);go('abdest',1);clearTimeout(suT);suT=setTimeout(()=>{if(S.m=='abdest')go('namaz',1)},6000)};
 function ui(){const m=S.m,b=S.b,B=[],iste=()=>B.push(['Kalkıyorum',kalk,'ana'],['Kıldım',bitti,'iki']);let h=V[S.t],p='',R=[],ip='',bl=null;
  if(b==1){const n=S.c.length,i=siradaki();h='Defterim';p=kalanK()?`${sayi(kalanK())} vakit kaza kaldı`:n>=PB?'Pano tamamlandı':n?`Bu panoda ${n} yıldız var`:'İlk namazınla ilk yıldız konacak';ip=S.kb?`${KA[S.kt]} kazası kılındı`:kalanK()?`Sıradaki kaza: ${KA[i].toLocaleLowerCase('tr')}, ${KR[i]} rekât`:'Yazılı kazan yok';
   B.push(['Kaza kıldım',()=>kaza(i),'iki'],S.kb?['Geri al',kazaGeri,'met']:['Ne kadar kazam var?',()=>{hesap();$('hes').showModal()},'met'])}
- else if(S.oz){p='Bu günlerin namazı kaza edilmez';B.push(['Özür günüm bitti',()=>{ozBit();ui()},'iki'])}
+ else if(S.oz){p='Bu günlerin namazı kaza edilmez';ip='Bitince önce gusül abdesti al.';B.push(['Özür günüm bitti',()=>{ozBit();ui()},'iki'])}
  else if(m=='soru'&&acikVar()){const[i,dun]=acik()[0];h=(dun?'Dün ':'')+(dun?V[i].toLocaleLowerCase('tr'):V[i]);p='Kıldın mı?';B.push(['Vaktinde kılmıştım',()=>cevap(1),'ana'],['Kazaya yaz',()=>cevap(0),'iki'])}
- else if(m=='cevap'&&S.sonC){h='Yazıldı';p=V[S.sonC[0]]+(S.sonC[2]?' vaktinde kılındı':' kazaya eklendi');B.push(['Devam',()=>{S.sonC=0;S.m=hal(S.t);gec();ui()},'ana'],['Geri al',cevapGeri,'met'])}
+ else if(m=='cevap'&&S.sonC){h='Yazıldı';p=V[S.sonC[0]]+(S.sonC[2]?' vaktinde kılındı':' kazaya eklendi');B.push(['Devam',()=>{S.sonC=0;yetis();S.m=hal(S.t);gec();ui()},'ana'],['Geri al',cevapGeri,'met'])}
  else if(m=='dondu'){p='Kıldın mı?';B.push(['Kıldım',bitti,'ana'],['Henüz değil',()=>go('sor'),'iki'])}
  else if(m=='sor'&&S.t<S.n){R=RK[S.t].filter(x=>x[1]=='farz');if(S.z[S.t]==2){p='Kazası kılındı';if(S.kb&&S.kt==S.t)B.push(['Geri al',kazaGeri,'met'])}else if(S.z[S.t]){p='Kazaya yazıldı';B.push(['Kazasını kıldım',()=>kaza(S.t),'ana'],['Geri al',()=>{silz(S.t);ui()},'met'])}
-  else{p='Vakti çıktı';B.push(['Vaktinde kılmıştım',bitti,'ana'],['Kazaya yaz',()=>{yaz(S.t);buzz(12);ui()},'iki'])}}
+  else{p='Vakti çıktı';B.push(['Vaktinde kılmıştım',bitti,'ana'],['Kazaya yaz',()=>{yaz(S.t);buzz(12);ui();clearTimeout(dunT);dunT=setTimeout(()=>{if(gecik&&S.m=='sor'&&!S.b&&yetis()){S.m=hal(S.t);gec();ui()}},5000)},'iki'])}}
  else if(m=='sor'&&S.t>S.n){p=`Vakti ${Z[S.t]}’${deEki(Z[S.t])} girecek`;R=RK[S.t]}
- else if(m=='sor'){p=KAL[S.t];R=RK[S.t];if(S.uzun)ip='Hoş geldin. Bugünden devam edelim.';else if(!S.pn&&!S.c.length)ip='Kılınca “Kıldım”a dokun, hepsi bu.';if(S.t==1&&new Date().getDay()==5)R=[],ip='Bugün cuma. Camide cumayı kılarsan öğlenin yerine geçer.';iste()}
+ else if(m=='sor'){p=KAL[S.t];R=RK[S.t];if(S.uzun)ip='Hoş geldin. Bugünden devam edelim.';else if(!S.pn&&!S.c.length)ip='Kılınca “Kıldım”a dokun, hepsi bu.';if(S.t==1&&new Date().getDay()==5)ip='Bugün cuma. Camide cumayı kılarsan öğlenin yerine geçer.';iste()}
  else if(m=='abdest'||m=='namaz'){if(m=='abdest')h='Abdest';else R=RK[S.t];p='Telefonu bırak, dönünce sorarım';B.push(['Kıldım',bitti,'ana'],['Geri',()=>go('sor'),'met'])}
  else{const kc=S.d.filter(Boolean).length;if(S.yeni){h='Allah kabul etsin';p=kc==5?'Bugün beş vakti de kıldın':kc>1?`Bugün ${kc} vakit kıldın`:'Bugünün ilk vakti'}else p=S.t==S.n?(S.t<4?`Kılındı. Sıradaki ${V[S.t+1].toLocaleLowerCase('tr')}, ${Z[S.t+1]}`:'Kılındı. Bugün tamam, sıradaki sabah'):'Kılındı';B.push(['Geri al',()=>{S.d[S.t]=0;cik(S.t);nq=0;go('sor')},'met'])}
  const sz=!b&&!S.oz&&m=='oldu'?SZ[S.s[S.t]]:null;$('soz').hidden=!sz;if(sz)$('soz').innerHTML=`${sz[0]}<cite>${sz[1]}</cite>`;
- const kv=!b&&!S.oz&&m=='sor'&&S.t==S.n;$('yol').hidden=!kv;
+ const kv=!b&&(S.oz||m=='sor'||m=='oldu'&&!S.yeni);$('yol').hidden=!kv;
  $('h').textContent=h;$('h').className=S.kl||S.gz?'saat':h.length>15?'cok':h.length>12?'uzun':'';$('p').textContent=p;
  $('rek').innerHTML=R.map(([n,a,f])=>`<li class="${f||a=='farz'||a=='vitir'||a=='kazaya yazılı'?'':'so'}"><b>${n}</b>${a}</li>`).join('');$('rek').hidden=!R.length;$('ipu').textContent=ip;$('ipu').hidden=!ip;$('bil').hidden=!bl;if(bl)$('bil').innerHTML=(bl[2]?mini():`<svg viewBox="0 0 36 52" aria-hidden="true"><path d="${AR}" fill="${CR[S.t]}"/><path d="M8 52V24C8 17 12 12 18 9C24 12 28 17 28 24V52Z" fill="#ffe9c4"/></svg>`)+`<span class="ic"><b>${bl[0]}</b><span>${bl[1]}</span></span>`;const pa=b==1;$('pano').hidden=!pa;$('alt').style.marginTop=pa?'0':'';if(pa)pano();$('rek').className=R.length>3?'dar':'';
  const yeniB=B.map(x=>x[0]).join('|'),degis=yeniB!=dugE;dugE=yeniB;$('is').replaceChildren(...B.map(([n,f,c])=>{const b=document.createElement('button');b.textContent=n;b.onclick=f;if(c)b.className=c;return b}));
@@ -507,7 +508,7 @@ const DR_={ayakta:[98,22,96,42,92,64,98,84,95,84,97,116,95,147,108,147],tekbir:[
  ruku:[151,76,130,78,121,98,103,115,88,80,95,113,95,147,108,147],rukuK:[139,54,122,64,120,88,107,106,87,84,98,115,95,147,108,147],secde:[131,137,115,124,101,134,117,147,76,108,90,144,54,147,49,141],secdeK:[122,137,107,126,98,143,114,147,72,122,92,145,56,147,51,142],otur:[92,72,88,92,90,114,107,132,80,133,116,143,78,147,71,140],oturK:[92,74,88,94,91,115,106,133,80,136,116,143,76,147,66,147]};
 const ADM=[
  {h:'Hazırlık',p:'ayakta',ab:1},
- {h:'Niyet',p:'ayakta',m:()=>`Kıbleye dön ve hangi namazı kılacağını kalbinden geçir. Örneğin: “Bugünkü ${V[S.t].toLocaleLowerCase('tr')} namazının farzını kılmaya niyet ettim.”`},
+ {h:'Niyet',p:'ayakta',m:()=>`Kıbleye dön ve hangi namazı kılacağını kalbinden geçir. Örneğin: “Bugünkü ${V[S.t].toLocaleLowerCase('tr')} namazının farzını kılmaya niyet ettim.” ${KR[S.t]==2?'Sabahın farzı iki rekâttır.':`${VC_[S.t]} farzı ${KR[S.t]==3?'üç':'dört'} rekâttır. Önce iki rekâtı öğrenelim, kalanı en sonda.`}`},
  {h:'Başlama tekbiri',p:'tekbir',m:k=>`Ellerini ${k?'omuz':'kulak'} hizasına kaldır ve söyle. Namaz başladı.`,o:['tek']},
  {h:'Ayakta duruş',p:'kiyam',m:k=>k?'Sağ elini sol elinin üstüne koy, göğsünün üzerinde tut. Gözün secde yerinde olsun.':'Sağ elinle sol bileğini tut, göbeğinin altında bağla. Gözün secde yerinde olsun.',o:['sub']},
  {h:'Fâtiha ve bir sure',p:'kiyam',m:()=>'Önce “Eûzü billâhi mineşşeytânirracîm” de, sonra Fâtiha’yı oku ve içinden âmin de. Ardından kısa bir sure oku, burada Kevser var.',s:[0,2]},
@@ -520,7 +521,7 @@ const ADM=[
  {h:'Salavatlar',p:'otur',m:()=>'Oturduğun yerde devam et.',o:['sal','bar']},
  {h:'Dua',p:'otur',m:()=>'Selamdan önce bu duayı oku.',o:['rab']},
  {h:'Selam',p:'otur',sl:1,m:()=>'Başını önce sağa, sonra sola çevir ve her birinde söyle. Namaz tamamlandı.',o:['sel']},
- {h:()=>`${V[S.t]} kaç rekât?`,p:'ayakta',m:()=>{const n=KR[S.t],v=VC_[S.t];return n==2?`${v} farzı iki rekâttır, tam da öğrendiğin gibi.`:`${v} farzı ${n==3?'üç':'dört'} rekâttır. İkinci rekâtta yalnız Tahiyyat’ı okuyup kalk. ${n==3?'Üçüncü rekâtta':'Üçüncü ve dördüncü rekâtlarda'} yalnız Fâtiha oku. Salavatlar, dua ve selam son oturuştadır.`},m2:'Camide imama uyunca Fâtiha ve sureyi okumazsın, imamı dinlersin. Sünnetlerde ve vitirde küçük farklar vardır.'}];
+ {h:()=>`${V[S.t]} kaç rekât?`,p:'ayakta',m:()=>{const n=KR[S.t],v=VC_[S.t];return n==2?`${v} farzı iki rekâttır, tam da öğrendiğin gibi.`:`${v} farzı ${n==3?'üç':'dört'} rekâttır. İkinci rekâtta yalnız Tahiyyat’ı okuyup kalk. ${n==3?'Üçüncü rekâtta':'Üçüncü ve dördüncü rekâtlarda'} yalnız Fâtiha oku. Salavatlar, dua ve selam son oturuştadır.`},m2:'Camide imama uyunca Fâtiha ve sureyi okumazsın, imamı dinlersin. Sünnetlerin her rekâtında Fâtiha’dan sonra sure de okunur. Vitirde ayrıca Kunut duaları var, o henüz burada anlatılmıyor.'}];
 const VC_=['Sabahın','Öğlenin','İkindinin','Akşamın','Yatsının'];
 let oy='n',oi=0,oa=-1,gizli=null,PZ=DR_.ayakta.slice(),pzT=0,slT=0;const kad_=()=>S.cin==1,poz=a=>DR_[kad_()&&DR_[a+'K']?a+'K':a];
 const fig=(q,bas=0)=>{const g=$('figu');if(!g)return;const[a,b,c,d,e,f,h,i,j,k,l,m,n,o,x,y]=q;g.innerHTML=`<path d="M${j} ${k}L${l} ${m}L${n} ${o}L${x} ${y}" stroke-width="15"/><path d="M${c} ${d}Q${(c+j)/2-3} ${(d+k)/2} ${j} ${k}" stroke-width="23"/><path d="M${c} ${d+3}L${e} ${f}L${h} ${i}" stroke="#ffd58a" stroke-width="9"/><circle cx="${a+bas}" cy="${b}" r="12" fill="#fff3d2" stroke="none"/>`};
@@ -529,7 +530,7 @@ const gecis=(hedef,ara)=>{cancelAnimationFrame(pzT);clearTimeout(slT);if(still){
 const selam=()=>{let i=0;const f=()=>{if(!$('og').open||oy!='n'||!ADM[oi].sl||still)return;fig(PZ,[7,0,-7,0][i++%4]);slT=setTimeout(f,900)};slT=setTimeout(f,900)};
 const okuma=(x,ad)=>`<section class="oku">${ad?`<h3>${ad}</h3>`:''}<p class="ok_">${x[1]}</p><p class="ar" lang="ar" dir="rtl">${x[0]}</p><p class="an">${x[2]}</p></section>`;
 const ogr=yeni=>{const G=$('ogi'),s=oy=='s';$('on').setAttribute('aria-pressed',!s);$('os').setAttribute('aria-pressed',s);$('fg').hidden=s;let B=[];
- if(!s){const a=ADM[oi],k=kad_();G.innerHTML=`<h2>${typeof a.h=='string'?a.h:a.h()}</h2>`+(a.ab?`<div id="cin" role="group" aria-label="Tarif kime göre olsun?"><button aria-pressed="${!k}">Erkek</button><button aria-pressed="${k}">Kadın</button></div><p>Temiz bir yer, örtünmüş bir beden ve abdest gerekir. Abdest sırası:</p><ol><li>Niyet et, besmele çek, ellerini yıka</li><li>Ağzına ve burnuna su ver</li><li><b>Yüzünü yıka</b></li><li><b>Kollarını dirseklerinle birlikte yıka</b></li><li><b>Islak elinle başını mesh et</b>, kulaklarını ve enseni sil</li><li><b>Ayaklarını topuklarınla birlikte yıka</b></li></ol><p>Yıkamalar üçer kez, mesh bir kezdir. Koyu yazılı dördü farzdır.</p>`:`<p>${a.m(k)}</p>`)+(a.o||[]).map(x=>okuma(OK[x].slice(1),OK[x][0])).join('')+(a.s||[]).map(i=>okuma([0,1,2].map(j=>SUR[i].a.map(x=>x[j]).join(j?j==2?'. ':', ':' ۝ ')),SUR[i].ad)).join('')+(a.m2?`<p>${a.m2}</p>`:'')+(oi==0||oi==ADM.length-1?'<p class="not">Burası prova yeridir, namazda telefonu kenara koy. Tarif Hanefî uygulamasıdır. Metinleri henüz bir din görevlisi okumadı.</p>':'');
+ if(!s){const a=ADM[oi],k=kad_();G.innerHTML=`<h2>${typeof a.h=='string'?a.h:a.h()}</h2>`+(a.ab?`<div id="cin" role="group" aria-label="Tarif kime göre olsun?"><button aria-pressed="${!k}">Erkek</button><button aria-pressed="${k}">Kadın</button></div><p>Vakit girmiş olmalı. Temiz bir yer, bedeni örten temiz bir kıyafet ve abdest gerekir. Abdest sırası:</p><ol><li>Niyet et, besmele çek, ellerini yıka</li><li>Ağzına ve burnuna su ver</li><li><b>Yüzünü yıka</b></li><li><b>Kollarını dirseklerinle birlikte yıka</b></li><li><b>Islak elinle başını mesh et</b>, kulaklarını ve enseni sil</li><li><b>Ayaklarını yanlardaki bilek çıkıntılarıyla birlikte yıka</b></li></ol><p>Yıkamalar üçer kez, mesh bir kezdir. Koyu yazılı dördü farzdır.</p>`:`<p>${a.m(k)}</p>`)+(a.o||[]).map(x=>okuma(OK[x].slice(1),OK[x][0])).join('')+(a.s||[]).map(i=>okuma([0,1,2].map(j=>SUR[i].a.map(x=>x[j]).join(j?j==2?'. ':', ':' ۝ ')),SUR[i].ad)).join('')+(a.m2?`<p>${a.m2}</p>`:'')+(oi==0||oi==ADM.length-1?'<p class="not">Burası prova yeridir, namazda telefonu kenara koy. Tarif Hanefî uygulamasıdır. Metinleri henüz bir din görevlisi okumadı.</p>':'');
   if(a.ab)[...$('cin').children].forEach((b,i)=>b.onclick=()=>{S.cin=i;sakla();ogr()});
   $('nok').innerHTML=ADM.map((_,i)=>`<i class="${i<=oi?'y':''}"></i>`).join('');$('nok').setAttribute('aria-label',`${oi+1}. adım, toplam ${ADM.length}`);
   B=[oi?['Geri',()=>{oi--;ogr(1)},'iki']:0,oi<ADM.length-1?[oi?'Sonraki':'Başlayalım',()=>{oi++;sesle('isik');ogr(1)},'ana']:['Bitti',()=>$('og').close(),'ana']];if(yeni){gecis(poz(a.p),a.ara&&poz(a.ara));if(a.sl)selam()}}
@@ -546,7 +547,7 @@ const kadran=()=>{const k=kible(),c=k.c||['kuzey',0],yon=bak??c[1],q=fark(k.y,yo
  const ci=(ad,az)=>{const[x,y]=kon(fark(az,yon),96);return ad=='güneş'?`<circle cx="${x}" cy="${y}" r="13" fill="#ffc861"/>`:ad=='ay'?`<path transform="translate(${x} ${y})" d="M4-12A12.500 12.500 0 1 0 12 6A10 10 0 0 1 4-12Z" fill="#fdf3d8"/>`:`<path transform="translate(${x} ${y})" d="${yld(12,.35)}" fill="#fdf3d8"/>`};
  $('kad').className=tam?'tam':'';$('kad').innerHTML=`<svg viewBox="0 0 240 240" role="img" aria-label="Kıble ${Math.round(Math.abs(q))} derece ${q>0?'sağda':'solda'}"><circle cx="120" cy="120" r="96" fill="#0d1431" stroke="#ffffff40" stroke-width="1.500"/><path d="M120 12v12" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/>${ci(...c)}<g class="ku" transform="rotate(${q.toFixed(1)} 120 120)"><path d="M120 112V74" stroke="#ffd98a" stroke-width="2.500" stroke-linecap="round"/><g transform="translate(103 24)"><path d="${AR}" transform="scale(.95)" fill="${tam?'#ffe9b0':'#ffd98a'}"/></g></g><circle cx="120" cy="120" r="5" fill="#fff"/></svg>`;
  $('kbp').textContent=bak!=null?(tam?'Kıble tam önünde':`${Math.round(Math.abs(q))} derece ${q>0?'sağa':'sola'} dön`):k.c?kibYaz(k):'Gökte yol gösteren yok, kuzeye göre bak';
- $('kbn').textContent=bak!=null?'Telefonu yere paralel tut, metalden ve mıknatıslı kılıftan uzaklaştır.':c[0]=='kuzey'?'Çizginin ucu kuzeydir. Yakında cami varsa ona uy.':`${c[0]=='güneş'?'Güneşe doğru dön ama ona bakma':c[0]=='ay'?'Aya doğru dön':'Kutup Yıldızı’na doğru dön'}, kapı kıbleyi gösterir. Kolunu uzatınca bir yumruk yaklaşık 10 derece eder.`;
+ $('kbn').textContent=bak!=null?'Telefonu yere paralel tut, metalden ve mıknatıslı kılıftan uzaklaştır.':c[0]=='kuzey'?'Çizginin ucu kuzeydir. Yakında cami varsa ona uy.':`Kadranın üstü ${c[0]=='güneş'?'güneşin':c[0]=='ay'?'ayın':'Kutup Yıldızı’nın'} yönüdür, kapı kıbleyi gösterir. Kolunu uzatınca bir yumruk yaklaşık 10 derece eder.${c[0]=='güneş'?' Güneşe doğrudan bakma.':''}`;
  if(tam&&!uyar)buzz(30);uyar=tam};
 const pus=e=>{let h=e.webkitCompassHeading;if(h==null){if(!e.absolute||e.alpha==null)return;h=360-e.alpha}if(e.webkitCompassAccuracy<0)return;const y=mod(h+SAP,360);bak=bak==null?y:mod(bak+fark(y,bak)*.25,360);$('kbo').hidden=true;kadran()};
 const pusAc=()=>{for(const a of['deviceorientation','deviceorientationabsolute'])addEventListener(a,pus)},DO_=window.DeviceOrientationEvent;
@@ -554,12 +555,12 @@ $('kib').onclick=()=>{bak=null;uyar=0;$('kbo').hidden=!DO_||!(navigator.maxTouch
 $('kbo').onclick=()=>{const y=()=>{$('kbo').hidden=true;$('kbn').textContent='Pusulaya ulaşılamadı. Yukarıdaki tarif geçerli.'};const ac=()=>{pusAc();setTimeout(()=>{if(bak==null&&$('kb').open)y()},2500)};DO_.requestPermission?DO_.requestPermission().then(r=>r=='granted'?ac():y()).catch(y):ac()};
 $('kbt').onclick=()=>$('kb').close();$('kb').onclose=()=>{for(const a of['deviceorientation','deviceorientationabsolute'])removeEventListener(a,pus)};
 const sayi=n=>Math.round(n).toLocaleString('tr-TR');
-let kalan=0;function hesap(){const y=Math.max(0,Math.min(80,+$('yil').value||0)),o=+$('oran').value,mu=Math.max(0,Math.min(15,+$('muaf').value||0)),g=y*365.25*o*(1-mu/30.44);kalan=g*(5+S.vi);const yy=kalan/5/365.25;S.h=[$('yil').value,$('oran').value,$('muaf').value];
- $('sonuc').innerHTML=g<1?'Bu hesaba göre kaza çıkmıyor.':`<b>Yaklaşık ${sayi(kalan)} vakit</b>Günde 5 kaza kılarsan ${yy>=1?`${yy.toLocaleString('tr-TR',{maximumFractionDigits:1})} yılda`:`${Math.ceil(yy*12)} ayda`} tamamlanır. ${S.vi?'Hanefî uygulamasına göre vitir de hesaba girer.':''}`}
-for(const i of['yil','oran','muaf'])$(i).oninput=hesap;let hDeg=0;for(const i of['yil','oran','muaf'])$(i).addEventListener('input',()=>hDeg=1);$('tamam').onclick=()=>{if(hDeg)S.kr=Math.round(kalan);hDeg=0;$('hes').close();ui()};
+let kalan=0;function hesap(){const y=Math.max(0,Math.min(80,+$('yil').value||0)),o=+$('oran').value,mu=Math.max(0,Math.min(15,+$('muaf').value||0)),g=y*365.25*o*(1-mu/30.44);kalan=g*(5+S.vi);const yy=g/365.25;S.h=[$('yil').value,$('oran').value,$('muaf').value];
+ $('sonuc').innerHTML=g<1?'Bu hesaba göre kaza çıkmıyor.':`<b>Yaklaşık ${sayi(kalan)} vakit</b>Her gün bir günlük kaza kılarsan ${yy>=1?`${yy.toLocaleString('tr-TR',{maximumFractionDigits:1})} yılda`:`${Math.ceil(yy*12)} ayda`} tamamlanır. ${S.vi?'Hanefî uygulamasına göre vitir de hesaba girer.':''}`}
+for(const i of['yil','oran','muaf'])$(i).oninput=hesap;let hDeg=0;for(const i of['yil','oran','muaf'])$(i).addEventListener('input',()=>hDeg=1);$('tamam').onclick=()=>{if(hDeg)S.kr=Math.max(0,Math.round(kalan)-S.krY);hDeg=0;$('hes').close();ui()};
 const sesAc=()=>{if((S.ses||S.mu)&&!ses){const C=window.AudioContext||window.webkitAudioContext;if(C){ses=sesKur(new C());sesDurum()}}ses?.c.resume?.()};
 addEventListener('pointerdown',sesAc);addEventListener('keydown',sesAc);
-$('ses').onclick=()=>{for(const[i,k]of[['a-ses','ses'],['a-ozr','oz']]){$(i).checked=!!S[k];$(i).onchange=e=>{S[k]=e.target.checked?1:0;if(k=='ses')S.mu=S.ses;else if(!S.oz)ozBit();else S.dun=[];S.gz=S.kl=0;sesAc();ui()}}$('a-bi').checked=!!S.bi;$('a-il').value=S.il;$('ay').showModal()};$('ayt').onclick=()=>$('ay').close();$('def').onclick=()=>{S.b=S.b?0:1;S.yk=S.kb=0;S.m=hal(S.t);nq=0;gec();ui()};$('bil').onclick=()=>{};
+$('ses').onclick=()=>{for(const[i,k]of[['a-ses','ses'],['a-ozr','oz']]){$(i).checked=!!S[k];$(i).onchange=e=>{S[k]=e.target.checked?1:0;if(k=='ses')S.mu=S.ses;else if(!S.oz)ozBit();else{S.ozB=[S.gun,S.dun];S.dun=[]}S.gz=S.kl=0;sesAc();ui()}}$('a-bi').checked=!!S.bi;$('a-il').value=S.il;$('ay').showModal()};$('ayt').onclick=()=>$('ay').close();$('def').onclick=()=>{S.b=S.b?0:1;S.yk=S.kb=0;S.m=hal(S.t);nq=0;gec();ui()};$('bil').onclick=()=>{};
 for(const d of[$('ay'),$('hes'),$('kb'),$('og')])d.addEventListener('click',e=>{if(e.target==d)d.close()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){ses?.c.suspend();MZ.dur();OZ.dur();NF_.pause()}else if(ses){ses.c.resume();sesDurum()}});
 const calka=(g,y)=>{if(still||S.b||S.m=='namaz')return;cal=Math.min(1,cal+g);ev+=y*g*1.1;kick()};let x0=null,xs=0;cv.onpointerdown=e=>{x0=[e.clientX,e.clientY,Kt[0],Kt[1]];xs=e.clientX;calka(.55,e.clientX<innerWidth/2?-1:1);sesle('isik');buzz(8)};
@@ -584,7 +585,7 @@ const bilAc=async ac=>{try{if(!ac){S.bi=0;S.bh='';sakla();const a=await abn(0);i
   bilYaz('Açılıyor');if(await Notification.requestPermission()!='granted')throw 0;await yolla(await abn(1),bilListe());S.bi=1;S.bh=bilIz();sakla();bilYaz()}
  catch(e){S.bi=0;$('a-bi').checked=false;bilYaz(e===0?'Telefon ayarlarından bu uygulamanın bildirimine izin ver':'Bağlanamadı, biraz sonra yeniden dene')}};
 $('bi-s').hidden=!bilVar();$('a-bi').onchange=e=>bilAc(e.target.checked);
-const SK='namaz-1',KY=['il','gun','bas','dun','kr','kg','pn','c','d','z','s','gs','bo','oz','vi','k','bi','bh','cin','ez','ses','mu','h'];
+const SK='namaz-1',KY=['il','gun','bas','dun','kr','kg','pn','c','d','z','s','gs','bo','oz','vi','k','bi','bh','cin','ez','krY','ozB','ses','mu','h'];
 const sakla=()=>{if(!S.il)return;try{localStorage.setItem(SK,JSON.stringify(Object.fromEntries(KY.map(k=>[k,S[k]]))))}catch{}esle()};
 // saati okur: hangi gün, hangi vakit. Yeni gün başlayınca dünden boş kalanları bir kez sormak üzere ayırır.
 const VC=['Sabahın','Öğlenin','İkindinin','Akşamın'];let vakit='',gunDeg=0;const saatBak=()=>{const x=Date.now(),b=new Date(x);let g=gunEk(b,0),v=hesapla(S.il,g);if(x<v[0]){g=gunEk(g,-1);v=hesapla(S.il,g)}
@@ -592,7 +593,7 @@ const VC=['Sabahın','Öğlenin','İkindinin','Akşamın'];let vakit='',gunDeg=0
  a.forEach((t,i)=>{Z[i]=saat(t);KAL[i]=i<4&&son[i]-x<18e5?`${VC[i]} çıkmasına ${kala(son[i]-x)} var`:`${ad[i]} ${kala(son[i]-x)} var`});[...$('nav').children].forEach((e,i)=>e.querySelector('small').textContent=Z[i]);
  const gun=S.gun>anah(g)&&S.gun<=anah(b)?S.gun:anah(g),gunD=S.gun!=gun;gunDeg=gunD;if(gunD){if(S.gun){S.uzun=!S.oz&&S.gun<anah(gunEk(g,-1))?1:0;S.dun=S.gun==anah(gunEk(g,-1))&&!S.oz?[0,1,2,3,4].filter(i=>i>=S.bas&&!S.d[i]&&!S.z[i]):[];S.bas=S.uzun?Math.ceil(n):0}else S.bas=Math.ceil(n);S.gun=gun;S.d=[0,0,0,0,0];S.z=[0,0,0,0,0];S.s=[];S.kg=0}
  {const i=Math.floor(n),b0=n==.5?v[1]:a[i],s0=n==.5?v[2]:son[i];S.kal=n==.5?1:Math.max(0,Math.min(1,(s0-x)/(s0-b0)))}
- S.n=n;const yeni=gun+n;if(vakit!=yeni){const ilk=!vakit;vakit=yeni;if(ilk||gunD||!(S.m=='abdest'||S.m=='namaz'||S.m=='dondu'||S.m=='soru')){S.t=Math.ceil(n);S.m=hal(S.t);if(!ilk&&!S.b)gec()}}};
+ S.n=n;const yeni=gun+n;if(vakit!=yeni){const ilk=!vakit;vakit=yeni;if(ilk||gunD||!(S.m=='abdest'||S.m=='namaz'||S.m=='dondu'||S.m=='soru')){S.t=Math.ceil(n);S.m=hal(S.t);gecik=0;if(!ilk&&!S.b)gec()}else gecik=1}};
 const tazele=e=>{if(!S.il||document.hidden)return;if(e){if(!S.b&&(S.m=='abdest'||S.m=='namaz')){S.m='dondu';clearTimeout(suT)}else if(S.m!='dondu')vakit=''}saatBak();if((e||gunDeg)&&S.m!='dondu'&&!S.b&&sorMu())S.m='soru';ui()};
 const ilSec=il=>{S.il=il;vakit='';saatBak();ui()};
 for(const i of['a-il','i-il'])$(i).innerHTML=IL.map(x=>`<option>${x[0]}</option>`).join('');
