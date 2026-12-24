@@ -137,7 +137,7 @@ const kYaz=()=>{if(!kK)return;const q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp')
  else if(kHal=='ara'){b='Kâbe’yi ara';n='Telefonu dik tut, yavaşça dön'}
  else if(kHal=='kalib'){b='Pusula uyanıyor';n='Telefonu havada 8 çizer gibi çevir'}
  else if(kHal=='izin'){b='Hareket izni kapalı';n='Uygulamayı kapatıp yeniden aç, Kıble’ye dokun ve izin ver'}
- else{b=gor?'Kâbe burada':'Kâbe’yi ara';n=!gor?'Manzarayı sağa sola kaydır':navigator.maxTouchPoints>0&&kK.c?`Bu telefonda pusula yok. ${kibYaz(kK)}`:'Gerçek yönü telefonunda gösterir'}
+ else{b=gor?'Kâbe burada':'Kâbe’yi ara';n=!gor?'Manzarayı sağa sola kaydır':navigator.maxTouchPoints>0&&kK.c?`Pusula kapalı. ${kibYaz(kK)}`:'Gerçek yönü telefonunda gösterir'}
  if(h.textContent!=b)h.textContent=b;if(p.textContent!=n)p.textContent=n;$('kb').classList.toggle('tam',!!kTam);
  const ok=kHal=='var'&&!tam;$('sol').classList.toggle('var',ok&&q<0);$('sag').classList.toggle('var',ok&&q>0);$('ktu').setAttribute('aria-label',gor?'Pencerede Kâbe görünüyor':'Pencereden deniz görünüyor')};
 const kKur=()=>{if(pen||!U)return;const p=prog(gl,FS_K),h=prog(gl,FS_P);if(!p)return;const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,DKG,DKY,0,gl.RGBA,gl.UNSIGNED_BYTE,null);for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);
@@ -164,7 +164,7 @@ const kAc=()=>{kK=kible();const il=IL.find(x=>x[0]==S.il)||IL[0],o=gokte(Date.no
 $('kib').onclick=kAc;$('kbt').onclick=()=>$('kb').close();
 $('kb').addEventListener('close',()=>{clearTimeout(kBekT);document.body.classList.remove('kib');for(const a of['deviceorientation','deviceorientationabsolute'])removeEventListener(a,pusula);if(typeof anlatSus=='function')anlatSus();sesDurum();kick()});
 {const t=$('ktu');let sx=0,sz=0;t.onpointerdown=e=>{if(kPus)return;surX=sx=e.clientX;sz=e.timeStamp;kv=0;t.setPointerCapture(e.pointerId)};
- t.onpointermove=e=>{if(surX==null)return;const g=-(e.clientX-sx)/t.clientWidth*.92;ky+=g;kv=.6*g/Math.max(.008,(e.timeStamp-sz)/1e3);sx=e.clientX;sz=e.timeStamp};t.onpointerup=t.onpointercancel=()=>{surX=null};
+ t.onpointermove=e=>{if(surX==null)return;if(kHal=='izin'&&Math.abs(e.clientX-sx)>3)kHal='yok';const g=-(e.clientX-sx)/t.clientWidth*.92;ky+=g;kv=.6*g/Math.max(.008,(e.timeStamp-sz)/1e3);sx=e.clientX;sz=e.timeStamp};t.onpointerup=t.onpointercancel=()=>{surX=null};
  addEventListener('keydown',e=>{if(kAcik()&&!kPus&&(e.key=='ArrowLeft'||e.key=='ArrowRight'))kv=e.key=='ArrowLeft'?-1.1:1.1})}
 // açılıştan biraz sonra o vaktin manzarası sessizce hazırlanır
 setTimeout(()=>{if(U&&navigator.onLine!==false&&!navigator.connection?.saveData)manAl(manAd())},3500);
