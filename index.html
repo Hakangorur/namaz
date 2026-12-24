@@ -178,13 +178,18 @@ vec3 sky(vec3 d){
   c=mix(c,hor,exp(e*60.)*.55);}
  return c;}
 float lit(vec3 p,float k){float t=p.z/max(.05,-L.z);vec2 q=p.xy+L.xy*t;float s=soft*(.10+t*.10)+.012;return smoothstep(s,-s,arch(q)+k)*smoothstep(-.02,.02,q.y+.02);}
+// kesme taş: sıra sıra bloklar, ince derz, gözenek. Kıblede renk doğal kireç taşına döner ki pencereden görünen manzarayla aynı ışıkta dursun
+float blok(vec2 q){q.x+=.5*mod(floor(q.y),2.);vec2 id=floor(q),f=abs(fract(q)-.5);float jo=max(smoothstep(.482,.497,f.x),smoothstep(.470,.494,f.y));return(.93+.14*h1(id+3.))*(1.-.30*jo)*(1.+.10*smoothstep(.40,.47,f.y)*step(fract(q.y),.5));}
+float tas(vec2 p,vec2 q){float n=fb(p*vec2(5.,13.)),m=ns(p*vec2(38.,70.));float t=blok(q)*(.86+.28*n)*(1.-.16*smoothstep(.55,.95,m));return mix(1.,t,.42+.58*kg);}
+vec2 orgu(vec2 p,float a){if(p.y<AH)return vec2(a*2.9+.5,p.y/.34);return vec2(a*2.9+.5,AH/.34+atan(p.y-AH,abs(p.x)+AC)*3.6);}
+vec3 kirec(vec3 c){float l=dot(c,vec3(.32,.58,.10));vec3 k=vec3(1.15,.99,.80)*l;k=mix(k,l*normalize(hor+.25)*1.73,.08);return mix(c,k*1.22,.86*kg);}
 // kademeli kemer ve duvar
 vec3 room(vec3 o,vec3 d,out float dist){
  vec3 col;float tw=(0.-o.z)/d.z;float side=1.62;float ts=d.x>0.?(side-o.x)/d.x:(-side-o.x)/d.x;
  float fl=nur*nur;vec3 bounce=mix(lig,vec3(1.,.93,.78),.4*nur);
  if(ts>0.&&ts<tw){vec3 p=o+d*ts;dist=ts;float f=1./(1.+p.z*p.z*.20+pow(p.y-1.5,2.)*.16);
   float g=max(0.,1.-p.z*.16);vec3 c=wal*(.30+.42*f*g)+bounce*wal*f*(.34+1.1*fl);
-  c+=lig*wal*beam*lit(p,0.)*1.4;c*=1.-.32*exp(-p.y*1.8);return c*(.96+.08*fb(p.zy*7.));}
+  c+=lig*wal*beam*lit(p,0.)*1.4;c*=1.-.32*exp(-p.y*1.8);return kirec(c*(.96+.08*fb(p.zy*7.))*tas(p.zy,vec2(p.z/.74,p.y/.34)));}
  vec3 p=o+d*tw;dist=tw;
  float a=arch(p.xy);
  const float o1=.34,o2=.17;
@@ -193,7 +198,7 @@ vec3 room(vec3 o,vec3 d,out float dist){
  float grain=.965+.07*fb(p.xy*vec2(9.,11.));
  if(a>o1){float g=exp(-(a-o1)*2.6);col=wal*(.46+.20*smoothstep(3.8,.0,p.y))+wal*bounce*(g*.34+.10)*(1.+2.6*fl);
   col+=wal*bounce*.30*exp(-p.y*1.7)*(1.+beam*.8+fl);
-  col*=1.-.30*exp(-(a-o1)*22.)*.5;return col*grain;}
+  col*=1.-.30*exp(-(a-o1)*22.)*.5;return kirec(col*grain*tas(p.xy,vec2(p.x/.74,p.y/.34)));}
  // birinci kademe
  float off=o1,z=0.;
  for(int i=0;i<3;i++){float nz=i==0?-.34:(i==1?-.68:-1.10);float t2=(nz-o.z)/d.z;vec3 p2=o+d*t2;float s=float(i)/2.;
@@ -202,12 +207,12 @@ vec3 room(vec3 o,vec3 d,out float dist){
     vec3 pj=o+d*hi;dist=hi;float dep=-pj.z/1.10;vec2 e=vec2(.004,0.);vec2 nn=-normalize(vec2(arch(pj.xy+e.xy)-arch(pj.xy-e.xy),arch(pj.xy+e.yx)-arch(pj.xy-e.yx)));
     float lf=.5+.5*dot(nn,normalize(vec2(L.x+.001,.55)));vec3 c=mix(wal,mix(wal,hor,.55),dep)*(.62+.75*dep)+hor*wal*dep*.7;
     c+=lig*(.10+.55*beam)*smoothstep(.35,1.,lf)*(.25+.75*dep)*mix(wal,vec3(1.),.35);c+=bounce*fl*(.25+.6*dep);
-    return c*(1.-.22*exp(-pj.y*3.));}}
+    return kirec(c*(1.-.22*exp(-pj.y*3.))*tas(vec2(pj.z*2.,pj.y),vec2(pj.z/.34,orgu(pj.xy,0.).y)));}}
   p=p2;z=nz;dist=t2;
   float no=i==0?o2:0.;if(i==2)break;
   float b=arch(p2.xy);
   if(b>no){float ed=b-no;vec3 c=mix(wal,mix(wal,hor,.42),.35+.5*s)*(.70+.30*s)+wal*bounce*(.25+.55*exp(-ed*9.))*(1.+2.2*fl)*(.7+.6*s);
-   c+=wal*bounce*.35*exp(-p2.y*1.6);return c*grain;}
+   c+=wal*bounce*.35*exp(-p2.y*1.6);return kirec(c*grain*tas(p2.xy,orgu(p2.xy,b)));}
   off=no;}
  dist=60.;vec3 sc=kg<.99?sky(d)*mix(1.75,1.5,max(star,ram)):vec3(0.);
  // kıble: kapıdan görünen manzara dokudan gelir. Sahnenin renk eğrisi burada geri alınır
@@ -266,7 +271,7 @@ void main(){
   vec3 base=mix(wal,vec3(dot(wal,vec3(.4))),.18)*tone;
   float lt=lit(p,dar);vec3 bl=mix(lig,vec3(1.,.93,.78),.4*nur);
   vec3 f=base*(.34+hor*amb*1.05)+bl*beam*lt*(.30+base*1.35)+bl*nur*nur*amb*(1.1+base);
-  f*=1.-jo*.30*(1.-wet);
+  f*=1.-jo*.30*(1.-wet);f=kirec(f*mix(1.,.80+.40*fb(p.xz*vec2(4.,9.)),kg));
   // dalga
   vec2 g=vec2(0.);float w1=T*.9;g+=.012*vec2(sin(p.x*5.+p.z*2.+w1),cos(p.z*6.-p.x*1.5+w1*1.2));g+=.010*vec2(sin(p.x*11.-p.z*4.-w1*1.6),cos(p.z*13.+p.x*3.+w1*1.9));
   float rd=length(p.xz-vec2(0.,2.4)),rg=T-rip.x;if(rip.x>0.&&rg<7.){float ph=rd-rg*.75;float am=exp(-ph*ph*5.)*exp(-rg*.55)*.10;g+=normalize(p.xz-vec2(0.,2.4)+.001)*sin(ph*17.)*am;}
@@ -355,7 +360,7 @@ if(gl){const sh=(k,s)=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compi
   U={};for(const n of['R','K','T','wet','nur','dim','ram','moon','cnt','av','kn','yil','yag','star','soft','beam','disk','sh','fo','hz','hy','top','hor','wal','lig','L','rip','dar','yan','su','cal','eg','kg','km'])U[n]=gl.getUniformLocation(pr,n)}}
 if(!U)cv.hidden=true;
 const fit=()=>{cv.width=Math.round(cv.clientWidth*q);cv.height=Math.round(cv.clientHeight*q);gl?.viewport(0,0,cv.width,cv.height);render();kick()};
-function render(){if(!U)return;const KB=kg;if(KB>0)kCiz();const i=Math.min(3,Math.floor(t)),k=t-i,e=k*k*(3-2*k),p=P[i].map((v,j)=>lerp(lerp(v,P[i+1][j],e),PR[j],ram));
+function render(){if(!U)return;const KB=kg;if(KB>0)kCiz();const tk=t+(S.n-t)*KB,i=Math.min(3,Math.floor(tk)),k=tk-i,e=k*k*(3-2*k),p=P[i].map((v,j)=>lerp(lerp(v,P[i+1][j],e),PR[j],ram));
  const n=Math.hypot(p[12],p[13],p[14]);gl.uniform2f(U.R,cv.width,cv.height);gl.uniform2f(U.K,...K);gl.uniform3f(U.L,p[12]/n,p[13]/n,p[14]/n);
  ['top','hor','wal','lig'].forEach((a,j)=>gl.uniform3fv(U[a],p.slice(j*3,j*3+3)));gl.uniform3f(U.rip,rip,0,0);
  const asp=cv.width/cv.height,f={T,wet,dar,kg:KB,su:su*(1-KB),cal,eg,nur,dim,ram,cnt,av,kn:29,yil:S.b==3?0:Math.min(8,S.pn),yag,moon:ayE,beam:p[15]*(1+.5*Math.sin(gp*3.1416)),soft:p[16],disk:p[17]*(1-ram),sh:p[18],hz,hy,star:p[19],fo:1.5*Math.min(1,Math.max(.8,asp/.46))*(1+zm+1.2*KB*KB*(3-2*KB)+.07*Math.sin(gp*3.1416))};

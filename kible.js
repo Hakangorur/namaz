@@ -85,8 +85,39 @@ void main(){vec2 f=gl_FragCoord.xy,u=(f-.5*R)/R.x;
  float az=atan(d.x,d.z);col+=on*vec3(1.,.82,.50)*exp(-pow(az*7.,2.))*smoothstep(-.02,.10,d.y)*.16*(.85+.15*sin(T*.9+az*30.));
  col=col/(1.+.18*col);col+=(h1(f+fract(T))-.5)*.012;gl_FragColor=vec4(pow(max(col,0.),vec3(1./1.12)),1.);}`;
 
-// Manzaranın dokusu: kapının ölçüsünde, 512x776
-const DKG=512,DKY=776;let pen=null,ky=0,kp=0,kr=0,kv=0,kon=0,kK=null,kOff=null,kPus=0,kTam=0,kSes='',kHam=null,kPit=0,kRol=0,surX=null,kBekT=0,kHal='ara',kGor=0;
+// Işığı önceden hesaplanmış manzara (manzara/ klasörü, Blender ile çizildi): pg dört yan, po kıble yönünün yüksek çözünürlüklü parçası. Su, yıldız, martı ve ışık burada kıpırdar.
+const FS_P=`
+uniform vec2 R;uniform float T,on,gece,isi;uniform vec3 sg,yk,ile;uniform sampler2D pg,po;const float DE=.0174533;
+float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float no(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
+float sar(float a){return mod(a+3.14159,6.28318)-3.14159;}
+// resim -40..48 dereceyi kapsar: telefon çok eğilince kenar yumuşakça sıkışır
+vec3 bak(vec2 a){a/=DE;if(a.y<-28.)a.y=-28.-11.5*(1.-exp((a.y+28.)/11.5));else if(a.y>34.)a.y=34.+13.5*(1.-exp((34.-a.y)/13.5));vec3 c=texture2D(pg,vec2(a.x/360.+.5,(a.y+40.)/88.)).rgb;vec2 q=vec2(a.x/64.+.5,(a.y+20.)/48.),k=min(q,1.-q)*vec2(64.,48.);float m=smoothstep(.2,2.5,min(k.x,k.y));if(m>0.)c=mix(c,texture2D(po,q).rgb,m);return c;}
+void main(){vec2 u=(gl_FragCoord.xy-.5*R)/R.x;vec3 d=normalize(sg*u.x+yk*u.y+ile*1.02);vec2 a=vec2(atan(d.x,d.z),asin(d.y));float g=0.,su=0.,iz=0.;
+ if(d.y<-.002){float t=4.2/-d.y;vec2 z=d.xz*t,m=vec2(0.,47.6);
+  // meydan ile Kâbe'nin olduğu yer su değil: orada kıpırtı yok
+  float r0=length(z-m)-18.6,r1=length(z*.73-m)-16.8;su=smoothstep(0.,1.2,min(r0,r1));if(t>40.)su*=smoothstep(.17,.20,abs(a.x));
+  vec2 n=vec2(no(z*vec2(.9,1.3)+vec2(T*.7,T*.5)),no(z*vec2(1.1,.8)+vec2(9.-T*.6,T*.8)))-.5;n+=.6*(vec2(no(z*2.7-T*.9),no(z*2.9+T*1.1+5.))-.5);
+  float k=su*min(.018,.30/t)*exp(-t*.004);a+=n*vec2(1.,.75)*k;a.y=min(a.y,-.002);g=(no(z*vec2(2.3,3.1)+T*vec2(1.3,-.9))-.5)*su*exp(-t*.022);iz=su*smoothstep(.56,.86,no(vec2(z.x*4.6,z.y*11.)+vec2(T*.9,-T*2.2)))*smoothstep(26.,9.,t);}
+ vec3 c=bak(a);float l=dot(c,vec3(.3,.6,.1));c*=1.+g*(.16+.75*l*l);
+ float e=a.y;
+ // yıldızlar yalnız gökte: mavi olan yerde
+ if(gece>.5&&e>.02){vec2 q=vec2(a.x*cos(e),e)*30.,i=floor(q);float r=h1(i);vec2 o=fract(q)-vec2(h1(i+3.),h1(i+9.))*.7-.15;float gk=smoothstep(.05,.16,c.b-c.r)*smoothstep(.75,.45,l);c+=gk*step(.62,r)*smoothstep(.055,.0,length(o))*(.25+1.1*h1(i+21.))*(.65+.35*sin(T*1.6+r*90.))*smoothstep(.02,.22,e);}
+ for(int i=0;i<5;i++){float f=float(i),yn=mod(f,2.)<.5?1.:-1.,p=fract(T*.018+f*.37),a0=yn*mix(2.3,.22,p),e0=.15+.045*sin(f*2.3)+.018*sin(T*.6+f*3.);vec2 q=vec2(sar(a.x-a0),e-e0)/(.017+.007*sin(f*1.7));float m=abs(q.x);if(m<1.1&&gece<.5){float kn=.42*sin(T*(3.2+f*.2)+f*2.)*smoothstep(.2,.9,sin(T*.45+f))+.16;float v=abs(q.y-(m*kn*1.6-m*m*kn*1.1))-.085*(1.-m);c=mix(c,mix(vec3(.30,.32,.36),c,.35),smoothstep(.08,-.05,max(v,m-1.))*smoothstep(0.,.08,p)*smoothstep(1.,.92,p));}}
+ // fenerin ağır ağır dönen ışığı
+ {float r=length(vec2(sar(a.x+68.*DE),e-.083)),y=.2+.8*pow(max(sin(T*.8),0.),6.);c+=vec3(1.,.82,.5)*(exp(-r*150.)*.9+exp(-r*26.)*.28)*y*isi;}
+ // kıble bulununca gökten inen nur ve sudaki izi
+ float ak=a.x*7.;c+=on*vec3(1.,.80,.46)*exp(-ak*ak)*(.13*smoothstep(-.02,.12,e)*(.85+.15*sin(T*.9+a.x*30.))+iz*.34*exp(-ak*ak*1.5));
+ gl_FragColor=vec4(c+(h1(gl_FragCoord.xy+fract(T))-.5)*.01,1.);}`;
+const MAN=['sabah','ogle','ikindi','aksam','yatsi'],man={};
+// o vaktin manzarasını indirir; gelene kadar (ya da ağ yoksa) çizilen manzara görünür
+const manAd=()=>{const i=Math.max(0,Math.min(4,Math.floor(S.n)));return kK&&i==0&&kK.yuk<-.09?'yatsi':MAN[i]};
+const manAl=ad=>{if(man[ad])return man[ad];const m=man[ad]={t:[],hazir:0};for(const[i,o]of['g','o'].entries()){const r=new Image();r.onload=()=>{gl.getError();const x=gl.createTexture();gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,x);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,r);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+  for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);gl.activeTexture(gl.TEXTURE0);m.t[i]=x;m.hazir=gl.getError()?-9:m.hazir+1};r.onerror=()=>{m.hazir=-9;setTimeout(()=>{if(man[ad]==m)delete man[ad]},2e4)};r.src=`manzara/${o}-${ad}.webp`}
+ for(const k in man)if(k!=ad&&man[k].hazir==2){man[k].t.forEach(x=>gl.deleteTexture(x));delete man[k]}return m};
+
+// Manzaranın dokusu: kapının ölçüsünde. Hazır manzara ucuz olduğu için iki kat ince çizilir
+const DKG=1024,DKY=1552;let pen=null,ky=0,kp=0,kr=0,kv=0,kon=0,kK=null,kOff=null,kPus=0,kTam=0,kSes='',kHam=null,kPit=0,kRol=0,surX=null,kBekT=0,kHal='ara',kGor=0;
 // kHal: ara (izin ve ilk ölçü bekleniyor), var (telefon yön veriyor), kalib (dönüş var, pusula henüz yok), izin (izin verilmedi), yok (bu cihazda pusula yok)
 const kAcik=()=>$('kb').open;window.kAcik_=1;
 // Telefonun üç açısından yön (derece, kuzeyden saat yönünde), eğim ve yatma (radyan). Üst kenarla arka yüzün toplamı yatık tutulsa da dik tutulsa da aynı yönü verir.
@@ -109,13 +140,17 @@ const kYaz=()=>{if(!kK)return;const q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp')
  else{b=gor?'Kâbe burada':'Kâbe’yi ara';n=!gor?'Manzarayı sağa sola kaydır':navigator.maxTouchPoints>0&&kK.c?`Bu telefonda pusula yok. ${kibYaz(kK)}`:'Gerçek yönü telefonunda gösterir'}
  if(h.textContent!=b)h.textContent=b;if(p.textContent!=n)p.textContent=n;$('kb').classList.toggle('tam',!!kTam);
  const ok=kHal=='var'&&!tam;$('sol').classList.toggle('var',ok&&q<0);$('sag').classList.toggle('var',ok&&q>0);$('ktu').setAttribute('aria-label',gor?'Pencerede Kâbe görünüyor':'Pencereden deniz görünüyor')};
-const kKur=()=>{if(pen||!U)return;const p=prog(gl,FS_K);if(!p)return;const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,DKG,DKY,0,gl.RGBA,gl.UNSIGNED_BYTE,null);for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);
- const f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,x,0);gl.bindFramebuffer(gl.FRAMEBUFFER,null);pen={p,f};gl.useProgram(ANA)};
+const kKur=()=>{if(pen||!U)return;const p=prog(gl,FS_K),h=prog(gl,FS_P);if(!p)return;const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,DKG,DKY,0,gl.RGBA,gl.UNSIGNED_BYTE,null);for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);
+ const f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,x,0);gl.bindFramebuffer(gl.FRAMEBUFFER,null);if(h){h.ciz({});for(const[i,n]of['pg','po'].entries())gl.uniform1i(gl.getUniformLocation(gl.getParameter(gl.CURRENT_PROGRAM),n),i+1)}pen={p,h,f,x,w:DKG};gl.useProgram(ANA)};
 // ana sahne çizilmeden önce çağrılır, işi bitince ana programı geri bağlar
 const kCiz=()=>{if(!pen||!kK)return;const r=renkler(),c=kK.c,az=c?fark(c[1],kK.y)*DR:2,yu=c?.[0]=='yıldız'?.72:c?.[0]=='ay'?.42:kK.yuk??.4;
  const sy=Math.sin(ky),cy=Math.cos(ky),sp=Math.sin(kp),cp=Math.cos(kp),sr=Math.sin(kr),cr=Math.cos(kr),S0=[cy,0,-sy],Y0=[-sy*sp,cp,-cy*sp],kar=(a,b,x,y)=>a.map((v,i)=>v*x+b[i]*y);
- gl.bindFramebuffer(gl.FRAMEBUFFER,pen.f);gl.viewport(0,0,DKG,DKY);
- pen.p.ciz({R:[DKG,DKY],T:T%900,sg:kar(S0,Y0,cr,sr),yk:kar(S0,Y0,-sr,cr),ile:[sy*cp,sp,cy*cp],on:kon,gece:Math.max(0,Math.min(1,-(kK.yuk/DR)/11)),disk:c&&c[0]!='yıldız'?1:0,top:r.slice(0,3),hor:r.slice(3,6),wal:r.slice(6,9),lig:r.slice(9,12),gun:[Math.sin(az)*Math.cos(yu),Math.sin(yu),Math.cos(az)*Math.cos(yu)]});gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,cv.width,cv.height);gl.useProgram(ANA)};
+ const sgv=kar(S0,Y0,cr,sr),ykv=kar(S0,Y0,-sr,cr),ile=[sy*cp,sp,cy*cp],ad=manAd(),m=manAl(ad),hz=pen.h&&m.hazir==2;
+ // hazır manzara yoksa eski çizim yarı ölçüde
+ const dw=hz?DKG:DKG/2,dh=hz?DKY:DKY/2;if(pen.w!=dw){pen.w=dw;gl.bindTexture(gl.TEXTURE_2D,pen.x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,dw,dh,0,gl.RGBA,gl.UNSIGNED_BYTE,null)}
+ gl.bindFramebuffer(gl.FRAMEBUFFER,pen.f);gl.viewport(0,0,dw,dh);
+ if(hz){m.t.forEach((x,i)=>{gl.activeTexture(gl.TEXTURE1+i);gl.bindTexture(gl.TEXTURE_2D,x)});gl.activeTexture(gl.TEXTURE0);pen.h.ciz({R:[dw,dh],T:T%900,sg:sgv,yk:ykv,ile,on:kon,gece:ad=='yatsi'?1:0,isi:{yatsi:1,aksam:.8,sabah:.35}[ad]||0})}
+ else pen.p.ciz({R:[dw,dh],T:T%900,sg:sgv,yk:ykv,ile,on:kon,gece:Math.max(0,Math.min(1,-(kK.yuk/DR)/11)),disk:c&&c[0]!='yıldız'?1:0,top:r.slice(0,3),hor:r.slice(3,6),wal:r.slice(6,9),lig:r.slice(9,12),gun:[Math.sin(az)*Math.cos(yu),Math.sin(yu),Math.cos(az)*Math.cos(yu)]});gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,cv.width,cv.height);gl.useProgram(ANA)};
 // ana döngünün her karesinde: kapıya yaklaş, telefonun yönünü izle
 const kAdim=d=>{const z=s=>still?1:1-Math.exp(-d*s),ac=kAcik();kg=lerp(kg,ac?1:0,z(ac?2.6:3.4));if(kg<.004&&!ac)kg=0;if(!ac)return;
  if(kPus){ky+=fark(kBak()/DR,ky/DR)*DR*(1-Math.exp(-d*16));kp=lerp(kp,kPit,1-Math.exp(-d*12));kr=lerp(kr,kRol,1-Math.exp(-d*12))}
@@ -131,3 +166,5 @@ $('kb').addEventListener('close',()=>{clearTimeout(kBekT);document.body.classLis
 {const t=$('ktu');let sx=0,sz=0;t.onpointerdown=e=>{if(kPus)return;surX=sx=e.clientX;sz=e.timeStamp;kv=0;t.setPointerCapture(e.pointerId)};
  t.onpointermove=e=>{if(surX==null)return;const g=-(e.clientX-sx)/t.clientWidth*.92;ky+=g;kv=.6*g/Math.max(.008,(e.timeStamp-sz)/1e3);sx=e.clientX;sz=e.timeStamp};t.onpointerup=t.onpointercancel=()=>{surX=null};
  addEventListener('keydown',e=>{if(kAcik()&&!kPus&&(e.key=='ArrowLeft'||e.key=='ArrowRight'))kv=e.key=='ArrowLeft'?-1.1:1.1})}
+// açılıştan biraz sonra o vaktin manzarası sessizce hazırlanır
+setTimeout(()=>{if(U&&navigator.onLine!==false&&!navigator.connection?.saveData)manAl(manAd())},3500);

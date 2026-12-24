@@ -13,3 +13,6 @@ Tek sayfalık web uygulaması. Derleme adımı yok, dosyalar olduğu gibi sunulu
 - `sunucu/`: vakit hatırlatmasını gönderen Cloudflare Worker
 
 Kayıtlar yalnız kullanıcının telefonunda durur. Hatırlatma açılırsa sunucuya yalnız bildirim adresi ve bildirim saatleri gider. İl koordinatları GeoNames verisinden alındı (CC BY 4.0).
+
+## Kıble manzarası
+`manzara/` klasöründeki görseller Blender (Cycles) ile bu uygulama için modellenip çizildi: `g-` dört yan, `o-` kıble yönü, beş vakit. Örtüdeki ayet metni quran-json, yazı tipi Amiri (OFL).
