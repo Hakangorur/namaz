@@ -162,7 +162,7 @@ const kCiz=()=>{if(!pen||!kK)return;const yak=kg>.12;const r=renkler(),c=kK.c,az
 let pm=0,kYak=0;const kDur=-1.95,kCanli=()=>kPus&&kHal=='var';
 const kAdim=d=>{const z=s=>still?1:1-Math.exp(-d*s),ac=kAcik();kg=lerp(kg,ac?1:0,z(ac?2.6:3.4));if(kg<.004&&!ac)kg=0;
  // hazır manzara her vakitte kapının içinde durur, vakit değişince yenisi yüklenene kadar eskisi görünür
- if(!kBu())manAl(manAd());const var_=pen?.h&&(man[manAd()]?.hazir==2||man[kEl]?.hazir==2);kGec=Math.min(1,kGec+d/1.1);if(kGec==1)kOn='';pm=lerp(pm,ac||var_&&S.b!=3?1:0,z(2.4));if(pm<.004)pm=0;
+ if(pen?.h&&!kBu())manAl(manAd());const var_=pen?.h&&(man[manAd()]?.hazir==2||man[kEl]?.hazir==2);kGec=Math.min(1,kGec+d/1.1);if(kGec==1)kOn='';pm=lerp(pm,ac||var_&&S.b!=3?1:0,z(2.4));if(pm<.004)pm=0;
  if(kPus){ky+=fark(kBak()/DR,ky/DR)*DR*(1-Math.exp(-d*16));kp=lerp(kp,kPit,1-Math.exp(-d*12));kr=lerp(kr,ac?kRol:kRol*.35,1-Math.exp(-d*12))}
  else{kp=lerp(kp,0,z(4));kr=lerp(kr,0,z(4));if(!ac)ky+=fark(kDur/DR,ky/DR)*DR*z(3);else if(surX==null){ky+=kv*d;kv*=Math.exp(-d*3.4)}}
  ky=fark(ky/DR,0)*DR;kon=lerp(kon,kTam||ac&&kHal=='yok'&&Math.abs(ky)<8*DR?1:0,z(2.4));
