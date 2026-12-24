@@ -375,7 +375,7 @@ function render(){if(!U)return;const KB=kg;if(window.kAcik_&&pm>0)kCiz();const t
  const n=Math.hypot(p[12],p[13],p[14]);gl.uniform2f(U.R,cv.width,cv.height);gl.uniform2f(U.K,...K);gl.uniform3f(U.L,p[12]/n,p[13]/n,p[14]/n);
  ['top','hor','wal','lig'].forEach((a,j)=>gl.uniform3fv(U[a],p.slice(j*3,j*3+3)));gl.uniform3f(U.rip,rip,0,0);
  const asp=cv.width/cv.height,f={T,wet,dar,kg:KB,pm:window.kAcik_?pm:0,su:su*(1-KB)*(window.kAcik_?1-kYak:1),cal,eg,nur,dim,ram,cnt,av,kn:29,yil:S.b==3?0:Math.min(8,S.pn),yag,moon:ayE,beam:p[15]*(1+.5*Math.sin(gp*3.1416)),soft:p[16],disk:p[17]*(1-ram),sh:p[18],hz,hy,star:p[19],fo:1.5*Math.min(1,Math.max(.8,asp/.46))*(1+zm+1.2*KB*KB*(3-2*KB)+.07*Math.sin(gp*3.1416))};
- gl.uniform1fv(U.yan,yan.map(v=>v*(1-KB)));for(const a in f)gl.uniform1f(U[a],f[a]);gl.drawArrays(gl.TRIANGLES,0,3)}
+ gl.uniform1fv(U.yan,yan.map(v=>v*(1-KB)*(window.kAcik_?1-kYak:1)));for(const a in f)gl.uniform1f(U[a],f[a]);gl.drawArrays(gl.TRIANGLES,0,3)}
 let ayE=.17,bekSu=0,ani=0,slow=16,fr=0,on=0;
 function step(now){const raw=Math.max(1,now-last),d=Math.min(.05,raw/1000),z=s=>still?1:1-Math.exp(-d*s);last=now;if(!still)T+=d;if(window.kAcik_)kAdim(d);
  t=lerp(t,sahne(),z(2.2));ram=lerp(ram,S.b==3?1:0,z(2.2));av=lerp(av,S.b==3?1:!S.b&&kandil()?.9:0,z(1.9));cnt=lerp(cnt,kandil()?29:avz(),z(2));gp=still?0:Math.max(0,gp-d/1.5);hz=hz&&!still?hz+d/hs:0;if(hz>=1)hz=0;zm=lerp(zm,S.b?0:S.m=='abdest'?.05:S.m=='namaz'?.13:0,z(1.1));

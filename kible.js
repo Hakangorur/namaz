@@ -147,7 +147,8 @@ const kKur=()=>{if(pen||!U)return;const p=prog(gl,FS_K),h=prog(gl,FS_P);if(!p)re
 // ana sahne çizilmeden önce çağrılır, işi bitince ana programı geri bağlar
 const kCiz=()=>{if(!pen||!kK)return;const yak=kg>.12;const r=renkler(),c=kK.c,az=c?fark(c[1],kK.y)*DR:2,yu=c?.[0]=='yıldız'?.72:c?.[0]=='ay'?.42:kK.yuk??.4;
  const sy=Math.sin(ky),cy=Math.cos(ky),sp=Math.sin(kp),cp=Math.cos(kp),sr=Math.sin(kr),cr=Math.cos(kr),S0=[cy,0,-sy],Y0=[-sy*sp,cp,-cy*sp],kar=(a,b,x,y)=>a.map((v,i)=>v*x+b[i]*y);
- const sgv=kar(S0,Y0,cr,sr),ykv=kar(S0,Y0,-sr,cr),ile=[sy*cp,sp,cy*cp],ad=manAd(),m=manAl(ad),hz=pen.h&&m.hazir==2;
+ // ana ekrandaki küçük pencerede manzara biraz daha yakındır
+ const sgv=kar(S0,Y0,cr,sr),ykv=kar(S0,Y0,-sr,cr),yk_=1.45-.45*kg,ile=[sy*cp*yk_,sp*yk_,cy*cp*yk_],ad=manAd(),m=manAl(ad),hz=pen.h&&m.hazir==2;
  // hazır manzara yoksa eski çizim yarı ölçüde
  if(hz)kEl=ad;const dw=hz&&yak?DKG:DKG/2,dh=hz&&yak?DKY:DKY/2;if(pen.w!=dw){pen.w=dw;gl.bindTexture(gl.TEXTURE_2D,pen.x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,dw,dh,0,gl.RGBA,gl.UNSIGNED_BYTE,null)}
  gl.bindFramebuffer(gl.FRAMEBUFFER,pen.f);gl.viewport(0,0,dw,dh);
