@@ -1,5 +1,5 @@
 // Önce ağdan alır ki güncelleme hemen gelsin, ağ yoksa son kopyayı açar. Ses dosyaları saklanmaz.
-const AD = 'namaz-3', SABIT = ['./', 'adhan.js', 'anlatim.js', 'kible.js', 'hoca.js', 'manifest.webmanifest', 'simge-192.png'];
+const AD = 'namaz-4', SABIT = ['./', 'adhan.js', 'anlatim.js', 'kible.js', 'hoca.js', 'tesbih.js', 'manifest.webmanifest', 'simge-192.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(AD).then(c => c.addAll(SABIT))); });
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(k => Promise.all(k.filter(x => x !== AD).map(x => caches.delete(x)))).then(() => self.clients.claim())));
