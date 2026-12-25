@@ -1,0 +1,44 @@
+// Kabir ziyareti: selâm, Fâtiha ve İhlâs, Yâsin (oku ya da dinle), dualar.
+// Ziyaret sayılmaz, isim sorulmaz. Dua yalnız Allah'a edilir. Hadis numaraları metinlerin altında yazar.
+// S.ks: Yâsin'de kaldığı âyet, S.km: anlam açık mı
+const KSEL=["السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ لَلَاحِقُونَ، أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ","Esselâmü aleyküm ehled diyâri minel mü’minîne vel müslimîn. Ve innâ inşâallâhü lelâhikûn. Es’elüllâhe lenâ ve lekümül âfiyeh","Selâm size, ey bu diyarın mümin ve müslüman halkı. İnşallah biz de size katılacağız. Allah’tan bize ve size âfiyet dilerim."],
+KDU=[["Onun için bağışlanma. Müslim 963, duanın başı",["اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ","Allâhümmağfir lehû verhamhü ve âfihî va’fü anhü ve ekrim nüzülehû ve vessi’ müdhaleh","Allah’ım, onu bağışla, ona merhamet et, ona âfiyet ver, onu affet. Onu güzel ağırla, yerini genişlet."],"Kadın için: Allâhümmağfir lehâ verhamhâ ve âfihâ va’fü anhâ ve ekrim nüzülehâ ve vessi’ müdhalehâ"],
+["Bizden önce gidenler için. Haşr 10",[14,1]],["Anne baba ve bütün müminler için. İbrâhîm 41",[3,1]]];
+const YSES=null; // Yâsin kaydındaki âyet başlangıçları (saniye); kayıt yoksa null
+const KAD=[['Selâm','Kabristana girince'],['Fâtiha ve İhlâs','Oku ya da dinle'],['Yâsin',''],['Kabir duaları','Vefat edenler için']];
+const DSVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500ZM15.500 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/></svg>',KGER='<svg viewBox="0 0 24 24"><path d="M14.500 5.500 8 12l6.500 6.500"/></svg>';
+let kNo=-1,kbCal=null,kT=0,kbGor=0;const KBS=new Audio();KBS.preload='none';
+const kDua=x=>typeof x[0]=='number'?[DUA[x[0]][2],DUA[x[0]][1],DUA[x[0]][0]]:x;
+const kSus=()=>{KBS.pause();clearInterval(kT);kbCal=null;kIsa(-1)};
+const kIsa=(i,kay)=>{const L=[...$('kic').querySelectorAll('.ay_')];L.forEach((e,j)=>{e.classList.toggle('cal',i==j);i==j?e.setAttribute('aria-current','true'):e.removeAttribute('aria-current')});$('kic').querySelectorAll('[data-s]').forEach(d=>{const ac=kbCal&&kbCal.k==d.dataset.s;d.lastChild.textContent=ac?'Durdur':d.dataset.ad;d.setAttribute('aria-pressed',!!ac)});if(kay&&L[i])L[i].scrollIntoView({block:kNo==2?'start':'nearest',behavior:still?'auto':'smooth'})};
+// Fâtiha ve İhlâs ekran açılınca, Yâsin ilk dinleyişte telefona kaydedilir; sonra kabristanda internetsiz çalar
+const kDos=k=>k=='y'?'yasin.mp3':`s-${k}.mp3`,kYer={},kIndi={};
+const kAl=async(k,indir)=>{if(kYer[k]||kIndi[k])return;kIndi[k]=1;try{const c=await caches.open('namaz-ses');let r=await c.match(kDos(k));if(!r&&indir){const y=await fetch(kDos(k));if(y.status==200){await c.put(kDos(k),y);r=await c.match(kDos(k))}}if(r)kYer[k]=URL.createObjectURL(await r.blob())}catch{}kIndi[k]=0};
+const kCal=(k,bas=0)=>{const Y=k=='y'?YSES:SES[k].map(x=>x[0]),src=kYer[k]||kDos(k);kSus();sus();if(KBS.dataset.k!=src){KBS.src=src;KBS.dataset.k=src}
+ kbCal={k,i:-1};const s=bas?Math.max(0,Y[bas]-.1):0,git=()=>{KBS.currentTime=s};if(KBS.readyState)git();else KBS.addEventListener('loadedmetadata',git,{once:true});kIsa(k=='y'?bas:-1);
+ KBS.play().then(()=>{kAl(k,1)}).catch(e=>{if(e.name=='AbortError')return;kSus();const d=$('kic').querySelector(`[data-s="${k}"]`);if(d)d.lastChild.textContent='İnternet gerekli'});
+ if(k=='y')kT=setInterval(()=>{if(!kbCal||KBS.seeking||!KBS.currentTime)return;const i=Math.max(0,Y.findLastIndex(y=>KBS.currentTime>=y-.15));if(i!=kbCal.i){kbCal.i=i;S.ks=i;kIsa(i,!kbGor||Date.now()-kbGor>4000)}},150)};
+KBS.onended=()=>{const k=kbCal?.k;kSus();if(k=='y'){S.ks=0;sakla()}};
+const kDin=(k,ad)=>`<button class="dnl" data-s="${k}" data-ad="${ad}">${DSVG}<span>${ad}</span></button>`;
+const kabir=()=>{kSus();const G=$('kic');G.classList.toggle('mealsiz',kNo==2&&!S.km);
+ G.innerHTML=kNo<0?`<h2>Kabir ziyareti</h2><p>“Kabirleri ziyaret edin, çünkü ölümü hatırlatır.”</p><p class="not">Müslim 976. Dua yalnız Allah’a edilir. Burada yatan için O’ndan istenir.</p><div id="kev">${KAD.map(([a,b],i)=>`<button><b>${a}</b><small>${i==2?S.ks?`${S.ks+1}. âyette kaldın`:YSES?'Oku ya da dinle':'83 âyet':b}</small></button>`).join('')}</div>`
+ :kNo==0?`<h2>Selâm</h2><p>Kabristana girince içinden ya da hafif sesle söyle.</p>${okuma(KSEL)}<p class="not">Müslim 975</p>`
+ :kNo==1?`<h2>Fâtiha ve İhlâs</h2><p>Oku, sevabını burada yatana bağışla.</p>${[0,1].map(k=>kDin(k,SUR[k].ad+(k?'’ı dinle':'’yı dinle'))+SUR[k].a.map(x=>okuma(x)).join('')).join('')}`
+ :kNo==2?`<h2>Yâsin</h2><p class="not">Kabirde Yâsin okumak yaygın bir âdettir. Bunun için gelen rivayet zayıftır (Ebû Dâvûd 3121).${YSES?' Bir âyete dokunursan oradan çalar. Evde bir kez aç, kabristanda internetsiz de çalar.':''}</p><div id="kus"><div>${YSES?`<button data-s="y" data-ad="Dinle"><span>Dinle</span></button>`:''}<button id="kan" aria-pressed="${!!S.km}">Anlamı</button><button id="kba">Baştan</button></div></div><section class="oku"><p class="ar" lang="ar" dir="rtl">${SUR[0].a[0][0]}</p></section>${YSN.map((x,i)=>`<${YSES?'button':'div'} class="ay_">${okuma(x,`${i+1}`)}</${YSES?'button':'div'}>`).join('')}`
+ :`<h2>Kabir duaları</h2>${KDU.map(([ad,x,n])=>okuma(kDua(x),ad)+(n?`<p class="not">${n}</p>`:'')).join('')}<section class="oku"><h3>Kendi sözlerimizle. Âyet ya da hadis değildir</h3><p class="ok_">Allah’ım, okuduklarımı kabul et, sevabını ona ulaştır. Onu ve bütün geçmişlerimizi bağışla.</p></section><p class="not">Vefat edene dua etmek sahih hadislerde vardır. Müslim 1631</p>`;
+ G.scrollTop=0;
+ if(kNo<0)[...$('kev').children].forEach((b,i)=>b.onclick=()=>kGit(i));
+ G.querySelectorAll('[data-s]').forEach(d=>d.onclick=()=>{const k=d.dataset.s;buzz(8);if(kbCal?.k==k)kSus();else{kbGor=0;kCal(k=='y'?k:+k,k=='y'?S.ks:0)}});
+ if(kNo==2){const L=[...G.querySelectorAll('.ay_')],git=i=>{L[i].scrollIntoView({block:'start'});L[i].scrollIntoView({block:'start'})};
+  if(YSES)L.forEach((e,i)=>e.onclick=()=>{buzz(8);if(kbCal&&kbCal.i==i)kSus();else{kbGor=0;kCal('y',i)}});
+  $('kan').onclick=()=>{const i=S.ks;S.km=S.km?0:1;buzz(8);sakla();G.classList.toggle('mealsiz',!S.km);$('kan').setAttribute('aria-pressed',!!S.km);if(i)git(i)};
+  $('kba').onclick=()=>{buzz(8);kSus();S.ks=0;sakla();G.scrollTop=0};if(S.ks)git(S.ks)}
+ const K=$('kdg'),d=(ad,f,s,et)=>{const b=document.createElement('button');b.innerHTML=ad;b.className=s;if(et)b.setAttribute('aria-label',et);b.onclick=f;K.append(b)};K.replaceChildren();
+ d('Kapat',()=>$('ka').close(),kNo<0?'iki':'cik');if(kNo>=0){d(KGER,()=>kGit(kNo-1),'gri','Geri');kNo<3?d('Devam',()=>kGit(kNo+1),'ana'):d('Âmin',()=>{sesle('dol');$('ka').close()},'ana')}
+ G.focus({preventScroll:true})};
+const kGit=i=>{buzz(8);kNo=i;kabir()};
+// Okurken yer kendiliğinden hatırlanır: en üstte görünen âyet
+let kB=0;$('kic').addEventListener('scroll',()=>{if(kNo!=2||kbCal||kB)return;kB=setTimeout(()=>{kB=0;if(kNo!=2||kbCal)return;const G=$('kic'),L=[...G.querySelectorAll('.ay_')],y=$('kus').getBoundingClientRect().bottom+30;if(G.scrollTop+G.clientHeight>=G.scrollHeight-4)S.ks=0;else S.ks=Math.max(0,L.findIndex(e=>e.getBoundingClientRect().bottom>y));sakla()},250)},{passive:true});
+for(const o of['touchmove','wheel'])$('kic').addEventListener(o,()=>kbGor=Date.now(),{passive:true});
+$('kbr').onclick=()=>{kNo=-1;$('ka').showModal();kabir();sesDurum();kick();kAl(0,1);kAl(1,1);if(YSES)kAl('y')};
+$('ka').addEventListener('close',()=>{kSus();clearTimeout(kB);kB=0;sakla();$('kic').replaceChildren();sesDurum();kick()});
