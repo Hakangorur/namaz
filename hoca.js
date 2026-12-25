@@ -50,7 +50,7 @@ const hoca=yeni=>{const G=$('ogi'),D=$('og');if(yeni){sus();anlatSus()}D.classNa
   [...G.querySelectorAll('.ay_')].forEach((b,i)=>b.onclick=()=>{if(!gizli||gizli[i]){if(SES[oa])calA==i?sus():cal_(oa,i,0)}else{gizli[i]=1;sesle('isik');buzz(8);const y=G.scrollTop;hoca();G.scrollTop=y}});
   dug([['Geri',hGeri,'iki'],...(!gizli?[['Gizle, deneyeyim',()=>{gizli=x.a.map(()=>0);hoca(1)},'ana']]:gizli.every(Boolean)?[['Ezberledim',()=>{S.ez[oa]=1;sakla();sesle('dol');buzz([10,40,16]);oa=-1;gizli=null;hoca(1)},'ana']]:[['Göster',()=>{gizli=null;hoca(1)},'ana']])])}
  if(yeni){G.scrollTop=0;if(!still){G.classList.remove('gir');void G.offsetWidth;G.classList.add('gir')}}};
-const hocaAc=(b='ev')=>{hb=b;hi=0;hRes=hP='';$('hc').replaceChildren();$('og').showModal();document.body.classList.add('dur');hoca(1);sesDurum()};$('nas').onclick=()=>hocaAc();
+const hocaAc=(b='ev')=>{hb=b;hi=0;hRes=hP='';$('hc').replaceChildren();$('og').showModal();document.body.classList.add('dur');hoca(1);sesDurum()};
 $('hse').onclick=()=>{S.hs=S.hs===0?1:0;sakla();$('hse').setAttribute('aria-pressed',S.hs!==0);if(S.hs){if(hb=='ev')anlat('karsi');else if(hb!='s')anlat(sKey(seri()[hi]))}else anlatSus()};
 $('og').addEventListener('cancel',e=>{e.preventDefault();hGeri()});
 $('og').addEventListener('close',()=>{sus();anlatSus();clearInterval(hZm);hNo_++;document.body.classList.remove('dur');sesDurum();ui();kick()});
