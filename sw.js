@@ -1,5 +1,5 @@
 // Önce ağdan alır ki güncelleme hemen gelsin, ağ yoksa son kopyayı açar. Müzik ve manzara ise önce saklanan kopyadan açılır, beklemesin diye.
-const AD = 'namaz-6', SABIT = ['./', 'adhan.js', 'anlatim.js', 'kible.js', 'hoca.js', 'tesbih.js', 'dua.js', 'yedek.js', 'manifest.webmanifest', 'simge-192.png'];
+const AD = 'namaz-7', SABIT = ['./', 'adhan.js', 'anlatim.js', 'kible.js', 'gecis.js', 'hoca.js', 'tesbih.js', 'dua.js', 'yedek.js', 'manifest.webmanifest', 'simge-192.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(AD).then(c => c.addAll(SABIT))); });
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(k => Promise.all(k.filter(x => x !== AD).map(x => caches.delete(x)))).then(() => self.clients.claim())));
