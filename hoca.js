@@ -3,7 +3,7 @@
 const A_=[{h:'Ellerin',r:'ab0',s:'a0'},{h:'Ağzın ve burnun',r:'ab1',s:'a1'},{h:'Yüzün',r:'ab2',s:'a2',f:1},{h:'Kolların',r:'ab3',s:'a3',f:1},{h:'Başın',r:'ab4',s:'a4',f:1,ku:1},{h:'Ayakların',r:'ab5',s:'a5',f:1}];
 const N_=[{h:'Niyet',r:'ayakta',s:'n0'},{h:'Başlama tekbiri',r:'tekbir',s:'n1',o:['tek']},{h:'Ayakta duruş',t:'kıyam',r:'kiyam',s:'n2',o:['sub']},{h:'Fâtiha ve bir sure',r:'kiyam',s:'n3',fa:1},{h:'Rükû',r:'ruku',s:'n4',o:['ruk']},{h:'Doğrulma',t:'kavme',r:'dogrul',s:'n5',o:['sem','reb']},{h:'Secde',r:'secde',s:'n6',o:['sec']},{h:'İkinci secde',r:['otur','secde'],s:'n7',o:['sec']},{h:'İkinci rekât',r:'kiyam',s:'n8'},{h:'Oturuş',t:'ka’de',r:'otur',s:'n9',o:['tah']},{h:'Salavatlar',r:'otur',s:'n10',o:['sal','bar']},{h:'Dua',r:'otur',s:'n11',o:['rab']},{h:'Selam',r:['otur','selamS','selamL'],s:'n12',o:['sel'],sl:1},{h:'Kaç rekât?',r:'ayakta',s:'n13'},{h:'Vitir',r:['tekbir','kiyam'],s:'n14',o:['ku1','ku2']}];
 // Çizilmiş hareketler (hoca/*.mp4). secde2: oturuştan yeniden secdeye
-const HRK_LISTE=['tekbir','kiyam','ruku','dogrul','secde','secde2','otur','selamS','selamL'].flatMap(x=>x=='secde2'?['e-'+x]:['e-'+x,'k-'+x]).concat(['ab0','ab1','ab2','ab3','ab4','ab5'].map(x=>'e-'+x));
+const HRK_LISTE=['tekbir','kiyam','ruku','dogrul','secde','secde2','otur','selamS','selamL'].flatMap(x=>x=='secde2'?['e-'+x]:['e-'+x,'k-'+x]).concat(['ab0','ab1','ab2','ab3','ab4','ab5'].flatMap(x=>['e-'+x,'k-'+x]));
 let hb='ev',hi=0,oa=-1,gizli=null,hNo_=0,hZm=0,hRes='';
 const kad_=()=>S.cin==1,hYol=r=>`hoca/${kad_()?'k':'e'}-${r}.webp`,hHaz=(r,o)=>{for(const x of[].concat(r)){const i=new Image();i.src=hYol(x);const f=hFad(x,o);if(f)hFilm(f);o=x}};
 // Anlatım: her cümlenin başladığı saniye ANL'de. Söylenen cümle öne çıkar.
@@ -18,7 +18,7 @@ const ON={tekbir:'ayakta',kiyam:'tekbir',ruku:'kiyam',dogrul:'ruku',secde:'dogru
 let hP='';const hF_={};
 const hFad=(r,once,tekrar)=>{if(still)return'';const k=kad_()?'k-':'e-',a=r=='secde'&&once=='otur'?'secde2':once==ON[r]||tekrar||/^ab/.test(r)&&once!=r?r:'';return a&&HRK.has(k+a)?k+a:''};
 const hFilm=a=>hF_[a]||=fetch(`hoca/${a}.mp4`).then(x=>{if(!x.ok)throw 0;return x.blob()}).then(b=>URL.createObjectURL(b)).catch(()=>{delete hF_[a];return''});
-const hY=r=>({secde:'85%',ab5:'72%',ruku:'45%'}[r]||(kad_()&&/^(kiyam|tekbir)/.test(r)?'45%':'8%'));
+const hY=r=>({secde:'85%',ab5:'72%',ruku:'45%'}[r]||(kad_()&&/^(kiyam|tekbir|ab)/.test(r)?'45%':'8%'));
 // film hazır değilse ya da telefon oynatmazsa (düşük güç) beklenmez, yalnız resim gelir
 const hVid=a=>!a?Promise.resolve():Promise.race([hFilm(a).then(u=>u&&new Promise(ok=>{const v=document.createElement('video');v.muted=v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';v.src=u;v.onloadeddata=()=>ok(v);v.onerror=()=>ok()})),new Promise(ok=>setTimeout(ok,900))]);
 const hKoy=(r,tekrar)=>{const k=hNo_,y=hYol(r),K=$('hc');if(hRes==y&&!tekrar)return Promise.resolve();const e=new Image();e.alt='';e.src=y;return Promise.all([hVid(hFad(r,hP,tekrar)),(e.decode?e.decode():Promise.resolve()).catch(()=>{})]).then(([v])=>{if(k!=hNo_)return;const g=document.createElement('div'),a=e.cloneNode(),y0=hP&&v?hY(hP):hY(r),ek_=v&&hP==ON[r];hRes=y;hP=r;g.className='kare';g.style.setProperty('--y',y0);a.className='ar_';g.append(a,e);if(v){g.append(v);v.onended=()=>v.animate([{opacity:1},{opacity:0}],{duration:260,fill:'forwards'}).onfinish=()=>v.remove();v.play().catch(()=>v.remove())}K.append(g);
