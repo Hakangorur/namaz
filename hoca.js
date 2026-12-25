@@ -3,7 +3,7 @@
 const A_=[{h:'Ellerin',r:'ab0',s:'a0'},{h:'Ağzın ve burnun',r:'ab1',s:'a1'},{h:'Yüzün',r:'ab2',s:'a2',f:1},{h:'Kolların',r:'ab3',s:'a3',f:1},{h:'Başın',r:'ab4',s:'a4',f:1,ku:1},{h:'Ayakların',r:'ab5',s:'a5',f:1}];
 const N_=[{h:'Niyet',r:'ayakta',s:'n0'},{h:'Başlama tekbiri',r:'tekbir',s:'n1',o:['tek']},{h:'Ayakta duruş',t:'kıyam',r:'kiyam',s:'n2',o:['sub']},{h:'Fâtiha ve bir sure',r:'kiyam',s:'n3',fa:1},{h:'Rükû',r:'ruku',s:'n4',o:['ruk']},{h:'Doğrulma',t:'kavme',r:'dogrul',s:'n5',o:['sem','reb']},{h:'Secde',r:'secde',s:'n6',o:['sec']},{h:'İkinci secde',r:['otur','secde'],s:'n7',o:['sec']},{h:'İkinci rekât',r:'kiyam',s:'n8'},{h:'Oturuş',t:'ka’de',r:'otur',s:'n9',o:['tah']},{h:'Salavatlar',r:'otur',s:'n10',o:['sal','bar']},{h:'Dua',r:'otur',s:'n11',o:['rab']},{h:'Selam',r:['otur','selamS','selamL'],s:'n12',o:['sel'],sl:1},{h:'Kaç rekât?',r:'ayakta',s:'n13'},{h:'Vitir',r:['tekbir','kiyam'],s:'n14',o:['ku1','ku2']}];
 // Çizilmiş hareketler (hoca/*.mp4). secde2: oturuştan yeniden secdeye
-const HRK_LISTE=['tekbir','kiyam','ruku','dogrul','secde','secde2','otur','selamS','selamL'].map(x=>'e-'+x);
+const HRK_LISTE=['tekbir','kiyam','ruku','dogrul','secde','secde2','otur','selamS','selamL'].flatMap(x=>x=='secde2'?['e-'+x]:['e-'+x,'k-'+x]);
 let hb='ev',hi=0,oa=-1,gizli=null,hNo_=0,hZm=0,hRes='';
 const kad_=()=>S.cin==1,hYol=r=>`hoca/${kad_()?'k':'e'}-${r}.webp`,hHaz=(r,o)=>{for(const x of[].concat(r)){const i=new Image();i.src=hYol(x);const f=hFad(x,o);if(f)hFilm(f);o=x}};
 // Anlatım: her cümlenin başladığı saniye ANL'de. Söylenen cümle öne çıkar.
