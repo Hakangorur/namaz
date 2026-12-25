@@ -185,6 +185,10 @@ button{transition:transform .3s cubic-bezier(.2,.9,.3,1.2)}.altd button:active,#
 #ddg{display:flex;gap:10px;width:100%;max-width:430px;margin:0 auto;padding:6px 20px calc(16px + env(safe-area-inset-bottom))}#ddg button{flex:1;min-height:62px;border-radius:18px;font-weight:600;font-size:20px;color:#fff;transition:transform .3s cubic-bezier(.2,.9,.3,1.2)}#ddg button:active{transform:scale(.96);transition-duration:.06s}#ddg .ana{flex:2;background:#ffe9c9;color:#2b1408}#ddg .cik{flex:0 0 auto;padding:0 14px;font-size:17px;font-weight:500}#ddg .gri{flex:0 0 62px;display:grid;place-items:center;background:#ffffff1f}#ddg svg{width:26px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 #du:not(.adim) #ddg{display:grid;grid-template-columns:1fr 1fr;gap:9px}#du:not(.adim) #ddg button{min-height:58px;padding:4px 10px;font-size:18px;line-height:1.2;text-wrap:balance}#du:not(.adim) #ddg .iki{background:#1d1412d9;box-shadow:inset 0 0 0 1.5px #ffe3ab66}#du:not(.adim) #ddg .iki:nth-child(7),#du:not(.adim) #ddg .cik{grid-column:1/-1}#du:not(.adim) #ddg .cik{min-height:50px}
 @media(max-height:700px){#du:not(.adim) #ddg{gap:7px}#du:not(.adim) #ddg button{min-height:50px;font-size:17px}#du:not(.adim) #ddg .cik{min-height:44px}.adim #ddg button{min-height:54px}.adim #dic .dan{font-size:22px}}@media(max-width:339px){#du:not(.adim) #ddg button{font-size:15.5px}}
+#rek{background:#0009!important}#ek button{background:#000000a6}#ek button.tut{background:#ffe3ab!important}#kib.tam span{font-size:12px;letter-spacing:-.01em}
+#is .iki{background:#0008}#is .met{background:#000000a6}
+#soz{padding:12px 26px!important;background:radial-gradient(closest-side,#000000b3,#0000008c 55%,#0000);text-shadow:0 1px 3px #000c,0 0 12px #0009!important}
+#nav{position:relative;isolation:isolate}#nav::before{content:'';position:absolute;z-index:-1;inset:52% -8px -4px;background:#0000008c;border-radius:30px;filter:blur(16px);pointer-events:none}#nav button span,#nav button{text-shadow:0 1px 3px #000c}
 </style></head><body>
 <canvas id="c" aria-hidden="true"></canvas>
 <main>
@@ -223,7 +227,7 @@ button{transition:transform .3s cubic-bezier(.2,.9,.3,1.2)}.altd button:active,#
 <script id="fs" type="x-shader/x-fragment">
 precision highp float;
 uniform vec2 R,K;uniform float av,kn,yil,yag,T,wet,nur,dim,ram,moon,cnt,star,soft,beam,disk,sh,fo,hz,hy;
-uniform float dar,yan[5],su,cal,eg,kg,pm;uniform sampler2D km;
+uniform float dar,yan[5],su,cal,eg,kg,pm,yz;uniform sampler2D km;
 uniform vec3 top,hor,wal,lig,L,rip;
 float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+1.),f.x),f.y);}
@@ -262,6 +266,13 @@ float lit(vec3 p,float k){float t=p.z/max(.05,-L.z);vec2 q=p.xy+L.xy*t;float s=s
 // kesme taş: sıra sıra bloklar, ince derz, gözenek. Kıblede renk doğal kireç taşına döner ki pencereden görünen manzarayla aynı ışıkta dursun
 float blok(vec2 q){q.x+=.5*mod(floor(q.y),2.);vec2 id=floor(q),f=abs(fract(q)-.5);float jo=max(smoothstep(.482,.497,f.x),smoothstep(.470,.494,f.y));return(.93+.14*h1(id+3.))*(1.-.30*jo)*(1.+.10*smoothstep(.40,.47,f.y)*step(fract(q.y),.5));}
 float tas(vec2 p,vec2 q){float n=fb(p*vec2(5.,13.)),m=ns(p*vec2(38.,70.));float t=blok(q)*(.86+.28*n)*(1.-.16*smoothstep(.55,.95,m));return mix(1.,t,.42+.58*kg);}
+// Nurun yüksekliği (0 boş, 1 beş vakit) ve duvarda ulaştığı yer: üst kenarı yumuşak, ağır ağır dalgalanır
+float lev(){return max(0.,(su-.14)/1.48);}
+float nurY(vec2 p){float l=lev();return smoothstep(.30,-.55,p.y-l*2.68+.07*sin(p.x*3.7+T*.45)+.05*sin(p.x*8.+T*.31))*smoothstep(.0,.10,l);}
+// geçme: sekiz köşeli yıldızlar, aralarında baklava ve bağlar. Yalnız ince oyma çizgi
+float gec1(vec2 p){vec2 q=abs(fract(p)-.5),k=.5-q;float y=min(max(q.x,q.y),(q.x+q.y)*.7071);
+ float m=min(abs(y-.27),abs(k.x+k.y-.155)*.7071);m=min(m,max(min(q.x,q.y),max(.27-max(q.x,q.y),max(q.x,q.y)-.345)));return smoothstep(.026,.008,m);}
+vec3 oyma(vec3 c,vec2 p,float nr,float g){float e=.035,k=gec1(p),f=gec1(p+vec2(-e,e))-gec1(p+vec2(e,-e));return c*(1.-.24*g*k*(1.-nr*.6)+.20*g*f)+vec3(1.,.82,.50)*k*nr*g*.20;}
 vec2 orgu(vec2 p,float a){if(p.y<AH)return vec2(a*2.9+.5,p.y/.34);return vec2(a*2.9+.5,AH/.34+atan(p.y-AH,abs(p.x)+AC)*3.6);}
 vec3 kirec(vec3 c){float l=dot(c,vec3(.32,.58,.10));vec3 k=vec3(1.15,.99,.80)*l;k=mix(k,l*normalize(hor+.25)*1.73,.08);return mix(c,k*1.22,.86*kg);}
 // kademeli kemer ve duvar
@@ -270,7 +281,7 @@ vec3 room(vec3 o,vec3 d,out float dist){
  float fl=nur*nur;vec3 bounce=mix(lig,vec3(1.,.93,.78),.4*nur);
  if(ts>0.&&ts<tw){vec3 p=o+d*ts;dist=ts;float f=1./(1.+p.z*p.z*.20+pow(p.y-1.5,2.)*.16);
   float g=max(0.,1.-p.z*.16);vec3 c=wal*(.30+.42*f*g)+bounce*wal*f*(.34+1.1*fl);
-  c+=lig*wal*beam*lit(p,0.)*1.4;c*=1.-.32*exp(-p.y*1.8);return kirec(c*(.96+.08*fb(p.zy*7.))*tas(p.zy,vec2(p.z/.74,p.y/.34)));}
+  c+=lig*wal*beam*lit(p,0.)*1.4;c*=1.-.32*exp(-p.y*1.8);c=oyma(c,p.zy/.36,nurY(vec2(1.6,p.y))*.8,(1.-kg)*smoothstep(2.9,2.3,p.y));return kirec(c*(.96+.08*fb(p.zy*7.))*tas(p.zy,vec2(p.z/.74,p.y/.34)));}
  vec3 p=o+d*tw;dist=tw;
  float a=arch(p.xy);
  const float o1=.34,o2=.17;
@@ -279,7 +290,7 @@ vec3 room(vec3 o,vec3 d,out float dist){
  float grain=.965+.07*fb(p.xy*vec2(9.,11.));
  if(a>o1){float g=exp(-(a-o1)*2.6);col=wal*(.46+.20*smoothstep(3.8,.0,p.y))+wal*bounce*(g*.34+.10)*(1.+2.6*fl);
   col+=wal*bounce*.30*exp(-p.y*1.7)*(1.+beam*.8+fl);
-  col*=1.-.30*exp(-(a-o1)*22.)*.5;return kirec(col*grain*tas(p.xy,vec2(p.x/.74,p.y/.34)));}
+  col*=1.-.30*exp(-(a-o1)*22.)*.5;col=oyma(col,vec2(p.x-.02,p.y)/.36,nurY(p.xy),(1.-kg)*smoothstep(3.0,2.35,p.y)*smoothstep(.0,.05,a-o1));return kirec(col*grain*tas(p.xy,vec2(p.x/.74,p.y/.34)));}
  // birinci kademe
  float off=o1,z=0.;
  for(int i=0;i<3;i++){float nz=i==0?-.34:(i==1?-.68:-1.10);float t2=(nz-o.z)/d.z;vec3 p2=o+d*t2;float s=float(i)/2.;
@@ -298,19 +309,7 @@ vec3 room(vec3 o,vec3 d,out float dist){
  dist=60.;vec3 sc=pm<.99?sky(d)*mix(1.75,1.5,max(star,ram)):vec3(0.);
  // kıble: kapıdan görünen manzara dokudan gelir. Sahnenin renk eğrisi burada geri alınır
  if(pm>.004){vec3 m=texture2D(km,vec2(p.x/1.72+.5,p.y/2.607)).rgb;sc=mix(sc,-log(1.-min(m,.965))/1.55,pm);}
- // kapının denizi: kılınan her vakitle yükselir, dokununca çalkalanır
- if(su>.01){float y0=su+eg*p.x+(.016+cal*.085)*sin(p.x*5.2+T*1.9)+(.010+cal*.045)*sin(p.x*11.-T*3.1+1.),b=y0-p.y;
-  float y1=su+.035-eg*p.x*.6+(.014+cal*.06)*sin(p.x*6.1-T*1.5+2.);vec3 al=mix(vec3(1.,.70,.32),lig,.25);float dl=clamp(su/1.62,0.,1.);
-  if(p.y<y1)sc=mix(sc,vec3(1.05,.62,.20),.50+.2*dl);
-  if(b>0.){float k=clamp(b/max(.35,su),0.,1.);vec3 bal=vec3(1.25,.66,.15),dip=mix(top*.9,vec3(.62,.17,.05),.25+.5*dl);
-   vec3 w=mix(bal,dip,pow(k,.8)*(.92-.25*dl));
-   float hz_=.5+.5*sin(p.x*9.+sin(p.y*2.2+T*.35)*1.6+T*.25);w+=vec3(1.,.66,.22)*hz_*hz_*.22*(1.-k);
-   w+=vec3(1.,.72,.30)*.55*exp(-p.x*p.x*9.)*(.35+.65*dl)*(1.-k*.6);
-   vec2 g=vec2(p.x*6.+sin(p.y*4.+T)*.2,p.y*4.4-T*(.45+cal));vec2 id=floor(g);float kk=h1(id);vec2 q=fract(g)-.5-(vec2(h1(id+1.),h1(id+5.))-.5)*.6;float l=length(q),rr=.05+.07*fract(kk*7.);
-   w+=vec3(1.,.86,.55)*step(.74-.2*cal,kk)*(smoothstep(rr,rr-.03,l)*.25+smoothstep(.028,.0,abs(l-rr))*.45);
-   sc=mix(sc,w,.93);}
-  sc+=vec3(1.,.86,.55)*(.8*exp(-b*b*6000.)+.20*exp(-abs(b)*20.));}
-sc=mix(sc,sc*1.25+vec3(1.,.93,.76)*.75,fl*(1.-kg));return sc;}
+sc=mix(sc,sc*1.12+vec3(1.,.93,.76)*.20,fl*(1.-kg));return sc;}
 vec3 lamps(vec3 o,vec3 d,float mx){ // Ramazan kandilleri: halka avize
  vec3 c=vec3(0.);if(av<.02)return c;
  vec3 C=vec3(0.,2.25,1.4);float rr=1.;
@@ -323,15 +322,28 @@ vec3 lamps(vec3 o,vec3 d,float mx){ // Ramazan kandilleri: halka avize
   // ip
   vec2 dl=normalize(d.xz);float tl=dot(v.xz,d.xz)/dot(d.xz,d.xz);vec3 pp=o+d*tl;float w=abs(pp.x-p.x);if(pp.y>p.y+.02)c+=av*vec3(.6,.7,.95)*.035*smoothstep(.0045,.0015,w)*exp(-(pp.y-p.y)*2.6);}
  return c;}
-// günün nuru: kılınan her vakit kapının içinde bir ışık olarak asılı kalır
+// Kemerin kuşağında beş küçük yıldız kandil: kılınan vaktinki yanar, öteki oyma gibi durur. Pencerenin önüne hiçbir şey asılmaz
 vec3 nurlar(vec3 c,vec3 o,vec3 d,float mx){
- for(int i=0;i<5;i++){float on=yan[i];if(on<.01)continue;float f=float(i)-2.;vec3 p=vec3(f*.265,2.20-f*f*.115,.12);vec3 v=p-o;float t=dot(v,d);if(t>mx+.3)continue;
-  vec3 e=d*t-v;vec2 h=abs(e.xy);float q=dot(e,e),fk=.92+.08*sin(T*(1.3+f*.21)+f*3.);
-  float y=min(max(h.x,h.y),(h.x+h.y)*.7071)/.056; // sekiz köşeli yıldız
-  float ip=smoothstep(.0052,.0018,h.x)*step(.05,e.y)*step(arch(vec2(p.x,p.y+e.y)),0.);c=mix(c,vec3(.62,.36,.12),.55*on*ip);
-  c+=on*fk*vec3(1.,.62,.22)*(.0011/(q+.004)+.22*exp(-q*34.));
-  c=mix(c,mix(vec3(1.5,1.32,.92),vec3(1.05,.50,.10),smoothstep(.45,.95,y))*fk,on*smoothstep(1.06,.96,y));}
+ for(int i=0;i<5;i++){float on=yan[i],f=float(i)-2.;float x=f*.455+.02*f*(1.-abs(f)),y=AH+sqrt(max(0.,1.5129-(abs(x)+AC)*(abs(x)+AC)));vec3 p=vec3(x,y,-.10);float t=(p.z-o.z)/d.z;if(t<0.||t>mx+.6)continue;
+  vec2 e=o.xy+d.xy*t-p.xy,h=abs(e);float q=dot(e,e),fk=(.94+.06*sin(T*(.9+f*.13)+f*3.))*mix(.12,1.,smoothstep(yz+.02,yz-.015,gl_FragCoord.y/R.y));float yl=min(max(h.x,h.y),(h.x+h.y)*.7071)/.058;
+  c=mix(c,c*mix(1.45,.62,smoothstep(.62,.70,yl)),(1.-on)*(1.-kg)*.7*smoothstep(1.05,.95,yl));if(on<.01)continue;
+  c+=on*fk*vec3(1.,.66,.28)*(.0007/(q+.004)+.16*exp(-q*30.));
+  c=mix(c,mix(vec3(1.6,1.42,1.02),vec3(1.05,.55,.14),smoothstep(.45,.95,yl))*fk,on*smoothstep(1.06,.96,yl));}
  return c;}
+// Nur: pencerenin iki yanında, yerden yukarı ağır ağır yükselen ışık ve taneler. Pencere, üst yazı ve düğmeler onun dışında kalır
+vec3 nurOda(vec3 c,vec2 u,vec2 p,float vy){float l=lev();float cos_=max(l,yag);if(cos_<.004)return c;
+ float a=arch(p),dis=smoothstep(-.01,.26,a),ust=smoothstep(yz,yz-.085,vy),alt=smoothstep(-.55,.10,p.y);if(dis*ust<=0.)return c;
+ float y=nurY(p);vec3 sic=mix(vec3(1.,.78,.42),lig,.10);
+ if(y>.002){float tl=fb(vec2(p.x*2.6+sin(p.y*1.3+T*.12)*.35,p.y*1.15-T*.13));float ip=smoothstep(.30,.78,tl);
+  float yer=.62+.45*exp(-max(0.,p.y)*.7);float yak=.70+.30*exp(-max(0.,a-.10)*3.2);
+  c+=sic*y*dis*ust*alt*yer*yak*(.24+.78*ip)*(.70+.30*l)*(1.+cal*.35);}
+ float s=0.;float cg=clamp(yag*.40+cal*.25,0.,.42);
+ for(int i=0;i<3;i++){float f=float(i),sc=8.5+f*4.2;vec2 g=vec2(u.x*sc+.22*sin(T*.35+u.y*3.1+f*2.1)+f*3.3,u.y*sc*.55-T*sc*.55*(.052+.012*f));float cx=floor(g.x);g.y+=h1(vec2(cx,f+3.))*7.;float cy=floor(g.y),k=h1(vec2(cx+f*13.,cy));if(k<.47-cg)continue;
+  float k2=h1(vec2(cy+5.,cx+f));vec2 h=vec2(fract(g.x)-.5-(k2-.5)*.62,(fract(g.y)-.5-(k-.5)*.4)/.55);float r2=dot(h,h),par=.55+.45*sin(T*(.7+k2*.6)+k*50.),by=.55+.9*k2;
+  float iz=exp(-h.x*h.x*900.)*smoothstep(.02,-.03,h.y)*smoothstep(-.55,.0,h.y)*.10;
+  s+=par*(.0019*by/(r2+.0010)*smoothstep(.22,.02,r2)+iz);}
+ float ty=max(smoothstep(.42,-.20,p.y-l*2.68),.9*yag);
+ return c+vec3(1.,.93,.74)*s*ty*dis*ust*smoothstep(-1.5,.1,p.y)*(.75+.5*l);}
 void main(){
  vec2 u=(gl_FragCoord.xy*2.-R)/R.y;
  vec3 o=vec3(K.x*.9,1.35+K.y*.5+sin(T*.21)*.012,6.);
@@ -369,8 +381,10 @@ void main(){
  else col=wc;
  if(mx<20.){vec3 p=o+d*mx;col+=vec3(1.,.50,.17)*av*cnt/kn*.34*exp(-length(p-vec3(0.,2.15,1.))*.85);}
  col=nurlar(col+lamps(o,d,mx),o,d,mx);
+ {float vy=gl_FragCoord.y/R.y;vec2 pw=(o+d*tw).xy;if(kg<.98)col=mix(nurOda(col,u,pw,vy),col,kg);
+  if(fl){float l=lev();col+=mix(vec3(1.,.78,.42),lig,.10)*l*(1.-kg)*.17*exp(-pow((abs(pf.x)-1.25)*2.1,2.))*exp(-max(0.,pf.z)*.75);}}
  // ışık huzmesi
- float bm=(beam*.85+nur*nur*2.1)*(1.-.8*kg);if(bm>.02){float s=0.;float j=h1(gl_FragCoord.xy+fract(T)*61.);float m=min(mx,5.9);float st=(m-.8)/14.;
+ float bm=(beam*.85+nur*nur*.9)*(1.-.8*kg);if(bm>.02){float s=0.;float j=h1(gl_FragCoord.xy+fract(T)*61.);float m=min(mx,5.9);float st=(m-.8)/14.;
   for(int i=0;i<14;i++){vec3 p=o+d*(.8+st*(float(i)+j));if(p.z>0.&&p.y>0.)s+=lit(p,.02+dar*.8)*exp(-p.z*.16);}
   float v=s/14.;col+=mix(lig,vec3(1.,.92,.74),.35*nur)*v*bm*.40;
   // toz
@@ -390,10 +404,10 @@ void main(){
    vec2 h=vec2(fract(g.x)-.5-(k-.73)*.9,(fract(g.y)-.34)/.62);float l=length(h*vec2(1.,1.));float par=.62+.38*sin(T*1.5+k*60.);
    float iz=exp(-h.x*h.x*420.)*smoothstep(0.,.06,h.y)*pow(max(0.,1.-h.y/.72),2.)*.20;
    s+=par*(.0040/(l*l+.0022)*smoothstep(.42,.05,l)+iz)*(1.-f*.13);}
-  float yy=gl_FragCoord.y/R.y;float m=exp(-u.x*u.x*2.6)*smoothstep(.10,.40,yy)*(1.-.75*smoothstep(.70,.86,yy));col+=yag*m*vec3(1.,.88,.62)*s*.62;}
+  float yy=gl_FragCoord.y/R.y;float m=smoothstep(.0,.22,arch((o+d*tw).xy))*.6*smoothstep(.10,.40,yy)*(1.-.75*smoothstep(.70,.86,yy));col+=yag*m*vec3(1.,.88,.62)*s*.62;}
  col*=1.-dim*.62;
  // yazı bölgeleri için yumuşak gölge
- float vy=gl_FragCoord.y/R.y;col*=1.-.30*smoothstep(.76,1.,vy)-.38*smoothstep(.30,.0,vy);
+ float vy=gl_FragCoord.y/R.y;col*=1.-.30*smoothstep(.76,1.,vy)-.38*smoothstep(.30,.0,vy);col*=1.-.42*smoothstep(.27,.17,vy);
  col*=1.-.10*dot(u*vec2(.8,.5),u*vec2(.8,.5));
  col=1.-exp(-col*1.55);col=pow(col,vec3(1.06));col=mix(vec3(dot(col,vec3(.3,.59,.11))),col,1.10);
  col+=(h1(gl_FragCoord.xy+fract(T)*17.)-.5)/90.;
@@ -438,23 +452,23 @@ const lerp=(a,b,k)=>a+(b-a)*k;
 if(gl){const sh=(k,s)=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(o));return o},pr=gl.createProgram();
  gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,$('fs').textContent));gl.linkProgram(pr);
  if(gl.getProgramParameter(pr,gl.LINK_STATUS)){ANA=pr;gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'a');gl.linkProgram(pr);gl.useProgram(pr);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
-  U={};for(const n of['R','K','T','wet','nur','dim','ram','moon','cnt','av','kn','yil','yag','star','soft','beam','disk','sh','fo','hz','hy','top','hor','wal','lig','L','rip','dar','yan','su','cal','eg','kg','pm','km'])U[n]=gl.getUniformLocation(pr,n)}}
+  U={};for(const n of['R','K','T','wet','nur','dim','ram','moon','cnt','av','kn','yil','yag','star','soft','beam','disk','sh','fo','hz','hy','top','hor','wal','lig','L','rip','dar','yan','su','cal','eg','kg','pm','km','yz'])U[n]=gl.getUniformLocation(pr,n)}}
 if(!U)cv.hidden=true;
 const fit=()=>{cv.width=Math.round(cv.clientWidth*q);cv.height=Math.round(cv.clientHeight*q);gl?.viewport(0,0,cv.width,cv.height);render();kick()};
 function render(){if(!U)return;const KB=kg;if(window.kAcik_&&pm>0)kCiz();const tk=t+(S.n-t)*KB,i=Math.min(3,Math.floor(tk)),k=tk-i,e=k*k*(3-2*k),p=P[i].map((v,j)=>lerp(lerp(v,P[i+1][j],e),PR[j],ram));
  const n=Math.hypot(p[12],p[13],p[14]);gl.uniform2f(U.R,cv.width,cv.height);gl.uniform2f(U.K,...K);gl.uniform3f(U.L,p[12]/n,p[13]/n,p[14]/n);
  ['top','hor','wal','lig'].forEach((a,j)=>gl.uniform3fv(U[a],p.slice(j*3,j*3+3)));gl.uniform3f(U.rip,rip,0,0);
- const asp=cv.width/cv.height,f={T,wet,dar,kg:KB,pm:window.kAcik_?pm:0,su:su*(1-KB)*(window.kAcik_?1-kYak:1),cal,eg,nur,dim,ram,cnt,av,kn:29,yil:S.b==3?0:Math.min(8,S.pn),yag,moon:ayE,beam:p[15]*(1+.5*Math.sin(gp*3.1416)),soft:p[16],disk:p[17]*(1-ram),sh:p[18],hz,hy,star:p[19],fo:1.5*Math.min(1,Math.max(.8,asp/.46))*(1+zm+1.2*KB*KB*(3-2*KB)+.07*Math.sin(gp*3.1416))};
- gl.uniform1fv(U.yan,yan.map(v=>v*(1-KB)*(window.kAcik_?1-kYak:1)));for(const a in f)gl.uniform1f(U[a],f[a]);gl.drawArrays(gl.TRIANGLES,0,3)}
-// Nurun yüksekliği: beş vakit pencereyi doldurur. Bugün kılınan her kaza da yükseltir, kalan boşluğun beşte biri kadar; böylece sonraki vakte hep yer kalır
+ const asp=cv.width/cv.height,f={T,wet,dar,yz:yzH,kg:KB,pm:window.kAcik_?pm:0,su:su*(1-KB),cal,eg,nur,dim,ram,cnt,av,kn:29,yil:S.b==3?0:Math.min(8,S.pn),yag,moon:ayE,beam:p[15]*(1+.5*Math.sin(gp*3.1416)),soft:p[16],disk:p[17]*(1-ram),sh:p[18],hz,hy,star:p[19],fo:1.5*Math.min(1,Math.max(.8,asp/.46))*(1+zm+1.2*KB*KB*(3-2*KB)+.07*Math.sin(gp*3.1416))};
+ gl.uniform1fv(U.yan,yan.map(v=>v*(1-KB)));for(const a in f)gl.uniform1f(U[a],f[a]);gl.drawArrays(gl.TRIANGLES,0,3)}
+// Nurun yüksekliği: pencerenin iki yanında, beş vakitte kemerin tepesine çıkar. Pencerenin içi hep açıktır. Bugün kılınan her kaza da yükseltir, kalan boşluğun beşte biri kadar; böylece sonraki vakte hep yer kalır
 const nurH=()=>{const v=S.d.filter((x,i)=>x||S.z[i]==2).length,k=Math.max(0,S.kg-S.z.filter(x=>x==2).length);return .14+1.48*(1-(1-v/5)*.8**k)+(v>4?.3*(1-.8**k):0)};
 // Defterim'de kılınan kazanın nuru Bugün'e dönünce gözün önünde yükselir. Beş vakit tamamken kemerin içine doğru biraz daha çıkar
-let kazN=0;const kazYuksel=()=>{if(!kazN||S.b)return;kazN=0;setTimeout(()=>{if(S.b)return;cal=1;ev+=1.1;nq=Math.max(nq,2);sesle('dol');buzz([10,40,16]);kick()},350)};
+let yzH=.78;const yzOl=()=>{const r=$('p').getBoundingClientRect(),H=innerHeight;yzH=Math.max(.6,Math.min(.8,1-(r.bottom+4)/H))};let kazN=0;const kazYuksel=()=>{if(!kazN||S.b)return;kazN=0;setTimeout(()=>{if(S.b)return;cal=1;ev+=1.1;nq=Math.max(nq,2);sesle('dol');buzz([10,40,16]);kick()},350)};
 let ayE=.17,bekSu=0,ani=0,slow=16,fr=0,on=0;
 function step(now){const raw=Math.max(1,now-last),d=Math.min(.05,raw/1000),z=s=>still?1:1-Math.exp(-d*s);last=now;if(!still)T+=d;if(window.kAcik_)kAdim(d);
  t=lerp(t,sahne(),z(2.2));ram=lerp(ram,S.b==3?1:0,z(2.2));av=lerp(av,S.b==3?1:!S.b&&kandil()?.9:0,z(1.9));cnt=lerp(cnt,kandil()?29:avz(),z(2));gp=still?0:Math.max(0,gp-d/1.5);hz=hz&&!still?hz+d/hs:0;if(hz>=1)hz=0;zm=lerp(zm,S.b?0:S.m=='abdest'?.05:S.m=='namaz'?.13:0,z(1.1));
  dar=lerp(dar,S.b||S.oz||S.t!=S.n||S.d[S.t]||S.m=='soru'?0:.6*(1-S.kal),z(1.2));yan=yan.map((v,i)=>lerp(v,!S.b&&(S.d[i]||S.z[i]==2)?1:0,z(i==S.t&&nq>0?.9:2.4)));
- {const h=nurH();if(still){su=h}else if(!(bekSu>now)&&S.b!=1){sv+=((h-su)*26-sv*4.2)*d;su=Math.max(.05,su+sv*d);if(Math.abs(sv)>.12)cal=Math.min(1,cal+d*2.2)}
+ {const h=nurH();if(still){su=h}else if(!(bekSu>now)&&S.b!=1){sv+=((h-su)*4.2-sv*3.9)*d;su=Math.max(.05,su+sv*d);if(Math.abs(sv)>.12)cal=Math.min(1,cal+d*2.2)}
   ev+=(-eg*30-ev*1.7)*d;eg+=ev*d;cal*=Math.exp(-d*.85)}
  const wg=!S.b&&S.m=='abdest'?1:0;wet=lerp(wet,wg,z(wg?1.1:1.8));dim=lerp(dim,S.b==1?.8:!S.b&&S.m=='namaz'?1:0,z(1.5));
  if(nq>0)nq-=d;ani=ani&&!still?Math.max(0,ani-d/.9):0;nur=still?0:$('kb').open&&kTam?lerp(nur,.34,z(2)):ani?lerp(nur,.55,z(7)):lerp(nur,nq>3.2?.42:S.m=='oldu'&&!S.b?.24:S.b?0:.045*S.d.filter(Boolean).length,z(nq>3.2?1.5:.8));yag=still?0:lerp(yag,nq>.9?1:!S.b&&kandil()&&S.m!='namaz'?.34:0,z(nq>.9?1.5:1.1));
@@ -520,14 +534,14 @@ let ucan=null,dunT=0;const ucur=(renk,dugme)=>{ucan?.remove();ucan=null;if(still
  e.className='ucan';e.setAttribute('aria-hidden','true');e.innerHTML=`<svg viewBox="-24 -24 48 48"><path d="${yld(19.2,.765)}" fill="${renk}" stroke="#fdf6e4" stroke-width="1.4"/><path d="${yld(13.4,.62)}" fill="none" stroke="#fff8e8" stroke-opacity=".8"/><path d="${yld(7.2,.5)}" fill="#fff8e8"/></svg>`;document.body.append(e);ucan=e;
  const a=e.animate([{transform:yer(dugme.x,dugme.y,.3,0),opacity:0,easing:'cubic-bezier(.1,.7,.2,1)'},{transform:yer(w/2,y,1.25,180),opacity:1,offset:.40,easing:'ease-in-out'},{transform:yer(w/2,y-8,1.15,205),opacity:1,offset:.62,easing:'cubic-bezier(.6,0,.3,1)'},{transform:yer(hx,hy,.22,360),opacity:1}],{duration:UC,fill:'both'});
  a.onfinish=()=>{e.remove();if(ucan==e)ucan=null;hedef.animate([{transform:'scale(1)',filter:'brightness(1)'},{transform:'scale(1.4)',filter:'brightness(1.9)',offset:.3},{transform:'scale(1)',filter:'brightness(1)'}],{duration:620,easing:'ease-out'});buzz(10);sesle('isik')}};
-const dus=(renk,dugme)=>{ucan?.remove();ucan=null;if(still||!dugme)return;const e=document.createElement('div'),w=innerWidth,H=innerHeight,yer=(x,y,o,d)=>`translate(${x}px,${y}px) translate(-50%,-50%) scale(${o}) rotate(${d}deg)`,x1=w/2+(S.t-2)*H*.012,y1=H*(.56-.028*S.d.filter(Boolean).length);
+const dus=(renk,dugme)=>{ucan?.remove();ucan=null;if(still||!dugme)return;const e=document.createElement('div'),w=innerWidth,H=innerHeight,yer=(x,y,o,d)=>`translate(${x}px,${y}px) translate(-50%,-50%) scale(${o}) rotate(${d}deg)`,f=S.t-2,kx=f*.455+.02*f*(1-Math.abs(f)),ky_=1.56+Math.sqrt(1.5129-(Math.abs(kx)+.26)**2),fo=1.5*Math.min(1,Math.max(.8,w/H/.46)),x1=w/2+kx*fo/6.1*H/2,y1=H/2-((ky_-1.35)*fo/6.1+.17)*H/2;
  e.className='ucan';e.setAttribute('aria-hidden','true');e.innerHTML=`<svg viewBox="-24 -24 48 48"><path d="${yld(19.2,.765)}" fill="${renk}" stroke="#fdf6e4" stroke-width="1.4"/><path d="${yld(7.2,.5)}" fill="#fff8e8"/></svg>`;document.body.append(e);ucan=e;bekSu=performance.now()+620;
- const a=e.animate([{transform:yer(dugme.x,dugme.y,.4,0),opacity:1,easing:'cubic-bezier(.15,.7,.4,1)'},{transform:yer(x1,H*.27,1.1,150),opacity:1,offset:.52,easing:'cubic-bezier(.6,0,.9,.6)'},{transform:yer(x1,y1,.55,300),opacity:1}],{duration:640,fill:'both'});
+ const a=e.animate([{transform:yer(dugme.x,dugme.y,.4,0),opacity:1,easing:'cubic-bezier(.15,.7,.4,1)'},{transform:yer(x1,(dugme.y+y1)/2,.95,150),opacity:1,offset:.5,easing:'cubic-bezier(.3,0,.3,1)'},{transform:yer(x1,y1,.42,270),opacity:1}],{duration:640,fill:'both'});
  a.onfinish=()=>{e.remove();if(ucan==e)ucan=null;bekSu=0;cal=1;ev+=(S.t<2?-1:1)*1.1;buzz([10,40,16]);sesle('dol');$('def').querySelector('svg')?.animate([{transform:'scale(1)'},{transform:'scale(1.35)',filter:'brightness(1.7)',offset:.3},{transform:'scale(1)'}],{duration:560,delay:500,easing:'ease-out'})}};
 const UC=2100,basilan=()=>{const b=[...$('is').children].find(b=>/ıldım|kılmıştım/.test(b.textContent))?.getBoundingClientRect();return b&&{x:b.left+b.width/2,y:b.top+b.height/2}};
-const isik=()=>{ani=1;buzz([14,50,24]);nq=6.2;hz=.001;hs=2.4;hy=-hy;agir=1;nefes()};
+const isik=()=>{ani=1;buzz([14,50,24]);nq=6.2;agir=1;nefes()};
 const bilSil=()=>navigator.serviceWorker?.getRegistration?.().then(k=>k?.getNotifications?.()).then(l=>l?.forEach(b=>b.close())).catch(()=>{});
-const bitti=()=>{bilSil();S.uzun=0;const yer=basilan();if(S.kl)S.kl=3;ekle(S.t);sozSec(S.t);isik();silz(S.t);S.d[S.t]=1;S.m='oldu';S.yeni=1;ui();S.yeni=0;clearTimeout(dunT);dunT=setTimeout(()=>{if(S.m=='oldu'&&!S.b){const y=yetis();if(y){S.m=hal(S.t);gec()}ui()}},8000);dus(CR[S.t],yer)};
+let yV=-1;const bitti=()=>{bilSil();S.uzun=0;const yer=basilan();if(S.kl)S.kl=3;ekle(S.t);sozSec(S.t);isik();silz(S.t);S.d[S.t]=1;S.m='oldu';yV=S.t;ui();clearTimeout(dunT);dunT=setTimeout(()=>{yV=-1;if(S.m=='oldu'&&!S.b){const y=yetis();if(y){S.m=hal(S.t);gec()}ui()}},8000);dus(CR[S.t],yer)};
 // Ne okuyorum? Bazı vakitlerde "Telefonu bırak" ekranında, namazda okunacak tek cümle ve anlamı. Metin OK ve SUR'dan gelir
 const NOK=[['Secdede',()=>OK.sec],['Rükûda',()=>OK.ruk],['Namaza başlarken',()=>OK.tek,'söyleyeceksin'],['Fâtiha’da',()=>['',...SUR[0].a[4]]],['Rükûdan doğrulunca',()=>OK.reb,'söyleyeceksin'],['Fâtiha’da',()=>['',...SUR[0].a[5]]],['Fâtiha’da',()=>['',...SUR[0].a[1]]]],
  nok=()=>{const g=Math.round(Date.parse(S.gun)/864e5);if((g*2+S.t)%5>1)return null;const n=NOK[(g*2+(S.t>2))%NOK.length],x=n[1]();return[x[2],`${n[0]} ${n[2]||'okuyacaksın'}. ${x[3].replace(/\.$/,'')}.`]};
@@ -596,14 +610,14 @@ function ui(){const m=S.m,b=S.b,B=[],iste=()=>B.push(...(S.yb?[['Kılacağım in
  else if(m=='cevap'&&S.sonC){h=S.sonC.once&&!S.sonC.n?'Geçildi':(S.sonC.once?S.sonC.k==S.sonC.n:S.sonC[2])?'Allah kabul etsin':'Yazıldı';p=S.sonC.once?[S.sonC.k?`${S.sonC.k} vakit kılındı`:'',S.sonC.n-S.sonC.k?`${S.sonC.n-S.sonC.k} vakit${(w=>w>1?` ve ${sayi(w)} vitir`:w?' ve vitir':'')(S.bo[5]-JSON.parse(S.sonC.once)[3][5])} kazaya eklendi`:''].filter(Boolean).join(', ')||'Kazaya bir şey eklenmedi':vakAd(S.sonC[0],S.sonC[1])+(S.sonC[2]?' vaktinde kılındı':`${S.sonC[0]==4&&S.vi?' ve vitir':''} kazaya eklendi`);B.push(['Devam',devam,'ana'],['Geri al',cevapGeri,'met'])}
  else if(m=='dondu'){p='Kıldın mı?';B.push(['Kıldım',bitti,'ana'],['Birazdan inşallah',()=>go('sor'),'iki'])}
  else if(m=='sor'&&S.t<S.n){R=RK[S.t].filter(x=>x[1]=='farz');if(S.z[S.t]==2){p='Kazası kılındı, Allah kabul etsin';{const x=S.kz.at(-1);if(x&&x[0]!=3&&x[1]==S.t)B.push(['Geri al',kazaGeri,'met'])}}else if(S.z[S.t]){p='Kazaya yazıldı, inşallah kılarsın';B.push(['Kazasını kıldım',()=>kaza(S.t),'ana'],['Geri al',()=>{silz(S.t);ui()},'met'])}
-  else{p='Vakti çıktı';B.push(['Vaktinde kılmıştım',bitti,'ana'],['Kazaya yaz',()=>{yaz(S.t);buzz(12);ui();clearTimeout(dunT);dunT=setTimeout(()=>{if(gecik&&S.m=='sor'&&!S.b&&yetis()){S.m=hal(S.t);gec();ui()}},5000)},'iki'])}}
+  else{p='Vakti çıktı';B.push(['Vaktinde kılmıştım',bitti,'ana'],['Kazaya yaz',()=>{yaz(S.t);buzz(12);ui();clearTimeout(dunT);yV=-1;dunT=setTimeout(()=>{if(gecik&&S.m=='sor'&&!S.b&&yetis()){S.m=hal(S.t);gec();ui()}},5000)},'iki'])}}
  else if(m=='sor'&&S.t>S.n){p=`Vakti ${Z[S.t]}’${deEki(Z[S.t])} girecek`;R=RK[S.t]}
  else if(m=='sor'){p=KAL[S.t];R=RK[S.t];if(S.uzun)ip='Hoş geldin. Bismillah, bugünden devam edelim.';else if(!S.pn&&!S.c.length)ip=S.yb?'Bilmiyorsan “Nasıl kılınır?”a dokun.':'';if(orucYaz()&&!S.oz)ip=orucYaz();if(S.t==1&&new Date().getDay()==5)ip=(orucYaz()?orucYaz()+'. ':'')+'Cuman mübarek olsun. Cumayı kılan ayrıca öğleyi kılmaz.';if(S.tv==S.t&&!ip&&(Date.parse(S.gun)-Date.parse(S.tz))/864e5<40)ip='Ramazan’dan sürdürdüğün vakit.';iste()}
  else if(m=='abdest'||m=='namaz'){if(m=='abdest')h='Abdest';else R=RK[S.t];p='Haydi bismillah. Telefonu bırak, dönünce sorarım';B.push(['Kıldım',bitti,'ana'],['Geri',()=>go('sor'),'met'])}
- else{const kc=S.d.filter(Boolean).length;if(S.yeni){h='Allah kabul etsin';p=kc==5?'Elhamdülillah, bugün beş vakit de tamam':kc>1?`Elhamdülillah, bugün ${kc} vakit oldu`:'Bugünün ilk namazı, hayırlı olsun'}else p=S.t==S.n?(S.t<4?`Allah kabul etsin. ${V[S.t+1]} ${Z[S.t+1]}’${deEki(Z[S.t+1])} inşallah`:kc==5?'Elhamdülillah, beş vakit tamam. Sabaha da inşallah':'Allah kabul etsin. Sabah namazına da inşallah'):'Kılındı, Allah kabul etsin';if(S.yeni)B.push(['Tesbih çek',()=>tAc(1),'iki']);if(S.yeni&&!S.bi&&bilDur()&&S.c.length+S.pn*PB<=3)B.push(['Vakit girince haber ver',hatSor,'met']);B.push(['Geri al',()=>{S.d[S.t]=0;cik(S.t);nq=0;go('sor')},'met'])}
+ else{const kc=S.d.filter(Boolean).length;if(yV==S.t){h='Allah kabul etsin';p=kc==5?'Elhamdülillah, bugün beş vakit de tamam':kc>1?`Elhamdülillah, bugün ${kc} vakit oldu`:'Bugünün ilk namazı, hayırlı olsun'}else p=S.t==S.n?(S.t<4?`Allah kabul etsin. ${V[S.t+1]} ${Z[S.t+1]}’${deEki(Z[S.t+1])} inşallah`:kc==5?'Elhamdülillah, beş vakit de tamam':'Allah kabul etsin. Sabah namazına da inşallah'):'Kılındı, Allah kabul etsin';if(yV==S.t)B.push(['Tesbih çek',()=>tAc(1),'iki']);if(yV==S.t&&!S.bi&&bilDur()&&S.c.length+S.pn*PB<=3)B.push(['Vakit girince haber ver',hatSor,'met']);B.push(['Geri al',()=>{S.d[S.t]=0;cik(S.t);nq=0;go('sor')},'met'])}
  if(!b&&kandil()&&(S.oz||m=='sor'&&S.t==S.n||m=='oldu'))ip=kandil().replace('Kandili','Kandilin').replace('Gecesi','Gecen')+' mübarek olsun'+(orucYaz()&&!S.oz&&m=='sor'?'. '+orucYaz():'');
  const sz=!b&&!S.oz?m=='oldu'?SZ[S.s[S.t]]:m=='abdest'||m=='namaz'?nok():null:null;$('soz').hidden=!sz;if(sz)$('soz').innerHTML=`${sz[0]}<cite>${sz[1]}</cite>`;
- const kv=!b&&(S.oz||m=='sor'||m=='oldu'&&!S.yeni);$('ek').hidden=false;{const o=ramG()&&!S.oz&&Date.now()>=IF[1],v=S.or.includes(S.gun);document.body.classList.toggle('yb',!!S.yb);$('hat').hidden=!!(S.oz||o||!kv||S.d[S.t]&&!S.yb);if(kv&&!S.oz&&(m=='sor'||m=='oldu')&&sorMu()){const n=araVar()?0:acik().length;bl=n?[`${n} vakit işaretlenmedi`,'Kıldıysan dokun, işaretle']:['Hoş geldin',`Aradaki ${S.ara.n} günün vakitlerine bak`]}$('oru').hidden=!o||!kv;$('obz').hidden=!(ramG()&&kv);$('ek').hidden=![...$('ek').children].some(e=>!e.hidden);$('yol').hidden=!(b||S.oz||m=='sor'||m=='oldu');$('yol').classList.toggle('defter',b==1);$('oru').textContent=anah(new Date)>S.gun?(v?'Dünkü oruç tutuldu':'Dün oruç tuttum'):v?'Oruç tutuldu':'Oruç tuttum';$('oru').className=v?'tut':'';if(!b&&m=='oldu'&&!S.yeni&&S.t==S.n&&!S.oz&&orucYaz())ip=orucYaz()}
+ const kv=!b&&(S.oz||m=='sor'||m=='oldu'&&!yV==S.t);$('ek').hidden=false;{const o=ramG()&&!S.oz&&Date.now()>=IF[1],v=S.or.includes(S.gun);document.body.classList.toggle('yb',!!S.yb);$('hat').hidden=!!(S.oz||o||!kv||S.d[S.t]&&!S.yb);if(kv&&!S.oz&&(m=='sor'||m=='oldu')&&sorMu()){const n=araVar()?0:acik().length;bl=n?[`${n} vakit işaretlenmedi`,'Kıldıysan dokun, işaretle']:['Hoş geldin',`Aradaki ${S.ara.n} günün vakitlerine bak`]}$('oru').hidden=!o||!kv;$('obz').hidden=!(ramG()&&kv);$('ek').hidden=![...$('ek').children].some(e=>!e.hidden);$('yol').hidden=!(b||S.oz||m=='sor'||m=='oldu');$('yol').classList.toggle('defter',b==1);$('oru').textContent=anah(new Date)>S.gun?(v?'Dünkü oruç tutuldu':'Dün oruç tuttum'):v?'Oruç tutuldu':'Oruç tuttum';$('oru').className=v?'tut':'';if(!b&&m=='oldu'&&!yV==S.t&&S.t==S.n&&!S.oz&&orucYaz())ip=orucYaz()}
  $('scl').hidden=!sc;if(sc)$('scl').replaceChildren(...sc.map(([i,dun],j)=>{const b=document.createElement('button');b.setAttribute('aria-pressed',sec.includes(j));b.innerHTML=`<svg viewBox="0 0 36 52" aria-hidden="true"><path d="${AR}" fill="${sec.includes(j)?'#ffe3ab':CR[i]}"/><path class="tk" d="M10 31l6 6 11-13"/></svg><span>${dun==1?vakAd(i,1):V[i]}</span>`;b.onclick=()=>{sec=sec.includes(j)?sec.filter(x=>x!=j):[...sec,j];sesle('isik');buzz(8);ui()};return b}));
  $('h').textContent=h;$('h').className=S.kl||S.gz?'saat':h.length>15?'cok':h.length>12?'uzun':'';$('p').textContent=p;
  $('rek').innerHTML=R.map(([n,a,f])=>`<li class="${f||a=='farz'||a=='vitir'||a=='kazaya yazılı'?'':'so'}"><b>${n}</b>${a}</li>`).join('');$('rek').hidden=!R.length;$('ipu').textContent=ip;$('ipu').hidden=!ip;$('bil').hidden=!bl;if(bl)$('bil').innerHTML=(bl[2]?mini():`<svg viewBox="0 0 36 52" aria-hidden="true"><path d="${AR}" fill="${CR[S.t]}"/><path d="M8 52V24C8 17 12 12 18 9C24 12 28 17 28 24V52Z" fill="#ffe9c4"/></svg>`)+`<span class="ic"><b>${bl[0]}</b><span>${bl[1]}</span></span>`;const pa=b==1;$('pano').hidden=!pa;$('alt').style.marginTop=pa?'0':'';if(pa)pano();$('rek').className=R.length>3?'dar':'';
@@ -613,7 +627,7 @@ function ui(){const m=S.m,b=S.b,B=[],iste=()=>B.push(...(S.yb?[['Kılacağım in
  if(!b)nav();$('def').innerHTML=b==1?'<svg class="ok" viewBox="0 0 10 18" aria-hidden="true"><path d="M8.500 1.500 1.500 9l7 7.500"/></svg><span>Bugüne dön</span>':mini()+'<span>Defter</span>';
  const an=[S.gz,S.gc,S.kl,b,S.t,S.m,S.oz,S.z[S.t],S.n].join();if(an!=eski){eski=an;const M=document.querySelector('main');M.classList.toggle('agir',!!agir);for(const e of[$('h'),$('p'),$('rek'),$('ipu'),$('soz'),$('ek'),$('bil'),...$('is').children]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}}agir=0;
  const c=BT[sahne()],q=document.documentElement.style;q.setProperty('--btn',c[0]);q.setProperty('--on',c[1]);q.setProperty('--ground',c[2]);q.setProperty('--lamp',c[3]);
- sesDurum();kick();sakla();if(S.il&&typeof guHaz=='number')guYaz()}
+ yzOl();sesDurum();kick();sakla();if(S.il&&typeof guHaz=='number')guYaz()}
 // Her vaktin kendi müziği ve ortam sesi: [çalgı, icracı, Freesound sayfası]
 const VS=['sabah','ogle','ikindi','aksam','yatsi','oruc'],VA=['Sabah','Öğle','İkindi','Akşam','Yatsı','Ramazan'],
  MU=[['ney','Yavuz Akalın','xserra/sounds/115615'],['kanun, rebab ve bendir','Ruhi Ayangil ve arkadaşları','xserra/sounds/162204'],['tanbur','Ruhi Ayangil’in meşkinden','xserra/sounds/162199'],['yaylı tanbur','Hamza Zeytinoğlu','xserra/sounds/115401'],['rebab','Ruhi Ayangil’in meşkinden','xserra/sounds/162203'],['ney','Segâh Ney atölyesi, İzmir','xserra/sounds/115614']],
