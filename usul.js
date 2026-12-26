@@ -2,9 +2,9 @@
 // Yalnız kaynakta tek mezhebin yaygın olduğu yazan ülkeler listede; ötekilerde sorulur. Kaynak: KAYNAK-usul.md
 const USUL={TR:0,ID:1,MY:1,BN:1,SO:1,IR:2,MA:3,DZ:3,TN:3,LY:3,MR:3,SN:3,ML:3,NE:3,SD:3,PK:0,AF:0,BA:0,AL:0,XK:0,MK:0,UZ:0,TM:0,KG:0,KZ:0},
  // Dilin konuşulduğu yerler. Kişinin dili bulunduğu ülkenin dili değilse (Türkiye'de okuyan İranlı gibi) ülkenin mezhebi önerilmez, sorulur
- USDIL={az:'AZ IR',fa:'IR AF UZ TM',ar:'MA DZ TN LY MR SD SO',ur:'PK AF',id:'ID MY BN'},usYab=cc=>!!USDIL[DIL]&&!USDIL[DIL].split(' ').includes(cc),
+ USDIL={bn:'BD IN',az:'AZ IR',fa:'IR AF UZ TM',ar:'MA DZ TN LY MR SD SO',ur:'PK AF',id:'ID MY BN'},usYab=cc=>!!USDIL[DIL]&&!USDIL[DIL].split(' ').includes(cc),
  // Başka ülkeden gelene, Bilmiyorum derse dilinin konuşulduğu yerde yaygın olan gösterilir
- usDil=()=>{const b=(navigator.language||'').split('-').pop().toUpperCase();return DIL=='az'?2:DIL=='id'?1:DIL=='ur'?0:DIL=='fa'?(/AF|TJ|PRS/.test(b)?0:2):DIL=='ar'?USUL[b]??USBIL[b]:null},
+ usDil=()=>{const b=(navigator.language||'').split('-').pop().toUpperCase();return DIL=='az'?2:DIL=='id'?1:DIL=='ur'||DIL=='bn'?0:DIL=='fa'?(/AF|TJ|PRS/.test(b)?0:2):DIL=='ar'?USUL[b]??USBIL[b]:null},
  // Bilmiyorum diyene önce kaynakta o yerde yaygın yazan mezhep gösterilir
  USBIL={AZ:2,EG:1,YE:1,KE:1,TZ:1,SA:4,QA:4,OM:4,KW:3,BH:3,AE:3},
  USNOT={OM:' İbâdî usulü uygulamada henüz yok.',YE:' Zeydî usulü uygulamada henüz yok.'},

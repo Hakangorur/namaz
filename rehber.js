@@ -4,7 +4,7 @@
 const FTR=[['2026-02-19','2027-02-08',240]],ftrBul=g=>FTR.find(x=>g>=x[0]&&g<x[1]),NISAP=80.18,
 AYAR={24:1,22:.916,18:.75,14:.585},CEYREK=1.754, // Darphane ziynet çeyreği, gram, 22 ayar
 // "100.000", "1.250,5" ve "12.5" doğru okunur. Anlaşılmayan yazı NaN döner
-rSayi=s=>{s=String(s).replace(/\s|₺/g,'');if(!s)return 0;if(DIL=='en')return/^(\d{1,3}(,\d{3})+|\d*)(\.\d*)?$/.test(s)&&/\d/.test(s)&&!/^[1-9]\d{0,2}\.\d{3}$/.test(s)?+s.replace(/,/g,''):NaN;if(/^\d{1,3}(\.\d{3})+(,\d*)?$/.test(s))s=s.replace(/\./g,'');else if(/^\d+\.\d+$/.test(s))return+s;return/^\d*(,\d*)?$/.test(s)&&/\d/.test(s)?+s.replace(',','.'):NaN},
+rSayi=s=>{s=String(s).replace(/\s|₺/g,'');if(DIL=='bn'){s=s.replace(/[০-৯]/g,c=>c.charCodeAt()-2534);if(!s)return 0;return/^(\d{1,3}(,\d{2,3})*,\d{3}|\d*)(\.\d*)?$/.test(s)&&/\d/.test(s)?+s.replace(/,/g,''):NaN}if(!s)return 0;if(DIL=='en')return/^(\d{1,3}(,\d{3})+|\d*)(\.\d*)?$/.test(s)&&/\d/.test(s)&&!/^[1-9]\d{0,2}\.\d{3}$/.test(s)?+s.replace(/,/g,''):NaN;if(/^\d{1,3}(\.\d{3})+(,\d*)?$/.test(s))s=s.replace(/\./g,'');else if(/^\d+\.\d+$/.test(s))return+s;return/^\d*(,\d*)?$/.test(s)&&/\d/.test(s)?+s.replace(',','.'):NaN},
 // Zekât: bütün mallar - bu yılın borcu, nisap 80,18 gram 24 ayar altının değeri, oran kırkta bir.
 // sinir: altın 24 ayar değeriyle nisabın altında, ama tartıda (ayarına bakılmadan) nisapta
 zekat=({para=0,altin={},f=0,borc=0,n=NISAP*f,sn=1})=>{let has=0,gr=0;for(const a in altin){has+=altin[a]*AYAR[a];gr+=altin[a]}const al=has*f,t=para+al-borc;return{al,t,n,z:t>=n-.01?t/40:0,sinir:sn&&t>0&&t<n-.01&&gr>0&&para-borc+gr*f>=n-.01?t/40:0}},
