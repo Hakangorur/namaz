@@ -24,7 +24,7 @@ const kCal=(k,bas=0)=>{const Y=k=='y'?YSES:SES[k].map(x=>x[0]),src=kYer[k]||kDos
 KBS.onended=()=>{const k=kbCal?.k;kSus();if(k=='y'){S.ks=0;sakla()}};
 const kDin=(k,ad)=>`<button class="dnl" data-s="${k}" data-ad="${ad}">${DSVG}<span>${ad}</span></button>`;
 // Adımlar: 0 selâm, 1 Fâtiha ve İhlâs, 2 dua, 3 Yâsin. Girişte manzara bütün ekranı kaplar, adımlarda yukarı çekilir
-const kabir=()=>{kSus();const G=$('kic'),Y=kNo==3,yy=S.ks?`Yâsin, ${S.ks+1}. âyetten devam`:'Yâsin oku';$('ka').classList.toggle('adim',kNo>=0);$('ka').classList.remove('son_');if(kNo<=0)KN.sil();KN.ac(kTan,2);if(kNo>=0)kSz=(kSz+1)%6;$('ka').style.setProperty('--k',Math.max(0,kNo));G.classList.toggle('mealsiz',Y&&!S.km);
+const kabir=()=>{kSus();const G=$('kic'),Y=kNo==3,yy=S.ks?`Yâsin, ${S.ks+1}. âyetten devam`:'Yâsin oku';$('ka').classList.toggle('adim',kNo>=0);$('ka').classList.remove('son_');if(kNo<=0)KN.sil();KN.ac(kTan,2);if(kNo>=0)kSz=(kSz+1)%6;$('ka').style.setProperty('--k',Math.max(0,kNo));$('kis').style.setProperty('--n',kNo<0?0:(kNo+1)/5);G.classList.toggle('mealsiz',Y&&!S.km);
  $('kno').innerHTML=kNo<0?'':[0,1,2,3].map(i=>`<i class="${i==kNo?'su':''}"></i>`).join('');
  G.innerHTML=kNo<0?`<h2>Kabir ziyareti</h2><p>“Kabirleri ziyaret edin, çünkü ölümü hatırlatır.”<small>Müslim 976</small></p>`
  :kNo==0?`<h2>Selâm ver</h2><p>Kabristana girince içinden ya da hafif sesle.</p>${okuma(KSEL)}<p class="not">Müslim 975</p>`
@@ -40,9 +40,9 @@ const kabir=()=>{kSus();const G=$('kic'),Y=kNo==3,yy=S.ks?`Yâsin, ${S.ks+1}. â
   $('kba').onclick=()=>{buzz(8);kSus();S.ks=0;sakla();G.scrollTop=0};if(S.ks)git(S.ks)}
  const K=$('kdg'),d=(ad,f,s,et)=>{const b=document.createElement('button');b.innerHTML=ad;b.className=s;if(et)b.setAttribute('aria-label',et);b.onclick=f;K.append(b)};K.replaceChildren();
  if(kNo<0){d('Ziyarete başla',()=>kGit(0),'ana');d(yy,()=>kGit(3),'iki');d('Kapat',()=>$('ka').close(),'iki')}
- else{d('Kapat',()=>$('ka').close(),'cik');d(KGER,()=>kGit(kNo-1),'gri','Geri');Y?d('Âmin',()=>{if($('ka').classList.contains('son_'))return $('ka').close();sesle('dol');buzz([10,40,16]);kSus();if(still)return $('ka').close();$('ka').classList.add('son_');clearTimeout(kBit);kBit=setTimeout(()=>$('ka').close(),2200)},'ana'):d(kNo==2?'Yâsin oku':'Devam',()=>kGit(kNo+1),'ana')}
+ else{d('Kapat',()=>$('ka').close(),'cik');d(KGER,()=>kGit(kNo-1),'gri','Geri');Y?d('Âmin',()=>{if($('ka').classList.contains('son_'))return $('ka').close();nrG().k|=8;sakla();sesle('dol');buzz([10,40,16]);kSus();if(still)return $('ka').close();$('ka').classList.add('son_');$('kis').style.setProperty('--n',1);clearTimeout(kBit);kBit=setTimeout(()=>$('ka').close(),2200)},'ana'):d(kNo==2?'Yâsin oku':'Devam',()=>kGit(kNo+1),'ana')}
  for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.focus({preventScroll:true})};
-const kGit=i=>{buzz(8);kNo=i;kabir();sesDurum()};
+const kGit=i=>{buzz(8);if(kNo>=0&&i==kNo+1)nrG().k|=1<<kNo;kNo=i;kabir();sesDurum()};
 // Okurken yer kendiliğinden hatırlanır: en üstte görünen âyet
 let kB=0;$('kic').addEventListener('scroll',()=>{if(kNo!=3||kbCal||kB)return;kB=setTimeout(()=>{kB=0;if(kNo!=3||kbCal)return;const G=$('kic'),L=[...G.querySelectorAll('.ay_')],y=$('kus').getBoundingClientRect().bottom+30;if(G.scrollTop+G.clientHeight>=G.scrollHeight-4)S.ks=0;else S.ks=Math.max(0,L.findIndex(e=>e.getBoundingClientRect().bottom>y));sakla()},250)},{passive:true});
 for(const o of['touchmove','wheel'])$('kic').addEventListener(o,()=>kbGor=Date.now(),{passive:true});

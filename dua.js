@@ -6,7 +6,7 @@ const DAD=["Bağışlanmak için","Dünya ve âhiret iyiliği","Doğru yolda kal
 // dG: açık başlık (-1 giriş ekranı, DGR.length yalnız kendi sözlerim), dI: başlığın içindeki sıra
 let dG=-1,dI=0,dAmT=0,dSon=0;const DN=nurYap($('du'),$('dcv'));
 // Kandilin yeri (seher.webp 1000x1500)
-const dKan=(W,H,ad)=>ad?[W*.62,H*.15]:nYer(W,H,1000,1500,.5,.38,622,780),dTan=(T,W,H)=>{if($('du').classList.contains('adim')){T.push(nT(nR(W*.3,W*.7),H*.155,0,-nR(9,17),nR(3.5,5.5),nR(.9,1.8),.8))}else{const[x,y]=dKan(W,H);T.push(nT(x+nR(-5,5),y-6,0,-nR(14,30),nR(3.5,6.5),nR(1,2.2),.85,{ax:-nR(0,3)}))}};
+const dKan=(W,H,ad)=>ad?[W*.62,H*.15]:nYer(W,H,1000,1500,.5,.38,622,780),dTan=(T,W,H)=>{if($('du').classList.contains('adim')){T.push(nT(nR(W*.3,W*.7),H*.155,0,-nR(9,17),nR(3.5,5.5),nR(.9,1.8),.85,{k:'d'}))}else{const[x,y]=dKan(W,H);T.push(nT(x+nR(-5,5),y-6,0,-nR(14,30),nR(3.5,6.5),nR(1,2.2),.85,{k:'d',ax:-nR(0,3)}))}};
 const dL=()=>DGR[dG]?DGR[dG][1]:[];
 const dYaz=()=>{const G=$('dic'),K=$('ddg'),L=dL(),son=dI>=L.length,x=DUA[L[dI]];if($('du').classList.toggle('adim',dG>=0&&!dSon)&&dI==0||dSon)DN.sil();$('du').classList.toggle('bitti',!!dSon);$('du').classList.remove('amin');$('du').style.setProperty('--i',dG<0?0:dSon?1:dI/(L.length+1));DN.ac(dTan,dG<0||dSon?.3:.55);$('dno').innerHTML=dG<0||dSon||!L.length?'':[...L,0].map((_,i)=>`<i class="${i==dI?'su':''}"></i>`).join('');
  G.innerHTML=dG<0?'<h2 tabindex="-1">Dua</h2><p>“Bana dua edin, size karşılık vereyim.”<small>Mü’min 60</small></p>'
@@ -21,9 +21,9 @@ const dYaz=()=>{const G=$('dic'),K=$('ddg'),L=dL(),son=dI>=L.length,x=DUA[L[dI]]
 const dGit=(g,i)=>{clearTimeout(dAmT);dAmT=0;dSon=0;buzz(8);dG=g;dI=i;dYaz()};
 // Âmin: okuma biter, yazı söner, tanecikler dua edenin elinden pencereye yükselir; sonra sıradaki dua gelir. Son duada seher aydınlanır, tanecikler usulca iner.
 // Sayılmaz, kaydedilmez, kabul edildiği söylenmez. Beklemek istemeyen yeniden dokunur
-const dIler=()=>{clearTimeout(dAmT);dAmT=0;if(!$('du').open)return;if(dI<dL().length)return dGit(dG,dI+1);dSon=1;dYaz();const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:46},()=>nT(nR(0,W),nR(-.12,.3)*H,0,nR(16,38),nR(4,8),nR(1.1,2.8),.9,{t:-nR(0,2.4)})))},
- dUc=()=>{const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:30},()=>{const x=nR(W*.42,W*.92),o=nR(1.3,2),hx=nR(W*.36,W*.64);return nT(x,H*nR(.86,.95),(hx-x)/o,-H*nR(.42,.58)/o,o,nR(1.3,3),1,{ay:-H*.18,t:-nR(0,.35)})}))};
-const dAmin=()=>{if(dAmT)return dIler();buzz([10,40,16]);sesle('isik');const n=$('dnr');if(!still){n.classList.remove('yan');void n.offsetWidth;n.classList.add('yan');$('du').classList.add('amin');$('du').style.setProperty('--i',(dI+1)/(dL().length+1));dUc()}dAmT=setTimeout(dIler,still?150:1350)};
+const dIler=()=>{clearTimeout(dAmT);dAmT=0;if(!$('du').open)return;if(dI<dL().length)return dGit(dG,dI+1);dSon=1;dYaz();const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:46},()=>nT(nR(0,W),nR(-.12,.3)*H,0,nR(16,38),nR(4,8),nR(1.1,2.8),.9,{k:'d',t:-nR(0,2.4)})))},
+ dUc=()=>{const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:30},()=>{const x=nR(W*.42,W*.92),o=nR(1.3,2),hx=nR(W*.36,W*.64);return nT(x,H*nR(.86,.95),(hx-x)/o,-H*nR(.42,.58)/o,o,nR(1.3,3),1,{k:'d',ay:-H*.18,t:-nR(0,.35)})}))};
+const dAmin=()=>{if(dAmT)return dIler();nrG().d++;sakla();buzz([10,40,16]);sesle('isik');const n=$('dnr');if(!still){n.classList.remove('yan');void n.offsetWidth;n.classList.add('yan');$('du').classList.add('amin');$('du').style.setProperty('--i',(dI+1)/(dL().length+1));dUc()}dAmT=setTimeout(dIler,still?150:1350)};
 // Dua sesle okunurken oda sesle birlikte ısınır: u 0-1, okunan kısım
 const dNur=u=>{if($('du').open&&dG>=0&&!dSon)$('du').style.setProperty('--i',(dI+Math.max(0,Math.min(1,u))*.9)/(dL().length+1))};
 const dAc=()=>{dSon=0;dG=-1;dI=0;$('du').showModal();dYaz();sesDurum();kick()};

@@ -1,6 +1,6 @@
 // Kayıt yedeği: kayıtlar düz yazı dosyası olarak telefonun paylaş ekranına verilir, aynı dosyadan geri yüklenir. Sunucuya gitmez.
 // Telefona özgü olanlar (bildirim aboneliği, pusula izni) yedeğe girmez.
-const YHAR=['bi','bh','yon','gs','s','sk','hr','kz','kk','sonC','tzs','ig'];let yBek=null;
+const YHAR=['nr','bi','bh','yon','gs','s','sk','hr','kz','kk','sonC','tzs','ig'];let yBek=null;
 const yDe=x=>{$('yd').textContent=x;$('yd').hidden=!x},yOzet=v=>{const k=(v.kr||0)+(v.bo||[]).reduce((a,b)=>a+b,0);return[(v.pn||0)*PB+(v.c||[]).length+' yıldız',k?sayi(k)+' kaza namazı':'',v.ok?v.ok+' kaza orucu':''].filter(Boolean).join(', ')};
 const yMetin=()=>JSON.stringify({uygulama:'namaz',surum:1,tarih:anah(new Date),kayit:Object.fromEntries(KY.filter(k=>!YHAR.includes(k)&&S[k]!==undefined).map(k=>[k,S[k]]))});
 // Dosya dışarıdan geldiği için her alanın türü tek tek denetlenir, tanınmayan alan alınmaz

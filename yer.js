@@ -28,7 +28,7 @@ const yerEkle=y=>{for(let i=IL.length-1;i>=0;i--)if(IL[i][3]&&IL[i][0]==y[0])IL.
   if(!ilk&&!S.iy&&eskiAd!=ad&&eskiCc!=(tr?'TR':y[4]))ikiKoy(eskiAd,yerBul(eskiAd)[3]?eskiY:0);
   $('ye').close();if(ilk){if($('ilk').open)ilkBit(ad);setTimeout(yerUyar,350);return}S.ig=S.gun;ilSec(ad);kTazele();if($('ay').open)ayYer();setTimeout(yerUyar,350)},
  // Ülkenin resmî kurumu teyit edilmediyse bir kez açıkça söylenir
- kurUyar=()=>{const k=yer_();if(!k[3]||DUN.KUR[k[3].cc]||k[3].k)return;ekrAc([`${ulke(k[3].cc)} takvimi`,'Bu ülkede namaz vakitlerini duyuran resmî kurumu teyit edemedik. Vakitler Diyanet’in dünya takvimi usulüyle hesaplanıyor. Caminin takvimi farklıysa ona uy.','Tamam','Başka takvim seç',()=>$('ses').click()])},
+ kurUyar=()=>{const k=yer_();if(!k[3]||DUN.KUR[k[3].cc]||k[3].k||cf())return;ekrAc([`${ulke(k[3].cc)} takvimi`,'Bu ülkede namaz vakitlerini duyuran resmî kurumu teyit edemedik. Vakitler Diyanet’in dünya takvimi usulüyle hesaplanıyor. Caminin takvimi farklıysa ona uy.','Tamam','Başka takvim seç',()=>$('ses').click()])},
  // Seçilen yer telefonun bulunduğu yer değilse bir kez söylenir
  yerUyar=()=>{if(DUN.orada(yer_()))return kurUyar();ekrAc([`Vakitler ${yerAd(yer_())} için`,'Telefonun başka bir yerin saatinde. Namaz, bulunduğun yerin vaktiyle kılınır. Uzaktaki bir şehrin saatlerini yalnız görmek istersen onu ikinci şehir yap. Kaynak: İslamweb, fetva 87913','Böyle kalsın','Bulunduğum yeri seç',()=>yerAc('ana')])};
 $('yeq').oninput=yCiz;$('yet').onclick=()=>$('ye').close();
@@ -36,7 +36,7 @@ $('yek').onclick=()=>{yDe_('Konumun aranıyor');navigator.geolocation.getCurrent
   let en=null,m=1e9;for(const x of[...yTr(),...yL]){const u=x.y?yKm(e,b,x.y[1],x.y[2]):yKm(e,b,x.e,x.b);if(u<m){m=u;en=x}}
   yerKoy(en.tr||[en.y[0],+e.toFixed(3),+b.toFixed(3),en.y[3],en.y[4]])},()=>yDe_('Konum alınamadı. Şehrini yazarak seç.'),{timeout:15e3,maximumAge:6e5})};
 // Ayarlar'daki yer bölümü
-const ayYer=()=>{const k=yer_(),d=!!k[3];$('a-tr').hidden=d;$('a-dn').hidden=!d;$('a-yea').textContent=d?yerAd(k,1):'Türkiye dışındayım';$('a-yes').textContent=d?'Yerini değiştir':'Dünyadaki şehirler ya da konumun';if(!d)icDol('a',...(S.il||'').split(', '));
+const ayYer=()=>{const k=yer_(),d=!!k[3];$('a-tr').hidden=d;$('a-dn').hidden=!d||cf();$('a-yea').textContent=d?yerAd(k,1):'Türkiye dışındayım';$('a-yes').textContent=d?'Yerini değiştir':'Dünyadaki şehirler ya da konumun';if(!d)icDol('a',...(S.il||'').split(', '));
   $('a-iya').textContent=S.iy?'İkinci şehir: '+yerAd(yerBul(S.iy)):'İkinci şehir';$('a-iys').textContent=S.iy?'Saatlerine bak, değiştir ya da kaldır':'Memleketinin saatleri de ana ekranda dursun';
   if(d){const o=DUN.KUR[k[3].cc],L=[...(o?[['',DUN.AD[o]]]:[]),[o?'d':'',DUN.AD.d],['m',DUN.AD.m],...(/US|CA/.test(k[3].cc)?[['i',DUN.AD.i]]:[]),...(/IN|BD|AF|PK/.test(k[3].cc)?[['k',DUN.AD.k]]:[])];$('a-ku').replaceChildren(...L.map(([v,t])=>new Option(t,v)));$('a-ku').value=k[3].k;if($('a-ku').selectedIndex<0)$('a-ku').selectedIndex=0;
    $('a-kun').textContent=o&&!k[3].k?'Bulunduğun ülkenin kurumu':o||k[3].k?'Caminin takvimi hangisiyse onu seç':'Bu ülkenin resmî hesabı bizde yok. Caminin takvimi farklıysa ona uy';$('a-as').value=k[3].as?1:0;$('a-asl').hidden=DUN.TEKIK.includes(DUN.kod(k))}},
@@ -50,7 +50,7 @@ const iVak=(k,x=Date.now())=>{const z=DUN.tz(k),g=yerGun(x,z),v=hesapla(k[0],g);
  ikAc=()=>{const a=yer_(),b=S.iy&&yerBul(S.iy),L=[a,b].filter(Boolean),x=Date.now(),D=L.map(k=>iVak(k,x)),A=['Sabah','Güneş','Öğle','İkindi','Akşam','Yatsı'];$('ikb').textContent=b?'İki şehrin vakitleri':'Vakitler '+yerAd(a)+' için';
   const T=$('ikt'),hu=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e},sa=(...h)=>{const r=document.createElement('tr');r.append(...h);return r},g0=anah(D[0].g);
   T.replaceChildren(sa(hu('td',''),...L.map((k,i)=>{const h=hu('th',yerAd(k));h.scope='col';h.append(hu('small',(anah(D[i].g)!=g0?D[i].g.toLocaleDateString(DLK(),{weekday:'long'})+' ':'')+saat(x,D[i].z)));return h})),...A.map((n,j)=>{const h=hu('th',n);h.scope='row';return sa(h,...D.map(d=>{const c=hu('td',saat(d.v[j],d.z));if(d.v[j]<=x&&(d.v[j+1]||d.y)>x)c.className='su';return c}))}));
-  $('ikk').textContent='Kaynak: '+[...new Set(L.map(k=>k[3]?DUN.AD[DUN.kod(k)]:DUN.AD.d.split(',')[0]))].join('; ')+'.';
+  $('ikk').textContent='Kaynak: '+[...new Set(L.map(k=>cf()?DUN.AD.tehran:k[3]?DUN.AD[DUN.kod(k)]:DUN.AD.d.split(',')[0]))].join('; ')+'.';
   $('ikd').hidden=!b;$('ikx').hidden=!b;$('ikd').textContent='Asıl yerim bu olsun: '+(b?yerAd(b):'');$('iky').textContent=b?'İkinci şehri değiştir':'Bulunduğum yeri seç';$('iky').onclick=()=>{$('ik').close();yerAc(b?'iki':'ana')};$('ik').showModal();$('ik').scrollTop=0;buzz(8)};
 $('iks').onclick=ikAc;$('ikf').onclick=()=>$('ik').close();$('ikx').onclick=()=>{ikiKoy('');$('ik').close();sakla();ikS();if($('ay').open)ayYer()};
 // Yer değişir: ikinci şehir asıl olur, eski asıl yer ikinciye geçer
@@ -67,4 +67,4 @@ const MERCI={SA:'Suudi Arabistan’da Ramazan ve bayramı Yüksek Mahkeme duyuru
  yurtRk=()=>{if(yer_()[3])for(const i of['ze-us','ze-uk','ze-eu','ze-ek','ze-g','ze-y']){const e=$(i);if(e)(e.closest('label')||e).hidden=true}},
  paraB=()=>yer_()[3]?'':' lira',sorB=()=>yer_()[3]||DIL!='tr'?'güvendiğin bir hocaya':'190’a';
 $('gun').addEventListener('click',yurtNot);
-S.dil=S.dil||DIL;window.ikHaz=1;setTimeout(seferSor,1100);ikS();setInterval(()=>{if(!document.hidden)ikS()},2e4);
+S.dil=S.dil||DIL;window.ikHaz=1;$('a-yol').addEventListener('change',()=>setTimeout(()=>{ayYer();ikS()}));setTimeout(seferSor,1100);ikS();setInterval(()=>{if(!document.hidden)ikS()},2e4);
