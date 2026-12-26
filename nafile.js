@@ -12,7 +12,7 @@ const NFN=[[
 ['abdest','Abdest alınca, uzuvlar kurumadan kılınan iki rekâttır. Kerahat vakitlerinde kılınmaz.','Mendup','Merâkı’l-felâh; Müslim'],
 ['istihare','Bir işe karar vermeden önce hayırlısını dilemek için kılınan iki rekâttır, ardından duası okunur. Rüya görmek şart değildir; kerahat vakitlerinde kılınmaz.','Mendup','Merâkı’l-felâh; Buhârî 1166; TDV İslâm Ansiklopedisi'],
 ['hacet','Bir ihtiyacı Allah’a arz etmek için kılınan iki rekâttır, ardından dua edilir. Kerahat vakitlerinde kılınmaz; duasını anlatan rivayet zayıftır.','Mendup','Merâkı’l-felâh; Tirmizî 479'],
-['sukur','Bir nimete şükür için kılınan iki rekâttır; Ebû Hanîfe’den gelen bir söze göre tam şükür budur. Peygamberimiz Mekke’nin fethinde böyle yapmıştır; kerahat vakitlerinde kılınmaz.','Nafile','Merâkı’l-felâh, şükür secdesi bölümü'],
+['sukur','Bir nimete şükür için kılınan iki rekâttır; İmam Ebû Hanîfe’den gelen bir söze göre tam şükür budur. Peygamber Efendimiz (s.a.v.) Mekke’nin fethinde böyle yapmıştır; kerahat vakitlerinde kılınmaz.','Nafile','Merâkı’l-felâh, şükür secdesi bölümü'],
 ['diger','Adı burada olmayan nafileler içindir. Sabah vaktinde sabahın sünnetinden başka, ikindinin farzından sonra ve kerahat vakitlerinde nafile kılınmaz.','Nafile','Merâkı’l-felâh; Buhârî 586']
 ],[
 ['kusluk','Güneş doğup biraz yükselince başlar, öğleye kadar kılınır. En az iki, en çok sekiz rekâttır; iki rekâtta bir selâm verilir.','Müekked sünnet','Şirbînî, İknâ; Buhârî 1178'],
@@ -54,7 +54,7 @@ const NFN=[[
 ['diger','Adı burada olmayan nafileler içindir. Sebebi olsa da kerahat vakitlerinde nafile kılınmaz; şükür için namaz değil secde müstehaptır.','Nafile','Buhûtî, er-Ravdu’l-murbi‘']
 ]],
 NFO=[[
-['pzt','Her pazartesi ve perşembe tutulabilir. Peygamberimiz, ameller bu iki gün arz edilirken oruçlu olmayı sevdiğini söylemiştir.','Mendup','Merâkı’l-felâh; Tirmizî 747'],
+['pzt','Her pazartesi ve perşembe tutulabilir. Peygamber Efendimiz (s.a.v.), ameller bu iki gün arz edilirken oruçlu olmayı sevdiğini söylemiştir.','Mendup','Merâkı’l-felâh; Tirmizî 747'],
 ['biyd','Hicrî ayın 13, 14 ve 15. günleridir. Her ay üç gün oruç, bu günlere denk getirilirse daha iyidir.','Mendup','Merâkı’l-felâh; Tirmizî 761'],
 ['sevval','Ramazan Bayramı’nın ilk gününden sonra, şevval ayı içinde altı gündür. Arka arkaya da aralıklı da tutulur; kaza orucu bunun yerine geçmez.','Mendup','Merâkı’l-felâh; Müslim; Diyanet, Oruç Sıkça Sorulanlar'],
 ['asure','Muharrem’in onuncu günü, dokuzuncu ya da on birinci günle birlikte tutulur. Yalnız onuncu günü tutmak tenzihen mekruhtur.','Sünnet','Merâkı’l-felâh; Müslim'],
@@ -62,7 +62,7 @@ NFO=[[
 ['davud','Bir gün tutup bir gün tutmamaktır. Nafile oruçların en faziletlisidir.','Mendup','Merâkı’l-felâh; Buhârî 1976'],
 ['diger','Başka günlerin orucu içindir. Yalnız cuma ya da yalnız cumartesi mekruhtur; Ramazan Bayramı’nın ilk günü ve Kurban Bayramı’nın dört günü oruç tutulmaz.','Nafile','Merâkı’l-felâh; Buhârî 1985, 1991']
 ],[
-['pzt','Her pazartesi ve perşembe tutulabilir. Peygamberimiz, ameller bu iki gün arz edilirken oruçlu olmayı sevdiğini söylemiştir.','Müekked sünnet','Şirbînî, İknâ; Tirmizî 747'],
+['pzt','Her pazartesi ve perşembe tutulabilir. Peygamber Efendimiz (s.a.v.), ameller bu iki gün arz edilirken oruçlu olmayı sevdiğini söylemiştir.','Müekked sünnet','Şirbînî, İknâ; Tirmizî 747'],
 ['biyd','Hicrî ayın 13, 14 ve 15. günleridir. Her ay tutulabilir.','Sünnet','Nevevî, Ravzatü’t-tâlibîn; Tirmizî 761'],
 ['sevval','Ramazan Bayramı’nın ilk gününden sonra altı gündür. Bayramın hemen ardından, arka arkaya tutmak daha iyidir.','Sünnet','Şirbînî, İknâ; Müslim'],
 ['asure','Muharrem’in onuncu günü, dokuzuncu günle birlikte tutulur. Dokuzuncuyu tutamayan, on birinciyi ekler.','Sünnet','Şirbînî, İknâ; Nevevî, Ravzatü’t-tâlibîn'],
@@ -87,7 +87,7 @@ NFO=[[
 ['recsab','Recep ve Şaban aylarının günleridir.','Mendup','Derdîr, eş-Şerhu’l-kebîr'],
 ['diger','Başka günlerin orucu içindir. Ramazan Bayramı’nın ilk günü ile Kurban Bayramı’nın dört günü nafile oruç tutulmaz.','Nafile','İbn Ebî Zeyd, er-Risâle']
 ],[
-['pzt','Her pazartesi ve perşembe tutulabilir. Peygamberimiz, ameller bu iki gün arz edilirken oruçlu olmayı sevdiğini söylemiştir.','Sünnet','Buhûtî, er-Ravdu’l-murbi‘; Tirmizî 747'],
+['pzt','Her pazartesi ve perşembe tutulabilir. Peygamber Efendimiz (s.a.v.), ameller bu iki gün arz edilirken oruçlu olmayı sevdiğini söylemiştir.','Sünnet','Buhûtî, er-Ravdu’l-murbi‘; Tirmizî 747'],
 ['biyd','Hicrî ayın 13, 14 ve 15. günleridir. Her ay üç gün oruç, bu günlere denk getirilirse daha iyidir.','Sünnet','Buhûtî, er-Ravdu’l-murbi‘; Tirmizî 761'],
 ['sevval','Ramazan Bayramı’nın ilk gününden sonra altı gündür. Bayramın hemen ardından, arka arkaya tutmak daha iyidir.','Sünnet','Buhûtî, er-Ravdu’l-murbi‘; Müslim'],
 ['muharrem','Ramazandan sonra oruç için en faziletli aydır. Ayın istenen günlerinde tutulabilir.','Sünnet','Buhûtî, er-Ravdu’l-murbi‘; Müslim'],

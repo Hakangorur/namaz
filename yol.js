@@ -33,7 +33,7 @@ const YT={1:{
   {h:'İkinci rekât',r:'kiyamS',m:['Ayağa kalk. Besmele, Fâtiha ve kısa bir sure ile başla.','Sonra rükûya var.']},
   {h:'Kunut',r:'kunut',m:['Yalnız sabahın farzında, ikinci rekâtın rükûsundan doğrulunca okunur.','Avuçlarını göğe aç ve bu duayı oku. Ellerini yüzüne sürme, secdeye var.'],o:['kunS']},
   {h:'Oturuş',r:'bos',m:['İkinci rekâtın secdelerinden sonra otur, ellerin dizlerinin üstünde olsun.','Son oturuşta sol ayağını sağ yanından çıkarıp yere oturursun. “İllallâh” derken sağ işaret parmağını kaldır.'],o:['tahS']},
-  {h:'Salavatlar',r:'bos',m:['Yerinden kalkma. Peygamberimiz ve ailesi için rahmet ve bereket dile.'],o:['sal','bar']},
+  {h:'Salavatlar',r:'bos',m:['Yerinden kalkma. Peygamber Efendimiz ve ailesi için rahmet ve bereket dile.'],o:['sal','bar']},
   {h:'Selam',r:['selamS','selamL'],m:['Başını sağa çevir ve selam ver, ardından sola.','Namazın tamam. Allah kabul etsin.'],o:['sel'],sl:1},
   {h:'Kaç rekât?',r:'ayakta',m:['Sabahın farzı iki, öğle, ikindi ve yatsının farzı dört, akşamınki üç rekâttır.','İlk oturuşta Tahiyyat’tan sonra Allâhümme salli de okunur, sonra eller kaldırılarak kalkılır.'],nt:'Vitir Şâfiîlerde sünnettir. En azı bir, en çoğu on bir rekâttır. Üç kılarken ikinci rekâtta selam verip bir rekât daha kılmak daha faziletlidir.'}]},
 2:{
@@ -89,7 +89,7 @@ YT[3]={
   {h:'İkinci rekât',r:'ayakta',m:['Oturmadan, ellerinden destek alarak ayağa kalk.','Fâtiha ve bir sure oku.']},
   {h:'Kunut',r:'ayakta',m:['Yalnız sabah namazında, ikinci rekâtta sure bitince, rükûya varmadan içinden oku.'],o:['kunM'],nt:'Rükûdan doğrulunca da okunabilir. Unutursan sehiv secdesi gerekmez.'},
   {h:'Oturuş',r:'bos',m:['İkinci rekâtın secdelerinden sonra sol ayağını sağa doğru kıvırıp yere otur, sağ ayağını dik tut.','Ellerin uyluklarının üstünde olsun. Sağ işaret parmağını uzat ve hafifçe oynat.'],o:['tahM']},
-  {h:'Salavat ve dua',r:'bos',m:['Son oturuşta Peygamberimize salavat getir ve dua et.'],o:['sal','bar'],nt:'Tahiyyat’tan sonra selam verirsen namazın olur, bunlar fazilettir.'},
+  {h:'Salavat ve dua',r:'bos',m:['Son oturuşta Peygamber Efendimize salavat getir ve dua et.'],o:['sal','bar'],nt:'Tahiyyat’tan sonra selam verirsen namazın olur, bunlar fazilettir.'},
   {h:'Selam',r:'selamS',m:['Yüzün kıbleye dönükken selama başla, başını biraz sağa çevir. Bir selam yeter.','Namazın tamam. Allah kabul etsin.'],o:['selM'],sl:1,nt:'İmamın arkasındaysan imama, solunda biri varsa ona da selam verirsin.'},
   {h:'Kaç rekât?',r:'ayakta',m:['Sabahın farzı iki, öğle, ikindi ve yatsının farzı dört, akşamınki üç rekâttır.','İlk oturuştan sonra tekbiri ayağa kalkınca getir. Üçüncü ve dördüncü rekâtta yalnız Fâtiha okunur.'],nt:'Yatsıdan sonra iki rekât şef’ kılıp selam ver, ardından bir rekât vitir kıl. Vitir Mâlikîlerde en kuvvetli sünnettir.'}]};
 // 4 Hanbelî. Dayanak: Buhûtî, er-Ravdu’l-murbi‘ s.25-32, 41-43, 87-96, 102-105, 112-123; Haccâvî, el-İknâ s.85, 152-154 (KAYNAK-hanbeli.md)

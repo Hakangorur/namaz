@@ -27,8 +27,8 @@ const gunKur=()=>{const c=yerCc(),k=guKul(),cf_=yolu()==2,L=guAy(),z=[c,k,yolu()
   return koy(GNT.map(x=>{const i=x[1]=='Ramazan Bayramı arefesi'?GUT.indexOf(guOt(x[0],1)):GUT.findLastIndex(g=>g<=x[0]),y=[...x];y[0]=guOt(x[0],kay[i]);if(x[4]=='r')y[3]=tam[i][2];return y}),HY)}
  const G=[],F=GUU[k]??GUG,gen=GUU[k]==null&&k!='TR'?' '+guGenel:'';
  L.slice(0,-1).forEach((b,i)=>{const e=(n,ad,ka,s,t,o)=>G.push([guOt(b,n-1),ad,ka,s,t,o]),gece=(n,ad,ka,not,h,gz)=>e(n-1,ad,ka,1,'k',{n:not,h,z:gz}),gun=(n,ad,ka,not)=>e(n,ad,ka,1,'g',{n:not}),a=ayA(i),v=x=>!cf_&&F.includes(x);
-  if(a=='Receb'){if(cf_){gun(13,'İmam Ali’nin doğum günü','İmam Ali’nin doğum gününe','Şiî geleneğinde İmam Ali’nin doğumu bugün kutlanır.');gun(27,'Meb’as günü','Meb’as gününe','Peygamberimize peygamberliğin verilişi bugün anılır. Bugün oruç tutmak müstehaptır.')}
-   if(v('m'))gece(27,'Miraç Kandili','Miraç Kandili’ne','Peygamberimizin gece yolculuğu ve göğe yükselişi anılır.'+gen)}
+  if(a=='Receb'){if(cf_){gun(13,'İmam Ali’nin doğum günü','İmam Ali’nin doğum gününe','Şiî geleneğinde İmam Ali’nin doğumu bugün kutlanır.');gun(27,'Meb’as günü','Meb’as gününe','Peygamber Efendimize peygamberliğin verilişi bugün anılır. Bugün oruç tutmak müstehaptır.')}
+   if(v('m'))gece(27,'Miraç Kandili','Miraç Kandili’ne','Peygamber Efendimizin (s.a.v.) gece yolculuğu ve göğe yükselişi anılır.'+gen)}
   if(a=='Şaban'){if(cf_)gun(15,'İmam Mehdî’nin doğum günü','İmam Mehdî’nin doğum gününe','Şiî geleneğinde On İkinci İmam’ın doğumu bugün kutlanır.');
    if(v('b'))gece(15,'Berat Kandili','Berat Kandili’ne',guBerat(k)+gen)}
   if(a=='Ramazan'){e(1,'Ramazan','Ramazan’a',tam[i][2],'r');if(v('n'))gun(17,'Nüzûl-i Kur’an','Nüzûl-i Kur’an gününe','Kur’an’ın indirilişi bugün anılır. Bugün biraz Kur’an okumak güzeldir.');
@@ -39,8 +39,8 @@ const gunKur=()=>{const c=yerCc(),k=guKul(),cf_=yolu()==2,L=guAy(),z=[c,k,yolu()
   if(a=='Zilhicce'){e(9,'Kurban Bayramı arefesi','arefeye',1,'a');e(10,'Kurban Bayramı','Kurban Bayramı’na',4,'b');if(cf_)gun(18,'Gadîr-i Hum günü','Gadîr-i Hum gününe','Gadîr-i Hum anılır. Bugün oruç tutmak müstehaptır.')}
   if(a=='Muharrem'){if(cf_){gun(9,'Tâsûâ','Tâsûâ gününe','Muharrem’in dokuzuncu günüdür. Yas günüdür.');gun(10,'Âşûrâ','Âşûrâ gününe','İmam Hüseyin’in ve yanındakilerin Kerbelâ’daki şehadeti anılır. Yas günüdür.')}
    else{if(v('y'))gun(1,'Hicri yılbaşı','Hicri yılbaşına','Yeni hicrî yılın hayırlı olsun.');gun(10,'Aşure günü','Aşure gününe')}}
-  if(a=='Safer'&&cf_){gun(20,'Erbaîn','Erbaîn gününe','Kerbelâ şehitleri, Âşûrâ’nın kırkıncı gününde anılır.');gun(28,'Peygamberimizin vefatı','Peygamberimizin vefat gününe','Peygamberimizin vefatı ve İmam Hasan’ın şehadeti anılır. Yas günüdür.')}
-  if(a=='Rebîülevvel'){if(cf_)gun(17,'Mevlid günü','Mevlid gününe','Peygamberimizin ve İmam Cafer es-Sâdık’ın doğumu anılır. Bugün oruç tutmak müstehaptır.');else if(v('v'))gun(12,'Mevlid günü','Mevlid gününe','Peygamberimizin doğumu anılır. Ona salavat getirmek güzeldir.'+gen)}});
+  if(a=='Safer'&&cf_){gun(20,'Erbaîn','Erbaîn gününe','Kerbelâ şehitleri, Âşûrâ’nın kırkıncı gününde anılır.');gun(28,'Peygamber Efendimizin vefatı','Peygamber Efendimizin vefat gününe','Peygamber Efendimizin vefatı ve İmam Hasan’ın şehadeti anılır. Yas günüdür.')}
+  if(a=='Rebîülevvel'){if(cf_)gun(17,'Mevlid günü','Mevlid gününe','Peygamber Efendimizin ve İmam Cafer es-Sâdık’ın doğumu anılır. Bugün oruç tutmak müstehaptır.');else if(v('v'))gun(12,'Mevlid günü','Mevlid gününe','Peygamber Efendimizin (s.a.v.) doğumu anılır. Ona salavat getirmek güzeldir.'+gen)}});
  // Bir güne düşen iki kayıttan gece önce gelir; Kurban arefesi gibi günler sırayla kalır
  G.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:(a[4]=='k'?0:1)-(b[4]=='k'?0:1));koy(G,HY)},
  // Türkiye takvimi dışında: hilâl ilanı farklıysa bir gün düzeltme satırı
