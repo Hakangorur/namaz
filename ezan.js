@@ -3,8 +3,9 @@
 // [dosya, ad, alt satır, süre (sn), not, kaydeden, kaynak adresi (düz yazı, tıklanmaz), lisans]
 const EZP='Public Domain Mark 1.0',EZB='CC BY 4.0 (creativecommons.org/licenses/by/4.0)',EZ0='CC0',EZA='archive.org/details/',EZF='freesound.org/s/';
 // Ezanlar: yalnız okuyanın kendisinin serbest bıraktığı, sözleri 12 cümlede 12 doğrulanan kayıtlar (KAYNAK.md). İzin veren müezzinin beş vakti gelirse buraya eklenir.
-// 26 Aralık, Hakan'ın kuralı: Türkçede yabancı ülkenin kaydı çıkmaz. Hindistan ve Asim Javed ezanları bu yüzden konmadı; Türkiye'den izinli kayıt gelince buraya yazılır, sayfanın adı kendiliğinden Ezân-ı Şerif olur
-const EZL=[['Ezanlar',[]],
+const EZL=[['Ezanlar',[
+['ea-hindistan','Yatsı ezanı','Moazzam Mirza, Hindistan',248,'Ahmedabad, 2013.','Moazzam Mirza',EZA+'IshaAzanByMoazzambegMirza07092013',EZP],
+['ea-cuma','Cuma ezanı','Asim Javed, ülkesi kayıtta yazmıyor',195,'17 Mayıs 2024.','Asim Javed',EZA+'icr-friday-prayer-1st-adhan-17th-may-2024-9th-dhul-qadah-1445-by-asim-javed',EZ0]]],
 ['Sözsüz makamlar',[
 ['es-saba','Sabâ','Yaylı tanbur',83,'Sabah ezanının makamı. Hamza Zeytinoğlu çalıyor.','Xavier Serra',EZF+'115401',EZB],
 ['es-ussak','Uşşâk','Kanun',52,'Öğle ezanının makamı. Ruhi Ayangil çalıyor.','Xavier Serra',EZF+'115223',EZB],
@@ -26,7 +27,7 @@ const ezYaz=()=>{const s=([k,a,m,,n])=>`<button data-e="${k}" aria-pressed="fals
 <h3>Başka ülkelerde</h3><p class="alt_">Suriye ve Mısır’da da makamla okunur. Sudan’da beş sesli diziler, Endonezya’da başka ezgi düzenleri duyulur.</p>
 <p class="not">Kaynak: TDV İslâm Ansiklopedisi, Ezan maddesi. Fatih Koca, Ankara Üniversitesi İlahiyat Fakültesi Dergisi, 2015. Dünya için Mohamad Zatari, The Attic.</p>
 <p class="not">${ezE?'Kayıtlar dinlemek içindir, vaktin girdiğini bildirmez. Ezanların sözlerini yazılımla cümle cümle denetledik, bir din görevlisi henüz dinlemedi. ':''}Sazların makamını ses ölçümüyle belirledik, bir musiki hocası henüz dinlemedi. Dinlemek internet ister.</p>
-<details><summary>Kayıtlar ve lisans</summary><p>Ses düzeylerini eşitledik, küçülttük.${ezE?' Ezanları okuyanlar kayıtlarını kendileri paylaştı.':''}</p>${K.map(([,a,m,,,o,u,l])=>`<p>${a}, ${m}: ${o}, ${l}. ${u}</p>`).join('')}</details>`;
+<details><summary>Kayıtlar ve lisans</summary><p>Ses düzeylerini eşitledik, küçülttük. Ezanları okuyanlar kayıtlarını kendileri paylaştı.</p>${K.map(([,a,m,,,o,u,l])=>`<p>${a}, ${m}: ${o}, ${l}. ${u}</p>`).join('')}</details>`;
  const b=document.createElement('button');b.textContent=ezN?'Geri':'Kapat';b.className='tek';b.onclick=()=>$('ezd').close();$('ezk').replaceChildren(b);$('ezi').scrollTop=0;ezIsa();$('ezi').querySelector('h2').focus({preventScroll:true})};
 const ezAc=()=>{ezN=$('du').open;if(ezN){$('du').close();geriAc('ezd',dAc)}$('ezd').style.setProperty('--em',`url(manzara/g-${['sabah','ogle','ikindi','aksam','yatsi'][S.t]||'aksam'}.webp)`);$('ezd').showModal();ezYaz();sesDurum()};
 $('ezi').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(b)ezCal(b.dataset.e)});

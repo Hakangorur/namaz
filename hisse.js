@@ -1,5 +1,5 @@
 // Kısadan hisse: sesli kısa hikâyeler. Yalnız anlatıcı konuşur; metinlerin hepsi Buhârî'den, kaynak defterinde kayıtlı.
-// g: grup, v: ana ekranda önerildiği vakitler, r: yalnız Ramazan'da önerilir, m: satırlar, h: hisse, kay: kaynak, z: satırların ses dosyasındaki saniyeleri, s: süre
+// g: grup, m: satırlar, h: hisse, kay: kaynak, z: satırların ses dosyasındaki saniyeleri, s: süre
 const HGR=['Ehlibeyt','Sünnet','Güzel davranış','Çocukla dinle'];
 const HIS=[{"k": "fatima", "g": 0, "v": [4], "ad": "Yorgun ellere", "kay": "Buhârî 3113, 3705", "m": ["Hazreti Fâtıma yorgundu. Değirmen taşı, ellerinde iz bırakmıştı.", "Babasından bir yardımcı istemeye gitti. Onu evde bulamadı.", "Peygamber Efendimiz (s.a.v.) bunu duydu. O gece kızıyla damadı Hazreti Ali’nin evine geldi. Yatmışlardı. Kalkmayın, dedi, aralarına oturdu.", "Size, istediğinizden daha hayırlısını öğreteyim mi, dedi.", "Yatağınıza girince otuz üç kez tesbih, otuz üç kez hamd, otuz dört kez tekbir getirin.", "Bu, sizin için bir yardımcıdan daha hayırlıdır, buyurdu."], "h": "Yorgun yattığın gece de Rabbini an."},
  {"k": "kopek", "g": 2, "v": [1, 3], "ad": "Susuz köpek", "kay": "Buhârî 2466", "m": ["Peygamber Efendimiz (s.a.v.) anlattı. Bir adam yolda çok susadı. Bir kuyuya indi, su içti.", "Çıktığında bir köpek gördü. Susuzluktan soluyor, toprak yiyordu.", "Adam, bu da benim gibi susamış, dedi.", "Geri indi kuyuya. Ayakkabısına su doldurdu. Köpeğe içirdi.", "Allah onun bu iyiliğini kabul etti. Onu bağışladı.", "Sordular: Hayvanlara iyilikte de sevap var mı? Her canlıya yapılan iyilikte sevap vardır, buyurdu."], "h": "Susamış bir canlı görürsen, su ver."},
@@ -13,7 +13,7 @@ const HIS=[{"k": "fatima", "g": 0, "v": [4], "ad": "Yorgun ellere", "kay": "Buh�
  {"k": "iftar", "g": 1, "v": [2], "r": 1, "ad": "Güneş batınca", "kay": "Buhârî 1955, 1957", "m": ["Bir yolculuktaydılar. Peygamber Efendimiz (s.a.v.) oruçluydu.", "Güneş battı. Birinden, iftar için içecek hazırlamasını istedi.", "Adam, hava daha aydınlık, biraz bekleseydiniz, dedi.", "Oysa güneş batmış, vakit girmişti. Efendimiz isteğini yineledi. İçecek gelince içti.", "Bir başka gün de şöyle buyurdu: İnsanlar iftarı geciktirmedikçe hayır üzerindedir."], "h": "Vakit girince iftarını geciktirme."}];
 // Sesi olan diller. Yeni dil: k-<ad>-<dil>.mp3 dosyaları ve HSZ'ye o dilin saniyeleri
 const HSZ={"tr": {"fatima": {"s": 40, "z": [0.4, 6.17, 10.94, 20.18, 24.36, 30.33, 34.99]}, "kopek": {"s": 36, "z": [0.4, 6.77, 11.66, 14.85, 19.95, 24.05, 31.7]}, "kus": {"s": 22, "z": [0.4, 6.51, 11.48, 16.52]}, "ev": {"s": 19, "z": [0.4, 5.65, 9.11, 13.54]}, "hasan": {"s": 22, "z": [0.4, 4.5, 10.71, 13.27, 17.76]}, "enes": {"s": 22, "z": [0.4, 6.05, 11.48, 17.83]}, "cocuk": {"s": 20, "z": [0.4, 5.88, 9.52, 15.22]}, "sofra": {"s": 27, "z": [0.4, 7.75, 16.12, 20.68]}, "abdest": {"s": 16, "z": [0.4, 4.87, 11.45]}, "iftar": {"s": 33, "z": [0.4, 4.51, 9.58, 14.17, 20.99, 28.64]}}};
-let hsK=-1,hsI=-1,hsT=0,hsX=null;const HSS=new Audio();HSS.preload='none';
+let hsK=-1,hsI=-1,hsT=0;const HSS=new Audio();HSS.preload='none';
 const hsV=()=>HSZ[DIL]?.[HIS[hsK]?.k],hsDos=k=>`k-${k}${DIL=='tr'?'':'-'+DIL}.mp3`;
 // Fon müziği anlatıcıdan yaklaşık 20 dB kısıktır, müziği kapatan duymaz
 const hsFon=sure=>{const c=!HSS.paused&&S.mu;MZ.ayar('m2-'+['aksam','sabah','ikindi','ogle'][HIS[hsK]?.g??0],c?.12:0,sure||(c?1:1.6));OZ.ayar('',0,.5)};
@@ -32,10 +32,4 @@ const hsAc=(i=-1,cal=0)=>{hsN=$('du').open;hsU=i>=0;if(hsN){$('du').close();geri
 $('hsi').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b)hsGit(+b.dataset.h)});
 $('hs').addEventListener('cancel',e=>{if(hsK>=0&&!hsU){e.preventDefault();e.stopImmediatePropagation();hsGit(-1)}},true);
 $('hs').addEventListener('close',()=>{hsSus();$('hsi').replaceChildren();sesDurum()});
-// Ana ekran: günde bir, sabah dışında bir vakitte, "Kıldım"dan sonraki kısa sözün yerinde. Kendiliğinden çalmaz.
-// S.hsn sıradaki hikâye, S.hso son gösterildiği [gün, vakit, hikâye]. Caferî yolunda Buhârî sözleri gösterilmediği için çıkmaz
-const hsSoz=()=>{if(yolu()==2||S.oz||S.kl)return null;if(S.hso?.[0]==S.gun)return S.hso[1]==S.t?HIS[S.hso[2]]:null;
- if(!S.t)return null;const L=HIS.filter(x=>!x.r),n=S.hsn||0,r=ramG()&&S.hsr!=S.gun.slice(0,4)&&HIS.find(x=>x.r),x=r&&r.v.includes(S.t)?r:L[n%L.length];if(!x.v.includes(S.t))return null;
- if(x.r)S.hsr=S.gun.slice(0,4);else S.hsn=n+1;S.hso=[S.gun,S.t,HIS.indexOf(x)];sakla();return x};
-const hsKart=x=>{const i=HIS.indexOf(x);$('soz').innerHTML=`<span>${x.ad}</span><cite>Kısadan hisse${HSZ[DIL]?.[x.k]?`, ${HSZ[DIL][x.k].s} saniye`:''}</cite><button data-h="${i}">${HSZ[DIL]?.[x.k]?'Dinle':'Oku'}</button>`};
-$('soz').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b)hsAc(+b.dataset.h,1)});
+// Ana ekranda önerilmez (Hakan, 26 Aralık): hikâyeler yalnız Dua'nın içindedir
