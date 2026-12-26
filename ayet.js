@@ -61,3 +61,5 @@ const GCA={gece:[
 ['Katından bir rahmet','Mağaraya sığınan gençler şöyle dua etti:','Rabbimiz! Katından bize rahmet ver ve işimizde doğruyu göster, bizi başarılı kıl.','Kehf 10, âyetin bir kısmı',2,'Kur’an’da öğretilen bir dua daha:','Uzun söz gerekmez. “Rabbim” diyerek başlayabilirsin.'],
 ['Rabbim, muhtacım','Musa Peygamber (a.s.) yurdundan uzakta, bir gölgeye çekilip şöyle dua etti:','Rabbim! Doğrusu bana indireceğin hayra muhtacım.','Kasas 24, âyetin bir kısmı',9,'Peygamber Efendimiz’den (s.a.v.) sıkıntıda olanın duası olarak rivayet edilir:','İstediğini kendi sözlerinle de söyleyebilirsin.']],
 istirca:['Biz Allah’ınız ve elbette O’na döneceğiz.','İnnâ lillâhi ve innâ ileyhi râciûn','إِنَّا لِلَّهِ وَإِنَّآ إِلَيۡهِ رَٰجِعُونَ']};
+// karar.js: Diyanet meali, âyetlerin ilgili kısmı
+const KRA=[['Bilmediğin şeyin ardına düşme.','İsrâ 36, Diyanet meali'],['İş hakkında onlara danış.','Âl-i İmrân 159, Diyanet meali']];

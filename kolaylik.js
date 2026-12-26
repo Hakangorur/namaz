@@ -26,6 +26,6 @@ const KLK=[
 let klNo=-1;
 const klGor=hb_=>DIL=='tr'&&hb_=='y'&&klNo<0,klResim=r=>'hoca/'+(r[1]=='-'?r:suR(r)?'bos':(kad_()?'k-':'e-')+r)+'.webp';
 const klSeri=()=>klNo<0?ZOR():KLK[klNo].a();
-const klListe=(G,yeni)=>{$('hse').hidden=true;$('nok').hidden=true;$('hc').hidden=true;G.innerHTML=`<h2>Özel durumlar</h2><p>Allah kimseye gücünün üstünde yük yüklemez.</p><div id="klk">${KLK.map(x=>`${x.g?`<h3>${x.g}</h3>`:''}<button><img src="${klResim(x.k)}" alt=""><b>${x.ad}</b></button>`).join('')}</div><p class="not">${YOLAD[yolu()]} mezhebine göredir. Henüz bir din görevlisi okumadı. Kur’an, Bakara 286.</p>`;
+const klListe=(G,yeni)=>{$('hse').hidden=true;$('nok').hidden=true;$('hc').hidden=true;G.innerHTML=`<h2>Özel durumlar</h2><p>Allah kimseye gücünün üstünde yük yüklemez.</p><div id="klk">${KLK.map(x=>`${x.g?`<h3>${x.g}</h3>`:''}<button><img src="${klResim(x.k)}" alt="" onerror="this.style.visibility='hidden'"><b>${x.ad}</b></button>`).join('')}</div><p class="not">${YOLAD[yolu()]} mezhebine göredir. Henüz bir din görevlisi okumadı. Kur’an, Bakara 286.</p>`;
  [...$("klk").querySelectorAll("button")].forEach((b,i)=>b.onclick=()=>{sesle('isik');klNo=i;hGit('y')});dug([['Geri',hGeri,'iki']])};
 const klEk=(x,G)=>{if(hb!='y'||klNo<0)return;G.querySelector('.not')?.classList.add('kln');if(!x.b)return;const b=document.createElement('button');b.className='met';b.id='kfi';b.textContent=x.b[0];b.onclick=x.b[1];const n=G.querySelector('.not');n?n.before(b):G.append(b)};

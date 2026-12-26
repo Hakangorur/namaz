@@ -122,5 +122,5 @@ function ciz(){O=$('mro');A=$('mrk');O.replaceChildren();A.replaceChildren();
  O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})}
 if(typeof document!='undefined')$('mrd').addEventListener('cancel',e=>{if(gec.length){e.preventDefault();geri()}});
 // k: Kabir girişinden açıldıysa 1, kapanınca oraya döner; Yakınım için'den açıldıysa onun üstünde durur
-return k=>{if(!mrVar())return;mez=['hanefi','safii','caferi','maliki','hanbeli'][yolu()]||'hanefi';d=bos();gec=[];basla=false;if(k){$('ka').close();geriAc('mrd',()=>$('kbr').click())}$('mrd').showModal();ciz()}})();
+return k=>{if(!mrVar())return;mez=['hanefi','safii','caferi','maliki','hanbeli'][yolu()]||'hanefi';d=bos();gec=[];basla=false;if(k){$('ka').close();geriAc('mrd',()=>kbAc())}$('mrd').showModal();ciz()}})();
 if(typeof module!='undefined')module.exports={miras:mrHesap,...mrHesap};

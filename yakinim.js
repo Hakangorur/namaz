@@ -44,5 +44,5 @@ const yaYaz=()=>{const O=$('yki'),ek=x=>O.insertAdjacentHTML('beforeend',x);O.re
    ek(`${n.a?snAd(n.a):''}${(n.not||[]).map(x=>`<p class="uy">${x}</p>`).join('')}<p class="kay">Kaynak: ${d.k}. Bu bir hatırlatmadır, fetva değildir. Din görevlisi okumadı. Emin değilsen Alo 190 Fetva Hattı’nı ara.</p>`)}}
  if(yaY.length==1&&!yaY[0])O.querySelector('.kay').before(snDg('Dindeki payları gör',()=>mrAc()));
  $('ykk').replaceChildren(snDg('Geri',yaGeri));O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})};
-const yaAc=()=>{if(!yaVar())return;$('ka').close();geriAc('ykd',()=>$('kbr').click());$('ykd').showModal();yaGit([])};
+const yaAc=()=>{if(!yaVar())return;$('ka').close();geriAc('ykd',()=>kbAc());$('ykd').showModal();yaGit([])};
 $('ykd').addEventListener('cancel',e=>{if(yaY.length){e.preventDefault();yaGeri()}});
