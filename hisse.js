@@ -31,10 +31,10 @@ const hsAc=(i=-1,cal=0)=>{if($('du').open)$('du').close();hsK=i;$('hs').style.se
 $('hsi').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b)hsGit(+b.dataset.h)});
 $('hs').addEventListener('cancel',e=>{if(hsK>=0){e.preventDefault();e.stopImmediatePropagation();hsGit(-1)}},true);
 $('hs').addEventListener('close',()=>{hsSus();$('hsi').replaceChildren();sesDurum()});
-// Ana ekran: haftada bir, cuma günü, sabah dışında bir vakitte, "Kıldım"dan sonraki kısa sözün yerinde. Kendiliğinden çalmaz.
+// Ana ekran: günde bir, sabah dışında bir vakitte, "Kıldım"dan sonraki kısa sözün yerinde. Kendiliğinden çalmaz.
 // S.hsn sıradaki hikâye, S.hso son gösterildiği [gün, vakit, hikâye]. Caferî yolunda Buhârî sözleri gösterilmediği için çıkmaz
 const hsSoz=()=>{if(yolu()==2||S.oz||S.kl)return null;if(S.hso?.[0]==S.gun)return S.hso[1]==S.t?HIS[S.hso[2]]:null;
- if(new Date(S.gun+'T12:00').getDay()!=5||!S.t)return null;const L=HIS.filter(x=>!x.r),n=S.hsn||0,r=ramG()&&S.hsr!=S.gun.slice(0,4)&&HIS.find(x=>x.r),x=r&&r.v.includes(S.t)?r:L[n%L.length];if(!x.v.includes(S.t))return null;
+ if(!S.t)return null;const L=HIS.filter(x=>!x.r),n=S.hsn||0,r=ramG()&&S.hsr!=S.gun.slice(0,4)&&HIS.find(x=>x.r),x=r&&r.v.includes(S.t)?r:L[n%L.length];if(!x.v.includes(S.t))return null;
  if(x.r)S.hsr=S.gun.slice(0,4);else S.hsn=n+1;S.hso=[S.gun,S.t,HIS.indexOf(x)];sakla();return x};
 const hsKart=x=>{const i=HIS.indexOf(x);$('soz').innerHTML=`<span>${x.ad}</span><cite>Kısadan hisse${HSZ[DIL]?.[x.k]?`, ${HSZ[DIL][x.k].s} saniye`:''}</cite><button data-h="${i}">${HSZ[DIL]?.[x.k]?'Dinle':'Oku'}</button>`};
 $('soz').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b)hsAc(+b.dataset.h,1)});
