@@ -7,7 +7,7 @@ if(DIL=='en')document.write('<script src="dil-en.js"><\/script>');
 document.documentElement.lang=DIL;
 let ceviri=s=>s,cevHemen=()=>{};
 const dilBas=()=>{if(DIL!='en'||typeof EN_D=='undefined')return;
- const kac=/[.*+?^${}()|[\]\\]/g,KAL=EN_K.map(([a,b])=>[new RegExp('^'+a.split(/(\{\d\})/).map(p=>/^\{\d\}$/.test(p)?'([\\s\\S]*?)':p.replace(kac,'\\$&')).join('')+'$'),b,[...a.matchAll(/\{(\d)\}/g)].map(m=>m[1])]),
+ const kac=/[.*+?^${}()|[\]\\]/g,KAL=EN_K.map(([a,b])=>[new RegExp('^'+a.split(/(\{\d\})/).map(p=>/^\{\d\}$/.test(p)?(a=='{1} {2} gün'&&p=='{2}'?'(\\d+)':'([\\s\\S]*?)'):p.replace(kac,'\\$&')).join('')+'$'),b,[...a.matchAll(/\{(\d)\}/g)].map(m=>m[1])]),
   BEL=new Map(),harf=/\p{L}{2}/u,sat=s=>s.replace(/(?<![\d.])([01]\d|2[0-3])\.([0-5]\d)(?![\d]|\.\d)/g,'$1:$2'),
   // Yer adları ve zaten İngilizce olanlar çevrilmez
   BIL=new Set([...Object.values(EN_D),...EN_Y.flat()]),

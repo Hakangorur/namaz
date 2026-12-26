@@ -1,10 +1,11 @@
 // Defterim'in üç bölümü: Kaza namazım, Kaza orucum, Nafilelerim. Satırdaki düğme bir kayıt yazar, satırın kendisi tarihli listeyi açar.
 // Sayı yalnız kayıttır: puan, seri, karşılaştırma yoktur. Kayıt tek tek silinebilir, silinen kaza borca geri döner
 const dfKu=x=>DIL=='en'?ceviri(x,1):/^(Şevval|Zilhicce|Âşûrâ|Dâvûd|Muharrem|Recep|Gadîr|Meb|Mevlid|Ca’fer|Arefe)/.test(x)?x:x.toLocaleLowerCase('tr'),dfOz=(on,ay)=>{const M={};for(const[g,id,n]of dfL())if(g.startsWith(ay)&&on.test(id)){const a=dfKu(dfAd(id,g));M[a]=(M[a]||0)+n}return Object.entries(M).map(([a,n])=>(n>1?n+' ':'')+a).join(', ')};
+const sade=()=>S.yb&&kalanK()<1&&!S.ok&&!dfL().some(x=>x[1][0]=='k');
 const dfSat=()=>{const k=kalanK(),ay=S.gun.slice(0,7),bu=dfOz(/^[no]:/,S.gun),n=dfN('n:',ay),o=dfN('o:',ay);
  return[['kn','Kaza namazım',k>=1?`${sayi(k)} vakit kaldı`:'Yazılı kazan yok, elhamdülillah',k>=1&&['Kıldım','Kaza kıldım',()=>kaza(siradaki())]],
- ['ko','Kaza orucum',S.ok?`${S.ok} gün kaldı`:'Yazılı kaza orucun yok',S.ok&&['Tuttum','Kaza orucu tuttum',orucK]],
- ['nf','Nafilelerim',bu?'Bugün '+bu:n||o?'Bu ay '+[n?n+' namaz':'',o?o+' oruç':''].filter(Boolean).join(', '):'Henüz yazılı kayıt yok',['Ekle','Nafile ekle',bnAc]]]};
+ ['ko','Kaza orucum',S.ok?`${S.ok} gün kaldı${koBu()?', bugünkü yazıldı':ramG()?', Ramazan’dan sonra':''}`:'Yazılı kaza orucun yok',koVar()&&['Tuttum','Kaza orucu tuttum',orucK]],
+ ['nf','Nafilelerim',bu?'Bugün '+bu:n||o?'Bu ay '+[n?n+' namaz':'',o?o+' oruç':''].filter(Boolean).join(', '):'Henüz yazılı kayıt yok',['Ekle','Nafile ekle',bnAc]]].filter(x=>x[0]=='nf'||!sade())};
 const dfCiz=()=>$('dfs').replaceChildren(...dfSat().map(([t,ad,alt,d])=>{const w=document.createElement('div'),m=document.createElement('button');w.className='ds';w.dataset.t=t;m.className='dm';m.innerHTML=`<b>${ad}</b><small>${alt}</small>`;m.onclick=()=>ddAc(t);w.append(m);if(d){const e=document.createElement('button');e.className='de';e.textContent=d[0];e.setAttribute('aria-label',d[1]);e.onclick=d[2];w.append(e)}return w}));
 let ddT='kn',ddK=30,ddS=0;const ddGun=g=>{const f=guFark(S.gun,g),d=new Date(g+'T12:00');return f==0?'Bugün':f==1?'Dün':d.toLocaleDateString(DLK(),{day:'numeric',month:'long',weekday:'long',...(g.slice(0,4)!=S.gun.slice(0,4)?{year:'numeric'}:{})})},
  // Aynı günün aynı kazası tek satırda durur
