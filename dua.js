@@ -7,12 +7,20 @@ const DAD=["Bağışlanmak için","Dünya ve âhiret iyiliği","Doğru yolda kal
 let dG=-1,dI=0,dAmT=0,dSon=0;const DN=nurYap($('du'),$('dcv'));
 // Kandilin yeri (seher.webp 1000x1500)
 const dKan=(W,H,ad)=>ad?[W*.62,H*.15]:nYer(W,H,1000,1500,.5,.38,622,780),dTan=(T,W,H)=>{if($('du').classList.contains('adim')){T.push(nT(nR(W*.3,W*.7),H*.155,0,-nR(9,17),nR(3.5,5.5),nR(.9,1.8),.85,{k:'d'}))}else{const[x,y]=dKan(W,H);T.push(nT(x+nR(-5,5),y-6,0,-nR(14,30),nR(3.5,6.5),nR(1,2.2),.85,{k:'d',ax:-nR(0,3)}))}};
+// Sesli okuma: yalnız anlam okunur, seçilen dilde. Arapça yapay sese okutulmaz. Işık sesle birlikte yükselir. Bir kez dinlenen dua internetsiz de çalar
+const DSV='1',DSN=20,DBS=new Audio(),dYer={},dYol=i=>`dua-ses/${DSV}/${typeof DIL=='undefined'?'tr':DIL}-${i}.mp3`;DBS.preload='none';let dCal=-1,dRaf=0;
+const dDug=t=>{const b=$('dse');if(b){b.lastChild.textContent=t||(dCal>=0?'Durdur':'Sesli dinle');b.classList.toggle('cal',dCal>=0)}};
+const dSus=()=>{const v=dCal;dCal=-1;cancelAnimationFrame(dRaf);DBS.pause();dDug();if(v>=0)sesDurum(1)};
+const dSak=async(i,indir)=>{const y=dYol(i);if(dYer[y])return;try{const c=await caches.open('namaz-ses');let r=await c.match(y);if(!r&&indir){const a=await fetch(y);if(a.status==200){await c.put(y,a);r=await c.match(y)}}if(r)dYer[y]=URL.createObjectURL(await r.blob())}catch{}};
+const dOku=i=>{if(dCal>=0)return dSus();dCal=i;DBS.src=dYer[dYol(i)]||dYol(i);dDug();sesDurum(.4);const ad=()=>{if(dCal!=i)return;if(DBS.duration)dNur(DBS.currentTime/DBS.duration);dRaf=requestAnimationFrame(ad)};
+ DBS.play().then(()=>{if(dCal!=i)return;ad();dSak(i,1)}).catch(e=>{if(e.name=='AbortError'||dCal!=i)return;dSus();dDug('İnternet gerekli')})};
+DBS.onended=()=>{if(dCal<0)return;dNur(1);dSus()};
 const dL=()=>DGR[dG]?DGR[dG][1]:[];
-const dYaz=()=>{const G=$('dic'),K=$('ddg'),L=dL(),son=dI>=L.length,x=DUA[L[dI]];if($('du').classList.toggle('adim',dG>=0&&!dSon)&&dI==0||dSon)DN.sil();$('du').classList.toggle('bitti',!!dSon);$('du').classList.remove('amin');$('du').style.setProperty('--i',dG<0?0:dSon?1:dI/(L.length+1));DN.ac(dTan,dG<0||dSon?.3:.55);$('dno').innerHTML=dG<0||dSon||!L.length?'':[...L,0].map((_,i)=>`<i class="${i==dI?'su':''}"></i>`).join('');
+const dYaz=()=>{if(dCal>=0)dSus();const G=$('dic'),K=$('ddg'),L=dL(),son=dI>=L.length,x=DUA[L[dI]];if($('du').classList.toggle('adim',dG>=0&&!dSon)&&dI==0||dSon)DN.sil();$('du').classList.toggle('bitti',!!dSon);$('du').classList.remove('amin');$('du').style.setProperty('--i',dG<0?0:dSon?1:dI/(L.length+1));DN.ac(dTan,dG<0||dSon?.3:.55);$('dno').innerHTML=dG<0||dSon||!L.length?'':[...L,0].map((_,i)=>`<i class="${i==dI?'su':''}"></i>`).join('');
  G.innerHTML=dG<0?'<h2 tabindex="-1">Dua</h2><p>“Bana dua edin, size karşılık vereyim.”<small>Mü’min 60</small></p>'
  :dSon?'<h2 tabindex="-1">Âmin</h2><p>“Kullarım beni sana sorarsa, ben çok yakınım.”<small>Bakara 186</small></p>'
  :son?'<h2 tabindex="-1">Kendi sözlerinle</h2><p class="dan">İçinden nasıl geliyorsa öyle iste. Allah kalbindekini bilir.</p><section class="oku"><h3>Örnek. Âyet ya da hadis değildir</h3><p class="ok_">Allah’ım, beni, ailemi ve sevdiklerimi koru. Hastalara şifa, dertlilere deva ver. Hakkımızda hayırlısını nasip et.</p></section>'
- :`<h2 tabindex="-1">${DAD[L[dI]]}</h2><p class="dan">${x[0]}</p><section class="oku"><p class="ok_">${x[1]}</p><p class="ar" lang="ar" dir="rtl">${x[2]}</p></section><p class="not">${x[3]}</p>`;G.scrollTop=0;
+ :`<h2 tabindex="-1">${DAD[L[dI]]}</h2><p class="dan">${x[0]}</p>${L[dI]<DSN?`<button id="dse"><i aria-hidden="true"></i><span>Sesli dinle</span></button>`:''}<section class="oku"><p class="ok_">${x[1]}</p><p class="ar" lang="ar" dir="rtl">${x[2]}</p></section><p class="not">${x[3]}</p>${L[dI]<DSN?'<p class="not">Türkçe anlamı yapay sesle okunur.</p>':''}`;G.scrollTop=0;if($('dse')){dSak(L[dI]);$('dse').onclick=()=>{buzz(8);dOku(L[dI])}}
  K.replaceChildren();const d=(ad,f,c,et)=>{const b=document.createElement('button');b.innerHTML=ad;b.className=c;if(et)b.setAttribute('aria-label',et);b.onclick=f;K.append(b)};
  if(dG<0){DGR.forEach(([ad],i)=>d(ad,()=>dGit(i,0),'iki'));d('Kendi sözlerimle',()=>dGit(DGR.length,0),'iki');d('Kısadan hisse',()=>hsAc(),'iki tum');d('Kapat',()=>$('du').close(),'cik')}
  else if(dSon){d('Bir dua daha',()=>dGit(-1,0),'iki');d('Kapat',()=>$('du').close(),'iki')}
@@ -23,8 +31,8 @@ const dGit=(g,i)=>{clearTimeout(dAmT);dAmT=0;dSon=0;buzz(8);dG=g;dI=i;dYaz()};
 // Sayılmaz, kaydedilmez, kabul edildiği söylenmez. Beklemek istemeyen yeniden dokunur
 const dIler=()=>{clearTimeout(dAmT);dAmT=0;if(!$('du').open)return;if(dI<dL().length)return dGit(dG,dI+1);dSon=1;dYaz();const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:46},()=>nT(nR(0,W),nR(-.12,.3)*H,0,nR(16,38),nR(4,8),nR(1.1,2.8),.9,{k:'d',t:-nR(0,2.4)})))},
  dUc=()=>{const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:30},()=>{const x=nR(W*.42,W*.92),o=nR(1.3,2),hx=nR(W*.36,W*.64);return nT(x,H*nR(.86,.95),(hx-x)/o,-H*nR(.42,.58)/o,o,nR(1.3,3),1,{k:'d',ay:-H*.18,t:-nR(0,.35)})}))};
-const dAmin=()=>{if(dAmT)return dIler();nrG().d++;sakla();buzz([10,40,16]);sesle('isik');const n=$('dnr');if(!still){n.classList.remove('yan');void n.offsetWidth;n.classList.add('yan');$('du').classList.add('amin');$('du').style.setProperty('--i',(dI+1)/(dL().length+1));dUc()}dAmT=setTimeout(dIler,still?150:1350)};
+const dAmin=()=>{if(dCal>=0)dSus();if(dAmT)return dIler();nrG().d++;sakla();buzz([10,40,16]);sesle('isik');const n=$('dnr');if(!still){n.classList.remove('yan');void n.offsetWidth;n.classList.add('yan');$('du').classList.add('amin');$('du').style.setProperty('--i',(dI+1)/(dL().length+1));dUc()}dAmT=setTimeout(dIler,still?150:1350)};
 // Dua sesle okunurken oda sesle birlikte ısınır: u 0-1, okunan kısım
 const dNur=u=>{if($('du').open&&dG>=0&&!dSon)$('du').style.setProperty('--i',(dI+Math.max(0,Math.min(1,u))*.9)/(dL().length+1))};
 const dAc=()=>{dSon=0;dG=-1;dI=0;$('du').showModal();dYaz();sesDurum();kick()};
-$('du').addEventListener('cancel',e=>{if(dG>=0){e.preventDefault();dGit(-1,0)}});$('du').addEventListener('close',()=>{clearTimeout(dAmT);dAmT=0;DN.kapat();$('dic').replaceChildren();sesDurum();kick()});$('dua').onclick=dAc;
+$('du').addEventListener('cancel',e=>{if(dG>=0){e.preventDefault();dGit(-1,0)}});$('du').addEventListener('close',()=>{clearTimeout(dAmT);dAmT=0;if(dCal>=0)dSus();DN.kapat();$('dic').replaceChildren();sesDurum();kick()});$('dua').onclick=dAc;
