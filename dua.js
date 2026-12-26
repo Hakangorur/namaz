@@ -8,7 +8,7 @@ let dG=-1,dI=0,dAmT=0,dSon=0;const DN=nurYap($('du'),$('dcv'));
 // Kandilin yeri (seher.webp 1000x1500)
 const dKan=(W,H,ad)=>ad?[W*.62,H*.15]:nYer(W,H,1000,1500,.5,.38,622,780),dTan=(T,W,H)=>{if($('du').classList.contains('adim')){T.push(nT(nR(W*.3,W*.7),H*.155,0,-nR(9,17),nR(3.5,5.5),nR(.9,1.8),.85,{k:'d'}))}else{const[x,y]=dKan(W,H);T.push(nT(x+nR(-5,5),y-6,0,-nR(14,30),nR(3.5,6.5),nR(1,2.2),.85,{k:'d',ax:-nR(0,3)}))}};
 // Sesli okuma: yalnız anlam okunur, seçilen dilde. Arapça yapay sese okutulmaz. Işık sesle birlikte yükselir. Bir kez dinlenen dua internetsiz de çalar
-const DSV='1',DSN=['tr','en'].includes(DIL)?20:0,DBS=new Audio(),dYer={},dYol=i=>`dua-ses/${DSV}/${typeof DIL=='undefined'?'tr':DIL}-${i==99?'k3':i}.mp3`;DBS.preload='none';let dCal=-1,dRaf=0;
+const DSV='1',DSN=['tr','en','id'].includes(DIL)?20:0,DBS=new Audio(),dYer={},dYol=i=>`dua-ses/${DSV}/${typeof DIL=='undefined'?'tr':DIL}-${i==99?'k3':i}.mp3`;DBS.preload='none';let dCal=-1,dRaf=0;
 const dDug=t=>{const b=$('dse');if(b){b.lastChild.textContent=t||(dCal>=0?'Durdur':'Sesli dinle');b.classList.toggle('cal',dCal>=0)}};
 const dSus=()=>{const v=dCal;dCal=-1;cancelAnimationFrame(dRaf);DBS.pause();dDug();if(v>=0)sesDurum(1)};
 const dSak=async(i,indir)=>{const y=dYol(i);if(dYer[y])return;try{const c=await caches.open('namaz-ses');let r=await c.match(y);if(!r&&indir){const a=await fetch(y);if(a.status==200){await c.put(y,a);r=await c.match(y)}}if(r)dYer[y]=URL.createObjectURL(await r.blob())}catch{}};
