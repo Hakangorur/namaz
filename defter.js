@@ -1,6 +1,6 @@
 // Defterim'in üç bölümü: Kaza namazım, Kaza orucum, Nafilelerim. Satırdaki düğme bir kayıt yazar, satırın kendisi tarihli listeyi açar.
 // Sayı yalnız kayıttır: puan, seri, karşılaştırma yoktur. Kayıt tek tek silinebilir, silinen kaza borca geri döner
-const dfKu=x=>DIL=='en'?ceviri(x,1):/^(Şevval|Zilhicce|Âşûrâ|Dâvûd|Muharrem|Recep|Gadîr|Meb|Mevlid|Ca’fer|Arefe)/.test(x)?x:x.toLocaleLowerCase('tr'),dfOz=(on,ay)=>{const M={};for(const[g,id,n]of dfL())if(g.startsWith(ay)&&on.test(id)){const a=dfKu(dfAd(id,g));M[a]=(M[a]||0)+n}return Object.entries(M).map(([a,n])=>(n>1?n+' ':'')+a).join(', ')};
+const dfKu=x=>DIL!='tr'?ceviri(x,1):/^(Şevval|Zilhicce|Âşûrâ|Dâvûd|Muharrem|Recep|Gadîr|Meb|Mevlid|Ca’fer|Arefe)/.test(x)?x:x.toLocaleLowerCase('tr'),dfOz=(on,ay)=>{const M={};for(const[g,id,n]of dfL())if(g.startsWith(ay)&&on.test(id)){const a=dfKu(dfAd(id,g));M[a]=(M[a]||0)+n}return Object.entries(M).map(([a,n])=>(n>1?n+' ':'')+a).join(', ')};
 const sade=()=>S.yb&&kalanK()<1&&!S.ok&&!dfL().some(x=>x[1][0]=='k');
 // Üç pencere: kaza namazı gül yıldız, kaza orucu turuncu hilal, nafile mavi lale. Her kayıt pencereye bir cam ekler, cam dolunca pencere parlar, boşalır, üstünde küçük bir kemer yanar.
 // Pencereye dokunmak yazar, altındaki ad tarihli listeyi açar. Ekranda sayı yazmaz

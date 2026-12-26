@@ -134,7 +134,7 @@ const pusula=e=>{if(e.alpha==null||e.beta==null)return;const be=e.beta,ga=e.gamm
 const kBak=()=>fark(kHam+(kOff??0),kOff==null?kK.y+110:kK.y)*DR;
 const kKonus=k=>{if(typeof anlat=='function'&&kSes!=k){kSes=k;anlat('k-'+k)}};
 // Kâbe sözleri: sayfa her açıldığında sıradaki gelir, açıkken değişmez. Kısa anlamdır, kaynakları defterdedir
-const KBZ=[["İnsanlar için kurulan ilk ev, Mekke’deki mübarek evdir.","Âl-i İmrân 96’dan"],["Oraya giren güvende olur.","Âl-i İmrân 97’den"],["Yüzünü Mescid-i Harâm’a çevir.","Bakara 144’ten"],["O evi insanlar için toplanma ve güven yeri kıldık.","Bakara 125’ten"],["İbrâhim ile İsmâil evin temellerini yükseltirken: “Rabbimiz, bizden kabul buyur.”","Bakara 127’den"],["Peygamberimiz Kâbe’nin önünde iki rekât kıldı ve “Kıble budur” buyurdu.","Buhârî 398"],["Peygamberimiz Mekke’ye: “Sen Allah’ın en hayırlı ve en sevdiği yerisin.”","Tirmizî 3925"],["İbn Ömer Kâbe’ye bakıp: “Şanın ne yüce! Ama müminin değeri Allah katında daha yücedir.”","Tirmizî 2032"],["Hz. Ömer Hacerülesved’e: “Resûlullah’ı seni öperken görmeseydim öpmezdim.”","Buhârî 1597"]];
+// KBZ (sözler) ayet.js’te durur
 let kBz=Math.floor(Math.random()*KBZ.length);
 const kYaz=()=>{if(!kK)return;const ac=kAcik(),q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
  const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam&&ac){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
