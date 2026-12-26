@@ -4,17 +4,25 @@ const DUA=[["Rabbimiz, biz kendimize yazık ettik. Bizi bağışlamaz, bize acı
 const DAD=["Bağışlanmak için","Dünya ve âhiret iyiliği","Doğru yolda kalmak","Bütün müminler","İlim için","Güç ve merhamet","Beni ve ailemi koru","Sevdiklerimi koru","Hastalara şifa ver","Dertlilere deva ver","Kederi ve borcu gider","Hastayken, dardayken","Eşim ve çocuklarım","Annem ve babam","Vefat edenler"],
  DGR=[["Kendim",[1,0,2,4,5]],["Ailem ve sevdiklerim",[6,12,13,7]],["Hastalar",[8,11]],["Dertliler, borçlular",[10,9]],["Vefat edenlerimiz",[14]],["Bütün müminler",[3]]];
 // dG: açık başlık (-1 giriş ekranı, DGR.length yalnız kendi sözlerim), dI: başlığın içindeki sıra
-let dG=-1,dI=0,dAmT=0;const dL=()=>DGR[dG]?DGR[dG][1]:[];
-const dYaz=()=>{const G=$('dic'),K=$('ddg'),L=dL(),son=dI>=L.length,x=DUA[L[dI]];$('du').classList.toggle('adim',dG>=0);$('dno').innerHTML=dG<0||!L.length?'':[...L,0].map((_,i)=>`<i class="${i==dI?'su':''}"></i>`).join('');
+let dG=-1,dI=0,dAmT=0,dSon=0;const DN=nurYap($('du'),$('dcv'));
+// Kandilin yeri (seher.webp 1000x1500)
+const dKan=(W,H,ad)=>ad?[W*.62,H*.15]:nYer(W,H,1000,1500,.5,.38,622,780),dTan=(T,W,H)=>{if($('du').classList.contains('adim')){T.push(nT(nR(W*.3,W*.7),H*.155,0,-nR(9,17),nR(3.5,5.5),nR(.9,1.8),.8))}else{const[x,y]=dKan(W,H);T.push(nT(x+nR(-5,5),y-6,0,-nR(14,30),nR(3.5,6.5),nR(1,2.2),.85,{ax:-nR(0,3)}))}};
+const dL=()=>DGR[dG]?DGR[dG][1]:[];
+const dYaz=()=>{const G=$('dic'),K=$('ddg'),L=dL(),son=dI>=L.length,x=DUA[L[dI]];if($('du').classList.toggle('adim',dG>=0&&!dSon)&&dI==0||dSon)DN.sil();$('du').classList.toggle('bitti',!!dSon);$('du').classList.remove('amin');$('du').style.setProperty('--i',dG<0?0:dSon?1:dI/(L.length+1));DN.ac(dTan,dG<0||dSon?.3:.55);$('dno').innerHTML=dG<0||dSon||!L.length?'':[...L,0].map((_,i)=>`<i class="${i==dI?'su':''}"></i>`).join('');
  G.innerHTML=dG<0?'<h2 tabindex="-1">Dua</h2><p>“Bana dua edin, size karşılık vereyim.”<small>Mü’min 60</small></p>'
+ :dSon?'<h2 tabindex="-1">Âmin</h2><p>“Kullarım beni sana sorarsa, ben çok yakınım.”<small>Bakara 186</small></p>'
  :son?'<h2 tabindex="-1">Kendi sözlerinle</h2><p class="dan">İçinden nasıl geliyorsa öyle iste. Allah kalbindekini bilir.</p><section class="oku"><h3>Örnek. Âyet ya da hadis değildir</h3><p class="ok_">Allah’ım, beni, ailemi ve sevdiklerimi koru. Hastalara şifa, dertlilere deva ver. Hakkımızda hayırlısını nasip et.</p></section>'
  :`<h2 tabindex="-1">${DAD[L[dI]]}</h2><p class="dan">${x[0]}</p><section class="oku"><p class="ok_">${x[1]}</p><p class="ar" lang="ar" dir="rtl">${x[2]}</p></section><p class="not">${x[3]}</p>`;G.scrollTop=0;
  K.replaceChildren();const d=(ad,f,c,et)=>{const b=document.createElement('button');b.innerHTML=ad;b.className=c;if(et)b.setAttribute('aria-label',et);b.onclick=f;K.append(b)};
  if(dG<0){DGR.forEach(([ad],i)=>d(ad,()=>dGit(i,0),'iki'));d('Kendi sözlerimle',()=>dGit(DGR.length,0),'iki');d('Kapat',()=>$('du').close(),'cik')}
+ else if(dSon){d('Bir dua daha',()=>dGit(-1,0),'iki');d('Kapat',()=>$('du').close(),'iki')}
  else{d('Kapat',()=>$('du').close(),'cik');d(KGER,()=>dI?dGit(dG,dI-1):dGit(-1,0),'gri','Geri');d('Âmin',dAmin,'ana')}
  for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.querySelector('h2').focus({preventScroll:true})};
-const dGit=(g,i)=>{clearTimeout(dAmT);dAmT=0;buzz(8);dG=g;dI=i;dYaz()};
-// Âmin: kandilin ışığı bir an artar, sonra sıradaki dua gelir. Sayılmaz, kaydedilmez
-const dAmin=()=>{if(dAmT)return;buzz([10,40,16]);sesle('isik');const n=$('dnr');if(!still){n.classList.remove('yan');void n.offsetWidth;n.classList.add('yan')}dAmT=setTimeout(()=>{dAmT=0;if(!$('du').open)return;if(dI>=dL().length)$('du').close();else dGit(dG,dI+1)},still?150:750)};
-const dAc=()=>{dG=-1;dI=0;$('du').showModal();dYaz();sesDurum();kick()};
-$('du').addEventListener('cancel',e=>{if(dG>=0){e.preventDefault();dGit(-1,0)}});$('du').addEventListener('close',()=>{clearTimeout(dAmT);dAmT=0;$('dic').replaceChildren();sesDurum();kick()});$('dua').onclick=dAc;
+const dGit=(g,i)=>{clearTimeout(dAmT);dAmT=0;dSon=0;buzz(8);dG=g;dI=i;dYaz()};
+// Âmin: okuma biter, yazı söner, tanecikler dua edenin elinden pencereye yükselir; sonra sıradaki dua gelir. Son duada seher aydınlanır, tanecikler usulca iner.
+// Sayılmaz, kaydedilmez, kabul edildiği söylenmez. Beklemek istemeyen yeniden dokunur
+const dIler=()=>{clearTimeout(dAmT);dAmT=0;if(!$('du').open)return;if(dI<dL().length)return dGit(dG,dI+1);dSon=1;dYaz();const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:46},()=>nT(nR(0,W),nR(-.12,.3)*H,0,nR(16,38),nR(4,8),nR(1.1,2.8),.9,{t:-nR(0,2.4)})))},
+ dUc=()=>{const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:30},()=>{const x=nR(W*.42,W*.92),o=nR(1.3,2),hx=nR(W*.36,W*.64);return nT(x,H*nR(.86,.95),(hx-x)/o,-H*nR(.42,.58)/o,o,nR(1.3,3),1,{ay:-H*.18,t:-nR(0,.35)})}))};
+const dAmin=()=>{if(dAmT)return dIler();buzz([10,40,16]);sesle('isik');const n=$('dnr');if(!still){n.classList.remove('yan');void n.offsetWidth;n.classList.add('yan');$('du').classList.add('amin');$('du').style.setProperty('--i',(dI+1)/(dL().length+1));dUc()}dAmT=setTimeout(dIler,still?150:1350)};
+const dAc=()=>{dSon=0;dG=-1;dI=0;$('du').showModal();dYaz();sesDurum();kick()};
+$('du').addEventListener('cancel',e=>{if(dG>=0){e.preventDefault();dGit(-1,0)}});$('du').addEventListener('close',()=>{clearTimeout(dAmT);dAmT=0;DN.kapat();$('dic').replaceChildren();sesDurum();kick()});$('dua').onclick=dAc;
