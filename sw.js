@@ -1,11 +1,11 @@
 // Önce ağdan alır ki güncelleme hemen gelsin, ağ yoksa son kopyayı açar. Müzik ve manzara ise önce saklanan kopyadan açılır, beklemesin diye.
-const AD = 'namaz-26', SABIT = ['./', 'adhan.js', 'anlatim.js', 'kible.js', 'gecis.js','ilce.js', 'hoca.js', 'esma.js', 'tesbih.js', 'dua.js', 'kabir.js', 'yasin.js', 'gunler.js', 'yedek.js', 'manifest.webmanifest', 'simge-192.png'];
+const AD = 'namaz-27', SABIT = ['./', 'adhan.js', 'anlatim.js', 'kible.js', 'gecis.js','ilce.js', 'hoca.js', 'esma.js', 'tesbih.js', 'dua.js', 'kabir.js', 'yasin.js', 'gunler.js', 'yedek.js', 'ek.js', 'manzara/gecme.svg', 'yazi/yazi.css', 'yazi/amiri-arabic-400.woff2', 'yazi/amiri-latin-400.woff2', 'yazi/amiri-latin-ext-400.woff2', 'yazi/amiri-quran-arabic-400.woff2', 'yazi/amiri-quran-latin-400.woff2', 'yazi/hanken-grotesk-latin-400.woff2', 'yazi/hanken-grotesk-latin-500.woff2', 'yazi/hanken-grotesk-latin-600.woff2', 'yazi/hanken-grotesk-latin-ext-400.woff2', 'yazi/hanken-grotesk-latin-ext-500.woff2', 'yazi/hanken-grotesk-latin-ext-600.woff2', 'yazi/marcellus-latin-400.woff2', 'yazi/marcellus-latin-ext-400.woff2', 'manifest.webmanifest', 'simge-192.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(AD).then(c => c.addAll(SABIT))); });
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(k => Promise.all(k.filter(x => x !== AD && x !== 'namaz-ses').map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url), yazi = /(^|\.)(gstatic|googleapis)\.com$/.test(u.hostname);
-  const hazir = u.origin === location.origin && /\/([me]2-\w+|nefes|z-\d)\.mp3$|\/manzara\/|\/hoca\/|\/tesbih-[\w-]+\.webp$/.test(u.pathname) && !e.request.headers.has('range');
+  const hazir = u.origin === location.origin && /\/([me]2-\w+|nefes|z-\d)\.mp3$|\/manzara\/|\/yazi\/[\w-]+\.woff2$|\/hoca\/|\/tesbih-[\w-]+\.webp$/.test(u.pathname) && !e.request.headers.has('range');
   if (e.request.method !== 'GET' || (u.pathname.endsWith('.mp3') && !hazir) || (u.origin !== location.origin && !yazi)) return;
   const agdan = () => fetch(e.request).then(r => {
     if (r.ok) { const k = r.clone(); caches.open(AD).then(c => c.put(e.request, k)); }
