@@ -46,7 +46,7 @@ const snYaz=()=>{const O=$('sno');O.replaceChildren();
   O.insertAdjacentHTML('beforeend','<p class="kay">Cevaplar Diyanet’in yayımladığı fetvalardan kısaltıldı, Hanefî ölçüsüdür. Din görevlisi okumadı. Durumun burada yoksa 190’ı ara.</p>')}
  else{const d=DURUM[snY[0]];let n=d.n;for(const i of snY.slice(1))n=n.c[i][1];O.innerHTML=`<p class="yan">${d.ad}</p><h2 tabindex="-1">${n.s||n.h}</h2>`;
   if(n.s){if(n.y)O.insertAdjacentHTML('beforeend',`<p class="yan">${n.y}</p>`);n.c.forEach((c,i)=>O.append(snDg(c[0],()=>snGit([...snY,i]))))}
-  else O.insertAdjacentHTML('beforeend',`${n.a?snAd(n.a):''}${n.sehiv?`<details><summary>Sehiv secdesi nasıl yapılır?</summary>${snAd(SEHIV_ADIM)}<p class="yan">${SEHIV_NOT}</p></details>`:''}${(n.not||[]).map(x=>`<p class="uy">${x}</p>`).join('')}<p class="kay">Kaynak: Diyanet Din İşleri Yüksek Kurulu, ${d.k}. Bu bir hatırlatmadır, fetva değildir. Din görevlisi okumadı. Emin değilsen 190’ı ara.</p>`)}
+  else O.insertAdjacentHTML('beforeend',`${n.a?snAd(n.a):''}${n.sehiv?`<details><summary>Sehiv secdesi nasıl yapılır?</summary>${snAd(SEHIV_ADIM)}<p class="yan">${SEHIV_NOT}</p></details>`:''}${(n.not||[]).map(x=>`<p class="uy">${x}</p>`).join('')}<p class="kay">Kaynak: Diyanet Din İşleri Yüksek Kurulu, ${d.k} Bu bir hatırlatmadır, fetva değildir. Din görevlisi okumadı. Emin değilsen 190’ı ara.</p>`)}
  const b=snDg('Geri',snGeri);$('snk').replaceChildren(b);O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})};
 const snAc=()=>{if(!snVar())return;hKapa();geriAc('snd',()=>hocaAc());$('snd').showModal();snGit([])};
 $('snd').addEventListener('cancel',e=>{if(snY.length){e.preventDefault();snGeri()}});
