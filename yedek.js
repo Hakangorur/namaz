@@ -13,7 +13,7 @@ const DLM=z=>{try{new Intl.DateTimeFormat('en',{timeZone:z});return true}catch{r
  hf:x=>x===0||x&&typeof x=='object'&&GUN(x.h)&&SAYI(x.n)&&Array.isArray(x.o)&&x.o.length<=7&&x.o.every(GUN),
  ara:x=>x===0||x&&typeof x=='object'&&SAYI(x.n)&&BES(x.v)&&GUN(x.g),
  esk:x=>Array.isArray(x)&&x.length<=2000&&x.every(y=>Array.isArray(y)&&y.length==2&&y[0]&&GUN(y[0])&&SAYI(y[1])&&y[1]<5),
- ozB:x=>x===0||Array.isArray(x)&&x.length==2&&GUN(x[0])&&DIZ(x[1],5),...Object.fromEntries(['bas','kr','kg','pn','oz','vi','cin','krY','sor','by','ses','mu','ok','yb','du','ks','km','yol','kh'].map(k=>[k,SAYI]))};
+ ozB:x=>x===0||Array.isArray(x)&&x.length==2&&GUN(x[0])&&DIZ(x[1],5),be:x=>[0,5,10].includes(x),bg:x=>x===0||x===1,bv:x=>[0,1,2].includes(x),...Object.fromEntries(['bas','kr','kg','pn','oz','vi','cin','krY','sor','by','ses','se','mu','ok','yb','du','ks','km','yol','kh'].map(k=>[k,SAYI]))};
 const yBil=(a,y)=>IL.some(x=>!x[3]&&x[0]==a)||!!y&&YER(y)&&y[0]==a&&!/[<>]/.test(a);
 const yOku=t=>{const y=JSON.parse(t.trim());if(y?.uygulama!='namaz'||!y.kayit||!yBil(y.kayit.il,y.kayit.yer)||y.kayit.iy&&!yBil(y.kayit.iy,y.kayit.iyer)||!y.kayit.gun||!GUN(y.kayit.gun))throw 0;const o={};for(const k of KY)if(KUR[k]&&k in y.kayit){if(!KUR[k](y.kayit[k]))throw 0;o[k]=y.kayit[k]}return[o,GUN(y.tarih)?y.tarih:'']};
 $('yk').onclick=async()=>{sakla();const ad=`namaz-yedek-${anah(new Date)}.txt`,f=new File([yMetin()],ad,{type:'text/plain'});

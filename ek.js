@@ -11,7 +11,7 @@ if(!navigator.vibrate&&navigator.maxTouchPoints>0&&'switch'in HTMLInputElement.p
  // Dokunuş zaten tıklattıysa ikinci kez tıklatılmaz
  navigator.vibrate=n=>{if(!n||performance.now()-son<450)return true;etiket.htmlFor=T.open?'titT':'titA';etiket.click();return true}}
 // Eller meşgulken ekran sönmesin: Namaz Hocası, tesbih, dua ve kabir açıkken. On dakika dokunulmaz ve ses de çalmazsa pil için bırakılır.
-if(navigator.wakeLock){const D=['og','tb','du','ka','hs'].map(i=>document.getElementById(i)).filter(Boolean);let k=null,bek=0,dok=0;
+if(navigator.wakeLock){const D=['og','tb','du','ka','hs','ild'].map(i=>document.getElementById(i)).filter(Boolean);let k=null,bek=0,dok=0;
  const calar=()=>typeof KBS!='undefined'&&!KBS.paused,gerek=()=>!document.hidden&&D.some(d=>d.open)&&(performance.now()-dok<6e5||calar());
  const bak=async()=>{if(gerek()){if(k||bek)return;bek=1;try{const y=await navigator.wakeLock.request('screen');y.addEventListener('release',()=>{if(k==y)k=null});k=y;if(!gerek()){k=null;y.release()}}catch{}bek=0}else if(k){const y=k;k=null;y.release().catch(()=>{})}};
  for(const d of D)new MutationObserver(()=>{dok=performance.now();bak()}).observe(d,{attributes:true,attributeFilter:['open']});
