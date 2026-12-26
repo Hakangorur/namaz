@@ -138,13 +138,13 @@ const KBZ=[["İnsanlar için kurulan ilk ev, Mekke’deki mübarek evdir.","Âl-
 let kBz=Math.floor(Math.random()*KBZ.length);
 const kYaz=()=>{if(!kK)return;const ac=kAcik(),q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
  const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam&&ac){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
- if(!ac){const y=kHal!='var'?'Kıble':tam?'Kıble önünde':a>140?'Arkanda':q>0?'Sağında':'Solunda',e=$('kiy');if(e.textContent!=y){e.textContent=y;$('kib').setAttribute('aria-label',/^K/.test(y)?y:'Kıble '+y.toLocaleLowerCase('tr'))}$('kib').classList.toggle('tam',!!kTam);return}
+ if(!ac){const y=kHal!='var'?'Kıble':tam?'Kıble önünde':a>140?'Arkanda':q>0?'Sağında':'Solunda',e=$('kiy');if(e.dataset.n!=y){e.textContent=e.dataset.n=y;$('kib').setAttribute('aria-label',/^K/.test(y)?y:'Kıble '+y.toLocaleLowerCase('tr'))}$('kib').classList.toggle('tam',!!kTam);return}
  if(kHal=='var'){b=tam?'Kâbe-i Muazzama':gor?'Kâbe göründü':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Kıblen burası, yüzün Beytullah’a dönük':gor?`Az daha ${q>0?'sağa':'sola'} dön`:'Beytullah o yönde'}
  else if(kHal=='ara'){b='Beytullah’a yönel';n='Bismillah. Telefonu dik tut, yavaşça dön'}
  else if(kHal=='kalib'){b='Pusula uyanıyor';n='Telefonu havada 8 çizer gibi çevir'}
  else if(kHal=='izin'){b='Hareket izni kapalı';n='Uygulamayı kapatıp yeniden aç, Kıble’ye dokun ve izin ver'}
  else{b=gor?'Kâbe-i Muazzama':'Beytullah’ı ara';n=!gor?'Manzarayı sağa sola kaydır':navigator.maxTouchPoints>0&&kK.c?`Pusula kapalı. ${kibYaz(kK)}`:'Gerçek yönü telefonunda gösterir'}
- if(h.textContent!=b)h.textContent=b;if(p.textContent!=n)p.textContent=n;$('kb').classList.toggle('tam',!!kTam);
+ if(h.dataset.n!=b)h.textContent=h.dataset.n=b;if(p.dataset.n!=n)p.textContent=p.dataset.n=n;$('kb').classList.toggle('tam',!!kTam);
  const ok=kHal=='var'&&!tam;$('sol').classList.toggle('var',ok&&q<0);$('sag').classList.toggle('var',ok&&q>0);$('ktu').setAttribute('aria-label',gor?'Pencerede Kâbe görünüyor':'Pencereden deniz görünüyor')};
 const kKur=()=>{if(pen||!U)return;const p=prog(gl,FS_K),h=prog(gl,FS_P);if(!p)return;const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,DKG,DKY,0,gl.RGBA,gl.UNSIGNED_BYTE,null);for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);
  const f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,x,0);gl.bindFramebuffer(gl.FRAMEBUFFER,null);if(h){h.ciz({});for(const[i,n]of['pg','po'].entries())gl.uniform1i(gl.getUniformLocation(gl.getParameter(gl.CURRENT_PROGRAM),n),i+1)}pen={p,h,f,x,w:DKG};gl.useProgram(ANA)};

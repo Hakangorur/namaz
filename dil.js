@@ -1,0 +1,34 @@
+// Dil: 'tr' ya da 'en'. İlk açılışta telefonun dilinden gelir, Ayarlar'dan değişir. Uygulama Türkçe yazar;
+// İngilizcede ekrana düşen her yazı çizilmeden önce dil-en.js'teki karşılığıyla değişir. Karşılığı olmayan Türkçe kalır ve DILYOK'a yazılır.
+const DIL=(()=>{let s={};try{s=JSON.parse(localStorage.getItem('namaz-1')||'{}')}catch{}if(s.dil=='tr'||s.dil=='en')return s.dil;return s.il||/^tr/i.test(navigator.language||'tr')?'tr':'en'})(),
+ DLK=()=>DIL=='en'?'en-GB':'tr',DILYOK=new Set();
+const dilSec=d=>{if(d==DIL)return;S.dil=d;sakla();location.reload()};
+if(DIL=='en')document.write('<script src="dil-en.js"><\/script>');
+document.documentElement.lang=DIL;
+let ceviri=s=>s,cevHemen=()=>{};
+const dilBas=()=>{if(DIL!='en'||typeof EN_D=='undefined')return;
+ const kac=/[.*+?^${}()|[\]\\]/g,KAL=EN_K.map(([a,b])=>[new RegExp('^'+a.split(/(\{\d\})/).map(p=>/^\{\d\}$/.test(p)?'([\\s\\S]*?)':p.replace(kac,'\\$&')).join('')+'$'),b,[...a.matchAll(/\{(\d)\}/g)].map(m=>m[1])]),
+  BEL=new Map(),harf=/\p{L}{2}/u,sat=s=>s.replace(/(?<![\d.])([01]\d|2[0-3])\.([0-5]\d)(?![\d]|\.\d)/g,'$1:$2'),
+  // Yer adları ve zaten İngilizce olanlar çevrilmez
+  BIL=new Set([...Object.values(EN_D),...EN_Y.flat()]),
+  yer=s=>{try{return yer0(s)}catch{return 0}},yer0=s=>typeof IL!='undefined'&&IL.some(x=>x[0]==s)||typeof S!='undefined'&&[S.il,S.ilce,S.iy].includes(s)||typeof yerAd=='function'&&typeof S!='undefined'&&[S.yer,S.iyer].some(k=>k&&(yerAd(k)==s||yerAd(k,1)==s)),
+  bul=(s,d=0)=>{ // [karşılık, tam mı]
+   if(!harf.test(s))return[sat(s),1];if(Object.hasOwn(EN_D,s))return[EN_D[s],1];if(yer(s)||BIL.has(s))return[s,1];if(d>5)return[s,0];
+   const b=BEL.get(s);if(b)return b;let r=null;
+   const z=/^(.+) (\d\d\.\d\d)$/s.exec(s),zc=z&&!/\d/.test(z[1])&&bul(z[1],d+1);if(zc&&zc[1]){r=[zc[0]+' '+z[2],1];BEL.set(s,r);return r}
+  for(const[x,e,no]of KAL){const m=x.exec(s);if(!m)continue;let t=1;const g={};no.forEach((n,i)=>{const h=m[i+1],k=h.trim(),c=k?bul(k,d+1):['',1];t&=c[1];g[n]=h.replace(k,()=>c[0])});
+    const y=e.replace(/\{(\d)\}/g,(_,n)=>g[n]??'');if(t){r=[y,1];break}r=r||[y,0]}
+   if(!r||!r[1])for(const a of[/(\n+)/,/((?<=[.?!:])\s+)/,/(, )/,/(; )/,/( ve )/]){const p=s.split(a);if(p.length<2)continue;const c=p.map(x=>!x||a.test(x)&&!harf.test(x.replace('ve',''))?[x.replace(' ve ',' and '),1]:bul(x,d+1));if(c.every(x=>x[1])){r=[c.map(x=>x[0]).join(''),1];break}}
+   // İngilizce tarih ve sayılar zaten çevrilidir
+   if(!r&&/^(\p{L}+,? )?\d{0,2} ?(January|February|March|April|May|June|July|August|September|October|November|December|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)( \d{4})?$/u.test(s.trim()))r=[s,1];
+   r=r||[s,0];BEL.size>3000&&BEL.clear();BEL.set(s,r);return r};
+ ceviri=(s,sus)=>{const k=s.trim();if(!k||!harf.test(k))return sat(s);const[c,t]=bul(k.replace(/[ \t]+/g,' '));if(!t&&!sus)DILYOK.add(k);return s.replace(k,()=>sat(c))};
+ const YZ=new WeakMap,NIT=['aria-label','placeholder','title','aria-valuetext'],gec=n=>{const e=n.nodeType==1?n:n.parentElement;return!e||e.closest('script,style,[lang=ar],[translate=no],canvas')},
+  yazi=n=>{const o=YZ.get(n);if(o==n.data)return;if(gec(n))return;const op=n.parentElement;if(op&&op.tagName=='OPTION'&&!op.hasAttribute('value'))op.setAttribute('value',n.data.trim());const c=ceviri(n.data,n.parentElement?.closest('option'));YZ.set(n,c);if(c!=n.data)n.data=c},
+  nit=(e,a)=>{const v=e.getAttribute(a);if(!v)return;let o=YZ.get(e);if(!o)YZ.set(e,o={});if(o[a]==v)return;const c=ceviri(v);o[a]=c;if(c!=v)e.setAttribute(a,c)},
+  tara=n=>{if(n.nodeType==3)return yazi(n);if(n.nodeType!=1||n.closest('script,style'))return;for(const a of NIT)n.hasAttribute(a)&&nit(n,a);for(const e of n.querySelectorAll('[aria-label],[placeholder],[title],[aria-valuetext]'))for(const a of NIT)e.hasAttribute(a)&&nit(e,a);const w=document.createTreeWalker(n,4);let t;while(t=w.nextNode())yazi(t)},
+  isle=L=>{for(const m of L)if(m.type=='childList')m.addedNodes.forEach(tara);else if(m.type=='characterData')yazi(m.target);else nit(m.target,m.attributeName)},
+  G=new MutationObserver(isle);
+ G.observe(document.documentElement,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:NIT});
+ // Ölçü alan kod çağırır: bekleyen yazılar hemen çevrilir
+ cevHemen=()=>{const L=G.takeRecords();L.length&&isle(L)};tara(document.body);document.title=ceviri(document.title)};
