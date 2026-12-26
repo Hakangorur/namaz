@@ -97,13 +97,13 @@ Object.assign(OK,{
  rebH:['Ayakta',"رَبَّنَا وَلَكَ الْحَمْدُ",'Rabbenâ ve lekel hamd','Rabbimiz, hamd yalnız sanadır.'],
  gfrH:['Üç kez',"رَبِّ اغْفِرْ لِي",'Rabbiğfir lî','Rabbim, beni bağışla.']});
 YT[4]={
- a:[{h:'Niyet ve besmele',r:'ab0',m:['Abdeste kalbinden niyet et ve “Bismillah” de.','Ellerini bileklerine kadar üç kez yıka.'],f:'Hatırlayanın besmele çekmesi vaciptir. Unutursan abdestin olur.'},
+ a:[{h:'Niyet ve besmele',r:'ab0',m:['Abdeste kalbinden niyet et ve “Bismillah” de.','Ellerini bileklerine kadar üç kez yıka.'],f:'Yerleşik görüşe göre hatırlayanın besmele çekmesi vaciptir, sünnet diyen de vardır. Unutursan abdestin olur.'},
   {h:'Ağzın ve burnun',r:'ab1',m:['Ağzını üç kez çalkala, burnuna üç kez su çek.'],f:'Ağız ve burun yüzden sayılır, bir kez yıkamak farzdır.'},
   {h:'Yüzün',r:'ab2',m:['Saç bitiminden çenenin altına, bir kulağından öbürüne kadar yıka.'],f:'Abdestin farzlarındandır.'},
   {h:'Kolların',r:'ab3',m:['Sağ kolunu, ardından sol kolunu dirseklerinle birlikte yıka.'],f:'Abdestin farzlarındandır.'},
   {h:'Başın ve kulakların',r:'ab4',m:['Islak ellerinle başının tamamını, önden ensene doğru meshet, sonra geri dön.','Kulaklarının içini ve dışını da meshet.'],f:'Kulaklarla birlikte başın tamamını meshetmek farzdır.'},
   {h:'Ayakların',r:'ab5',m:['Sağ ayağını, ardından sol ayağını bilek kemikleriyle birlikte yıka.','Abdestin tamam. Şimdi namaza hazırsın.'],f:'Abdestin farzlarındandır. Bu sıraya uymak ve ara vermemek de farzdır.'}],
- g:[{h:'Niyet ve besmele',r:'su',m:['Gusle kalbinden niyet et ve “Bismillah” de.','Ellerini üç kez, sonra bedenindeki kiri yıka.'],f:'Niyet şarttır. Hatırlayanın besmele çekmesi vaciptir.'},
+ g:[{h:'Niyet ve besmele',r:'su',m:['Gusle kalbinden niyet et ve “Bismillah” de.','Ellerini üç kez, sonra bedenindeki kiri yıka.'],f:'Niyet şarttır. Yerleşik görüşe göre hatırlayanın besmele çekmesi vaciptir, sünnet diyen de vardır.'},
   {h:'Ağzın, burnun ve abdest',r:'su',m:['Ağzına ve burnuna su al, namaz abdesti gibi abdest al.'],f:'Ağzı ve burnu yıkamak guslün farzına dahildir.'},
   {h:'Başın',r:'su',m:['Başına üç kez su dök, her seferinde saç diplerin iyice ıslansın.'],mK:['Başına üç kez su dök, her seferinde saç diplerin iyice ıslansın.','Âdet guslünde saç örgünü çöz.']},
   {h:'Bütün bedenin',r:'su',m:['Sağ yanından başlayarak bütün bedenini yıka, elinle ov.','Koltuk altı, göbek ve diz arkası gibi yerleri unutma, kuru yer kalmasın.'],f:'Bütün bedeni bir kez yıkamak farzdır. Üç kez yıkamak ve ovmak sünnettir.'}],

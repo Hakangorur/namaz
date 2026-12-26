@@ -4,7 +4,8 @@ for(const d of document.querySelectorAll('dialog.yap,dialog.tam_')){
  // Kapanış canlandırması bitince gerçekten kapanır; o sırada ikinci dokunuş yok sayılır
  d.close=(y=0)=>{if(!d.open)return;if(still||!d.animate){d.style.transform='';return kapa.call(d)}if(d.dataset.gid)return;d.dataset.gid=1;d.classList.add('gid');d.style.pointerEvents='none';
   const a=d.animate([{transform:`translateY(${y}px)`,opacity:1},{transform:`translateY(${yap?d.offsetHeight:Math.round(innerHeight*.45)}px)`,opacity:yap?1:0}],{duration:y?170:230,easing:'cubic-bezier(.5,0,.85,.45)',fill:'forwards'}),bit=()=>{if(!d.dataset.gid)return;delete d.dataset.gid;d.classList.remove('gid');d.style.pointerEvents='';d.style.transform='';kapa.call(d);a.cancel()};a.onfinish=bit;setTimeout(bit,420)};
- d.addEventListener('cancel',e=>{if(d.id!='og'&&!e.defaultPrevented){e.preventDefault();d.close()}});
+ // yükleme bitince eklenir: iç sayfası olan pencerelerin kendi 'geri' işi önce çalışsın
+ addEventListener('load',()=>d.addEventListener('cancel',e=>{if(d.id!='og'&&!e.defaultPrevented){e.preventDefault();d.close()}}));
  if(yap&&t)d.addEventListener('click',e=>{if(!t.hidden&&e.target==d&&e.clientY<d.getBoundingClientRect().top)d.close()});
  // aşağı çekme: tutamaktan her zaman, yaprağın gövdesinden yalnız en üstteyken
  let y0=null,x0=0,dy=0,t0=0,tutar=0,k=1;

@@ -15,7 +15,7 @@ const NFN=[[
 ['sukur','Bir nimete şükür için kılınan iki rekâttır; İmam Ebû Hanîfe’den gelen bir söze göre tam şükür budur. Peygamber Efendimiz (s.a.v.) Mekke’nin fethinde böyle yapmıştır; kerahat vakitlerinde kılınmaz.','Nafile','Merâkı’l-felâh, şükür secdesi bölümü'],
 ['diger','Adı burada olmayan nafileler içindir. Sabah vaktinde sabahın sünnetinden başka, ikindinin farzından sonra ve kerahat vakitlerinde nafile kılınmaz.','Nafile','Merâkı’l-felâh; Buhârî 586']
 ],[
-['kusluk','Güneş doğup biraz yükselince başlar, öğleye kadar kılınır. En az iki, en çok sekiz rekâttır; iki rekâtta bir selâm verilir.','Müekked sünnet','Şirbînî, İknâ; Buhârî 1178'],
+['kusluk','Güneş doğup biraz yükselince başlar, öğleye kadar kılınır. En az iki, en çok sekiz rekâttır; on iki diyenler de vardır. İki rekâtta bir selâm verilir.','Müekked sünnet','Şirbînî, İknâ; Buhârî 1178'],
 ['teheccud','Yatsıdan sonra uyuyup kalkınca kılınan gece namazıdır, sabah vakti girene kadar sürer. İki rekâtta bir selâm verilir, üst sınırı yoktur.','Müekked sünnet','Şirbînî, İknâ; İsrâ 79; TDV İslâm Ansiklopedisi'],
 ['evvabin','Akşam ile yatsı arasında kılınır, gaflet vaktinde kılındığı için “gaflet namazı” da denir. En az iki, en çok yirmi rekâttır; altı rekâtı anlatan rivayet zayıftır.','Sünnet','Şirbînî, İknâ; Tirmizî 435'],
 ['tahiyye','Camiye her girişte, oturmadan önce kılınan iki rekâttır. Yalnız bunu kılmak için girilmediyse kerahat vaktinde de kılınır.','Sünnet','Şirbînî, İknâ; Buhârî 444'],
@@ -79,7 +79,7 @@ NFO=[[
 ['mevlid','Rebîülevvel’in on yedinci günüdür.','Müstehap','Sistânî, Tam İlmihal 1718'],
 ['diger','Başka günlerin orucu içindir. Âşûrâ günü oruç mekruhtur; Ramazan ve Kurban bayramı günlerinde haramdır.','Nafile','Sistânî, Tam İlmihal 1709, 1717, 1718']
 ],[
-['ucgun','Her aydan üç gündür. İmam Mâlik ayın 1, 11 ve 21. günlerini tutardı; 13, 14 ve 15’i özellikle seçmek mekruhtur.','Mendup','Derdîr, eş-Şerhu’l-kebîr'],
+['ucgun','Her aydan üç gündür.','Mendup','Derdîr, eş-Şerhu’l-kebîr'],
 ['arefe','Kurban Bayramı’ndan önceki gün, hacda olmayanlar için. Hacda olana mekruhtur.','Mendup','Derdîr, eş-Şerhu’l-kebîr'],
 ['zilhicce','Zilhicce’nin birinden dokuzuna kadardır.','Mendup','Derdîr, eş-Şerhu’l-kebîr'],
 ['asure','Muharrem’in dokuzuncu ve onuncu günüdür. Onuncu gün daha faziletlidir.','Mendup','Derdîr, eş-Şerhu’l-kebîr'],
@@ -95,7 +95,7 @@ NFO=[[
 ['zilhicce','Zilhicce’nin birinden dokuzuna kadardır.','Sünnet','Buhûtî, er-Ravdu’l-murbi‘; Buhârî 969'],
 ['arefe','Kurban Bayramı’ndan önceki gün, hacda olmayanlar için.','Sünnet','Buhûtî, er-Ravdu’l-murbi‘; Müslim'],
 ['davud','Bir gün tutup bir gün tutmamaktır. Nafile oruçların en faziletlisidir.','Sünnet','Buhûtî, er-Ravdu’l-murbi‘; Buhârî 1976'],
-['diger','Başka günlerin orucu içindir; Ramazan kazası varken nafile oruç tutulmaz. Yalnız recep, cuma ya da cumartesi orucu mekruh, iki bayram ile teşrik günlerinin orucu haramdır.','Nafile','Buhûtî, er-Ravdu’l-murbi‘']
+['diger','Başka günlerin orucu içindir. Ramazan kazası olan önce onu tutar; kazadan önce nafileye izin veren görüş de vardır. Yalnız recep, cuma ya da cumartesi orucu mekruh, iki bayram ile teşrik günlerinin orucu haramdır.','Nafile','Buhûtî, er-Ravdu’l-murbi‘']
 ]];
 // Defterim ve "Kaza ve nafile" buradan okur. NFL.namaz.kusluk = {ad, mezhep:[0,1,2], nedir:{0:…}, hukum:{0:…}, kaynak:{0:…}}
 // Metin mezhebe göre ayrıdır: NFL.namaz.kusluk.nedir[yolu()]. NFL.sira[mezhep] ve NFL.orucSira[mezhep] gösterilecek sıradır.

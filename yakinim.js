@@ -18,7 +18,7 @@ return[
 {g:'Kalan ibadet borcu',ad:'Oruç borcu vardı',k:DK+'kaza edilemeyen oruç; devir ve ıskat; borçlu ölenin borcu; fidyenin kimlere verileceği',n:{s:'Fidye verilmesini vasiyet etti mi?',c:[
  ['Evet',{h:'Bıraktığı maldan fidyesini ver',a:['Kaza edemediği her gün için bir fidye hesapla.','Cenaze masrafı ve borçlardan sonra kalan malın en çok üçte birinden ver.','Mal yetmezse kalanını istersen kendi malından verebilirsin.'],not:[FIDYE,HASTA,RIZA]}],
  ['Hayır',{h:'Zorunlu değil ama tavsiye edilir',a:['Kaza edemediği her gün için bir fidye verebilirsin.','Kendi payından ya da kendi malından bağış olarak verebilirsin.'],not:[FIDYE,HASTA,COCUK,'<b>Şâfiî mezhebinde</b> vasiyet olmasa da fidyesi bıraktığı mirastan ödenir.']}]]}},
-{g:'Kalan ibadet borcu',ad:'Namaz borcu vardı',k:DK+'devir ve ıskat',n:{h:'Namaz borcu parayla düşmez',a:['Onun adına ihtiyacı olana sadaka verebilirsin.','Bağışlanması için dua et.'],not:['Namaz için fidye verileceğine dair Kur’an’da ve sünnette delil yoktur. Sadakanın ise onun affına vesile olması umulur.','Paranın fakirle elden ele dolaştırıldığı “devir” uygulamasının dayanağı yoktur.','Namazı için fidye vasiyet ettiyse müftülüğe sor.',COCUK]}},
+{g:'Kalan ibadet borcu',ad:'Namaz borcu vardı',k:DK+'devir ve ıskat',n:{h:'Diyanet’e göre namaz borcu parayla düşmez',a:['Onun adına ihtiyacı olana sadaka verebilirsin.','Bağışlanması için dua et.'],not:['Diyanet’e göre namaz için fidye verileceğine dair Kur’an’da ve sünnette delil yoktur. Sadakanın ise onun affına vesile olması umulur.','Diyanet, paranın fakirle elden ele dolaştırıldığı “devir” uygulamasını da dayanaksız sayar. Eski Hanefî kitaplarında ise vasiyet edilen namaz fidyesi ve devir anlatılır.','Namazı için fidye vasiyet ettiyse müftülüğe sor.',COCUK]}},
 {g:'Kalan ibadet borcu',ad:'Zekât borcu vardı',k:DK+'zekâtını vermeden vefat eden; borçlu ölenin borcu; devir ve ıskat',n:{s:'Ödenmesini vasiyet etti mi?',c:[
  ['Evet',{h:'Bıraktığı maldan ödenir',a:['Cenaze masrafı ve insanlara olan borçları ayır.','Kalan malın en çok üçte birinden zekât borcunu öde.'],not:[RIZA]}],
  ['Hayır',{h:'Zorunlu değil ama tavsiye edilir',a:['Mirasçısıysan onun adına zekâtını kendi payından verebilirsin.','Böylece bu borçtan kurtulması umulur.'],not:[COCUK]}]]}},
@@ -34,13 +34,15 @@ return[
 const yaVar=()=>snVar();let yaY=[];
 const yaGit=y=>{yaY=y;yaYaz();buzz(8)},yaGeri=()=>yaY.length?yaGit(yaY.slice(0,-1)):$('ykd').close();
 const yaYaz=()=>{const O=$('yki'),ek=x=>O.insertAdjacentHTML('beforeend',x);O.replaceChildren();
- if(!yaY.length){ek('<h2 tabindex="-1">Yakınım için</h2><p class="yan">Allah rahmet eylesin. Acele etme, sana lazım olanı seç.</p>');let g='';
+ if(!yaY.length){ek('<h2 tabindex="-1">Yakınım için</h2><p class="yan">Allah rahmet eylesin. Acele etme, sana lazım olanı seç.</p>');let g='';if(typeof gcVar!='undefined'&&gcVar())O.append(snDg('Yakınını yeni kaybettiysen',()=>yaGit(['yas'])));
   KONU.forEach((d,i)=>{if(d.g!=g){g=d.g;const h=document.createElement('h3');h.textContent=g;O.append(h)}O.append(snDg(d.ad,()=>yaGit([i])))});
   ek('<p class="kay">Cevaplar Diyanet’in yayımladığı fetvalardan kısaltıldı, Hanefî ölçüsüdür. Din görevlisi okumadı. Durumun burada yoksa Alo 190 Fetva Hattı’nı ara.</p>')}
+ else if(yaY[0]=='yas')gcYas(O);
  else{const d=KONU[yaY[0]];let n=d.n;for(const i of yaY.slice(1))n=n.c[i][1];ek(`<p class="yan">${d.ad}</p><h2 tabindex="-1">${n.s||n.h}</h2>${n.y?`<p class="yan">${n.y}</p>`:''}`);
   if(n.s)n.c.forEach((c,i)=>O.append(snDg(c[0],()=>yaGit([...yaY,i]))));
   else{if(n.is){n.is.forEach((t,i)=>{const b=snDg('',()=>{S.ykn=(S.ykn||0)^1<<i;sakla();buzz(8);b.setAttribute('aria-pressed',!!(S.ykn>>i&1));$('yks').hidden=!S.ykn});b.className='isa';b.innerHTML=`<i aria-hidden="true"></i><span>${t}</span>`;b.setAttribute('aria-pressed',!!((S.ykn||0)>>i&1));O.append(b)});ek('<p class="yan">Biten işe dokun. Yalnız bu telefonda kalır.</p>');const s=snDg('İşaretleri temizle',()=>{S.ykn=0;sakla();yaYaz()});s.id='yks';s.hidden=!S.ykn;O.append(s)}
    ek(`${n.a?snAd(n.a):''}${(n.not||[]).map(x=>`<p class="uy">${x}</p>`).join('')}<p class="kay">Kaynak: ${d.k}. Bu bir hatırlatmadır, fetva değildir. Din görevlisi okumadı. Emin değilsen Alo 190 Fetva Hattı’nı ara.</p>`)}}
+ if(yaY.length==1&&!yaY[0])O.querySelector('.kay').before(snDg('Dindeki payları gör',()=>mrAc()));
  $('ykk').replaceChildren(snDg('Geri',yaGeri));O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})};
 const yaAc=()=>{if(!yaVar())return;$('ka').close();geriAc('ykd',()=>$('kbr').click());$('ykd').showModal();yaGit([])};
 $('ykd').addEventListener('cancel',e=>{if(yaY.length){e.preventDefault();yaGeri()}});
