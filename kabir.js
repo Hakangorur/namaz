@@ -41,10 +41,10 @@ const kabir=()=>{kSus();if(kNo>9)return mevlit();const G=$('kic'),Y=kNo==3,yy=S.
   $('kan').onclick=()=>{const i=S.ks;S.km=S.km?0:1;buzz(8);sakla();G.classList.toggle('mealsiz',!S.km);$('kan').setAttribute('aria-pressed',!!S.km);if(i)git(i)};
   $('kba').onclick=()=>{buzz(8);kSus();S.ks=0;sakla();G.scrollTop=0};if(S.ks)git(S.ks)}
  const K=$('kdg'),d=(ad,f,s,et)=>{const b=document.createElement('button');b.innerHTML=ad;b.className=s;if(et)b.setAttribute('aria-label',et);b.onclick=f;K.append(b)};K.replaceChildren();
- if(kNo<0){d('Ziyarete başla',()=>kGit(0),'ana');d(yy,()=>kGit(3),'iki');if(typeof mvVar!='undefined'&&mvVar)d(mvDug(),()=>mvGit(S.mv?11+S.mv:10),'iki');d('Kapat',()=>$('ka').close(),'iki')}
- else{d('Kapat',()=>$('ka').close(),'cik');d(KGER,()=>kGit(kNo-1),'gri','Geri');Y?d('Âmin',()=>{if($('ka').classList.contains('son_'))return $('ka').close();nrG().k|=8;sakla();sesle('dol');buzz([10,40,16]);kSus();if(still)return $('ka').close();$('ka').classList.add('son_');$('kis').style.setProperty('--n',1);clearTimeout(kBit);kBit=setTimeout(()=>$('ka').close(),2200)},'ana'):d(kNo==2?'Yâsin oku':'Devam',()=>kGit(kNo+1),'ana')}
+ if(kNo<0){d('Ziyarete başla',()=>kGit(0),'ana');d(yy,()=>{kDog=1;kGit(3)},'iki');if(typeof mvVar!='undefined'&&mvVar)d(mvDug(),()=>mvGit(S.mv?11+S.mv:10),'iki');d('Kapat',()=>$('ka').close(),'iki')}
+ else{d('Kapat',()=>$('ka').close(),'cik');d(KGER,()=>kGit(Y&&kDog?-1:kNo-1),'gri','Geri');Y?d('Âmin',()=>{if($('ka').classList.contains('son_'))return $('ka').close();nrG().k|=8;sakla();sesle('dol');buzz([10,40,16]);kSus();if(still)return $('ka').close();$('ka').classList.add('son_');$('kis').style.setProperty('--n',1);clearTimeout(kBit);kBit=setTimeout(()=>$('ka').close(),2200)},'ana'):d(kNo==2?'Yâsin oku':'Devam',()=>kGit(kNo+1),'ana')}
  for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.focus({preventScroll:true})};
-const kGit=i=>{buzz(8);if(kNo>=0&&i==kNo+1)nrG().k|=1<<kNo;kNo=i;kabir();sesDurum()};
+let kDog=0;const kGit=i=>{if(i<3)kDog=0;buzz(8);if(kNo>=0&&i==kNo+1)nrG().k|=1<<kNo;kNo=i;kabir();sesDurum()};
 // Okurken yer kendiliğinden hatırlanır: en üstte görünen âyet
 let kB=0;$('kic').addEventListener('scroll',()=>{if(AYSIZ||kNo!=3||kbCal||kB)return;kB=setTimeout(()=>{kB=0;if(kNo!=3||kbCal)return;const G=$('kic'),L=[...G.querySelectorAll('.ay_')],y=$('kus').getBoundingClientRect().bottom+30;if(G.scrollTop+G.clientHeight>=G.scrollHeight-4)S.ks=0;else S.ks=Math.max(0,L.findIndex(e=>e.getBoundingClientRect().bottom>y));sakla()},250)},{passive:true});
 for(const o of['touchmove','wheel'])$('kic').addEventListener(o,()=>kbGor=Date.now(),{passive:true});

@@ -22,14 +22,15 @@ const hsSus=()=>{HSS.pause();clearInterval(hsT);hsFon();hsIsa()};
 const hsCal=()=>{if(!HSS.paused)return hsSus();const k=HIS[hsK].k,z=hsV().z;KBS.pause();sus();sesAc();if(HSS.dataset.k!=k){HSS.src=hsDos(k);HSS.dataset.k=k}if(HSS.ended)HSS.currentTime=0;
  HSS.play().then(()=>{hsFon(1);clearInterval(hsT);hsT=setInterval(()=>{const i=z.findLastIndex(x=>HSS.currentTime>=x-.1);if(i!=hsI&&i>=0){hsI=i;hsIsa();$('hsi').querySelector('.su')?.scrollIntoView({block:'nearest',behavior:still?'auto':'smooth'})}},120);hsIsa()}).catch(e=>{if(e.name=='AbortError')return;hsSus();const b=$('hsc');if(b)b.textContent='İnternet gerekli'})};
 HSS.onended=()=>{hsI=-1;hsSus()};
-const hsYaz=()=>{const G=$('hsi'),K=$('hsd'),d=(ad,f,c,id)=>{const b=document.createElement('button');b.textContent=ad;b.className=c;if(id)b.id=id;b.onclick=f;K.append(b)};K.replaceChildren();hsI=-1;const x=HIS[hsK];$('hs').classList.toggle('oku',!!x);
- if(x){G.innerHTML=`<h2 tabindex="-1">${x.ad}</h2>${x.m.map((y,i)=>`<p data-i="${i}">${y}</p>`).join('')}<section data-i="${x.m.length}"><h3>Kısadan hisse</h3><p>${x.h}</p></section><cite>Hadis, ${x.kay}</cite>`;d('Kapat',()=>$('hs').close(),'cik');d('Hikâyeler',()=>hsGit(-1),'cik');if(hsV())d('Dinle',hsCal,'ana','hsc')}
- else{G.innerHTML='<h2 tabindex="-1">Kısadan hisse</h2>'+HGR.map((g,j)=>`<h3>${g}</h3>`+HIS.map((y,i)=>{const s=HSZ[DIL]?.[y.k]?.s;return y.g==j?`<button data-h="${i}"><b>${y.ad}</b>${s?`<small>${s} saniye</small>`:''}</button>`:''}).join('')).join('')+'<p class="not">Yapay sesle okunur. Metinleri henüz bir din görevlisi okumadı.</p>';d('Kapat',()=>$('hs').close(),'tek')}
+// hsN: Dua'dan açıldı, kapanınca oraya döner. hsU: hikâye ana ekrandan açıldı, kapanınca ana ekrana döner
+let hsN=0,hsU=0;const hsYaz=()=>{const G=$('hsi'),K=$('hsd'),d=(ad,f,c,id)=>{const b=document.createElement('button');b.textContent=ad;b.className=c;if(id)b.id=id;b.onclick=f;K.append(b)};K.replaceChildren();hsI=-1;const x=HIS[hsK];$('hs').classList.toggle('oku',!!x);
+ if(x){G.innerHTML=`<h2 tabindex="-1">${x.ad}</h2>${x.m.map((y,i)=>`<p data-i="${i}">${y}</p>`).join('')}<section data-i="${x.m.length}"><h3>Kısadan hisse</h3><p>${x.h}</p></section><cite>Hadis, ${x.kay}</cite>`;if(hsU){d('Kapat',()=>$('hs').close(),'cik');d('Hikâyeler',()=>hsGit(-1),'cik')}else d('Geri',()=>hsGit(-1),'cik');if(hsV())d('Dinle',hsCal,'ana','hsc')}
+ else{G.innerHTML='<h2 tabindex="-1">Kısadan hisse</h2>'+HGR.map((g,j)=>`<h3>${g}</h3>`+HIS.map((y,i)=>{const s=HSZ[DIL]?.[y.k]?.s;return y.g==j?`<button data-h="${i}"><b>${y.ad}</b>${s?`<small>${s} saniye</small>`:''}</button>`:''}).join('')).join('')+'<p class="not">Yapay sesle okunur. Metinleri henüz bir din görevlisi okumadı.</p>';d(hsN?'Geri':'Kapat',()=>$('hs').close(),'tek')}
  G.scrollTop=0;G.querySelector('h2').focus({preventScroll:true})};
-const hsGit=i=>{hsSus();HSS.removeAttribute('src');delete HSS.dataset.k;hsK=i;hsYaz();buzz(8)};
-const hsAc=(i=-1,cal=0)=>{if($('du').open)$('du').close();hsK=i;$('hs').style.setProperty('--hm',`url(manzara/g-${['aksam','sabah','ikindi','ogle'][i<0?0:HIS[i].g]}.webp)`);$('hs').showModal();hsGit(i);sesDurum();if(cal&&hsV())hsCal()};
+const hsGit=i=>{if(i<0)hsU=0;hsSus();HSS.removeAttribute('src');delete HSS.dataset.k;hsK=i;hsYaz();buzz(8)};
+const hsAc=(i=-1,cal=0)=>{hsN=$('du').open;hsU=i>=0;if(hsN){$('du').close();geriAc('hs',dAc)}hsK=i;$('hs').style.setProperty('--hm',`url(manzara/g-${['aksam','sabah','ikindi','ogle'][i<0?0:HIS[i].g]}.webp)`);$('hs').showModal();hsGit(i);sesDurum();if(cal&&hsV())hsCal()};
 $('hsi').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b)hsGit(+b.dataset.h)});
-$('hs').addEventListener('cancel',e=>{if(hsK>=0){e.preventDefault();e.stopImmediatePropagation();hsGit(-1)}},true);
+$('hs').addEventListener('cancel',e=>{if(hsK>=0&&!hsU){e.preventDefault();e.stopImmediatePropagation();hsGit(-1)}},true);
 $('hs').addEventListener('close',()=>{hsSus();$('hsi').replaceChildren();sesDurum()});
 // Ana ekran: günde bir, sabah dışında bir vakitte, "Kıldım"dan sonraki kısa sözün yerinde. Kendiliğinden çalmaz.
 // S.hsn sıradaki hikâye, S.hso son gösterildiği [gün, vakit, hikâye]. Caferî yolunda Buhârî sözleri gösterilmediği için çıkmaz
