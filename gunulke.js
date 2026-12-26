@@ -9,7 +9,7 @@ const GUT='2026-12-10 2027-01-09 2027-02-08 2027-03-09 2027-04-08 2027-05-07 202
  GUU={ID:'mbnvy',MY:'mbnvy',SG:'mbnvy',PK:'mbv',BD:'bv',IN:'v',EG:'mbvy',MA:'vy',SA:'',QA:''},GUG='mbv',
  guOt=(g,n)=>new Date(Date.parse(g)+n*864e5).toISOString().slice(0,10),
  // Türkçe kullanan ve Bosna-Hersek (Diyanet takvimine uyar) Türkiye listesini görür. Listede olmayan ülkede dilin ülkesi, o da yoksa ortak liste
- guKul=()=>{const c=yerCc();return DIL=='tr'||c=='TR'||c=='BA'?'TR':GUU[c]!=null?c:{ur:'PK',id:'ID'}[DIL]||''},
+ guKul=()=>{const c=yerCc();return DIL=='tr'||c=='TR'||c=='BA'?'TR':GUU[c]!=null?c:{ur:'PK',id:'ID',ms:'MY',hi:'IN'}[DIL]||''},
  // Pakistan, Hindistan, Bangladeş ve İran'da ay genellikle bir gün sonra başlar; ilan farklıysa kişi pencereden düzeltir (S.gk)
  guAy=()=>{const c=yerCc(),L=/^(ID|MY|BN|SG)$/.test(c)?GUM.slice():GUT.map(g=>/^(PK|IN|BD)$/.test(c)?guOt(g,1):g),k=S.gk&&S.gk[0]==c?S.gk[1]:0;if(c=='ID')L[0]='2026-12-10';return k?L.map(g=>guOt(g,k)):L},
  guGenel='Kimi âlimler bu günü ayrıca kutlamayı uygun görmez.',

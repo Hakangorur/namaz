@@ -36,18 +36,53 @@ const DURUM=[
  ['Bilerek yalan yere yemin ettim',{h:'Pişman ol, Allah’tan af dile',a:['Bir daha yapmamaya karar ver, Allah’tan af dile.','Bu yüzden biri hakkını kaybettiyse zararını öde, helallik iste.'],not:['Hanefî mezhebinde bu yemin keffâretle telafi edilmez. Büyük günahlardandır.']}],
  ['Boşamayla ya da eşimle ilgili bir sözdü',{h:'Bunu müftülüğe sor',a:['İl ya da ilçe müftülüğüne git ya da 190’ı ara.','Söylediğin sözü olduğu gibi anlat.'],not:['Böyle bir söze burada cevap vermiyoruz.']}]]}}
 ];
-// Şimdi ne yapayım?: Namaz Hocası'nın son satırı. Yalnız Türkçe, Türkiye ve Hanefî (Diyanet) seçiliyken görünür. Seçimler kaydedilmez.
-const snVar=()=>DIL=='tr'&&yolu()==0&&yerCc()=='TR';let snY=[];
+// Türkçe + Türkiye + Hanefî dışında: yalnız mezhebin iki kaynağında aynı olan cevaplar. Dayanak: dunya-dili/KAYNAK-yakinim-durum.md
+const DURUM2=()=>{const{tdSor,tdBoz,tdK}=telAc,m=yolu(),R='er-Ravdu’l-murbi‘',L='Lum‘a',S='Şerâi‘',KF='Kuleynî, el-Kâfî',FK='Men lâ yahduruhu’l-fakîh',H=['Kudûrî','Nûru’l-îzâh'],IM=tdSor('İmama uyuyorsan bu cevap sana göre değildir.'),
+ BAS={h:'Namazı baştan kıl',a:['Namazını baştan kıl.'],not:[IM]},ONCE='Selâm vermeden önce sehiv secdesi yap.',SONRA='Selâm verdikten sonra sehiv secdesi yap.',VAR={h:'Abdestin bozuldu',a:['Yeniden abdest al.']},YOK={h:'Abdestin bozulmadı',a:['Yeniden abdest alman gerekmez.']},SIK='Bu şüphe sana sık sık geliyorsa aldırma, abdestli sayılırsın.',
+ OT={h:'Geri otur, namazına devam et',a:['Geri otur, tahiyyâtı oku.','Sonra kalk, namazına devam et.'],not:[tdSor(m?'Geri oturduysan sehiv secdesi gerekip gerekmediğini de öğren.':'Arada bir yerdeysen ne yapacağın değişir.'),IM]},
+ KALK=(e,s)=>({h:'Kalk, kalan rekâtları tamamla',a:[e,s],sehiv:1,not:[IM]}),AZ=s=>({h:'Az olan sayıyı esas al',a:['Az olanı say ve namazını tamamla.',s],sehiv:1,not:[m==3?'Bu şüphe sana sık sık geliyorsa aldırma, yalnız selâmdan sonra sehiv secdesi yap.':'Selâm verdikten sonra gelen şüpheye aldırma.',IM]}),
+ DEV=(a,x)=>({h:'Geri oturma, namazına devam et',a:['Namazını sonuna kadar kıl.',a],sehiv:1,not:[x||'',IM]}),b=tdBoz()[0][1];
+return[
+{g:'Abdest',ad:'Abdestim var mı, emin değilim',k:[['el-İhtiyâr','Buhârî 137'],['Minhâc','el-İknâ'],[S,L],['Risâle','Muhtasar-ı Halîl'],['Umde',R]][m],n:{s:'Hangisinden eminsin?',c:[
+ ['Abdest aldığımdan eminim',m==3?{h:'Yeniden abdest al',a:['Abdestinin bozulup bozulmadığından şüphe edersen yeniden abdest al.'],not:[SIK]}:{h:'Abdestli sayılırsın',a:['Bozulduğundan yalnız şüphe ediyorsan yeniden abdest alman gerekmez.','Namazını kılabilirsin.']}],
+ ['Abdestimin bozulduğundan eminim',{h:'Abdestsiz sayılırsın',a:['Sonradan aldığından emin değilsen yeniden abdest al.','Sonra namazını kıl.']}]]}},
+{g:'Abdest',ad:'Bir yerim kanadı',k:[['Nûru’l-îzâh','el-İhtiyâr'],['Minhâc','Kifâyetü’l-ahyâr'],[S,'el-Urvetü’l-vüskâ'],['Muhtasar-ı Halîl','el-Kavânîn'],[R,'Delîlü’t-tâlib']][m],n:{s:'Neren kanadı?',y:'Âdet, lohusalık ve makattan gelen kan bu soruya girmez.',c:[
+ ['Bedenimdeki bir yara',m==4?{s:'Çok mu kanadı?',c:[['Çok',VAR],['Az',YOK]]}:m?YOK:{s:'Kan yaranın dışına aktı mı?',c:[['Aktı',VAR],['Akmadı',YOK]]}],
+ ['Diş etim',m==4?{s:'Çok mu kanadı?',c:[['Çok',VAR],['Az',YOK]]}:m?YOK:{s:'Tükürüğünde ne kadar kan var?',c:[['Yarısı kadar ya da daha çok',VAR],['Yarısından az',YOK]]}]]}},
+{g:'Abdest',ad:'İçime hep şüphe düşüyor',k:[['Buhârî 137','Müslim 361'],['Buhârî 137','Müslim 361'],[FK,KF],['Risâle','Muhtasar-ı Halîl'],['Buhârî 137','Müslim 361']][m],n:{h:'Şüpheye aldırma',a:m==2?['Namazda sık sık şüpheye düşüyorsan şüpheye aldırma, namazına devam et.','Aldırmadıkça şüphe azalır.']:m==3?[SIK,'Yalnız şüphe yüzünden namazdan çıkma.']:['Abdestinin bozulduğunu kesin bilmedikçe abdestli sayılırsın.','Yalnız şüphe yüzünden namazdan çıkma.'],not:['Bu şüphe seni çok yoruyorsa yalnız kalma. Güvendiğin birine, gerekirse bir hekime anlat.']}},
+{g:'Namaz',ad:'Cemaatle kılarken abdestim bozuldu',k:[['Kudûrî','el-İhtiyâr'],['Minhâc','Kifâyetü’l-ahyâr'],[S,L],['et-Telkîn','İbn Abdilber, el-Kâfî'],[R,'Delîlü’t-tâlib']][m],n:{h:'Abdest al, namazını yeniden kıl',a:['Namazdan çık, abdest al.','Namazını baştan kıl.'],not:[!m&&'Abdestin elinde olmadan bozulduysa da baştan kılman daha iyidir.']}},
+{g:'Namaz',ad:'Kaçıncı rekâttayım, bilemedim',k:[H,['Minhâc','Kifâyetü’l-ahyâr'],[S,L],['Muhtasar-ı Halîl','Risâle'],[R,'Delîlü’t-tâlib']][m],n:[
+ {s:'Bu şüphe daha önce de başına geldi mi?',c:[['Hayır, ilk kez',BAS],['Evet, ara sıra oluyor',{s:'Bir sayıya kanaatin daha kuvvetli mi?',c:[['Evet',{h:'Kuvvetli kanaatine göre tamamla',a:['Hangi sayıya daha çok inanıyorsan onu esas al.','Namazını ona göre tamamla.'],not:[IM]}],['Hayır, ikisi de aynı',{h:'Az olan sayıyı esas al',a:['Bir mi iki mi diyorsan bir say.','Son rekât olabilecek her rekâtta otur.','Namazın sonunda sehiv secdesi yap.'],sehiv:1,not:[IM]}]]}]]},
+ AZ(ONCE),
+ {s:'Hangi rekâtlarda şaşırdın?',c:[['Sabah, akşam ya da ilk iki rekât',{h:'Düşün, hatırlamazsan baştan kıl',a:['Biraz düşün, hatırlarsan namazına devam et.','Hatırlayamıyorsan namazını baştan kıl.'],not:[IM]}],['Üç mü, dört mü?',{h:'Dört say, sonra ihtiyat namazı kıl',a:['Bir yan ağır basıyorsa ona göre kıl.','İkisi de aynıysa dört say, selâm ver.','Sonra ayakta bir ya da oturarak iki rekât ihtiyat namazı kıl.'],not:[IM]}],['Başka bir durum',{h:'Bir bilene danış',a:[tdSor('Öteki şüphelerin her birinin ayrı yolu vardır.')]}]]},
+ AZ(SONRA),AZ(ONCE)][m]},
+{g:'Namaz',ad:'Farzda ilk oturuşu unuttum',k:[H,['Minhâc','el-İknâ'],[FK,KF],['Risâle','Muhtasar-ı Halîl'],['Umde',R]][m],n:{s:'Ne zaman hatırladın?',c:m==2?[
+ ['Rükûya gitmeden önce',{h:'Geri otur, namazına devam et',a:['Geri otur, teşehhüdü oku.','Sonra kalk, namazına devam et.'],not:[IM]}],['Rükûya gittikten sonra',{h:'Namazına devam et',a:['Namazını tamamla, selâm ver.',SONRA],sehiv:1,not:[tdSor('Unuttuğun teşehhüdü nasıl tamamlayacağını da öğren.'),IM]}]]:m==3?[
+ ['Ellerim ve dizlerim daha yerdeyken',OT],['Ellerim ve dizlerim yerden kalkınca',DEV(ONCE)]]:[
+ [m?'Tam ayağa kalkmadan önce':'Oturmaya daha yakınken',OT],['Tam ayağa kalkınca',DEV(m?ONCE:'Son oturuşta sehiv secdesi yap.')]]}},
+{g:'Namaz',ad:'Rekât eksikken oturup selâm verdim',k:[['Nûru’l-îzâh','el-İhtiyâr'],['el-İknâ','Buhârî 482'],[S,KF],['Risâle','Muhtasar-ı Halîl'],['Umde',R]][m],n:m==2||!m?{s:m?'Kıbleye arkanı döndün mü ya da abdestin bozuldu mu?':'Selâmdan sonra konuştun mu ya da göğsünü kıbleden çevirdin mi?',c:[['Hayır',KALK('Kalan rekâtları kıl.',m?SONRA:'Namazın sonunda sehiv secdesi yap.')],['Evet',BAS]]}:{s:'Ne zaman hatırladın?',c:[
+ ['Kısa sürede',KALK(m==3?'Tekbir al, kalan rekâtları kıl.':'Kalan rekâtları kıl.',m==1?ONCE:SONRA)],['Uzun süre sonra',{...BAS,not:[m==3&&'Mescitten çıktıysan da baştan kılarsın.',IM]}]]}},
+{g:'Namaz',ad:m?'Kunut’u unuttum':'Vitirde Kunut duasını unuttum',k:[H,['Minhâc','el-İknâ'],[S,FK],['Risâle','et-Telkîn'],['Umde',R]][m],n:[
+ {h:'Namazına devam et, sehiv secdesi yap',a:['Rükûya gittiysen Kunut için geri dönme.','Namazın sonunda sehiv secdesi yap.'],sehiv:1,not:[IM]},
+ {h:'Namazına devam et, sehiv secdesi yap',a:['Secdeye gittiysen Kunut için geri dönme.',ONCE],sehiv:1,not:['Bu cevap sabah namazındaki Kunut içindir.',IM]},
+ {h:'Rükûdan sonra oku',a:['Rükûdan kalkınca Kunut’u oku.','Sonra namazına devam et.'],not:[tdSor('Vitir ve sabah namazında ne yapacağın değişir.')]},
+ {h:'Sehiv secdesi gerekmez',a:['Namazına devam et.'],not:['Bu cevap sabah namazındaki Kunut içindir.']},
+ {h:'Sehiv secdesi gerekmez',a:['Namazına devam et.'],not:['Bu cevap vitirdeki Kunut içindir.']}][m]},
+{g:'Oruç',ad:'Oruçluyken unutup yedim',k:tdK[m],n:{h:b.h,a:b.a,not:b.n}},
+{g:'Yemin',ad:'Yemin ettim, tutamadım',git:()=>telAc(['bas','yem'])}]},
+snSeh=()=>KLK.find(x=>x.ad=='Sehiv secdesi').a()[1];
+// Şimdi ne yapayım?: Namaz Hocası'nda. Türkçe, Türkiye ve Hanefî (Diyanet) seçiliyken DURUM, ötekilerde DURUM2. Seçimler kaydedilmez.
+const snVar=()=>true,trVar=()=>DIL=='tr'&&yolu()==0&&yerCc()=='TR',snD=()=>trVar()?DURUM:DURUM2();let snY=[];
 const snAd=L=>`<ol>${L.map(a=>`<li>${a}</li>`).join('')}</ol>`,snDg=(t,f)=>{const b=document.createElement('button');b.textContent=t;b.onclick=f;return b};
 const snGit=y=>{snY=y;snYaz();buzz(8)},snGeri=()=>snY.length?snGit(snY.slice(0,-1)):$('snd').close();
 const snYaz=()=>{const O=$('sno');O.replaceChildren();
  if(!snY.length){O.innerHTML='<h2 tabindex="-1">Şimdi ne yapayım?</h2><p class="yan">Başına geleni seç. Namazdayken telefona bakma, namazdan sonra ya da önceden oku.</p>';let g='';
-  DURUM.forEach((d,i)=>{if(d.g!=g){g=d.g;const h=document.createElement('h3');h.textContent=g;O.append(h)}O.append(snDg(d.ad,()=>snGit([i])))});
-  O.insertAdjacentHTML('beforeend','<p class="kay">Cevaplar Diyanet’in yayımladığı fetvalardan kısaltıldı, Hanefî ölçüsüdür. Din görevlisi okumadı. Durumun burada yoksa 190’ı ara.</p>')}
- else{const d=DURUM[snY[0]];let n=d.n;for(const i of snY.slice(1))n=n.c[i][1];O.innerHTML=`<p class="yan">${d.ad}</p><h2 tabindex="-1">${n.s||n.h}</h2>`;
+  snD().forEach((d,i)=>{if(d.g!=g){g=d.g;const h=document.createElement('h3');h.textContent=g;O.append(h)}O.append(snDg(d.ad,d.git||(()=>snGit([i]))))});
+  O.insertAdjacentHTML('beforeend',!trVar()?`<p class="kay">${MEZC[yolu()]}<br>${telAc.tdSor('Durumun burada yoksa bir bilene danış.')}<br>Metni henüz bir din görevlisi okumadı.</p>`:'<p class="kay">Cevaplar Diyanet’in yayımladığı fetvalardan kısaltıldı, Hanefî ölçüsüdür. Din görevlisi okumadı. Durumun burada yoksa 190’ı ara.</p>')}
+ else{const T=trVar(),d=snD()[snY[0]];let n=d.n;for(const i of snY.slice(1))n=n.c[i][1];O.innerHTML=`<p class="yan">${d.ad}</p><h2 tabindex="-1">${n.s||n.h}</h2>`;
   if(n.s){if(n.y)O.insertAdjacentHTML('beforeend',`<p class="yan">${n.y}</p>`);n.c.forEach((c,i)=>O.append(snDg(c[0],()=>snGit([...snY,i]))))}
-  else O.insertAdjacentHTML('beforeend',`${n.a?snAd(n.a):''}${n.sehiv?`<details><summary>Sehiv secdesi nasıl yapılır?</summary>${snAd(SEHIV_ADIM)}<p class="yan">${SEHIV_NOT}</p></details>`:''}${(n.not||[]).map(x=>`<p class="uy">${x}</p>`).join('')}<p class="kay">Kaynak: Diyanet Din İşleri Yüksek Kurulu, ${d.k} Bu bir hatırlatmadır, fetva değildir. Din görevlisi okumadı. Emin değilsen 190’ı ara.</p>`)}
- if(snY.length>2&&DURUM[snY[0]].g=='Yemin'&&!snY[1])O.querySelector('.kay').before(snDg('Keffâretini hesapla',()=>telAc(['bas','yem',0])));
+  else O.insertAdjacentHTML('beforeend',`${n.a?snAd(n.a):''}${n.sehiv?`<details><summary>Sehiv secdesi nasıl yapılır?</summary>${T?snAd(SEHIV_ADIM):snAd(snSeh().m)}${T?`<p class="yan">${SEHIV_NOT}</p>`:''}</details>`:''}${(n.not||[]).filter(Boolean).map(x=>`<p class="uy">${x}</p>`).join('')}${T?`<p class="kay">Kaynak: Diyanet Din İşleri Yüksek Kurulu, ${d.k} Bu bir hatırlatmadır, fetva değildir. Din görevlisi okumadı. Emin değilsen 190’ı ara.</p>`:telAc.tdKay(d.k).replace('"kcn"','"kay"')}`)}
+ if(trVar()&&snY.length>2&&DURUM[snY[0]].g=='Yemin'&&!snY[1])O.querySelector('.kay').before(snDg('Keffâretini hesapla',()=>telAc(['bas','yem',0])));
  const b=snDg('Geri',snGeri);$('snk').replaceChildren(b);O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})};
 const snAc=()=>{if(!snVar())return;hKapa();geriAc('snd',()=>hocaAc());$('snd').showModal();snGit([])};
 $('snd').addEventListener('cancel',e=>{if(snY.length){e.preventDefault();snGeri()}});
