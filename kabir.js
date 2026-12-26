@@ -26,7 +26,7 @@ KBS.onended=()=>{const k=kbCal?.k;kSus();if(k=='y'){S.ks=0;sakla()}};
 const kDs=(k,ad)=>DSN&&!(AYSIZ&&/^a\d/.test(k))?kDin(k,ad):'',KYNT=DSN?'<p class="not">Türkçe anlamı yapay sesle okunur.</p>':'';
 const kDin=(k,ad)=>`<button class="dnl" data-s="${k}" data-ad="${ad}">${DSVG}<span>${ad}</span></button>`;
 // Adımlar: 0 selâm, 1 Fâtiha ve İhlâs, 2 dua, 3 Yâsin. Girişte manzara bütün ekranı kaplar, adımlarda yukarı çekilir
-const kabir=()=>{kSus();const G=$('kic'),Y=kNo==3,yy=S.ks&&!AYSIZ?`Yâsin, ${S.ks+1}. âyetten devam`:'Yâsin oku';$('ka').classList.toggle('adim',kNo>=0);$('ka').classList.remove('son_');if(kNo<=0)KN.sil();KN.ac(kTan,2);if(kNo>=0)kSz=(kSz+1)%KSZ.length;$('ka').style.setProperty('--k',Math.max(0,kNo));$('kis').style.setProperty('--n',kNo<0?0:(kNo+1)/5);G.classList.toggle('mealsiz',Y&&!S.km);
+const kabir=()=>{kSus();if(kNo>9)return mevlit();const G=$('kic'),Y=kNo==3,yy=S.ks&&!AYSIZ?`Yâsin, ${S.ks+1}. âyetten devam`:'Yâsin oku';$('ka').classList.toggle('adim',kNo>=0);$('ka').classList.remove('son_');if(kNo<=0)KN.sil();KN.ac(kTan,2);if(kNo>=0)kSz=(kSz+1)%KSZ.length;$('ka').style.setProperty('--k',Math.max(0,kNo));$('kis').style.setProperty('--n',kNo<0?0:(kNo+1)/5);G.classList.toggle('mealsiz',Y&&!S.km);
  $('kno').innerHTML=kNo<0?'':[0,1,2,3].map(i=>`<i class="${i==kNo?'su':''}"></i>`).join('');
  G.innerHTML=kNo<0?`<h2>Kabir ziyareti</h2><p>“Kabirleri ziyaret edin, çünkü ölümü hatırlatır.”<small>Müslim 976</small></p>`
  :kNo==0?`<h2>Selâm ver</h2><p>Kabristana girince içinden ya da hafif sesle.</p>${kDs('ak0','Anlamını dinle')}${okuma(KSEL)}<p class="not">Müslim 975</p>${KYNT}`
@@ -41,7 +41,7 @@ const kabir=()=>{kSus();const G=$('kic'),Y=kNo==3,yy=S.ks&&!AYSIZ?`Yâsin, ${S.k
   $('kan').onclick=()=>{const i=S.ks;S.km=S.km?0:1;buzz(8);sakla();G.classList.toggle('mealsiz',!S.km);$('kan').setAttribute('aria-pressed',!!S.km);if(i)git(i)};
   $('kba').onclick=()=>{buzz(8);kSus();S.ks=0;sakla();G.scrollTop=0};if(S.ks)git(S.ks)}
  const K=$('kdg'),d=(ad,f,s,et)=>{const b=document.createElement('button');b.innerHTML=ad;b.className=s;if(et)b.setAttribute('aria-label',et);b.onclick=f;K.append(b)};K.replaceChildren();
- if(kNo<0){d('Ziyarete başla',()=>kGit(0),'ana');d(yy,()=>kGit(3),'iki');d('Kapat',()=>$('ka').close(),'iki')}
+ if(kNo<0){d('Ziyarete başla',()=>kGit(0),'ana');d(yy,()=>kGit(3),'iki');if(typeof mvVar!='undefined'&&mvVar)d(mvDug(),()=>mvGit(S.mv?11+S.mv:10),'iki');d('Kapat',()=>$('ka').close(),'iki')}
  else{d('Kapat',()=>$('ka').close(),'cik');d(KGER,()=>kGit(kNo-1),'gri','Geri');Y?d('Âmin',()=>{if($('ka').classList.contains('son_'))return $('ka').close();nrG().k|=8;sakla();sesle('dol');buzz([10,40,16]);kSus();if(still)return $('ka').close();$('ka').classList.add('son_');$('kis').style.setProperty('--n',1);clearTimeout(kBit);kBit=setTimeout(()=>$('ka').close(),2200)},'ana'):d(kNo==2?'Yâsin oku':'Devam',()=>kGit(kNo+1),'ana')}
  for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.focus({preventScroll:true})};
 const kGit=i=>{buzz(8);if(kNo>=0&&i==kNo+1)nrG().k|=1<<kNo;kNo=i;kabir();sesDurum()};
