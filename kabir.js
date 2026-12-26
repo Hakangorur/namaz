@@ -52,4 +52,5 @@ let kB=0;$('kic').addEventListener('scroll',()=>{if(AYSIZ||kNo!=3||kbCal||kB)ret
 for(const o of['touchmove','wheel'])$('kic').addEventListener(o,()=>kbGor=Date.now(),{passive:true});
 // Dua sayfasından açılır, kapanınca oraya döner
 const kbAc=()=>{$('du').close();geriAc('ka',dAc);kNo=-1;$('ka').showModal();kabir();sesDurum();kick();if(DKS)for(const k of!DSN?['ak2']:AYSIZ?['ak0','ak1','ak2']:['ak0','ak1','a14','a3','ak2'])kAl(k,1);if(AYSIZ)return;kAl(0,1);kAl(1,1);if(YSES)kAl('y')};
-$('ka').addEventListener('close',()=>{clearTimeout(kBit);KN.kapat();kSus();clearTimeout(kB);kB=0;sakla();$('kic').replaceChildren();sesDurum();kick()});
+// Telefonun geri tuşu sayfadaki Geri düğmesi gibi bir adım döner; girişte kapatır
+$('ka').addEventListener('cancel',e=>{const g=$('kdg').querySelector('.gri');if(g&&!$('ka').classList.contains('son_')){e.preventDefault();g.click()}});$('ka').addEventListener('close',()=>{clearTimeout(kBit);KN.kapat();kSus();clearTimeout(kB);kB=0;sakla();$('kic').replaceChildren();sesDurum();kick()});
