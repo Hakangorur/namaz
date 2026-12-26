@@ -62,7 +62,7 @@ fidOl=d=>{const y=yolu();return!y||!d?'':`<span class="dvz">${y==2?`Yaklaşık $
 // Yalnız altını olan altın nisabına, parası da olan (gümüş ölçüsü kullanan ülkede) düşük olan nisaba bakar
 nsDeg=o=>{const[g,gu,a]=nsB(),al=g*(a==24?1:a/24)*o.f,pr=o.p||o.t||o.a||o.us||o.eu;return gu&&pr?o.gu?Math.min(al,gu*o.gu):-1:al},
 // Nisap satırı ülkenin ölçüsüyle yazılır; Hanefî sayfasındaki "Türkiye" başlığı da ölçü değişince kalkar
-nsYaz=(k,h)=>{const y=yer_()[3],[g,gu,a]=nsB(),tr=g==NISAP,v=yolu(),b='<p class="kcn"><b>Türkiye, Diyanet’e göre</b></p>',G=x=>String(x).replace('.',DIL=='en'||DIL=='ms'||DIL=='hi'||DIL=='sw'||SAGS?'.':','),
+nsYaz=(k,h)=>{const y=yer_()[3],[g,gu,a]=nsB(),tr=g==NISAP,v=yolu(),b='<p class="kcn"><b>Türkiye, Diyanet’e göre</b></p>',G=x=>String(x).replace('.',DIL=='en'||DIL=='ms'||DIL=='hi'||DIL=='sw'||DIL=='ha'||SAGS?'.':','),
  n=tr&&!v?'':`Nisap, zekât vermeyi gerektiren en az maldır: ${G(g)} gram ${a} ayar altının değeri. Malın buna ulaşmalı ve üzerinden bir kamerî yıl, yaklaşık 354 gün geçmeli.`+(gu?`</li><li>Paran da varsa ${G(gu)} gram gümüşün değeri esas alınır, çünkü daha düşüktür.`:'')+(y&&!NSG[y.cc]&&!tr?'</li><li>Bu ülkenin ölçüsünü teyit edemedik, yaygın olan 85 gram yazıldı.':'');
  if(v||!tr)h=h.replace(b,'');if(!n)return h;h=h.replace('@NIS',n).replace(/Nisap, zekât vermeyi gerektiren en az maldır: 80,18[\s\S]*?geçmeli\./,n);return tr?h:h.replace(/80,18 gram altın değerinde/g,'nisap değerinde').replace('Kaynak: Diyanet, Soru ve Cevaplarla Zekât. Altın','Hanefîlere göre. Kaynak: Diyanet, Soru ve Cevaplarla Zekât. Altın')};
 {const s=document.createElement('style');s.textContent='#hu-s b+b,#hu-s b:not(:first-child){margin-top:12px}';document.head.append(s)}
