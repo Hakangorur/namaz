@@ -133,14 +133,17 @@ const pusula=e=>{if(e.alpha==null||e.beta==null)return;const be=e.beta,ga=e.gamm
 // pencerenin baktığı yön, kıbleye göre radyan. Pusula gelene kadar kişinin arkasından başlar
 const kBak=()=>fark(kHam+(kOff??0),kOff==null?kK.y+110:kK.y)*DR;
 const kKonus=k=>{if(typeof anlat=='function'&&kSes!=k){kSes=k;anlat('k-'+k)}};
+// Kâbe sözleri: sayfa her açıldığında sıradaki gelir, açıkken değişmez. Kısa anlamdır, kaynakları defterdedir
+const KBZ=[["İnsanlar için kurulan ilk ev, Mekke’deki mübarek evdir.","Âl-i İmrân 96’dan"],["Oraya giren güvende olur.","Âl-i İmrân 97’den"],["Yüzünü Mescid-i Harâm’a çevir.","Bakara 144’ten"],["O evi insanlar için toplanma ve güven yeri kıldık.","Bakara 125’ten"],["İbrâhim ile İsmâil evin temellerini yükseltirken: “Rabbimiz, bizden kabul buyur.”","Bakara 127’den"],["Peygamberimiz Kâbe’nin önünde iki rekât kıldı ve “Kıble budur” buyurdu.","Buhârî 398"],["Peygamberimiz Mekke’ye: “Sen Allah’ın en hayırlı ve en sevdiği yerisin.”","Tirmizî 3925"],["İbn Ömer Kâbe’ye bakıp: “Şanın ne yüce! Ama müminin değeri Allah katında daha yücedir.”","Tirmizî 2032"],["Hz. Ömer Hacerülesved’e: “Resûlullah’ı seni öperken görmeseydim öpmezdim.”","Buhârî 1597"]];
+let kBz=Math.floor(Math.random()*KBZ.length);
 const kYaz=()=>{if(!kK)return;const ac=kAcik(),q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
  const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam&&ac){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
- if(!ac){const y=kHal!='var'?'Kıble':tam?'Kıble burası':a>140?'Arkanda':q>0?'Sağında':'Solunda',e=$('kiy');if(e.textContent!=y){e.textContent=y;$('kib').setAttribute('aria-label',/^K/.test(y)?y:'Kıble '+y.toLocaleLowerCase('tr'))}$('kib').classList.toggle('tam',!!kTam);return}
- if(kHal=='var'){b=tam?'Kıble burası':gor?'Kâbe’yi ortala':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Yüzün Kâbe’ye dönük':gor?`Az daha ${q>0?'sağa':'sola'}`:'Kâbe’yi pencerede ara'}
- else if(kHal=='ara'){b='Kâbe’yi ara';n='Telefonu dik tut, yavaşça dön'}
+ if(!ac){const y=kHal!='var'?'Kıble':tam?'Kıble önünde':a>140?'Arkanda':q>0?'Sağında':'Solunda',e=$('kiy');if(e.textContent!=y){e.textContent=y;$('kib').setAttribute('aria-label',/^K/.test(y)?y:'Kıble '+y.toLocaleLowerCase('tr'))}$('kib').classList.toggle('tam',!!kTam);return}
+ if(kHal=='var'){b=tam?'Kâbe-i Muazzama':gor?'Kâbe göründü':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Kıblen burası, yüzün Beytullah’a dönük':gor?`Az daha ${q>0?'sağa':'sola'} dön`:'Beytullah o yönde'}
+ else if(kHal=='ara'){b='Beytullah’a yönel';n='Bismillah. Telefonu dik tut, yavaşça dön'}
  else if(kHal=='kalib'){b='Pusula uyanıyor';n='Telefonu havada 8 çizer gibi çevir'}
  else if(kHal=='izin'){b='Hareket izni kapalı';n='Uygulamayı kapatıp yeniden aç, Kıble’ye dokun ve izin ver'}
- else{b=gor?'Kâbe burada':'Kâbe’yi ara';n=!gor?'Manzarayı sağa sola kaydır':navigator.maxTouchPoints>0&&kK.c?`Pusula kapalı. ${kibYaz(kK)}`:'Gerçek yönü telefonunda gösterir'}
+ else{b=gor?'Kâbe-i Muazzama':'Beytullah’ı ara';n=!gor?'Manzarayı sağa sola kaydır':navigator.maxTouchPoints>0&&kK.c?`Pusula kapalı. ${kibYaz(kK)}`:'Gerçek yönü telefonunda gösterir'}
  if(h.textContent!=b)h.textContent=b;if(p.textContent!=n)p.textContent=n;$('kb').classList.toggle('tam',!!kTam);
  const ok=kHal=='var'&&!tam;$('sol').classList.toggle('var',ok&&q<0);$('sag').classList.toggle('var',ok&&q>0);$('ktu').setAttribute('aria-label',gor?'Pencerede Kâbe görünüyor':'Pencereden deniz görünüyor')};
 const kKur=()=>{if(pen||!U)return;const p=prog(gl,FS_K),h=prog(gl,FS_P);if(!p)return;const x=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,DKG,DKY,0,gl.RGBA,gl.UNSIGNED_BYTE,null);for(const[a,b]of[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,a,b);
@@ -177,7 +180,7 @@ const yonBas=()=>{if(!yonVar())return;dinle();if(!YON.requestPermission||S.yon==
  const ilk=()=>{removeEventListener('click',ilk,true);if(!izinli&&!kPus&&S.yon!==0)yonIste().catch(()=>{})};
  YON.requestPermission().then(r=>{if(r=='granted'){izinli=1;dinle()}else addEventListener('click',ilk,true)},()=>addEventListener('click',ilk,true))};
 const kAc=()=>{kK=kible();const il=IL.find(x=>x[0]==S.il)||IL[0],o=gokte(Date.now(),+il[1],+il[2]);kK.yuk=o.g[1]*DR;
- const canli=kCanli();kSes='';kv=0;kTam=0;if(!canli){kOff=null;kHam=null;kPus=0;kGor=0;kon=0;ky=-1.35;kp=kr=0;kHal='ara'}$('kb').showModal();document.body.classList.add('kib');
+ const canli=kCanli();kSes='';kv=0;kTam=0;if(!canli){kOff=null;kHam=null;kPus=0;kGor=0;kon=0;ky=-1.35;kp=kr=0;kHal='ara'}kBz=(kBz+1)%KBZ.length;$('kbz').innerHTML=`${KBZ[kBz][0]}<small>${KBZ[kBz][1]}</small>`;$('kb').showModal();document.body.classList.add('kib');
  kKur();sesDurum();kick();
  if(canli)return kKonus('ara');
  const yok=x=>{kHal=x;if(typeof anlatSus=='function')anlatSus()},bek=()=>{if(!kAcik())return;dinle();clearTimeout(kBekT);kBekT=setTimeout(()=>{if(!kPus)yok('yok')},2500)};
