@@ -61,5 +61,5 @@ $('og').addEventListener('cancel',e=>{e.preventDefault();hGeri()});
 $('og').addEventListener('close',()=>{sus();anlatSus();clearInterval(hZm);hNo_++;document.body.classList.remove('dur');sesDurum();ui();kick()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){anlatSus();sus()}});
 // resme dokununca hareket baştan gösterilir, yana çekince önceki ya da sonraki adıma geçilir
-{const t=$('hc');let x=null,y=0;t.onpointerdown=e=>{x=e.clientX;y=e.clientY};t.onpointercancel=()=>x=null;t.onpointerup=e=>{if(x==null)return;const a=(e.clientX-x)*(DIL=='ar'?-1:1),b=e.clientY-y;x=null;if(hb=='ev'||hb=='s')return;const L=seri();
+{const t=$('hc');let x=null,y=0;t.onpointerdown=e=>{x=e.clientX;y=e.clientY};t.onpointercancel=()=>x=null;t.onpointerup=e=>{if(x==null)return;const a=(e.clientX-x)*(SAGS?-1:1),b=e.clientY-y;x=null;if(hb=='ev'||hb=='s')return;const L=seri();
  if(Math.abs(a)>46&&Math.abs(a)>Math.abs(b)*1.4){if(a<0&&hi<L.length-1){sesle('isik');hi++;hoca(1)}else if(a>0&&hi)hGeri()}else if(Math.abs(a)<10&&Math.abs(b)<10)hSahne(L[hi].r,1)}}

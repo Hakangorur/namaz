@@ -1,7 +1,7 @@
-// Dil: 'tr', 'en', 'id' (Endonezce) ya da 'ar' (Arapça, sağdan sola). Metinleri dil-*.js, adları dil-en.js ile aynı. İlk açılışta telefonun dilinden gelir, Ayarlar'dan değişir. Uygulama Türkçe yazar;
+// Dil: 'tr', 'en', 'id' (Endonezce), 'ar' (Arapça) ya da 'ur' (Urduca); son ikisi sağdan sola, SAGS. Metinleri dil-*.js, adları dil-en.js ile aynı. İlk açılışta telefonun dilinden gelir, Ayarlar'dan değişir. Uygulama Türkçe yazar;
 // İngilizcede ekrana düşen her yazı çizilmeden önce dil-en.js'teki karşılığıyla değişir. Karşılığı olmayan Türkçe kalır ve DILYOK'a yazılır.
-const DIL=(()=>{let s={};try{s=JSON.parse(localStorage.getItem('namaz-1')||'{}')}catch{}if(['tr','en','id','ar'].includes(s.dil))return s.dil;const n=navigator.language||'tr';return s.il||/^tr/i.test(n)?'tr':/^(id|in)\b/i.test(n)?'id':/^ar\b/i.test(n)?'ar':'en'})(),
- DLK=()=>({en:'en-GB',id:'id-ID',ar:'ar-EG-u-ca-gregory-nu-latn'})[DIL]||'tr',DILYOK=new Set();
+const DIL=(()=>{let s={};try{s=JSON.parse(localStorage.getItem('namaz-1')||'{}')}catch{}if(['tr','en','id','ar','ur'].includes(s.dil))return s.dil;const n=navigator.language||'tr';return s.il||/^tr/i.test(n)?'tr':/^(id|in)\b/i.test(n)?'id':/^ar\b/i.test(n)?'ar':/^ur\b/i.test(n)?'ur':'en'})(),SAGS=DIL=='ar'||DIL=='ur',
+ DLK=()=>({en:'en-GB',id:'id-ID',ar:'ar-EG-u-ca-gregory-nu-latn',ur:'ur-PK-u-ca-gregory-nu-latn'})[DIL]||'tr',DILYOK=new Set();
 const dilSec=d=>{if(d==DIL)return;S.dil=d;sakla();location.reload()};
 // Endonezya'da Kur'an metni taşıyan her yayın Bakanlık izni ister (PMA 44/2016, madde 1 ve 2). Dil Endonezce ise ya da telefon Endonezya'daysa
 // âyet taşıyan dosyalar (ayet.js, ayet-en.js, yasin.js, sure kayıtları) hiç istenmez, yerlerine ayet-id.js gelir
@@ -9,26 +9,28 @@ const dilSec=d=>{if(d==DIL)return;S.dil=d;sakla();location.reload()};
 const aysizBak=()=>{try{const y=JSON.parse(localStorage.getItem('namaz-1')||'{}').yer?.[4],t=Intl.DateTimeFormat().resolvedOptions().timeZone;if(/^(ID|PK|MY)$/.test(y))return y;if(/^Asia\/(Jakarta|Pontianak|Makassar|Ujung_Pandang|Jayapura)$/.test(t))return'ID';if(/^Asia\/(Karachi|Kuala_Lumpur|Kuching)$/.test(t))return t=='Asia/Karachi'?'PK':'MY'}catch{}return DIL=='id'?'ID':''},AYSIZ_=aysizBak();
 // Yer değişip ülke kuralı değişirse pencereler kapanınca sayfa bir kez tazelenir
 document.addEventListener('close',()=>setTimeout(()=>{if(!document.querySelector('dialog[open]')&&aysizBak()!=AYSIZ_)location.reload()},700),true);
-for(const f of[DIL!='tr'&&`dil-${DIL}.js`,AYSIZ_?'ayet-id.js':'ayet.js',(DIL=='en'||DIL=='ar')&&!AYSIZ_&&`ayet-${DIL}.js`])if(f)document.write(`<script src="${f}"><\/script>`);
-document.documentElement.lang=DIL;if(DIL=='ar')document.documentElement.dir='rtl';
+for(const f of[DIL!='tr'&&`dil-${DIL}.js`,AYSIZ_?'ayet-id.js':'ayet.js',(DIL=='en'||SAGS)&&!AYSIZ_&&`ayet-${DIL}.js`])if(f)document.write(`<script src="${f}"><\/script>`);
+document.documentElement.lang=DIL;if(SAGS)document.documentElement.dir='rtl';
 let ceviri=s=>s,cevHemen=()=>{};
 const dilBas=()=>{if(DIL=='tr'||typeof EN_D=='undefined')return;
  const kac=/[.*+?^${}()|[\]\\]/g,KAL=EN_K.map(([a,b])=>[new RegExp('^'+a.split(/(\{\d\})/).map(p=>/^\{\d\}$/.test(p)?(a=='{1} {2} gün'&&p=='{2}'?'(\\d+)':'([\\s\\S]*?)'):p.replace(kac,'\\$&')).join('')+'$'),b,[...a.matchAll(/\{(\d)\}/g)].map(m=>m[1])]),
   BEL=new Map(),harf=/\p{L}{2}/u,// Arapçada sayıya göre çoğul: 1 يوم, 2 يومان, 3-10 أيام, sonrası يومًا
   ARC={'يومًا':['يوم واحد','يومان','أيام'],'صلاة':['صلاة واحدة','صلاتان','صلوات'],'دقيقة':['دقيقة واحدة','دقيقتان','دقائق'],'ساعة':['ساعة واحدة','ساعتان','ساعات'],'ثانية':['ثانية واحدة','ثانيتان','ثوانٍ'],'سنة':['سنة واحدة','سنتين','سنوات'],'شهرًا':['شهر واحد','شهرين','أشهر'],'مرة':['مرة واحدة','مرتين','مرات'],'نجمة':['نجمة واحدة','نجمتان','نجوم'],'خطوات':['خطوة واحدة','خطوتان','خطوات','خطوة'],'آيات':['آية واحدة','آيتان','آيات','آية'],'ركعات':['ركعة واحدة','ركعتان','ركعات','ركعة'],'سور':['سورة واحدة','سورتان','سور','سورة'],'قبضات':['قبضة واحدة','قبضتان','قبضات','قبضة'],'صيام':['صيام يوم','صيام يومين','أيام صيام','يوم صيام']},
-  arSay=s=>DIL!='ar'?s:s.replace(/([؀-ۿ]), /g,'$1، ').replace(/(?<![\d.,:])(\d+) (يومًا|صلاة|دقيقة|ساعة|ثانية|سنة|شهرًا|مرة|نجمة|خطوات|آيات|ركعات|سور|قبضات|صيام)(?![\u0621-\u0652])/g,(m,n,a)=>{const c=ARC[a],y=n%100;return n==1?c[0]:n==2?c[1]:n+' '+(y>2&&y<11?c[2]:c[3]||a)}),
+  // Urducada tek olan sayılır: 1 نماز, 2 نمازیں
+  URC={'نمازیں':'نماز','گھنٹے':'گھنٹہ','ستارے':'ستارہ','روزے':'روزہ','سورتیں':'سورت','آیتیں':'آیت','اندراج':'اندراج'},
+  arSay=s=>DIL=='ur'?s.replace(/([\u0600-\u06ff]), /g,'$1، ').replace(/(?<![\d.,:])1 ((?:قضا )?)(نمازیں|گھنٹے|ستارے|روزے|سورتیں|آیتیں)(?![\u0621-\u06d3])/g,(m,q,a)=>'1 '+q+URC[a]):DIL!='ar'?s:s.replace(/([؀-ۿ]), /g,'$1، ').replace(/(?<![\d.,:])(\d+) (يومًا|صلاة|دقيقة|ساعة|ثانية|سنة|شهرًا|مرة|نجمة|خطوات|آيات|ركعات|سور|قبضات|صيام)(?![\u0621-\u0652])/g,(m,n,a)=>{const c=ARC[a],y=n%100;return n==1?c[0]:n==2?c[1]:n+' '+(y>2&&y<11?c[2]:c[3]||a)}),
   sat=s=>DIL=='id'?s:arSay(s).replace(/(?<![\d.])([01]\d|2[0-3])\.([0-5]\d)(?![\d]|\.\d)/g,'$1:$2'),
   // Yer adları ve zaten İngilizce olanlar çevrilmez
   BIL=new Set([...Object.values(EN_D),...EN_Y.flat()]),
   yer=s=>{try{return yer0(s)}catch{return 0}},yer0=s=>DIL=='id'&&Object.values(YID).includes(s)||typeof IL!='undefined'&&IL.some(x=>x[0]==s)||typeof S!='undefined'&&[S.il,S.ilce,S.iy].includes(s)||typeof yerAd=='function'&&typeof S!='undefined'&&[S.yer,S.iyer].some(k=>k&&(yerAd(k)==s||yerAd(k,1)==s)),
   bul=(s,d=0)=>{ // [karşılık, tam mı]
-   if(!harf.test(s)||DIL=='ar'&&/[\u0621-\u064a]/.test(s)&&!/[a-zçğıöşü]{2}/i.test(s))return[sat(s),1];if(Object.hasOwn(EN_D,s))return[EN_D[s],1];if(yer(s)||BIL.has(s))return[s,1];if(d>5)return[s,0];if(DIL=='id'&&/^(\p{L}+, )?(\d{1,2} )?(Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember)( \d{4})?$/u.test(s))return[s,1];
+   if(!harf.test(s)||SAGS&&/[\u0621-\u064a]/.test(s)&&!/[a-zçğıöşü]{2}/i.test(s))return[sat(s),1];if(Object.hasOwn(EN_D,s))return[EN_D[s],1];if(yer(s)||BIL.has(s))return[s,1];if(d>5)return[s,0];if(DIL=='id'&&/^(\p{L}+, )?(\d{1,2} )?(Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember)( \d{4})?$/u.test(s))return[s,1];
    const b=BEL.get(s);if(b)return b;let r=null;
    const z=/^(.+) (\d\d\.\d\d)$/s.exec(s),zc=z&&!/\d/.test(z[1])&&bul(z[1],d+1);if(zc&&zc[1]){r=[zc[0]+' '+z[2],1];BEL.set(s,r);return r}
   for(const[x,e,no]of KAL){const m=x.exec(s);if(!m)continue;let t=1;const g={};no.forEach((n,i)=>{const h=m[i+1],k=h.trim(),c=k?bul(k,d+1):['',1];t&=c[1];g[n]=h.replace(k,()=>c[0])});
     const y=e.replace(/\{(\d)\}/g,(_,n)=>g[n]??'');if(t){r=[y,1];break}r=r||[y,0]}
    if(!r||!r[1]){const q=/^\d[\d.,]* (\D.*)$/s.exec(s),c=q&&bul(q[1],d+1);if(/^\d+th\.?$/.test(s))r=[s,1];else if(c&&c[1])r=[s.slice(0,-q[1].length)+c[0],1]}
-   if(!r||!r[1])for(const a of[/(\n+)/,/((?<=[.?!:])\s+)/,/(, )/,/(; )/,/( ve )/]){const p=s.split(a);if(p.length<2)continue;const c=p.map(x=>!x||a.test(x)&&!harf.test(x.replace('ve',''))?[(DIL=='ar'?x.replace(', ','، ').replace('; ','؛ '):x).replace(' ve ',DIL=='id'?' dan ':DIL=='ar'?' و':' and '),1]:bul(x,d+1));if(c.every(x=>x[1])){r=[c.map(x=>x[0]).join(''),1];break}}
+   if(!r||!r[1])for(const a of[/(\n+)/,/((?<=[.?!:])\s+)/,/(, )/,/(; )/,/( ve )/]){const p=s.split(a);if(p.length<2)continue;const c=p.map(x=>!x||a.test(x)&&!harf.test(x.replace('ve',''))?[(SAGS?x.replace(', ','، ').replace('; ','؛ '):x).replace(' ve ',DIL=='id'?' dan ':DIL=='ar'?' و':DIL=='ur'?' اور ':' and '),1]:bul(x,d+1));if(c.every(x=>x[1])){r=[c.map(x=>x[0]).join(''),1];break}}
    // İngilizce tarih ve sayılar zaten çevrilidir
    if(!r&&/^(\p{L}+,? )?\d{0,2} ?(January|February|March|April|May|June|July|August|September|October|November|December|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|Januari|Februari|Maret|Mei|Juni|Juli|Agustus|Oktober|Desember|Senin|Selasa|Rabu|Kamis|Jumat|Sabtu|Minggu)( \d{4})?$/u.test(s.trim()))r=[s,1];
    r=r||[s,0];BEL.size>3000&&BEL.clear();BEL.set(s,r);return r};
