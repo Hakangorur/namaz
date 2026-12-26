@@ -18,6 +18,7 @@ const dilBas=()=>{if(DIL!='en'||typeof EN_D=='undefined')return;
    const z=/^(.+) (\d\d\.\d\d)$/s.exec(s),zc=z&&!/\d/.test(z[1])&&bul(z[1],d+1);if(zc&&zc[1]){r=[zc[0]+' '+z[2],1];BEL.set(s,r);return r}
   for(const[x,e,no]of KAL){const m=x.exec(s);if(!m)continue;let t=1;const g={};no.forEach((n,i)=>{const h=m[i+1],k=h.trim(),c=k?bul(k,d+1):['',1];t&=c[1];g[n]=h.replace(k,()=>c[0])});
     const y=e.replace(/\{(\d)\}/g,(_,n)=>g[n]??'');if(t){r=[y,1];break}r=r||[y,0]}
+   if(!r||!r[1]){const q=/^\d[\d.,]* (\D.*)$/s.exec(s),c=q&&bul(q[1],d+1);if(/^\d+th\.?$/.test(s))r=[s,1];else if(c&&c[1])r=[s.slice(0,-q[1].length)+c[0],1]}
    if(!r||!r[1])for(const a of[/(\n+)/,/((?<=[.?!:])\s+)/,/(, )/,/(; )/,/( ve )/]){const p=s.split(a);if(p.length<2)continue;const c=p.map(x=>!x||a.test(x)&&!harf.test(x.replace('ve',''))?[x.replace(' ve ',' and '),1]:bul(x,d+1));if(c.every(x=>x[1])){r=[c.map(x=>x[0]).join(''),1];break}}
    // İngilizce tarih ve sayılar zaten çevrilidir
    if(!r&&/^(\p{L}+,? )?\d{0,2} ?(January|February|March|April|May|June|July|August|September|October|November|December|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)( \d{4})?$/u.test(s.trim()))r=[s,1];
