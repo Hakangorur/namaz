@@ -5,7 +5,10 @@ const DIL=(()=>{let s={};try{s=JSON.parse(localStorage.getItem('namaz-1')||'{}')
 const dilSec=d=>{if(d==DIL)return;S.dil=d;sakla();location.reload()};
 // Endonezya'da Kur'an metni taşıyan her yayın Bakanlık izni ister (PMA 44/2016, madde 1 ve 2). Dil Endonezce ise ya da telefon Endonezya'daysa
 // âyet taşıyan dosyalar (ayet.js, ayet-en.js, yasin.js, sure kayıtları) hiç istenmez, yerlerine ayet-id.js gelir
-const AYSIZ_=DIL=='id'||(()=>{try{return JSON.parse(localStorage.getItem('namaz-1')||'{}').yer?.[4]=='ID'||/^Asia\/(Jakarta|Pontianak|Makassar|Ujung_Pandang|Jayapura)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone)}catch{return false}})();
+// Kur'an metni için resmî onay isteyen ülkeler: Endonezya, Pakistan, Malezya (dunya-dili/KAYNAK-izin.md). Seçilen yer, telefonun saat dilimi ya da Endonezce
+const aysizBak=()=>{try{const y=JSON.parse(localStorage.getItem('namaz-1')||'{}').yer?.[4],t=Intl.DateTimeFormat().resolvedOptions().timeZone;if(/^(ID|PK|MY)$/.test(y))return y;if(/^Asia\/(Jakarta|Pontianak|Makassar|Ujung_Pandang|Jayapura)$/.test(t))return'ID';if(/^Asia\/(Karachi|Kuala_Lumpur|Kuching)$/.test(t))return t=='Asia/Karachi'?'PK':'MY'}catch{}return DIL=='id'?'ID':''},AYSIZ_=aysizBak();
+// Yer değişip ülke kuralı değişirse pencereler kapanınca sayfa bir kez tazelenir
+document.addEventListener('close',()=>setTimeout(()=>{if(!document.querySelector('dialog[open]')&&aysizBak()!=AYSIZ_)location.reload()},700),true);
 for(const f of[DIL!='tr'&&`dil-${DIL}.js`,AYSIZ_?'ayet-id.js':'ayet.js',(DIL=='en'||DIL=='ar')&&!AYSIZ_&&`ayet-${DIL}.js`])if(f)document.write(`<script src="${f}"><\/script>`);
 document.documentElement.lang=DIL;if(DIL=='ar')document.documentElement.dir='rtl';
 let ceviri=s=>s,cevHemen=()=>{};
