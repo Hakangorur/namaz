@@ -144,10 +144,10 @@ const kDuaYaz=z=>{do kDi=(kDi+1)%3;while(kDi==1&&yolu()>1);const i=kDi;if(!KDS.i
  z.innerHTML=`<button class="kdua" aria-pressed="false"><span>${KDL[i]}</span>${DSVG}</button><small hidden></small>`;const b=z.firstChild,n=z.lastChild,bit=x=>{b.setAttribute('aria-pressed','false');n.hidden=!x;n.textContent=x||''};
  b.onclick=()=>{if(gCal)return gSus();buzz(8);if(typeof anlatSus=='function')anlatSus();const y=gCal=`dua-ses/1/kd-${i}-${DIL}.mp3`;b.setAttribute('aria-pressed','true');n.textContent='Yapay sesle okunur.';n.hidden=false;sesDurum(.4);gSes.onpause=()=>{gSes.onpause=null;bit()};gSes.src=y;gSes.play().catch(e=>{if(e.name!='AbortError'&&gCal==y){gSes.onpause=null;gSus();bit('İnternet gerekli')}})}};
 let kDuaT=0,kDuaB=0,kDuaV=0;
-const kDuaG=b=>{const s=performance.now();if(!b){kDuaB=0;return}kDuaB=kDuaB||s;if(kDuaV||s-kDuaB<2e3||s-kDuaT<6e3)return;kDuaV=1;const z=$('kbz'),y=()=>{if(kDuaV)kDuaYaz(z)};
+const kDuaG=b=>{const s=performance.now();if(!b||kbKib){kDuaB=0;return}kDuaB=kDuaB||s;if(kDuaV||s-kDuaB<2e3||s-kDuaT<6e3)return;kDuaV=1;const z=$('kbz'),y=()=>{if(kDuaV)kDuaYaz(z)};
  if(still)return y();z.animate([{opacity:1},{opacity:0}],{duration:450}).finished.then(()=>{y();z.animate([{opacity:0},{opacity:1}],{duration:900,easing:'ease-out'})},()=>{})};
 const kYaz=()=>{if(!kK)return;const ac=kAcik(),q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
- const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam&&ac){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
+ const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam&&ac&&!kbKib){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
  if(!ac){const y=kHal!='var'?'Kıble':tam?'Kıble önünde':a>140?'Arkanda':q>0?'Sağında':'Solunda',e=$('kiy');if(e.dataset.n!=y){e.textContent=e.dataset.n=y;$('kib').setAttribute('aria-label',/^K/.test(y)?y:'Kıble '+y.toLocaleLowerCase('tr'))}$('kib').classList.toggle('tam',!!kTam);return}
  kDuaG(tam||kHal=='yok'&&gor);
  if(kHal=='var'){b=tam?'Kâbe-i Muazzama':gor?'Kâbe göründü':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Kıblen burası, yüzün Beytullah’a dönük':gor?`Az daha ${q>0?'sağa':'sola'} dön`:kK.c&&kK.c[0]!='yıldız'&&Math.abs(fark(kK.y,kK.c[1]))<=65?kibYaz(kK):'Beytullah o yönde'}

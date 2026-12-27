@@ -2,6 +2,10 @@
 // Her cümlenin dayanağı: kabe-haritasi/KAYNAK.md. Kaynağa bakmadan değiştirme. Fazilet sözü bilerek yazılmadı.
 // Kuzey yukarıda: Hacerülesved doğu köşesinde (sağda), kapı kuzeydoğu duvarında, Hicr kuzeybatıda, Rükn-i Yemânî güneyde, Safâ ile Merve doğuda.
 let kbY=0;
+// Kıble sayfasından açılınca (kbKib) kıble altta açık kalır, pusula sürer; Geri rehbere değil kıbleye döner. O sırada kıble titremez, konuşmaz, sözünü değiştirmez
+let kbKib=0;
+$('kkc').onclick=()=>{if(typeof anlatSus=='function')anlatSus();if(gCal)gSus();kbKib=1;kbY=0;$('hjd').showModal();hjGit('hac','kb')};
+$('hjd').addEventListener('close',()=>{kbKib=0});
 // [ad, | ile ayrılmış cümleler, kaynak]. Her cümle ayrı yazılır ki çeviri bulsun. c: Caferî. Onlarda dua yeri kapının arkasındaki Müstecâr’dır, Hicr’in Kâbe’den sayılması yazılmaz
 const KBH=c=>{const T='TDV İslâm Ansiklopedisi',M='Sistânî, Menâsikü’l-hac',K='Kâfî, hac kitabı';return[
  ['Hacerülesved','Kâbe’nin köşesindeki siyah taş.|Tavafın her turu onun hizasında başlar ve biter.',c?[M,T]:['Müslim 1218',T]],
