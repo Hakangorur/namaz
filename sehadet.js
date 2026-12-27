@@ -1,4 +1,4 @@
-// Kelime-i şehâdet: ana ekranın üst satırında tek söz, dokununca Arapçası, okunuşu, anlamı, sesi. Dayanağı KAYNAK.md'de, bakmadan değiştirme.
+// Kelime-i şehâdet: ana ekranın üst satırında tam adıyla durur; tek başına "Şehâdet" YAZILMAZ, şehitlik anlamına da gelir (TDK, KAYNAK.md). Dar yerde iki satıra iner, dokununca Arapçası, okunuşu, anlamı, sesi. Dayanağı KAYNAK.md'de, bakmadan değiştirme.
 // Hiçbir şey sormaz, saymaz, kaydetmez, hatırlatmaz. "Birlikte söyle" her cümleden sonra kişinin söyleyeceği kadar bekler.
 const SHA=["أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ","وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ"],SHB=9.8,// ikinci cümlenin başladığı saniye (z-sh.mp3)
  shS=new Audio();shS.preload='none';let shM=0,shA=0,shT=0,shR=0;
@@ -16,5 +16,5 @@ const shAc=()=>{const c=yolu()==2;$('shi').innerHTML=`<p class="ar" lang="ar" di
  +(c?'':`<p class="shk"><span>Abdestten sonra da söylenir</span> <small>Müslim 234</small></p><details><summary>İslam’ın beş şartı</summary><ol>${['Kelime-i şehâdet getirmek','Namaz kılmak','Zekât vermek','Hacca gitmek','Ramazan orucunu tutmak'].map(x=>`<li>${x}</li>`).join('')}</ol><p class="kcn">Buhârî 8</p></details>`)
  +`<p class="kcn"><span>Okuyan:</span> <span>Muhammad Jumah</span>, <span>OpenDua</span>, <span>CC BY 4.0</span></p>`;$('shl').onclick=()=>shCal(1);$('shb').onclick=()=>shCal(2);buzz(8);$('shd').showModal();$('shd').scrollTop=0};
 document.body.insertAdjacentHTML('beforeend','<dialog id="shd" class="yap" aria-labelledby="shh"><button class="tutmac" tabindex="-1" aria-hidden="true"></button><h2 id="shh">Kelime-i şehâdet</h2><div id="shi"></div><div class="altd"><button id="shkp">Kapat</button></div></dialog>');
-$('muz').insertAdjacentHTML('beforebegin','<button id="sht" aria-haspopup="dialog"><span>Şehâdet</span></button>');
+$('muz').insertAdjacentHTML('beforebegin','<button id="sht" aria-haspopup="dialog"><span>Kelime-i şehâdet</span></button>');
 $('sht').onclick=shAc;$('shkp').onclick=()=>$('shd').close();$('shd').addEventListener('close',()=>shSus());
