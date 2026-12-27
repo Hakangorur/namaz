@@ -139,7 +139,7 @@ let kBz=Math.floor(Math.random()*KBZ.length);
 const kYaz=()=>{if(!kK)return;const ac=kAcik(),q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
  const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam&&ac){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
  if(!ac){const y=kHal!='var'?'Kıble':tam?'Kıble önünde':a>140?'Arkanda':q>0?'Sağında':'Solunda',e=$('kiy');if(e.dataset.n!=y){e.textContent=e.dataset.n=y;$('kib').setAttribute('aria-label',/^K/.test(y)?y:'Kıble '+y.toLocaleLowerCase('tr'))}$('kib').classList.toggle('tam',!!kTam);return}
- if(kHal=='var'){b=tam?'Kâbe-i Muazzama':gor?'Kâbe göründü':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Kıblen burası, yüzün Beytullah’a dönük':gor?`Az daha ${q>0?'sağa':'sola'} dön`:'Beytullah o yönde'}
+ if(kHal=='var'){b=tam?'Kâbe-i Muazzama':gor?'Kâbe göründü':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Kıblen burası, yüzün Beytullah’a dönük':gor?`Az daha ${q>0?'sağa':'sola'} dön`:kK.c&&kK.c[0]!='yıldız'&&Math.abs(fark(kK.y,kK.c[1]))<=65?kibYaz(kK):'Beytullah o yönde'}
  else if(kHal=='ara'){b='Beytullah’a yönel';n='Bismillah. Telefonu dik tut, yavaşça dön'}
  else if(kHal=='kalib'){b='Pusula uyanıyor';n='Telefonu havada 8 çizer gibi çevir'}
  else if(kHal=='izin'){b='Hareket izni kapalı';n='Uygulamayı kapatıp yeniden aç, Kıble’ye dokun ve izin ver'}

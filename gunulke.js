@@ -2,7 +2,7 @@
 // Kural: gün, yalnız o ülke ya da mezhep için kaynağı okunduysa listeye girer. Türkiye'nin listesi (GNT, HAT) olduğu gibi kalır.
 // Hicrî aybaşları, 1448 Receb'den başlayarak. GUT: Diyanet ve Ümmülkurâ; GUM: Endonezya, Malezya, Brunei, Singapur (hilâl 3°, uzaklık 6,4° ölçütü, 2027 resmî listeleriyle aynı)
 // İkinci kaynağı bulunana kadar ortak listeyi görenler: BN:'mnvy', KW:'mvy', OM:'mvy', AE:'vy', DZ:'vy'; İran'da ayların bir gün sonra başlaması (iki-kaynak.md, B)
-const GUT='2026-12-10 2027-01-09 2027-02-08 2027-03-09 2027-04-08 2027-05-07 2027-06-06 2027-07-05 2027-08-03 2027-09-02 2027-10-01 2027-10-31 2027-11-29 2027-12-29 2028-01-28 2028-02-26 2028-03-27 2028-04-26 2028-05-25 2028-06-24 2028-07-23 2028-08-21 2028-09-20 2028-10-19 2028-11-18 2028-12-17 2029-01-15'.split(' '),
+const GUT='2026-12-10 2027-01-09 2027-02-08 2027-03-09 2027-04-08 2027-05-07 2027-06-06 2027-07-05 2027-08-03 2027-09-02 2027-10-01 2027-10-31 2027-11-29 2027-12-29 2028-01-28 2028-02-26 2028-03-27 2028-04-26 2028-05-25 2028-06-24 2028-07-23 2028-08-21 2028-09-20 2028-10-19 2028-11-18 2028-12-17 2029-01-16'.split(' '),
  GUM='2026-12-11 2027-01-09 2027-02-08 2027-03-10 2027-04-09 2027-05-08 2027-06-06 2027-07-06 2027-08-04 2027-09-02 2027-10-02 2027-10-31 2027-11-30 2027-12-29 2028-01-28 2028-02-27 2028-03-28 2028-04-26 2028-05-26 2028-06-24 2028-07-24 2028-08-22 2028-09-20 2028-10-20 2028-11-18 2028-12-18 2029-01-16'.split(' '),
  GUA=['Muharrem','Safer','Rebîülevvel','Rebîülâhir','Cemâziyelevvel','Cemâziyelâhir','Receb','Şaban','Ramazan','Şevval','Zilkade','Zilhicce'],
  // m Miraç, b Berat, n Nüzûl-i Kur'an, v Mevlid, y hicrî yılbaşı. Ramazan, son on gece, bayramlar, arefe ve Aşure her yerde vardır
@@ -18,7 +18,7 @@ const GUT='2026-12-10 2027-01-09 2027-02-08 2027-03-09 2027-04-08 2027-05-07 202
  guDua='Bu gecenin duası: Allah’ım, sen affedicisin, affetmeyi seversin, beni de affet. Tirmizî 3513.';
 let guSon='';
 const gunKur=()=>{const c=yerCc(),k=guKul(),cf_=yolu()==2,L=guAy(),z=[c,k,yolu(),L[0]].join();if(z==guSon)return;guSon=z;
- const ayA=i=>GUA[(i+6)%12],koy=(G,H)=>{GNL.splice(0,99,...G);GNK.splice(0,99,...G.filter(x=>k!='TR'||cf_||x[4]!='g'));HAY.splice(0,99,...H);
+ const ayA=i=>GUA[(i+6)%12],koy=(G,H)=>{GNL.splice(0,99,...G);GNK.splice(0,99,...G);HAY.splice(0,99,...H);
    // Ana ekranın Ramazan ve kandil hâli de aynı listeden
    const R=G.filter(x=>x[4]=='r').map(x=>[x[0],x[3]]),K=Object.fromEntries(G.filter(x=>x[4]=='k').map(x=>[x[0],x[5]?.h||x[1]])),deg=JSON.stringify([R,Object.entries(K).sort()])!=JSON.stringify([RMZ,Object.entries(KAN).sort()]);
    RMZ.splice(0,9,...R);for(const g in KAN)delete KAN[g];Object.assign(KAN,K);if(deg)setTimeout(ui)},

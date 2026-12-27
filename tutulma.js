@@ -1,0 +1,12 @@
+// Güneş ve ay tutulmaları, 2027-2035. Anlar astronomy-engine 2.1.19 (MIT) ile üretildi. Yarı gölge ay tutulmaları (gözle seçilmez) yazılmadı.
+// Güneş: [en derin an (UTC, dünya geneli), ayın o günkü boylam ve enlem düzeltmesi (derece)]. Ay: [gölgeye giriş (UTC), kaç dakika sürer]; ay ufkun üstündeyse her yerden aynı anda görülür.
+const TUG=[["2027-02-06T15:59",0.006,-0.003],["2027-08-02T10:06",0.023,-0.019],["2028-01-26T15:07",0.03,0.001],["2028-07-22T02:55",0.033,0.006],["2029-01-14T17:12",0.021,0.006],["2029-06-12T04:04",0.041,0.012],["2029-07-11T15:36",0.046,0.005],["2029-12-05T15:02",0.031,0.029],["2030-06-01T06:27",0.017,0.001],["2030-11-25T06:50",0.043,0.019],["2031-05-21T07:14",0.021,-0.003],["2031-11-14T21:06",0.035,0.008],["2032-05-09T13:25",0.008,-0.004],["2032-11-03T05:32",0.015,0.007],["2033-03-30T18:01",0.002,0.016],["2033-09-23T13:53",0.016,0.011],["2034-03-20T10:17",0.011,0.033],["2034-09-12T16:18",0.001,0.019],["2035-03-09T23:04",0.027,0.025],["2035-09-02T01:55",0.006,0.033]],TUA=[["2028-01-12T03:43",58],["2028-07-06T17:08",143],["2028-12-31T15:07",209],["2029-06-26T01:32",220],["2029-12-20T20:54",214],["2030-06-15T17:20",145],["2032-04-25T13:27",212],["2032-10-18T17:24",197],["2033-04-14T17:24",216],["2033-10-08T09:13",203],["2034-09-28T02:30",31],["2035-08-19T00:31",78]];
+// Bulunduğun yerde görülecek tutulmalar: {tur:'g'|'a', bas, en, son (ms), oran (güneşin çapının ne kadarı örtülür, 0-1)}. gokte() ister (zengin hâli)
+const tutulma=(e,n,x=Date.now(),adet=3)=>{const D=Math.PI/180,L=[];
+ for(const[s,dl,db]of TUG){const t0=Date.parse(s+'Z');if(t0<x-432e5)continue;let b=0,c=0,en=0,o=0;
+  for(let t=t0-162e5;t<=t0+162e5;t+=6e4){const q=gokte(t,e,n,[dl,db]);if(q.g[1]<-.3)continue;const[a,h]=q.g,[v,w]=q.a,d=Math.acos(Math.min(1,Math.sin(h*D)*Math.sin(w*D)+Math.cos(h*D)*Math.cos(w*D)*Math.cos((a-v)*D)))/D,
+   rg=.2666*(1+.0167*Math.cos((t/864e5-3)*D*.98563)),ra=Math.asin(1737.4/(q.uz-6378*Math.sin(w*D)))/D,k=(rg+ra-d)/(2*rg);if(k<=0)continue;b=b||t;c=t;if(k>o){o=k;en=t}}
+  // yüzde 3'ten az örtülme hesap payının içindedir ve fark edilmez
+  if(o>.03&&c>=x)L.push({tur:'g',bas:b,en,son:c,oran:Math.min(1,o)})}
+ for(const[s,dk]of TUA){const t0=Date.parse(s+'Z');let b=0,c=0;if(t0+dk*6e4<x)continue;for(let t=t0;t<=t0+dk*6e4;t+=6e4)if(gokte(t,e,n).a[1]>0){b=b||t;c=t}if(b&&c>=x&&c-b>6e5)L.push({tur:'a',bas:b,en:t0+dk*3e4,son:c,oran:0})}
+ return L.sort((a,b)=>a.bas-b.bas).slice(0,adet)};
