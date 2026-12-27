@@ -125,7 +125,8 @@ const kAcik=()=>$('kb').open;window.kAcik_=1;
 // Telefonun üç açısından yön (derece, kuzeyden saat yönünde), eğim ve yatma (radyan). Üst kenarla arka yüzün toplamı yatık tutulsa da dik tutulsa da aynı yönü verir.
 const bakis=(al,be,ga)=>{const a=al*DR,b=be*DR,g=ga*DR,sA=Math.sin(a),cA=Math.cos(a),sB=Math.sin(b),cB=Math.cos(b),sG=Math.sin(g),cG=Math.cos(g);
  const dik=Math.hypot(cB*sG,sB);return{yon:mod(Math.atan2(-cB*sA-(cA*sG+sA*sB*cG),cB*cA-(sA*sG-cA*sB*cG))/DR,360),egim:Math.asin(Math.max(-1,Math.min(1,-cB*cG))),yat:Math.atan2(-cB*sG,sB)*Math.max(0,Math.min(1,(dik-.35)/.35))}};
-const pusula=e=>{if(e.alpha==null||e.beta==null)return;const be=e.beta,ga=e.gamma??0,b=bakis(e.alpha,be,ga),w=e.webkitCompassHeading;
+const pusula=e=>{if(!kK||e.alpha==null||e.beta==null)return; // şehir seçilmeden kıble yoktur
+ const be=e.beta,ga=e.gamma??0,b=bakis(e.alpha,be,ga),w=e.webkitCompassHeading;
  if(w!=null){if(!(e.webkitCompassAccuracy<0)&&w>=0){const f=fark(w+SAP,b.yon);if(kOff==null)kOff=f;else if(be<70&&be>-10&&Math.abs(ga)<35)kOff+=fark(f,kOff)*.05}}
  else{if(!e.absolute&&e.type!='deviceorientationabsolute')return;kOff=SAP}
  const ilk=!kPus;kHam=b.yon;kPit=Math.max(-.42,Math.min(.5,b.egim*.5));kRol=Math.max(-.7,Math.min(.7,b.yat));kPus=1;clearTimeout(kBekT);kHal=kOff==null?'kalib':'var';
@@ -148,7 +149,7 @@ const kDuaG=b=>{const s=performance.now();if(!b||kbKib){kDuaB=0;return}kDuaB=kDu
  if(still)return y();z.animate([{opacity:1},{opacity:0}],{duration:450}).finished.then(()=>{y();z.animate([{opacity:0},{opacity:1}],{duration:900,easing:'ease-out'})},()=>{})};
 const kYaz=()=>{if(!kK)return;const ac=kAcik(),q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
  const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam&&ac&&!kbKib){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
- if(!ac){const y=kHal!='var'?'Kıble':tam?'Kıble önünde':a>140?'Arkanda':q>0?'Sağında':'Solunda',e=$('kiy');if(e.dataset.n!=y){e.textContent=e.dataset.n=y;$('kib').setAttribute('aria-label',/^K/.test(y)?y:'Kıble '+y.toLocaleLowerCase('tr'))}$('kib').classList.toggle('tam',!!kTam);return}
+ if(!ac){const y=kHal!='var'?'Kıble':tam?'Kıble önünde':a>140?'Arkanda':q>0?'Sağında':'Solunda',e=$('kiy'),o=kHal=='var'?(tam?0:Math.round(q/10)*10):'';if(e.dataset.o!=o){e.dataset.o=o;e.style.setProperty('--ok',o+'deg')}if(e.dataset.n!=y){e.dataset.n=y;e.textContent='Kıble';const K=/^K/.test(y);$('kib').setAttribute('aria-label',K?y:'Kıble');K?$('kib').removeAttribute('title'):$('kib').title=y}$('kib').classList.toggle('tam',!!kTam);return}
  kDuaG(tam||kHal=='yok'&&gor);
  if(kHal=='var'){b=tam?'Kâbe-i Muazzama':gor?'Kâbe göründü':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Kıblen burası, yüzün Beytullah’a dönük':gor?`Az daha ${q>0?'sağa':'sola'} dön`:kK.c&&kK.c[0]!='yıldız'&&Math.abs(fark(kK.y,kK.c[1]))<=65?kibYaz(kK):'Beytullah o yönde'}
  else if(kHal=='ara'){b='Beytullah’a yönel';n='Bismillah. Telefonu dik tut, yavaşça dön'}
@@ -165,7 +166,7 @@ const kCiz=()=>{if(!pen||!kK)return;const yak=kg>.12;const r=renkler(),c=kK.c,az
  // ana ekrandaki küçük pencerede manzara biraz daha yakındır
  const sgv=kar(S0,Y0,cr,sr),ykv=kar(S0,Y0,-sr,cr),yk_=1.45-.45*kg,ile=[sy*cp*yk_,sp*yk_,cy*cp*yk_],is_=manAd(),ye=manAl(is_).hazir==2,ad=!ye&&man[kEl]?.hazir==2?kEl:is_,m=man[ad]||manAl(ad),hz=pen.h&&m.hazir==2;
  // hazır manzara yoksa eski çizim yarı ölçüde
- if(hz&&kEl!=ad){kOn=man[kEl]?.hazir==2?kEl:'';kEl=ad;kGec=kOn&&!still?0:1}const kq=hf?Math.max(.45,Math.min(1,q/Q0)):1,dw=Math.round((hz&&yak?DKG:DKG/2)*kq),dh=Math.round((hz&&yak?DKY:DKY/2)*kq);if(pen.w!=dw){pen.w=dw;gl.bindTexture(gl.TEXTURE_2D,pen.x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,dw,dh,0,gl.RGBA,gl.UNSIGNED_BYTE,null)}
+ if(hz&&kEl!=ad){kOn=man[kEl]?.hazir==2?kEl:'';kEl=ad;kGec=kOn&&!still?0:1}const kq=hf||drd?Math.max(.45,Math.min(1,q/Q0)):1,dw=Math.round((hz&&yak?DKG:DKG/2)*kq),dh=Math.round((hz&&yak?DKY:DKY/2)*kq);if(pen.w!=dw){pen.w=dw;gl.bindTexture(gl.TEXTURE_2D,pen.x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,dw,dh,0,gl.RGBA,gl.UNSIGNED_BYTE,null)}
  gl.bindFramebuffer(gl.FRAMEBUFFER,pen.f);gl.viewport(0,0,dw,dh);
  // vakit değişirken iki manzara birbirine erir
  const man_=a=>{man[a].t.forEach((x,i)=>{gl.activeTexture(gl.TEXTURE1+i);gl.bindTexture(gl.TEXTURE_2D,x)});gl.activeTexture(gl.TEXTURE0);pen.h.ciz({R:[dw,dh],T:T%900,sg:sgv,yk:ykv,ile,on:kon,gece:a=='yatsi'?1:0,isi:{yatsi:1,aksam:.8,sabah:.35}[a]||0})};
