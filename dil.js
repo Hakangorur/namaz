@@ -2,7 +2,15 @@
 // İngilizcede ekrana düşen her yazı çizilmeden önce dil-en.js'teki karşılığıyla değişir. Karşılığı olmayan Türkçe kalır ve DILYOK'a yazılır.
 const DIL=(()=>{let s={};try{s=JSON.parse(localStorage.getItem('namaz-1')||'{}')}catch{}if(['tr','en','id','ar','ur','fa','de','az','bn','fr','ms','hi','sw','ha','ru'].includes(s.dil))return s.dil;const n=navigator.language||'tr';return s.il||/^tr/i.test(n)?'tr':/^(id|in)\b/i.test(n)?'id':/^ar\b/i.test(n)?'ar':/^ur\b/i.test(n)?'ur':/^(fa|prs)\b/i.test(n)?'fa':/^de\b/i.test(n)?'de':/^az\b/i.test(n)?'az':/^bn\b/i.test(n)?'bn':/^fr\b/i.test(n)?'fr':/^(ms|zsm)\b/i.test(n)?'ms':/^(hi)\b/i.test(n)?'hi':/^(sw)\b/i.test(n)?'sw':/^(ha)\b/i.test(n)?'ha':/^ru\b/i.test(n)?'ru':'en'})(),SAGS=DIL=='ar'||DIL=='ur'||DIL=='fa',
  DLK=()=>({en:'en-GB',id:'id-ID',ar:'ar-EG-u-ca-gregory-nu-latn',ur:'ur-PK-u-ca-gregory-nu-latn',fa:'fa-IR-u-ca-gregory-nu-latn',de:'de-DE',bn:'bn-BD-u-ca-gregory-nu-latn',fr:'fr-FR',ms:'ms-MY',hi:'hi-IN-u-ca-gregory-nu-latn',sw:'sw-KE',ha:'ha-NG',ru:'ru-RU'})[DIL]||'tr',DILYOK=new Set();
-const dilSec=d=>{if(d==DIL)return;S.dil=d;sakla();location.reload()};
+// Seçili dilin dosyaları (dilD) saklanır, öteki diller inmez. Adları 'namaz-dil' deposuna yazılır; sw.js yeni sürümü kurarken oradan okur
+const dilD=(d,a=typeof AYSIZ_!='undefined'&&AYSIZ_||d=='id'||d=='ms')=>d=='tr'?[]:[`dil-${d}.js`,...(a||d=='id'||d=='ms'?[]:[`ayet-${d}.js`])],
+ dilNot=async d=>{if(window.caches)await(await caches.open('namaz-dil')).put('dil-listesi',new Response(JSON.stringify(dilD(d))))},
+ // Yeni sürüm başa geçince seçili dilin dosyası eksikse bir kez istenir, istek sırasında saklanır
+ dilTam=async()=>{try{for(const f of dilD(DIL))if(!await caches.match(f))await fetch(f)}catch{}},
+ // Dil değişmeden önce dosyaları gelir. İnternet yoksa dil olduğu gibi kalır, altında nedeni yazar
+ dilVar=async f=>{const js=r=>r&&r.ok&&/javascript/.test(r.headers.get('content-type')||'');if(window.caches&&js(await caches.match(f).catch(()=>0)))return 1;const k=new AbortController,t=setTimeout(()=>k.abort(),3e4);try{const r=await fetch(f,{signal:k.signal});if(!js(r))return 0;await r.text();return 1}catch{return 0}finally{clearTimeout(t)}};
+const dilSec=async d=>{if(d==DIL)return;const s=$('a-di'),y=$('dily');y.hidden=true;s.disabled=true;const v=(await Promise.all(dilD(d).map(dilVar))).every(Boolean);s.disabled=false;if(!v){s.value=DIL;y.hidden=false;return}
+ await dilNot(d).catch(()=>{});S.dil=d;sakla();location.reload()};
 // Endonezya'da Kur'an metni taşıyan her yayın Bakanlık izni ister (PMA 44/2016, madde 1 ve 2). Dil Endonezce ise ya da telefon Endonezya'daysa
 // âyet taşıyan dosyalar (ayet.js, ayet-en.js, yasin.js, sure kayıtları) hiç istenmez, yerlerine ayet-id.js gelir
 // Kur'an metni için resmî onay isteyen ülkeler: Endonezya, Pakistan, Malezya (dunya-dili/KAYNAK-izin.md). Seçilen yer, telefonun saat dilimi ya da Endonezce

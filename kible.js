@@ -165,7 +165,7 @@ const kCiz=()=>{if(!pen||!kK)return;const yak=kg>.12;const r=renkler(),c=kK.c,az
  // ana ekrandaki küçük pencerede manzara biraz daha yakındır
  const sgv=kar(S0,Y0,cr,sr),ykv=kar(S0,Y0,-sr,cr),yk_=1.45-.45*kg,ile=[sy*cp*yk_,sp*yk_,cy*cp*yk_],is_=manAd(),ye=manAl(is_).hazir==2,ad=!ye&&man[kEl]?.hazir==2?kEl:is_,m=man[ad]||manAl(ad),hz=pen.h&&m.hazir==2;
  // hazır manzara yoksa eski çizim yarı ölçüde
- if(hz&&kEl!=ad){kOn=man[kEl]?.hazir==2?kEl:'';kEl=ad;kGec=kOn&&!still?0:1}const dw=hz&&yak?DKG:DKG/2,dh=hz&&yak?DKY:DKY/2;if(pen.w!=dw){pen.w=dw;gl.bindTexture(gl.TEXTURE_2D,pen.x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,dw,dh,0,gl.RGBA,gl.UNSIGNED_BYTE,null)}
+ if(hz&&kEl!=ad){kOn=man[kEl]?.hazir==2?kEl:'';kEl=ad;kGec=kOn&&!still?0:1}const kq=hf?Math.max(.45,Math.min(1,q/Q0)):1,dw=Math.round((hz&&yak?DKG:DKG/2)*kq),dh=Math.round((hz&&yak?DKY:DKY/2)*kq);if(pen.w!=dw){pen.w=dw;gl.bindTexture(gl.TEXTURE_2D,pen.x);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,dw,dh,0,gl.RGBA,gl.UNSIGNED_BYTE,null)}
  gl.bindFramebuffer(gl.FRAMEBUFFER,pen.f);gl.viewport(0,0,dw,dh);
  // vakit değişirken iki manzara birbirine erir
  const man_=a=>{man[a].t.forEach((x,i)=>{gl.activeTexture(gl.TEXTURE1+i);gl.bindTexture(gl.TEXTURE_2D,x)});gl.activeTexture(gl.TEXTURE0);pen.h.ciz({R:[dw,dh],T:T%900,sg:sgv,yk:ykv,ile,on:kon,gece:a=='yatsi'?1:0,isi:{yatsi:1,aksam:.8,sabah:.35}[a]||0})};
