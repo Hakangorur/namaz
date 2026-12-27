@@ -71,8 +71,21 @@ return[
 {g:'Oruç',ad:'Oruçluyken unutup yedim',k:tdK[m],n:{h:b.h,a:b.a,not:b.n}},
 {g:'Yemin',ad:'Yemin ettim, tutamadım',git:()=>telAc(['bas','yem'])}]},
 snSeh=()=>KLK.find(x=>x.ad=='Sehiv secdesi').a()[1];
+// İşte, okulda, uçakta: iki listenin de başına gelir. Dayanak: is-ucak/KAYNAK.md. T: Türkçe + Türkiye + Hanefî (Diyanet). Kaynağa bakmadan değiştirme.
+const DURY=T=>{const m=yolu(),{tdSor}=telAc,k=(t,K)=>T?t:K[m],ISARET=['Dönebiliyorsan kıbleye dön.','Rükûda başını eğ, secdede biraz daha fazla eğ.'];return[
+{g:'Yoğunken ve yoldayken',ad:'İşte ya da okuldayım, vakit bulamıyorum',k:k('Namazlar cem edilmek (birleştirilmek) suretiyle kılınabilir mi?',[['Nûru’l-îzâh','el-İhtiyâr','Buhârî 335 ve 597'],['Minhâc','Buhârî 335 ve 597'],['Kuleynî, el-Kâfî','Lum‘a','Men lâ yahduruhu’l-fakîh'],['Muhtasar-ı Halîl','Buhârî 335 ve 597'],['er-Ravdu’l-murbi‘','Delîlü’t-tâlib','Buhârî 335 ve 597']]),n:{s:'Namaza birkaç dakika ayırabilir misin?',c:[
+ ['Ayırabilirim',{h:'Vaktin azsa önce farzı kıl',a:['Mescit şart değil, temiz bir yer yeter.',m==2?'Nâfileye vaktin kalmıyorsa farzı kıl.':'Sünnete vaktin kalmıyorsa farzı kıl.'],not:[!m&&'Vitir vaciptir. Onu da yatsıdan sonra, imsaktan önce kıl.']}],
+ ['Ayıramıyorum',{h:'Önce kısa bir ara iste',a:['Öğretmeninden ya da iş yerindeki sorumludan birkaç dakika iste.','Molanı namaz vaktine denk getirmeye çalış.',...m==2?['Öğleyle ikindiyi gün batımına kadar arka arkaya kılabilirsin.','Akşamla yatsıyı gece yarısına kadar arka arkaya kılabilirsin.']:[]],
+  not:[T?'Diyanet’e göre sınav ya da ameliyat gibi önemli bir mazeret varsa iki namaz birleştirilebilir. Şartlarını 190’a sor.':m==4?'Bırakamayacağın önemli bir iş varsa öğleyle ikindiyi ya da akşamla yatsıyı birleştirebilirsin. '+tdSor('Hangi işlerin buna girdiğini öğren.'):m!=2&&tdSor('İşin yüzünden iki namazı kendiliğinden birleştirme.')]}],
+ ['Vakit çıktı, kılamadım',{h:'O namazı kaza et',a:['Fırsat bulunca hemen kaza et, sonraya bırakma.','Yarın için molanı namaz vaktine göre ayarla.']}]]}},
+{g:'Yoğunken ve yoldayken',ad:'Uçakta ya da otobüsteyim',k:k('Ulaşım araçlarında farz veya nafile namazlar kılınabilir mi?',[['Nûru’l-îzâh','el-İhtiyâr'],['Ravzatü’t-tâlibîn','Kifâyetü’l-ahyâr'],['Kuleynî, el-Kâfî','Men lâ yahduruhu’l-fakîh','Sistânî'],['Tehzîbü’l-Müdevvene','Muhtasar-ı Halîl'],['er-Ravdu’l-murbi‘','Delîlü’t-tâlib']]),n:{s:'Vakit çıkmadan inip namazını kılabilir misin?',c:[
+ ['Evet',{h:'İnince kıl',a:['İnince kıbleye dön, ayakta kıl.'],not:[T?'Diyanet’e göre yolculukta öğleyle ikindi, akşamla yatsı molada birleştirilebilir. Şartlarını 190’a sor.':m?'Yoldayken öğleyle ikindiyi, akşamla yatsıyı birleştirebilirsin. '+tdSor('Birleştirmenin şartları vardır.'):'Hanefî mezhebinde yolculuk için iki namaz birleştirilmez.']}],
+ ['Hayır',{s:'Ayakta durup secde edebileceğin bir yer var mı?',y:'Otobüsteysen önce şoförden kısa bir mola iste.',c:[
+  ['Var',{h:'Ayakta, kıbleye dönerek kıl',a:['Kıbleyi bir görevliye sor.','Rükûnu ve secdeni her zamanki gibi yap.','Araç yön değiştirirse sen de kıbleye dön.'],not:['Kemer ışığı yanarken ayağa kalkma.']}],
+  ['Yok',{h:'Oturduğun yerde kıl',a:[...ISARET,...m==1?['İnince bu namazı yeniden kıl.']:[]],not:[m==3&&tdSor('Bu namazı inince yeniden kılman gerekebilir.')]}]]}]]}}
+];};
 // Şimdi ne yapayım?: Namaz Hocası'nda. Türkçe, Türkiye ve Hanefî (Diyanet) seçiliyken DURUM, ötekilerde DURUM2. Seçimler kaydedilmez.
-const snVar=()=>true,trVar=()=>DIL=='tr'&&yolu()==0&&yerCc()=='TR',snD=()=>trVar()?DURUM:DURUM2();let snY=[];
+const snVar=()=>true,trVar=()=>DIL=='tr'&&yolu()==0&&yerCc()=='TR',snD=()=>{const T=trVar();return[...DURY(T),...T?DURUM:DURUM2()]};let snY=[];
 const snAd=L=>`<ol>${L.map(a=>`<li>${a}</li>`).join('')}</ol>`,snDg=(t,f)=>{const b=document.createElement('button');b.textContent=t;b.onclick=f;return b};
 const snGit=y=>{snY=y;snYaz();buzz(8)},snGeri=()=>snY.length?snGit(snY.slice(0,-1)):$('snd').close();
 const snYaz=()=>{const O=$('sno');O.replaceChildren();
@@ -82,7 +95,7 @@ const snYaz=()=>{const O=$('sno');O.replaceChildren();
  else{const T=trVar(),d=snD()[snY[0]];let n=d.n;for(const i of snY.slice(1))n=n.c[i][1];O.innerHTML=`<p class="yan">${d.ad}</p><h2 tabindex="-1">${n.s||n.h}</h2>`;
   if(n.s){if(n.y)O.insertAdjacentHTML('beforeend',`<p class="yan">${n.y}</p>`);n.c.forEach((c,i)=>O.append(snDg(c[0],()=>snGit([...snY,i]))))}
   else O.insertAdjacentHTML('beforeend',`${n.a?snAd(n.a):''}${n.sehiv?`<details><summary>Sehiv secdesi nasıl yapılır?</summary>${T?snAd(SEHIV_ADIM):snAd(snSeh().m)}${T?`<p class="yan">${SEHIV_NOT}</p>`:''}</details>`:''}${(n.not||[]).filter(Boolean).map(x=>`<p class="uy">${x}</p>`).join('')}${T?`<p class="kay">Kaynak: Diyanet Din İşleri Yüksek Kurulu, ${d.k} Bu bir hatırlatmadır, fetva değildir. Din görevlisi okumadı. Emin değilsen 190’ı ara.</p>`:telAc.tdKay(d.k).replace('"kcn"','"kay"')}`)}
- if(trVar()&&snY.length>2&&DURUM[snY[0]].g=='Yemin'&&!snY[1])O.querySelector('.kay').before(snDg('Keffâretini hesapla',()=>telAc(['bas','yem',0])));
+ if(trVar()&&snY.length>2&&snD()[snY[0]].g=='Yemin'&&!snY[1])O.querySelector('.kay').before(snDg('Keffâretini hesapla',()=>telAc(['bas','yem',0])));
  const b=snDg('Geri',snGeri);$('snk').replaceChildren(b);O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})};
 const snAc=()=>{if(!snVar())return;hKapa();geriAc('snd',()=>hocaAc());$('snd').showModal();snGit([])};
 $('snd').addEventListener('cancel',e=>{if(snY.length){e.preventDefault();snGeri()}});
