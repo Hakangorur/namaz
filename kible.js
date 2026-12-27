@@ -136,9 +136,15 @@ const kKonus=k=>{if(typeof anlat=='function'&&kSes!=k){kSes=k;anlat('k-'+k)}};
 // Kâbe sözleri: sayfa her açıldığında sıradaki gelir, açıkken değişmez. Kısa anlamdır, kaynakları defterdedir
 // KBZ (sözler) ayet.js’te durur
 let kBz=Math.floor(Math.random()*KBZ.length);
+// Kıble bulunup iki saniye kalınca alttaki âyet ya da hadis yerini tek dua cümlesine bırakır, sayfa kapanana kadar durur; telefon oynayınca geri gitmez.
+// Söz uygulamanın kendi duasıdır, bu yüzden altında kaynak yazmaz. Âyet ya da hadis okunabilsin diye sayfa açıldıktan sonraki ilk altı saniyede değişmez
+let kDuaT=0,kDuaB=0,kDuaV=0;
+const kDuaG=b=>{const s=performance.now();if(!b){kDuaB=0;return}kDuaB=kDuaB||s;if(kDuaV||s-kDuaB<2e3||s-kDuaT<6e3)return;kDuaV=1;const z=$('kbz'),y=()=>{if(kDuaV)z.innerHTML='<span class="kdua">Rabbim Beytullah’ı görmeyi, tavaf etmeyi nasip eylesin.</span>'};
+ if(still)return y();z.animate([{opacity:1},{opacity:0}],{duration:450}).finished.then(()=>{y();z.animate([{opacity:0},{opacity:1}],{duration:900,easing:'ease-out'})},()=>{})};
 const kYaz=()=>{if(!kK)return;const ac=kAcik(),q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
  const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam&&ac){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
  if(!ac){const y=kHal!='var'?'Kıble':tam?'Kıble önünde':a>140?'Arkanda':q>0?'Sağında':'Solunda',e=$('kiy');if(e.dataset.n!=y){e.textContent=e.dataset.n=y;$('kib').setAttribute('aria-label',/^K/.test(y)?y:'Kıble '+y.toLocaleLowerCase('tr'))}$('kib').classList.toggle('tam',!!kTam);return}
+ kDuaG(tam||kHal=='yok'&&gor);
  if(kHal=='var'){b=tam?'Kâbe-i Muazzama':gor?'Kâbe göründü':a>150?'Arkana dön':`${q>0?'Sağa':'Sola'} dön`;n=tam?'Kıblen burası, yüzün Beytullah’a dönük':gor?`Az daha ${q>0?'sağa':'sola'} dön`:kK.c&&kK.c[0]!='yıldız'&&Math.abs(fark(kK.y,kK.c[1]))<=65?kibYaz(kK):'Beytullah o yönde'}
  else if(kHal=='ara'){b='Beytullah’a yönel';n='Bismillah. Telefonu dik tut, yavaşça dön'}
  else if(kHal=='kalib'){b='Pusula uyanıyor';n='Telefonu havada 8 çizer gibi çevir'}
@@ -180,7 +186,7 @@ const yonBas=()=>{if(!yonVar())return;dinle();if(!YON.requestPermission||S.yon==
  const ilk=e=>{if(!S.il||$('ilk').open&&e.target.id!='ilt')return;removeEventListener('click',ilk,true);if(!izinli&&!kPus&&S.yon!==0)yonIste().catch(()=>{})};
  YON.requestPermission().then(r=>{if(r=='granted'){izinli=1;dinle()}else addEventListener('click',ilk,true)},()=>addEventListener('click',ilk,true))};
 const kAc=()=>{kK=kible();const il=IL.find(x=>x[0]==S.il)||IL[0],o=gokte(Date.now(),+il[1],+il[2]);kK.yuk=o.g[1]*DR;
- const canli=kCanli();kSes='';kv=0;kTam=0;if(!canli){kOff=null;kHam=null;kPus=0;kGor=0;kon=0;ky=-1.35;kp=kr=0;kHal='ara'}kBz=(kBz+1)%KBZ.length;$('kbz').innerHTML=`${KBZ[kBz][0]}<small>${KBZ[kBz][1]}</small>`;$('kb').showModal();document.body.classList.add('kib');
+ const canli=kCanli();kSes='';kv=0;kTam=0;if(!canli){kOff=null;kHam=null;kPus=0;kGor=0;kon=0;ky=-1.35;kp=kr=0;kHal='ara'}kDuaT=performance.now();kDuaB=kDuaV=0;kBz=(kBz+1)%KBZ.length;$('kbz').innerHTML=`${KBZ[kBz][0]}<small>${KBZ[kBz][1]}</small>`;$('kb').showModal();document.body.classList.add('kib');
  kKur();sesDurum();kick();
  if(canli)return kKonus('ara');
  const yok=x=>{kHal=x;if(typeof anlatSus=='function')anlatSus()},bek=()=>{if(!kAcik())return;dinle();clearTimeout(kBekT);kBekT=setTimeout(()=>{if(!kPus)yok('yok')},2500)};
