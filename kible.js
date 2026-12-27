@@ -136,10 +136,15 @@ const kKonus=k=>{if(typeof anlat=='function'&&kSes!=k){kSes=k;anlat('k-'+k)}};
 // Kâbe sözleri: sayfa her açıldığında sıradaki gelir, açıkken değişmez. Kısa anlamdır, kaynakları defterdedir
 // KBZ (sözler) ayet.js’te durur
 let kBz=Math.floor(Math.random()*KBZ.length);
-// Kıble bulunup iki saniye kalınca alttaki âyet ya da hadis yerini tek dua cümlesine bırakır, sayfa kapanana kadar durur; telefon oynayınca geri gitmez.
+// Kıble bulunup iki saniye kalınca alttaki âyet ya da hadis yerini bir dileğe bırakır; her bulunuşta sıradaki gelir, sayfa kapanana kadar durur; telefon oynayınca geri gitmez.
 // Söz uygulamanın kendi duasıdır, bu yüzden altında kaynak yazmaz. Âyet ya da hadis okunabilsin diye sayfa açıldıktan sonraki ilk altı saniyede değişmez
+// Örtüye tutunma yalnız Hanefî ve Şâfiî'de (kaynağı kabe-haritasi/KAYNAK.md). KDS: kaydı olan diller; dokunmadan ses çıkmaz
+const KDL=['Hacerülesved’e el sürmek nasip olsun inşallah.','Kâbe’nin örtüsüne tutunup dua etmek nasip olsun inşallah.','Beytullah’a yüz sürmek nasip olsun inşallah.'],KDS='tr en ar de fr id ms ru'.split(' ');let kDi=Math.floor(Math.random()*3);
+const kDuaYaz=z=>{do kDi=(kDi+1)%3;while(kDi==1&&yolu()>1);const i=kDi;if(!KDS.includes(DIL)){z.innerHTML=`<span class="kdua">${KDL[i]}</span>`;return}
+ z.innerHTML=`<button class="kdua" aria-pressed="false"><span>${KDL[i]}</span>${DSVG}</button><small hidden></small>`;const b=z.firstChild,n=z.lastChild,bit=x=>{b.setAttribute('aria-pressed','false');n.hidden=!x;n.textContent=x||''};
+ b.onclick=()=>{if(gCal)return gSus();buzz(8);if(typeof anlatSus=='function')anlatSus();const y=gCal=`dua-ses/1/kd-${i}-${DIL}.mp3`;b.setAttribute('aria-pressed','true');n.textContent='Yapay sesle okunur.';n.hidden=false;sesDurum(.4);gSes.onpause=()=>{gSes.onpause=null;bit()};gSes.src=y;gSes.play().catch(e=>{if(e.name!='AbortError'&&gCal==y){gSes.onpause=null;gSus();bit('İnternet gerekli')}})}};
 let kDuaT=0,kDuaB=0,kDuaV=0;
-const kDuaG=b=>{const s=performance.now();if(!b){kDuaB=0;return}kDuaB=kDuaB||s;if(kDuaV||s-kDuaB<2e3||s-kDuaT<6e3)return;kDuaV=1;const z=$('kbz'),y=()=>{if(kDuaV)z.innerHTML='<span class="kdua">Rabbim Beytullah’ı görmeyi, tavaf etmeyi nasip eylesin.</span>'};
+const kDuaG=b=>{const s=performance.now();if(!b){kDuaB=0;return}kDuaB=kDuaB||s;if(kDuaV||s-kDuaB<2e3||s-kDuaT<6e3)return;kDuaV=1;const z=$('kbz'),y=()=>{if(kDuaV)kDuaYaz(z)};
  if(still)return y();z.animate([{opacity:1},{opacity:0}],{duration:450}).finished.then(()=>{y();z.animate([{opacity:0},{opacity:1}],{duration:900,easing:'ease-out'})},()=>{})};
 const kYaz=()=>{if(!kK)return;const ac=kAcik(),q=-ky/DR,a=Math.abs(q),h=$('kbb'),p=$('kbp');let b,n='';const gor=a<(kGor?26:20);
  const tam=kHal=='var'&&(kTam?a<8:a<4.5);if(tam&&!kTam&&ac){buzz([60,50,60]);sesle('dol');kKonus('tam')}kTam=tam?1:0;kGor=gor?1:0;
@@ -192,7 +197,7 @@ const kAc=()=>{kK=kible();const il=IL.find(x=>x[0]==S.il)||IL[0],o=gokte(Date.no
  const yok=x=>{kHal=x;if(typeof anlatSus=='function')anlatSus()},bek=()=>{if(!kAcik())return;dinle();clearTimeout(kBekT);kBekT=setTimeout(()=>{if(!kPus)yok('yok')},2500)};
  if(!yonVar())yok('yok');else{kKonus('ara');if(YON.requestPermission)yonIste().then(r=>r=='denied'?yok('izin'):bek()).catch(()=>yok('izin'));else bek()}};
 $('kib').onclick=kAc;$('kbt').onclick=()=>$('kb').close();
-$('kb').addEventListener('close',()=>{clearTimeout(kBekT);document.body.classList.remove('kib');if(typeof anlatSus=='function')anlatSus();sesDurum();kick()});
+$('kb').addEventListener('close',()=>{gSus();clearTimeout(kBekT);document.body.classList.remove('kib');if(typeof anlatSus=='function')anlatSus();sesDurum();kick()});
 {const t=$('ktu');let sx=0,sz=0;t.onpointerdown=e=>{if(kPus)return;surX=sx=e.clientX;sz=e.timeStamp;kv=0;t.setPointerCapture(e.pointerId)};
  t.onpointermove=e=>{if(surX==null)return;if(kHal=='izin'&&Math.abs(e.clientX-sx)>3)kHal='yok';const g=-(e.clientX-sx)/t.clientWidth*.92;ky+=g;kv=.6*g/Math.max(.008,(e.timeStamp-sz)/1e3);sx=e.clientX;sz=e.timeStamp};t.onpointerup=t.onpointercancel=()=>{surX=null};
  addEventListener('keydown',e=>{if(kAcik()&&!kPus&&(e.key=='ArrowLeft'||e.key=='ArrowRight'))kv=e.key=='ArrowLeft'?-1.1:1.1})}
