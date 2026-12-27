@@ -18,7 +18,7 @@ const gcAdim=()=>{if(S.oz)return null;const n=S.n;
 // 112 satırı küçük ve en alttadır, kaldırılmaz (Hakan 26-27 Aralık: kısa ve nötr olsun, kimseyi zan altında bırakmasın; kendine zarar sözü yazılmaz)
 const GC112='Acil durumda 112’yi arayabilirsin.';
 // Türkiye dışında o ülkenin tek acil numarası (kime-ulke/acil.json, "can" alanı, iki yerden okundu). Listede olmayan ülkede numara yazılmaz
-const GCN={DE:'112',AT:'144',FR:'15',BE:'112',NL:'112',GB:'999',US:'911',ID:'119',MY:'999',IN:'112',PK:'1122',BD:'999',EG:'123',SA:'997',AE:'998',IR:'115',AZ:'112',MA:'15',DZ:'14'};
+const GCN={DE:'112',AT:'144',FR:'15',BE:'112',NL:'112',GB:'999',US:'911',AU:'000',ID:'119',MY:'999',IN:'112',PK:'1122',BD:'999',EG:'123',SA:'997',AE:'998',IR:'115',AZ:'112',MA:'15',DZ:'14'};
 const gcAcil=()=>{const c=yerCc(),n=c=='TR'?'112':GCN[c];
  return`<p class="gcy">${DIL=='tr'&&c=='TR'?GC112:n?`Acil durumda bu numarayı arayabilirsin: <bdi dir="ltr" translate="no">${n}</bdi>`:'Acil durumda bulunduğun yerin acil numarasını arayabilirsin.'}</p>`};
 const gcSes=new Audio();gcSes.preload='none';let gcGitti=0,gcNo=18;

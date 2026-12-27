@@ -11,7 +11,9 @@ const GUT='2026-12-10 2027-01-09 2027-02-08 2027-03-09 2027-04-08 2027-05-07 202
  // Türkçe kullanan ve Bosna-Hersek (Diyanet takvimine uyar) Türkiye listesini görür. Listede olmayan ülkede dilin ülkesi, o da yoksa ortak liste
  guKul=()=>{const c=yerCc();return DIL=='tr'||c=='TR'||c=='BA'?'TR':GUU[c]!=null?c:{ur:'PK',id:'ID',ms:'MY',hi:'IN'}[DIL]||''},
  // Pakistan, Hindistan, Bangladeş ve İran'da ay genellikle bir gün sonra başlar; ilan farklıysa kişi pencereden düzeltir (S.gk)
- guAy=()=>{const c=yerCc(),L=/^(ID|MY|BN|SG)$/.test(c)?GUM.slice():GUT.map(g=>/^(PK|IN|BD)$/.test(c)?guOt(g,1):g),k=S.gk&&S.gk[0]==c?S.gk[1]:0;if(c=='ID')L[0]='2026-12-10';return k?L.map(g=>guOt(g,k)):L},
+ guAy=()=>{const c=yerCc(),L=/^(ID|MY|BN|SG)$/.test(c)?GUM.slice():GUT.map(g=>/^(PK|IN|BD)$/.test(c)?guOt(g,1):g),k=S.gk&&S.gk[0]==c?S.gk[1]:0;if(c=='ID')L[0]='2026-12-10';
+  // Avustralya'da 2027 Ramazan Bayramı 10 Mart (avustralya/KAYNAK.md). Türkçe kullanan Diyanet tarihini görür: Türk camileri Türkiye'ye uyar
+  if(c=='AU'&&DIL!='tr')L[3]='2027-03-10';return k?L.map(g=>guOt(g,k)):L},
  guGenel='Kimi âlimler bu günü ayrıca kutlamayı uygun görmez.',
  guKadir=()=>['Âlimlerin kimi yirmi birinci, kimi yirmi yedinci gece der.','İmam Şâfiî’nin görüşü yirmi bir ya da yirmi üçüncü geceye yakındır.','','Mâlikî kitaplarına göre yeri yıldan yıla değişebilir.','Hanbelî kitaplarında en çok yirmi yedinci gece umulur.'][yolu()]||'',
  guBerat=k=>k=='EG'?'Mısır Fetva Kurumu bu geceyi ibadetle, gündüzünü oruçla geçirmeyi tavsiye eder.':yolu()==0?'Hanefî kitaplarında bu geceyi ibadetle geçirmek tavsiye edilir.':yolu()==4?'Hanbelî kitaplarında bu gecenin fazileti yazar, ona özel uzun namazlar ise asılsız sayılır.':'Bu geceye özel, belirlenmiş bir ibadet yoktur. Dua, istiğfar ve nafile namazla geçirilebilir.',
@@ -45,5 +47,5 @@ const gunKur=()=>{const c=yerCc(),k=guKul(),cf_=yolu()==2,L=guAy(),z=[c,k,yolu()
  // Bir güne düşen iki kayıttan gece önce gelir; Kurban arefesi gibi günler sırayla kalır
  G.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:(a[4]=='k'?0:1)-(b[4]=='k'?0:1));koy(G,HY)},
  // Türkiye takvimi dışında: hilâl ilanı farklıysa bir gün düzeltme satırı
- guDuz=()=>{const e=$('gudz');if(!e)return;const c=yerCc(),ac=guKul()!='TR'||/^(ID|MY|BN|SG|PK|IN|BD|IR)$/.test(c),k=S.gk&&S.gk[0]==c?S.gk[1]:0;e.hidden=!ac;$('gukn').textContent=(ac?'Tarihler hesapla yazıldı.':'Tarihler Diyanet takviminden.')+' Kandil, yazılan günün akşamı başlar.';$('gug').disabled=k<0;$('gui').disabled=k>0},
+ guDuz=()=>{const e=$('gudz');if(!e)return;const c=yerCc(),ac=guKul()!='TR'||/^(ID|MY|BN|SG|PK|IN|BD|IR|AU)$/.test(c),k=S.gk&&S.gk[0]==c?S.gk[1]:0;e.hidden=!ac;$('gukn').textContent=(ac&&!(c=='AU'&&DIL=='tr')?'Tarihler hesapla yazıldı.':'Tarihler Diyanet takviminden.')+(c=='AU'?' Avustralya’da camiler bayramı ayrı günlerde yapabilir, camine sor.':'')+' Kandil, yazılan günün akşamı başlar.';$('gug').disabled=k<0;$('gui').disabled=k>0},
  guKay=n=>{const c=yerCc(),k=S.gk&&S.gk[0]==c?S.gk[1]:0,y=Math.max(-1,Math.min(1,k+n));S.gk=y?[c,y]:0;buzz(8);sakla();ui();guYaz();$('gun').onclick()};
