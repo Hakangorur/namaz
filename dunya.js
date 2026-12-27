@@ -8,7 +8,9 @@ const DUN=(()=>{
   // Kurumun yayımladığı tablolara bakılarak bulunan ölçü: [imsak açısı, yatsı açısı, Hanefî ikindisi, altı vakte eklenen dakika]. Karşılaştırma KAYNAK-ulkeler.md içinde
   OLC={jakim:[18,18,0,[2,-1,3,2,3,2]],muis:[20,18,0,[1,1,2,1,1,1]],ifb:[18,18,1,[2,0,2,0,2,1]],uzb:[15,15,1,[-2,0,5,1,2,0]],riyaset:[18,16,0,[0,-7,1,0,5,0]],qmi:[16,15,1,[0,0,0,0,0,0]],
    // Kaynak ve ölçümler: resmi-vakit/KAYNAK.md
-   iraq:[18,17,0,[0,-2,5,3,4,0]],syria:[18,17,0,[0,0,1,0,2,0]],libya:[18,18,0,[-2,-1,4,0,4,1]]},
+   iraq:[18,17,0,[0,-2,5,3,4,0]],syria:[18,17,0,[0,0,1,0,3,0]],libya:[18,18,0,[-2,-1,4,0,5,1]]},
+  // Irak'ın kuzeyinde (Kerkük, Tuzhurmatu, Hânekîn, Musul) cetveller akşamı 2 dakika daha geç yazar
+  KUZ=(a,k,j)=>a=='iraq'&&j==4&&+k[1]>34?2:0,
   // Kurumu tek olmayan yerde bölgede yaygın ölçü; Diyanet tablosunu resmen kullanan kurum
   VAR={IN:'k',AF:'k'},ORT={AT:'Avusturya İslam Cemaati (İGGÖ), Diyanet tablosu'},
   // Diyanet'in yatsı açısını 16 derece aldığı ülkeler, ötekilerde 17 (tablolarından okunmuş)
@@ -56,7 +58,7 @@ const DUN=(()=>{
  KY={},kayip=(a,k)=>{const n=a+(+k[1]).toFixed(1);return KY[n]??=(()=>{const r=DNK.standardTimes({lat:+k[1],lon:+k[2],tz:k[3].tz,date:{year:2026,month:k[1]<0?12:6,day:21},convention:STD[a]});return!r.times||!sirali(SIRA.map(i=>+r.times[i].instant))})()},
  hesap=(k,g)=>{const y=g.getFullYear(),m=g.getMonth(),d=g.getDate();
   if(!hazir(k)){const p=adhan.CalculationMethod.Turkey(),b=e=>{const v=new adhan.PrayerTimes(new adhan.Coordinates(e,+k[2]),new Date(y,m,d,12),p);return SIRA.map(a=>+v[a])},v=b(+k[1]);return sirali(v)?v:b(k[1]<0?-45:45)}
-  const a=kod(k),as=k[3].as&&!(VAR[k[3].cc]&&yolu()>0);let t=null;try{if(OLC[a]){const[f,i,h,e]=OLC[a],p=adhan.CalculationMethod.Other();p.fajrAngle=f;p.ishaAngle=i;if(h||as&&!TEKIK.includes(a))p.madhab=adhan.Madhab.Hanafi;const v=new adhan.PrayerTimes(new adhan.Coordinates(+k[1],+k[2]),new Date(y,m,d,12),p);t=Object.fromEntries(SIRA.map((x,j)=>[x,+v[x]+e[j]*6e4]))}
+  const a=kod(k),as=k[3].as&&!(VAR[k[3].cc]&&yolu()>0);let t=null;try{if(OLC[a]){const[f,i,h,e]=OLC[a],p=adhan.CalculationMethod.Other();p.fajrAngle=f;p.ishaAngle=i;if(h||as&&!TEKIK.includes(a))p.madhab=adhan.Madhab.Hanafi;const v=new adhan.PrayerTimes(new adhan.Coordinates(+k[1],+k[2]),new Date(y,m,d,12),p);t=Object.fromEntries(SIRA.map((x,j)=>[x,+v[x]+(e[j]+KUZ(a,k,j))*6e4]))}
    else if(STD[a]){const r=DNK.standardTimes({lat:+k[1],lon:+k[2],tz:k[3].tz,date:{year:y,month:m+1,day:d},convention:STD[a],asr:as?'hanafi':undefined});t=r.times&&Object.fromEntries(SIRA.map(i=>[i,r.times[i].instant]))}
    else if(a!='d')t=DNK.candidateInstants(yerle(a,k),y,m,d,1,{asr:k[3].as?'hanafi':undefined})}catch(e){console.warn(e)}
   const v=t&&SIRA.map(i=>Math.round(+t[i]/6e4)*6e4);
