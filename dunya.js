@@ -2,11 +2,13 @@
 // Hesap: mihrab-methods (MPL-2.0), dunya/cekirdek.js ve ülke dosyaları. Şehirler: GeoNames (CC BY 4.0), dunya/sehirler.txt; nasıl üretildiği dunya/KAYNAK.md içinde.
 // Yer kaydı S.yer ve ikinci şehir S.iyer: [ad, enlem, boylam, saat dilimi, ülke, hesap, geç ikindi]. IL listesine [ad, enlem, boylam, {tz,cc,k,as}] olarak girer.
 const DUN=(()=>{
- const KUR={SA:'saudi',EG:'egypt',AE:'uae',QA:'qatar',KW:'kuwait',OM:'oman',JO:'jordan',MA:'morocco',EH:'morocco',DZ:'algeria',TN:'tunisia',IR:'tehran',PK:'banuri',ID:'indonesia',BN:'brunei',MV:'maldives',LK:'srilanka',KZ:'kazakhstan',AL:'albania',BG:'bulgaria',NO:'norway',SJ:'norway',MY:'jakim',SG:'muis',BD:'ifb',UZ:'uzb',BA:'riyaset',AZ:'qmi'},
-  AD={saudi:'Suudi Arabistan, Ümmülkurâ takvimi',egypt:'Mısır Harita Kurumu',uae:'BAE Evkaf Kurumu',qatar:'Katar Takvim Evi',kuwait:'Kuveyt Evkaf Bakanlığı',oman:'Umman Evkaf Bakanlığı',jordan:'Ürdün Evkaf Bakanlığı',morocco:'Fas Evkaf Bakanlığı',algeria:'Cezayir Din İşleri Bakanlığı',tunisia:'Tunus Meteoroloji Enstitüsü',tehran:'Tahran Jeofizik Enstitüsü',banuri:'Câmia Binnûrî Town, Karaçi',indonesia:'Endonezya Din İşleri Bakanlığı',brunei:'Brunei Din İşleri Bakanlığı',maldives:'Maldivler İslam İşleri Bakanlığı',srilanka:'Sri Lanka Âlimler Birliği',kazakhstan:'Kazakistan Dinî İdaresi',albania:'Arnavutluk Müslüman Topluluğu',bulgaria:'Bulgaristan Başmüftülüğü',norway:'Norveç İslam Konseyi',jakim:'Malezya İslami Kalkınma Dairesi (JAKIM) ölçüsü',muis:'Singapur İslam Dini Konseyi (MUIS) ölçüsü',ifb:'Bangladeş İslam Vakfı ölçüsü',uzb:'Özbekistan Müslümanları İdaresi ölçüsü',riyaset:'Bosna-Hersek İslam Birliği ölçüsü',qmi:'Kafkas Müslümanları İdaresi ölçüsü',d:'Diyanet, dünya takvimi',m:'Dünya İslam Birliği',i:'Kuzey Amerika İslam Cemiyeti (ISNA)',k:'Karaçi İslam Üniversitesi'},
+ const KUR={SA:'saudi',EG:'egypt',AE:'uae',QA:'qatar',KW:'kuwait',OM:'oman',JO:'jordan',MA:'morocco',EH:'morocco',DZ:'algeria',TN:'tunisia',IR:'tehran',PK:'banuri',ID:'indonesia',BN:'brunei',MV:'maldives',LK:'srilanka',KZ:'kazakhstan',AL:'albania',BG:'bulgaria',NO:'norway',SJ:'norway',MY:'jakim',SG:'muis',BD:'ifb',UZ:'uzb',BA:'riyaset',AZ:'qmi',IQ:'iraq',SY:'syria',LY:'libya'},
+  AD={saudi:'Suudi Arabistan, Ümmülkurâ takvimi',egypt:'Mısır Harita Kurumu',uae:'BAE Evkaf Kurumu',qatar:'Katar Takvim Evi',kuwait:'Kuveyt Evkaf Bakanlığı',oman:'Umman Evkaf Bakanlığı',jordan:'Ürdün Evkaf Bakanlığı',morocco:'Fas Evkaf Bakanlığı',algeria:'Cezayir Din İşleri Bakanlığı',tunisia:'Tunus Meteoroloji Enstitüsü',tehran:'Tahran Jeofizik Enstitüsü',banuri:'Câmia Binnûrî Town, Karaçi',indonesia:'Endonezya Din İşleri Bakanlığı',brunei:'Brunei Din İşleri Bakanlığı',maldives:'Maldivler İslam İşleri Bakanlığı',srilanka:'Sri Lanka Âlimler Birliği',kazakhstan:'Kazakistan Dinî İdaresi',albania:'Arnavutluk Müslüman Topluluğu',bulgaria:'Bulgaristan Başmüftülüğü',norway:'Norveç İslam Konseyi',jakim:'Malezya İslami Kalkınma Dairesi (JAKIM) ölçüsü',muis:'Singapur İslam Dini Konseyi (MUIS) ölçüsü',ifb:'Bangladeş İslam Vakfı ölçüsü',uzb:'Özbekistan Müslümanları İdaresi ölçüsü',riyaset:'Bosna-Hersek İslam Birliği ölçüsü',qmi:'Kafkas Müslümanları İdaresi ölçüsü',iraq:'Irak Sünnî Vakıf Divanı ölçüsü',syria:'Suriye Evkaf Bakanlığı ölçüsü',libya:'Libya Evkaf Kurumu ölçüsü',d:'Diyanet, dünya takvimi',m:'Dünya İslam Birliği',i:'Kuzey Amerika İslam Cemiyeti (ISNA)',k:'Karaçi İslam Üniversitesi'},
   STD={m:'mwl',i:'isna',k:'karachi'},
   // Kurumun yayımladığı tablolara bakılarak bulunan ölçü: [imsak açısı, yatsı açısı, Hanefî ikindisi, altı vakte eklenen dakika]. Karşılaştırma KAYNAK-ulkeler.md içinde
-  OLC={jakim:[18,18,0,[2,-1,3,2,3,2]],muis:[20,18,0,[1,1,2,1,1,1]],ifb:[18,18,1,[2,0,2,0,2,1]],uzb:[15,15,1,[-2,0,5,1,2,0]],riyaset:[18,16,0,[0,-7,1,0,5,0]],qmi:[16,15,1,[0,0,0,0,0,0]]},
+  OLC={jakim:[18,18,0,[2,-1,3,2,3,2]],muis:[20,18,0,[1,1,2,1,1,1]],ifb:[18,18,1,[2,0,2,0,2,1]],uzb:[15,15,1,[-2,0,5,1,2,0]],riyaset:[18,16,0,[0,-7,1,0,5,0]],qmi:[16,15,1,[0,0,0,0,0,0]],
+   // Kaynak ve ölçümler: resmi-vakit/KAYNAK.md
+   iraq:[18,17,0,[0,-2,5,3,4,0]],syria:[18,17,0,[0,0,1,0,2,0]],libya:[18,18,0,[-2,-1,4,0,4,1]]},
   // Kurumu tek olmayan yerde bölgede yaygın ölçü; Diyanet tablosunu resmen kullanan kurum
   VAR={IN:'k',AF:'k'},ORT={AT:'Avusturya İslam Cemaati (İGGÖ), Diyanet tablosu'},
   // Diyanet'in yatsı açısını 16 derece aldığı ülkeler, ötekilerde 17 (tablolarından okunmuş)
@@ -19,7 +21,12 @@ const DUN=(()=>{
  const ofs=(z,x)=>{if(x>=Date.UTC(2026,8,20,1)&&/Casablanca|El_Aaiun/.test(z))return 0;const n=z+Math.floor(x/9e5);if(n in OF)return OF[n];
   const f=DF[z]||(DF[z]=new Intl.DateTimeFormat('en-US',{timeZone:z,year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',hourCycle:'h23'})),p={};for(const y of f.formatToParts(new Date(x)))p[y.type]=+y.value;
   return OF[n]=Date.UTC(p.year,p.month-1,p.day,p.hour%24,p.minute)-Math.floor(x/6e4)*6e4};
- const kod=k=>{const m=k[3].k;return m&&(m=='d'||STD[m]&&Math.abs(k[1])<66)?m:KUR[k[3].cc]||VAR[k[3].cc]||'d'},yap=y=>[y[0],y[1],y[2],{tz:y[3],cc:y[4],k:y[5]||'',as:(y[6]??(VAR[y[4]]&&!y[5]))?1:0}];
+ // Erbil, Duhok, Süleymaniye ve Halepçe'nin ayrı Evkaf Bakanlığı ve ayrı takvimi var; sınır boylam, enlem noktalarıyla yaklaşık çizilir
+ const KBS=[[42.3,36.9],[43.05,36.7],[43.45,36.5],[43.75,36.25],[43.85,35.95],[44.35,35.75],[44.6,35.6],[44.75,35.2],[45.05,34.85],[45.2,34.5],[46.5,34.5]],
+  kbol=k=>{if(k[3].cc!='IQ')return false;const x=+k[2],i=KBS.findIndex(p=>x<p[0]);if(i<1)return false;const[a,b]=KBS[i-1],[c,d]=KBS[i];return+k[1]>b+(d-b)*(x-a)/(c-a)},
+  // Bulunulan yerin kurumu; yoksa boş
+  kur=k=>kbol(k)?'':KUR[k[3].cc]||'';
+ const kod=k=>{const m=k[3].k;return m&&(m=='d'||STD[m]&&Math.abs(k[1])<66)?m:kur(k)||VAR[k[3].cc]||'d'},yap=y=>[y[0],y[1],y[2],{tz:y[3],cc:y[4],k:y[5]||'',as:(y[6]??(VAR[y[4]]&&!y[5]))?1:0}];
  // Kurumun dosyası: bir kez iner, sonra çevrimdışı durur
  const ist={},js=s=>ist[s]||(ist[s]=new Promise((o,h)=>{const e=document.createElement('script');e.src=s;e.onload=o;e.onerror=()=>{delete ist[s];e.remove();h(Error(s))};document.head.append(e)}));
  const gerek=k=>{const a=kod(k);return AD[a]&&a.length>1&&!OLC[a]?a:''},hazir=k=>typeof DNK!='undefined'&&(!gerek(k)||DNK.isLoaded(gerek(k)));
@@ -49,7 +56,7 @@ const DUN=(()=>{
  KY={},kayip=(a,k)=>{const n=a+(+k[1]).toFixed(1);return KY[n]??=(()=>{const r=DNK.standardTimes({lat:+k[1],lon:+k[2],tz:k[3].tz,date:{year:2026,month:k[1]<0?12:6,day:21},convention:STD[a]});return!r.times||!sirali(SIRA.map(i=>+r.times[i].instant))})()},
  hesap=(k,g)=>{const y=g.getFullYear(),m=g.getMonth(),d=g.getDate();
   if(!hazir(k)){const p=adhan.CalculationMethod.Turkey(),b=e=>{const v=new adhan.PrayerTimes(new adhan.Coordinates(e,+k[2]),new Date(y,m,d,12),p);return SIRA.map(a=>+v[a])},v=b(+k[1]);return sirali(v)?v:b(k[1]<0?-45:45)}
-  const a=kod(k),as=k[3].as&&!(VAR[k[3].cc]&&yolu()>0);let t=null;try{if(OLC[a]){const[f,i,h,e]=OLC[a],p=adhan.CalculationMethod.Other();p.fajrAngle=f;p.ishaAngle=i;if(h)p.madhab=adhan.Madhab.Hanafi;const v=new adhan.PrayerTimes(new adhan.Coordinates(+k[1],+k[2]),new Date(y,m,d,12),p);t=Object.fromEntries(SIRA.map((x,j)=>[x,+v[x]+e[j]*6e4]))}
+  const a=kod(k),as=k[3].as&&!(VAR[k[3].cc]&&yolu()>0);let t=null;try{if(OLC[a]){const[f,i,h,e]=OLC[a],p=adhan.CalculationMethod.Other();p.fajrAngle=f;p.ishaAngle=i;if(h||as&&!TEKIK.includes(a))p.madhab=adhan.Madhab.Hanafi;const v=new adhan.PrayerTimes(new adhan.Coordinates(+k[1],+k[2]),new Date(y,m,d,12),p);t=Object.fromEntries(SIRA.map((x,j)=>[x,+v[x]+e[j]*6e4]))}
    else if(STD[a]){const r=DNK.standardTimes({lat:+k[1],lon:+k[2],tz:k[3].tz,date:{year:y,month:m+1,day:d},convention:STD[a],asr:as?'hanafi':undefined});t=r.times&&Object.fromEntries(SIRA.map(i=>[i,r.times[i].instant]))}
    else if(a!='d')t=DNK.candidateInstants(yerle(a,k),y,m,d,1,{asr:k[3].as?'hanafi':undefined})}catch(e){console.warn(e)}
   const v=t&&SIRA.map(i=>Math.round(+t[i]/6e4)*6e4);
@@ -60,7 +67,7 @@ const DUN=(()=>{
    return a=='norway'?v:ikindi(k,v,y,m,d)}
   return ikindi(k,yuksek(k,y,m,d),y,m,d)};
  // Mıknatıs sapması, derece: WMM2025 (küçük küresel harmonik hesap), yalnız Türkiye dışında
- return{IST,TEL,TELB,KUR,AD,STD,VAR,ORT,TEKIK,nor,ofs,kod,yap,yukle,hazir,hesap,diy,gunes,boyl,
+ return{IST,TEL,TELB,KUR,kur,kbol,AD,STD,VAR,ORT,TEKIK,nor,ofs,kod,yap,yukle,hazir,hesap,diy,gunes,boyl,
   tz:k=>k&&k[3]?k[3].tz:IST,
   // Kişi o yerin saatinde mi (telefonun saat dilimi aynı mı)
   orada:k=>nor(DUN.tz(k))==nor(TEL),
