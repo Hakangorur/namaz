@@ -27,7 +27,7 @@ const byUl=L=>`<ul class="byl">${L.map(x=>`<li>${x}</li>`).join('')}</ul>`,byKat
  // Tekbirin sözü. Şâfiî'de baştaki tekbir üçtür, Caferî'de sonuna hamd sözü eklenir
  byTek=(kur)=>{const y=yolu(),b=y==1?BYS:['','',''],c=y!=2?[]:kur?[BYC.r,BYC.k]:[BYC.r];return okuma([b[0]+BYT.a+c.map(x=>x[0]).join(''),`<span>${b[1]+BYT.o}</span>${c.map(x=>`, <span>${x[1]}</span>`).join('')}`,`<span>${b[2]+BYT.m}</span>${c.map(x=>` <span>${x[2]}</span>`).join('')}`])},
  byTes=()=>byKat('Teşrik tekbiri',`<p>${BYH[yolu()]}</p>${byTek(1)}${/[124]/.test(yolu())?'<p class="kcn">Hacda olan için vakti farklıdır.</p>':''}`),
- byNam=g=>{const[y,m,d]=g.split('-').map(Number),N=BYN[yolu()];return byKat('Bayram namazı',`<p>${N[0]}</p>${byUl(['İki rekâttır. Ezan ve kamet okunmaz.',N[1],N[2],'Namazdan sonra hutbe okunur.'])}<p><span>Güneşin doğuşu: ${saat(hesapla(S.il,new Date(y,m-1,d,12))[1])}.</span> <span>Namaz, güneş biraz yükselince kılınır. Saatini caminden öğren.</span></p>`)},
+ byNam=g=>{const[y,m,d]=g.split('-').map(Number),N=BYN[yolu()];return byKat('Bayram namazı',`<p>${N[0]}</p>${byUl(['İki rekâttır. Ezan ve kamet okunmaz.',N[1],N[2],'Namazdan sonra hutbe okunur.'])}<p><span>Bayram sabahı güneşin doğuşu: ${saat(hesapla(S.il,new Date(y,m-1,d,12))[1])}.</span> <span>Namaz, güneş biraz yükselince kılınır. Saatini caminden öğren.</span></p>`)},
  // Günün işleri. ad: gunler.js'teki ad, k: kaçıncı gün, g: o günün tarihi
  gYap=(ad,k,g)=>{const y=yolu(),s=y==2?'Gusül almak müstehaptır.':'Gusül al, güzel koku sürün, en güzel elbiseni giy.',d=y==2?[]:['Namazdan mümkünse başka bir yoldan dön.'],t='“Allah bizden de sizden de kabul etsin” diyerek bayramlaş.',f='Fitreni vermediysen bayram namazından önce ver.',yr=guOt(g,1);
   if(ad=='Ramazan Bayramı arefesi')return byUl([f])+byNam(yr);
@@ -44,4 +44,4 @@ const byUl=L=>`<ul class="byl">${L.map(x=>`<li>${x}</li>`).join('')}</ul>`,byKat
  gEk=(g,v)=>{const y=yolu(),L=gnl(),t=(ad,n=0)=>L.some(x=>x[1]==ad&&guFark(x[0],g)==n),b=L.find(x=>x[1]=='Kurban Bayramı'&&guFark(g,x[0])>=-1&&guFark(g,x[0])<=3),k=b?guFark(g,b[0]):9;
   if(v==0)return t('Ramazan Bayramı')||t('Kurban Bayramı')?'Bayramın mübarek olsun.':'';
   if(v==1)return b&&(y==2?k>=0&&k<=1:y==3?k>=0&&k<=2:1)?'Farzdan sonra teşrik tekbirini unutma.':'';
-  if(v==3){if(y!=2&&t('Kurban Bayramı arefesi',1))return'Yarın arefe, oruç tavsiye edilir.';if(y!=2&&t('Aşure günü',2))return'Aşure orucuna yarın başlanabilir.';const n=L.find(x=>x[0]==g&&x[4]=='k'&&!x[5]?.z);return n?`Bu gece ${n[5]?.h||n[1]}.`:''}return''};
+  if(v==3){if(y!=2&&t('Kurban Bayramı arefesi',1))return'Yarın arefe, hacda olmayanlara oruç tavsiye edilir.';if(y!=2&&t('Aşure günü',2))return'Aşure orucuna yarın başlanabilir.';const n=L.find(x=>x[0]==g&&x[4]=='k'&&!x[5]?.z);return n?`Bu gece ${n[5]?.h||n[1]}.`:''}return''};
