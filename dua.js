@@ -7,7 +7,7 @@ const DAD=["Bağışlanmak için","Dünya ve âhiret iyiliği","Doğru yolda kal
 // Adın bu başlıkta başka görünmesi: Buhârî 3371 iki başlıkta da var
 const dAd=i=>i==7&&DGR[dG]?.[0]=='Nazar, bela, kaza'?'Nazardan korunmak':DAD[i],
 // Adın altındaki kısa kaynak: kaynak satırının ilk cümlesi, seçilen dilde
- dKay=i=>i==22?'Sahîfe-i Seccâdiyye, 24. dua':ceviri(DUA[i][3]).split(/(?<=[.。।۔])\s/)[0].replace(/[.।۔]$/,''),
+ dKay=i=>i==22?'Sahîfe-i Seccâdiyye, 24. dua':ceviri(DUA[i][3]).match(/^[^]*?[.。।۔](?=\s)|^[^]*/)[0].replace(/[.।۔]$/,''),
 // Üç ve daha çok duası olan başlık önce içindekileri gösterir (dI -1), azı doğrudan açılır
  dIlk=()=>dL().length>2?-1:0;
 // dG: açık başlık (-1 giriş ekranı), dI: başlığın içindeki sıra, dGir: listeden seçilen sıra, Geri oradan listeye döner
