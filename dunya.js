@@ -13,7 +13,7 @@ const DUN=(()=>{
   D16='AT BA BE BY CA CH CN CZ DE DK EE FI FR GB GL HR HU IE IS IT KZ LI LT LU LV MD MN NL NO PL RO RS RU SE SI SK UA US'.split(' '),
   // Bu kurumların listesinde yerler dakika farkıyla durur, enlemi gerçek değildir: yalnız boylama bakılır
   BOY=['kuwait','albania','bulgaria'],TEKIK=['kazakhstan','jakim','muis','ifb','uzb','riyaset','qmi'],
-  IST='Europe/Istanbul',TEL=Intl.DateTimeFormat().resolvedOptions().timeZone||IST,DF={},OF={},NR={};
+  IST='Europe/Istanbul',TELB=Intl.DateTimeFormat().resolvedOptions().timeZone,TEL=TELB||IST,DF={},OF={},NR={};
  const nor=z=>{if(z in NR)return NR[z];try{NR[z]=new Intl.DateTimeFormat('en',{timeZone:z}).resolvedOptions().timeZone}catch{NR[z]=z}return NR[z]};
  // Bir andaki saat farkı, ms. Fas 20 Eylül 2026'da kalıcı olarak GMT'ye döndü; eski telefonların listesinde bu yok
  const ofs=(z,x)=>{if(x>=Date.UTC(2026,8,20,1)&&/Casablanca|El_Aaiun/.test(z))return 0;const n=z+Math.floor(x/9e5);if(n in OF)return OF[n];
@@ -60,7 +60,7 @@ const DUN=(()=>{
    return a=='norway'?v:ikindi(k,v,y,m,d)}
   return ikindi(k,yuksek(k,y,m,d),y,m,d)};
  // Mıknatıs sapması, derece: WMM2025 (küçük küresel harmonik hesap), yalnız Türkiye dışında
- return{IST,TEL,KUR,AD,STD,VAR,ORT,TEKIK,nor,ofs,kod,yap,yukle,hazir,hesap,diy,gunes,boyl,
+ return{IST,TEL,TELB,KUR,AD,STD,VAR,ORT,TEKIK,nor,ofs,kod,yap,yukle,hazir,hesap,diy,gunes,boyl,
   tz:k=>k&&k[3]?k[3].tz:IST,
   // Kişi o yerin saatinde mi (telefonun saat dilimi aynı mı)
   orada:k=>nor(DUN.tz(k))==nor(TEL),

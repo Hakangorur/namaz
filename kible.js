@@ -177,7 +177,7 @@ const YON=window.DeviceOrientationEvent,yonVar=()=>YON&&navigator.maxTouchPoints
 const dinle=()=>{for(const a of['deviceorientation','deviceorientationabsolute']){removeEventListener(a,pusula);addEventListener(a,pusula)}};
 const yonIste=()=>YON.requestPermission().then(r=>{dinle();if(r=='granted')S.yon=izinli=1;else if(r=='denied')S.yon=0;sakla();return r});
 const yonBas=()=>{if(!yonVar())return;dinle();if(!YON.requestPermission||S.yon===0)return;
- const ilk=()=>{removeEventListener('click',ilk,true);if(!izinli&&!kPus&&S.yon!==0)yonIste().catch(()=>{})};
+ const ilk=e=>{if(!S.il||$('ilk').open&&e.target.id!='ilt')return;removeEventListener('click',ilk,true);if(!izinli&&!kPus&&S.yon!==0)yonIste().catch(()=>{})};
  YON.requestPermission().then(r=>{if(r=='granted'){izinli=1;dinle()}else addEventListener('click',ilk,true)},()=>addEventListener('click',ilk,true))};
 const kAc=()=>{kK=kible();const il=IL.find(x=>x[0]==S.il)||IL[0],o=gokte(Date.now(),+il[1],+il[2]);kK.yuk=o.g[1]*DR;
  const canli=kCanli();kSes='';kv=0;kTam=0;if(!canli){kOff=null;kHam=null;kPus=0;kGor=0;kon=0;ky=-1.35;kp=kr=0;kHal='ara'}kBz=(kBz+1)%KBZ.length;$('kbz').innerHTML=`${KBZ[kBz][0]}<small>${KBZ[kBz][1]}</small>`;$('kb').showModal();document.body.classList.add('kib');
