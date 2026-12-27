@@ -91,6 +91,7 @@ const snGit=y=>{snY=y;snYaz();buzz(8)},snGeri=()=>snY.length?snGit(snY.slice(0,-
 const snYaz=()=>{const O=$('sno');O.replaceChildren();
  if(!snY.length){O.innerHTML='<h2 tabindex="-1">Şimdi ne yapayım?</h2><p class="yan">Başına geleni seç. Namazdayken telefona bakma, namazdan sonra ya da önceden oku.</p>';let g='';
   snD().forEach((d,i)=>{if(d.g!=g){g=d.g;const h=document.createElement('h3');h.textContent=g;O.append(h)}O.append(snDg(d.ad,d.git||(()=>snGit([i]))))});
+  if(krVar()){const h=document.createElement('h3');h.textContent='Karar verirken';O.append(h,snDg('Hayırlı karar',()=>krAc()))}
   O.insertAdjacentHTML('beforeend',!trVar()?`<p class="kay">${MEZC[yolu()]}<br>${telAc.tdSor('Durumun burada yoksa bir bilene danış.')}<br>Metni henüz bir din görevlisi okumadı.</p>`:'<p class="kay">Cevaplar Diyanet’in yayımladığı fetvalardan kısaltıldı, Hanefî ölçüsüdür. Din görevlisi okumadı. Durumun burada yoksa 190’ı ara.</p>')}
  else{const T=trVar(),d=snD()[snY[0]];let n=d.n;for(const i of snY.slice(1))n=n.c[i][1];O.innerHTML=`<p class="yan">${d.ad}</p><h2 tabindex="-1">${n.s||n.h}</h2>`;
   if(n.s){if(n.y)O.insertAdjacentHTML('beforeend',`<p class="yan">${n.y}</p>`);n.c.forEach((c,i)=>O.append(snDg(c[0],()=>snGit([...snY,i]))))}
