@@ -5,6 +5,7 @@ const DAD=["Bağışlanmak için","Dünya ve âhiret iyiliği","Doğru yolda kal
  // KURAL (Hakan, 26 Aralık): şairin ya da hocanın kendi dilindeki duası yalnız o dilde çıkar. Hadis duaları ve kendi sözlerimiz her dilde vardır
  /* ikinci kaynağı bulunana kadar gizli: Elmalılı, Ensârî, İkbal */TEKK=[23,24,25],DDL={23:'tr',24:'fa',25:'ur'},DGR=[["Gün içinde",[32,33,34,35,36,37]],["Kendim",[1,0,19,2,4,5]],["Ailem ve sevdiklerim",[6,12,13,7,3]],["Hastalar",[8,11]],["Dert, borç, sıkıntı",[18,10,31,9]],["Nazar, bela, kaza",[7,16,17,15]],["Vefat edenlerimiz",[14,20,21,22]],...DHG].map(([a,L])=>[a,L.filter(i=>DUA[i]&&!TEKK.includes(i)&&(!DDL[i]||DDL[i]==DIL)&&!(CFYOK&&i==22))]).filter(x=>x[1].length);
 // Adın bu başlıkta başka görünmesi: Buhârî 3371 iki başlıkta da var
+DUA[7]&&(DUA[7][5]='<span>Peygamber Efendimiz (s.a.v.), torunları Hasan ile Hüseyin’in korunması için bu sözlerle dua ederdi.</span> <span>Nazardan korunmak için Felak ve Nâs sûreleri de okunur, Tirmizî 2058.</span>');
 const dAd=i=>i==7&&DGR[dG]?.[0]=='Nazar, bela, kaza'?'Nazardan korunmak':DAD[i],
 // Adın altındaki kısa kaynak: kaynak satırının ilk cümlesi, seçilen dilde
  dKay=i=>i==22?'Sahîfe-i Seccâdiyye, 24. dua':ceviri(DUA[i][3]).match(/^[^]*?[.。।۔](?=\s)|^[^]*/)[0].replace(/[.।۔]$/,''),
