@@ -10,6 +10,7 @@
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;overflow-x:clip}
 /* iPhone'da sayfa ekranın altına inmeyebiliyor (WebKit 313800): altta kalan şerit sahnenin dibiyle aynı koyulukta */
+.alz{display:none}@media (display-mode:browser){@supports (-webkit-touch-callout:none){.alz{display:block;position:fixed;left:0;right:0;top:0;height:12px;z-index:2147483647;pointer-events:none;background:#0b0a12;background:color-mix(in srgb,var(--ground) 30%,#000);-webkit-background-clip:text;background-clip:text}.alz+.alz{top:auto;bottom:0}.alz.yen{height:14px}}}
 html{background:#0b0a12;background:color-mix(in srgb,var(--ground) 30%,#000)}
 /* Ana ekrandan açılan iPhone uygulaması, sayfa 100% ya da 100dvh iken durum çubuğu kadar kısa başlıyor; kök 100vh olunca ekranın tamamına büyüyor */
 @media (display-mode:standalone),(display-mode:fullscreen){html,body{height:100vh}html{overflow:hidden}}
@@ -402,7 +403,7 @@ header #soz:is(.iyo_,.iyk_) .iyt[aria-expanded=false]{background:#0009;padding:0
 @media(max-width:389px){html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg):has(>.gri){gap:6px;padding-inline:14px}html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg):has(>.gri)>.cik{padding:0 4px}html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg)>.ana{padding:0 4px;font-size:16.5px!important}}
 @media(max-width:339px){html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg)>.ana{font-size:15.5px!important;letter-spacing:-.02em}html[lang=ru] #hus #cin button{padding:0 8px}}
 @media(max-width:429px){.buyuk #hev>button{flex-wrap:wrap;align-content:center;gap:2px 14px;padding-block:10px}.buyuk #hev>button>small{flex-basis:100%;text-align:start}}
-</style></head><body>
+</style></head><body><i class="alz" aria-hidden="true"></i><i class="alz" aria-hidden="true"></i>
 <canvas id="c" aria-hidden="true"></canvas><canvas id="ncv" aria-hidden="true"></canvas>
 <main>
 <div id="mod"><button id="gun" aria-label="Mübarek günler" hidden></button><button id="muz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.500V5.500l10-2v12"/><ellipse cx="6.500" cy="17.500" rx="2.500" ry="2.100"/><ellipse cx="16.500" cy="15.500" rx="2.500" ry="2.100"/><path class="cz" d="M4 4l16 16.500"/></svg></button>
@@ -955,7 +956,8 @@ const hapSec=(B,m)=>{const M=B.filter(x=>/\bmet\b/.test(x[2]||'')),A=B.filter(x=
  let L=S.yb?[...E,...kz,...son,...or]:[...kz,...son,...E,...or],k=en-L.length;for(const x of[...gn,...hb])if(k>0&&(x!=hb[0]||L.length<3)){L.push(x);k--}
  L=L.map((x,i,a)=>[x[0],x[1],x[2].replace(/ ?\b(yar|bag)\b/g,'')+(a.length%2&&i==a.length-1?'':' yar')]);B.splice(0,B.length,...A,...L)};
 // Menünün inebileceği en alt yer: telefonun kendi tuşlarının üstü. iPhone'un ince çizgisi yer istemez, 40'tan alçak alan sayılmaz
-const altS=()=>{const a=parseFloat(getComputedStyle(document.querySelector('main')).paddingBottom)-12;return innerHeight-(a>=40?a*(S.by?1.14:1):0)+1},altR=()=>{const a=altS();return a>innerHeight?a-14:a};
+const altS=()=>{const a=parseFloat(getComputedStyle(document.querySelector('main')).paddingBottom)-12;return innerHeight-(a>=40?a*(S.by?1.14:1):0)+1},altR=()=>{const a=altS();return a>innerHeight?a-12:a};
+let alzR='';const alzY=()=>{const L=document.querySelectorAll('.alz');L.forEach(e=>e.classList.add('yen'));requestAnimationFrame(()=>requestAnimationFrame(()=>L.forEach(e=>e.classList.remove('yen'))))};document.addEventListener('close',alzY,true);
 function ui(){otoY();ozIz();if(S.m=='cevap')sonV??=vakit;else sonV=null;const m=S.m,b=S.b,B=[],iste=()=>B.push(...(S.yb?[['Kılacağım inşallah',kalk,'ana'],['Kıldım',bitti,'iki']]:[['Kıldım',bitti,'ana'],['Kılacağım inşallah',kalk,'iki']]));let h=V[S.t],p='',R=[],ip='',bl=null,sc=null;
  if(b==1){const n=S.c.length,i=siradaki();h='Defterim';const kh=kerahat(),bos=S.kb?0:orBos();p=S.kb&&S.kb<3&&kalanK()>=1?`Kalan ${sayi(kalanK())} vakit.`:(S.kb==3||S.kb==6)&&S.ok?`Kalan ${S.ok} gün.`:S.kh&&kalanK()>=1?S.kg?`Bugün ${S.kg} kaza kılındı, elhamdülillah`:`Her namazının yanına ${yolu()==4?'en az ':''}${KHA[S.kh]} kaza`:sade()?'Nafile kıldıkça bu pencere dolar':dfL().length>2?'':'Kıldığının, tuttuğunun penceresine dokun';ip=dfM?dfM:S.kb==6?`${S.kz.at(-1)?.[1]||0} gün kaza orucuna eklendi`:S.kb==4||S.kb==5?(t=>kfKal(t)&&kfSira(t)?`Keffâret orucunun ${kfSira(t)}. günü yazıldı, Allah kabul etsin`:'Keffâret orucun tamamlandı, Allah kabul etsin')(S.kb==4?'o':'y'):bos?`Ramazan’da ${bos} gün işaretlenmedi. Tutamadıysan kaza orucuna ekle.`:S.kb==3?'Kaza orucu tutuldu, Allah kabul etsin':S.kb?S.kb==2||S.krD?`${KA[S.kt]} kazası kılındı, Allah kabul etsin`:'Kaza namazı kılındı, Allah kabul etsin':ramG()&&S.or.length&&!kalanK()?`Bu Ramazan ${S.or.filter(x=>x>=RMZ.findLast(y=>y[0]<=S.gun)[0]).length} oruç tuttun, Allah kabul etsin`:orucSor()?S.ok?'Bu Ramazan tutamadığın gün varsa “Kazam ne kadar?”da + ile ekle.':'Bu Ramazan tutamadığın gün varsa “Kazam ne kadar?”a yaz.':kalanK()&&kh?`Kerahat vakti. Kaza için ${saat(kh)}’${bekEki(saat(kh))} bekle.${kh==KH[2]&&!S.d[2]&&!S.oz?' Bugünün ikindisini kılmadıysan bekleme, kıl.':''}`:kalanK()?`İnşallah sırada ${KA[i].toLocaleLowerCase('tr')} kazası, ${KR[i]} rekât`:ilkS()||(S.ok||kfKal('o')||kfKal('y')?'Yazılı kaza namazın yok':'Elhamdülillah, yazılı kazan yok');
   const gy=S.kz.length?' yar':'';if(gy)B.push(['Geri al',kazaGeri,'met yar']);if(bos)B.push([`${bos} günü ekle`,()=>orBosC(1),'met yar'],['Hepsini tuttum',()=>orBosC(0),'met yar']);else if(!sade())B.push(['Kaza ve telafi',()=>telAc(),'met'+gy])}
@@ -991,13 +993,13 @@ function ui(){otoY();ozIz();if(S.m=='cevap')sonV??=vakit;else sonV=null;const m=
  if(!b)nav();$('def').innerHTML=b==1?'<svg class="ok" viewBox="0 0 10 18" aria-hidden="true"><path d="M8.500 1.500 1.500 9l7 7.500"/></svg><span>Bugüne dön</span>':mini()+'<span>Defter</span>';
  if(typeof iyCiz!='undefined')iyCiz(b,m,ip);
  typeof gnCiz!='undefined'&&gnCiz();
- {const M=document.querySelector('main').classList;cevHemen();M.remove('gnk0','gnk','sk1','sk2','sk3','sk4','sik','iftk');if(!b){const ift=$('soz').classList.contains('ift');for(const k of ift?innerHeight<700?['iftk']:['sk1','sk2','iftk']:['gnk0','gnk','sk1','sk2','sik','sk3','sk4'])if($('yol').getBoundingClientRect().bottom>(k=='gnk'?altR():altS()))M.add(k);if(M.contains('gnk')&&!ip){const o=M.value,tas=()=>$('yol').getBoundingClientRect().bottom>altR();M.remove('gnk');for(const k of['sk1','sk2'])if(tas())M.add(k);if(tas())M.value=o}}
+ {const M=document.querySelector('main').classList;cevHemen();M.remove('gnk0','gnk','sk1','sk2','sk3','sk4','sik','iftk');if(!b){const ift=$('soz').classList.contains('ift');for(const k of ift?innerHeight<700?['iftk']:['sk1','sk2','iftk']:['gnk0','gnk','sk1','sk2','sik','sk3','sk4'])if($('yol').getBoundingClientRect().bottom>(k=='gnk'?altR():altS()))M.add(k);if(M.contains('gnk')){const o=M.value,tas=()=>$('yol').getBoundingClientRect().bottom>altR();M.remove('gnk');for(const k of['sk1','sk2'])if(tas())M.add(k);if(tas())M.value=o}}
   // Defterim: pencereler minicik kalmasın. Sırayla ipucu, kuşağın altyazısı, kuşak, en son düğme boyları kısalır
   M.remove('dk1','dk2','dk3','dk4');if(b==1)for(const k of['dk1','dk2','dk3','dk4'])if(($('dfs').querySelector('.dp')?.offsetHeight??999)<120)M.add(k);
   // Kısa ekranda iftar duası açıkken pencereler gizlenir, dua kartı sığacak boya iner ve içinde kayar
   const z=$('soz');z.style.maxHeight='';if(M.contains('iftk')){const o=$('is').getBoundingClientRect().bottom-altS()+15;if(o>0)z.style.maxHeight=Math.max(120,z.offsetHeight-o)+'px'}}
  const an=[S.gz,S.gc,S.kl,b,S.t,S.m,S.oz,S.z[S.t],S.n].join();cevHemen();if(an!=eski){eski=an;const M=document.querySelector('main');M.classList.toggle('agir',!!agir);for(const e of[$('h'),$('p'),$('rek'),$('ipu'),$('soz'),$('ek'),$('bil'),...$('is').children]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}}agir=0;
- const c=BT[sahne()],q=document.documentElement.style;q.setProperty('--btn',c[0]);q.setProperty('--on',c[1]);q.setProperty('--ground',c[2]);q.setProperty('--lamp',c[3]);
+ const c=BT[sahne()],q=document.documentElement.style;q.setProperty('--btn',c[0]);q.setProperty('--on',c[1]);if(c[2]!=alzR){alzR=c[2];alzY()}q.setProperty('--ground',c[2]);q.setProperty('--lamp',c[3]);
  ikS_();yzOl();sesDurum();kick();sakla();if(S.il&&typeof guHaz=='number')guYaz()}
 // Her vaktin kendi müziği ve ortam sesi: [çalgı, icracı, Freesound sayfası]
 const VS=['sabah','ogle','ikindi','aksam','yatsi','oruc'],VA=['Sabah','Öğle','İkindi','Akşam','Yatsı','Ramazan'],
@@ -1158,7 +1160,7 @@ const sehirSor=()=>{icDol('i','');const dis=!DUN.TELB||DUN.nor(DUN.TEL)!=DUN.nor
 if(ilkMi){if('standalone'in navigator&&!navigator.standalone&&navigator.maxTouchPoints>1)ekrAc();else sehirSor()}else{S.sonC=0;if(S.kk&&S.kk[0]==S.gun&&!S.oz&&!S.d[S.kk[1]]&&!S.z[S.kk[1]]){S.t=S.kk[1];S.m='dondu';gecik=S.t<S.n?1:0}ui();setTimeout(tekVakit,1500)}
 // Sürüm: sw.js'teki sayı ile aynı yazılır (surum.py). Uygulama arka planda günlerce açık kalabildiği için öne gelince yenisi varsa sayfa kendini yeniler.
 // Pencere açıkken, namaz ekranında, Defterim'de ve müzik çalarken yenilenmez; her sürüm için bir kez dener.
-const SURN=111;$('sur').textContent=(DIL=='tr'?'Sürüm ':'v')+SURN;let surB=0;const surBak=async()=>{if(document.hidden||window.Capacitor||location.protocol!='https:'&&!window.surDene||Date.now()-surB<6e5)return;surB=Date.now();
+const SURN=112;$('sur').textContent=(DIL=='tr'?'Sürüm ':'v')+SURN;let surB=0;const surBak=async()=>{if(document.hidden||window.Capacitor||location.protocol!='https:'&&!window.surDene||Date.now()-surB<6e5)return;surB=Date.now();
  try{const m=/namaz-(\d+)/.exec(await(await fetch('sw.js',{cache:'no-store'})).text()),y=m?+m[1]:0;if(y<=SURN||localStorage.getItem('namaz-surum')==y||document.hidden||document.querySelector('dialog[open]')||S.b||S.mu&&ses||!['sor','oldu'].includes(S.m)||yV==S.t||bnVar()){if(y>SURN)surB=0;return}localStorage.setItem('namaz-surum',y);location.reload()}catch{}};
 document.addEventListener('visibilitychange',surBak);setInterval(()=>tazele(),20000);document.addEventListener('visibilitychange',tazele);
 if('serviceWorker'in navigator&&location.protocol=='https:')dilNot(DIL).catch(()=>{}).then(()=>navigator.serviceWorker.register(AYSIZ?'sw.js?d=id':'sw.js')).catch(()=>{}),navigator.serviceWorker.addEventListener('controllerchange',()=>dilTam()),navigator.serviceWorker.controller&&setTimeout(()=>dilTam(),8e3);
