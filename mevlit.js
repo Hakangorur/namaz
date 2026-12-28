@@ -90,7 +90,7 @@ const mevlit=()=>{const G=$('kic'),m=MVL[kNo-11],son=kNo==10+MVL.length;$('ka').
  if($('mva'))$('mva').onclick=()=>{G.style.overflowAnchor='none';const L=[...G.querySelectorAll('.bey')],y=G.getBoundingClientRect().top,i=L.find(e=>e.firstChild.getBoundingClientRect().bottom>y+60),o=i&&i.getBoundingClientRect().top;mvAn=mvAn?0:1;buzz(8);G.classList.toggle('yalin',!mvAn);$('mva').setAttribute('aria-pressed',!!mvAn);$('mva').textContent=mvAd();if(i&&G.scrollTop>200)for(let k=0;k<3;k++)G.scrollTop+=i.getBoundingClientRect().top-o};
  if($('mvd'))$('mvd').onclick=()=>{buzz(8);S.mv=0;sakla();$('ka').close();setTimeout(()=>dBaslik('Hatim ve mevlitten sonra'),60)};
  const K=$('kdg'),d=(ad,f,s,et)=>{const b=document.createElement('button');b.innerHTML=ad;b.className=s;if(et)b.setAttribute('aria-label',et);b.onclick=f;K.append(b)};K.replaceChildren();
- d('Kapat',()=>$('ka').close(),'cik');if(m)d(KGER,()=>mvGit(kNo-1),'gri','Geri');
+ d('Geri',()=>m?mvGit(10):$('ka').close(),'cik ger_');
  son?d('Âmin',()=>{if($('ka').classList.contains('son_'))return $('ka').close();S.mv=0;sakla();sesle('dol');buzz([10,40,16]);kSus();if(still)return $('ka').close();$('ka').classList.add('son_');$('kis').style.setProperty('--n',1);clearTimeout(kBit);kBit=setTimeout(()=>$('ka').close(),2200)},'ana'):d(m||S.mv?'Devam':'Başla',()=>mvGit(m?kNo+1:11+S.mv),'ana');
  for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.focus({preventScroll:true})};
 // Uzun metin kayarken manzara söner, yazı ağaçların üstünde kaybolmasın

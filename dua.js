@@ -10,8 +10,8 @@ const dAd=i=>i==7&&DGR[dG]?.[0]=='Nazar, bela, kaza'?'Nazardan korunmak':DAD[i],
  dKay=i=>i==22?'Sahîfe-i Seccâdiyye, 24. dua':ceviri(DUA[i][3]).match(/^[^]*?[.。।۔](?=\s)|^[^]*/)[0].replace(/[.।۔]$/,''),
 // Üç ve daha çok duası olan başlık önce içindekileri gösterir (dI -1), azı doğrudan açılır
  dIlk=()=>dL().length>2?-1:0;
-// dG: açık başlık (-1 giriş ekranı), dI: başlığın içindeki sıra, dGir: listeden seçilen sıra, Geri oradan listeye döner
-let dG=-1,dI=0,dGir=0,dAmT=0,dSon=0;const DN=nurYap($('du'),$('dcv'));
+// dG: açık başlık (-1 giriş ekranı), dI: başlığın içindeki sıra
+let dG=-1,dI=0,dAmT=0,dSon=0;const DN=nurYap($('du'),$('dcv'));
 // Kandilin yeri (seher.webp 1000x1500)
 const dKan=(W,H,ad)=>ad?[W*.62,H*.15]:nYer(W,H,1000,1500,.5,.38,622,780),dTan=(T,W,H)=>{if($('du').classList.contains('adim')){T.push(nT(nR(W*.3,W*.7),H*.155,0,-nR(9,17),nR(3.5,5.5),nR(.9,1.8),.85,{k:'d'}))}else{const[x,y]=dKan(W,H);T.push(nT(x+nR(-5,5),y-6,0,-nR(14,30),nR(3.5,6.5),nR(1,2.2),.85,{k:'d',ax:-nR(0,3)}))}};
 // Sesli okuma: yalnız anlam okunur, seçilen dilde. Arapça yapay sese okutulmaz. Işık sesle birlikte yükselir. Bir kez dinlenen dua internetsiz de çalar
@@ -31,17 +31,18 @@ const dYaz=()=>{if(dCal>=0)dSus();const G=$('dic'),K=$('ddg'),L=dL(),son=dI>=L.l
  :dSon?'<h2 tabindex="-1">Âmin</h2>'+AYC.son
  :lis?`<h2 tabindex="-1">${DGR[dG][0]}</h2><div class="dls_">${L.map((i,n)=>`<button data-n="${n}"><b>${dAd(i)}</b><small translate="no">${dKay(i)}</small></button>`).join('')}<button data-n="${L.length}"><b>Kendi sözlerinle</b></button></div>`
  :son?'<h2 tabindex="-1">Kendi sözlerinle</h2><p class="dan">İçinden nasıl geliyorsa öyle iste. Allah kalbindekini bilir.</p><section class="oku"><h3>Örnek. Âyet ya da hadis değildir</h3><p class="ok_ dok">Allah’ım, beni, ailemi ve sevdiklerimi koru. Hastalara şifa, dertlilere deva ver. Hakkımızda hayırlısını nasip et.</p></section>'+(DKS?'<button id="dse"><i aria-hidden="true"></i><span>Sesli dinle</span></button><p class="not">Yapay sesle okunur.</p>':'')
- :`<h2 tabindex="-1">${dAd(L[dI])}</h2><p class="dky_" translate="no">${dKay(L[dI])}</p>${DKAD[L[dI]]?dcDug():''}${oz?`<p class="dan" lang="${x[4]}" translate="no">${x[2]}</p>`:`<p class="dan${dVar(L[dI])?' dok':''}"${kx?' translate="no"':''}>${x[0]}</p>`}${dVar(L[dI])?`<button id="dse"><i aria-hidden="true"></i><span>Sesli dinle</span></button>`:''}${x[2]&&!oz?`<section class="oku">${x[1]?`<p class="ok_">${x[1]}</p>`:''}<p class="ar${x[4]&&x[4]!='ar'?' fu':''}" lang="${x[4]||'ar'}" translate="no" dir="rtl">${x[2]}</p></section>`:''}${L[dI]==22||ceviri(x[3])!=dKay(L[dI])?`<p class="not">${x[3]}</p>`:''}${x[5]?`<p class="not">${x[5]}</p>`:''}${dVar(L[dI])?'<p class="not">Türkçe anlamı yapay sesle okunur.</p>':''}`;if(typeof gcDua!='undefined')gcDua(G);G.scrollTop=0;if($('dse'))dDok(son?99:L[dI]);dcBagla(G,dYaz);G.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{dGir=+b.dataset.n;dGit(dG,dGir)})
+ :`<h2 tabindex="-1">${dAd(L[dI])}</h2><p class="dky_" translate="no">${dKay(L[dI])}</p>${DKAD[L[dI]]?dcDug():''}${oz?`<p class="dan" lang="${x[4]}" translate="no">${x[2]}</p>`:`<p class="dan${dVar(L[dI])?' dok':''}"${kx?' translate="no"':''}>${x[0]}</p>`}${dVar(L[dI])?`<button id="dse"><i aria-hidden="true"></i><span>Sesli dinle</span></button>`:''}${x[2]&&!oz?`<section class="oku">${x[1]?`<p class="ok_">${x[1]}</p>`:''}<p class="ar${x[4]&&x[4]!='ar'?' fu':''}" lang="${x[4]||'ar'}" translate="no" dir="rtl">${x[2]}</p></section>`:''}${L[dI]==22||ceviri(x[3])!=dKay(L[dI])?`<p class="not">${x[3]}</p>`:''}${x[5]?`<p class="not">${x[5]}</p>`:''}${dVar(L[dI])?'<p class="not">Türkçe anlamı yapay sesle okunur.</p>':''}`;if(typeof gcDua!='undefined')gcDua(G);G.scrollTop=0;if($('dse'))dDok(son?99:L[dI]);dcBagla(G,dYaz);G.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>dGit(dG,+b.dataset.n))
  K.replaceChildren();const d=(ad,f,c,et)=>{const b=document.createElement('button');b.innerHTML=ad;b.className=c;if(et)b.setAttribute('aria-label',et);b.onclick=f;K.append(b)};
  // Giriş: önce dualar ve kabir ziyareti, altta dinlenen bölümler, en altta Kapat. "Gün içinde" hadisleri Sünnî kaynaklıdır, Caferî seçiliyken görünmez
  if(dG<0){const A=[];DGR.forEach(([ad],i)=>{if(ad=='Gün içinde'&&yolu()==2)return;A.push([ad,()=>dGit(i,-1)]);if(ad=='Vefat edenlerimiz')A.push(['Kabir ziyareti',()=>kbAc()])});A.forEach(([ad,f],i)=>d(ad,f,A.length%2&&i==A.length-1?'iki tum':'iki'));
   const B=[['Kısadan hisse',()=>hsAc(),'his']];if(typeof mvVar!='undefined'&&mvVar)B.push(['Mevlit',()=>mvDua(),'mvb']);if(typeof ilVar!='undefined'&&ilVar)B.push(['İlahi ve kaside',()=>ilAc(),'ilb']);if(typeof ezVar!='undefined'&&ezVar())B.push([ezE?DIL=='tr'?'<span class="nw">Ezân-ı</span> Şerif':'Ezân-ı Şerif':'Ezan makamları',()=>ezAc(),'ezb']);
   if(B.length==1)B[0][0]=`<b>Kısadan hisse</b><small>${HSZ[DIL]?'Bir dakikalık sesli hikâyeler':'Kısa hikâyeler'}</small>`;B.forEach(([ad,f,c])=>d(ad,f,`iki ${c}${B.length==1?' tum':B.length==3?' uc':''}`));d('Kapat',()=>$('du').close(),'cik')}
  else if(dSon){d('Bir dua daha',()=>dGit(-1,0),'iki');d('Kapat',()=>$('du').close(),'iki')}
- else{d('Kapat',()=>$('du').close(),'cik');d(KGER,dGeri,'gri','Geri');lis?d('Sırayla oku',()=>dGit(dG,0),'ana'):d('Âmin',dAmin,'ana')}
+ else{d('Geri',dGeri,'cik ger_');lis?d('Sırayla oku',()=>dGit(dG,0),'ana'):d('Âmin',dAmin,'ana')}
  for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.querySelector('h2').focus({preventScroll:true})};
-const dGit=(g,i)=>{clearTimeout(dAmT);dAmT=0;dSon=0;buzz(8);dG=g;dI=i<0?g<0?0:dIlk():i;if(dI<=0)dGir=0;dYaz()},
- dGeri=()=>dI>dGir?dGit(dG,dI-1):dI>=0&&dIlk()<0?dGit(dG,-1):dGit(-1,0);
+const dGit=(g,i)=>{clearTimeout(dAmT);dAmT=0;dSon=0;buzz(8);dG=g;dI=i<0?g<0?0:dIlk():i;dYaz()},
+ // Bir üst sayfa: dua, içindekiler, giriş. Listesi olmayan başlıkta önceki dua. Telefonun geri tuşu da burayı çağırır
+ dGeri=()=>dIlk()==0?dI>0&&!dSon?dGit(dG,dI-1):dGit(-1,0):dSon||dI<0?dGit(-1,0):dGit(dG,-1);
 // Âmin: okuma biter, yazı söner, tanecikler dua edenin elinden pencereye yükselir; sonra sıradaki dua gelir. Son duada seher aydınlanır, tanecikler usulca iner.
 // Sayılmaz, kaydedilmez, kabul edildiği söylenmez. Beklemek istemeyen yeniden dokunur
 const dIler=()=>{clearTimeout(dAmT);dAmT=0;if(!$('du').open)return;if(dI<dL().length)return dGit(dG,dI+1);dSon=1;dYaz();const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:46},()=>nT(nR(0,W),nR(-.12,.3)*H,0,nR(16,38),nR(4,8),nR(1.1,2.8),.9,{k:'d',t:-nR(0,2.4)})))},
@@ -50,6 +51,6 @@ const dAmin=()=>{if(dCal>=0)dSus();if(dAmT)return dIler();nrG().d++;sakla();buzz
 // Dua sesle okunurken oda sesle birlikte ısınır: u 0-1, okunan kısım
 const dNur=u=>{if($('du').open&&dG>=0&&!dSon)$('du').style.setProperty('--i',(dI+Math.max(0,Math.min(1,u))*.9)/(dL().length+1))};
 const dAc=()=>{dSon=0;dG=-1;dI=0;$('du').showModal();dYaz();sesDurum();kick()};
-$('du').addEventListener('cancel',e=>{if(dG>=0){e.preventDefault();dSon||dI<0||dIlk()==0?dGit(-1,0):dGit(dG,-1)}});$('du').addEventListener('close',()=>{clearTimeout(dAmT);dAmT=0;if(dCal>=0)dSus();DN.kapat();$('dic').replaceChildren();sesDurum();kick()});$('dua').onclick=dAc;
+$('du').addEventListener('cancel',e=>{if(dG>=0){e.preventDefault();dGeri()}});$('du').addEventListener('close',()=>{clearTimeout(dAmT);dAmT=0;if(dCal>=0)dSus();DN.kapat();$('dic').replaceChildren();sesDurum();kick()});$('dua').onclick=dAc;
 // Başka ekrandan bir başlığı doğrudan açar (Mevlit'in sonu): dBaslik('Hatim ve mevlitten sonra')
 const dBaslik=ad=>{const g=DGR.findIndex(x=>x[0]==ad);dAc();if(g>=0)dGit(g,0);return g>=0};

@@ -400,6 +400,7 @@ header #soz:is(.iyo_,.iyk_) .iyt[aria-expanded=false]{background:#0009;padding:0
 @media(max-width:339px){.buyuk #mod #gun b{-webkit-line-clamp:3}.buyuk #mod #gun small{display:none}}
 @media(max-height:900px){.buyuk #tsc{gap:1px}.buyuk #tsc button{min-height:44px;font-size:14px;gap:0}.buyuk #tsc img{width:19px;height:19px}}
 /* Dar ekranda bölünen sözler (son-denetim) */
+#ddg .ger_,#kdg .ger_{min-width:92px}html[lang=ru] #du:not(.adim) #ddg .his{font-size:15px!important}
 @media(max-width:389px){html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg):has(>.gri){gap:6px;padding-inline:14px}html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg):has(>.gri)>.cik{padding:0 4px}html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg)>.ana{padding:0 4px;font-size:16.5px!important}}
 @media(max-width:339px){html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg)>.ana{font-size:15.5px!important;letter-spacing:-.02em}html[lang=ru] #hus #cin button{padding:0 8px}}
 @media(max-width:429px){.buyuk #hev>button{flex-wrap:wrap;align-content:center;gap:2px 14px;padding-block:10px}.buyuk #hev>button>small{flex-basis:100%;text-align:start}}
@@ -1160,7 +1161,7 @@ const sehirSor=()=>{icDol('i','');const dis=!DUN.TELB||DUN.nor(DUN.TEL)!=DUN.nor
 if(ilkMi){if('standalone'in navigator&&!navigator.standalone&&navigator.maxTouchPoints>1)ekrAc();else sehirSor()}else{S.sonC=0;if(S.kk&&S.kk[0]==S.gun&&!S.oz&&!S.d[S.kk[1]]&&!S.z[S.kk[1]]){S.t=S.kk[1];S.m='dondu';gecik=S.t<S.n?1:0}ui();setTimeout(tekVakit,1500)}
 // Sürüm: sw.js'teki sayı ile aynı yazılır (surum.py). Uygulama arka planda günlerce açık kalabildiği için öne gelince yenisi varsa sayfa kendini yeniler.
 // Pencere açıkken, namaz ekranında, Defterim'de ve müzik çalarken yenilenmez; her sürüm için bir kez dener.
-const SURN=112;$('sur').textContent=(DIL=='tr'?'Sürüm ':'v')+SURN;let surB=0;const surBak=async()=>{if(document.hidden||window.Capacitor||location.protocol!='https:'&&!window.surDene||Date.now()-surB<6e5)return;surB=Date.now();
+const SURN=113;$('sur').textContent=(DIL=='tr'?'Sürüm ':'v')+SURN;let surB=0;const surBak=async()=>{if(document.hidden||window.Capacitor||location.protocol!='https:'&&!window.surDene||Date.now()-surB<6e5)return;surB=Date.now();
  try{const m=/namaz-(\d+)/.exec(await(await fetch('sw.js',{cache:'no-store'})).text()),y=m?+m[1]:0;if(y<=SURN||localStorage.getItem('namaz-surum')==y||document.hidden||document.querySelector('dialog[open]')||S.b||S.mu&&ses||!['sor','oldu'].includes(S.m)||yV==S.t||bnVar()){if(y>SURN)surB=0;return}localStorage.setItem('namaz-surum',y);location.reload()}catch{}};
 document.addEventListener('visibilitychange',surBak);setInterval(()=>tazele(),20000);document.addEventListener('visibilitychange',tazele);
 if('serviceWorker'in navigator&&location.protocol=='https:')dilNot(DIL).catch(()=>{}).then(()=>navigator.serviceWorker.register(AYSIZ?'sw.js?d=id':'sw.js')).catch(()=>{}),navigator.serviceWorker.addEventListener('controllerchange',()=>dilTam()),navigator.serviceWorker.controller&&setTimeout(()=>dilTam(),8e3);

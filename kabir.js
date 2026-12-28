@@ -9,7 +9,7 @@ const YSES=AYSIZ?null:[8.0,12.48,16.74,22.61,28.57,35.42,49.66,61.32,78.05,95.21
 // Sahnenin üstündeki küçük söz: her adımda değişir, okurken kıpırdamaz. Kısa anlamdır, sevap ya da kabul vaat etmez
 const KSZ=[["Vefat edenin ardından üç hayır sürer: süren sadaka, faydalı ilim ve ona dua eden salih evlat.","Müslim 1631"],["Annem adına sadaka versem ona faydası olur mu diye soruldu. Peygamber Efendimiz (s.a.v.) “Evet” buyurdu.","Buhârî 2756"],["Evladın bağışlanma duasıyla kişinin cennetteki derecesi yükselir.","İbn Mâce 3660"],["Göz yaşarır, kalp üzülür. Dilimizden yalnız Rabbimizin razı olacağı söz çıkar.","Buhârî 1303"],["Ölülere kötü söz söylemeyin. Onlar yaptıklarının karşılığına kavuştular.","Buhârî 1393"]].concat(AYK);
 let kSz=Math.floor(Math.random()*KSZ.length);const KN=nurYap($('ka'),$('kcv')),kTan=(T,W,H)=>{const a=$('ka').classList.contains('adim'),s=Math.random()<.5?1:-1,h=a?nR(.05,.2):nR(.4,.55);T.push(nT(W*(s>0?nR(-.02,.5):nR(.5,1.02)),H*h,s*nR(6,13),-nR(0,2),nR(8,13),nR(.9,1.7),.6,{k:'s'}))};
-const DSVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500ZM15.500 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/></svg>',KGER='<svg viewBox="0 0 24 24"><path d="M14.500 5.500 8 12l6.500 6.500"/></svg>';
+const DSVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500ZM15.500 9a4 4 0 0 1 0 6M18 6.500a7.500 7.500 0 0 1 0 11"/></svg>';
 let kBit=0,kNo=-1,kbCal=null,kT=0,kbGor=0;const KBS=new Audio();KBS.preload='none';
 const kDua=x=>typeof x[0]=='number'?[DUA[x[0]][2],DUA[x[0]][1],DUA[x[0]][0]]:x;
 const kSus=()=>{KBS.pause();clearInterval(kT);const v=kbCal;kbCal=null;kIsa(-1);if(v)sesDurum(1)};
@@ -46,8 +46,8 @@ const kabir=()=>{kSus();if(kNo>9)return mevlit();const G=$('kic'),Y=kNo==3,yy=S.
   $('kan').onclick=()=>{const i=S.ks;S.km=S.km?0:1;buzz(8);sakla();G.classList.toggle('mealsiz',!S.km);$('kan').setAttribute('aria-pressed',!!S.km);if(i)git(i)};
   $('kba').onclick=()=>{buzz(8);kSus();S.ks=0;sakla();G.scrollTop=0};if(S.ks)git(S.ks)}
  const K=$('kdg'),d=(ad,f,s,et)=>{const b=document.createElement('button');b.innerHTML=ad;b.className=s;if(et)b.setAttribute('aria-label',et);b.onclick=f;K.append(b)};K.replaceChildren();
- if(kNo<0){d('Ziyarete başla',()=>kGit(0),'ana');d(yy,()=>{kDog=1;kGit(3)},'iki yas');if(typeof yaVar!='undefined'&&yaVar())d('Yakınım için',yaAc,'iki yak');else if(mrVar())d('Miras payları',()=>mrAc(1),'iki yak');d('Kapat',()=>$('ka').close(),'iki')}
- else{d('Kapat',()=>$('ka').close(),'cik');d(KGER,()=>kGit(Y&&kDog?-1:kNo-1),'gri','Geri');Y?d('Âmin',()=>{if($('ka').classList.contains('son_'))return $('ka').close();nrG().k|=8;sakla();sesle('dol');buzz([10,40,16]);kSus();if(still)return $('ka').close();$('ka').classList.add('son_');$('kis').style.setProperty('--n',1);clearTimeout(kBit);kBit=setTimeout(()=>$('ka').close(),2200)},'ana'):d(kNo==2?'Yâsin oku':'Devam',()=>kGit(kNo+1),'ana')}
+ if(kNo<0){d('Ziyarete başla',()=>kGit(0),'ana');d(yy,()=>{kDog=1;kGit(3)},'iki yas');if(typeof yaVar!='undefined'&&yaVar())d('Yakınım için',yaAc,'iki yak');else if(mrVar())d('Miras payları',()=>mrAc(1),'iki yak');d('Geri',()=>$('ka').close(),'iki')}
+ else{d('Geri',()=>kGit(Y&&kDog?-1:kNo-1),'cik ger_');Y?d('Âmin',()=>{if($('ka').classList.contains('son_'))return $('ka').close();nrG().k|=8;sakla();sesle('dol');buzz([10,40,16]);kSus();if(still)return $('ka').close();$('ka').classList.add('son_');$('kis').style.setProperty('--n',1);clearTimeout(kBit);kBit=setTimeout(()=>$('ka').close(),2200)},'ana'):d(kNo==2?'Yâsin oku':'Devam',()=>kGit(kNo+1),'ana')}
  for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.focus({preventScroll:true})};
 let kDog=0;const kGit=i=>{if(i<3)kDog=0;buzz(8);if(kNo>=0&&i==kNo+1)nrG().k|=1<<kNo;kNo=i;kabir();sesDurum()};
 // Okurken yer kendiliğinden hatırlanır: en üstte görünen âyet
@@ -56,4 +56,4 @@ for(const o of['touchmove','wheel'])$('kic').addEventListener(o,()=>kbGor=Date.n
 // Dua sayfasından açılır, kapanınca oraya döner
 const kbAc=()=>{$('du').close();geriAc('ka',dAc);kNo=-1;$('ka').showModal();kabir();sesDurum();kick();if(DKS)for(const k of!DSN?['ak2']:AYSIZ?['ak0','ak1','ak2']:['ak0','ak1','a14','a3','ak2'])kAl(k,1);if(AYSIZ)return;kAl(0,1);kAl(1,1);if(YSES)kAl('y')};
 // Telefonun geri tuşu sayfadaki Geri düğmesi gibi bir adım döner; girişte kapatır
-$('ka').addEventListener('cancel',e=>{const g=$('kdg').querySelector('.gri');if(g&&!$('ka').classList.contains('son_')){e.preventDefault();g.click()}});$('ka').addEventListener('close',()=>{clearTimeout(kBit);KN.kapat();kSus();clearTimeout(kB);kB=0;sakla();$('kic').replaceChildren();sesDurum();kick()});
+$('ka').addEventListener('cancel',e=>{const g=$('kdg').querySelector('.ger_');if(g&&!$('ka').classList.contains('son_')){e.preventDefault();g.click()}});$('ka').addEventListener('close',()=>{clearTimeout(kBit);KN.kapat();kSus();clearTimeout(kB);kB=0;sakla();$('kic').replaceChildren();sesDurum();kick()});
