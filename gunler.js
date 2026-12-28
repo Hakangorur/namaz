@@ -13,7 +13,7 @@ const guNot=(ad,k)=>/Kadir/.test(ad)?AYC.kadir:/Kandili/.test(ad)?'Akşam ezanı
 const gnl=()=>{gunKur();return GNK};
 const bugunNe=g=>{for(const[t,ad,,n,c,o]of gnl().filter(x=>x[4]!='r')){const k=guFark(g,t)+1;if(k>=1&&k<=n)return[c=='b'?`${ad}’nın ${k}. günü`:c=='k'?`Bu gece ${o?.h||ad}`:ad=='Üç ayların başlangıcı'?'Üç aylar başladı':ad,o?.n||guNot(ad,k),1]}
  const tu=gTut().find(x=>guFark(x[0],g)<2&&x[5].son>Date.now());if(tu)return[(tu[0]==g?'Bugün ':'Yarın ')+(tu[5].tur=='g'?'güneş tutulacak':'ay tutulacak'),tuNot(tu),1];
- const y=gnl().find(x=>guFark(x[0],g)==1&&(x[4]=='k'&&!x[5]?.z||x[4]=='r'));if(y)return[y[4]=='r'?'Yarın Ramazan':`Kandil arefesi`,y[4]=='r'?(yolu()==2?'':'İlk teravih bu gece. ')+'Hayırlı Ramazanlar.':`Yarın gece ${y[5]?.h||y[1]}.`,1];
+ const y=gnl().find(x=>guFark(x[0],g)==1&&(x[4]=='k'&&!x[5]?.z||x[4]=='r'));if(y)return[y[4]=='r'?g==S.gun&&anah(yerGun())>g?'İlk sahur':'Yarın Ramazan':`Kandil arefesi`,y[4]=='r'?(yolu()==2?'':'İlk teravih bu gece. ')+'Hayırlı Ramazanlar.':`Yarın gece ${y[5]?.h||y[1]}.`,1];
  // Oruç tutulacak günler akşamdan bilinsin diye bir gün önce söylenir
  if(gnl().some(x=>x[1]=='Kurban Bayramı arefesi'&&guFark(x[0],g)==1))return['Yarın Kurban Bayramı arefesi',yolu()==2?'Yarın oruç, duaya güç bırakacaksa tutulur.':'Arefe orucu hacda olmayanlara tavsiye edilmiştir, Müslim 1162. Tutacaksan bu gece sahura kalkabilirsin.',1];
  const as=yolu()==2?0:gnl().find(x=>x[1]=='Aşure günü'&&guFark(x[0],g)>0&&guFark(x[0],g)<3);if(as)return[guFark(as[0],g)==1?'Yarın Aşure günü':'Öbür gün Aşure',guNot('Aşure günü'),1];

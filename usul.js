@@ -1,6 +1,6 @@
 // Ülkeye göre mezhep önerisi. Yer ilk seçildiğinde bir kez çıkar, yolculuk mezhebi değiştirmez. Seçim yalnız telefonda durur (S.yol), S.usS: soruldu.
 // Yalnız kaynakta tek mezhebin yaygın olduğu yazan ülkeler listede; ötekilerde sorulur. Kaynak: KAYNAK-usul.md
-const cfSor=CFYOK&&S.yol==2;if(cfSor){S.yol=0;S.usS=0}
+const cfSor=CFYOK&&S.yol==2;
 let usOn=null;const USUL={TR:0,ID:1,MY:1,BN:1,SO:1,IR:2,MA:3,DZ:3,TN:3,LY:3,MR:3,SN:3,ML:3,NE:3,SD:3,PK:0,AF:0,BA:0,AL:0,XK:0,MK:0,UZ:0,TM:0,KG:0,KZ:0},
  // Dilin konuşulduğu yerler. Kişinin dili bulunduğu ülkenin dili değilse (Türkiye'de okuyan İranlı gibi) ülkenin mezhebi önerilmez, sorulur
  USDIL={ru:'RU KZ KG TJ UZ TM BY',ha:'NG NE',sw:'TZ KE',hi:'IN',ms:'MY BN SG',fr:'MA DZ TN MR SN ML NE KM DJ',bn:'BD IN',az:'AZ IR',fa:'IR AF UZ TM',ar:'MA DZ TN LY MR SD SO',ur:'PK AF',id:'ID MY BN'},usYab=cc=>!!USDIL[DIL]&&!USDIL[DIL].split(' ').includes(cc),
