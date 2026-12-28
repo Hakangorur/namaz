@@ -58,7 +58,7 @@ const dilBas=()=>{if(DIL=='tr'||typeof EN_D=='undefined')return;
    if(nk&&(!r||!r[1])&&/[^.]\.$/.test(s)){const c=bul(s.slice(0,-1),d+1);if(c[1])r=[/[.।۔]$/.test(c[0])?c[0]:c[0]+({hi:'।',bn:'।',ur:'۔'}[DIL]||'.'),1]} // sonu noktalı söz, noktasız kaydıyla da bulunur
    if((!r||!r[1])&&DIL=='az'){const t=azTar(s.trim());if(t)r=[t,1]}
    r=r||[s,0];BEL.size>3000&&BEL.clear();BEL.set(bs,r);return r};let nk=0;
- ceviri=(s,sus)=>{const k=s.trim();if(!k||!harf.test(k))return sat(s);const kk=k.replace(/[ \t]+/g,' ');let[c,t]=bul(kk);if(!t){nk=1;const q=bul(kk);nk=0;if(q[1])[c,t]=q}if(!t&&!sus)DILYOK.add(k);return s.replace(k,()=>sat(c))};
+ ceviri=(s,sus)=>{const k=s.trim();if(!k||!harf.test(k))return sat(s);const kk=k.replace(/[ \t]+/g,' ');let[c,t]=bul(kk);if(!t){nk=1;const q=bul(kk);nk=0;if(q[1])[c,t]=q}if(!t&&!sus)DILYOK.add(k);if(t&&/^(ur|hi|bn)$/.test(DIL))c=c.replace(/([\u0600-\u06ff\u0900-\u09ff])\. /g,(_,h)=>h+(DIL=='ur'?'۔ ':'। '));return s.replace(k,()=>sat(c))};
  const YZ=new WeakMap,NIT=['aria-label','placeholder','title','aria-valuetext'],gec=n=>{const e=n.nodeType==1?n:n.parentElement;return!e||e.closest('script,style,[lang=ar]:not(html),[translate=no],canvas')},
   yazi=n=>{const o=YZ.get(n);if(o==n.data)return;if(gec(n))return;const op=n.parentElement;if(op&&op.tagName=='OPTION'&&!op.hasAttribute('value'))op.setAttribute('value',n.data.trim());const c=ceviri(n.data,n.parentElement?.closest('option'));YZ.set(n,c);if(c!=n.data)n.data=c},
   nit=(e,a)=>{const v=e.getAttribute(a);if(!v)return;let o=YZ.get(e);if(!o)YZ.set(e,o={});if(o[a]==v)return;const c=ceviri(v);o[a]=c;if(c!=v)e.setAttribute(a,c)},
