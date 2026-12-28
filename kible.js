@@ -130,7 +130,7 @@ const pusula=e=>{if(!kK||e.alpha==null||e.beta==null)return; // şehir seçilmed
  if(w!=null){if(!(e.webkitCompassAccuracy<0)&&w>=0){const f=fark(w+SAP,b.yon);if(kOff==null)kOff=f;else if(be<70&&be>-10&&Math.abs(ga)<35)kOff+=fark(f,kOff)*.05}}
  else{if(!e.absolute&&e.type!='deviceorientationabsolute')return;kOff=SAP}
  const ilk=!kPus;kHam=b.yon;kPit=Math.max(-.42,Math.min(.5,b.egim*.5));kRol=Math.max(-.7,Math.min(.7,b.yat));kPus=1;clearTimeout(kBekT);kHal=kOff==null?'kalib':'var';
- if(ilk){ky=kBak();kp=kPit;kr=kRol}}; // ilk ölçüde süzülmeden gerçek yöne geçer
+ if(ilk){ky=kBak();kp=kAcik()?kPit:kPit*.3;kr=kRol}}; // ilk ölçüde süzülmeden gerçek yöne geçer
 // pencerenin baktığı yön, kıbleye göre radyan. Pusula gelene kadar kişinin arkasından başlar
 const kBak=()=>fark(kHam+(kOff??0),kOff==null?kK.y+110:kK.y)*DR;
 const kKonus=k=>{if(typeof anlat=='function'&&kSes!=k){kSes=k;anlat('k-'+k)}};
@@ -178,7 +178,7 @@ let pm=0,kYak=0;const kDur=-1.95,kCanli=()=>kPus&&kHal=='var';
 const kAdim=d=>{const z=s=>still?1:1-Math.exp(-d*s),ac=kAcik();kg=lerp(kg,ac?1:0,z(ac?2.6:3.4));if(kg<.004&&!ac)kg=0;
  // hazır manzara her vakitte kapının içinde durur, vakit değişince yenisi yüklenene kadar eskisi görünür
  if(pen?.h&&!kBu())manAl(manAd());const var_=pen?.h&&(man[manAd()]?.hazir==2||man[kEl]?.hazir==2);kGec=Math.min(1,kGec+d/1.1);if(kGec==1)kOn='';pm=lerp(pm,ac||var_&&S.b!=3?1:0,z(2.4));if(pm<.004)pm=0;
- if(kPus){ky+=fark(kBak()/DR,ky/DR)*DR*(1-Math.exp(-d*16));kp=lerp(kp,kPit,1-Math.exp(-d*12));kr=lerp(kr,ac?kRol:kRol*.35,1-Math.exp(-d*12))}
+ if(kPus){ky+=fark(kBak()/DR,ky/DR)*DR*(1-Math.exp(-d*16));kp=lerp(kp,ac?kPit:kPit*.3,1-Math.exp(-d*12));kr=lerp(kr,ac?kRol:kRol*.35,1-Math.exp(-d*12))}
  else{kp=lerp(kp,0,z(4));kr=lerp(kr,0,z(4));if(!ac)ky+=fark(kDur/DR,ky/DR)*DR*z(3);else if(surX==null){ky+=kv*d;kv*=Math.exp(-d*3.4)}}
  ky=fark(ky/DR,0)*DR;kon=lerp(kon,kTam||ac&&kHal=='yok'&&Math.abs(ky)<8*DR?1:0,z(2.4));
  // Kâbe pencereye girince kapının nuru çekilir, önünde hiçbir şey durmaz
