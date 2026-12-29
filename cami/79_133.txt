@@ -1,0 +1,100 @@
+ced,111i,m,Bibi Xonim masjidi||Bibi Khanym
+qy2,n7p,m,TEMUR jom`e masjidi||Cathedral Mosque of TEMUR
+2j4,ug1,u,
+9rg,ypz,m,Мечеть Ходжа Гулом
+efx,11v1,m,Xo'ja Is`hoqi Bali jom`e masjidi||Khodja Iskoki Vali Mosque
+8bj,zcw,m,Сари Мачит
+9u2,z1y,m,Abdulla Ibn Abbos jom`e masjidi||Abdulla Ibn Abbas Mosque
+cqz,w7g,m,DAMARIQ jom`e masjidi||Cathedral mosque DAMARIKH
+a1c,y59,m,DOMLA KAMOLIDDIN jom`e masjidi||Cathedral mosque DOMLA KAMALIDDIN
+c8p,115f,m,Qoraboy Oqsaqol jom`e masjidi||Karabay Aksakal
+c62,10p8,m,Qo'sh Hovuz jom`e masjidi||Kush Havuz Mosque
+cfp,12dn,m,Qo'shboqqolli jom`e masjidi||Kushbokoli Mosque
+ctd,ybb,m,Lahutiy jom`e masjidi||Lahutiy Mosque
+cxy,x54,m,Murod Avliyo masjidi
+dls,12di,m,Obi Rahmat jom`e masjidi||Obi Rakhmat Mosque
+bul,11cs,u,
+afb,wej,m,Xo'ja Abdu Mo'min jom'e masjid||Khodja Abdu Mumin Mosque
+c7t,zhc,m,Xo'ja Yusuf Hamadoniy jom`e masjidi||Khoja Yusuf Hamadani Mosque
+bkp,udl,m,jom'e masjid
+bkp,udl,m,jom'e masjid
+965,yz1,m,Xo'ja Ahrori Vali jom`e masjidi||Cathedral Mosque of Khoja Ahrori Vali
+17m,u5o,m,jom'e masjid
+xgm,bpd,m,jom'e masjid
+ual,lws,m,jom'e masjid
+s28,gve,m,jom'e masjid
+tc1,iua,m,jom'e masjid
+vy5,8f6,m,jom'e masjid
+uc1,inn,m,jom'e masjid
+k9k,w6z,m,MAXMUDI A`ZAM jom`e masjidi||Cathedral Mosque MAHMUDI AZAM
+r84,omx,m,jom'e masjid
+xvj,98g,m,jom'e masjid
+qf1,pcy,m,jom'e masjid
+qed,op6,m,jom'e masjid
+qed,op6,m,jom'e masjid
+v4z,3rt,m,jom'e masjid
+oat,y8w,m,jom'e masjid
+wdg,r4z,m,jom'e masjid
+ys2,ps3,m,jom'e masjid
+wmr,mj8,m,jom'e masjid
+wz6,w2q,m,jom'e masjid
+11ba,tqm,m,jom'e masjid
+yul,i8t,m,jom'e masjid
+wgi,wrc,m,jom'e masjid
+ewc,p5p,m,jom'e masjid
+p78,2e6,m,jom'e masjid
+hza,hr9,m,jom'e masjid
+ooe,i3m,m,jom'e masjid
+dar,jez,m,jom'e masjid
+fby,nps,m,jom'e masjid
+nm8,7dw,m,jom'e masjid
+gjp,kih,m,jom'e masjid
+m43,2yn,m,jom'e masjid
+ifq,n3g,m,jom'e masjid
+nvq,6sw,m,jom'e masjid
+e2a,ct5,m,jom'e masjid
+dmy,ppa,m,jom'e masjid
+dnq,8lz,m,jom'e masjid
+g85,ia0,m,jom'e masjid
+g53,br1,m,jom'e masjid
+lzh,afy,m,jom'e masjid
+nel,bcc,m,jom'e masjid
+eas,kpu,m,jom'e masjid
+hr5,84l,m,jom'e masjid
+c33,g2f,m,jom'e masjid
+er3,dz1,m,jom'e masjid
+cbo,cey,m,jom'e masjid
+ru,9ve,m,jom'e masjid
+3a,1r,m,jom'e masjid
+o9t,ybx,u,Imom Albuxoriy Yodgorlik Majmui|ضريح البخاري|Imam Bukhari Memorial Complex
+chh,11n8,m,Shohi Zinda masjidi
+ax3,11we,u,
+fsd,wi0,m,МЕЧЕТЬ
+fh3,xan,m,
+8j8,10nv,m,Abdiberun masjidi||Khoja Abdi Berun Mosque
+bqd,10gm,m,Kurgancha masjid
+ax5,11y3,m,Xo'ja Abdu Darun masjidi||Khodja Abdu-Darun Mosque
+bko,1042,m,Ruhobod jom`e masjidi||Rukhabad Mosque
+wdg,r5h,u,
+g51,brf,m,Nuril Islom jom'e masjidi
+c9c,11bg,m,Muborak masjidi||Mubarak Mosque
+cgv,10yp,u,Tahoratxona
+bi0,11dl,u,Медресе
+e71,s5y,m,Namozgoh jom`e masjidi||Namazgah Mosque
+cqu,11fn,u,Nuriddin Basir Mausoleum
+clz,11ak,m,Hazrati Xizr masjidi||Hazrat Khizr Mosque
+b4b,x32,m,Panjob masjidi||Panjab Mosque
+bab,10ph,m,Xo'ja Nisbatdor masjidi||Khoja Nisbatdar Mosque
+ced,10uq,u,Maddohi majmuasi||Maddohi Complex
+c9n,10w9,u,Dahbediy majmuasi||Dahbedi Complex
+cgx,10xq,u,Asr Havasi majmuasi||Asr Khavasi Complex
+cge,10l1,m,Xo'ja Zudmurod jom`e masjidi||Xo'ja Zudmurаd Mosque
+c1k,112l,u,Makhdumi Khorezmi Mausoleum
+bvx,10zd,u,Muslim Mausoleum
+d3j,r6b,m,DARG'OM jom`e masjidi||Cathedral mosque DAMGOM
+dwx,11ok,u,
+chu,11ms,m,
+ci1,11mp,m,
+ala,1059,m,Namozgoh jom`e masjidi||Namazgah Mosque
+bih,10bo,m,Xo'ja Imom masjidi||Khodja Imam Mosque
+bcs,10a3,m,Мечеть Накшин||Naqshin mosque

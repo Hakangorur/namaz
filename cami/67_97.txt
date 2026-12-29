@@ -1,0 +1,60 @@
+ugp,jyo,m,مسجد سلطانی||Sultani Mosque
+wl9,h9v,m,مسجد رسول الله||Rasoulalah Mosque
+udy,l5e,m,مسجد ابوالفضل||Abolfazl Mosque
+buc,t8e,u,
+uua,jv7,m,مسجد سید بحرالعلوم||Sayed Bahr Mosque
+uu6,jp8,m,مسجد النبی||Nabi Mosque
+uwb,jcs,m,مسجد شیخ احمد||Sheikh Ahmed Mosque
+wpx,iv5,m,مسجد حضرت فاطمه زهرا||Fatima Mosque
+viz,egz,m,مسجد||Mosque
+t73,hu1,m,مسجد||Mosque
+rnd,m39,m,مسجد حضرت آیة الله بروجردی||Ayatullah Boroujerdi Mosque
+ul5,jjr,m,مسجد تاریخی امیرالمؤمنین||Historical mosque of Amiralmomenin
+v5s,klq,m,مسجد امام باقر||Imam Bagher Mosque
+ul5,knv,m,مسجد آیت الله شریعتمدار||Ayatollah Shariatmadar Mosque
+wb5,ewy,m,مسجد دانشگاه||mosque
+w2r,hcm,u,امام حسن مجتبی عسگری||Imam Hassan Mojtaba Asgari
+x7v,gnk,m,مسجد آیت الله بروجردی||Ayatollah Boroujerdi mosque
+tdb,j0j,m,مسجد ابوذر||Abouzar Mosque
+va1,jte,m,مسجد امام علی||Hazrat Ali Mosque
+uc6,kxy,m,مسجد امام رضا||Imam Reza Mosque
+ujh,kpb,m,مسجد قلعه||Galeh Mosque
+u8w,jyi,m,مسجد بلال حبشی||Bilal Habashi Mosque
+uph,in6,m,مسجد حضرت زهرا||Hazrat Zahra Mosque
+cd4,vhs,m,مسجد||Mosque
+109o,ae3,m,مسجد صاحب زمان
+u7a,jmu,m,مسجد امام حسن مجتبی||Imam Hassan Mojtaba
+uhd,j35,m,مسجد القائم||Alghaem Mosque
+u2c,j9y,m,مسجد امام سجاد||Imam Sajjad Mosque
+tqt,ix5,m,مسجد فاطمه زهرا||Fatemeh Zahra Mosque
+tk8,iy0,m,مسجد امام صادق||Imam Sadegh Mosque
+vcv,k74,m,مسجد ولی عصر||Vali Asr Mosque
+trs,kby,m,مسجد امام حسن عسکری||Imam Hassan Askari Mosque
+wpz,ivg,m,
+ugq,jyo,m,
+xa9,iyi,m,مسجد حضرت عباس||Hazrat Abbas Mosque
+w0k,ilp,m,مصلای جامع بروجرد||Borujerd Mosque
+u25,lat,m,مسجد امام حسین||Imam Hussein Mosque
+wpj,jg2,m,مسجد امام رضا||Imam Reza Mosque
+h2l,tff,m,مسجد امام خمینی||Imam Khomeini Mosque
+uz9,i87,m,
+bq4,4k5,u,مصلی
+p0j,mip,m,مسجد دانشگاه
+uue,k4g,m,مسجد و امامزاده دو خواهران||Do khaharan Imamzadeh Mosque
+ujh,k4p,m,مسجد ناسکدین||Nasekedin Mosque
+ve3,j95,m,مسجد الغدیر||Al-Ghadir Mosque
+uzi,i8f,m,مسجد ولیعصر||Vali-ye-Asr Mosque
+udg,ieb,m,مسجد آیت اله مدرس||Ayatollah Modarrs Mosque
+uuf,hvo,m,مسجد آیت اله خامنه ای||Ayatollah Khamenei Mosque
+ujw,kc0,m,مسجد جامع بروجرد||Jame' Mosque of Borujerd
+un1,jp3,m,مسجد میر||Mir Mosque
+wgm,jvt,m,مسجد امام کاظم||Emam Kazem Mosque
+upu,k68,m,مسجد رنگینه|مسجد رنغينة
+ujg,kbr,m,
+uba,jsd,m,مسجد امام حسین||Imam Hossein Mosque
+uyq,k0v,m,مسجد بیرجندی||Birjandi Mosque
+uq8,jyx,m,مسجد امام جواد||Imam Javad Mosque
+uk2,jxv,m,مسجد آیت الله جبرئیلی||Ayatollah Jaberyli Mosque
+u5r,k20,m,مسجد باب الحوائج||Bab al-Hawaii mosque
+ueu,jx9,m,مسجد حاج سلطان محمد||Haj Soltan Mohammad Mosque
+1sy,124d,u,

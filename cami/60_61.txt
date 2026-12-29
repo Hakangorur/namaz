@@ -1,0 +1,78 @@
+i1f,fzw,u,
+3fl,11qb,s,مصلى الرحمن
+271,zyj,s,مصلى
+ud9,48i,m,مسجد قرطبة
+tt8,3ta,m,مسجد 28 B
+rf,10bi,m,مسجد الحمد
+12gu,r24,u,
+12jk,p6p,u,
+3gp,10nk,m,مسجد بنت الصديق
+49t,zi5,m,مسجد علياء||Alyaa Mosque
+47a,zck,m,مسجد بدر الدين الشيخ زايد
+3qk,10ku,u,
+41v,zih,u,
+494,za8,u,
+3ip,zit,u,
+cr7,omp,u,
+b0s,rip,u,
+jj0,d7r,u,
+2j7,12je,u,
+29b,12jr,u,المجمع الاسلامي
+1du,y9c,m,Mosque
+gke,jtf,u,
+3g1,yph,u,
+15m,10po,u,
+2oa,11d8,m,مسجد العزيز الوهاب
+usx,pmr,u,
+uqm,pyw,u,
+utn,q37,u,
+uz9,pmg,u,
+1x1,10z3,m,مسجد الهدى والنور
+1s6,10iz,m,المسجد الكبير
+280,1120,m,مسجد اللطيف
+2b9,11iq,m,مسجد الصحابة||Al Sahaba Mosque
+20t,11dm,m,مسجد زاد التقوى||Zad Al Taqwa Mosque
+2rq,10wt,m,مسجد النور المحمدى
+2ob,10jy,m,مسجد الرشاد
+3ik,11e4,m,مسجد العادل||Al-Adel Mosque
+4pr,11jw,u,
+328,zhf,m,ElRahman El Rahim Mosque|مسجد الرحمن الرحيم
+308,101s,m,مسجد التوبة||El-Tawba Mosque
+3kb,108o,m,مسجد الأنصار||El-Ansar Mosque
+3p5,113d,m,مسجد أبوبكر الصديق||Abu bakr Al-Siddiq Mosque
+s5z,1w,m,مسجد التقوى
+t10,bm,u,المجمع الإسلامي
+sej,gy,m,المسجد الكبير
+sob,16y,m,مسجد تبارك
+sy6,14p,m,مسجد
+siz,1ko,m,مسجد
+sci,2gu,m,مسجد
+sco,y6,m,مسجد النور
+rym,1e7,m,مسجد الإخلاص
+rz2,1ux,m,مسجد
+sia,lr,m,مسجد الفاروق
+sei,9i,m,مسجد
+s53,1op,m,مسجد السلام
+sff,1du,m,مسجد
+109j,c92,m,مسجد
+65,zdj,m,مسجد
+yn,10bn,m,مسجد أكتوبر هيلز|مسجد
+s6r,2i,u,دار تحفيظ القرآن الكريم
+slu,7o,m,مسجد الشرطة
+ryd,ww,m,مسجد
+36c,11z1,m,مسجد||Mosque Opera City
+472,11vv,m,مسجد الرحمن||El-Rahman Mosque
+432,11fo,m,مسجد الروحان||Al-Rohan Mosque
+3yr,11jl,m,مسجد بلال بن رباح||Belal Ibn Rabah Mosque
+3p4,113y,u,
+89b,tv8,m,
+3yj,10vw,u,المجمع الإسلامي (أ) بالشيخ زايد
+3gq,10no,m,مسجد بنت الصديق
+au4,u4n,m,Ofok Mosque
+1sh,12jm,m,Zayed 2000 Mosque
+3dt,104n,m,مسجد النور||Al-Nur Mosque
+32f,107q,m,مسجد السنوسى||El-Sonosy Mosque
+c5,zbw,m,Taqwa Mosque
+3qv,z3a,m,مسجد العزيز
+4p2,yhp,u,
+s1d,27v,m,جامع سميحة

@@ -1,0 +1,59 @@
+swc,4sg,m,Akhund Momin MAsjid
+4c3,5a,u,MASJID
+c6c,3at,u,
+cqm,27x,u,
+cqp,3cc,m,جمعہ مسجد
+c0p,56p,u,مدرسہ کوئ وال
+e4u,1cp,m,Juma Masjid
+wrm,4dp,u,Spin Jumaat Badhber
+12y,qaf,u,gulzar madina -Parshiwal
+wg9,9nv,u,
+d6o,3ct,u,JMAI MASJID
+c09,3o6,u,
+hdf,194,u,
+hub,1tm,u,
+nep,9gm,u,
+10na,2mh,u,
+zhc,6gb,u,Inqilab Rd Jumaat
+zga,6h,m,Masjid Abuzar
+z8p,3t,m,
+12cp,2wl,m,Takhto Jumaat al-Rahman
+68z,1yg,m,
+1207,2wv,m,Ghosia Masjid
+127o,2mb,u,مومین||Momeen
+12iy,4pl,u,Mir Ahmad Shah
+12kc,4mw,m,مسجد بلال||Bilal Masjid
+11rx,2n0,u,
+125d,35i,u,Quba
+10sp,2pt,u,Umer Farooq
+10y4,2ve,u,Yaseen
+111w,3f4,u,Chambelo Jumaat
+1144,3iq,u,Ghaz
+111l,3lr,u,Arbaban
+113y,3pd,u,Manz Jumaat
+114l,3u5,m,مسجد بلال||Bilal Masjid
+1181,40r,u,Gul Zaman
+11m5,4rm,u,نواب رشید||Nawab Rasheed
+12he,5rb,u,دتقوى||Taqwa
+q8e,pky,m,داور آباد مسجد
+120w,uyv,u,Babakhel Juma'at
+120p,usf,u,Abu Bakar
+12gm,v6b,u,Qamar Khel Juma'at
+y0x,10p7,u,پیرآف مانکی شریف
+129u,33m,m,Sunehri Masjid
+12ai,37g,m,Aqsa Masjid
+120y,3gx,m,Lewani Baba Masjid
+11xl,3ft,m,26
+11yt,3f7,m,31
+11sf,3rg,m,Masjid Bilal
+11i6,45p,m,Masjid Akbar
+12ak,37f,u,
+11gg,3yg,u,Madrassa
+11sz,3ko,u,Miskeen Abad
+11s1,3nb,m,Abdurehman masjid
+11nn,3to,m,Masjid N
+13r,qwo,u,Madrassa anwar ul quran
+6vb,y1z,m,جامعة الفاروقية .مسجد / jamia al farooqia
+51u,ur7,u,
+uo0,t1a,m,bara Jumat (old Masjid)
+uks,szy,u,bara jumat (Main masjig)

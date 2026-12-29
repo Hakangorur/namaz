@@ -1,0 +1,6 @@
+ue3,z4g,m,Lautoka Masjid
+kx3,126f,m,Sabeto Mosque
+qer,v83,m,Saweni Mosque
+imm,yps,u,SS130
+f2w,wp3,m,Aqsa Mosque
+fr0,w3y,u,

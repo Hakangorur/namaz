@@ -1,0 +1,77 @@
+orb,wru,u,
+hze,djl,m,مسجد أمنا عائشة
+5gb,29t,m,مسجد بدر
+df2,8j7,m,Mosquee
+efk,9vi,m,Masjid Koutoubia|مسجد كتبية
+em8,c1n,m,Mosquée
+fzc,azm,m,Mosquée Quartier du Soleil مسجد حي الشمس|مسجد حي الشمس
+f19,9h4,m,Mosquée Anfa مسجد آنفا|مسجد آنفا
+ek8,cgq,m,Mosquée مسجد|مسجد
+eje,7kp,m,Mosquée مسجد|مسجد
+eql,9ag,m,Mosquée مسجد|مسجد
+fj1,8as,m,Mosquée Al Ridouane مسجد الرضوان|مسجد الرضوان
+efd,8ia,m,Mosquée Mali مسجد مالي|مسجد مالي
+fsk,7oo,m,Mosquée
+efc,91t,m,Mosquée Chabab مسجد الشباب|مسجد الشباب
+f3z,93x,u,Zaouia Boudchichia زاوية بودشيشية|زاوية بودشيشية
+8j8,89,m,Mosquée al qods مسجد القدس|مسجد
+dz4,8w0,u,
+8rm,1b,u,
+8qo,jh,u,
+s0d,x2g,u,
+pqd,y24,m,مسجد حي الفتح
+pu0,xsf,m,مسجد خديجة أم الؤمنين
+qps,zcc,u,
+qn8,z2l,m,مسجد بوعيبة
+r53,ypg,m,مسجد الغفران
+rd8,10kf,u,
+q9v,yuw,m,مسجد حمزة بن عبدالمطلب
+qj8,xpx,u,
+rn8,118u,u,
+mnz,q09,m,Mosquée Katani
+ci5,ada,m,Mosquee El Fath
+pu2,xs9,m,
+pqe,y27,m,Moesque Hay El Fath
+q9j,yuz,m,
+qj6,xpt,m,
+qbw,y58,m,مسجد محمد بن عبد الله
+75u,xr,u,
+5vr,14s,u,
+694,1vo,u,
+692,1vp,m,
+lz1,qex,m,Mosquée
+llv,q5m,m,Mosquée Hay Riad
+lwg,q5c,m,Mosquée Othomane
+kit,qho,m,mosquée
+8w9,34z,u,
+934,130,m,Mosquée El Khalil
+8xy,lt,m,Mosquée Lalla Fatima Zahra مسجد لالة فاطمة الزهراء|مسجد لالة فاطمة الزهراء
+92e,7p,m,Masjid Abu Bakr Siddiq مسجد أبي بكر الصديق|مسجد أبي بكر الصديق
+9dk,1ms,m,Mosquée Al Imane
+6s2,5h,m,Masjid al-Andalous
+74w,c7,m,Masjid Allal al- Fassi
+89a,d,m,Masjid ar-Rahmane
+6q6,s3,m,مسجد الرضوان أناسي
+fgf,bf6,m,Mosquée Nahda
+fit,b01,m,Mosquée Riad Salam
+ev5,9qk,m,Mosquée M'Salla de Mohammedia
+6nq,1fy,m,Mosquée Tissir Salam
+2ww,67j,m,مسجد سيدي حجاج
+fks,akz,u,
+7s8,15b,u,
+7mf,zs,m,مسجد الإمام مالك
+485,1pq,u,
+3qy,xo,m,مسجد التوحيد
+3jp,wc,u,
+46k,1ei,m,mosque AIT MZAL
+dko,921,u,
+e0h,9i0,u,
+ef3,8iw,m,
+djm,84b,m,
+r73,ztu,m,Mosquée Hassan 2 Skhirat
+agl,3g6,m,
+83u,177,m,
+9j4,t4h,m,Mosquée Hay Hassani مسجد حي الحسني|مسجد حي الحسني
+a1f,sq8,m,mosquee Essalam
+92q,tic,u,
+9ln,s08,m,Mosquée Al Fath مسجد الفتح|مسجد الفتح

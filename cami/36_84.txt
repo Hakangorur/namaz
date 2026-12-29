@@ -1,0 +1,29 @@
+3zz,11kp,m,
+2ex,11ws,m,مسجد السرحاني
+ebf,wal,m,
+emq,xv1,m,
+e8x,y5n,m,
+ejx,y1n,m,
+fg3,xvw,m,
+epv,x0n,m,
+f0b,y7i,m,
+g5o,xzj,m,
+e33,wz2,m,
+fam,y5e,m,
+k47,scp,u,
+hj3,11me,u,
+jkt,jmf,m,مسجد الوالدين
+gbw,l39,m,||Mosque
+n2v,pk0,m,||Mosque
+ix0,10gx,m,
+jwr,sw2,m,
+l15,scm,m,
+d55,hw1,m,
+d3c,hty,m,
+d1s,hlb,m,
+d9i,hti,m,
+g91,1185,m,
+h0w,126h,m,
+hut,lry,m,جامع الملك فهد بن عبدالعزيز
+gpy,12k9,m,King Abdulaziz Grand Mosque
+h4c,11p1,m,King Faisal Mosque

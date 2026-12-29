@@ -1,0 +1,33 @@
+7su,6zg,m,مسجد الفتح
+7st,6ze,m,مسجد الفتح
+ox0,q4r,u,
+t8f,uzq,m,مسجد خالد بن الوليد
+tcv,vby,m,مسجد أبي ذر الغفاري
+t2f,v6o,m,مسجد صلاح الدين الأيوبي
+wma,4ly,m,مسجد التوحيد
+xsp,4lf,u,المدرسة القرانية
+yse,w7u,m,Mosquée ⵜⵉⵎⴰⵣⵡⵉⵏ Tamzwin ثمزوين- آيث مخلوف Ouled Makhlouf
+8tk,8av,u,
+t2o,ui7,m,مسجد العتيق
+swj,u3c,u,
+sve,uxu,m,مسجد حي النصر
+9g4,8ya,m,مسجد الرحمة
+2in,6x3,m,
+636,jbm,u,
+5ba,qnr,m,مسجد عمر بن الخطاب
+g7g,fqt,m,
+gyq,g29,m,
+h5m,fy2,m,
+gqi,g1e,m,
+xsh,4ke,m,Mosquée Omar Ibn El Khettab|مسجد عمر إبن الخطاب
+5g7,q8i,u,
+6v4,s49,u,
+6y2,s6k,u,
+9gf,11hu,u,
+abq,1090,u,
+c8c,qlx,m,
+owr,q50,m,
+ve5,8af,m,
+s6r,5px,m,مسجد سقانة
+sy2,vn4,m,
+ygy,5wz,m,

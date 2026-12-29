@@ -1,0 +1,17 @@
+khc,e2x,m,مسجد مكة المكرمة||Masaajidka Maka Al Mukarama
+l84,dyi,m,مسجد صلاح الدين||Masjidka Salaaxudiin
+kyj,e1t,u,M AlDacwa
+l4p,e7g,m,Masjid Rashiid
+kd3,efb,m,Masjid Fadumo
+lpz,dsi,m,Masjid AlAQSA
+lmu,did,m,Masjid Mubarak
+lfe,dnf,m,Masjid AbuuHurayra
+lu6,eil,m,Masjid AlRaxma
+lhb,ee4,m,Masjid Salman AlFarisi
+lza,e3b,m,masjid alnuur
+ljc,e54,m,masjid Rawda
+lzy,dw2,m,Masjid AlHudaa
+lja,e52,m,Masjid AlRowda
+m5p,e24,m,masjidka jaamaca
+lxk,dj4,u,
+mb6,hnv,m,

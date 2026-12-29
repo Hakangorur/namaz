@@ -1,0 +1,21 @@
+5pd,dzz,m,Mosquée Tawfiq|مسجد
+1bd,fwr,u,
+4bj,7p7,u,
+5yw,9vx,m,
+8kr,7ct,m,
+1pf,1239,m,Grande Mosquée Dagana|مسجد داغانا الكبير
+uz,124m,m,
+p,ead,u,
+lk,11s6,m,
+pn,11qt,m,
+ln,11x1,m,
+59x,b04,u,
+r4,fhb,m,La Grande Mosquée de Rosso المسجد روصو الكبير|المسجد روصو الكبير
+x2,t11,u,
+wsl,q9e,u,
+mj,11n3,m,
+198,11vr,m,
+18i,1276,m,
+wf6,q4y,m,Mosquée de Mederdra مسجد المذرذرة|مسجد المذرذرة
+awh,55d,m,Mosquée El-Fath مسجد الفتح|مسجد الفتح
+r1,fne,u,

@@ -1,0 +1,60 @@
+10va,1181,u,Kərimli kənd Məscidi
+lbo,g6c,u,Düzyol Məscidi \ Ərəbbəsrə
+w7h,n9s,u,Xanlıq Məscidi \ Qozlubulaq
+vj1,gwa,u,Təzə Məscid \ Şəkikənd
+vcj,g7h,u,Məscid Şəkikənd
+wu5,bzl,u,Aran Məscidi
+z9j,cne,u,Ümrə Məscidi \ Dərəcənnət
+gqy,glk,u,Sultanlıq Sarayı Məscidi \ Yuxarı Salamabad
+h9j,q4z,u,Hacılar Məscidi
+gl2,o7x,u,Ümmət Məscidi \ Qobuüstü
+80h,sq8,u,Məscid \ Malay
+afl,uf4,u,Məscid \ Mürsəl
+dhe,10mg,u,Cümə Məscidi
+4k7,wwd,u,Məscid
+ayz,10jd,u,Hacı Məmməsağa Məscidi
+azc,10hn,u,Hacı Osman Məscidi
+bur,10et,u,Ağdaş Məscidi
+bnp,129b,u,Yaşıl Məscid
+bxw,xyy,u,Məscid Aşağı Zeynəddin
+8e3,zfv,u,Məscid
+gqc,ym8,u,Turan Məscidi
+i4j,v7o,u,Məscid
+e5u,nfb,u,Məscid \ Aşağı Nemətabad
+gde,9bj,u,Alxan Məscidi \ Hacıselli
+k5d,42d,u,Mədrəsə
+k4t,44a,u,
+8qm,zdk,u,Yaşıl Məscid
+5un,ugq,u,Məlik Əlihüseynxan Məscidi
+72t,v1i,u,Səyyad Məscidi
+bkl,v76,u,İmam Zaman Ağa Məscidi
+f3f,zgs,u,Zaman Yolçusu Məscidi ( 14-cü əsr )
+eqc,weg,u,Vətən Məscidi
+g9v,uci,u,Müzəffərlər Məscidi
+fdj,nku,u,Dünya Ana Məscidi
+8rn,bfv,u,Yevlax Cümə Məscidi
+k4x,44y,u,Heydər Məscidi
+l02,1s2,u,Məscid
+k4n,447,u,
+11xc,l6t,u,Aydınbulaq Məscidi
+xxs,wqh,u,Şölə Məscidi
+12h0,rwf,u,Azadlıq Məscidi \ Şıxoba
+11sx,61m,u,Bərəkət Məscidi
+10em,90i,u,Xan Məscidi \ Böyük Dəhnə
+zny,are,u,Ehsan Məscidi \ Suçma
+tql,kxk,u,Şahbanu Məscidi
+rlm,j3s,u,Yeni Cümə Məscidi
+qak,i6k,u,Kövsərcan Məscidi
+mqg,e40,u,İmamgəldi Məscidi
+sle,ppa,u,Müqəddəs Analar Məscidi
+wp7,zj3,u,Qəmər Məscidi
+wiq,10r7,u,Yaşıl Məscid
+pr5,wux,u,Zəhraxanım Məscidi
+3e9,12c4,u,Zəkiyyəbanu Məscidi
+6vm,11xx,u,Yaşıl Məscid
+5qz,ysb,u,Sirat Körpüsü Məscidi
+465,xep,u,Məscid Ləki
+2bj,x1f,u,Məhəmmədəli Məscidi
+adz,115t,u,Məscid
+b3g,z09,u,Sirdaş Məscidi
+b8k,116r,u,Üçqovaq Məscidi XVI əsr

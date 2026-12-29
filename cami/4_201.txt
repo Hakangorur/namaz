@@ -1,0 +1,6 @@
+cgu,ndd,m,Mesjid Al Ikhlas Bagansiapiapi
+b6r,ntz,m,Mesjid Muhammadiyah
+bbx,npv,m,Mesjid Ar-Ridha
+b6r,nu0,m,Mesjid Muhammadiyah
+c24,nvr,m,Mesjid Raya Bagansiapiapi
+9x5,oik,u,

@@ -1,0 +1,67 @@
+4gy,szi,s,Surau Darul Taqwa
+4nl,t7t,m,Masjid Darul Islam Bintawa Hilir
+c21,y83,s,Surau Taman Mesra Bako
+58u,ih5,m,Masjid Baitul Rahim
+80n,qk6,m,Masjid Ikhwanul Islam
+5oi,n5v,u,
+h4k,ogz,m,Masjid Nurir Rahmani
+bau,11cw,u,
+avu,qq6,m,Masjid Ar Rahman Kuching Family Park
+59c,set,s,Surau Darul Hijrah
+4wg,s5p,m,Masjid Darul Hana
+23a,m80,m,Masjid Darul Aqsa
+5kx,ky4,m,Masjid NurSaadah Taman Heng Guan Kuching
+6af,qha,m,Masjid Jamek Negeri Sarawak||Petra Jaya State Mosque
+bju,118g,m,Masjid Darul Ikhwan
+4y9,oul,m,Masjid Darul Husni Warrahmah
+5l5,q2v,m,Masjid Darul Abidin
+40p,u41,s,Surau Darul Abrar
+bgl,10pq,m,Masjid Darul Naim KOMTAS Muara Tebas
+deo,ool,s,Surau Haji Mahdi
+4o3,o9k,m,Masjid At-Taqwa
+3pq,uqn,m,Masjid Darul Musyaraffah Kpg Muhibbah Seberang Pending
+38t,vim,s,Surau Darul Taqwa, Kampung Pinggan Jaya
+ctq,x48,m,Masjid Al-Hidayah Kampung Bako
+689,nz7,u,
+diz,ose,m,Masjid Al-Khadra
+684,myu,m,Masjid Al-Abyad Taman Matang Jaya
+4jb,qa3,m,Masjid Bandaraya Kuching||Kuching City Mosque
+4kr,ptw,s,Surau Bandarsah
+2on,rm2,m,Masjid Darul Ittihaad
+bk0,pq4,m,Masjid Darus Salam
+2el,sye,m,Masjid Wan Alwi
+ov,rsj,m,Masjid Darul Barakah
+1gn,oh0,m,Masjid Darul Ibadah
+1y5,mpg,m,Masjid Khalid Ibnu Walid
+8zt,quw,m,Masjid As-Syakirin
+55m,pkf,m,Masjid Darul Hana Patingan
+4u7,pol,m,Masjid Darul Farhanah
+4dl,psm,m,Masjid Darul Ihsan
+4ef,pam,s,Surau Darul Qarar
+4tu,pj0,s,Surau Darul Uyuun
+523,pod,s,Surau Nurul Islam
+40r,p03,m,Masjid Darul Ibadah
+63l,t63,m,Masjid Demak Jaya
+7mn,q2t,u,
+81p,q8u,s,Surau
+9af,qoq,s,Surau
+93m,q9y,s,Surau
+18c,oaf,m,Masjid Darul Ibadah Batu Kawa
+28d,qt1,m,Masjid Al-Muallimin
+4b,kpu,m,Masjid Darul Muttaqin
+5fi,nhu,s,Surau
+65x,nlm,s,Surau
+6ai,nr8,s,Surau
+fij,sds,m,Masjid Darul Muttaqin
+600,r9j,m,
+hbe,omr,m,
+a4x,epj,m,Masjid Al-Muhandisin
+ag0,euk,s,Surau 'Ibadurrahman
+dan,g5w,m,Masjid Darul Salihin
+dc3,g2l,m,
+76d,p56,m,Masjid Darul Ibadah
+6vq,okn,s,Surau
+4oc,rmd,s,Surau Al Kornia
+1cc,tjk,u,
+4pk,qia,m,Masjid India Bandar Kuching||Indian Mosque of Kuching
+4or,ra6,m,

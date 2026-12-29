@@ -1,0 +1,228 @@
+tay,88y,m,Polytechnic Institute Jame Masjid,Rajshahi
+vke,7sa,m,Central Truck Terminal Jama Masjid ,Rajshahi
+v12,589,m,Sutahati Ahle Hadith Jame Masjid ,Rajshahi
+tk1,4fj,u,AYNUL ULOOM MADRASH MOSJID, Rajshahi
+spi,6ph,m,Medical Mosque
+suz,axd,m,Madar Bux Hall Jame mosque
+12hc,yu0,m,Upazila Mosque, Naldanga, Natore
+11z4,z2m,m,Burirbag Dangapara Jam Mosque
+11nw,yxh,u,Burirvag, Billpara jame Masque, Naldanga, Natore
+12bb,z44,m,Noapara Jame Mosque, Naldanga, Natore
+10ts,ytv,m,Bamon Gram Puraton Jame Mosque
+10b1,z1b,m,Karigar Para Jame Masjid, Naogaon Highway, Naldanga, Natore
+1062,zog,u,Basudrbpur Moszid, Natore - Naogaon Hwy, Naldanga, Natore
+y9e,z1p,m,Bargharia Purpopara Jame Masjid, Natore
+xae,zhd,m,Pandithgram Madhya Para Jame Masjid, 1 No. Chatni Union, Natore
+xk2,zam,m,Pandithgram Battala Jame Masjid, Natore - Naogaon Hwy, Natore
+whb,zh4,m,Amhati Shivpur Jame Masjid, Naogaon Highway, Natore
+w7b,zfl,m,Bon Belgharia North Para Jame Masjid, Natore - Naogaon Hwy, Natore
+v30,ylb,m,Ekdala Jame Mosque, Rajshahi - Dhaka Hwy, Natore
+urk,y3c,m,Ekdala Central Jame Masjid, Rajshahi - Dhaka Hwy, Natore
+tmu,vza,m,Dhakamara Cemetery Central Jame Masjid, Rajshahi - Dhaka Hwy, Natore
+tco,v20,m,Mohajirabad East Narayanpara Jame Mosque, Rajshahi-Natore Highway, Natore
+voa,102x,m,Station bazar Mosque, Dhaka - Natore Hwy, Natore
+vxt,111j,u,পশ্চিম আলীপুর জামে মসজিদ
+uz8,10t3,u,New Markaj Mosjid, Natore City Bypass, Natore
+v2t,10er,u,রিয়াজুস সলেহীন জামে মসজিদ
+uvf,106n,m,Tebaria Hat Central Jame Mosque
+djw,105g,m,Dakshin Lalpur Madhyapara Jame Masjid, Lalpur - Ishwardi Hwy, Natore
+d35,12bi,m,Nurullapur Jame Masjid, Ishwardi Union, Natore
+d6a,x71,u,জান্নাতুল মাওয়া জামে মসজিদ
+dif,xfk,m,Mohorkaya Natunpara Riajul Jannah Jame Mosque
+eqa,whz,m,Amritpara Jame Masjid, Amritpara, Bilmaria, Pabna Rd, Lalpur, Natore
+cps,wh7,m,Bilmaria Jame Masjid
+f2e,v8e,u,Paikpara centre bazzar mosjid
+ffj,tng,m,Jamtola jame mosque, Pabna Rd, Natore
+fd0,sc1,m,Madinatul Ulum Hafizia Madrasha & Baitul Mamur Zame Mosque
+ftd,to6,u,জয়পুর জামে মসজিদ
+ezf,s4w,u,মিয়া পাড়া মসজিদ
+3uv,k4p,m,Mohishkundi Mosque
+42k,jxb,m,Dakpara Mosque
+sa2,6uh,m,School Mosque
+ok2,6vr,m,আল - আকসা মসজিদ এবং মাদরাসা কমপ্লেক্স - এ প্রজেক্ট ওফ AQS ট্রাস্ট||Al - Aqsa Masjid and Madrasa Complex - A Project of AQS Trust
+s3p,548,m,Keshobpur Dokkhinpara Jame Mosque
+s4t,d0c,u,Jamia Usmania Hosainabad Bakhrabaj
+spm,8l0,m,Shiroil Mosque
+vrc,10i1,m,N.S. Government College Masjid
+voq,10xu,m,Palpara Jame Masjid
+vtw,11fs,m,Boro Masjid
+uh0,7m7,u,Koyerdara Bilpara Jame Mosjid
+upu,7l5,m,Koyerdara Central Mosque
+umd,7vv,u,Darul Aman Jame Mosjid
+ss7,v10,u,Tokia Jame Mosjid
+tcr,8ab,m,Rajshahi Polytechnic Institute mosque
+sot,9mm,m,Agrani School & College Jame Mosque, Rajshahi
+rxa,9vd,m,Nabil Jame Masjid নাবিল জামে মসজিদ
+rrr,9k1,m,Talaimari Bazar Jame Masjid তালাইমারি বাজার জামে মসজিদ
+ruj,94i,m,Khademul Jame Masjid খাদেমুল জামে মসজিদ
+rwu,8eq,u,Ahmedpur Mosjid আহমেদাপুর মসজিদ
+sba,71d,m,বেতপট্টি জামে মসজিদ||Betpotti Jame Masjid
+zs8,8t7,m,Ansar-VDP jame masjid আনসার-ভিডিপি জামে মসজিদ
+sb2,b3j,u,
+ty6,8bn,m,Ahmed Nagor Jame Masjid.
+u77,859,m,T.T.C Mosque
+sgv,62i,m,Kazihata Natun Jame Masjid
+swz,7m6,u,
+qyb,dwk,m,Kakailkati Masjid
+tg5,6lz,u,
+u5u,7v2,u,Mothurdanga Jame Mosjid
+tfw,7qs,m,Markaz Masjid
+vzr,12fe,m,Bhabaniganj Mosque
+rvj,88t,m,Pachani Jame Masjid
+t2f,3ts,m,Harupur Baganpara Jame Mosque
+t2n,3or,m,Kathalbaria Jame Masjid
+thf,3zi,m,Sayergacha Jame Masjid
+tee,4jc,m,Hilful Fuzul Academy Ahale Hadis Masjid
+t9z,59o,m,Horogram Purb Para Jame Mosque
+t7f,5vy,m,Baitul Mamur Jame Mosque
+t6s,5wa,u,Dingadoba Eidgah
+t84,65c,m,Baitul Falah Boro Jame Mosque
+svv,850,m,Gorhanga Cemetry Jame Mosque
+d75,wvd,u,মোহরকয়া পূর্বপাড়া জামে মসজিদ
+1098,l7j,u,
+11ny,kob,u,Shampur Jame Mosjid
+v1b,mkc,u,
+jy3,k2d,m,Meramotpur Masjid
+je5,lb9,m,Paranpur Bazar Jame Masjid
+wv0,lm9,m,Kisamat Maria Mosque
+je5,lb9,m,Paranpur Bazar Jame Masjid
+tdj,2sm,m,Balia More Baitun Nur Jame Mosque, Rajshahi
+tno,3kw,u,Kashiadanga High School Jame Mosjid,Kashiadanga ,Rajshahi
+u18,3au,m,Beldangapara Jama Masjid,Rajshahi
+tle,3he,m,Kashiadanga Jame Mosque , Kashiadanga ,Rajshahi
+tye,45u,m,Holdarpara Jama Masjid, Rajshahi
+u0f,4f0,u,Nagarpara Notun Mosjid,Rajshahi Bypass, Rajshahi
+ugp,4ow,u,Purbo Horogram Sheikhpara Jame Mosjid ,Rajshahi
+uhn,59z,m,Takurmara Colony Mosque,rajshahi city corparation,word no:2., Durusha Road Rajsh
+uh1,5as,m,Hargram Colony Jame Masjid,Lily Hall Junction ,Rajshahi
+rhh,ccf,m,শ্যামপুর মৌলভীপাড়া জামে মসজিদ
+rxj,a0x,m,Dar-us Salam Jame Mosque
+szh,bju,u,দারুস সালাম জামে মসজিদ
+t9i,bxo,m,Moddho Budhpara Baitun Nur Jame Mosque, Rajshahi
+tbs,bjv,m,Shaheed Bug Mosque
+sdq,99f,m,Koba Jame Masjid, Rajshahi
+sby,bnq,m,Central Mosque কেন্দ্রীয় জামে মসজিদ- BCSIR, Rajshahi.
+ucx,5mb,m,Aligonj Paschim Para Jame Masjid ,Rajshahi
+sb3,6fz,m,Jail Mosque
+s9m,69a,m,Public works department Mosque, Rajshahi
+ukq,6do,m,Shilinda Paschimpara Jame Masjid ,Rajshahi
+uyr,8dn,m,Moholdarpara Ahle Hadis Jame Masjid,Rajshahi ,Rajshahi
+rzv,7wg,m,Kumarpara Jame Mosque,Rajshahi
+tth,4ss,m,Masjid ,west Mollapara ,Rajshahi
+tcz,4nu,m,Charkhutar Mor Masjid, Rajshahi
+tcm,4oh,m,Horogram Notun Para Jame Masjid ,Rajshahi
+tup,4gv,u,Notunpara Baitul Aman Jame Mosjid
+tjk,49p,m,Hargram Paschimpara Jame Masjid ,Rajshahi
+v4x,6fp,m,Khirshin Tikor Jama Masjid ,Rajshahi
+vcl,6oq,m,khirasina tikara Jama Masjid ,Rajshahi
+vj6,88z,m,Uttara Nowdapara, hajipara jame Masjid
+tdz,b3q,m,Baitul Mamur Jame Masjid, Meher Chandi, Rajshahi
+uoh,8ql,m,Poba Notun Para Shahi Masjid ,Rajshahi
+stp,ayt,u,
+ynp,k5i,u,
+tms,8d6,m,Sorok O Jonopoth Complex Jamme Masjid ,Rajshahi
+ujv,86s,m,Rajshahi Physical Education College Mosque
+upj,8gv,m,Poba Natun Para Shahi Jame Masjid, Zia Park Rd, Rajshahi ,Rajshahi
+v4w,6fd,m,Jame Mosque,khishin Tikat South, ,Rajshahi
+ttc,48s,u,Nur E Ala Jame Mosjid, Rajshahi
+rxx,7hj,m,Padma Garden Jame Mosque, Rajshahi
+ok2,6vs,m,Al - Aqsa Masjid and Madrasa Complex - A Project of AQS Trust
+tid,1vs,m,Muraripur Jame Mosque
+t85,c3,m,Horipur vatapara jame mosjid, Rajshahi
+shv,td,m,Berpara Jame Mosjid, Rajshahi - Nawabganj Hwy, Rajshahi
+vab,126j,m,Kandivita Kadmatli Jame Masjid, Natore City Bypass, Natore
+u5y,x09,m,Chandpur Central Jame Mosque, Rajshahi - Dhaka Hwy, Natore
+z3z,zei,u,Kazipur Diar Jame Moszid
+wzc,zbl,m,Pandithgram Jame Masjid, Natore - Naogaon Hwy, Natore
+txs,wp4,u,চাঁদপুর মাদ্রাসা জামে মসজিদ
+v4l,zqv,u,নাটোর সিটি কলেজ মসজিদ
+fnb,12cd,m,Upozila Jame Mosque (উপজেলা জামে মসজিদ)
+dvo,z79,m,বালিতিতা ইসলামপুর দক্ষিনপাড়া জামে মসজিদ। লালপুর,নাটোর।
+e5s,ym1,m,Chak Badekul Para Jame Masjid, Lalpur, Natore
+e7c,y83,m,Malpara Jame Masjid, Malpara, Lalpur, Natore
+euz,w3w,m,রহিমপুর আহলেহাদিস মসজিদ
+fe2,tzn,m,Berilabari Jame Mosjid, Pabna Rd, Lalpur, Natore
+fa6,t2r,m,Bosontopur Poschimpara Jame Mosque, Pabna Rd, Natore
+dyg,rxb,u,জোতরাঘব বাজার কেন্দ্রীয় জামে মসজিদ
+ffk,uzb,m,Paikpara Paschimpara Jame Masjid, Unnamed Road, Natore
+fj8,vr1,m,Paikpara Purbopara Zame Mosque
+o2v,gq1,u,
+s77,9q6,m,Zia Hall Mosque
+s91,9qd,m,Hamid Hall Mosque
+w2x,11tw,u,লালবাজার জামে মসজিদ
+vzf,129x,m,Old Bus Terminal Mosque
+vmi,11dy,u,নাটোর সেন্ট্রাল ঈদ গাহ||Natore Central Eidgah
+utd,zl1,m,Natore Sugar Mills Masjid
+sbn,ar0,m,Rajshahi University Central Mosque
+s4s,a7n,m,University Kazla Gate Mosque
+s74,bbt,m,||Mirzapur Ahle Hadith Jame Masjid
+s6s,7gj,m,Rajshahi Collegiate School Mosque
+tg4,6lz,u,উত্তরা জামে মসজিদ
+sgw,62i,m,Kajihata Natun Jame Masjid কাজীহাটা নতুন জামে মসজিদ
+tg2,7qr,m,Markaj Mosque
+tnn,6bg,u,বাইতুস সালাম জামে মসজিদ
+umj,7vm,u,Darul Aman Jame Mosjid
+ucq,7un,u,Bakhtiarabad Jame Mosjid
+u5w,7v2,m,Mathurdanga Jame Mosjid
+u78,857,m,TTC Mosque
+vt3,12d0,u,T&T জামে মসজিদ
+vsy,1288,m,Madrasa Mosque মাদ্রাসা মসজিদ
+vt8,123i,u,ভাঙ্গা মসজিদ
+vxj,11km,u,
+w1d,11lk,u,Natore Kotwali Mosjid
+w0q,11ct,u,Alaipur Markaz Jame Mosjid আলাইপুর মার্কায জামে মসজিদ
+vq2,1008,u,রেলওয়ে মসজিদ
+vhv,zx4,m,Natore Railway Station Jame Mosque,, Rajshahi - Dhaka Hwy, Natore
+vea,z9r,m,Bonbelghoria Jame Masjid
+v73,11p8,m,Kandivita Gorosthan Jame Mosque কান্দিভিটা গোরস্থান জামে মসজিদ
+v98,11ep,m,PTI Jame Mosque পি টি আই জামে মসজিদ
+uyx,10t0,m,Natore markaz mosque
+sp9,q5s,m,Jama Masjid Trimohoni ত্রিমোহনী জামে মসজিদ
+te6,m9e,m,Biraladaha Mazar and mosques বিড়ালদহ মাজার এবং মসজিদ
+tcr,m5i,u,Biraldaha Eidgah
+tew,kq1,u,Shibpur Hat Jame Mosjid (শিবপুর হাট জামে মসজিদ)
+sec,jv0,u,Baneswar Central Jamé Mosjid
+s82,h7x,m,Belpukuria bazar mosque
+ve1,8ss,m,Raypara Jame Masjid
+v63,892,m,Ahle Hadith Jame Masjid আহলে হাদীস জামে মসজিদ
+su9,8gk,u,
+sx8,8lc,m,Rajshahi Station Central Mosque রাজশাহী স্টেশন কেন্দ্রীয় জামে মসজিদ
+rtm,9o0,m,Talaimari Bazar Jame Masjid তালাইমারি বাজার জামে মসজিদ
+s84,7bn,m,Rajshahi College campus Mosque Rajshahi College Masjid রাজশাহী কলেজ মসজিদ
+yx4,8u0,m,College Mor Masjid
+vzt,12ff,u,
+mxp,igp,u,কেন্দ্রীয় জামে মসজিদ
+lwh,jel,m,Charghat Mosque
+hpo,jg2,m,Mirgonj Jame Mosque
+f62,rtv,u,চন্ডিপুর জামে মসজিদ
+s9r,bzc,m,Chaudpai Jame Masjid, Rajshahi
+raq,b5r,m,Satbaria School Mor Jame Mosque
+ryu,5ea,u,টি-বাঁধ ওয়াক্তিয়া মসজিদ
+udw,8am,m,Pabapara Ahle Hadith Jame Masjid
+t8r,bcp,m,Meherchondi Purbo Para New Masjid, Budhpara Road, Rajshahi
+slx,4qy,m,Mosque Range Reserve Force Rajshahi police line, Rajshahi
+rvg,88x,m,Pachani Jame Masjid,Rajshahi
+tsc,53h,m,Mollapara Central Mosque
+tc6,9mb,m,Namovodra Padma Residential Area Mosque, Rajshahi
+th6,91f,m,Choto Bongram Housing Quarter Jame Mosque
+sg8,9t3,m,RUET Central Mosque
+sjr,6lj,m,Rajshahi TT College Jame Masjid ,Rajshahi
+t8a,cgu,m,Kismat Kukhandi Abe Kawsar Jame Mosque
+svm,6oc,m,Rajshahi Medical College Central Mosque
+vkt,8bj,m,Darul Hadeeth University Jama Masjid
+uxl,8fz,m,Barabangram Mahaldarpara Ahlehadis Jame Masjid
+sbq,8s6,u,Metropolitan Eidgah, Rajshahi
+dhi,10jj,m,Navinagar Jame Masjid, Pabna Rd, Natore
+ddk,10xq,m,Nobinagor Notun Masjid, Pabna Rd, Natore
+sbh,csp,m,Maskatadighi Pashchimpara Jaame Masjid, Rajshahi
+do3,z3n,m,Ramakrishnapur Jamme Mosque, Ramakrishnapur, Natore
+drt,ziy,m,লালপুর থানা মসজিদ
+r6a,dew,m,Belghoriya Purbo Para jamah Mosquw
+dvq,104q,m,North Lalpur Jame Masjid, Lalpur - Gopalpur - Banpara Rd, Natore
+dsj,zxf,m,Lalpur Bazar Jame Masjid
+exh,vxh,m,Udhanpara Central Mosque, Bagha - Lalpur Rd, Lalpur, Natore
+d78,x5a,m,কয়লার ডহর জান্নাতুল মাওয়া জামে মসজিদ
+e2x,yuz,u,রওজাতুস সুন্নাহ কওমি মাদ্রাসা মসজিদ
+d8o,wh4,m,বাইতুল মামুর জামে মসজিদ
+d4s,11wz,m,লক্ষীপুর জামে মসজিদ
+yjg,kc0,u,

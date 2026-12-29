@@ -1,0 +1,5 @@
+ps8,11ro,m,Jamia Mosque Mumias
+e5d,mtu,m,Ugunja Mosque
+e5k,mtv,u,
+18n,qga,m,Masjid Musa King Abdalla
+4rp,m0n,m,

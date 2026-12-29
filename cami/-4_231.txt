@@ -1,0 +1,25 @@
+cpn,x7f,s,Musholla Al Muhajirin
+ckg,wyv,s,Musholla Al-hijrah
+oxe,nsk,s,Langgar Nurul Iman
+dbp,skf,m,Masjid Jami At-Tawwab
+d35,x4x,m,Masjid Besar As-Salam
+cqz,yja,m,Masjid Al-Ikhlas
+cc1,ykb,m,Masjid Nurul Huda
+scu,nk6,m,Masjid Darul Khair
+ox4,ohs,s,Langgar Babul Jannah
+o9b,om2,s,Langgar Nurul Ihsan
+e3k,vbt,m,Masjid Nurul Huda
+e40,vc2,m,Masjid Nurul Huda
+8q5,3b6,m,Masjid Darussalihin
+1yu,1pr,m,Masjid Nurul Islam
+yg,x8m,u,
+5jo,2qy,m,Masjid Al-Hikmah
+e9h,wki,u,Mushalla Al-Furqan
+etk,w9z,m,Masjid Nurul Falah
+7lv,xlu,m,Masjid Al-Muttaqin
+7vl,xop,u,
+9u4,xdd,m,Masjid Asy-Syuhada
+azp,x8o,s,Langgar Darul Ulum
+cdv,x6w,s,Langgar Nurul Hidayah
+4rx,6nt,u,Mushalla Al-Hidayah
+cir,acx,u,

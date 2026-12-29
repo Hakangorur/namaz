@@ -1,0 +1,19 @@
+pdo,uzc,u,
+11wd,t0u,m,Masjid Rawdortussoleheen
+xca,t92,u,
+zh6,t05,u,
+yb4,m4a,m,Kamala Mosque
+xfk,ut8,m,Kamala Mosque (lembin)
+qjh,tgu,m,Masjid Keeyamudine
+mro,p5p,m,Masjid Noorul-Ibadah
+nyf,q07,m,Masjid Nudeddee Neeyah
+ns5,q6y,m,Masjid Aowalul Hidayah
+z5d,lwk,m,Masjid Al Bushra
+oes,uxm,m,
+thm,vg3,u,มัสยิดอัลมาดีนะห์ดารุสสลาม
+11ox,pq0,m,
+woy,utt,u,มัสยิด ลิวาอุ้ลอิสลาม
+yjh,mp1,u,
+v6e,ndv,m,
+t96,u4m,m,มัสญิดยาเมี๊ยะ||Masjid Yameay
+v6t,ndy,m,Masjid Nurul Islam

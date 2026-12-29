@@ -1,0 +1,77 @@
+3f2,55h,u,
+1qc,z0,m,Mosquée Ahmed Sy
+1lx,13n,u,Oudjiouma Samaké
+1vs,129,u,Senefo
+22l,132,u,Jupiter Badiane
+2ml,27a,u,
+1mn,15g,m,
+1ss,e4,u,
+8h5,btr,m,Grande Mosquée de Lampsar
+312,45j,m,Mosquée Cité Ngallele
+389,47l,m,Mosqué de Ngalléle
+2pl,44d,m,
+52k,63v,m,mosquée village A
+53z,61x,m,Mosquée Village G
+548,5z0,m,Mosquée village F
+54j,5wd,m,Mosquée village E
+4zt,60o,m,Mosquées Village C
+4wc,5p5,m,Mosquée Village H
+4xu,5nb,m,Mosquée Village L
+4sx,5pj,m,Mosquée village I
+4qy,5lb,m,Mosquée village K
+4t0,5ki,m,Mosquée village J
+583,5wm,m,Mosquée Village M
+86d,6py,u,
+1n6,fi,u,Diaka Madieumbe Diop
+22k,1ad,u,
+1kf,8t,m,
+2dn,12w,u,
+21p,9u,u,
+t5,137,u,
+uqr,won,m,Grande Mosquée de Mboundoum Barrage
+fb8,ih1,u,
+fgj,idv,u,
+151,77,m,Grande Mosquée des HLM
+1eo,l1,u,Mame Rawane Ngom
+20t,kp,u,Alioune Datt
+1iy,wm,u,
+1ed,143,m,Mosquée Cité Niakh
+29k,z2,u,
+287,q5,m,
+2ea,28j,u,
+252,e8,m,
+52s,3sc,u,
+1q7,a0,m,
+wk,sz,u,
+xa,st,u,
+58h,5fa,u,
+57g,8i5,u,
+f4o,i7u,u,
+10yn,10mv,u,
+zg4,ysp,u,
+1yt,1vv,u,
+4xv,5xq,m,Mosquée de l'UGB
+1gc,48q,m,Mosquée de Maka Toubé
+rf,ppj,m,Mosquée de Niassène
+3p6,12do,u,moquée de Mbodjiène
+3uo,12dc,m,Grande Mosquée de Ndimb
+6sq,a3k,u,
+bew,eql,u,
+4ac,6pz,u,
+4gb,67u,u,
+zk,lu,m,Mosquee Serigne Fall
+1ia,du,u,
+5b,9v,m,
+1f3,g3,m,
+49e,5z4,u,Noor
+8h5,btw,u,
+lh1,s11,m,
+23l,d9,m,
+17c,f7,m,
+w7,fn,m,
+5b,9b,m,
+wj,di,u,
+wm,d0,u,
+11o,gg,m,
+aew,6vh,u,
+48j,d0j,m,

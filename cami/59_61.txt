@@ -1,0 +1,91 @@
+11gh,zgx,u,
+10ft,zy6,m,|مسجد عصام الدين
+11up,z9v,u,
+1149,xbj,m,جامع الرحمة||Al-Rahma Mosque
+10qh,xdb,m,جامع فاطمة الزهراء||Fatema Al-Zahraa Mosque
+zwc,xio,m,مسجد نور الإسلام||Nour El-Islam Mosque
+y28,w1s,m,مسجد التقوى||Al-Taqwa Mosque
+113u,12da,m,مسجد المصطفى
+11b6,yj5,m,Masjed El Houfi
+yjv,tw0,u,
+11f0,ujy,u,
+yx9,12j9,u,
+3u6,tzf,u,
+10h7,y8k,m,مسجد الحصري||Al Hosary Mosque
+11ja,xfm,m,مسجد طيبة المباركة||Tiba Blessed Mosque
+10ej,yqd,m,مسجد العزيز القدير||Aziz Qadeer Mosque
+zky,xjq,m,مسجد بدر||Badr Mosque
+ywf,we6,m,مسجد الشهيدين
+10a1,yey,m,مسجد الحبيب المصطفى
+zsq,x1f,m,
+z18,vjb,m,مسجد المدينة الجامعية||Al-Madina Al Gameyya Mosque
+z60,wy5,m,مسجد الأبرار||Al Abrar Mosque
+zz4,y1l,u,
+10c3,yuq,m,مسجد الهدى||Huda Mosque
+z51,x3b,m,مسجد الرحمن
+z1c,wsg,m,مسجد الرحمة
+10dx,z3k,m,مسجد التوبة||Al Tawba Mosque
+10v4,thn,m,مسجد الغفور الرحيم
+10hc,ttd,m,مسجد الكويت
+11ak,ts9,m,مسجد النور||El Nour Mosque
+10lj,udf,m,مسجد العاصم
+111j,uuy,m,مسجد الرشاد||Al Rashad Mosque
+11ff,v21,m,مسجد التقوى
+109k,uii,m,مسجد الشهداء||Al- Shohadaa Mosque
+zz5,uam,m,مسجد النور||Al Nour Mosque
+zfb,vc8,m,مسجد التوحيد
+zrd,v88,m,مسجد الرحمن||Al Rahman Mosque
+10rs,116r,m,مسجد فاضل||Fadel Mosque
+ylp,wcm,m,مسجد نصر الحمد آل ثانى||Nasr Al Hamad Al Thany mosque
+yxw,xk3,m,مسجد محمد عماد راغب||Mohamed Imad Ragheb mosque
+yj0,wj3,m,مسجد الدوحة
+y9u,wd5,m,مسجد||Mosque
+y4a,wg7,m,مسجد عائلة مصطفى علي||Mostafa Ali family Mosque
+z6k,wy0,m,مسجد الأبرار||Al Abrar Mosque
+114a,xqm,m,مسجد الرحمن||Al-Rahman Mosque
+1100,y1q,u,
+122g,zxf,m,مسجد جامعة مصر||MUST Mosque
+xv8,whc,m,مسجد الرحمة||Al Rahma Mosque
+xrk,w7b,m,مسجد||Mosque
+z5t,xz2,m,مسجد الأسراء||Al Israa mosque
+xi2,wb7,m,مسجد||Mosque
+zuj,v47,m,مسجد عبد الله بن داوود||Abd-Allah bin Dawood Mosque
+zsr,us3,m,مسجد التوبة||Al-Tawba Mosque
+1090,uy7,m,مسجد البشري||Al Beshry Mosque
+107k,vg1,m,مسجد عباد الرحمن||Ibad Al-Rahman Mosque
+10cy,vtc,m,مسجد الحميد||Al-Hamid Mosque
+1060,w6i,m,مسجد||Mosque
+zv4,wys,m,مسجد الطحاوى||Al-Tahawi Mosque
+10k1,xgm,m,مسجد جنود الرحمن||Genod Al-Rahman Mosque
+10t5,xl1,m,مسجد||Mosuqe
+y26,wae,m,مسجد||Mosque
+yb7,vtk,m,مسجد||Mosque
+xuj,wta,m,مسجد||Mosque
+y7a,wsa,m,مسجد||Mosque
+y8b,x1j,m,مسجد||Mosque
+x0v,wg2,m,مسجد||Mosque
+wtw,whc,m,مسجد||Mosque
+1262,11e1,m,مسجد||Mosque
+ypz,xbr,m,مسجد الخلفاء الراشدين
+zhr,ym0,m,|مسجد|The Mosque
+11fw,y9v,m,مسجد||The Mosque
+108h,wjy,m,مسجد التعمير||El-Tamir Mosque
+z4x,v8r,m,المسجد||The Mosque
+yl5,vs5,m,جامع||Jamii
+ukn,ukd,m,مسجد||Mosque
+zts,wfh,m,مسجد||Mosque
+zmz,wc3,m,مسجد||Mosque
+zb1,vp3,m,مسجد||Mosque
+zsg,vum,m,مسجد||Mosque
+zj7,vda,m,مسجد المغفرة||Al-Maghfera Mosque
+zb1,ung,m,مسجد الرحمن||Al Rahman Mosque
+z4c,uvb,m,مسجد التوحيد||Al Tawhid Mosque
+z07,us2,m,مسجد||Mosque
+yvd,v0s,m,مسجد||Mosque
+yej,veq,m,مسجد||Mosque
+xju,wky,m,مسجد||Mosque
+xk3,w35,m,مسجد||Mosque
+12kh,1155,m,مسجد آل يس
+12hs,ynz,m,مسجد نادي الصيد
+11ix,11zf,m,مسجد البديع
+10mz,v5j,m,مسجد الكوثر||El-Kawthar Mosque

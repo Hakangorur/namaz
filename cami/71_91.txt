@@ -1,0 +1,36 @@
+od5,2el,m,مزگەوتی گۆڕانگە||Goranga Mosque
+a6y,y2m,m,مزگەوتی رياض صالحين||Ryad As-Salihain Mosque
+1250,ujs,m,مسجد خیرخوازان
+dvf,660,u,مزگەوتی هەرمن
+11tb,u0p,u,شیخ السلام
+11ko,tig,m,مسجد چوار یار نبی||Chwar Yari Nabi Mosque
+12jp,sxt,m,مسجد حضرت عمر||Hz. Umar Mosque
+12c9,tyd,m,مسجد||masjid
+2ia,cxw,m,مزگەوتی گێڵدەرە||Geldara Mosque
+2hm,emf,u,مزگەوتی بەرزنجە
+h6j,5o2,u,مزگەوتی گەورەی چوارتا
+xaw,muv,u,
+12kv,sdr,m,مسجد نویدی
+9td,wei,m,مزگەوتی دەروازە||Darwaza Mosque
+e8i,he4,u,
+3l5,eoh,u,مزگەوت
+9t0,hv,u,مزگه‌وتى عه‌باس ئاغا بارێ سیوه‌یل
+8tm,1ap,u,مزگه‌وتى حاجى حسێن
+2ho,emf,u,
+9fq,ynj,m,مزگەوتی مەلا عەباس|مسجد ملا عباس
+9uf,y1c,u,مزگەوتی نزارەییەکان
+9zh,xry,u,مزگەوتی سالم
+9hu,ydv,u,مزگەوتی شەهیدان
+8xh,z1r,u,مزگەوتی حاجی ڕەشید
+8jt,zsv,u,مزگەوتی پاشا
+8de,zsc,u,مزگەوتی حاجی عەبدڵا
+9in,xwf,u,
+h5u,yql,m,مزگەوتی گەرمک||Garmk Mosque
+9ee,1w5,u,مزگەوتی مامە عەلی
+75s,1re,m,Ehsan Mosque - مزگەوتی ئیحسان
+axp,552,u,Kany Sard
+aq6,7qc,m,مزگەوتی ڕێدین||Redin mosque
+11xf,tsb,m,مسجد جامع بانه
+9tt,xlb,m,مزگەوتی گەیلانی
+h6f,5o8,u,
+gni,5mh,u,مزگەوتی مەحوی

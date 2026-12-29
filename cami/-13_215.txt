@@ -1,0 +1,129 @@
+b1f,h7x,u,
+b51,h5h,u,
+74,gjg,m,Mesjid Alhikmah Ciruluk
+cdl,cpw,m,Masjid Al-Anshori
+72m,adi,m,Masjid Nurul Jannah
+6gn,4q7,u,
+6is,4og,u,
+93l,zj0,u,Mushala Al-Istiqomah
+8zg,zlw,m,Masjid Uswatun Hasanah
+8sf,d9l,m,Masjid Jami AL-HUDA
+az0,z5k,s,Musholah Attaqwa
+va,7fe,u,
+19c,7r7,u,
+1x0,7gr,u,
+2l2,q3t,u,
+10,btn,m,
+ghw,nwr,m,Masjid AL-Mukhlisin
+h7w,ou3,m,masjid al hadad
+3yq,fqw,u,
+269,6lr,m,Masjid Al-Firdausy
+237,6m5,m,Masjid Al-Firdausy
+8d1,yxo,m,
+8b5,yqe,m,
+891,ynw,m,
+69d,10oa,u,
+69e,10z5,u,
+9f2,m4i,u,
+97t,m4m,u,
+9c5,m9d,u,
+8ff,zzq,m,Masjid Ali Halimatussadiyah
+a5o,z6a,m,Masjid Jami' Baitul Muttaqien
+acu,zby,s,Mushola Al-Hadi
+a09,zcv,s,Mushola Al-Barokah
+a0t,zkw,s,Mushola Miftahul Jannah
+a7g,z2j,s,Mushola Al-Istiqamah
+9zo,z76,u,
+a0w,z4t,s,Mushola At-Taqwa
+9wk,z5z,u,
+9xu,z3u,u,
+84y,a7a,m,Mosque Jamie Al-Ikhlas
+ahn,z4x,u,
+abk,z42,s,Mushola Al-Amin
+anr,zao,s,Mushola Al-Muttaqien
+ao9,z3r,s,Mushola An-Nur
+338,y5v,m,Masjid Raya Haurgeulis
+370,xm4,u,
+n4y,9gl,s,Mushola Nurul Jannah
+myg,2rp,m,Masjid Jami Al- Ikhlas
+le8,8t0,m,Masjid Alhikmah
+lf8,9qe,m,Masjid Nurul Iman
+nk7,1xv,s,Mushollah Baitul Mu'minin
+mta,2wb,s,Mushola Al Husen
+mmz,2ww,s,Mushola As salaf
+nls,27l,s,Mushola Asolah
+noj,249,s,Mushola Al iislam
+njj,298,u,
+nfe,1w3,m,Masjid Jami Baitussolohin
+nhk,2b2,s,Mushola Baitussolihin
+n4o,2i8,s,Mushola Al Jabbar
+nfw,2dt,m,Masjid Alhusaeni
+n9o,2ik,s,mushola baiturrohman
+nd3,2fj,s,mushola BaituL Muminin
+mn8,78y,s,Mushola Nurul Huda
+naw,22i,s,Mushollah Nurul Alim
+n6v,25i,u,
+mkp,75i,u,Msjid Al-Barokah
+n4a,28m,s,Musholah Nurul Zalil
+lcx,9fj,s,Mushola Nurul Islam
+kzv,945,u,Majlis Ta'lim Raudlotussa'adah
+kzn,941,s,Mushola Nurul Hikmah
+l44,935,s,Mushola Mustampid
+nwt,6dg,s,Mushola Baetul Amal
+n1l,2az,u,Majlis Ta'lim Assalam
+nn2,29i,s,Mushola Baitul Mubtadiin
+ni2,2bj,u,Musola Al-Falah
+ncq,2bl,u,Musola Al-Yahya
+nr4,20s,u,Musolah Athohiriyah
+nqd,22j,u,Kios Saprotan
+n63,2m2,u,Majlis Ta'lim Al - Ishlah
+n6d,2lu,u,Musola Al - Ikhlas
+n7k,2h6,u,Musola Suryamin
+n0r,2mh,m,Majlis Ta'lim Atolibin
+mz2,2qq,m,Majlis Ta'lim Raudlatul Mubtadiin
+n0p,2je,m,Majlis Ta'lim Hubul wathon
+mxg,2mz,s,Mushola Ust Zaenudin
+puv,ys,s,Mushola Tanjung Baru
+kij,8mb,u,DTA Hidayatul Mustaqim
+ki9,8kz,u,Majlis Ta'lim Hidayatul Mustaqim
+kim,8m3,m,Masjid Hidayatul Mustaqim
+jz7,7t9,s,Mushola Al ikhlas
+kup,8zh,s,Mushola Baitul Hikmah
+klq,8r3,s,Mushola Baitul Hikmah
+krm,8vl,s,Mushola Baitur Rahmah
+kdd,8ie,s,Mushola Daarul Mu'minat
+ko0,8tz,s,Mushola Daarussalam
+lcm,a35,s,Mushola Attaubah
+lc8,9td,s,Mushola Bapak samsuri
+mog,9ge,u,Madrasah
+mo0,9gj,m,Masjid Nurul Huda
+nij,9fr,s,Mushola Pancer Jati
+k8r,76q,s,Mushola al Ikhlas
+nai,1xf,s,Mushola Mi Raudlatul Muta'alimin
+msl,2r4,s,Mushola Al_Kholil
+muf,2o2,s,Mushola Atoyibin
+mqd,2tp,s,Musala Alfuhad
+mrb,2s9,m,
+nh7,1sf,s,Mushola
+mrb,6k9,s,Musholah Baitul Amal
+nmc,6p5,s,Mushola Nurul Islam
+mz0,7i7,s,Mushola Attaubah
+n1i,7oc,u,Mushoa Riadul Jinan
+mxh,7jm,s,Mushola Riadul Jinan 2
+nrb,6k5,s,Mushola Al-Barokah
+nyj,5ui,s,Mushola Nurul Hikmah
+nv7,6go,m,Masjid Jamie Al-Mutaqin
+e5l,12bs,m,
+cd4,cs3,u,
+e1a,exi,u,
+7ca,qp9,u,
+7ms,rmd,u,
+h0b,cph,u,
+e9j,el7,u,
+kni,4qx,u,Assalam
+llw,49b,u,Al-Hidayah
+jzo,4ex,u,Baitun Naim
+kjd,51u,u,Nurul Huda
+k15,5uy,u,Nurul Hikmah
+3i8,nrx,m,Masjid Agung Pagaden
+l4w,3xz,u,Darussalam

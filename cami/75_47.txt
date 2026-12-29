@@ -1,0 +1,3 @@
+10lv,hh8,m,Φετιχιέ Τζαμί||Fethiye Mosque
+10q5,hfu,m,Τζαμί Τζισταράκη||Tzistarakis Mosque
+11l0,fer,m,Ισλαμικό Τέμενος Αθηνών||Mosque of Athens

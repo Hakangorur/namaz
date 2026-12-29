@@ -1,0 +1,14 @@
+yn5,104i,m,Airport Mosque (Biman Bandar Jame Masjid)
+y7d,10c1,m,Jhaotola Jame Masjid
+yea,10ip,m,Badar Mokam Jame Masjid
+y98,10ms,m,Laldighi Jame Masjid
+wxb,10is,m,Laboni Point Masjid
+von,11mq,m,হিমছড়ি প্রধানসড়ক জামে মসজিদ||Himchharhi pradhanasaraka Jama Masjid
+yf2,zjd,m,BAF Mosque
+wkk,10sl,m,বায়তুল মা'মুর জামে মসজিদ||Baitul Ma'mur Jaame Masjid
+w3n,11b9,m,Kolatoli Station Jame Masjid
+yez,zf9,m,ADB Hatchary Jame Masjid
+y48,105c,m,সাগর পাড় জামে মসজিদ||Sagor par jame mosque
+ylf,ze4,m,Somiti Para Central Jame Mosque
+ysf,zf5,m,South Kutubdia Para Baitus Sharaf Jami Mosque
+y0k,10ut,u,Musjid

@@ -1,0 +1,144 @@
+l92,n06,m,
+orq,n2m,m,
+ocf,o9o,m,
+ogp,msx,m,
+11iz,dc0,m,
+ou2,mnv,m,
+7c,k5i,m,
+m1,jrh,m,Hacı Bayram Camii
+90,krl,m,
+q1b,sh,m,
+luo,t2,m,
+iza,p4,m,
+gq7,3sp,m,
+xdt,16m,m,
+x5f,92f,m,
+wp7,cwc,m,
+vcq,gb0,m,
+t4a,haa,m,
+ob2,n5j,m,Namazgah Cami
+mxx,k9q,m,
+nzd,mk2,m,Şeyh Osman Cami
+11lm,smx,m,
+l2m,hkc,m,
+nye,l1v,m,
+9op,zrw,m,
+1bi,w2j,m,
+2x9,t0j,m,
+qut,z55,m,
+pqj,ye7,m,
+9nu,vb2,m,
+caw,x0p,m,
+deg,115k,m,
+d9o,tp4,m,
+f42,ti5,m,
+fw2,px1,m,
+jd6,10xu,m,
+v3m,rc4,m,
+z81,qbb,m,
+11mj,l81,m,
+st0,d8j,m,
+r5q,7n9,m,
+hv2,124x,m,
+f8h,vo9,m,
+f6l,mba,m,
+cyb,i6o,m,
+h45,j03,m,
+rm2,1bj,m,
+l26,803,m,Dayılı Camii
+44,6lm,m,
+e07,6v3,m,
+bax,45t,m,
+9jk,67a,m,
+b4v,9l3,m,
+at1,e0f,m,
+8gk,jb9,m,
+7bp,g0d,m,
+30g,kmz,m,
+46a,nq7,m,
+5vp,oim,m,
+6ui,n8r,m,
+8v8,ob9,m,
+a1y,rmm,m,
+cbx,mvo,m,
+5er,4sf,m,
+688,6al,m,
+7kz,2o9,m,
+901,12p,m,
+83w,b7u,m,
+75g,eb3,m,
+58d,g6v,m,
+4tt,jyc,m,
+2s7,fhv,m,
+3lq,dvg,m,
+3hc,a81,m,
+41c,74h,m,
+2hj,8hu,m,
+5nm,se0,m,
+8od,m0o,m,
+ijq,gu4,m,
+mo0,vfl,m,
+p44,nh9,m,Alacalıoğlu Camii
+oe0,nvv,m,Şeyh Hacı Ahmed Efendi Cami ve Türbesi
+oaj,nmr,m,
+ogu,oys,m,
+p8e,n4x,m,
+pal,mtq,m,
+6b,j6k,m,İmamı Azam Camii
+eg,k00,m,Kuba Camii
+8h,jq5,m,Kale Camii
+f79,cyf,m,
+eir,bvd,m,
+xnj,mnc,m,
+ofr,ngp,m,
+opp,nqi,m,Hamamcıoğlu Cami
+p8r,npm,m,
+oyy,oe6,m,
+oqs,onx,m,
+p1c,pp0,m,Merve Sultan Cami
+pb5,pgc,m,
+pcn,oz1,m,İmamı Azam Cami
+p4e,owj,m,
+p4o,o4s,m,Kevenli Burun Yeşil Cami
+pan,o7l,m,Nohutlu Baba Camii
+pa8,ofs,m,Hazreti Osman Cami
+pi3,ony,m,Abdülhamithan Cami
+nt3,m30,m,Yeni Sanayi Cami
+o8m,m8s,m,Hacı Kuddusi Çınarer Cami
+nyr,mr3,m,Çamlıkaltı Cami
+o59,muq,m,Divanlı Kardeşler Cami
+ohm,n8u,m,Cevizli Pınar Cami
+om9,nol,m,Nakıp Zade Cami
+ou3,nku,m,Çapanoğlu Büyük Cami
+owo,nac,m,Başçavuşoğlu Cami
+paj,mjp,m,Eyüp Sultan Cami
+pmv,mcc,m,Kalelioğlu Yolcular Cami
+p02,msx,m,Agah Efendi Cami
+p1e,n1i,m,Divanlıoğlu Cami
+p04,ne6,m,Cavahiri Ali Efendi Cami
+oqu,ngo,m,Kayyumzade Cami
+p02,qy7,m,
+p91,q28,m,
+pd7,ppg,m,Esentepe Cami
+roi,vte,m,
+p22,128n,m,
+ppn,p2b,m,Bilal Şahin Camii
+pdy,nfh,m,
+rjg,ysa,m,
+jg7,qb8,m,Divanlı Köyü Cami
+ifs,b01,m,
+o77,b25,m,
+pr8,9g2,m,
+oph,o60,m,
+pfs,ql2,m,
+o4g,tx8,m,
+oay,mir,m,
+pq4,m3w,m,
+msj,ll6,m,
+n89,lq8,m,
+nt0,lvp,m,
+oak,p25,m,
+nds,me0,m,
+p4o,nm2,m,Musa Ağa Camii
+tt6,b87,m,
+rf2,b65,m,

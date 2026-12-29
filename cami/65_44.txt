@@ -1,0 +1,44 @@
+juu,ile,m,مسجد الرحمه
+k7i,ioq,m,مسجد ابوبكر الصديق||Abu Baker Siddeq Mosque
+lyr,vz2,m,مسجد
+ktl,ita,m,مسجد
+kcf,ibn,m,مسجد عمر بن الخطاب
+hfd,1r6,m,الجامع الكبير
+h1x,1om,m,|مسجد
+qy4,w9y,m,مسجد الفاروق||Mosque
+qmt,whs,m,مسجد عمرو بن العاص||Omar bin Al Ass Mosque
+h9w,xt,m,|مسجد
+jwh,tdk,m,مسجد||Mosque
+tks,e23,u,
+mcp,96,u,
+jie,idx,m,مسجد البقيع
+jyp,i44,m,مسجد عثمان بن عفان
+j0z,u1l,u,
+j6o,tv9,u,
+lu7,1qb,u,
+k4q,id9,u,
+kxr,gxm,u,
+kq5,in7,u,
+k5t,jav,u,
+i22,1vj,u,
+q5w,wps,u,
+m1w,5vy,m,مسجد||Mosque
+mmq,4zu,m,مسجد||Mosque
+odr,115v,u,
+sao,lko,u,
+pjs,m1m,u,
+hah,1c9,m,مسجد زيد بن ثابت
+lll,b3s,u,
+lsr,lfc,u,
+mnb,oey,u,
+jnv,hd7,u,
+m6s,k0l,u,
+7cm,71t,u,
+mcr,94,u,
+h1z,1om,u,
+juz,ilb,u,
+jv3,j3z,u,
+k7u,ioe,u,
+lys,vz2,u,
+m2f,4r,m,مسجد آل ياسر
+m9p,njx,u,

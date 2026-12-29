@@ -1,0 +1,103 @@
+10wu,ri9,m,Mosquée
+100j,se3,u,
+zoz,sef,m,Mosquée de Banaforo
+10bu,s2c,m,Mosquée El Hadj Baba Traoré
+zkq,tjo,m,Mosquée de Manigabougou
+zad,sn2,u,
+yuw,ql7,u,Moubarak
+zgm,s73,u,
+10x4,ru9,m,Mosquée Mouhamed Touré
+yes,r46,u,
+101x,sa7,m,Mosquée Rahama Jean Delafosse
+ypd,qfn,u,
+zcc,u45,m,Mosquée du Bas-fond
+xl0,sg6,m,Mosquée du Quatier Ali Kader
+yld,szr,u,
+z87,qmd,m,Mosquée Kouba
+10pe,rvo,u,
+yoc,sps,m,Mosquée El Hadji Bema Tiemoko
+z9b,t1u,u,
+xz3,rz8,m,Mosquée Mouhayribi de Teguere
+103w,s4i,m,Mosquée Firdaws
+101y,s3i,m,Mosquée Massidid
+zcu,rab,m,Mosquée El Hadj Diarrassouba Zoumana
+yes,rjx,m,Mosquée du Quartier Résidentiel 1
+udv,s5e,u,
+1121,t2d,u,
+10vd,tfg,m,Mosquée de la Feraille
+10mf,twz,u,
+11qf,tp2,u,
+11zg,s1b,u,
+11q8,sc3,u,
+11s0,sbm,u,
+116p,s8u,m,Mosquée Saïd ouseid
+11ac,s0i,m,Mosquée Abdallah khalifa
+zv3,qwb,u,
+1253,rts,u,
+114d,s6l,u,
+11kz,rfu,u,
+121n,ris,u,
+1247,qm1,u,
+zyb,qxp,u,
+11lt,uzk,m,Mosquée Al RNVVAR
+118d,u9o,m,Mosquée de Natio
+zit,uvj,m,Mosquée Sababougnoument Missiri
+zmr,uga,u,
+10ip,p2y,u,
+xe8,tzo,m,Mosquée Takwallah de Tiékélézo
+xad,udw,u,
+wn1,pmn,u,
+wsm,pj1,m,Mosquée Waraniene
+xlf,wmz,u,
+122l,sun,u,
+11gy,tcd,u,
+11e9,t5t,m,Mosquée sohaba
+11ox,sut,u,
+1195,t5s,u,
+11aj,sqz,u,
+118p,sn5,u,
+11bu,sks,u,
+10zg,qt3,u,
+11ey,q34,u,
+10f0,qir,m,Mosquée de la Piété
+10hs,qfj,m,Mosquée Coulibaly Lamine à Gauche
+10lu,r7n,m,Mosquée Rahman
+128c,q0x,u,
+117k,pw0,u,
+10mn,qpz,m,Mosquée Oumoul Koura
+11s3,x8b,u,
+znp,qru,m,Mosquée Qibla
+10bq,v2o,u,
+10az,vdx,u,
+wxq,ucd,m,Mosquée premafolo
+znp,sz2,m,Mosquée Radio Gon
+zf1,ujx,u,
+x4u,s70,m,mosquée de la cité
+zgh,r0r,m,Mosquée Al-Imane
+y17,uwr,u,
+114s,qlf,u,
+yev,twm,m,Mosquée Manza Korhogo
+xvf,u88,u,
+yoh,uj0,u,
+10ze,snl,u,
+tzg,1101,u,
+kkr,zf9,u,
+ejb,ugp,u,
+qxs,rry,u,
+pbv,rie,u,
+y3q,sbd,u,
+zhb,ruh,m,Grande Mosquée de Korhogo|الجامع الكبير كورهوغو
+10qp,sve,m,Mosquée Samaké
+10rv,psc,u,
+y97,v5z,u,
+101l,t42,u,
+yg9,uat,u,Masdjid Houda
+zxt,tn1,m,Mosquée de Korhogo
+ywp,t5g,u,
+10me,qhj,u,
+109z,ud3,u,Qouba Missiri
+10c3,smp,m,Mosquée Al-Kawsara Haoussabougou
+10kk,rk4,u,
+10gl,s1a,m,Mosquée d'Haoussabougou
+zg3,sxp,u,
+1018,smo,m,Mosquée Nour

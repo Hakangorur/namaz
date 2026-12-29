@@ -1,0 +1,98 @@
+fgy,er4,m,Çarşı Atik Camii
+7q9,4gk,m,
+6sc,agx,m,
+c61,1dy,m,
+bxx,17,m,
+34p,f21,m,Orta İçmeler Camii
+fb4,etj,m,Cami
+kf8,fxt,m,
+k0m,iff,m,
+kck,foj,m,
+cbi,fv6,m,
+78b,60u,m,
+cr6,fl4,m,
+i24,mkw,m,
+kk2,rmx,m,
+9de,2gk,m,
+c1g,7f2,m,
+c50,76v,m,
+c2v,6cc,m,
+dsf,5df,m,
+10r0,10y4,m,
+yhe,tz8,m,
+11ww,ncn,m,
+v1c,jqg,m,
+s7v,qdx,m,
+bb7,1xv,m,
+3e,7gs,m,
+fj2,bqr,m,
+dj2,f0r,m,
+djd,ghm,m,
+fzd,cau,m,
+e8z,g15,m,
+g6m,fmv,m,
+fdp,e7x,m,Gariplik Cami
+eok,f1f,m,
+p0n,l35,m,
+eav,fou,m,
+cei,pei,m,
+hgl,msn,m,
+2ni,dco,m,
+d81,ft5,m,
+iho,mo3,m,
+fiz,b4f,m,
+lf6,9p2,m,
+lxc,bu4,m,
+iep,77w,m,
+f0l,gng,m,Reşit Efendi Cami
+eqg,gop,m,Ehlibeyt Cami
+fh9,fi4,m,Kümbet Cami
+fds,eoi,m,Elbistan Ulu Cami
+g3g,du7,m,
+gcc,dyw,m,
+h6w,f61,m,
+h7w,fq9,m,
+gmq,f89,m,
+g2m,f3k,m,
+fvi,e1s,m,Battalgazi Cami
+foh,bok,m,
+gt1,crt,m,
+g03,eot,m,Paşalık Cami
+flw,fwr,m,Edecik Cami
+fbi,fza,m,Hocazade Cami
+dxo,fzx,m,
+epv,fve,m,Pınarbaşı Cami
+dpn,g8l,m,
+ey6,epr,m,Kızılcaoba Cami
+gcf,fdc,m,
+eyy,hzc,m,
+g0m,g0g,m,Kodallı Cami
+fz4,i78,m,Şehit Osman Camii
+gmj,j3p,m,
+gca,dna,m,
+gi7,dpn,m,
+gga,eld,m,
+gy4,eso,m,
+m5v,bua,m,
+qdx,1cl,m,
+q9w,13h,m,
+s47,258,m,
+hbz,dgp,m,
+jkl,cnp,m,
+jyb,bfh,m,
+g5a,gmj,m,Kuba Camii
+6p9,3rf,m,
+4dr,efa,m,
+dge,ff5,m,
+f7b,fhw,m,
+fce,gex,m,
+fgt,hc4,m,Hz. Ali Cami
+gyz,dnl,m,
+ivc,g19,m,
+hps,fzk,m,Bilal Habeşi Camii
+g6o,h6c,m,
+4qj,egd,m,
+3id,etv,m,Yukarı İçmeler Camii
+flt,ak8,m,
+fnq,ei1,m,
+ftf,fkj,m,

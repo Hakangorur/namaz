@@ -1,0 +1,76 @@
+ss,5wm,u,
+b4o,hz6,m,Hassan Khel Mosque
+og,1gf,u,Tehkal Juma'at
+1rz,3pi,u,Abu Bakar
+1ke,5o1,m,شاہی باغ مسجد||Shahi Bagh Masdjid
+1k7,64u,m,مسجد
+1aw,9r3,m,مسجد
+1ev,ci5,m,masjid
+9fi,m6h,m,
+pyh,qo5,m,feroz gul molvi mosque
+gf3,5a5,m,
+gn4,4n1,m,Madani Masjid
+gi7,4ad,m,Masjid Humayoun
+ger,4a9,u,Darul Uloom Rahmaniya
+gie,4cu,m,Masjid Molvi Farooq Shah
+b8,4d5,m,
+fc,nu,m,Madni Masjid
+3gx,5v6,m,Jamia Masjid Janas Khan Akakhail
+4sh,11o4,u,
+omy,77f,u,Speen Jumat
+gb0,5bn,u,
+2g5,525,m,Jamia Masjid Hanafia
+eq,54o,u,Madni
+nq,5pr,u,Chowk Yadgar Jumaat
+1v6,65n,u,رشیدیہ||Rasheedia
+1s0,4r4,u,Tableeghi Markaz
+lm,2p7,u,Defence
+8l,4qh,u,Talaab Wali
+1a,4un,u,
+kt,69r,u,Khwaja Maruf
+d6,56u,u,Sethi Mir Ahmad
+108,6dw,u,Samadani
+rp,62b,u,
+g4,5y5,u,Khizarwali
+pmp,5iy,m,Munda Masjid
+b0k,hni,m,Samdani Ustaz Masjid
+b41,hkc,m,Masjid Mian Syed Noor
+b3p,h96,m,Ali Masjid
+bar,icd,u,Mazar-e-Mian Syed Noor Baba
+al,553,u,Kashmiri
+3m,501,u,Muhammadi
+oh,611,u,Sethi
+bf,5qe,u,Waliabad Imambargah
+e0,4ty,u,Dar Qurra
+gn,5f5,u,Imambargah Adil Baig
+co,5f2,u,Abu Balr
+j9,5j8,u,Imambargah
+mb,5yu,u,Dilawar Khan
+fo,bg4,u,Chamkani
+j3i,10pd,m,الفاروق مسجد تبلیغی مرکز
+p0q,721,m,جامعہ مسجد عمر فاروق
+nrw,8l7,u,
+pwe,5u8,u,
+im3,uom,m,Jamia Masjid Sardar Kalli
+w8,5xe,u,
+ss,5y9,u,
+ot,67v,u,Imam Abu Hanifa
+tj,5nf,m,
+153,7n8,m,mosque
+14v,73p,m,Kareemi Masjid
+1bs,7w4,m,Mosque
+14u,6dy,m,Jamia Masjid
+1tj,307,u,256
+1ov,4bs,m,mosque
+1q9,4i9,m,mosque
+1gc,495,m,mosque
+12w,4g5,m,Complex Mosque
+12y,4gt,m,Secretariat Masjid
+f6d,c2a,m,Maolvi Fazli Rabbani Masjid
+tj,5nf,m,Mahabat Khan Mosque
+4ry,11oc,u,
+1251,oqc,m,Madrasa
+10x,5cv,u,
+p1,5x1,u,Ganj Ali Khan
+nby,uiu,m,Jama Masjid Hazrat Umar Banda
+1p,4ga,u,Abdul Sitar Shāh

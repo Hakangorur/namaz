@@ -1,0 +1,32 @@
+1291,vla,s,Surau An Nur ILP Kota Samarahan
+ydg,v99,s,Surau Darul Iman, Taman Samarindah, Kota Samarahan
+yb3,tnw,m,Masjid Darul Malihah Kampung Bukit Berangan
+104o,xlb,u,SUBUR, BRC
+y35,zew,m,Masjid Darul Ibadah Kpg Meranek
+vro,p23,m,Masjid Darul Iman
+1261,dh3,s,Surau Nurul Hidayah Singai
+wpf,mod,s,Surau
+8pu,pmn,m,Masjid Al Falah
+8c4,q2s,s,Surau
+zhg,yud,m,Masjid PPPU
+qp7,vpx,m,Masjid
+sba,o66,m,Masjid PULAPOL Kuching
+soe,pc6,s,Surau As-Syafie PPBK
+sts,pgb,s,Surau Ar-Raudhah
+10tw,q8d,s,Surau Balai Polis Kota Sentosa
+uba,qn4,m,
+ya6,z7r,s,Surau Usraff Kolej Rafflesia
+ykr,p68,m,Masjid Solahuddin Al-Ayubbi
+10qc,pza,m,Masjid As-Syuhada'
+yrn,x5s,s,Surau Al-Ghazali
+yod,yf2,m,Masjid Al-Qurawiyyin Universiti Teknologi Mara Sarawak Kampus Samarahan 1
+yn0,zqz,u,Pusat Islam IPGKTAR
+yut,yvh,m,Masjid Taman Desa Ilmu
+10c9,xk9,u,Pusat Islam Tun Abang Salahuddin
+zaq,127a,m,Masjid Darul Taqwa
+100y,116c,m,Masjid Al-Muttaqin
+ysv,voo,m,Masjid Ar-Riyadh
+z52,wo6,u,
+vyu,vji,m,Masjid Al-Muhaimin
+zip,yt5,m,Masjid Lama PPPU
+vyw,byj,m,

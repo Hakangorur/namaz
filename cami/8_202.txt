@@ -1,0 +1,122 @@
+3h9,nxw,s,Surau
+gd2,jvc,s,Surau Pasar Awam Tapah
+dzc,mev,u,
+11j9,30v,u,
+zj5,3m9,s,Surau
+73f,9p3,s,SURAU HASANAH PARIT 4 SUNGAI RAMBAI
+90k,9zx,u,
+deh,ev5,m,Masjid Jamek Tapah Road
+f0o,aze,m,Masjid Jamek Ayer Kuning
+hgm,fnn,u,
+1270,byz,s,Surau
+10uc,tgq,s,Surau Kampung Taman Sedia
+120n,tzp,m,Masjid Kayangan||Kayangan Mosque
+21p,18m,u,Madrasah Al-Ihsaniah
+zyx,q3,s,Surau Al-Ittifaqiyyah
+102i,22u,m,Masjid Imaniah
+hbr,mb2,m,Masjid Al-Mukmin, Tapah||Al-Mukmin Mosque, Tapah
+6be,cob,m,Masjid Al-Muhajirin
+gnq,lav,s,Surau Kampung Pahang
+vxl,ttp,m,Masjid An-Nur||An-Nur Mosque
+xhv,126c,m,Masjid Kuala Boh
+vbc,c5c,m,Masjid Jamek Jeram
+xx6,cy4,m,Masjid Ar-Rahman||Ar-Rahman Mosque
+iuq,16v,s,Surau Al Hidayah
+ho8,h20,m,
+nii,c4e,m,Masjid An-Nur
+nih,c4f,m,
+sga,psp,s,Surau An-Nur TNB Jor
+10jk,cs2,m,Masjid Lama Gopeng
+agy,lj2,m,Masjid Abu Hurairah||Abu Hurairah
+6it,7pr,s,Surau
+1077,3d3,m,Masjid Toh Puan Besar Hatijah
+xu7,rvp,s,Surau Kampung Shum Yip Leong
+125f,uhe,s,Surau Sungai Burung
+yoh,w8i,s,Surau Nurul Falah Ladang Boh
+y47,tzw,u,
+ygc,t9i,s,Surau Batu 33
+11qr,si8,s,Surau Kampung Sungai Ruil
+4w,otm,u,سور او العثمانيه
+1eq,s7t,s,Surau Al-Amin Kampung RTB Menderang
+15e,r7j,s,Surau Al-Ihsan Rancangan Tanah Berkelompok Menderang
+oy,qj4,u,
+st,qdh,m,Masjid Jamek Jalan Menderang
+9ha,m98,u,
+89,30l,s,Surau Hospital Teluk Intan
+106p,cm9,m,Masjid Jamek Baru Gopeng
+y43,aa2,s,Surau as-Syakirin
+ftw,kst,s,Surau Al-Irshadiah
+g2c,jqj,s,Surau An-Nur
+fbj,k80,m,Masjid Sultan Nazrin Muizzudin Shah||Sultan Nazrin Muizzudin Shah Mosque
+ams,lfr,s,Surau Al-Ikhlasiah
+axn,m2c,u,
+eez,k6d,s,Surau As-Saadah
+2p,nz5,m,Masjid Jamek Sungkai
+ci,nkw,s,Surau Awamiah
+kbo,ib0,m,Masjid Jamek Rahmaniah
+124h,wb,m,Masjid Hasni
+10cd,tjh,m,Masjid Abu Bakar
+121a,bso,s,Surau RTC Perak
+21e,1m3,m,Masjid Melayu Teluk Intan
+25p,19t,m,Masjid India Muslim
+1x,11q,s,Surau SMK Sultan Abdul Aziz
+1q6,1ob,m,Masjid Daerah Sultan Idris II
+1k3,2lt,s,Surau Al-Khairiah
+19u,2mf,s,Surau Al-Amilliah
+1q1,3jx,m,Masjid Al-Maaidah
+1x4,31n,u,
+2iq,3e1,m,Masjid As-Saadah
+30m,3s7,s,Surau Al-Hidayah
+5oq,9id,m,Masjid An-Naim
+s,1bo,m,Masjid An-Naim
+ai,1js,s,Surau An-Nur
+yj,24f,u,Madrasah Al-Jamakyah Al-Islamiah
+l4,32k,s,Surau Az-Zahidin SEMARAK
+e6,3kl,s,Surau Hidayatul Islamiah
+5ou,au8,s,Musolla Al-Qamar
+5vp,bcy,s,Surau Al-Huda
+7ac,agn,m,Masjid Jamek Kampung Degong
+4vx,b1h,m,Masjid Jamek Al-Makmur
+1ml,fkz,m,Masjid Jamek Kampung Ayer Hitam
+65q,ipj,s,Surau At-Taqwa
+54b,ilo,m,Masjid Jamek Jeram Mengkuang
+4ms,3nj,u,
+6ni,4ye,u,
+504,3jw,m,Masjid Al-Amjad
+p7f,4eg,m,Masjid Nurul Hamidiyah
+lbm,41r,m,Masjid Al-Falahiah
+jh1,2me,u,Madrasah Al-Hidayah
+jae,28t,m,Masjid Al-Makmur
+ov4,bfj,s,Surau Taman Sentosa
+8ek,m93,u,
+wfq,cmk,m,Masjid Al-Azim||Al-Azim Mosque
+dtr,ffu,u,
+des,ev6,m,
+e9q,gfe,s,Surau Al Mustaqim
+ehz,fgj,s,Surau Darul Tarbiah
+qus,8rc,m,Masjid Jamek Malim Nawar
+tcl,b24,u,
+t3d,cc3,u,
+s67,bzh,s,Surau At-Taqwa
+qm2,8f3,m,Masjid Al-Muttaqin
+kzd,b34,u,
+rta,acj,s,Surau Zaindiniah
+rpi,919,u,
+mxi,j1b,m,Masjid Jamik Kampung Kinjang
+104h,tsb,s,Surau Mardi
+9kl,le1,s,Surau Al Azhar
+r90,8ih,s,Surau Al-Syukriah
+dte,gs8,m,Pusat Islam UiTM Tapah
+ycb,a52,s,Surau
+121g,93y,m,Masjid Ar-Rahmaniah
+12az,u3,m,Masjid (India Muslim) Ar-Rahman Pusing
+10n6,4y5,u,
+10lq,4tl,u,
+117q,3xz,s,Surau Al Solahiah
+yxt,cxa,s,Surau
+5mf,acy,u,
+idh,doo,u,
+ig2,bxj,u,
+z99,bsh,u,
+11n6,84b,u,
+74n,68u,u,

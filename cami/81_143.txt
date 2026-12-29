@@ -1,0 +1,86 @@
+12cs,ccf,m,Yaxyoxon to‘ra jome’ masjidi
+11sx,der,m,Usta Kamol xoji jome' masjidi
+11rd,f7h,m,Mulla Ismoil jome’ masjidi
+11xu,eh0,m,Hazrati Langar jome’ masjidi
+11pc,bm3,m,Homiddin qori jome’ masjidi
+12ig,bux,m,Abdulqodir qori jome’ masjidi
+10xj,cju,m,Boqi polvon jome’ masjidi
+117g,92f,m,Abdurazzoq qozi jome’ masjidi
+11j8,9eh,m,Mirg‘oyib Eshon jome' masjidi
+z9s,9is,m,Tursun acha jome’ masjidi
+xko,99q,m,Nurtepa jome’ masjidi
+wk3,eqw,m,Beshkapa jome’ masjidi
+w0p,gmw,m,Shamsiddin vali jome’ masjidi
+wte,hn9,m,Muxammad Siddiq jome’ masjidi
+u14,8xm,m,Orifxon xoji jome’ masjidi
+yyb,dec,m,Xalilxoji jome’ masjidi
+zdf,4z8,m,Mulla Sayfiddin jome’ masjidi
+uw9,4i3,m,Umarboy xoji jome’ masjidi
+10ao,evt,m,Shodibek jome' masjidi
+115p,b1d,m,Baxouddin Naqshband jome' masjidi
+11vx,a5f,u,
+10xp,7ru,m,Muxammad panox jome' masjidi
+z6j,o02,m,Obid qori xoji jome' masjidi
+y7h,kxx,m,Daxyak ota jome' masjidi
+xw9,106i,m,Axmadali jome' masjidi
+y5d,11rr,m,Shamsiddin eshon jome' masjidi
+u1n,h6,m,Xonaqox jome' masjidi
+r7p,3pu,m,Mulla Abduraxmon jome' masjidi
+osv,1z0,m,Qoʻshqishloq jome' masjidi
+rif,1se,m,Mulla Nazar Oxun jome' masjidi
+vxc,sae,m,Soʻfi ota jome' masjidi
+vih,qmd,m,Xotamxon toʻra jome' masjidi
+qvt,e8c,m,Mingbuloq jome' masjidi
+33,pyt,m,Abu Hanifa jome' masjidi
+1cz,igb,m,Qodirhoji jome' masjidi
+1hp,n01,m,Akkosha jome' masjidi
+3tk,m66,m,Said Xotam Eshon jome' masjidi
+ciq,ill,m,Bilol ibn Raboh jome' masjidi
+c2p,jf7,m,Mulla Qo'chqor jome' masjidi
+cka,hud,m,Imom Abu Yusuf jome' masjidi
+9ew,ihk,m,Madamin Qori jome' masjidi
+c6y,hwg,m,Imom A'zam jome' masjidi
+bzf,h08,m,Eshmat mergan jome' masjidi
+a9g,j5w,m,Abu Xurayra jome' masjidi
+9h8,jky,m,Mulla Hokim jome' masjidi
+cgy,h1w,m,Bahovuddin Naqshband jome' masjidi
+5t,h06,m,Abdusamad Oxund jome' masjidi
+wt,900,m,Do'rmon jome' masjidi
+10kw,7r1,u,
+j2b,fp9,m,Soʻfi Olloxyor jome' masjidi
+sz3,10dg,m,Mulla Xidirali jome' masjidi
+u5q,sz2,m,Mirzaboshichek jome' masjidi
+v6y,q32,u,Мирза Қосим хожи
+mkw,ui0,m,Qoqirchek jome' masjidi
+uur,qmg,m,Oqqoʻrgʻon jome' masjidi
+tda,ywu,m,Ibroxim ota jome' masjidi
+r4d,wvc,m,Polvonko'l jome' masjidi
+vcn,p9e,m,Mirza Qosim xoji jome' masjidi
+v7t,uiy,m,Qilichburxon jome' masjidi
+pns,r58,m,Boyazid Bastomiy jome' masjidi
+b48,vq9,m,Doʻrmoncha jome' masjidi
+eyv,ygl,m,Abdulazizxon jome' masjidi
+dnl,124j,m,Abdunazar ota jome' masjidi
+gcv,xhe,m,Akbarali-ota jome' masjidi
+ahp,10ca,m,Yunusobod jome' masjidi
+em7,x1g,m,Burxoniddin Margʻiloniy jome' masjidi
+12gq,9jj,m,Yusufxon oʻgʻli Qosimxon jome’ masjidi||YUSUFKHAN UGLI QASIMKHAN
+8ia,pr0,m,Qoratepa masjidi
+zow,gwl,m,Sayyid Jaloliddin Jomi Masjid
+iq6,l2q,m,Ovulmat jome' masjidi
+jpl,11dw,m,Mulla Egamberdi oxun jome' masjidi
+wyu,pzn,m,Qurbon ota jome' masjidi
+635,fln,m,Xazrati Mavlono Lutfillo jome' masjidi
+12cs,ccf,u,
+116e,r0q,m,Axsi jome' masjidi
+12ja,bu9,m,
+10xd,ckr,m,
+1141,131,u,
+10zb,ffm,m,
+wjh,6w6,m,Al-masjidun Nabaviy jome' masjidi
+11my,djx,m,Maxdum eshon jome’ masjidi
+2wc,fqt,m,Sulton Orifiy jome' masjidi
+12ho,e7j,m,Xo‘ja Amin jome’ masjidi
+11di,gsz,m,Mavlono Aliyul qori jome' masjidi
+12id,1017,m,Baytul muqaddas jome' masjidi
+x4m,v0b,m,Gʻoib Buva jome' masjidi

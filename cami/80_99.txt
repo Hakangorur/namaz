@@ -1,0 +1,97 @@
+xdj,10k2,u,Məhəmməd Sadiq İmamzadə Məscidi
+wen,11k7,u,Nizaməddin Məscidi
+wnp,11x4,u,Məscid
+wlz,11n5,u,Əli Bünyadlılar Məscidi
+wee,zy8,u,İmam Rza Məscidi
+v22,10j5,u,Cümə Məscidi Qaraçuxur
+z6m,1114,u,Xəlifə Əli Məscidi
+zbr,1183,u,Qurban Məscidi
+11pn,yz0,u,İmam Zaman Məscidi
+zs4,wf1,u,Hacı Şəhla Məscidi
+zv6,wd7,u,Şakir Ağa Türbəsi
+zj3,wmf,u,Hacı Şəhla Məscidi
+y3g,pix,u,Məscid
+11cp,k7v,u,Masazır Cümə Məscidi
+yad,yw7,u,Sabunçu Məscidi
+1188,t2u,u,Əliçıraq Məscidi
+yj5,jrm,u,Xırdalan Cümə Məscidi
+zb2,h78,u,AAAF Park Məscidi
+t1i,ovh,u,Şah Hüseyn Məscidi
+sv8,pm2,u,Xanım Zəhra Məscidi
+x3u,i1s,u,Məscid
+xb5,icj,u,Hacı Məhəmməd Həsən Məscidi
+xrt,h2d,u,Seyid Mətləb Ağa
+vvd,kz1,u,Xocəsən Məscid
+uhg,emv,u,Məscid
+w93,flr,u,Qobu Təzə Məscid
+owf,ll3,u,Rəsul Allah Məscidi \ \ Sədərək Bazarı
+swy,e7o,u,Rəsulullah Məscidi
+plg,i9m,u,Lökbatan Cümə Məscidi
+hcv,5r8,u,Fatmeyi Zəhra Məscidi
+hcc,5q4,u,Cümə Məscidi
+x42,p0o,m,Heydər Məscidi||Heydar Mosque
+vsh,103w,u,Bazar Məscidi
+s8a,pyj,u,
+ro5,pas,m,Şəhidlər Məscidi||Martyrs’ Mosque
+qsv,o0u,u,Məscid
+vkg,glx,u,İmam Hüseyn Məscidi
+syw,pz2,u,Kərbəla Abdulla məscidi
+trv,q28,u,Göy Məscid
+nte,opq,m,Bibi Heybət Məscidi||Bibi Heybat Mosque
+wq6,qlr,u,Məsçid
+11jm,z2e,u,Cümə Məscidi
+x6z,i8k,u,Cümə Məscidi
+111e,11oa,u,İmama Əli Məscidi \ Ramana Südçülük
+10os,ouw,u,Binəqədi Məscidi
+xri,10li,u,İmam Ümmət Məscidi
+wk8,11gc,u,İki Kümbəz Məscidi
+xa3,112q,u,Qəriblər Məscidi
+w1o,11ig,u,
+zsp,a79,u,Məscid
+t8g,pf5,u,Hacı Sultan Əli Məscidi
+sqq,pns,u,Qasım Bəy Məscidi
+wb2,p5i,u,İmam Əli Məscidi
+sze,nr2,m,İlahiyyət Məscidi|الہئات مسجد|Ilahiyyat Masjid (Ilahiyyat Mosque)
+s94,pt5,m,Bəylər Məscidi \ İçəri Şəhər||Beyler Mosque
+s6z,ptn,m,Məhəmməd Məscidi||Muhammad Mosque
+f92,mc,u,Ümid Qəsəbə Məscidi
+x6j,p3k,u,Heydər Mərasim Evi
+129e,r9c,u,Mehdiabad Məscidi
+uqd,gc4,u,İmam Əli Məscidi
+zof,wd4,u,Cümə Məscidi
+xbw,10v4,u,Ağabalabəy Məscidi
+r21,o5a,u,Məscid
+r1z,o5b,u,
+qsw,o0n,u,
+11xt,tfh,u,Digah Qəsəbə Məscidi
+xqa,of5,u,Biləcəri Məscidi
+11co,k7z,u,
+yje,jrn,m,
+zt2,9ob,u,Müşfiqabad Məscidi
+114w,ch7,u,Aşağı Güzdək Nəscidi
+hdj,5rx,m,
+hct,5ra,m,
+hdi,5qg,m,
+gli,57n,m,
+gkv,58v,m,
+gjh,51a,m,
+s5n,pse,m,Xidir Mescidi||Khidir Mosque
+tes,10y4,u,Xanım Fatimeyi Zəhra Məsçidi
+u4d,qxs,u,Hüseyniyyə məscidi
+owh,ll3,m,Bazar Mascidi
+vy8,ys9,m,Sahib əz-Zaman Məscidi||Sahib az-Zaman Mosque
+trj,r1b,u,Əbu Bəkr Mascidi
+ro7,pav,m,
+spm,pd0,m,Təzəpir Məscidi||Taza Pir Mosque
+u9q,uj6,u,Keşlə Məscidi
+s54,pvh,m,Seyid Murtuza Məscidi
+s70,pwd,m,Cümə Məscidi
+s8v,pp1,m,Şah məscidi||The Shah Mosque
+wbu,p4u,m,Mərasim evi
+hcc,5q4,m,
+hch,5qc,m,
+si6,p6f,u,
+ts4,q2q,m,
+129j,r9f,u,
+sg5,nuj,u,Hacı Cavad məscidi
+sg0,nuf,m,

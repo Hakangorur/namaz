@@ -1,0 +1,86 @@
+jyz,w5n,m,بیتِ یادگار||The Memorial Mosque
+hwt,10y7,u,
+hy5,10ux,u,
+jby,xvf,u,بیت المحمود
+jn4,whw,u,
+jo8,wlw,u,
+jp7,xdt,u,
+jq6,vyj,u,
+kbo,w1d,m,جامع مسجد بخاری
+kgj,vpa,u,
+kmm,vf7,u,
+ksj,vdw,u,
+kh2,vb7,u,
+k7j,v84,u,
+kbu,ubj,u,
+jw6,uwy,u,
+jj6,uyx,u,بیت الفتوح||Baitul Futuh
+jgy,v94,u,
+jgi,vg9,u,
+j82,vfu,u,
+jgq,vw5,u,
+ir6,wl9,u,
+ivr,wk9,u,بیت البشیر
+j6l,wxr,u,
+iyz,x2a,u,
+iyr,xit,m,تقویٰ مسجد||Taqwa Masjid
+j4x,xwm,m,جامعہ عثمانیہ ختم نبوت
+j5a,w6i,u,
+izj,we8,u,
+j6y,wjb,u,
+jj7,uso,u,
+jtu,u8q,u,
+1105,az4,u,
+j7c,x6d,u,
+k7d,uw1,u,
+jjw,vih,u,
+5g1,bhj,m,مسجد بلال||Bilal Masjid
+jvn,x1b,u,
+jrm,x0j,u,
+gqc,115a,u,Noor (Taghlighi)
+gyx,10sj,m,Shahi Masjid
+gm5,11bj,u,Al Rubat Al Noor
+ge1,10hh,u,Gulzar-e-Madina
+gf3,10oc,u,Ali
+gew,10qx,u,Shaikh Ismail Bukhari
+gjz,10t8,u,Gulzar-e-Mehboob
+ggp,115w,u,Janazagah
+gh4,117o,u,Aqsa
+gxn,11q5,u,Khadeja Tulkubra
+fxa,1088,u,Noor-e-Mehboob
+g8o,1052,u,Taqwa
+gtw,10f8,u,Touheed
+gss,10h7,u,Imam Bargah Shadi Malang
+gow,10k2,u,Shah Burhan
+gfq,10c7,u,Huzaifa
+hg6,117s,u,Rashidiya
+hfy,11lk,m,مسجد بلال||Bilal Masjid
+jyr,vfg,m,جامع مسجد محمدیہ مجلس تحفظ ختم نبوت||Jamia Masjid Muhammadiyya Majlis Tahaffuz Khatm-e-Nabuwwat
+jjx,w1w,u,بیتِ حسن اقبال
+j9d,wpu,m,بیتِ منیم||Bait-e-Muneem
+ja2,xqi,m,بیت النور||Noor Mosque
+jg9,w7q,u,
+jf7,wfo,u,
+jac,xf2,u,بیت احد||Bait-e-Ahad
+jge,wnm,u,
+kdo,urw,u,بیتِ نور
+j10,tyk,m,جامع مسجد غوثیہ
+iwz,vad,u,
+iz0,xc1,u,
+j4b,xj7,u,
+jby,y16,m,جامع مسجد ختم نبوت||Jamia Masjid Khatm-e-Nabuwwat
+jxs,w7d,u,
+jx6,v69,u,بیت الناصر||Baitul Nasir
+ij5,w1h,m,مسجد احرار
+jg9,x08,u,بیت اقبال
+jou,x6w,u,
+jxl,vs3,m,مسجد محمود||Masjid Mahmood
+jx8,w0s,m,بیت المہدی||Al-Mahdi
+k7n,vto,u,بیت مبارک
+jf7,vor,m,مسجد اقصی||Aqsa Mosque
+khz,v4e,u,بیت لطیف||Bait-e-Lateef
+jq2,vge,m,بیت النصرت||Bait ul Nusrat
+jlr,wtg,m,بیت الذکر||Bait ul Zikar
+gei,10nq,u,Imambargah Hussainia
+gd5,10wj,u,Sahib uz Zaman
+h83,105w,u,Eid Gah

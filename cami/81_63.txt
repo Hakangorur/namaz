@@ -1,0 +1,160 @@
+ita,8no,m,Küplüce Camii
+fkv,56z,m,
+hjm,aa5,m,Kuba Camii
+fmu,4k5,m,
+mhi,spa,m,
+ej6,1283,m,
+m70,12iz,m,
+ekw,anj,m,
+dgm,wbx,m,
+izi,40s,m,Kürkçüler Mahallesi Camii
+udx,zg9,m,
+gmo,a4z,m,
+h12,ai2,m,
+i3d,8hh,m,Ağda Camii
+iuz,6dy,m,
+10fp,b7,m,
+10l9,n9,m,
+zi7,3ak,m,
+zhy,3ro,m,
+2hg,9l9,m,
+aik,ua4,m,
+bk4,vez,m,
+bsz,ywd,m,
+lka,zuu,m,
+mt2,103v,m,
+n8k,1112,m,
+nv9,ze5,m,
+o5e,zc3,m,
+oaw,10jw,m,
+s6k,n8k,m,
+nf3,n2e,m,
+kle,s7z,m,
+lf7,u1s,m,
+lrq,sor,m,
+lkc,s43,m,
+u7q,ywc,m,
+zwd,8k9,m,
+11rz,8n1,m,
+11gt,44c,m,
+11iv,38v,m,
+12aa,3n8,m,
+z61,1np,m,
+z2b,2on,m,
+10w3,697,m,
+egr,9qi,m,
+kzy,983,m,
+lh0,9hc,m,
+lpd,drl,m,
+mht,eji,m,
+m4y,f8s,m,
+jtf,f0f,m,
+kpp,l2q,m,
+klv,fyp,m,
+lq7,khb,m,
+3re,djl,m,
+hxf,8jy,m,Semerkant Camii
+hd0,8yk,m,Aktaş Hamamcıoğlu Cami
+je3,4g8,m,
+llw,bz1,m,
+m5k,c9h,m,
+kg7,h72,m,
+ivf,jat,m,
+i27,ly4,m,
+lzl,psy,m,
+hqc,8ka,m,Aktaş Camii
+jig,7fu,m,Salıbeyler Köyü Camii
+jfn,8n8,u,
+jaa,9jm,m,
+k4z,a3x,m,
+k4t,a3i,m,
+jcl,a6g,m,
+gfy,pw,m,
+i02,8g4,m,Yıldırım Bayezit Camii
+hfj,7s7,m,
+j0j,6ru,m,
+i6l,7wq,m,Yeşil Camii
+jcm,65r,m,
+iup,700,m,
+i9j,7hx,m,
+i82,8ng,m,
+hzo,8n4,m,Aslahaddin CAmii
+hx2,8s3,m,
+hv7,8x7,m,Akmanlar Cami
+hws,99d,m,Balcı Camii
+igs,agz,m,Kuruçay Mah. Yeni Cami
+iaj,g4j,m,Bolu Organize Camii
+ic7,ig0,m,Saraycık Köyü Aşağı Mahalle Camii
+hey,h4o,m,
+hkl,ejh,m,
+j5d,8w6,m,
+ima,86s,m,Kültür Mahallesi Camii
+im2,7li,m,Öksüztekke Camii
+jj4,91r,m,
+hg8,77p,m,
+ibv,76a,m,Beşkavaklar Yeni Camii
+ipc,97j,m,Hacınakkaş Camii
+ird,9ot,m,Aşağısoku Mah. Camii
+ju3,aa7,m,Yukarısoku Camii
+l3g,cc2,m,
+ips,c06,m,
+i6p,9ku,m,
+glh,8ja,m,
+g9o,5wb,m,
+gls,5mg,m,
+h3d,61h,m,
+hlr,701,m,
+i0a,768,m,
+htc,9zq,m,Yukarı Çıkınlar Camii
+iei,9rr,m,Sanayi Çarşı Camii
+jv0,6kc,m,
+hot,9h7,m,Aşağı Çıkınlar Camii
+hwh,8fs,m,İmaret Camii
+h11,6jc,m,
+le0,9qi,m,
+i9m,621,m,Kılıçarslan Yeni Camii
+jz1,4va,m,
+jyb,7u2,m,
+k44,8nf,m,
+hva,8a6,m,Kadı Cami
+hxk,8dj,m,Saraçhane Camii
+c24,11r9,m,
+d1a,11rw,m,
+cz3,ue5,m,
+iu2,3yy,m,Kürkçüler Akşemsettin Cami
+fub,dfs,m,
+cz4,1v6,m,
+gwu,4gv,m,
+h3s,477,m,
+jes,eh8,m,
+jts,g04,m,
+jr7,lc3,m,
+klh,k5c,m,
+m2i,12j8,m,
+gb0,h09,m,
+hc3,i3d,m,
+hln,89b,m,İzzet Baysal Camii
+gpm,209,m,
+bzl,a4j,m,
+hex,2oc,m,Karaköy Ensar Camii
+hr0,609,m,
+i22,aou,m,Aydın Şenol Camii
+jgp,kwb,m,
+ibd,l3c,m,
+hp7,dqq,m,
+iqz,5ba,m,
+ihz,4s9,m,Kürkçüler TOKİ Camii
+hri,7w5,m,Tabaklar Camii
+hvt,59l,m,Paşaköy Camii
+itc,8nr,m,
+enu,9at,m,
+fyp,92n,m,
+jdw,dsi,m,
+ki8,m9e,m,
+lfr,nm2,m,
+m5m,m7w,m,
+m41,qtc,m,
+gpq,30p,m,
+hpp,2ne,m,Yurdaer Camii
+ixk,7za,m,Fatih Camii
+hgd,5j4,m,

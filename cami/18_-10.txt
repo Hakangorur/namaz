@@ -1,0 +1,4 @@
+wxz,srk,u,
+bff,u0e,m,Petite Mosquée de Kong
+bif,u4w,m,Grande Mosquée de Kong
+g9m,9aw,u,

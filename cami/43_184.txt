@@ -1,0 +1,68 @@
+l80,6hq,u,বায়তুন নুর জামে মসজিদ
+m6w,61q,u,হযরত ডলমপীর (রাহঃ) জামে মসজিদ
+np1,61v,u,Mosa Al Mahmud
+p3v,5qx,m,Dargah Para Jameh Masjid
+r5c,4os,u,মাওলানা রোশন আলী শাহ (রহঃ) জামে মসজিদ
+uuc,4ln,u,হযরত ওমর ফারুক (রা) জামে মসজিদ
+r2y,4mj,u,Killar Purbo Para Jame Musjid
+vmj,4n1,u,মসজিদ
+vve,56e,u,হিমছড়ি মসজিদ
+zil,4pw,u,রাতার কূল জামে মসজিদ
+1118,68k,u,সুফি মিয়াজি পাড়া জামে মসজিদ
+11xj,6ot,u,লোহাগাড়া স্টেশন জামে মসজিদ
+k83,5tr,m,Society Baitul Mawa Shahi Jame Masjid
+kva,5rn,m,Ward No. 2 Baitur Rahman Jame Masjid
+eof,kwo,u,Chinari Bazar Moshjidre
+lhr,f0c,u,
+jht,bcj,m,Fazlur Rahman Kewik Three Domed Jame Masjid
+qgn,45u,u,মসজিদে ফাতেমা মুঃ আল খুবাইলী
+qac,3xu,u,কালা শিকদার পাড়া জামে মসজিদ
+qis,4bh,m,Harbang Bazar Mosque
+rzh,4zi,u,পূ‌র্ব বৃন্দাবনখীল জা‌মে মস‌জ‌িদ
+t4l,6ty,m,CRE Mosque
+3fh,57m,m,Hazarat Abu Bakar Siddique (R) Jame Mosque
+hrj,6hc,m,Chrarpur Jame Mosque
+i7j,6z4,u,Fasiakhali Madrasha
+i2z,78h,m,Gabgola Bzara Mosque
+g6u,66r,m,Cherapahar Mosque
+fvr,635,m,Notun Phara Aysha Jame Mosque
+fgs,60x,m,Mazar Gate Mosque
+bqu,nsv,u,
+l7x,6hu,u,বায়তুন নুর জামে মসজিদ
+np3,61v,u,Mosa Al Mahmud
+p3t,5qy,m,Dargah Para Jameh Masjid
+k8a,5tr,m,Society Baitul Mawa Shahi Jame Masjid
+kv9,5ro,m,Ward No. 2 Baitur Rahman Jame Masjid
+2xr,4b7,m,maiz para masjid
+37m,45w,m,South Maiz Para Central Jame Masjid
+3jh,4kq,m,Uttaor maiz para masjid
+3mf,4sk,m,Golam Mostafa Jame Masjid গোলাম মোস্তফা জামে মসজিদ
+47g,4r0,m,Jalilia Mosque,idgoan Bazar South.
+8ax,4qa,m,Noyapada Mosque
+8wy,55k,u,Khutakhali Bazar Jame Mosjid
+cwg,62r,m,Safari Park Jame Mosque সাফারি পার্ক জামে মসজিদ
+d8z,5r9,m,Police Fari Jame Mosque
+dcq,5k5,m,Baitul Mukarram Mosque in East dumakhali পূর্ব ডুমখালী বায়তুল মোকাররম জামে মসজিদ
+dxl,5z9,m,Malumghat Central Jame Mosque
+e73,5vq,u,বায়তুল ইজ্জাত জামে মসজিদ
+ju0,5ws,m,Coachpara Jame Masjid কোচপাড়া জামে মসজিদ
+k7w,5uj,m,Chiringa Society Jam-E Masjid
+kk7,5w6,m,Chiringa Station Jame Masjid
+lon,64u,m,Chakaria Degree College Mosque চকরিয়া ডিগ্রি কলেজের মসজিদ
+lza,63e,m,Nalbila Check Post Mosque
+nj4,5yy,m,Baitur Rahman Jame Masjid
+qtn,4r5,m,Harbang Station Jame Masjid হারবাং স্টেশন জামে মসজিদ
+r00,4ot,m,Roshan Ali Shah Jame Masjid
+tgh,4j4,m,Masjidul Abrar
+y9e,503,m,Khan Dighi Mosque
+z37,592,m,Baitus Salam Jame Masjid
+zso,4s3,u,Mosjide Saleqin
+1032,4vq,m,Shah Saheb Gate Jam-e Masjid
+10xk,5up,m,Hazir Para Masjid
+11tf,6k7,m,Islamia Madrasha Jame Masjid ইসলামিয়া মাদ্রাসা জামে মসজিদ
+cnj,5r5,m,Maizpara Mosque
+9hd,5pc,u,Noton Mosjid
+9r1,5xo,u,
+la7,f26,m,লামা কোর্ট মডেল মসজিদ||Lama Court Jame Mosque
+b6w,on0,u,
+wtw,h0l,m,Quantamom Mosque

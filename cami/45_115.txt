@@ -1,0 +1,159 @@
+11sh,6fu,u,
+w3l,sd7,u,
+10lg,vc2,u,
+j1t,vey,u,
+129z,lq0,m,مسجد الصيخاء
+z9e,l0g,u,
+wo0,dcp,m,مسجد المتونية
+wp7,cw9,m,مسجد الأئمة اليعاربة
+10gy,3r9,u,
+z5b,2hv,m,
+vxr,2a7,m,مسجد غاف الشيخ
+t8h,2d5,u,
+10bb,3en,m,جامع عبداللة بن أباض
+x1r,2ge,m,
+wue,2ci,m,
+wl0,2ax,m,
+unf,4z4,m,
+si6,3yd,m,|مسجد الهدى
+wiy,jck,m,مسجد مرتفعات إزكي||Msjed murtfat Izki
+xat,k6q,m,مسجد الخضراء
+mkq,8qf,m,جامع السلطان قابوس بولاية منح
+yc7,klm,m,مسجد الظاهر
+tsc,26h,u,
+u0i,l31,u,
+vxi,d89,m,جامع أبي سعيد الكدمي
+o2u,k14,m,مسجد الشعبية
+mz1,8pw,u,
+u81,28n,m,مسجد الحق
+rfc,2bs,m,Sultan Qaboos Grand Mosque Nizwa
+vq4,5iy,m,جامع عرفة
+uzk,511,m,مسجد أبو بكر
+zka,3dh,u,
+wvl,lke,m,مسجد الشيخ درويش المحروقي
+o4n,hm8,m,جامع حبل الحديد
+phf,jqb,m,مسجد سوق قديم
+k9y,qo1,u,
+wiy,cot,m,مسجد السلام
+bv6,47y,u,
+lok,8a6,u,
+mh5,nf0,u,
+vx7,j2f,u,
+szh,2qk,u,
+h5v,4xw,u,
+xgf,2e3,m,جامع السلطان قابوس بنزوى||Sultan Qaboos Mosque
+z1z,2jb,m,
+vps,da5,u,
+vxk,d8g,u,
+tg1,397,m,
+xl3,jdv,m,مسجد أبي مسلم البهلاني||Masjid Abi Muslim Al-Bahlani
+wvu,kd4,m,جامع إزكي||Jamee Izki
+xpt,k90,m,مسجد الصوارين الصغار
+ymj,kko,m,جامع الإخلاص
+x59,kfs,m,مسجد الحديث
+x5x,kmf,m,مسجد الفقرية
+wzt,l6y,m,مسجد العلم
+xu5,lg5,u,
+ydc,l5p,u,
+yda,l2l,u,
+y4i,jsn,m,مسجد التقوى
+way,ikt,m,مسجد الرقيشي
+w3n,i3d,m,مسجد الرحمة
+xhv,k5w,m,مسجد المنزلية
+xn0,jv9,m,مسجد الفاروق
+y6w,k2a,m,مسجد طوي العقبة
+xod,ji9,m,مسجد المدرسة
+wvu,jwr,m,مسجد الشعبانية
+wrw,k3x,m,مسجد الكريشي
+wvb,k41,m,مسجد العزابية
+wxy,k5a,m,مسجد الحبيب
+x11,k7i,m,مسجد الشميسي
+x1z,k8q,m,مسجد الإستقامة
+x6i,k4f,m,مسجد النخلة / الشكلة
+xau,k6w,m,مسجد الخضراء
+y5o,kff,m,مسجد البوتة
+x9b,k1o,m,مسجد حصن العميري
+x5c,k0o,m,مسجد الخبة
+wz0,k1o,m,مسجد العين
+wn0,k0x,m,مسجد الحقل
+wkk,k7r,m,مسجد الشارع
+wph,k9g,m,مسجد الحجر
+wrq,k9q,m,مسجد الحواري
+x2l,kje,m,مسجد
+x2k,klg,m,مسجد أبي القاسم
+xa0,l2d,m,مسجد النور
+x7o,l98,m,مسجد إبن شائق
+vny,kjl,m,مسجد الظاهر
+whf,iv4,m,مسجد الورش
+vgb,icp,m,مسجد الشيخ أبي زيد الريامي
+yib,kcq,m,مسجد المدرسة
+124v,kxw,m,جامع إمطي
+11cd,lhu,m,مسجد الرحمن
+xew,kkz,m,مسجد القشع
+wpo,kj7,s,مصلى العيد بإزكي
+xaq,kmc,m,مسجد بستان التقاة
+y7f,k7b,m,مسجد
+y9i,k4y,m,مسجد
+t1q,k69,m,مسجد الشراة
+ya2,jui,m,مسجد المساكن الشعبية
+ytb,k0z,m,مسجد الشيخ أبي زيد الريامي
+xs5,jv7,m,مسجد أبي بكر الصديق
+tdt,jgl,m,جامع زكيت
+tgk,jhs,s,مصلى العيد بزكيت
+sku,j3u,m,مسجد
+1220,ldt,m,مسجد الفتح
+11ra,lyu,m,مسجد
+11th,m6y,m,مسجد قاروت الشمالية
+121x,mcv,m,مسجد
+wsa,k8x,m,مسجد الحديث
+xih,ka7,u,
+p73,jlj,m,مسجد
+w5t,hbk,m,مسجد طوي النصف
+s0z,2wf,m,جامع
+weo,k1u,m,مسجد الشريعة
+ya9,kfo,m,مسجد طاهر الغبرة
+spq,2ld,u,
+mb1,biw,m,مسجد المحيول
+ly3,7hd,m,جامع منح
+xfk,k61,m,مسجد البيادير
+xud,kbh,s,مصلى الصوارين الكبار
+y2x,ke8,m,مسجد
+yd9,kga,m,مسجد الجارية
+yhq,kfo,s,مصلى العيد بحارة الرحى
+ujr,l12,m,مسجد الرسيس
+jr2,hfp,m,مسجد سكنات الضباط
+m09,r3s,m,جامع العاقل
+ofq,vec,m,مسجد
+vbu,w1b,m,مسجد الحميضة
+v05,ipm,m,مسجد وادي الحجر
+lwo,ost,m,مسجد الحليو
+wqm,ct2,s,مصلى العيد
+yxg,dag,m,مسجد طوي سعدة
+szd,2qs,u,
+rtw,428,m,مسجد حيل فرق||Mosque Hail Farq
+mg3,cmz,m,مسجد المحيول
+mhi,7iv,u,
+lqt,6ya,u,
+xno,led,u,
+wd5,k1h,m,مسجد الوسط
+tfr,2hh,m,جامع فرق
+21v,88t,u,
+xei,jt7,m,جامع الشيخ العلامة منير بن النير الريامي
+wij,jcy,m,مسجد الفردوس||Masjid AlFirdouse
+w26,cqa,m,مسجد الخلفاء
+vjj,chz,m,مسجد الصحابة
+wdv,cjs,m,مسجد الفلاح
+ve0,2a3,m,جامع الحق
+ye7,24l,s,مصلى العيد بنزوى
+11wp,3sn,m,جامع سميط
+wei,dii,m,مسجد الصفراء
+wa6,d9b,m,مسجد عوابي السيح
+wb4,d3r,m,مسجد النور
+w5u,d14,m,مسجد المحطة
+z08,278,m,Al Rahman Majid
+zk9,3di,u,
+lps,5yj,u,
+xa4,2d2,m,مسجد الشواذنه||Alshawadhna mosque
+un6,210,u,
+vj8,1vb,u,
+bkb,4cz,m,جامع متان

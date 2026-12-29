@@ -1,0 +1,33 @@
+xro,zcf,u,
+12fx,w80,u,
+1cd,ul8,s,Mushola Al Affaf
+p6l,y9r,s,Surau Kukup Laut
+1z2,u4x,m,Mesjid Agung Tanjung Balai Karimun||Great Mosque of Karimun
+vrs,wui,m,Masjid Jamek Telok Kerang
+12hm,v8z,u,سوراو النور
+1295,v03,m,مسجد جامع الهجرة
+11wg,tus,m,Masjid Bandar Pontian
+ogm,10bw,m,
+ogl,10c3,m,Masjid As-Syakirin
+p1l,zx2,m,Masjid Kampung Sungai Durian
+10bk,ult,s,Surau
+xcy,w3h,u,
+wui,wc5,u,
+vck,x4h,s,Surau Kampung Timur Raya
+tbd,y3v,u,
+i9,rae,m,
+1a6,tfl,m,Masjid Nurul Huda
+92,xjl,m,
+zl,wa7,m,
+sm,wz9,m,
+h8,wme,m,
+11w8,tut,m,
+11tl,uin,u,
+11vv,tvo,m,Pontian Mosque
+6fc,oyc,u,
+6as,ovf,u,
+nb7,11to,u,
+yjf,vgd,m,Masjid Jamek Kiyai Haji Abdul Jabbar
+8zh,q8u,m,
+zlw,uya,u,
+pwg,z7w,u,

@@ -1,0 +1,26 @@
+9dm,ee7,m,مسجد مستري
+xfu,yfx,m,مسجد العتيق
+1177,11bp,u,
+hut,104b,u,
+wu7,107a,u,
+x97,10b6,u,
+wa9,118w,u,
+e5m,l8n,u,
+zlm,yzk,u,
+y4t,you,u,
+y08,xs8,u,
+y7f,y56,u,
+zgx,xnm,u,
+zhe,y4l,u,
+xf9,xas,u,
+z4x,z6i,u,
+x7u,10of,u,
+xvc,ynn,u,
+xzc,10nv,u,
+y3p,10a8,u,
+xr5,10wr,m,مسجد التقوى
+zls,yzn,u,
+z4w,z6j,m,
+zdj,x3w,u,
+xzw,xsx,m,Jewaily Mosque|جامع جويلي
+xz5,10en,u,

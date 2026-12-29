@@ -1,0 +1,23 @@
+wrw,lna,u,
+vmr,mst,m,mosque de rahma
+viv,msy,m,Mosquée de Taawa
+gyr,q65,u,
+21m,vyh,u,
+26c,12a5,u,
+iet,rv4,u,
+wdk,pqv,u,
+xuf,qh1,u,
+xwo,qv7,u,
+11wf,ms2,u,
+xsa,pgz,u,
+gc5,evn,m,مسجد الحي الإداري||Administrative District Mosque
+hme,qvx,u,زاوية دلائية
+m1h,qw1,u,
+lr4,qfk,u,
+y2z,pm1,u,
+yex,oi7,u,
+ysc,q5v,u,
+y4j,ozt,u,
+yi7,pr1,u,
+xtc,otq,u,
+xno,pdv,u,

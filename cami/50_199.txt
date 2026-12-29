@@ -1,0 +1,14 @@
+y81,1m0,u,山地清真寺
+qme,4wi,u,岔路清真寺
+r7n,kv0,u,上村清真寺
+r0f,kwh,u,丫口清真寺
+lvq,lvf,u,杜家清真寺
+vux,2i7,u,山脚清真寺
+q83,ldj,u,龙街观音寺
+lb7,mt5,u,大寨子清真寺
+r7n,l60,u,大田清真寺
+rd9,me2,u,山头清真寺
+ljv,m4w,u,田心清真寺
+vz4,1s0,u,桃园清真寺
+wjv,25y,m,曲硐清真寺||Qudong Mosque
+wjn,269,u,朝真殿

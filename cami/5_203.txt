@@ -1,0 +1,550 @@
+jz0,hvv,s,Surau
+jz5,hwq,s,Surau
+dar,cx4,m,Masjid Ar-Raudhah
+vg1,8ib,s,Surau R&R Dengkil
+mmg,gw2,u,
+zhb,qw5,s,Surau Al-Mansuriah
+s6r,mu8,s,Surau Desaria
+wbl,al4,s,Surau
+we2,ajp,s,Surau
+ykw,68o,s,Surau Plaza Tol SKVE Saujana Putra
+10tm,i79,s,Surau ILSAS
+vnw,a2b,s,Musolla
+fg1,10d2,m,Muhammad Al-Fateh Mosque
+wxl,ijb,s,Surau
+xm1,b3m,u,
+dvu,rdj,u,
+z2w,67l,s,Surau Al-Hijrah
+kpl,dzf,s,Surau
+sc2,cue,u,
+w4p,a5x,s,Surau Ar-Rayyan Ceria
+jg2,10wz,m,Masjid Al-Amin
+10aj,ltm,u,
+wbc,ca2,s,Surau Petronas
+6wn,zs8,s,Surau Pekan Rantau
+ney,nfs,s,Surau Al-Ikhlas Nilai Perdana
+x2v,mpc,s,Surau Al-Amin
+wvl,my6,m,Masjid Baiturrahman Alam Sari
+uit,2q3,s,Surau Haji Ngadimin
+oe2,hhl,s,Surau Balai Islam Taman Ixora
+z22,oln,u,
+z7z,hr2,m,Masjid Kampung Abu Bakar Baginda
+avr,gmf,m,Masjid Pekan Sungai Pelek
+209,nm5,m,Masjid Daerah Port Dickson
+10ou,k8a,s,Surau Al-Umm
+10jv,k3v,s,Surau Raudhah Al-Hasanah
+1069,jv4,m,Masjid Al-Falah
+100z,kjo,s,Surau Ar-Rahim
+10ai,kn9,s,Surau Al-Mujahidin
+y5d,swz,u,Islamic Centre
+12ay,iw0,u,
+12ki,n4r,s,Surau Taman Angkasa Indah
+w2y,ojj,m,Masjid Batu 3
+uws,m11,m,Masjid Pekan Bangi
+suy,sla,m,Masjid Raja Alang||Raja Alang Mosque
+v2j,nyu,m,Masjid Rinching Hilir
+wc5,rt0,m,Masjid Rinching Hulu
+uht,tk9,m,Masjid Sesapan
+11pb,o9k,s,Surau Al-Fallahiah
+yl8,kq7,s,Surau An- Nur
+11dp,jik,s,Surau An-Nur
+pgq,9yg,m,Masjid As-Sobirin
+ub6,hsz,u,
+qez,qmh,s,Surau Al-Ikhlas
+qkh,p7x,m,Masjid Batang Benar||Batang Benar Mosque
+r9z,q47,s,Surau Al-Falah
+x98,s0j,s,Surau Al-Mustaqim
+e0r,zvr,u,
+d3t,124j,u,
+iyt,znq,u,
+109a,n4j,s,Surau Al Muhajirin, Kajang Utama
+zqp,qdx,s,Surau Desa Mewah
+105n,qba,s,Surau Raudhatul Jannah
+1145,onq,u,
+tj5,ly7,s,Surau Saidina Umar Al-Khattab
+pll,7lj,s,Surau Ummi Yatimah
+poi,6fs,s,Surau Hj Salleh
+piq,998,s,Surau Al-Islah
+ok2,a30,s,Surau Al-Ehsaniah
+pw7,ags,s,Surau Hj Moksin
+qb6,az8,s,Surau Al-Jamaiyah
+qy9,bo1,s,Surau As-Syakirin
+ryh,ao8,u,Madrasah Nurulhuda
+s9p,dpw,s,Surau Al-Jabbar
+s9g,dhw,s,Surau Al-Hidayah
+tiv,cns,s,Surau Desa Timah Langat
+rm5,ema,s,Surau Taman Gemilang
+s1g,f59,s,Surau Al-Falah Kg Lalang
+zuu,jum,s,Surau Al-Amin
+1199,lpa,s,Surau Al-Ikhlas|مصلى الإخلاص
+11yx,ku3,s,Surau Taman Sri Kenari
+11rm,kmc,u,Madrasah Nurul Huda
+114b,lgv,s,Surau Al-Hikmah
+10oh,kpr,s,Surau Al-Ittifaqiah
+102y,lao,s,Surau Al-Abrar
+10gi,19z,m,Masjid An-Naim
+mt8,i7w,m,Masjid Al Makmur Kampung Giching
+p,qpb,s,Surau Al-Ansar
+vk,q2n,s,Surau Taman Dato Hj Abd Samad
+2mx,mww,s,Surau Kampung Gelam
+3rk,nil,s,Surau Al-Khadijah
+de2,wa8,m,Masjid Kariah Mambau
+dz8,xo4,u,Madrasah Al-Huda
+ft3,yse,s,Surau Kampung Semarak
+g7n,x20,s,Surau Taman Permai 2
+bcb,yk7,s,Surau Kampung Nyatoh
+9s0,yrq,m,Masjid Kuala Sawah
+xh4,rg2,m,PGA Mosque
+gss,110b,s,Surau Al Ikhlas
+goz,1177,s,Surau An Nur
+xxq,rwb,s,Surau Annur
+i9u,11rd,s,Surau PJ Perdana
+jyw,k8g,s,Surau Al Hidayah
+mqj,j5s,m,Masjid Salak Tinggi
+8m,pww,u,
+v7t,s3j,s,Surau Riyadussolihin MJII Beranang
+wbn,apy,s,Surau Smk Cyberjaya
+ryx,e1w,u,
+x43,qne,m,Masjid Bandar Rinching Seksyen 3
+pv7,e2v,s,Surau Al-Munir
+rts,y3h,m,Masjid Khairiah Lenggeng
+bxt,d0t,s,Surau Al-Mannan
+bx1,y6b,s,surau|مصلى
+wgw,ibo,u,re|سوراو كوندو
+12ii,o6k,u,
+kgb,llo,m,Masjid Saidina Abu Bakar
+n8d,jja,s,Surau Desa Bestari
+znr,32z,m,Masjid Al-Falah
+tlk,p89,u,
+teq,pho,u,
+n7f,geo,s,Surau Al-Musawwir
+naw,moq,m,Masjid Lama Nilai||Old Nilai Mosque
+pnn,hre,s,Surau Al-Amin
+pyr,jbw,s,Surau Al-Ikhsan
+po6,h9d,s,Surau Al Islah
+107r,jwr,u,
+xld,8gh,s,Surau Al Muttaqeen
+zad,mi7,u,
+12d2,nik,s,Surau At Taqwa
+11iv,6nq,m,Masjid Kampung Sri Aman
+110w,54q,m,Masjid Hidayatul Muttaqin
+tu8,3xg,m,Masjid Nurul Hidayah
+7q5,rtr,m,Masjid Bandar Springhill
+joj,fn8,s,Musolla KLIA
+bnb,lr2,u,
+ts8,927,u,
+tmf,93o,u,
+7p,s59,u,
+wjb,qvx,s,Surau Al-Faqeh @ D'cerrum
+m6i,fuz,u,
+psv,rmm,u,
+m7m,dlt,m,Masjid Sultan Abdul Samad||Sultan Abdul Samad Mosque
+10f3,hx8,m,Masjid UNITEN
+neo,c08,m,
+wea,l6q,s,Surau Za'ba
+xnb,el7,m,Masjid Putra||Putra Mosque
+wj2,qvz,s,Surau Al-Faqeh @ D'cerrum
+z7z,it2,m,
+vta,ido,s,Surau Al Firdaus
+wb6,ia0,s,Surau Dataran Iman
+u69,p8h,m,Masjid Sg. Kembung Hulu
+nbi,mv8,m,Masjid Pekan Nilai
+113w,7st,m,
+1223,82q,s,Surau Al Ikhwan
+11z4,d0b,m,Masjid Al-Muttaqin
+11gj,drc,m,Masjid Al-Quddus
+11lg,ddo,s,Surau Al-Munawwarah
+11pz,a3f,s,Surau At-Toyibah
+11al,dbf,s,Surau Nurul Ikhlas
+12el,cog,s,Surau Al-Munir
+10ku,dsu,s,Surau Al-Ansar
+10wr,c37,s,Surau Baiturrahman
+ara,jni,u,
+doa,ve,u,
+zu9,8rl,u,
+pwd,s08,m,Masjid Nurul Iman
+7fr,10po,s,Surau Kg Kanchong (Tengah)
+7gv,115d,s,Surau
+qas,nhn,m,Masjid Abu Al Darda
+w3q,jgv,u,
+y6v,ixx,s,Surau Nur Ramadhan
+oc4,nvq,s,Surau
+xcm,bf9,m,Masjid Raja Haji Fi Sabilillah||Raja Haji Fi Sabilillah Mosque
+tzc,lr1,s,Surau As-Syakirin
+x9n,k0d,s,Surau KPTM Bangi
+xr0,l8t,s,Surau An- Nur
+113k,7t2,s,Surau Ar-Rahman
+nls,war,s,Surau Al-Kautsar Kampung Batu 8, Mantin
+jxx,ijn,u,
+zbp,25m,u,
+11ae,34s,m,Masjid Al-Hijrah
+11fe,3te,s,Surau Al-Firdaus
+106k,2cp,s,Surau Al Aziziah
+xpg,4tb,s,Surau Al-Hidayah
+10hn,21y,u,
+dar,cw9,m,Masjid Ar-Raudhah
+db4,cwe,m,Masjid Ar-Raudhah Wudhu Area
+dah,cvx,m,Masjid Ar-Raudhah Meeting Room
+dag,cwo,m,Masjid Ar-Raudhah Muslimah Entrance
+db4,cx4,m,Masjid Ar-Raudhah Dining Hall
+102l,7cg,s,Surau Al-Hidayah
+yfg,pzq,u,
+1061,zm,u,
+h3m,zk0,u,
+h3r,zjv,m,
+yvo,5s6,m,Masjid Bandar Saujana Putra||Bandar Saujana Putra Mosque
+td1,nvl,m,
+127i,ldl,u,
+121n,lub,s,Surau An-Najah
+rnc,dtb,m,
+10ll,nbz,s,Surau At-Tawqa
+10w5,msd,s,Surau Al-Huda
+11nc,nbq,u,
+11p1,n49,s,Surau An-Naim
+x8l,c68,s,Surau Al Falah TM Cyberjaya
+118d,njz,u,
+11dn,6s5,s,Surau Al-Ehsaniah
+10xw,62l,u,
+xik,n26,s,Surau An-Najah
+yxa,qvk,u,
+j1f,y09,m,Masjid India Muslim Seremban
+11m1,nkp,s,Surau Al-Musawwir
+ekm,w99,m,
+xe4,nie,s,Surau Al-Abqori
+11a4,nx9,u,
+yf6,9f0,s,Surau As-Sakinah
+10x5,ogd,u,
+dzh,uuu,u,
+kq4,fae,u,
+o4w,vc8,u,
+ktx,w5p,u,
+108q,mil,s,Surau Ar-Rahman
+tle,p8c,u,
+ftn,tqp,s,Surau
+ena,v91,s,Surau
+hck,txm,s,Surau Al-Aulia
+f1y,x36,u,
+ciy,4pn,s,Surau Baitul Rahman
+iwu,kaf,m,Bandar Enstek Mosque
+zmz,lrz,m,
+zw6,me0,m,
+zke,lq8,s,Surau al-Falah
+yzz,lh7,s,Surau Jubli Perak Al-Ikhwan
+xwi,l6h,s,Surau Al-Mawaddah
+yjb,l5j,s,Surau Al-Ehsan
+yju,l58,m,
+zpq,ll1,s,Surau Al-Ikhlas
+y9j,kwc,m,Masjid Al-Umm
+zk4,lpu,m,
+yiv,lie,s,Surau As-Sobah
+y1b,lqg,s,Surau Abdul Rahman Auf
+yhh,lp1,s,Surau Bangi Perdana
+zja,koe,s,Surau Al-Munawwarah
+zik,kok,m,
+ykj,duh,u,
+y99,llm,u,
+yad,l5q,u,
+ya0,l60,m,
+y32,lhp,s,Surau Al Madani
+wqh,b1b,s,Surau Al Hidayah
+zkh,ozc,u,
+yvq,5r2,m,
+kix,nzo,m,
+ylu,gre,s,Surau Al-Manar
+sno,qik,m,Masjid Kariah Kampung Kuala Pajam
+upx,x1x,m,Masjid Qariah Ulu Beranang
+xdn,l1h,u,
+twf,m90,m,Masjid Bandar Seri Putra
+v37,kg1,u,
+117w,ju7,s,Surau Taman Ramal
+u6e,k5k,m,Masjid Raudhatul Jannah
+huv,xzt,s,Surau Polis
+i35,xfx,s,Surau Rumah Pangsa Fasa 2
+ffw,10du,m,Muhammad Al-Fateh Mosque
+kt9,jff,s,Surau Kampung Lembah Paya
+uuw,gul,s,Surau Al-Falah
+11p6,d5d,s,Surau Shell Equine Park
+124c,ak5,m,Masjid Saujana Puchong
+wzy,2f4,s,Musolla Halaman 11
+yko,3q6,s,Musolla @ McDonald's
+jgy,zmm,s,Surau Taman Jujur
+wai,f1o,m,Masjid Mahmoodiah
+zzo,9za,m,
+11n0,5ap,s,Surau Al Aiman
+dls,4lc,m,
+xox,amg,s,Surau Setia Eco Glades
+ux1,a7l,m,
+zfy,15,s,Surau
+slr,cz2,m,Pusat Islam Kampus UiTM Dengkil
+vwk,s8g,s,Surau al-Ikhwan
+vtx,sql,s,Surau Nur Muhammad
+w4d,sdf,s,Surau Mukhlisin
+10zg,pa6,m,
+10zd,pa4,u,
+wvg,myk,m,
+7bk,zdu,m,Masjid Imam Haji Kahar
+5vr,y6o,u,
+124a,ajw,m,
+sr5,7ak,s,Surau Al-Furqan
+y3a,kev,s,Surau Ar-Ridhuan
+ydq,ka2,u,
+o6q,lez,s,Surau
+zha,me9,s,Surau Jumaat Asy-Syakirin
+qiz,otf,m,
+tya,i4d,s,Surau Al-Hidayah
+yqv,eb8,m,
+neu,nfy,s,Surau Al-Ikhlas Nilai Perdana
+dio,e9r,m,Masjid An-Nur
+cce,ddz,m,Masjid Al-Ulum
+ckc,d6k,s,Surau Az-Zaid
+ou3,5by,s,Surau Al-Ameen
+oup,5wk,s,Surau An-Nur
+sd1,aj2,s,Surau Al-Iman
+n3l,8ne,m,Masjid Lama Ar-Rahman
+ni0,8m9,s,Surau Al-Faqihin
+em5,11p7,m,Masjid Kariah Taman Senawang Jaya
+tvs,fq5,s,Surau Al Ridwan
+tyw,dr6,s,Surau Jumaat Jannatul Firdaus Presint 5, Putrajaya
+u1o,dfq,s,Surau Al-Huda 5R4
+u3b,dxu,s,Surau Jumaat Al-Muttaqin 5R6
+tp6,dep,s,Musolla Taman Selatan Presint 20
+puw,mbj,s,Surau Raudhah Al-Mukhlisin
+mzq,kms,m,
+n90,kjp,s,Surau Desa Cempaka
+20o,nlo,u,
+xr8,gms,s,Surau Al Rahim
+12dx,m9a,m,Masjid Kajang||Kajang Mosque
+11yi,4ma,s,Surau Al-Mutawakkil Billah
+1231,4o6,s,Surau Ar Raudah
+x43,lds,m,Masjid Universiti||UKM Mosque (Islamic Centre)
+uos,lm5,u,
+101k,oqk,u,
+104x,p4c,m,Masjid Jamek Bandar Teknologi Kajang
+to9,1gj,m,
+j2n,zbt,s,Surau
+z1s,t29,u,
+ygj,sf0,s,Surau Al-Ittihad
+1147,8kg,m,Masjid Asy-Syakirin
+nen,95m,m,Masjid Al-Mutmainnah
+117j,msc,s,Surau Al-Hidayah
+vsb,c38,u,
+wkf,aza,m,
+vzw,gb9,m,
+lpp,na1,m,Masjid Kariah Labu Hilir
+h3a,120d,m,Masjid At-Taqwa
+i70,10na,s,Surau As Salam
+phx,m1s,u,
+xb9,jji,m,
+xsh,j8r,u,
+dd2,48z,s,Surau
+wci,dzh,m,Masjid Tuanku Mizan Zainal Abidin||Tuanku Mizan Zainal Abidin Mosque
+wya,maz,s,Surau Almukminin
+tc8,hfh,m,Masjid Al-Jenderami
+12e5,m6g,u,Madrasah Attaufiqiah
+xfm,jim,m,
+y19,j6c,m,
+vtb,ho3,s,Surau
+vso,hbc,m,Masjid Al Iman
+xxy,6os,s,Surau Al Hidayah
+1222,214,s,Surau An-Namira Bukit Rimau
+11f2,2j3,u,
+xvc,ius,u,
+xck,fzw,u,
+xcc,fzz,s,Surau Ar-Rahman
+wun,jxw,m,
+xwt,kk7,s,Surau At-Taqwa
+xq0,ko7,m,
+wc1,ez5,s,Surau Al-Kauthar
+xsa,mnl,s,Surau Al-Falah ELC
+new,bzw,m,Masjid Ar-Rahmah
+yt5,qlp,m,
+yt5,qm0,m,Masjid Raja Muda Musa
+f0b,jgs,m,Masjid Pekan Sepang
+zes,jim,m,Masjid Al-Hasanah
+2px,nlr,s,Surau Al-Nooriah
+3it,o4z,m,Masjid Kariah Kampung Paya
+409,ol0,s,Surau Taman Selasih
+47l,nxo,s,Surau Rumah Rakyat Kampung Paya
+mq,phr,m,Masjid Qariah Bagan Pinang
+7h3,rd5,s,Surau Al-Hijrah
+5ie,pj4,m,Masjid Qariah Lukut
+4ke,oef,s,Surau Darul Riedha
+6bj,qkr,s,Surau Nur Iman
+8kp,sec,s,Surau An Nur
+bqf,ve3,s,Surau Taman Kelab Tuanku
+f4x,xo8,m,Masjid Jamek Dato Bandar Hj Ahmad Rasah
+otr,m84,m,Masjid Dato' Klana Petra Putra
+f19,ur8,s,Surau Al-Muttaqin
+exy,r98,s,Surau An-Nur
+di0,qu8,m,Masjid Kariah Felda Sendayan
+h50,y4z,m,Masjid Negeri
+inn,y7r,s,Surau Besar Kampung Bukit Temiang
+pos,2f4,m,Masjid Ar-Rahman
+rn0,dt7,m,Masjid Jameatus Solehah
+va3,fx9,s,Surau Al-Ikhwan
+uoz,fja,m,Masjid Al-Hijrah||Al-Hijrah Mosque
+uqw,fz0,s,Surau Al-Mukhlisin
+xwq,e65,s,Surau Al-Mizan
+x7e,dtj,s,Surau Putra Al-Amin
+11lx,e2e,s,Surau R&R MEX Seri Kembangan (Utara)
+11sa,e7o,s,Surau R&R MEX Seri Kembangan (Selatan)
+eey,tep,s,Surau Nurul Ihsan
+yx5,h52,s,Surau Al-hidayah
+120p,4v4,s,Surau Baitur Rahman
+f0h,114u,m,Masjid Kariah Senawang Taman Marida
+fml,122g,u,
+h85,116g,u,Pusat Dakwah Islamiah, Paroi
+hjh,10og,s,Surau Al-Mustafa
+haz,10qw,s,Surau Taman Dato Wan Ampangan
+hmv,1178,m,Masjid Taman Paroi Jaya
+h79,116a,m,Masjid Pusat Dakwah Islamiah Paroi
+ha4,zvh,s,Surau Baru Dato' Kelana
+eye,11gp,s,Surau Taman Kemuning
+g1x,11gg,u,
+ggz,11dw,u,
+gv1,10lg,s,Surau
+hjm,10ar,u,
+eka,w9n,m,Masjid Hussain
+gh2,zst,s,Surau Al Badru
+hy5,104t,u,
+hsw,11wn,u,
+yga,j7y,u,
+126u,j3v,s,Surau Assolihin
+1248,caq,s,Surau Ar-Rahim
+11cj,cf2,s,Surau Al-Mawaddah
+kt8,9nk,s,Surau Al-Ehsan
+he6,10wt,s,Surau
+gok,ykz,u,
+gnm,yul,u,Kompleks As Saadah
+10ml,nwo,s,Surau Al-Makmur
+wro,fhw,s,Surau Imam Abu Hassan Asy'ari
+3om,n35,u,
+11gg,mdp,m,
+113a,9cw,m,Masjid Bandar Bukit Puchong
+107e,aut,m,Masjid Meranti||Meranti Mosque
+w3t,bkk,s,Surau
+y94,8gy,m,
+ygm,d2g,s,Surau Garden Residence
+fko,11oj,s,Surau Al-Nahdhoh
+u7k,m7m,m,Masjid Al-Azhar UIS
+120o,4uo,m,
+v7u,8vf,s,Surau
+11wc,4w,m,
+jiy,ovp,u,
+jfj,pmn,s,Surau Kg. Labu Batu 10
+j2w,q3b,s,Surau Kampung Tebing Tinggi
+ju3,otu,m,Masjid Kariah Pekan Labu Bt. 10
+kev,ph9,u,
+829,kh7,u,
+9mr,k0c,m,
+9mj,k0n,m,Masjid Kampung Sawah
+e0r,zvs,s,Surau Al A'zim Taman Senangin
+nc1,cin,u,
+gz6,zy6,s,Surau
+d69,10rx,m,Masjid Baharu Taman Seremban Jaya
+xnv,97f,s,Surau Amanputra
+gsp,zib,s,Surau Raudhatussyakirin Taman Purba
+hby,10en,s,Surau Gedong Lalang 162, Ampangan
+iy2,10o4,u,
+ory,i50,s,Surau Raudhatul Faizin
+opo,hzg,m,Masjid Sultan Hisamuddin||Sultan Hisamuddin Mosque
+p4r,fwv,u,
+p4t,fwe,s,Surau Al-Hijrah
+lsb,120c,m,Masjid Kariah Pantai
+uq2,mal,m,
+4zs,y4j,u,
+bdu,11pj,m,
+h35,12hk,u,
+co0,tsf,s,Surau Nusari Bayu 2
+cdm,tah,m,Masjid Sheikh Haji Ahmad
+9rn,yrp,m,Masjid Kuala Sawah
+qng,lmr,u,Kompleks Islam Tuanku Muhriz USIM
+11nc,2rl,u,
+xwz,k7k,s,Surau SRAI BBB
+t9o,d27,m,Masjid Al-Ilmi||Al-Ilmi Mosque
+ta3,d1k,m,
+sv6,d5g,s,Surau Al-Iman
+tpj,h5w,m,Masjid As Syakirin
+11dr,kd4,m,
+11dz,keb,m,Masjid Haji Mat Saman
+11do,kdn,m,Masjid Sungai Ramal Luar
+11a5,jbj,m,
+11mz,ik4,s,Surau An-Nur
+11n2,ijy,m,
+11mj,ijv,m,
+sib,hsm,m,Masjid Ar-Redha
+w03,gbb,m,Masjid Jamiurrahmah||Jamiurrahmah Mosque
+10wl,75,u,
+e7a,107a,s,Surau Taman Seremban Jaya
+igb,rr3,s,Musolla As-Syafi'e
+zev,ji1,m,
+zaf,dxh,u,
+1247,9me,m,Masjid Jamek Batu 14 Puchong
+nh2,iiv,m,
+11e5,86m,s,Surau
+11q6,8hp,s,Surau Al Iman
+guy,10lf,m,
+10xx,l96,s,Surau Al-Ikmal
+nw5,ibz,u,
+xul,imu,u,
+tcr,nvv,m,Masjid At-Taqwa
+odz,hhq,s,Surau Balai Islam Taman Ixora
+p78,hjs,s,Surau Taman Seroja
+pn3,hqx,s,Surau Al-Amin
+po2,h9d,m,
+uxb,a7g,m,Masjid Cyber 10||Cyber 10 Mosque
+hm7,zl4,m,Masjid Jamek Dato' Kelana Petra Sendeng
+hnb,zvn,s,Surau Kampung Ismail
+pca,igi,m,
+ikf,109n,s,Surau Al Hadi
+uus,su4,u,
+wn6,s50,m,
+dya,yix,m,
+11m6,klm,s,Surau Tholabiah
+zde,lkx,s,Surau Al-Kauthar
+10cr,kw8,s,Surau Al-Ukhuwah
+i7i,xmo,s,Surau Al Jamiah
+yic,6n6,s,Surau An-Nur
+yap,e28,s,Surau Al-Falah
+11g2,mdm,m,Masjid India Kajang||Kajang India Mosque
+9r0,ysn,m,
+5y6,x7i,s,Surau Pekan Sagga
+10i0,lkr,s,Surau Al-Islah
+12db,5vr,m,
+11f1,4wz,s,Surau Al-Hayy
+y3h,drw,s,School Surau
+yb0,knm,u,
+y8n,8hc,m,Masjid Taman Putra Perdana||Taman Putra Perdana Mosque
+12dq,5wd,m,Masjid Putra Heights||Putra Heights Mosque
+12jf,4v2,s,Surau Nurul Islah
+yjn,gae,m,
+11wk,58,m,Masjid Himmatul 'Aliyah
+xh3,qzr,u,
+kn7,key,m,Masjid Dato' Penghulu Menteri Sungai Ujong ( Masjid Kuarters KLIA )
+f8g,10uv,u,
+vv6,rbj,m,
+axl,yqu,s,Surau
+gie,z1q,s,Surau|مصلى فرومهن رعيت
+pp3,2ev,m,
+11u0,nod,s,Surau
+vhh,sk3,s,Surau
+y5r,d7u,s,Surau Al Iman
+201,mr0,u,
+ht6,xtj,m,Masjid Jamek Bandar Seremban
+1296,fi1,m,Masjid Kompleks Pertanian Serdang
+q22,5ke,m,Masjid Al-Khairat
+pvr,7j0,s,Surau Al-Bajuri
+q1k,6o4,m,Masjid Nurul Huda
+1035,a0y,s,Surau
+iq6,r2y,m,Masjid Pasir Putih
+e9n,qlf,m,Masjid Sri Sendayan
+n3t,9eo,u,
+nub,8vw,s,Surau Darul Falah
+n2b,7r8,s,Surau
+xpl,lf4,m,
+xps,lem,s,Surau Ar-Raudhah
+yyg,r0g,s,Surau
+10rl,id4,m,Masjid Ikram
+y78,mdn,s,Surau Al-Amin
+z3t,nws,s,Surau Ar-Rahmaniah
+z0m,luc,s,Surau Al Amirin

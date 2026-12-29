@@ -1,0 +1,71 @@
+77y,94x,m,
+1249,2bb,m,Masjid Mu'adz Bin Jabal|مسجد معاذ بن جبل
+1250,a24,m,Masjid Babut Taqwa
+r5c,b3c,m,Masjid At-Taqwa|مسجد التقوى
+y3m,1ff,m,Masjid Jabal Nur|مسجد جبل النور
+11kq,2p2,m,Masjid Heshah Bint Mohammad Al Qadri
+11hk,33x,m,Masjid Nur Hijrah|مسجد نور الهجرة
+11dd,23s,m,Mesjid Miftahul Ilmi|مسجد مفتاح العلم
+10qg,2z,m,Masjid Baitul Miraj|مسجد بيت المعراج
+21i,v89,m,Mesjid
+ji,u3s,m,
+11rr,1f9,m,Masjid La Ode Malim
+12ju,27e,m,Masjid Al Falaq|مسجد الفلق
+12g2,1hb,m,Masjid Miftahul Huda
+5lz,nta,m,mesjid darul falah
+tz6,944,m,Masjid Nurul Karim|مسجد نور الكريم
+11rz,17g,m,
+111z,1d,m,Masjid Miftahul Jannah
+11y3,16t,m,Masjid Al-Hayah|مسجد الحياة
+11un,19o,m,Masjid Abu Bakar, Pusat Dakwah Wahdah Islamiyah|مسجد أيو بكر
+11gq,4n,m,
+10uk,m,m,
+11ex,2b5,m,Masjid Jami al Ikhlas|مسجد جامع الإخلاص
+11w2,2e1,m,Masjid Ar Risalah|مسجد الرسالة
+10wo,2rs,m,Masjid al Ihkwan|مسجد الإخوان
+10qq,ta,m,Masjid Abu Bakar Ash Shidiq|مسجد أبو بكر الصديق
+11pc,1p7,m,
+1148,6w,m,Masjid Al Insani|مسجد الإنسان
+109u,11iv,m,
+nki,11yj,m,
+10wk,11wq,u,
+r5f,11kh,m,
+11rr,606,m,Masjid Al Munajat|مسجد المناجاة
+7pv,kls,m,Masjid Fastabiqul Khairat
+10vi,4y,u,
+106p,7g,u,
+11er,ai,u,
+10o4,b1,u,MASJID JAMI" AL FALAH
+10qt,1kd,m,Masjid Al Muhajirin Padaleu
+12eg,27d,m,Masjid Al-Makmur
+12i9,350,m,Masjid Raudhatul Mujahidin Andunouho
+11d7,3yq,m,Masjid Nurul Huda|مسجد نور الهدى
+10s3,2u3,m,Masjid Al Musyahadah|مسجد المشاهدة
+10yl,217,m,Masjid Muhammad Nasir Asy Syihri|مسجد محمد ناصر الشهري
+118n,4mp,m,Masjid Al-Istighfar|مسجد الاستغفار
+114g,2qj,m,Masjid Nurul Husnah|مسجد نور الحسنى
+11qa,215,m,Masjid Ar-Raufur Rohim|مسجد الغفور الرحيم
+128s,2g6,m,
+12h0,3w4,m,Masjid Fastabiqul Khairat
+107r,co,u,
+11vx,3gb,m,Masjid Quba|مسجد قباء
+12ia,2g,m,Masjid Al Fattah
+11l6,38p,m,Masjid Nurul Khair|مسجد نور الخير
+128u,9fi,m,mesjid Nurul Janah
+10il,1ml,m,Masjid Jabal Rahmah Tawang Alun 2|مسجد جبل الرحمة
+1243,2l9,m,Masjid Namirah
+12fb,4a4,m,Masjid Nurul Haq|مسجد نور الحق
+11w7,278,m,Masjid Yusuf Abadi
+11rs,2b2,m,Masjid Umar Bin Khattab|مسجد عمر بن الخطاب
+11i5,r,m,Masjid Nurul Findayani Indah
+120w,80,m,Masjid Nur Muhammad|مسجد نور محمد
+112e,1xl,m,Masjid Sarah Al Ayid ICM
+111h,ns,m,Masjid Darus Salam|مسجد دار السلام
+11w3,4b1,m,Masjid Nurul Muhajirin
+11zn,3tw,m,Masjid Nuriil Mulia
+121q,9ub,m,Mesjid Nurul Jihad
+10pb,at,u,KAFE BUNDAPES
+8az,u3c,m,Mesjid Faitul Khair
+epm,fx1,m,Masjid Nurul Iman
+107l,73,u,MASJID AN NUR
+10cz,11ru,m,masjid

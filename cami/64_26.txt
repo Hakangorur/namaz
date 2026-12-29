@@ -1,0 +1,147 @@
+102q,6hy,m,مسجد الرحمة||Mosque
+pj6,112a,u,
+dr3,w7v,m,
+yvr,c9j,m,مسجد فريوان
+1067,crq,m,مسجد
+vzx,clc,m,مسجد أبو بكر الصديق
+t8u,d46,m,مسجد الصوابر
+11wo,6mm,m,مسجد
+10tn,tre,m,جامع لود دمنا
+xhf,i1q,m,مسجد
+nad,kpt,m,مسجد||Mosque
+mgi,kn3,m,مسجد الاشراف الجوارنية
+iya,sir,m,مسجد
+d18,tsw,m,مسجد العربان السوق
+vsg,ieu,m,مسجد
+srm,hrn,m,مسجد
+11gr,hw6,m,مسجد
+oee,k0o,m,مسجد
+g14,35i,m,مسجد
+y5a,sfo,m,مسجد
+aun,16c,m,جامع البراشيش||Mosque of Brascisci
+125g,rql,m,مسجد
+k6e,2wk,m,مسجد|مسجد أبو غالان|Mosque
+zqa,onm,m,مسجد عثمان بن عفان||Ottoman bin Affan Mosque
+10rs,mqg,m,مسجد
+b49,13i,m,مسجد
+b67,7xb,m,مسجد الكميشات العتيق
+d1k,er,m,جامع تغليسة العتيق||Masjed Taglessa since 1870
+vlp,12ep,u,
+vqd,11tc,u,
+nn1,vkl,u,
+706,7w,m,مسجد اوسادن الانعتاق
+78y,13s,m,مسجد
+8bh,pq,m,مسجد
+ptm,10zy,u,
+r2b,12hg,u,
+2nz,k97,u,
+600,1g6,m,مسجد شعتان
+jdn,23y,u,
+mu2,12fc,u,
+dy1,5ns,m,جامع أولاد بورأس||Masjed Awlad Bu Ra`s
+117q,afx,m,مسجد||Mosque
+1225,b77,m,مسجد عمر بن عبدالعزيز||Mosque
+uf3,xcx,m,مسجدالوادي الاخضر الصمار||Mosque
+11xg,89y,u,
+11w1,999,u,
+u63,8cd,u,
+iss,10ll,u,
+2zp,lgq,u,
+2qs,oos,u,قذاف الدم
+vhv,hcs,u,
+x8p,l14,u,
+v75,m93,u,
+12c0,22f,u,
+sst,4cw,u,
+rh5,tq9,u,
+vdj,sqa,u,
+owq,hf3,u,
+pg6,8ge,u,
+8h1,phe,u,
+g52,33a,u,
+bz5,24,u,
+4v5,1gx,u,
+8g4,1r4,u,
+at1,wh,u,
+y9v,lze,u,
+wrk,fsg,u,
+113v,eoh,u,
+yl4,fpq,u,
+12dj,jea,u,
+11dj,ji4,u,
+zkh,jr6,u,
+xu6,jfm,u,
+10te,gek,u,
+zyt,ekf,u,
+10xi,sui,u,
+4jr,rne,u,
+6py,uui,u,
+aog,11r5,u,
+b05,1052,u,
+ela,11r1,u,
+lh2,11ee,u,
+6h3,q3b,u,
+aj4,rks,u,
+vgm,ai5,u,
+vqc,11tc,u,
+vlu,12em,u,
+efv,3kg,u,
+e7n,4r1,m,جامع الغرارات||Masjed alghrarat
+f7i,3ca,m,مسجد
+ap3,wlg,u,
+2zv,lgg,m,
+e5s,7w5,u,
+bxo,nqx,u,
+bod,8ib,u,
+chc,7q2,u,
+apd,5q3,u,
+bm3,4eq,u,
+gwv,67n,u,
+kir,3gl,u,
+k8j,3re,u,
+et6,3t6,u,
+fmr,4w4,u,
+g70,5p6,u,
+4z6,1s5,u,
+oir,37v,u,
+h5z,311,u,
+kad,4ib,u,
+snt,aq6,u,
+wr0,jhm,u,
+ypb,o91,u,
+10b0,110w,u,
+10xf,suf,u,
+rrs,8oo,u,
+fao,occ,u,
+i9v,12j5,m,مسجد العطيات المقاقرة
+kd9,ye2,u,
+t9l,10q9,u,
+xee,tye,u,
+xfn,z14,u,
+7vq,s5z,u,
+730,tle,u,
+6pw,uub,u,
+5y6,v0k,u,
+mu3,12fb,m,
+2cp,j0v,m,
+2nz,k9c,m,
+71u,i3a,u,
+12am,i5,u,
+x21,q1l,u,
+zn8,lgs,u,
+1229,b7d,u,
+10f5,b2n,u,
+d77,1on,m,مسجد المنارتين
+d8v,2c1,m,مسجد التقوى
+cqy,nx,m,مسجد أولاد شهوب
+cl2,1a6,u,
+chu,e2,m,مسجد بن محفوظ
+rpz,3sr,m,مسجد غزوه بدر الكبري
+qeh,6dk,m,مسجد الرقيعات
+q5z,cg4,m,مسجد
+bg6,1zh,m,مسجد السقائف||As Saqa'if Mosque
+jpt,338,u,
+srq,hrf,u,
+t1c,fmx,u,
+708,7z,m,مسجد
+5zt,8k,u,

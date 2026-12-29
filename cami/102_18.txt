@@ -1,0 +1,15 @@
+on5,12i8,m,Dawa Moschee مسجد الدعوة
+11s0,ts4,m,D.I.T.I.B Hofgeismar Camii
+ou2,11yv,u,
+onx,12jj,m,Ayasofya Moschee
+q3d,123m,m,Masjid Tauhid Moschee
+pt6,12ay,m,Yunus Emre Camii
+p6o,10bc,m,Al-Nur Moschee
+p3i,12k5,m,Merkez Camii
+oo2,12jg,m,
+lrf,r8f,m,
+l76,xvo,m,DİTİB Mattenberg Moschee
+q3o,11ob,m,Fatih Camii
+3x8,kwj,m,Aksemsettin Camii
+loj,10rf,m,Mahmud Moschee||Mahmood Mosque
+7pm,rhu,m,Baitul-Muqiet-Moschee

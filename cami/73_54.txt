@@ -1,0 +1,6 @@
+103i,mg3,m,Akyarlar Camii
+fa1,zd8,m,
+ug0,mfr,u,Τζαμί της Λότζιας
+ucl,ma9,m,Τζαμί Ντεφτερντάρ||Defterdar Mosque
+tgx,l1s,m,Τζαμί Πλατάνι
+f9f,11w7,m,Cami

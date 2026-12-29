@@ -1,0 +1,31 @@
+krs,xy2,m,Mosquée Bir El Ksour||Mosque
+e9u,ol4,m,جامع الكبارة||Mosque
+b2e,gyb,m,Mosquée Sidi Khelif||Mosque
+d0l,x4f,u,
+cl6,y62,u,
+god,zw6,m,Mosquée Bir Houidi
+vay,uii,m,مسجد شرحبيل بن حسنة
+c1x,kr7,m,جامع الولي الصالح سيدي اللافي||Mosque
+6ra,fvs,u,
+au,axd,m,
+6zx,y82,m,جامع الذويبات||Mosque
+7ix,378,m,Mosquée Essalem||Mosque
+sgg,5fm,m,Mosquée El Mahatta||Mosque
+rhk,fly,m,جامع بوڨبرين||Mosque
+tyd,juu,m,مسجد سيدي سعد
+v09,nvo,m,Mosquée Essoualem||Mosque
+i2m,lbl,m,Mosquée El Mnara||Mosque
+wkc,r5o,m,الجامع الكبير||Great Mosque
+uhl,3aw,m,مسجد الرحمن||Mosquée Errahmen
+4ii,1125,m,Mosquée Erranzez||Mosque
+5l1,lvo,m,Mosquée El Hania||Mosque
+4ea,bvo,m,Mosquée Imam Malek Faiedh||Mosque
+5l7,kv6,u,
+lmj,zxw,m,Mosquée El Adwez
+nsc,zep,m,Mosquée Jehina||Mosque
+2vn,11da,m,Mosquée Ouled Bou Ali||Mosque
+6ju,ul7,u,
+gok,8a2,m,جامع المكارم||Mosque
+10z7,btz,u,
+txv,juw,m,
+r7m,pbh,m,|مسجد

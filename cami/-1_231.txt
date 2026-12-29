@@ -1,0 +1,53 @@
+hnm,wog,u,
+r2g,9oj,m,Masjid Al-Ikhwan
+hno,wog,m,Masjid At-Taqwa
+kcy,ojm,m,masjid al hidayah
+9qp,g83,m,Masjid Al-Ikhlas
+2km,jz7,m,Masjid Nurul Muqarrabin
+kqf,ej6,m,Masjid Agung Baiturrahim
+k3s,os1,s,Langgar Al-Fatihah
+kox,pjy,s,Langgar Al-Hikmah
+koo,p4z,s,Langgar Baiturrahim
+kja,p8c,s,Langgar Nurul Akbar
+kqn,ove,s,Langgar Nurul Iman
+kjb,oxn,s,Langgar Ramadhan
+fqu,s4h,m,Masjid Al-Amanah
+ix9,kzx,m,Masjid Al-Ikhlas
+fz3,kp4,m,Masjid An-Nur
+h7s,k1z,m,Masjid Jami Nurul Huda
+kpj,pab,m,Masjid Jami Sabilussalam
+hnz,kim,s,Musholla Al-Falah
+kjr,p3z,s,Musholla Al-Kautsar
+h0c,jy6,s,Musholla At-Taufiq
+knz,pru,s,Musholla Darussalam
+knf,oz2,s,Musholla Nurul Islam
+phv,u0m,m,Masjid Al-Muhajirin
+q6g,ojr,m,Masjid Miftahul Jannah
+khe,o8r,s,Langgar Al-Muharram
+kq6,ngy,u,Islamic Centre
+knu,n2k,s,Musholla Al-Furqon
+kbb,mqv,s,Musholla Al-Ikhlas
+l1x,mly,m,Masjid Al-Amanah
+m71,lz3,m,Masjid Al-Iman
+jne,pec,s,Musholla Al-Amin
+lah,flz,s,Langgar Al-Fattah
+hkm,dsu,m,Masjid Jami Baiturrahim
+11vm,9w7,m,Masjid Baiturrahim
+vkf,bjy,m,Masjid Al-Ikhlas
+11ke,a5f,s,Langgar Al-Muttaqin
+10wc,9eb,m,Masjid Besar Ar-Raudah
+vun,avm,m,Masjid Al-Huda
+111b,964,m,Masjid Al-Arsyad
+122x,az8,m,Masjid Jami Baitul Awwabin
+r2g,9ok,m,Masjid Al-Ikhwan
+wt4,b48,m,
+11c1,9xd,s,Langgar Al-Hikmah
+10gw,8yq,s,Langgar Al-Huda
+11eo,9ke,s,Langgar Al-Mu'min
+116o,9pf,s,Langgar At-Taqwa
+hau,73t,m,Masjid Ad-Da'wah
+3jk,fjc,m,Masjid Al-Amin
+3cd,ijo,u,
+1st,jv1,u,
+n49,rem,m,Masjid Baitul Ma'mur
+scn,fjl,m,Mesjid Muara Asa

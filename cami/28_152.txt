@@ -1,0 +1,23 @@
+3b4,dsf,u,
+1268,cr5,m,Madina Masjid
+tzn,k2z,m,Jamia Masjid
+ptl,39m,m,Jamiya Mosque
+jo5,7ng,m,Jamiya Masjid
+iew,ta0,m,Madina Masjid
+hx9,uhq,m,Madina Masjid
+hvw,uro,m,Masjid-e-aala Kotwal Nagar Chitradurga
+hq2,uvr,m,Masjid-e-syedana Umar
+hq1,umk,m,Masjid-e-quba
+ho9,v1h,m,Masjid E Ghous E Azam
+hkn,st0,m,Masjid-e-rizwan(r)
+hjg,uf3,m,Masjid-e-noor
+hfg,tqf,m,Fatima Masjid
+hbt,ty5,m,Masjid E Usmaniya
+h8k,u8s,m,Mecca Masjid
+h52,utr,m,Sultani Jama Masjid
+h4o,umq,m,Bilal Masjid
+h2g,tpw,m,Madina Munawara Masjid
+g73,w7v,m,Masjid E Ayesha
+fvt,x02,m,Masjid E Yaseen
+fcf,ntb,m,Jamia Masjid
+9mi,12fw,m,Jamiya Mosque

@@ -1,0 +1,49 @@
+o8j,bx3,u,Alevitisches Kulturzentrum
+3nm,b6r,u,
+i9c,6ov,m,DITIB-Moschee
+620,i0h,m,Ditib Türkisch-Islamische Moschee
+da3,dkn,m,Ar Rahma Moschee
+xzi,1sg,m,Mevlana-Moschee
+xuf,n,m,Tauhid Moschee
+xzr,1it,u,Islamisches Kulturzentrum Köln - Schiitische Gemeinde
+o98,bx0,m,Al-Huda Moschee
+zq9,k5,m,Hamza Moschee
+ifb,75w,m,Bonner Moschee
+kv3,yze,u,DITIB Zentralmoschee Eitorf
+zrr,1hc,u,Islamische Akademie Villa Hahnenburg
+3ek,jue,m,Aise-Moschee Sinzig
+ihm,7s1,m,Medina Moschee
+xro,1go,m,Al-Nur Moschee
+ely,bjf,m,Al Ansar Moschee
+ppd,1m7,m,Selimiye Moschee Niederkassel
+i9a,6oz,m,
+nos,aa1,m,
+nod,aad,m,Moschee EBU HANIFE, IAKV Islamisch Albanischer Kulturverein e.V.
+mbl,gb4,m,Moschee Siegburg
+ikz,5e9,m,Moscheeverein Al Muhajirin
+zi6,1m,m,El-Furkan Moschee
+1058,h3,m,Yunus Emre Moschee
+tj7,4wq,m,Mevlana-Moschee
+zri,10x,m,Moschee Ömer-ül Faruk
+zuc,1mv,m,Ehl-i Beyt Moschee - Schiitische Gemeinde
+xg4,1jm,m,Vingster Moschee
+118o,9bm,m,Neue Moschee
+3tl,eer,m,Sheikh-Albani-Moschee
+iqu,7te,u,Dzemat Hajr
+fdp,1bg,m,Tuğra Moschee Witterschlick
+9uh,zl,m,Masjid Ar-Rahman
+vb0,5uk,m,Moschee Porz
+y0h,r,m,Eyüp Sultan Moschee
+9um,zj,m,
+i9h,6os,m,
+ya6,rx,m,Moschee Kalk
+kv4,yzf,m,
+11fk,wgf,m,
+zpi,11j,m,Sultan Ahmet Moschee
+i6k,al1,m,Arabisches Zentrum (Al-Muhsinin-Moschee)
+i7t,4na,m,Assonnah-Moschee
+i8q,6oy,m,
+d4j,f6t,m,Königswinter Moschee
+o98,b66,m,Selimiye Cami Moschee
+j6i,66d,m,Süleymaniye Moschee
+dz4,cj0,m,Bad Godesberg Camii

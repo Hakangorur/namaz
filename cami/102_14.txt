@@ -1,0 +1,89 @@
+cw2,6g9,m,Selimiye Camii
+fm2,rys,u,Türkisch-Islamische-Gemeinde e.V.
+fn6,ro6,u,Irfan Radevormwald Familienbegegnungsstätte
+usb,dop,m,Fatih Moschee
+kbu,bf2,m,Merkez Camii Moschee
+107t,69f,m,Yavuz-Sultan-Selil-cami-i
+11rf,6i9,m,Barbaros Yeni Camii
+zs3,i0o,u,Islamischer Kulturverein Bochum e.V.
+8vq,ukg,m,Fatih Camii
+fvj,r6p,u,
+ut5,dmt,m,Fatih Moschee
+dkw,gd6,m,Fatih Camii
+6o1,7nu,u,DiTiB
+ekt,jel,m,Moschee Ezan
+tge,yw5,m,Mevlana Moschee|مسجد مولانا
+110e,avs,m,Eyüp Sultan Camii
+1112,bdc,u,Kultur Center Bosna Bochum e.V.
+pus,46b,m,Ashab'i Suffa Camii
+qwn,8ob,m,Bosniakische Moschee
+pxr,41f,m,Ibrahim Xelilullah Moschee
+pqg,447,m,Masjed Assalam
+pyh,3n1,m,Yeni Cami
+rll,zip,m,Bosnische Moschee|مسجد البوسني
+r93,z15,u,Islamischer Kulturverein Hagen|الجمعية الثقافية الإسلامية هاغن
+j6c,9i3,u,Wuppertaler Integrations-und Bildungsverein e.V.|اتحاد فوبرتال للتكامل والتعليم
+hpv,55l,m,Mimar Sinan Moschee|مسجد معمار سنان
+hoo,4xf,m,Annur Moschee|مسجد النور
+ecd,e7g,u,
+lwx,d5p,u,Libanesischer Mutter und Kind Verein e.V.|نادي الأم والطفل اللبناني
+kzk,h5w,u,Kurdischer Kulturverein e.V.|جمعية الثقافية الكردية
+kk5,brd,m,Masjid al-Rahma|مسجد الرحمة
+ljw,gvj,m,Osmanische Moschee|المسجد العثماني
+d9a,e4n,m,Ayasofya Moschee
+10fr,xco,s,Mescid-i Kuba
+1089,yn,u,El-Moahidin, Marokkanischer Verein e.V
+k7v,ba2,m,Moschee asch-Schami|مسجد الشامي
+rrb,zq9,m,Milli-Görüsch-Ulu-Moschee Hagen|مسجد الرؤية الوطنية هاغن الكبير
+rfa,z4g,m,Ahl-al-Bayt-Moschee|مسجد أهل البيت
+rtg,10sm,m,Moscheeverein Ahl-al-Bayt-Dschami|جمعية مسجد الجامع أهل البيت
+11n2,4zb,u,Islamische Union
+12av,1fz,u,Kulturzentrum Dzemat e.V.
+mlo,m8c,u,
+10xo,gf3,m,Ditib-Zentralmoschee
+e90,397,m,Moschee Erkekler Camii Girisi
+s0m,zw9,m,Islamische Kurdische Gemeinde|مسجد الشيخ محمد الأمين
+c9d,pb,m,Ohligs Süleymaniye Moschee
+rzh,ztz,m,Moschee Hagen|جامع هاغن
+sfg,zp5,m,As-Siddiq-Moschee|مسجد الصديق
+rmm,zm9,m,Nafthat-al-Iman-Moschee|مسجد نفحات الإيمان
+y5j,57f,m,Verein der türkischen Arbeitnehmer zur islamischen Zusammenarbeit
+dua,6gj,u,Islamische Gemeinde Milli Görüs
+ayc,gpn,u,DITIB Türkisch Islamische Gemeinde zu Wermelskirchen e.V.
+lb8,22q,u,
+10cu,gag,m,
+m05,h96,m,Moschee Assalam|مسجد السلام
+123i,3qv,u,IGZ
+fw8,2to,m,Süleyman Şah Camii
+tft,u5g,m,Türkisch Islamische Gemeinde zu Wetter e.V.
+kcc,e4j,u,Islamische Gemeinde Wuppertal e.V.|المركز الإسلامي فوبرتال
+10ac,4w,m,Alfaruq Moschee
+zrw,12p,u,
+qfe,vc2,m,Sultan-Ahmad-Moschee|مسجد السلطان أحمد
+lyl,hq2,u,IGMG - Islamische Gemeinschaft Wuppertal-Oberbarmen e.V.|الجماعة الإسلامية فوبرتال أوبربارمن
+dl4,6je,m,Solingen Cami Integrations- und Bildungsverein e.V.
+db1,6t1,m,Mesjid Nur
+y78,pii,m,Sultan Ahmet Camii
+zlb,2b8,m,
+y92,6wu,m,Ibn Aafan Moschee
+11jz,xny,u,Wali e.V.
+dnc,esy,m,DITIB Merkez Moschee Remscheid
+i6c,59v,m,Moschee Al-Baraka|مسجد البركة
+y5f,56v,m,
+10w7,fl7,m,Alevitische Gemeinde
+s4o,zvj,m,DITIB-Zentralmoschee Hagen|مسجد هاغن التركي المركزي
+10xg,gkj,m,Fatih-Camii
+xsv,pbl,m,Bosniakisches Kulturzentrum Witten||Bosniak cultural center Witten
+wu2,m4i,m,Fatih Camii
+ml3,m8n,s,Mescidi Aksa
+10cd,ga6,m,
+yb5,sdj,m,Ayasofya Cami
+ekr,jei,m,Moschee Ezan
+10ch,ga6,u,Islamische Gemeinde Bochum
+d68,631,u,Bildung und Begegnungsstätte Egitim Kültür Evi
+d5r,62o,m,DITIB Moschee Solingen
+u15,6do,s,Mescidi Hicret
+ut2,dn2,m,
+3uy,6t,m,Mimar Sinan Moschee
+10w3,n8e,m,DİTİB-Moschee Bochum-Langendreer
+10w4,n9e,m,

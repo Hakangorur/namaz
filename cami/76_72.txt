@@ -1,0 +1,77 @@
+1193,zr7,m,Hacılar Mezrası Camii
+l9j,sjo,m,İğdebel Mahallesi Camii
+dvz,iit,m,Yamanlı Mahallesi Camii
+ppu,moq,m,Elemanlı Mahallesi Camii
+bb9,457,m,Pekmezli Mahallesi Camii
+c7n,4ly,m,Ortaköy Mahallesi Camii
+lmj,lrh,m,Bolatpınarı Mahallesi Camii
+pcs,koa,m,Kayapınar Camii
+phw,p2j,m,Şar Mahallesi Camii
+7ls,i3t,m,Beypınarı Camii
+acv,zok,m,
+5bi,zi3,m,
+1k7,126v,m,Ulu Camii Çadırı
+m6a,ysc,m,Yeşilkent Camii
+mtd,xqi,m,Yeşilkent Mahallesi Merkez Camii
+muq,uju,m,Karakoyunlu Mahallesi Camii
+pl4,zma,m,Dayoluk Mahallesi Camii
+q4b,vr9,m,Kurudere Mahallesi Camii
+u2v,z72,m,İncemağara Mahallesi Camii
+vdv,w8d,m,Oğlakkaya Mahallesi Camii
+wnm,wxr,m,Fettahdere Mahallesi Aşağı Camii
+wcs,xfj,m,Fettahdere Mahallesi Yukarı Camii
+w4p,zae,m,Ayranlık Mahallesi Camii
+spe,tt1,m,Sırafakılar Mezrası Camii
+u8y,nzx,m,İmirzaağa Mahallesi Camii
+xr3,pzn,m,Değirmentaş Mahallesi Camii
+10tm,12g2,m,Günesen Mahallesi Camii
+11d5,117h,m,Fatih Camii
+10u3,104w,m,Çörekdere Mahallesi Aşağı Camii
+10up,z2y,m,Çörekdere Mahallesi Camii
+11gz,dbg,m,İcadiye Mahallesi Camii
+ew5,62w,m,Çatalcam Mahallesi Camii
+jxe,gx1,m,Toros Merkez Cami
+jyt,gi4,m,Kızıltepe Cami
+kbh,h0y,m,Ulu Camii
+1p9,121o,m,
+1mo,12k4,m,Kandilli Camii
+15p,126y,m,Ayşe Hatun Cami
+237,111u,m,
+22m,1242,m,
+1k3,125w,m,Ulu Cami
+1jt,11rr,m,
+xvk,8cu,m,Çanakpınar Mah. Cami
+whp,7a5,m,Avşarobası Mah. Karapınar Cami
+vcj,6bj,m,Üçkonak Mah. Cami
+kbd,hc2,m,Tufanpaşa Cami
+uj6,xtp,m,Karayurt Mahallesi Camii
+a64,afn,m,Cami
+mwg,xtr,m,Yeşilkent Mahallesi Yeni Camii
+qr1,hn7,m,Cami
+rac,ums,m,Mollahüseyinler Mahallesi Camii
+r30,x54,m,Kemer Mahallesi Camii
+mr6,9tt,m,Cami
+ayi,dq7,m,Cami
+12cu,5y1,m,Göktepe Mah Cami
+rlo,cw,m,Dağyurdu Mah Cami
+12bv,8zu,m,Dadaloğlu Merkez Cami
+w78,132,m,Toklar Mah. Cami
+ta5,axb,m,Aslantaş Mah. Cami
+ze6,ade,m,Karamuklu Mahallesi Camii
+z03,2nz,m,Tatar Mahallesi Camii
+y3z,486,m,Güzelce Mah. Cami
+v3w,59p,m,Işıklar Mahallesi Camii
+zlh,62k,m,Avşarobası Mah. Fatih Cami
+t1e,m0,m,Çayinli Mahallesi Camii
+10rt,97x,m,Karamuklu Mahallesi Camii
+zp6,2bh,m,Melikviran Mahallesi Camii
+12d0,7ji,s,Mescid
+qxm,tjz,m,Cami
+yiu,yq8,m,Altısöğüt Mahallesi Camii
+khy,h4h,m,Beşoluk Cami
+20y,11fr,m,
+121o,als,m,Akin Mah. Cami
+110z,12fu,m,Sarız Merkez Camii
+iuk,a3f,m,Doğanlı Mahallesi Camii
+dr5,cy6,m,Karsavran Mahallesi Camii
+124z,ais,m,Akın Mahallesi Camii

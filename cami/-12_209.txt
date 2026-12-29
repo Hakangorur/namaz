@@ -1,0 +1,22 @@
+11sn,4lh,s,Mushola
+10l4,3hp,s,Mushola Nurul Islam
+10d9,3ka,s,Mushola
+10ky,39i,m,Masjid Tidak Terpakai
+10x3,2iy,s,Mushola Nurul Huda
+1272,2q3,s,Mushola Arrohmah
+11vq,2u2,m,Masjid Nurul Iman karang Anyar
+11tx,35j,s,musholla al-furqon
+11sp,2pg,u,
+11yt,2r5,u,
+11vm,4tz,s,Mushola
+12h3,9iq,m,Masjid Tiara
+12ct,9hr,m,Masjid Baiturridho
+vnb,2ur,u,
+gte,bpa,u,
+w41,ro4,m,
+11pd,4ep,m,Masjid Nurul Iman
+w4g,43d,m,Masjid Al-Istigfar
+rjb,tm7,m,Masjid Al Muhtadin
+qf3,v9p,m,
+z5j,pob,u,
+11wn,1o1,m,Mesjid/Mushalla

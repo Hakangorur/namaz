@@ -1,0 +1,37 @@
+ukf,10vn,u,
+w1e,1165,m,
+w42,11tq,m,Masjid Miftahul Yaqin
+wb5,11dg,u,
+ev0,vbp,m,Masjid Nurul Falah
+whw,129w,m,Masjid Jami' At-Taqwa Sekip Lama
+8d,vsx,u,
+21s,wi9,u,
+tj,vuj,u,
+765,ywg,u,
+9tc,xql,u,
+dkm,xkh,u,
+x7v,114r,u,
+n1s,zxt,m,
+mlc,114k,m,
+qar,t7d,m,
+phv,w16,u,
+phf,w13,u,
+ubh,10zp,u,
+u9j,106u,m,Masjid Nurul Iman
+psy,v30,u,
+wh4,11ec,m,
+v1b,11az,m,Mesjid Al-Ikhlas
+v8h,10sn,u,
+v1f,10ol,m,Masjid Agung Nurul Islam Singkawang
+uie,11lu,m,
+w6r,1269,u,
+vpf,129f,m,Masjid Darul Falah Condong
+wu7,11gg,u,
+vtg,11wx,s,Surau Darul Muttaqin Al-Musyafirin
+sor,11vj,m,Masjid An-Nur
+d8f,wgj,m,Masjid Baiturrahman
+gbm,u92,u,
+haz,tjj,u,
+gho,ttw,u,
+hxb,tlx,u,
+voy,11pt,m,Mesjid Singkawang

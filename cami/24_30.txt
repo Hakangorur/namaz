@@ -1,0 +1,151 @@
+4fg,760,u,
+79b,8o9,u,
+9x0,2qa,m,Mosqué aeroport
+9ss,44z,m,Masdjid Abou Bakr مسجد أبو بكر|مسجد أبو بكر|Masdjid Abou Bakr
+9e4,6du,m,Mosquée مسجد|مسجد
+8zq,3vb,m,Mosquée مسجد|مسجد
+emm,36h,m,مسجد Mosquée|مسجد
+9re,4w5,u,
+5ub,7sf,m,Mosquée مسجد|مسجد
+799,adp,u,
+92a,5hh,u,kiwotien كيوتيان|كيوتيان
+8lr,3n7,m,Masdjid Al-Takhwa (Ouaddaï) مسجد التقوى (واداي)|مسجد التقوى (واداي)
+84k,3t7,u,
+ah7,bc3,u,
+a4f,as0,u,
+8io,3xh,m,Grand Masdjid الجامع الكبير انجمينا|الجامع الكبير انجمينا
+evr,3pd,m,Mosque
+ep1,3g8,m,Mosque
+d9f,2yw,m,Mosque
+96a,3up,m,Masdjid Harazaye مسجد هارازاي|مسجد هارازاي
+11hj,y20,m,Mosquée Cheikh Nasser Al-Chaïbani مسجد الشيخ ناصر الشيباني|مسجد الشيخ ناصر الشيباني
+11yc,y7l,m,Mosquée Nord Massaguet مسجد شمال مساقط|مسجد شمال مساقط
+7i3,45g,m,
+a3e,4fr,m,Mosquée مسجد|مسجد
+9tk,3b7,m,Mosquée مسجد|مسجد
+7fa,ry,u,
+9c6,6qm,m,Mosquée مسجد|مسجد
+9bx,3pj,m,Mosquée مسجد|مسجد
+b63,4mp,u,
+5xo,14d,m,
+ajm,65z,u,
+9zt,46o,m,Mosquée de l'école Al-Noumeiri مسجد مدرسة النميري|مسجد مدرسة النميري
+8wl,46m,m,
+5gr,1an,m,|مسجد
+4jl,1jx,m,|مسجد
+7bb,2es,m,Grande Mosquée|المسجد الكبير
+7qn,29e,m,
+36i,30v,u,
+5cv,1uu,m,|مسجد
+574,1sd,m,|مسجد
+5b5,1q1,m,
+50a,1ht,m,|مسجد
+53y,1oo,m,
+7jt,8z,u,
+7v5,1k,u,
+5cz,218,m,|مسجد
+5ir,28t,m,
+53a,1sz,m,|مسجد
+5k4,18x,m,|مسجد
+5hs,20g,m,|مسجد
+57e,1ys,m,
+52p,20r,m,|مسجد
+564,24g,m,|مسجد
+5b2,27z,m,|مسجد
+58s,26d,m,|مسجد
+2q2,1r3,u,
+5pb,11c,m,
+5wu,1e2,m,
+804,1bn,m,
+5cd,2cn,m,|مسجد
+5dg,2mq,m,|مسجد
+5d4,2fd,m,
+7a4,15a,m,
+7mz,1em,m,
+7ms,156,m,
+7xl,12z,m,
+7qb,10t,m,
+605,11h,m,
+7ua,1rx,m,Grande Mosquée|المسجد الكبير
+7ys,21n,m,
+7vt,27d,m,
+78c,1w3,m,
+7u6,1wj,m,
+5uf,1fb,m,
+4rk,3zq,m,Mosquée Cheik Ousman dan Fodjio
+5oj,1fd,m,|مسجد
+5kv,1ho,m,
+5qe,1hn,m,|مسجد
+5jo,1r3,m,
+5m6,1k2,m,
+94z,ef,m,
+64x,sk,m,
+628,p1,m,
+60a,rq,m,
+818,1o4,u,
+8bp,1ie,u,
+85m,1pl,u,
+6k7,1js,m,Grande Mosquée
+6jv,23b,m,
+6e0,1iq,u,
+63w,1st,m,
+610,1hz,m,
+62n,1le,m,
+5t9,282,m,
+5qu,1vt,m,
+5x5,1v3,m,
+5lr,2l4,m,
+6lg,ky,u,
+72w,yx,u,
+6ew,1eh,u,
+60k,2p7,m,
+6v0,7g,u,
+6iy,ha,u,
+64l,212,m,
+60j,1vq,m,
+5zy,27x,m,
+5kl,2au,m,
+648,1q6,m,
+5lr,2a2,m,
+5r7,2jc,m,
+6ad,2j6,m,
+65q,2lq,m,Mosquée Sultanat|مسجد السلطنة
+61d,2a4,m,
+66p,2f6,m,
+630,2db,m,
+5v6,2go,m,
+6j1,ah1,m,Mosquée مسجد|مسجد
+9fz,3kf,m,
+m5,299,m,Mosquée de Arkis
+2rx,2wi,u,
+37c,2vr,m,Grande Mosquée de Massil-Al kanam
+51s,1q9,m,
+4sd,1o1,m,|مسجد
+4i2,1w5,u,
+5cw,240,m,
+64g,218,m,Mosquée de Blama Alipha
+5gs,155,m,
+5zq,1wb,m,
+67d,2bt,m,
+5xl,11w,m,
+5we,2sd,u,
+5fq,19z,m,|مسجد
+6b5,2mz,m,
+7oh,2jl,m,
+75n,4a,m,Mosquée franco-arabe
+6pz,1g5,u,
+74y,b8,u,
+6e6,7g,u,
+8ps,9fu,u,
+95u,5ua,m,Mosquée Amriguebé مسجد أمريغيب|مسجد أمريغيب
+10ta,xoa,m,Grande Mosquée de Massaguet الجامع الكبير في مساقط|الجامع الكبير في مساقط
+a0e,3yx,m,Masdjib Alzene
+bha,6bn,m,مسجد وارا Masdjid Ouara|مسجد وارا
+bou,6ec,u,
+bz4,6gr,u,
+cp5,68n,u,
+11i9,y2d,m,
+8z6,51j,m,Mosquée Othman ibn Affan مسجد عثمان ابن عفان|مسجد عثمان ابن عفان
+8zl,51y,m,
+9rp,4wb,m,
+arb,5rj,m,Mosquée Mohammed VI

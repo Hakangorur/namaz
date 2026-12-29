@@ -1,0 +1,48 @@
+miy,zbd,m,جامع عثمان
+n7c,zdw,m,مسجد الخير
+ncs,zba,m,مسجد جعفر
+nob,z9b,m,مسجد أحمد ياسين
+nj5,zdf,m,مسجد الإيمان
+nx1,yr1,m,مسجد عبدالله بن عمر
+nso,xco,m,مسجد الفاروق
+n5c,xyr,m,مسجد الوجيه
+lyg,yrw,m,مسجد البينة
+ks7,z4i,m,مسجد عمر المختار
+lt6,zzm,m,مسجد القدس
+mkf,znk,m,مسجد القدس
+o02,xzz,u,
+nwe,z95,m,جامع الاسودي||Alaswadi mosque
+n84,zv9,m,جامع باحاج
+mxw,ywd,m,مسجد عدنان
+n7w,ydv,m,جامع الدحداح
+mq2,zw0,m,جامع الدعوة|جامع الدعوه
+n87,10ed,m,جامع التوبه . حوشب
+n49,ym9,m,جامع الكويت
+n72,ys9,m,جامع المواصلات
+mur,z95,m,مسجد الصديق
+nq3,zo1,m,جامع الضحوي||Al-dahawe
+nkx,znc,m,مسجد السكينه||Al-Sakinah
+n61,yp9,m,مسجد الكويت||Masjid al Kuwayt
+m56,yjc,m,مسجد النبات||Masjid an Nabat
+ozk,yzi,m,مسجد البياضة||Masjid al Bayadah
+lzp,yyc,m,مسجد عطية||Masjid `Atiyah
+m9p,ynr,m,مسجد العجيلي||Masjid al `Ujayli
+m7v,yzs,m,مسجد الحوك||Masjid al Hawak
+mdr,ypo,m,مسجد دحمان||Masjid Dahman
+o2u,ydc,m,مسجد مدينة العمال||Masjid Madinat al `Ummal
+qj8,1104,u,
+10sn,wi9,u,
+nqx,y88,m,Al-Tawba Mosque
+mmi,y8e,m,الجامع الكبير||Al Jami` al Kabir
+m1p,ymh,m,مسجد السعيد
+kkc,z6o,m,Hodeida University
+mav,101n,m,جامع الرحمن
+mvz,zlz,m,جامع الرحبي||Alrahabee mosque
+n38,zfz,m,جامع الحاشدي
+mzn,z7l,m,مسجد شمسان
+n1f,zv2,m,جامع السنة||Alsunah Mosque
+lpp,ynp,m,مسجد فاطمة البتول
+m1u,108y,s,الجبانه مصلى العيد
+ndg,116f,m,مسجد أبوبكر الصديق
+ltt,11s9,m,جامع أبو بكر الصديق
+o8b,xsk,m,جامع الرضا

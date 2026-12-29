@@ -1,0 +1,62 @@
+pin,232,u,
+gj6,ab3,u,
+gj6,agq,u,
+gmm,4n7,u,
+jr4,a4,u,
+ji8,4h,u,
+7qu,ai5,u,
+7l2,akd,u,
+8gx,dbz,u,
+668,fdm,u,
+zj4,9wx,u,
+yfw,92f,u,
+y78,91y,u,
+vz6,cuw,u,
+vtt,crx,u,
+tqa,x0c,m,مسجد قرية علم الهدي
+xkb,11x6,u,
+vbw,x3e,u,
+vb5,r4f,u,
+rsm,nt5,u,
+k2t,3c,m,مسجد انصار السنة
+hyy,1ji,u,
+gyq,amx,m,مسجد||mosque
+ijl,a87,m,مسجد||mosque
+hf6,aa8,m,مسجد بانت|مسجد|mosque
+wkv,11pt,m,مسجد حاج النور
+wgh,11jg,m,مسجد التاهيلي
+10lc,j89,m,مسجد قرية نجرو
+10d4,j3v,m,مسجد البرقو قرية نجرو
+d1o,1ja,u,
+k41,kd,u,
+jxv,6o,u,
+kjt,7k,u,
+kce,fj,u,
+k9s,ah,u,
+jv6,hc,u,
+lrz,1w5,m,
+nqc,wh,u,
+i1x,27x,m,
+m2n,40k,u,
+jou,1t8,u,
+k2s,3d,m,
+gix,agg,m,
+bjm,a6w,m,
+pks,8lj,m,
+hsn,ah6,m,مسجد مدينة عبود الكبير
+pau,20w,u,
+hyx,1je,m,
+oqb,7jl,u,
+ik6,a8n,m,
+jg4,er,u,
+rxy,bzm,m,المسجد الجديد||New Mosque
+rwm,bt0,m,المسجد القديم||Old Mosque
+rmp,bvz,m,مسجد السلام||As-Salam Mosque
+s4l,bpe,m,||Aldabul Mosque
+s36,bqv,m,||Falata Mosque
+hzy,a79,m,مسجد الجرارة عبود
+hok,9yo,m,مسجد انصار السنة عبود
+wk9,124p,m,مسجد البرعي
+wao,11ui,m,مسجد السويدي
+uz9,12iw,m,مسجد الراشدين
+ofb,12i4,m,Almasgid Alatique|المسجد الخلفي

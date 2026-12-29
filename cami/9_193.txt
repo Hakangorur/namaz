@@ -1,0 +1,68 @@
+jpa,vr3,u,
+oil,vwm,m,Masjid Baiturrahim
+j6w,vob,u,
+jkt,vxz,u,
+9bx,qw9,u,
+9c7,qrb,m,Masjid Agung Ruhama Kota Takengon
+9j9,h56,u,
+9j4,qc7,u,
+93j,qu5,u,
+he0,skx,u,MASJID AGUNG BABUSSALAM
+ci9,j0f,u,
+dcv,ivd,u,
+ctt,ikz,u,
+b1k,i1g,u,
+bp1,io8,u,
+esd,mim,u,
+flr,lx3,u,
+gi0,hz3,u,
+hqh,ldq,u,
+cs2,l67,u,
+h76,nkp,m,Mesjid Raya pante Raya
+fpu,mxy,u,
+a05,hf4,m,
+aij,ikg,u,
+9ma,j4g,u,
+9c6,h94,m,
+9jb,h55,u,
+8tr,o6o,u,
+9i8,i0h,u,
+9ex,pdx,u,
+938,qp2,m,
+91r,r15,m,Masjid At Taqwa
+9c1,qrc,m,Mesjid Raya
+9ki,r8e,m,
+clv,o95,u,
+bog,pm2,u,
+eg3,psx,u,
+9vg,qn8,u,
+kca,hqh,u,
+kma,hy1,u,
+ogz,icw,u,
+nqw,ics,u,
+rrn,ixv,u,
+jz2,kg4,u,
+lwk,ibr,u,
+m4d,iby,u,
+il8,ltj,u,
+hly,myf,m,Mesjid Al Mutakim Sp. Balik
+h8n,nj0,u,
+ehj,nz1,u,
+e6m,qmj,u,
+fy6,sex,u,
+ej3,rbn,u,
+duw,oge,u,
+hdz,svk,u,
+g82,pch,u,
+hdz,skx,u,
+95l,qp6,m,
+h9o,ok3,u,
+hrr,o1u,u,
+gbz,spd,u,
+hgk,sfb,s,Musholah Babussalam
+h7x,st4,m,Masjid Pasar Simpang Tiga
+93f,qu6,u,Meunasah Padang
+pzh,iqd,m,Mesjid Ubudiyah
+hp0,mx6,s,KMAP (mushola)
+hey,mvt,u,Meunasah
+hms,mzy,s,Mushola

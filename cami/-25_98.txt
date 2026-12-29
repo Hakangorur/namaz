@@ -1,0 +1,13 @@
+ger,msm,m,Mosquée Chadouli
+gas,mn1,m,Grande Mosquée de Bambao
+ege,mpu,m,Mosquée Masjid al Noor NOROR Scama
+gzw,n4n,m,Mosquée Lazaret Nord
+gbf,mk4,u,
+gn0,mk8,m,Masjid Hanafi
+gg2,mg7,m,Mosquée Arabe
+gye,mgt,u,
+fo7,ma3,u,Zanatany
+gz1,mnk,u,Centre islamique de Diego Suarez
+gaw,mn2,u,
+gye,mgt,m,
+gdp,mnk,m,Mosquée Ajoujou

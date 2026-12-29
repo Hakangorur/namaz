@@ -1,0 +1,84 @@
+ni3,13s,u,
+5ej,rib,u,
+30e,x07,m,Mosquée de Tonokhouré
+4ex,wmt,m,Mosquée de Wondima
+5th,z4v,m,Mosquée de Gbomilo
+3y3,zq6,m,Mosquée de Salifouyah
+ss,zaj,m,Mosquée de Diforeyah
+1ek,zan,m,Mosquée de Darakhouli
+33p,vhp,m,Mosquée de Amarya
+3xl,rfk,m,Mosquée de Momokale
+4e6,s59,m,Mosquée de Tanene
+3ry,sne,m,Mosquée de Tayiré
+3j2,ssl,m,Mosquée de Salia
+1bz,qd9,m,Mosquée de Madina
+5v,uha,m,Mosquée de Kondekhouré
+2c3,roy,m,Mosquée de Sirakhataya
+1jy,se9,m,Mosquée de Souleymania
+gep,7ch,u,
+gk8,72d,u,
+gxn,6rl,u,
+h9r,4gg,u,
+hbe,384,u,
+hr6,4ve,u,
+mof,fow,u,
+mxy,g4h,u,
+pau,ttq,u,
+pqf,l9t,u,
+puc,rty,u,
+qan,ra5,u,
+ryb,wh1,u,
+v70,11ff,u,
+pt5,kt1,u,
+mhq,f3z,u,
+plr,k0m,u,
+nc4,gow,u,
+ezg,9i,u,
+m95,60,u,
+pd5,1gy,u,
+t66,15e,u,
+pw8,12u,u,
+qmh,z5,u,
+oex,rj,u,
+ezb,920,m,Mosquée El Hadj Ousmane Cissé
+fxy,6hh,u,
+owd,1q7,u,
+rwk,16j,u,
+r1w,wi,u,
+opv,220,u,
+n1m,547,u,
+fkt,apa,u,
+fhc,1lq,u,
+7pi,y9o,m,
+10,vx4,m,Mosquée de Wondima
+2at,116f,m,Mosquée de Bassia centre
+2k2,zo1,m,Mosquée de Feindemodia
+4jr,11q0,m,Mosquée de Kolongaya
+3fw,gje,u,
+hm5,11c,m,
+hsv,59q,m,
+c6f,8un,m,
+mb1,eum,m,
+fn5,46,m,
+gkd,59,m,
+go7,1cj,m,
+fze,4n,m,
+fzu,b1,m,
+g1e,ng,m,
+hvl,1ur,m,
+i2v,1xc,m,
+h0e,1it,m,
+gcy,tj,m,
+h7t,1w5,m,
+g5n,8za,m,
+fvt,8wh,m,Mosquée Centrale de Coyah
+g7f,84t,m,
+m6t,152,m,
+jt3,8w,m,
+lc4,qd,m,
+jx8,ic,m,
+lki,vo,m,
+oex,ri,m,
+k3g,1e3,u,
+lx9,e3b,u,
+pcd,j5z,u,

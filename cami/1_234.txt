@@ -1,0 +1,12 @@
+74k,nex,m,
+bpr,kcm,m,Masjid Jami Al-Ghoutsi
+2lc,11np,s,Musholla
+2bj,11je,m,Masjid Nurul Iman
+1u2,12hy,m,Masjid Ar-Rahman
+s38,gq6,m,Masjid Baiturrahman
+a3x,n1g,m,Masjid Al-Muhajirin
+8rt,lqu,s,Musholla Darul Khoirod
+d6o,nri,u,GPIB Jemaat Pelita Kasih
+d6k,nnf,m,Masjid Al-Ikhsan
+blk,k7t,m,Masjid Nurul Islam
+bpt,kcy,m,Masjid Jami Al Ghautsi

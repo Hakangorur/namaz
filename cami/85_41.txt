@@ -1,0 +1,82 @@
+98v,5hp,m,Xhamia e Qytetit||City Mosque
+508,vea,m,Xhamia Komoran
+xu1,yh4,u,Gjamija e Mazhiqit
+opu,1033,m,Xhamia Karamanli
+ob9,105j,u,
+cca,11z9,u,
+8zr,ri8,u,
+br8,xy8,u,
+cpy,vxw,u,
+lzn,88y,m,xhami||mosque
+m1o,zm9,u,
+ps2,vel,m,Xhamia e Pantines
+tbp,z8h,u,
+s33,y1c,u,
+o90,112j,u,
+fks,n1r,m,Xhamia e Morines
+swz,r2m,m,Xhamia e Tavnikut
+meu,m4n,m,Xhamia Klinë e Epërme
+l02,10ek,m,Xhamia e Reznikut
+oba,105n,m,Xhamia Martirët e Lirisë
+ora,zsa,m,Xhamia Gazi Ali Beg
+qt7,y6i,m,Xhamia Dobërllugës
+vz5,st6,m,
+pjz,10mf,m,Xhamia
+pjj,11ht,m,Xhamia Begaj
+xo2,umu,m,
+tzz,tq3,m,
+boz,jpd,m,Xhamia Plluzhinë
+8uy,lp2,m,
+akk,mhj,m,Xhamia e Fshatit Abri e Eperme
+4gg,kqj,m,
+5q6,jpc,m,
+tbp,z8n,m,Xhamia e Pasomës
+s35,y1c,m,Xhamia Smrekonicës
+kte,xvx,m,Xhamia "NUR"
+nsm,yfp,m,Xhamia Bukosh
+rpe,yzr,m,Xhamia Bajskë
+o8w,112g,u,
+swq,r2q,u,
+ns7,5yf,m,
+st2,mwz,m,
+qip,mzt,m,
+vr0,uub,m,
+11zz,v84,m,
+yjy,s2u,m,
+yuf,zy2,m,Xhamia ne Bare||Mosque in Bare
+v4t,yvy,m,
+1ke,i27,m,
+eck,kxe,m,Muharrem Ahmeti
+i0m,lh5,m,Xhamia e Llaushës
+npk,o78,u,
+jj9,1265,m,Xhamia e Mihaliqit
+tu1,sck,m,Bajram Pasha Isa Beg
+tmp,s5x,m,Xhamia e Haxhi Veselit
+tkl,slb,m,Xhamia e Bajrit
+5c,w4j,m,Xhamia Dëshmorët e Shalës
+3vg,tsi,m,Xhamia
+tte,rpv,u,
+mzb,11z4,m,Xhamia e Nedakocit
+t6h,pck,m,Xhamia e Fshatit Gushavc
+rky,poh,u,
+s1a,r8o,u,
+sge,sdc,m,Xhamia
+jj5,126b,u,
+j5g,mry,m,Xhamia e Skënderajit
+ovh,zws,m,Xhamia e Qytetit
+6wh,dnh,u,
+3ru,gu5,u,
+98r,5ht,m,Xhamia e Qytetit Klinë||City Mosque
+ttp,qwh,u,
+c2r,qrc,u,
+7ke,uai,u,
+81r,xgx,u,
+ba3,smc,u,
+9x3,v6g,u,
+s77,woi,m,Xhamia e Kçiqit
+2t9,jmb,m,
+v2m,kz9,m,Xhamia e Çabrës
+lzi,89h,u,
+3hj,pnv,m,Džamija Orlate
+pz9,zbv,m,Xhamia e Hairetit
+l04,10el,m,

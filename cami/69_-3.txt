@@ -1,0 +1,128 @@
+v6q,101a,m,مسجد الحسن بن علي
+vht,g88,u,
+sly,e22,u,
+sy0,dm5,m,Mosquée Bilal|مسجد بلال
+tpv,el8,m,Mosquée Madrassa
+yxz,ah7,m,Vieille mosquée
+a5u,cpc,u,
+sue,a8q,m,Mosquée El Houda
+d8l,i97,u,
+rz9,7l3,m,Mosquée Ibn Rochd;مسجد ابن رشد|مسجد ابن رشد
+rps,7do,s,مصلى
+yjg,ad5,m,مسجد عثمان بن عفان||Othman Ibn Affane Mosque
+wka,bag,m,Mosquée Abou Abbes Ahmed El Ouancharissi;مسجد أبو عباس أحمد الونشريسي|مسجد أبو عباس أحمد الونشريسي
+rb2,f0y,m,Mosquée El Mafrouche|مسجد المفروش
+r87,g4f,m,mosque el mafrouche مسجد المفروش|مسجد المفروش|mosque el mefrouche
+plk,e5d,m,Mosque Idris 2 مسجد ادريس الثاني|مسجد ادريس الثاني|Mosque idris 2
+nrh,cs7,u,
+trg,ats,m,mosque el Badr مسجد البدر|مسجد البدر
+ty2,a6n,m,mosque mouadh ben djabel مسجد معاذ ابن جبل
+tm4,bpx,m,Mosque billal ibn rabah مسجد بلال ابن رباح|مسجد بلال ابن رباح
+bqy,e30,u,
+tlx,eml,m,الجامع الكبير|المسجد الكبير|Great mosque
+vmx,e0u,m,Mosquée Aïcha Oum El Mouminin;جامع عائشة أم المؤمنين|جامع عائشة أم المؤمنين
+tbs,feb,m,Mosquée Sidi Es Senoussi مسجد سيدي السنوسي|مسجد سيدي السنوسي
+t88,dvb,m,Mosquée Abou Abdallah Tilimçani;مسجد أبوعبد الله التلمساني|مسجد أبوعبد الله التلمساني
+tft,csd,m,مسجد الإمام علي
+vei,dp2,m,
+vem,dnv,m,
+vfa,do3,m,
+vrj,dlt,m,
+11o3,oqo,u,
+sbi,o83,m,Talha ibn Ubayd Allah Mosque|مسجد طلحة بن عبيد الله
+sua,s7q,u,
+t2t,jfq,u,
+xy9,gee,u,
+xal,len,u,
+sws,fzv,m,مسجد صلاح الدين الأيوبي
+rw9,ce8,u,
+sfr,cmo,m,مسجد منصورة
+sg7,5yn,u,
+r03,4va,u,
+s3y,4ka,u,
+qiq,1z5,u,
+12bo,m2s,u,
+11d4,l96,u,
+z4d,gck,u,
+z0x,as1,m,Mosquée Imam Malek
+skk,elm,m,Mosquée Abi Moussa El Ach'ari;مسجد أبي موسى الأشعري|مسجد أبي موسى الأشعري
+stl,fjz,u,
+mru,b4y,u,
+mz3,ar2,m,Mosquée An-Nour|مسجد النور
+nlk,82w,m,Mosquée de Frawna
+lmf,63s,u,
+fq3,9ih,m,مسجد بلال بن رباح
+s9u,8j3,u,
+tni,drs,m,Mosquée Omar bin Abdul Aziz
+t1z,eqx,m,Mosquée Abou Oubaida;مسجد ابو عبيدة ابن الجراح|مسجد ابو عبيدة ابن الجراح
+ts6,d3l,m,Mosquée Cheikh Ibn Achir;مسجد الشيخ ابن عاشر|مسجد الشيخ ابن عاشر
+x1i,ab5,u,
+tnd,erb,m,Mosquée Al-Chorfa|جامع الشرفة
+wru,dax,m,مسجد أبي ذر الغفاري
+tf3,eeh,m,Mosquée Ouled el-Imam;مسجد أولاد الإمام|مسجد أولاد الإمام
+vqi,bln,m,مسجد فاطمة الزهراء
+wk0,c8e,m,Mosquée Mohamed Ben Abdelkrim El Maghili;مسجد محمد بن عبد الكريم المغيلي|مسجد محمد بن عبد الكريم المغيلي
+xih,grj,u,
+xkh,gbr,m,مسجد عمار بن ياسر
+xkj,gbq,m,
+ybh,gnw,m,Mosquée Aïcha Oum El Mouminin;مسجد عائشة أم المؤمنين|مسجد عائشة أم المؤمنين
+yib,gng,u,
+yih,gng,m,
+z0q,fvn,m,مسجد زيد بن ثابت
+tjl,ek7,m,Musée Sidi Bellahsen;متحف سيدي أبي الحسن التنسي|متحف سيدي أبي الحسن التنسي
+vbm,zpw,m,Mosquée El atique Chiekh Daoudi;المسجد العتيق الشيخ الداودي|المسجد العتيق الشيخ الداودي
+vbp,zpr,m,
+vbw,e30,u,
+tte,ewv,m,Mosquée Bab Zir|مسجد باب زير
+x87,dld,m,Mosquée Selman El Farissi
+xk4,dg0,u,
+dn4,40c,m,مسجد تافسرة|مسجد عبد الله ابن جعفر
+z3d,lgf,u,
+sg2,dck,m,مسجد النور
+t94,k0u,m,|مسجد الشيخ أحمد بوعروق
+szq,atl,m,Mosquée Bouhennak
+wwz,cv6,m,Mosquée Ahmed El Basiri
+vem,doo,m,مسجد موسى بن نصير
+syy,kie,m,
+v0g,lat,u,
+vyr,g59,m,Mosquée Salah Eddine El Ayoubi;مسجد صلاح الدين الايوبي|مسجد صلاح الدين الايوبي
+smv,dr4,u,Abi-ther-al-ghiffari
+sp5,e02,m,مسجد المصلى
+sog,dsz,u,Zaoui Abi-el-hassan-chadouli
+vrd,dl6,m,مسجد النور
+tbg,d4q,m,Mosquée El Moussalla
+uic,d0c,m,Mosquée Hamza Ben Abdelmottaleb (El Dalia);مسجد حمزة بن عبد المطلب الدالية|مسجد حمزة بن عبد المطلب الدالية
+vp5,c4d,m,مسجد حمزة ابن عبد المطلب
+u3c,ec3,m,Mosquée de Sidi Said
+u43,d5v,m,مسجد ابن أبي زيد القيرواني
+to2,drs,m,
+tfz,ek5,m,Mosquée Sidi Brahim El Masmoudi;مسجد سيدي إبراهيم المصمودي|مسجد سيدي إبراهيم المصمودي
+wlh,fqc,m,مسجد عقبة ابن نافع
+wmt,f6s,m,مسجد عثمان بن عفان
+wgb,g7m,m,مسجد عبد الله بن مسعود
+ark,dap,m,المسجد الكبير
+b5c,dfq,m,مسجد سعد بن أبي وقاص
+bk1,dgb,m,مسجد عبد المؤمن بن علي
+tqk,ejp,u,Dar el-Hadith|دار الحديث
+w9l,fb4,s,Salle de priére
+u0w,fcu,m,Nouvelle Mosquée d'Agadir مسجد أكادير الجديد ⵜⴰⵎⵣⴳⵉⴷⴰ ⵜⴰⵎⴰⵢⵏⵓⵜ ⵏ ⴰⴳⴰⴷⵉⵔ|مسجد أكادير الجديد
+u2h,fid,u,Zaouia Sidi Hammou زاوية سيدي حمو ⵣⵣⴰⵡⵉⵜ ⵏ ⵙⵉⴷⵉ ⵃⴰⵎⵎⵓ|زاوية سيدي حمو
+tcw,epd,m,Mosquée d'El Mechouar|مسجد المشور
+t5j,g8k,m,Mosquée Sidi Boumediene مسجد سيدي بومدين ⵜⴰⵎⵣⴳⵉⴷⴰ ⵏ ⵙⵉⴷⵉ ⴱⵓⵎⴷⵢⴻⵏ|مسجد سيدي بومدين
+uij,do9,m,Mosquée les oliviers
+txv,etj,m,Mosquée Sidi El Haloui مسجد سيدي الحلوي ⵜⴰⵎⵣⴳⵉⴷⴰ ⵏ ⵙⵉⴷⵉ ⵍⵃⴰⵍⵡⵉ|مسجد سيدي الحلوي
+tvk,ez2,m,Mosquée Sidi Lahcen مسجد سيدي لحسن ⵜⴰⵎⵣⴳⵉⴷⴰ ⵏ ⵙⵉⴷⵉ ⵍⴰⵃⵙⴻⵏ|مسجد سيدي لحسن
+tre,eps,m,Mosquée Sidi El Yeddoun|مسجد سيدي اليدون
+tpo,erz,m,Mosquée des Chorfas جامع الشرفاء ⵊⴰⵎⴰⵄ ⵛⵓⵕⴼⴰ|جامع الشرفاء
+tol,ets,m,Mosquée Sidi Snouci|مسجد سيدي السنوسي
+tmd,ey0,m,Mosquée Sidi El Kalai مسجد سيدي القلعيⵜ ⴰⵎⵣⴳⵉⴷⴰ ⵙⵉⴷⵉ ⵇⴰⵍⵄⵉ|مسجد سيدي القلعي
+tme,ew1,m,Mosquée Lalla Reya مسجد لالة رية ⵜⴰⵎⵣⴳⵉⴷⴰ ⵍⴰⵍⵍⴰ ⵔⴻⵢⵢⴰ|مسجد لالة رية
+thf,eyp,m,Mosquée Sidi Ouazzen - مسجد سيدي وزان -ⵜⴰⵎⵣⴳⵉⴷⴰ ⵙⵉⴷⵉ ⵡⴰⵣⵣⴰⵏ|مسجد سيدي وزان
+zv7,a7,m,Mosquée Al-Houda|مسجد الهدى
+zjp,5u,u,
+uri,iaj,m,Mosquée Taha|مسجد طه
+uus,h8b,m,مسجد الإمام مالك
+zn0,auu,m,
+tq5,etx,m,Mosquée Lalla Gheriba مسجد لالة غريبة ⵜⴰⵎⵣⴳⵉⴷⴰ ⵍⴰⵍⵍⴰ ⵖⵔⵉⴱⴰ|مسجد لالة غريبة
+tt6,erw,m,Mosquée Sidi Eldjebbar|مسجد سيدي الجبار
+rfs,5m5,m,

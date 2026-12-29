@@ -1,0 +1,32 @@
+t4t,yhv,m,Aribi-Desi Mosque
+w77,v0w,m,Bodija Mosque
+svp,u96,m,Oni Kuku Mosque
+st5,uaw,u,
+spk,udy,m,Pelusheriki Mosque
+sw6,ucy,u,
+swa,uet,m,Ibi Ose Iba Oluyole Mosque
+sv4,um9,m,Ibadan Central Mosque Multi purpose Hall
+rpn,vuh,m,Central Mosque, Odinjo.
+rva,voe,m,Ola Igbo Ola Anobi Central Mosque
+uxi,tvd,m,sabo central mosque
+trm,p2s,u,
+t0v,ufq,u,
+szb,tv1,u,
+sxh,un5,m,Mapo Central Mosque
+svb,uqb,u,
+t70,v57,u,
+sd8,uqe,m,Robitat Mosque
+tda,uec,m,Salami Agbaje Central Mosque,Ayeye
+xvj,zep,m,Alasalatu Irorun Oluwa Central Mosque
+trt,vc1,m,Opeloyeru Mosque
+xfl,11ab,m,Central Mosque
+wym,xtj,m,Central Mosque
+wbe,xgj,m,Islamic High School Mosque
+v4q,xas,m,Arisekola Mosque
+rgr,ppw,m,Elebu Junction Mosque
+suy,umu,m,Ibadan Central Mosque|مسجد إبادان المركزي
+yim,urt,m,UI's Mosque
+yie,usw,m,UI's Mosque
+yhs,uta,m,UI's Mosque
+v6v,v5x,m,UCH Mosque
+tgf,u6s,m,Ori Eru Central Mosque

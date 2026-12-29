@@ -1,0 +1,42 @@
+cez,zlm,m,مسجد مطلق الحربي||Mutlaq Al-Harbi Mosque
+c8e,y1c,m,جامع الإيمان||Al-Iman Mosque
+emb,7s8,m,مسجد حورة، حجة، الجامع الكبير حجة (جامع حورة)||Hawrah Mosque, Hajjah, the Great Mosque of Hajjah (Hawrah Mosque)
+crt,z98,m,جامع الصديق||Al-Siddiq Mosque
+clp,zdg,m,جامع الرحمن||Al-Rahman Mosque
+cra,yk3,m,جامع الحسين||Al-Hussein Mosque
+ciq,ysg,m,جامع رعناء||Ra'na Mosque
+bxe,ye0,m,جامع السعيد||Al-Saeed Mosque
+c3a,ydj,m,جامع العدل||Al-Adl Mosque
+c4f,ybf,m,جامع السلام||Al-Salam Mosque
+11ut,zfn,u,
+xhj,sbv,m,مسجد بيت الحومري
+cp3,zhd,m,مسجد داوود
+m3j,o95,m,جامع المعزاب
+l2v,o5g,m,جامع السودي
+m4u,om8,u,سافعه
+ky4,ogu,u,وقف الشيخ عبدالله منصر حزام
+lj3,p2k,m,جامع الولي
+m2v,ohz,m,جامع قفلة أل خزام
+f20,8h2,m,جامع الشهيد أحمد العربة||Martyr Ahmed Al-Araba Mosque
+f08,88c,m,جامع الشهيد حسين الأحمر||Martyr Hussein Al-Ahmar Mosque
+gm9,h1q,u,
+hea,9av,u,
+11dn,ynu,m,مسجد الخير||Al-Khair Mosque
+onu,11tq,m,جامع الإيمان||Albrar mosque
+mr,xjs,u,
+126c,yv2,m,جامع
+12fx,yre,m,جامع
+12db,z2c,m,جامع
+116z,ziw,m,جامع
+113q,z28,m,مسجد
+12kb,y7x,m,مسجد
+11sd,ypp,m,جامع الشيخ عبدالله بن حسين الاحمر||Sheikh Abdullah bin Hussein Al-Ahmar Mosque
+11hs,yv8,m,جامع شويط||Shwait Mosque
+11gt,yq0,m,جامع التقوى||Al-Taqwa Mosque
+11jg,ykh,m,جامع
+11r3,yi3,m,جامع
+11qk,z2n,m,جامع
+11jt,zqg,m,جامع الرحمن||Al-Rahman Mosque
+bce,yvb,m,جامع
+5kc,uzz,m,
+cmk,yai,m,الجامع الكبير بعمران||The Great Mosque of Amran

@@ -1,0 +1,16 @@
+11ze,tbi,m,Jumma Masjid
+11vl,shx,m,Jumma Masjid
+11u1,4jv,m,Jamiya Masjid
+1082,w4l,m,Jamiya Mosque Desangi
+wzz,i4q,m,Huda Masjid
+ojl,4zs,m,Makkah Masjid
+obf,511,m,Jamia Masjid
+oa7,5cu,m,Madina Masjid
+o9p,531,m,Noorani Masjid
+o24,5ky,m,Aqsa Masjid
+nww,5mj,m,Arfat Masjid
+khm,bmi,m,Masjid E Abubakar Siddiq
+j1f,xn4,m,Jamiya Masjid Honnalli
+fiz,pga,m,Madeena Masjid Hunshyal
+dfp,nqq,m,Madina Masjid Kalkeri
+65l,m8c,m,Jamiya Masjid Tumbgi

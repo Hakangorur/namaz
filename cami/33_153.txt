@@ -1,0 +1,45 @@
+7xa,tja,m,Dargha
+5v1,pzr,m,Masjid
+5w9,qx0,m,Masjid
+7wh,tk8,m,Masjid
+a3i,r83,m,Masjid
+a4d,r5t,m,Masjid
+fum,qn2,u,Ismail Dargha
+3hd,t85,m,Masjid
+2zo,stj,m,Masjid
+ed,vq9,u,
+c0,vv8,u,
+nck,l8x,u,
+a4t,w3l,u,
+qp6,12au,u,
+4ko,vt8,m,Masjid
+44p,x64,m,Masjid
+tw,xfn,m,Masjid
+i9q,j3o,u,Anwari Mustaf Darga
+i7k,is4,u,Dargha
+i6h,ipd,m,Jamia Masjid
+665,wtl,m,Masjid
+5h4,129x,u,Dargha
+xyl,icu,m,Jamiya Masjid
+vjr,fdp,m,Jamia Masjid
+rfx,2lu,m,Jamia Masjid
+r6t,26k,m,Madina Masjid
+hiy,vn0,m,Mustafa Masjid
+hda,iru,m,Masjid-e-ilahi
+fo9,qer,m,Madeena Masjid
+fgo,qlc,m,Muhammadi Masjid
+fdj,ql6,m,Madeena Masjid
+f8b,qgf,m,Al-huda Masjid
+f6t,qj0,m,Mustafa Masjid
+f03,qas,m,Jamiya Masjid
+ezx,qg3,m,Masjid-e-zaina
+ewy,qog,m,Masjid-e-ummar Farooq
+355,n7b,m,Jamia Masjid
+2mv,kn9,m,Madina Masjid
+2jc,m2j,m,Masjid-e-iqra
+2ij,l5o,m,Masjid-e-hasan (ahmadiyya Masjid)
+2ho,kx6,m,Jamiya Masjid
+2gh,ktd,m,Masjid-e-rahman
+2fg,l97,m,Ayesha Masjid
+2fd,l23,m,Makkah Masjid
+1p0,f3t,m,Alamgiri Masjid

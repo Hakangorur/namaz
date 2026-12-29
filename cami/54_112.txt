@@ -1,0 +1,71 @@
+dde,ke2,u,
+mjf,kzl,u,
+p99,93p,u,زیارت سید سلیمان||Ziyarat Seyed Soleyman
+s6g,5s1,u,زیارت سید عبدالجلیل||Zyarat seyed abdol jalil
+a4t,3yq,u,
+uvd,aye,u,قدمگاه
+10ak,82b,u,قدمگاه امیر
+f6o,lu9,m,مسجد محمد رسول الله منبر ملا احمد
+7hk,z0c,m,مسجد جامع هرمز||Hormuz Grand Mosque
+evg,pvf,m,مسجد امام شهدا
+fyd,oqm,m,مسجد مولود کعبه
+f5c,qku,m,مسجد الغدیر
+rjj,yqp,m,مسجد صاحب الزمان
+fkr,neb,m,مسجد ابا عبدالله الحسین
+kh3,upw,u,
+7ck,yr9,m,مسجد
+e3j,mwd,m,مسجد صوفی
+ea4,mya,u,ستاد اقامه نماز
+e7v,ncq,m,مسجد خوری خواجه عطا-محل برگزاری نماز جمعه
+ean,nyj,m,مسجد فاروق اعظم
+fdn,lmr,m,مسجد صاحب الزمان
+fq3,mdq,m,مسجد حمزه
+f8u,mfj,m,مسجد امام حسین
+eqr,l2b,m,مسجد صاحب الزمان
+oyx,k3q,u,
+fz0,r62,m,مسجد مهدی موعود
+d34,gpn,m,مسجد چهارده معصوم
+q32,akw,u,زیارت||Ziyarat
+pj6,dk8,u,قدمگاه ابولفضل||Qadamgah Abolfazl
+p97,93x,u,زیارت سید سلیمان||Ziyarat Seyed Soleyman
+en9,n95,m,
+gt1,opp,m,edited by Salimm مسجد سجادیه
+lcv,b40,m,مسجد امام علی
+emx,mdu,m,مسجد قدس
+du2,lbk,m,مسجد ناصری||Naseri Mosque
+due,lkq,m,مسجد کوفه
+dts,lti,m,مسجد علی ابن ابی طالب
+h05,pfu,u,
+ebf,mqx,m,مسجد جامع بندرعباس
+kte,xvd,u,
+dsl,l4u,m,مَسجِد عتیق
+g0x,pu7,m,مسجد
+fbw,nnn,m,مسجد مهدی موعود
+e8n,lxz,m,مسجد فاطمیه
+u22,yls,m,مسجد
+doa,l81,m,مسجد جامع اهل سنت
+gc3,os5,m,مسجد امام حسن مجتبی
+fma,iia,m,مسجد پیامبر اعظم
+eu8,q49,u,حسینه حضرت ابوالفضل
+hrk,r7y,m,مسجد صاحب الزمان
+gai,pid,m,مسجد حضرت قائم
+dzv,n7p,u,حسینیه مهدی موعود
+fwe,nt3,m,مسجد قمر بنی هاشم
+dab,hu9,m,مسجد جامع شهرک امام
+dzv,kpu,m,مسجد بلال
+cx1,iv8,m,مسجد ملا محمود
+ezb,iuz,m,مسجد
+eho,kfc,u,
+e59,mq3,m,مسجد نبی اکرم||Nabi Akram mosque
+fu4,ny8,m,مسجد علی ابن موسی الرضا
+get,r0u,m,مسجد مالک اشتر
+fhp,ktm,m,مسجد
+dl2,kv7,m,مسجد صحراباغی
+dpq,ky2,m,مسجد گله داری
+gc1,o48,m,مسجد امام محمدباقر علیه السلام
+elk,jaa,m,مسجد امام رضا
+eeq,lkr,u,حسینیه امام جعفر صادق
+fa0,m1y,m,حسینیه کوثر
+f6r,lu6,m,مسجد محمد رسول الله
+f3a,mn1,m,مسجد امام علی
+8n5,4wa,m,مسجد پیامبر اعظم

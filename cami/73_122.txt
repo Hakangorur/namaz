@@ -1,0 +1,10 @@
+2sv,cm8,m,مسجد جامع سرخس
+3k1,bv3,u,
+22n,bxn,m,مسجد امام حسن مجتبى(هیأت نیشابوریان مقیم سرخس)
+47q,c81,m,مسجد فاطمه الزهرا
+2ax,c1a,m,مهدیه سرخس
+1yw,g5a,m,Sarahs Baba Metjidi||Sarahs Baba Mosque
+13d,hx8,u,Abul Fazl Mausoleum
+16x,igy,u,Gylyçly Japar Baba
+14s,glm,u,Halypa Baba Mausoleum
+3hs,cq1,m,مصلی سرخس

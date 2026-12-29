@@ -1,0 +1,11 @@
+tzg,job,m,مسجد
+tfi,l81,m,مسجد النور||Al noor Mosque
+xnv,zcz,m,مسجد اشميخ||Mosque
+v3k,esj,m,مسجد اسنينة||Mosque
+m0m,aij,u,
+tqk,ifa,u,
+tzb,jog,u,
+urm,hm4,u,
+w25,119s,u,
+tfl,l84,u,
+tpz,kpj,u,

@@ -1,0 +1,50 @@
+12d3,jfm,m,Sirkeli Maahllesi Camii
+zza,10hk,m,Ulu Camii
+116v,rrg,m,
+11az,rut,m,
+a27,32u,m,Adalı Mahallesi Camii
+eyu,2zs,m,Kaldırım Mahallesi Yeni Camii
+j5a,591,m,Kuzupınarı Mahallesi Tahriye Camii
+klk,53b,m,Karahüseyinler Cami
+ku6,4r8,m,Hacı Müminler Camii
+o1o,4k3,m,Belören Mahallesi
+p41,5nl,m,Çatalpınar Mahallesi Camii
+qj9,7ts,m,Gökvelioğlu Mahallesi Camii
+srp,979,m,Kaşlıca Mahallesi Camii
+11m9,g7n,m,Çokçapınar Mahallesi Camii
+h6j,220,m,Göbekören Camii
+oh0,83k,m,Akpınar Mahallesi Camii
+sul,540,m,Büyükkapılı Mahallesi Camii
+vl5,52x,m,Abdioğlu Mahallesi Camii
+10v3,vqa,m,Aydınlar Mahallesi Camii
+t9p,kf9,m,Doruk Mahallesi Camii
+wke,gv7,m,İsalı Mahallesi Camii
+u63,d3x,m,Gündoğan Mahallesi Camii
+yoq,k9m,m,Yeniköynazımbey Mahallesi Camii
+12ck,z7,m,Müminli Mahallesi Camii
+tor,wrs,m,Botaş Tesisleri Camii
+107l,6zo,m,Hacı Oğuz Camii
+11pi,rf,m,Kükkçüler - Yürekli Mahallesi Camii
+11e2,1c5,m,Kürkcüler - Dağcı Mahallesi Camii
+128h,zok,m,Selimiye Mahallesi Camii
+10le,5dr,m,Suluca - Acıdere Mahallesi Camii
+10ya,4le,m,Suluca Mahallesi TOKİ Camii
+szy,uf8,m,Gölovası Mahallesi Camii
+ssa,phv,m,Şehit Bekir Can Hereklioğlu Camii
+qpn,bl4,m,Çelemli Köy Camii
+wk3,ts9,m,Kurtkulağı Mahallesi Camii
+zik,9t8,m,Eski Misis Camii
+lpr,cg3,m,Haylazlı Mahallesi Camii
+mvn,ej0,m,Ayvalık Mahallesi Camii
+nzz,ih4,m,Zeytinbeli Camii
+yx4,9pb,m,Geçitli Mahallesi Camii
+kne,mjg,m,Merkez Camii
+lmh,mwm,m,Aydın Camii
+kt7,luo,m,Ören Mahallesi Camii
+103z,104e,m,Sarımazı Mahallesi Camii
+10np,www,m,Sağırlar Mahallesi Camii
+u8f,yjd,m,İncirli Camii
+x2z,x1x,m,Kurtpınarı Mahallesi Camii
+10f6,10re,m,Sarımazı Yeni Camii
+zqu,1080,m,Sarımazı Yeni Camii
+10mt,17z,m,Şehit Savcı Mehmet Selim Kiraz Cami

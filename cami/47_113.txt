@@ -1,0 +1,52 @@
+8hr,2pp,u,
+522,22c,u,
+om,556,u,
+1nm,3si,u,
+29r,3ss,u,
+4fa,2gz,u,
+5hu,20x,u,
+6lc,3ap,u,
+9d7,1on,u,
+11km,22a,u,
+ttm,303,u,
+vly,451,u,
+f0d,8i,u,
+f0a,qo,m,مسجد النخل
+fdb,ra,m,المسجد الجامع
+gsg,tt,m,مسجد كثاب
+11jc,1fo,u,
+7o4,3bl,u,
+72y,401,u,
+b2y,18,u,
+11wg,bpa,m,جامع شيده
+wfa,444,u,
+puq,62f,u,
+pj7,6so,u,
+9c,rq8,u,
+1a,r4k,u,
+f0p,7t,m,
+f0j,8m,u,
+wi0,11wa,u,
+b8r,9vz,m,مسجد الرق
+b86,acs,m,جامع الحمد
+be1,aya,m,مسجد سلمان الفارسي
+bkr,bfa,s,مصلى العيد ظاهر الفوارس
+bn9,biu,m,مسجد الشوعة
+b58,aq8,s,مصلى العيد سابقا
+amu,8s4,u,
+bjq,aqm,u,
+8s4,9xc,u,
+b94,b3d,m,مسجد العلم
+b7z,as6,u,
+7kg,aac,u,
+68t,aqv,u,
+6es,b2n,u,
+629,azq,u,
+6vh,5yu,m,مسجد ظاهر الفوارس
+5n4,aop,m,مسجد المحيول
+me5,s6n,m,جامع الليهبان
+mlv,syc,m,مسجد الخمرة
+knr,qsr,m,مسجد
+ko5,qx2,m,مسجد
+65a,amv,u,
+9sg,mx,u,

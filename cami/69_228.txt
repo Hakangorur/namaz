@@ -1,0 +1,9 @@
+msp,r47,m,文殊寺街清真寺||Wenshu Mosque
+mqs,rmq,m,开封东大寺||Kaifeng East Mosque
+n2g,ptc,u,西大寺
+n3a,pt1,u,西皮渠清真女寺
+89g,jy6,m,朱仙镇清真寺||Zhuxian Town Mosque
+hj7,1aa,u,中牟县西关清真寺||Zhongmu Xiguan County
+obo,rrs,m,北清真寺||North Mosque
+mwx,rt8,m,王家胡同清真寺||Wangjia Hutong Mosque
+mn9,r0o,m,善义堂清真寺||Shanyitang Mosque

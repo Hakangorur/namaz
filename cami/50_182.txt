@@ -1,0 +1,50 @@
+8p7,jxc,u,
+8cw,js3,m,Menjargaon Jami Mosque
+89v,jjy,m,Balijuri Noyahati Mosque
+8hv,it2,m,Kandarpara Jami Mosque
+8ls,hvt,m,Fajilpur Jami Mosque
+8y0,hf9,m,Mahtabpur Poschim Para Jami Mosque
+8yd,h5v,m,Firijpur Jami Mosque
+8qj,h07,m,Dokkhinkul Poschimhati Jami Mosque
+7ro,hm2,m,Hosenpur Jami Mosque
+7iw,iix,m,Patari Jami Mosque
+7er,hzx,m,Lohacura Jami Mosque
+86h,gng,m,KashPara Jami Mosque
+8c2,g3b,m,Rosulpur purbo Para Jami Mosque
+8cv,fxz,m,Rosulpur Jami Mosque
+8dh,fn0,m,Rosulpur Jami Mosque
+8co,fbf,m,Tukar Goan Jami Mosque
+7j5,e3g,m,Borodol Notun Hati Jami Mosque
+91z,diy,m,Borodol Notun Para Kola Hati Jami Mosque
+ah9,f1i,m,Kukur Kandi Puraton Hati Jami Mosque
+afu,fq3,u,Pagol Pur Eid Gha Math
+ab1,frw,m,Pagol Pur Jami Mosque
+eba,eev,m,Koukandi Bazar Jami Mosque
+e7y,drl,u,Chaturvuz Gram ar Jami Moszid
+d64,f66,m,Holhaliya Purbo Para Jami Mosque
+d51,eme,m,Koukandi Jami Mosque
+czz,cwe,m,Kamarkandi Jami Mosque
+cgs,df3,m,Kamarkandi Jami Mosque
+a0z,dno,u,
+dew,cwy,m,Ladarbon Jami Mosque
+8kd,jgg,m,Balijuri Purbopara Jami Mosque
+9cr,h4p,u,Mahtabpur Eidgah Ground
+cc7,afh,m,Noyabondo Jami Mosque
+2x9,dm0,m,Ramjibonpur Jame Mosque
+354,b2g,m,Shaher Nogor Jame Mosque
+74d,8jf,m,Patabuka Notun Para Jame Mosque
+76v,89k,m,Patabuka Jame Mosque
+6pv,4hn,m,Durlobpur Jame Mosque
+7m7,4bx,m,Mahmud pur puran Jame Mosque
+7oc,4hu,m,Mahbub pur Jame Mosque
+8hr,it2,m,Kandarpara Jami Mosque
+3lg,u1x,m,Police Lines Jame Masjid
+3xc,tzi,u,Mallikpur Jame Mosjid
+4cw,u0o,m,Mallikpur Upazilla Complex Masjid
+59d,uji,m,Jamtola Jame Mosque
+3s,i9b,m,Jamalganj Jame Mosque
+6e,ih1,m,Sachnabazar mosque
+303,qea,m,Gowrarang Jame Masjid
+2d6,rpe,m,Tuker Bazar Jame Masjid
+dwa,edx,u,Koukandi Eidgha Math
+74d,8jd,m,Patabuka Notun Para Jame Mosque

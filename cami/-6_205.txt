@@ -1,0 +1,16 @@
+sqa,nju,m,Masjid Taqwa
+yu6,h5b,m,Nurul Huda
+lnd,vr6,m,Masjid Al-Karimah
+ph2,rpk,m,Masjid Al-Barokah
+qow,ujf,m,Masjid Al-Barokah
+mut,xx9,m,
+k2g,txy,m,Masjid Nurul Hidayah
+uzm,jyp,m,Masjid Taqwa
+vae,j8e,m,
+bfw,o14,m,Masjid Al Manaar
+k9z,usr,s,Musholla Al-Hidayah
+12el,ggs,u,
+127f,fpy,u,
+12kh,g7r,u,
+11z3,gjx,u,
+12eg,g8j,u,

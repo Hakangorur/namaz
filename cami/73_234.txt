@@ -1,0 +1,3 @@
+c82,ab,m,清真南大寺|مسجد جنوب جينان الكبير|Jinan Great Southern Mosque
+cb0,9j,m,清真女寺||Jinan Women Mosque
+cem,an,m,清真北大寺||Jinan North Grand Mosque

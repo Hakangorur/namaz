@@ -1,0 +1,9 @@
+wpd,g3d,m,Masjid Al Muhajirin
+vxd,g72,s,Mushola Al Qona’ah
+w2x,gej,m,Masjid Al Ikhlas
+w1k,6df,m,Masjid Daarus Saaddah
+vex,65j,m,Masjid Baitul Ikhwan
+vps,6cd,m,Masjid Al Qoriyah
+107k,5u7,m,Masjid Fisabilillah
+3is,l83,u,
+12ic,4ja,m,Masjid Nurul Iman

@@ -1,0 +1,45 @@
+ype,nui,m,
+ey3,1ka,m,جامع الدرعية||Ad Dir`iyah mosuk
+byb,6y1,u,
+6sd,8xd,u,
+74i,9pg,u,
+68g,b1w,m,مسجد السبيل||Asobayel Mosque
+5ou,bth,m,مسجد أبي هريرة||Abo Horayrah Mosque
+2om,o4s,m,مسجد||Mosque
+284,p4x,m,مسجد||Mosque
+1q2,nxw,m,مسجد||Mosque
+23k,s1j,m,مسجد||Mosque
+2yi,pwi,m,مسجد||Mosque
+2zn,nu9,m,جامع عبدالله بن عباس||Abdullah Ibn Abaas Mosque
+ey,ofo,s,مصلى العيد بمرغان||Maragan Mosalla Alaeed
+7k,o98,m,جامع ابن باز||Ibn Baz Mosque
+81o,64z,m,مسجد||Mosque
+4r9,bfi,s,مصلى العيد
+4jj,buc,m,مسجد غازي التويجري
+4ow,btj,m,مسجد عبد الله بن رواحة
+4r8,bmx,m,جامع الملك عبدالعزيز
+4rn,bxt,m,مسجد معاذ بن جبل
+4o8,c18,m,مسجد خالد العبيد
+4i7,cb4,m,مسجد بجاد النحيت
+4ly,c4z,m,مسجد التواجرة
+4hg,cjg,m,مسجد ابن عثيمين
+49q,cje,m,مسجد أبي عبيدة بن الجراح||Abi Obaidah Ibn Aljarrah Mosque
+4db,crp,m,|مسجد
+4ez,bia,m,مسجد نفجان التويجري
+53f,bri,m,مسجد جوزاء
+4y7,btm,m,مسجد طلحة بن عبيد الله
+55s,blg,m,مسجد جابر بن عبدالله
+4yk,bjh,m,جامع أبو بكر الصديق
+4v6,c0x,m,مسجد عماش
+4vb,cds,m,جامع العتيق
+55v,cys,m,|مسجد
+58e,ckw,m,مسجد الرفيعة
+53l,cp0,m,مسجد سعد بن معاذ
+51d,che,m,مسجدأسامة بن ريد
+4ym,c79,m,مسجد السمير
+4re,c7b,m,مسجد شعيب
+484,dmd,u,
+4tx,cqd,m,مسجد محمد ابن نحيت
+4n1,cik,m,مسجد السويلم
+4vw,cjc,m,مسجد البواردي
+6xm,990,m,مسجد

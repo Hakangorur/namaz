@@ -1,0 +1,34 @@
+ybo,x74,u,Şirvan şəhər Məscidi
+ze8,yz8,u,Yeni Məscid
+yr5,txc,u,Şirvan Məscidi \ Dadaşbəyli
+wiy,ubo,u,Məscid Minbaşı
+psa,vx0,u,Pambıqkənd Məscidi
+oft,y4a,u,Qaraçala Məscidi
+oxr,yhe,u,Çadırlı Məscidi
+gdb,110n,u,Parça Xələc Məscidi
+fq0,yhf,u,İmam Hüseyn Məscidi \ Gəncəli
+bnq,106d,u,Çuxanlı Məscidi
+9zd,w8x,u,Xurşud kənd Məscidi
+t57,tmo,u,Yaxa Dəllək kənd Məscidi
+b8a,yza,u,Aşağı Noxudlu kənd Məscidi
+7l0,11f4,u,Məscid \ Salyan Mərkəz
+7rw,11cv,u,Məscid
+787,10vc,u,Hacı Tağı Məscidi
+7d4,10z6,u,Mirəşrəf Ağa Məscidi
+770,11o3,u,Salyan Məscidi
+7ru,11pw,u,Seyid Ağa Ziyarətgahı
+7w8,11vc,u,Mirbağır Ağa Piri
+50y,wud,u,Marışlı Məscidi
+2gg,x17,u,Quyçu kənd Məscidi
+2nn,x8o,u,Məscid
+10h,w4c,u,Qızılağac Məscidi
+2li,ov1,u,Yolüstü Məscid
+o0k,vir,u,Azadkənd Məscidi
+okn,tmd,u,Məscid
+qb7,v3m,u,Poladtuğay Məscidi
+7d6,v5h,u,Məscid
+7ap,v69,u,Məscid
+x8m,vnt,u,İmam Hüseyn Məscidi
+xut,uey,u,İmam Hüseyn Məscidi \ Bayramlı
+k8x,119z,u,İmam Hüseyn Məscidi \ Qarabağlı
+kkp,cgt,s,Sımadakend Mescidi

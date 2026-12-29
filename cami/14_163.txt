@@ -1,0 +1,150 @@
+n25,ros,m,Mosque
+m4v,s0u,m,Ansari mosque
+mab,s81,m,habbani mosque
+wld,k10,u,
+j8t,rs6,m,Rahmaniya bath,jumma mosque
+r1m,qtw,m,Central masjid
+uo5,qcn,m,aljalal mosque
+uq4,qgj,m,hutha mosque
+ucu,pz5,u,fathima musjith
+u2h,q2x,u,MASJITHUL HIDHAYA
+uxr,qe4,u,Masjithul Usvathul Hasana
+v3e,qa4,u,Nooraniya Masjith
+u4j,qm9,u,Al Aqsha
+hh0,r1x,m,Ahlus Sunnah Jumma Mosque
+hin,r8f,m,Masjid Ul Fatah
+i91,ra7,m,Thaikkanagar Jumma Mosque
+j7p,reo,m,Grand Mosque-Addalaichenai
+l11,qw7,m,Grand Jumma Masjid
+kn6,ry2,m,Riyazul Jannah Jumma Masjid
+l9l,qx6,m,Masjidul Hidaya
+kst,ro3,m,Masjid Ul Thana Al Busairy
+pa7,qst,m,Masjidul Huda
+quc,qqc,m,Masjid Ul Mujahideen
+qeb,rlc,m,Firdus Mosque
+twr,pwv,m,Masjidul Falah
+tya,qaj,m,Masjid Saleheen
+u7t,pyy,m,Masjid E Safa
+u64,pw2,m,Masjidul Hilal
+ueq,psx,m,Jumma Grand Mosque
+umx,pog,m,Masjidul Kamaroon
+u5d,qee,m,Jamiul Islah Jumma Mosque
+u7e,qg1,m,Masjiduth Takwa
+u1i,qjb,m,Al Zareef Mosque
+uih,q2h,m,Masjidul Hudha
+uld,qde,m,Masjidul Akbar
+usg,pyc,m,Masjidul Fatah
+usg,q51,m,Masjidul Zahira
+uv3,qbu,m,Masjidur Rahman
+v8n,qba,m,Masjid Al Huda
+vgq,pql,m,Al Masjidul Mashoora
+vs7,q5v,u,Kadar karai palli
+vhu,pl1,m,Masjidul Kairath
+vyl,p4t,m,Town Mosque
+w83,o3q,m,Salam Mosque
+vzl,nuq,m,Natpitimunai Grand Mosque
+x90,okr,m,Masjid Ul Minan
+xid,o0i,m,Masjid Ul Aslam
+xng,o67,m,Masjid Un Noor
+xf4,ob0,m,Masjid Ul Kabeer
+xic,oiu,m,Central Masjid
+xwa,opa,m,Masjid Al Akbar
+it2,gyw,u,Iqram Palli
+isn,heo,m,Grand Mosque
+il7,gln,m,Ameer Ali Puram Mosque
+hiy,osr,m,Jumma Mosque
+h9j,phh,m,Makkamadi Mosque
+h3r,qz1,m,Town Mosque
+h5l,noh,m,Mosque
+hgn,qjq,m,New Mosque(Puduppalli)
+hqe,r1z,u,Markes
+j6s,gpy,m,Huda Mosque
+h7k,qg3,u,
+h4f,qbl,u,
+hkj,oua,u,
+hh5,pez,u,
+jgr,g4b,u,
+fhv,guz,u,
+c71,h4p,m,Velamathu Mosque
+ruf,quf,m,Masjid Ul Jannah
+ksf,r3j,m,Masjid Ul Rauff
+pzv,rv5,m,
+twi,pwo,m,Masjudual Falah
+r1k,qtx,m,central masjid
+u1t,prc,m,Masjithul Hijra
+v70,pl4,m,Muhaideen Grand Jumma Mosque
+gia,rt2,u,
+r1t,r3y,u,
+r1s,r4c,u,
+smg,os8,u,Mavadippalli Marcase Palli
+gqd,r82,m,Mahlarathul Quadiriya
+u7z,pyv,m,masjid safa
+u1d,qj2,m,masjidul shariff
+pyy,r0w,m,
+u2e,q30,m,
+uic,q2n,m,masjidul hudha
+uv0,qbx,m,Masjidur Rahman
+u4l,qmc,m,al aqsha
+u7c,qg0,m,masjidul thaqwa
+u62,pw5,m,Masjith Hilala
+upv,qgu,m,masjidul hudha
+vcb,kod,u,
+i91,ra3,m,Thaikkanagar Jumma Mosque
+kuh,qsx,m,Dhana Al Buzairy Jumma Masjid
+ldm,r28,m,Masjidul Haima
+oqh,n58,u,
+jjm,s1x,m,Beach Mosque
+j7m,res,u,
+mk0,s9x,m,beach aksha mosque
+ush,q52,m,
+vyl,p4s,m,
+un0,poh,m,
+meg,rqg,u,Grand Jumm'a Masjith
+spt,nar,m,Grand Mosque
+sjh,o3i,m,Anvar Ismail Mosque
+sbp,nkg,m,Thakkiya Mosque
+sfi,nw0,m,Masjithul Nagar - Mosque
+soa,nmb,m,Masjithul Ummah Mosque
+rwg,nc3,m,Hijra Jummah Mosque
+rk6,ncr,m,Masjithul Huda Mosque
+qzv,ngg,u,Matherasathul Uswa
+r3h,nd3,m,Masjithul Jariya Jummah Mosque
+qv2,n0l,u,Masjithul Bala
+qzy,mwx,u,
+qwt,mif,u,Masjithul Muneer
+r76,mi6,m,Masjithul Abrar Mosque
+ruc,nn6,u,Busra Masjith
+rx0,nx7,u,
+rtb,lur,u,
+rjt,ljh,m,
+qxa,ls0,m,
+rlh,m78,m,
+rrx,mqx,m,yalaliya Mosque
+sc2,ms4,m,Kayaruppalli Mosque
+sfd,n30,m,
+sro,nah,u,Thablikul Arabic College Sammanthurai
+sru,nbo,u,Thablikul Arabic College Sammanthurai
+srp,nca,u,Thablikul Arabic College Sammanthurai
+sr7,njw,u,Arabic Matharasa
+s6u,n8p,m,Manar Thakkiya Mosque
+sjt,n9n,u,Dharul Hasanath - Hiflu Matharasa
+skz,n9r,u,Sinnappalli Masjith
+rgg,nsc,m,Masjithul Salam Jummah Mosque
+s47,nog,m,Pirthouse Mosque
+rhi,mou,u,
+rgo,n5c,u,Al Uswa Organization
+s6f,mey,m,
+s78,o24,u,
+s2u,my3,u,Masjithul Fathah
+rka,n2q,m,Masjithul Jabel Mosque
+rad,qrh,m,Jumma Masjid
+hgi,q4a,u,
+ucx,pz5,m,Fathima Masjid
+ri9,r2r,m,Masjid Al Abrar
+mm2,s24,u,An-Noor Masjith
+h3i,qz4,m,
+sme,ngu,m,Ayza Mosque
+hug,rq7,m,Kathiriya Jumma Mosque
+hlt,r2j,u,
+h97,ret,m,Masjid Ul Nooraniya
+pys,r0i,m,

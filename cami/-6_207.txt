@@ -1,0 +1,36 @@
+a18,pfm,u,
+a5o,qqm,u,
+a19,qik,u,
+86k,qd2,u,
+82h,qus,u,
+842,rg1,u,
+9db,rnx,u,
+9nd,pt8,u,
+95o,ppw,u,
+yy6,iwf,s,Musholla
+yem,i5m,s,Musholla
+yho,j25,m,Masjid
+yhe,ish,u,LDII
+yi9,iq2,m,Masjid
+y6p,j6m,s,Musholla
+y22,iyy,s,Musholla Al-Hamiid
+7wc,11rz,m,Masjid Al-Mukarromah
+k76,25o,m,Masjid Ar-Rahman
+jwg,2pf,m,Mesjid Taqwa
+mqk,9bi,m,Masjid Nurul Iman
+kq7,aw7,m,
+h0q,799,m,
+hcd,79t,m,Masjid Nurul Yaqin
+hcf,5nz,m,Masjid Darussalam
+j2s,3vq,m,Masjid Taqwa
+fqp,e3b,m,
+gpa,dbz,m,
+faf,ddj,m,
+ffr,dts,m,Masjid Maqomin Amin
+fj3,lmm,m,Masjid Al-Ikhlas
+g50,ew7,m,Masjid Nurul Hikmah
+a1w,q2b,m,Masjid Al-Karim Noer
+8cu,rib,m,
+8au,u7j,m,Masjid Taqwa
+c8k,lob,m,Masjid Miftahul Falah
+4hx,kdm,m,Masjid At-Taqwa

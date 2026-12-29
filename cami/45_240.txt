@@ -1,0 +1,3 @@
+125x,gwc,u,穆斯林祈禱室
+9vs,qdp,u,高雄清真寺
+10x1,hml,m,台南清真寺||Tainan Mosque

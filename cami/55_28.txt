@@ -1,0 +1,45 @@
+4br,klz,m,مسجد عاصم بن ثابت (المصلى)
+69m,gdy,m,مسجد شهداء احد
+5s8,gu4,m,مسجد البلاد
+30b,cpw,u,
+1xu,dxo,u,
+5a2,seb,u,
+3ve,l1g,m,مسجد آدم عليه السلام
+8b,10n,m,مسجد علي بن أبي طالب
+ce,1ac,m,مسجد الحسن بن علي
+2q,a4,m,مسجد باب السلام
+4sq,k0g,m,جامع آل عمران
+4vm,e5l,m,جامع بير الشرك
+3ee,l2a,m,جامع براك||Barak Mosque
+3gf,jia,s,مصلى
+335,ktj,m,مسجد عبد الجليل
+2zq,l4z,m,جامع فضل عبدالله سبال العين
+2zw,l4z,u,الزاوية
+2zw,ktu,m,جامع عبدالله سبال العين
+5r,1k8,u,
+6f0,rhq,u,
+5sf,qwq,u,
+5fz,r40,m,مسجد عثمان بن مضعون||Mosque
+6hp,qy3,u,
+3ck,vdi,m,مصلي المحطة||Mosque
+2bp,dvh,u,
+5mg,ezs,u,
+ly,yu,u,
+1fi,77x,u,
+2me,cgb,u,
+3ho,cda,u,
+357,k6s,u,
+336,ktm,u,
+630,hfh,u,
+5ad,exs,u,
+6nd,w8j,u,
+6ti,uw3,u,
+655,gmx,m,مسجد ابوبكر الصديق
+5md,ezz,u,
+5ls,i0s,u,
+5d4,i52,u,
+5ib,jrp,u,
+4gr,l4m,u,
+2az,9ym,m,جامع
+4nx,ymf,m,مسجد أشكدة
+334,j9y,u,

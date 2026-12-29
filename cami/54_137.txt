@@ -1,0 +1,12 @@
+j9f,1oe,m,Jamia Mosque Gul Muhammad Jamro
+m9q,m6,m,Masjid Noor e Mustafa
+mc1,fj,m,Jama Masjid Ranipur
+r0g,1sp,m,Masjid E Quba Gambat
+rc2,1lr,m,Rahmani Masjid
+rbl,1kx,m,Noorani Masjid O Madarsah
+x7i,9fl,m,جامع مسجد|مسجد جامع|Jamia Masjid
+yxc,kcu,m,Hasani Masjid
+125f,k43,u,
+126r,khe,u,
+12ae,jyk,u,
+10en,jsn,u,

@@ -1,0 +1,3 @@
+im2,p47,m,Mosquée El-Aqsa|مسجد تمبدغة ٢
+ipb,pwq,m,Mosquée El-Tawhid|مسجد تمبدغة
+it9,pu1,m,Mosquée Al-Rahma|المسجد

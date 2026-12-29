@@ -1,0 +1,17 @@
+fuf,fku,m,جامع الرملة
+gej,fd8,m,جامع الرملة القديمة||Mosque
+ix6,mu3,m,الجامع الكبير بالعطايا||Great Mosque
+ivj,mol,m,جامع المسيد||Mosque
+ilh,mpd,m,جامع الصديق||Mosque
+g4h,ggg,m,جامع الكلابين||Mosque
+bvk,2at,m,
+bvd,2aw,u,
+fuf,fku,m,جامع الرملة
+ivm,moi,m,
+ivm,mok,u,
+fuf,fkp,m,
+fh8,enb,m,جامع أولاد بوعلي||Mosque
+gzl,ikl,m,جامع العباسية||Mosque
+og1,jrg,m,جامع القراطن||Mosque
+ebx,cu0,m,جامع سيدي محمد||Mosque
+ec7,cu6,m,

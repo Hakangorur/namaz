@@ -1,0 +1,4 @@
+cna,b3s,m,Мечеть||Mosque
+d3k,cdn,m,Мечеть Чулпан
+dff,cux,m,Мечеть Илхас
+9vt,erf,u,

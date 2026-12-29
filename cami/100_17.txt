@@ -1,0 +1,97 @@
+90q,odr,m,Islamisch- Marokkanischer Förderungs- und Bildungsverein e.V Alfurqan Moschee
+6r2,jb2,m,Al Huda Moschee
+3md,5is,u,
+bb7,whw,u,Bosnisch-islamischer Kulturverein
+999,xso,m,Omar ibn al-Chattab Moschee
+3w2,5k9,s,Muslimischer Gebetsraum
+87v,cul,m,BAITUL HAMDH MOSCHEE
+80h,8wl,u,Tarik ben Ziad
+7av,7x3,u,Markaz Islamisches Zentrum Frankfurt
+7m1,7bw,m,Bilal-Moschee
+741,7s5,m,Hazrat Fatima Moschee
+awv,iz4,u,Imam Abu Hanifa - Afghanischer Kulturverein
+7yb,aq1,m,Valide Sultan Cami
+7ts,bwq,m,TAQWA Moschee - Marokkanischer Verein
+b3p,bwi,m,Falah Moschee
+b2x,4kr,m,Eschborn Camii
+7mx,g89,m,Pak Muhammadi Moschee
+jf,mlc,m,Tawhid Moschee
+et6,isk,u,DITIB Türkisch Islamische Gemeinde e.V.
+7zn,3ig,u,
+8ga,31p,m,IGMG Ehl-i Beyt Camii
+7v2,41p,m,ATiB Höchst Mevlana Camii
+7bw,7ty,u,Islamisches Zentrum Frankfurt e.V.
+7tc,an9,u,IKZ - Islamski Kulturni Centar
+8b4,d46,m,Merkez Moschee
+nm,mi3,m,DITIB Dietzenbach Fatih Moschee
+4hx,2tq,m,Fevzi Cakmak Camii
+7qu,3pf,m,Höchst Camii
+9a5,orn,u,Bildungs- und Kulturverein Mühlheim e.V.
+6ou,kaj,m,Bosnische Moschee
+7x2,k22,u,BKZS - Dzemat Offenbach am Main
+acz,qag,m,Maintal Camii
+80b,jz0,m,Baitul Gafur Moschee
+7vy,jqj,m,Sadik Ahmet Camii
+aej,9l0,m,Abu-Bakr-Moschee - Islamische Gemeinde Frankfurt e.V.
+7xx,3yr,m,Sultan-Moschee
+s3e,i4k,u,Türkisch-Islamische Union
+7z8,fm1,m,Masjid Indonesia Frankfurt
+a5w,isf,m,Anssar Moschee - Afghanisches Kulturzentrum Maihan e.V.
+87n,kkn,m,Mevlana Moschee
+86p,kr5,m,Masjid Tauhid
+7zz,krq,m,Ditib - Yavuz Sultan Selim Camii
+a4r,iss,u,Islamische Informations- und Serviceleistungen e.V. (IIS)
+7sa,28q,m,Hassan Moschee - Marrokkanischer Kulturverein e.V.
+6ua,bfw,m,Mevlana Moschee
+88m,cuc,u,Pak Dar-ul-Islam - Bangladesch islamisches Zentrum
+8h0,eq5,m,Hamidiye Moschee
+7f9,koe,m,Al Fath Moschee - Marokkanisch Islamisches Kulturzentrum e.V.
+7jz,jng,m,Camii Offenbach
+a1e,iw7,u,Gamaat Bismi Allah e. V.
+9iw,kng,m,Eyüp Sultan Camii
+cm8,98h,m,As-Salam-Moschee e.V.
+coa,ala,m,TUN-Moschee Frankfurt e.V.
+53i,2as,u,IGMG Kelsterbach e.V.
+5nw,5h,u,Marokkanischer Gemeindeverein Hattersheim e. V.
+ky0,zyw,u,KUBA CAMII Türkisch Islamische Gemeinde
+bdp,wrb,m,Badr Moschee
+9w5,x43,m,DITIB Merkez Camii
+awh,x23,u,Islamisches Kultur Zentrum
+i2c,7a4,m,Al Hikma Moschee
+ael,ikj,m,Jamia Masjid Chausia
+etj,c5f,m,Bait-us-Sabuh Moschee||Bait-us-Sabuh Mosque
+oxo,ipi,m,Dar-ul-Amaan Moschee||Dar-ul-Amaan Mosque
+iyg,j8d,m,Sadiq Moschee||Sadiq Mosque
+6m2,f5d,m,Nuur Moschee||Noor Mosque
+a17,wbp,u,Islamischer Verein Hanau
+aws,iyj,m,
+okg,rrn,m,Mubarak Moschee||Mubarak Mosque
+fsw,cfs,u,Bait-ul-Qayyum
+et7,isb,m,
+4at,exv,m,Islamischer Kulturverein in Neu-Isenburg e. V.
+gzd,8k3,m,Türkisch-Islamische Union
+5kd,rfh,m,
+awx,iza,m,
+aek,iko,m,
+9a2,orz,m,
+7lv,mej,m,Baitul Jame Moschee||Baitul Jame Mosque
+48v,zr9,m,Bait-ul-Hadi Moschee||Baitul Hadi Mosque
+4ht,2tk,m,
+aw7,x1j,m,
+1xp,um0,m,Anwar-Moschee
+pno,1i1,m,Bait-ul-Huda-Moschee||Baitul Huda Mosque
+cop,ald,m,
+9je,w4m,m,Bait-ul-Wahid Moschee||Baitul Wahid Mosque
+1kq,mcu,m,Bait-ul-Baqi Moschee||Bait-ul-Baqi Mosque
+25r,f5p,m,Türkisch Islamische Gemeinde zu Dreieich e.V.
+p49,jzd,m,Friedberg Ayasofya Camii
+cpc,ale,m,
+jf,mlc,m,
+aei,9kx,m,
+k2,ml1,m,
+5nt,5g,m,
+a1e,ivz,m,
+87n,kkq,m,
+7k8,jov,m,
+7fa,kon,m,
+7tu,bww,m,

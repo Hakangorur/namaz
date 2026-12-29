@@ -1,0 +1,138 @@
+cu3,g68,m,
+enh,4j2,m,Eyyüp El Ensari Camii
+dqr,avl,m,Kızlaç Merkez Camiİ
+slt,zyq,m,
+qqs,ni7,m,
+p36,mr8,m,
+n21,muf,m,
+maa,m3s,m,
+ms1,mfn,m,
+tgq,qt8,m,
+vc3,sph,m,
+vs1,t1x,m,
+i77,tf,m,Karlıca Mahallesi Camii
+uf,12bt,m,Soğucak Camii
+12ay,11vt,m,
+keq,lfi,m,
+8cf,sw2,m,
+6e5,lli,m,
+a3f,t7d,m,
+igt,1105,m,
+jxo,ytr,m,İncirli Camii
+ip0,qyu,m,
+jms,10uq,m,Altınevler Camii
+4r1,kcx,m,İncegedik Köyü Camii
+fw8,k56,m,
+3gi,7iu,m,
+151,a5l,m,
+4d6,gvn,m,
+die,j3n,m,
+55p,nod,m,
+grh,oa2,m,
+mmi,kt2,m,
+a3z,49j,m,Hasanbeyli Merkez Camii
+e99,ins,m,
+bkq,vc8,m,
+dpr,afj,m,Zafer Camii
+2ri,7ce,m,
+e3,4rj,m,
+eza,7hh,m,Aslanlı Mahallesi Camii
+yns,stp,m,
+grz,10ru,m,
+gyy,10ta,m,
+iaj,661,m,Çamalağı Mahallesi Camii
+der,wto,m,
+1jx,atf,m,İrşadiye Camii
+1m2,b6k,m,
+n76,cy4,m,
+fqi,6d1,m,Ağcabey Camii
+y5d,tbj,m,
+s30,mt9,m,
+wvk,oom,m,
+n6z,j5n,m,
+jb1,72j,m,Mercanlar Camii
+utf,lhp,m,
+mmt,i32,m,
+qka,hjv,m,
+v2n,m60,m,
+zkc,1252,m,Cami
+e5x,hg,m,Selam Camii
+wbr,jru,m,
+wka,gw4,m,
+u11,f4n,m,
+zfl,iap,m,Fındıcak Camii
+zca,loz,m,
+11gj,o0l,m,
+11mk,os4,m,
+w3d,itk,m,
+120l,psc,m,
+hlt,avj,m,Yukarıkaradere Camii
+xgr,gti,m,
+tdr,r6b,m,
+avc,lp4,m,
+a8g,n3o,m,
+fs6,t3,m,
+67f,q3i,m,
+83t,pr5,m,
+11vl,rzs,m,
+11sd,7ua,m,
+9h,9is,m,
+ebu,i6i,m,
+1wo,a95,m,Derviş Paşa Camii
+vk4,j6o,m,
+ewm,in1,m,
+1n7,bve,m,
+f11,5gn,m,İskanevleri Camii
+fbg,6h8,m,Zeynelkaşı Camii
+1x5,atu,m,Hacı Ali Öztürk OPET AŞ Cami
+vnt,tvd,m,
+1010,wwg,m,
+dsy,igm,m,
+e1z,j59,m,
+7uf,bcy,m,
+7tm,a3z,m,
+f6i,5wo,m,Kale Camii
+dod,i3x,m,
+jtc,l60,m,Şekeroba Merkez Camii
+jve,ks1,m,
+jiw,l20,m,Yeşiloba Camii
+1it,ag0,m,
+1iy,9of,m,
+1d0,9zr,m,
+22s,a8x,m,Cahit Köse Camisi
+277,b4t,m,
+rxh,x28,m,
+tqs,qzx,m,
+ty1,qsp,m,
+u9a,r8w,m,
+qri,vwh,m,
+868,112z,m,
+49n,s06,m,
+hou,smc,m,
+agt,4n5,m,Cumhuriyet Mahallesi Camii
+abt,3f8,m,Emine ve Hüseyin Çomu Camii
+9vy,d2r,m,
+gov,ip6,m,
+w8s,tib,m,
+dg9,xm1,m,
+ekk,4xn,m,İstasyon Camii
+cqp,qho,m,
+cc5,sdw,m,
+y12,hio,m,Mustafa Doğan Camii
+k4l,mmm,m,Çamurlugeçit Camii
+kf1,ktq,m,Keklikkoltuğu Camii
+k1i,k8t,m,Şekeroba Akçakoyunlu Camii
+9z0,1zz,m,Yeşilköy Camii
+1bq,a9n,m,
+7hq,bm2,m,
+4z6,97h,m,
+6ju,avg,m,
+1t0,9wo,m,
+e9j,7hi,m,Gökmustafalı Mahallesi Camii
+ex9,500,m,İstiklal Mahallesi Yeni Camii
+fsq,5nf,m,Sultan Abdulhamid Han Camii
+dwo,4vz,m,Savranlı Mahallesi Camii
+f1q,28j,m,Nohut Mahallesi Camii
+1c8,9p4,m,
+jt,10ks,m,Bozkaya Mahallesi Camii
+f5f,zr6,m,

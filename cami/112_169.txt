@@ -1,0 +1,7 @@
+utf,vn6,u,
+10xy,yd2,m,
+10xa,ydh,m,Красная мечеть||Krasnaya Mosque
+utm,vn0,m,
+q1x,spm,u,
+nbu,10gb,u,
+103e,xy8,m,Белая мечеть||White Mosque

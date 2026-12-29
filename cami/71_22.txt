@@ -1,0 +1,19 @@
+bm,5ga,m,جامع الحاج مصطفى حمزة||Mosque
+b3,5jy,m,الجامع الكبير||Great Mosque
+12h,38h,m,جامع هيبون||Mosque
+y3,2ll,u,
+ax,58g,u,سيدي الغمام
+7rn,269,m,Mosquée Echraf||Mosque
+7to,37j,m,جامع التقوى||Mosque
+1hd,263,m,Mosquée Turki||Mosque
+av,5jx,m,الجامع الكبير||Great Fatimid Mosque
+5bo,1e8,u,
+6q,3o9,m,
+99,58u,m,جامع سيدي مطير
+d3,3zi,u,
+12a,38i,u,
+dx,2rk,m,جامع التوحيد
+y4,2lp,m,
+de,5hu,m,جامع سليمان حمزة||Mosque
+6t,3o9,m,جامع الفتح||Mosque
+av,5jx,m,

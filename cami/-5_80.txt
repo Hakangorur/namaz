@@ -1,0 +1,21 @@
+s4,ikv,m,Muhaammed Mosque
+3fx,kmb,m,Masjid Ongonyo Mosque
+j2z,c9j,m,Gadeni Mosque
+gqy,ish,m,Masjid Bila Rahma Mosque
+97,k73,m,Masjid Mosque
+igg,ad4,m,Masjid Lulubana Mosque
+8ze,duj,m,Masjid Birwalidain Mosque
+i49,d0e,m,Masjid Mtapani Mosque
+e7p,f1t,m,Masjid Hajj Mosque
+3er,kgc,m,Masjid Nur Mosque
+jfe,bxq,m,Masjid Al Razak Mosque
+4t1,ky2,m,Masjid Ondara Mosque
+176,fv2,m,Masjid Muharram Gubani Mosque
+i3u,ag9,m,Dumi Masjid Mosque
+572,gpb,m,Masjid Kipao Mosque
+clg,gld,m,Masjid Galili Mosque
+291,eq9,m,Masjid Al Nur Mosque
+h27,ac1,m,Danisa Mosque
+cz,j23,m,Aljid Mosque
+hei,aph,m,Masjid Asharaph Mosque
+hqv,8qs,u,

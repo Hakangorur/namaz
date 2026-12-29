@@ -1,0 +1,21 @@
+129p,kkn,m,Xhamia e Klleznës
+x5p,g0w,m,Xhamia e Namazgjahut
+x8l,gbz,m,Xhamia e Bregut
+x8j,g51,m,Xhamia e Kryepazarit
+xa5,fyp,m,Xhamia e Lamit
+ye5,lyf,m,Xhamia ë Zogajvë
+11ei,svw,m,Xhamia e Shtodrit
+yo8,js4,m,Xhamia e Pistullit
+y4s,it2,m,Xhamia e Kollomzës
+wue,ggs,m,Xhamia e Pinjeshit
+1118,11bt,u,
+wkx,uf4,u,
+11vj,p1t,m,Džamija Šas
+v1r,nu2,m,Džamija Štoj||Shtoj Mosque
+wv0,fq4,m,Pašina džamija - Xhamia e Pashës||Pasha's Mosque
+111m,tu6,u,
+117c,y4k,u,
+4bz,11zf,u,
+1149,d96,m,Džamija Kruče
+wqs,fry,m,Xhamia e Detarëve||Seaman's Mosque
+12if,gho,m,Džamija Gorana

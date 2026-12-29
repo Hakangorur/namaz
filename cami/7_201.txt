@@ -1,0 +1,69 @@
+yoc,gh7,s,Surau Teluk Intan
+kvq,11ff,u,
+jlp,vaa,s,Surau
+p1b,sva,s,Surau
+nav,p50,s,Surau
+zeq,hw7,u,
+dan,121w,u,
+fsn,znb,u,
+k2o,10zg,u,
+yo4,ggv,u,
+yo6,gha,u,
+qh0,umh,m,Masjid Ar-Rahmaniah
+qhq,umt,m,
+lfn,thy,m,Masjid Ubudiah
+nx2,pfj,s,Surau
+ofq,qkb,u,
+p2z,rp7,m,Masjid Kampung Sungai Tengar
+p2z,rp1,m,
+mna,r54,u,
+mv1,pel,u,
+nck,wbc,m,Masjid Kampung Tebuk Mufrad
+123q,m9g,m,Masjid Tuminah Hamidi||Tuminah Hamidi Mosque
+dyb,11r2,m,Masjid Makmuriah
+11tc,m57,m,Masjid Al-Quro'
+11ta,m59,u,
+10zo,m53,s,Surau RPA Bagan Datoh
+szl,xg0,m,Masjid Jamek Pekan Hutan Melintang
+vl2,y53,m,Masjid Aziziah
+ujd,x5r,m,Masjid Al-Aula
+vcn,guu,m,Masjid Idris Shah II
+u1w,umz,m,Masjid Ubudiah
+yvh,scb,u,Madrasah Al-Khairiah
+z1z,nyb,m,Masjid Al-Khairiah Wataniah
+xcd,gl4,s,Surau
+zkc,gav,m,Masjid At-Tahiriah
+1166,imk,m,Masjid Abbasiah
+t7q,qmk,u,
+u2y,okn,m,Masjid Al-Aziziah
+e6c,111h,s,Surau Dakwatul Ubudiah Batu 16 Sungai Lias
+u1u,l1b,m,Masjid Sungai Haji Muhammad
+uhn,mfl,m,Masjid Ahmadiah
+vd3,l4h,m,Masjid Al-Khairiah
+zfp,kgf,m,Masjid Matang Kunda
+110m,gpj,s,Surau Idrisiah
+114z,guc,m,Masjid Ismailiah
+xtr,gh0,m,Masjid Ar-Rahmaniah
+nzi,118h,m,Masjid Kampung Teluk Buloh
+kyr,112i,m,Masjid Kampung Kota
+mj1,10qp,m,Masjid Kampung Sungai Keli
+o8i,12eg,m,Masjid Kampung Seri Perkasa
+100x,xbj,m,Masjid Hairiyah
+10fe,uvi,m,Masjid Hijriah
+12jo,110a,m,Masjid Ubudiah
+1150,syj,m,Masjid Nurul Jama'iyah
+o3a,oba,u,
+pe9,ong,u,
+i7e,10a3,s,Surau Hidayatul Musolli
+ic7,z7v,m,Masjid An-Naim
+fcd,zrx,m,
+fc2,zro,m,Masjid Muhammadiah
+m72,z6l,u,
+ji9,z66,m,Masjid At-Takwa Batu 38
+jyo,wol,m,Masjid Al-Fitrah
+lky,vjq,m,Masjid Al-Islakhiah
+hkt,zv9,s,Surau Al Taufik
+jnh,113d,s,Surau Raudhatul Jannah
+izj,10py,s,Surau Ar-Rahmaniah
+kka,114i,m,
+kk6,114h,s,Surau

@@ -1,0 +1,43 @@
+mho,4v,s,Surau Darul Hidayah Kampung Patiambun
+kv3,uk,m,Masjid Baru Limbang||Limbang New Mosque
+kuo,v1,m,
+yr5,xhv,m,Masjid Datuk Pengiran Haji Matusin Kampung Dato' Kuala Lawas
+kgv,1i3,s,Surau Hospital Limbang
+mhh,4u,m,
+l2f,31,m,
+k5n,1ak,m,
+k8j,1pb,s,Surau Al-Muqarrabin
+m53,1fe,s,Surau Baitur Rahim
+k3v,mm,s,Surau Darul Ehsan
+jnd,1jn,u,
+hbu,12b,s,Surau Nurul Ihsan
+lky,28v,s,Surau Darul Faizin
+edn,1vk,u,
+eb0,1y0,m,Masjid Al-Muhtadeen
+ebw,1bx,s,Surau Darul Iman
+118g,10fs,u,
+s53,uym,m,Masjid Besar Darul Ma'mur Lawas
+gkc,8hz,m,Masjid Kampong Batu Apoi
+jqu,o8,m,Masjid Baitul Iman
+w1j,11f,m,
+g0u,5gm,m,Masjid Utama Mohammad Salleh
+z3v,wpf,m,Masjid Nor Islam
+xx6,i3z,m,Masjid Kampung Awat-Awat
+un1,geb,m,Masjid besar Sundar
+114z,2kk,m,
+115z,2k5,m,
+b7p,7k3,m,Masjid Kampong Selangan
+bi0,3zf,m,Masjid Pengiran Haji Abu Bakar
+c7h,4rq,m,Masjid Rancangan Perumahan Negara Kampung Rataie
+udk,qy8,m,
+aiz,1vz,m,
+kcc,ebz,m,Masjid Kampong Labu Estate||Kampong Labu Estate Mosque
+1044,1k8,m,Masjid Kampong Mentiri||Kampong Mentiri Mosque
+100k,2bf,m,Masjid Hassanal Bolkiah
+db4,37y,m,Masjid Kampong Belais
+emh,38a,m,Masjid Kampong Puni
+kmh,1kj,u,
+y2k,1hl,m,Masjid Kampong Sungai Besar||Kampong Sungai Besar Mosque
+11xg,1r4,m,Masjid Kampong Sungai Buloh||Kampong Sungai Buloh Mosque
+12c1,9i,m,Masjid Kampong Tanah Jambu||Kampong Tanah Jambu Mosque
+q3s,y10,s,surau lakutan

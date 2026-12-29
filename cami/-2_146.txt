@@ -1,0 +1,92 @@
+ogx,a65,u,
+ops,a5g,u,
+o3t,b8k,u,
+umi,6nd,u,Hukuru miskiy
+vdt,674,u,
+pik,9jz,u,Dhandivaru Miskiy
+pr9,9cm,u,Maa Miskiy
+q19,92t,m,Masjidh-Al-Ikhlas
+w0p,hgd,u,
+vy9,hi6,m,Masjid
+v2t,69n,m,Masjidhul Rahman
+vc8,6a1,u,
+v8y,65f,u,
+ve5,6f9,u,Vaidhashi miskiy
+vb6,6ex,m,Masjid Abdul Aziz Ibrahim Didi
+v5m,6ek,u,Thakurufaanu miskiy
+vpf,62o,m,Masjid Al-Shura
+uts,6n7,m,Masjidhul zikra
+uw8,6a6,u,Au miskiy
+uwx,6em,u,Medhe miskiy
+umx,6gw,m,Masjid Baaburrahman
+ugl,6hw,m,Masjidul'salaam
+u5u,6x8,u,Aimali miskiy
+u9t,6l5,u,Majidul Baagiyyath
+u90,6q2,u,Maniku miskiy
+uak,6vj,m,Masjidul'siddheeq
+ude,6zb,m,Masjid Umarul'farooq
+uh7,6su,m,Masjid zinnoorain
+uhy,778,m,Masjid-Al-Vaalidhain
+uh1,737,m,Masjidhu Shurutha
+u2g,6op,m,Masjidul abraar
+tw7,6x7,m,Masjid Al-Taqwa
+tzm,7bl,m,Masjidul Hidhaaya
+prw,95h,m,Masjid Al-Shuaib
+prt,90y,m,Masjidhul Falah
+q7c,8ut,m,Masjidhul Salaam
+pj6,9fk,m,Masjidhul-Noor
+tgn,7lx,m,Masjid Al-Ibrahim
+t7x,7ch,m,AEH Mosque
+tk3,6we,m,Masjid Al-Manaan
+su8,7om,m,Aarefe Mosque
+t7w,7ci,u,
+tgk,7lz,m,
+su7,7om,u,
+sug,7op,m,
+stv,7on,m,
+tk2,6we,m,Masjid Al-Manaan
+tvq,6x4,m,
+u5u,6x8,u,
+uiq,76r,u,
+udf,6zc,u,
+udf,6z1,m,
+ual,6vj,u,
+u90,6q2,u,
+vyb,hi4,m,
+uhy,778,u,
+uhr,77j,m,
+uim,776,m,
+oin,af3,m,Masjidhul Amaan
+vpc,62p,m,Masjid Al-Shura
+ve0,672,m,Masjidhul Ikram
+vc7,6a1,m,Masjidh Moosa
+v8x,65f,m,Elhedidi mosque
+v2t,69n,m,Masjidhul Rahman
+vb5,6ey,m,Masjid Abdul Aziz Ibrahim Didi
+v5n,6el,u,Thakurufaanu miskiy
+utu,6n4,m,Masjidhul zikra
+umk,6nf,u,Hukuru miskiy
+uwb,6a1,u,Au miskiy
+uww,6en,u,Medhe miskiy
+umx,6gw,m,Masjid Baaburrahman
+ugk,6hx,m,Masjidul'salaam
+u9r,6l4,u,Majidul Baagiyyath
+uh6,6sv,m,Masjid zinnoorain
+uh3,733,m,Masjidhu Shurutha
+u2i,6ol,m,Masjidul abraar
+tw8,6x7,m,Masjidhu thaqwa
+q18,92v,m,Masjidh-Al-Ikhlas
+q7a,8ur,m,Masjidhul Salaam
+vup,hhd,m,Masjid Al Shaikh Ali
+w40,hfd,m,Majdhudheen
+v4f,hc6,m,Abdulla bin Ibrahim
+v24,hpd,m,Kalhi
+v5x,hox,m,Takiya
+vac,hmp,m,Boadhaa
+vy7,hno,m,Al-Faqeeh
+w0f,hqc,m,Thazkirah
+w76,ho2,m,Hukuru Miski
+w7d,hvs,m,Arube Miski
+w78,hdr,m,Fandiyaaru
+uz1,hgj,m,Barakaath
+v1j,hef,m,Abdulla Didi

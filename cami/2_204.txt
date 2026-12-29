@@ -1,0 +1,84 @@
+byp,b9b,u,Rempak
+1103,8kr,m,Masjid Muhammadiyah
+10wb,9sw,m,Masjid Al Hakim
+110i,9ho,s,Mushola
+115w,9m3,m,Masjid Isti'da
+10cb,9qe,u,
+10qa,959,m,Masjid Nurul Qurba
+10st,a2b,s,Mushola
+10co,86n,m,Masjid Agung Bengkalis
+114f,90n,m,Masjid Al Muslihun
+10gx,97d,u,
+11ki,91t,u,
+11e9,7wd,s,Mushola
+10y3,96c,m,Masjid Attaubah
+111w,720,u,
+10r9,7kx,u,
+1108,7nn,m,Masjid Nurul Iman
+108t,8nb,s,Mushola
+10et,91m,m,
+1033,9yc,s,Musala Nurul Hidayah
+zjd,9ug,m,Masjid Kuning
+q55,bwi,u,
+t65,bdn,s,Mushola
+11sx,8wo,m,Masjid Istianah
+11dc,8k2,s,Surau At-Taufiq
+1140,84t,m,Masjid Al-Kautsar
+10ev,9gn,m,
+4qw,6c4,m,Masjid
+5wx,7wg,u,
+8ud,8hv,m,Masjid
+k2n,ar7,u,
+ohn,ble,m,Masjid
+qt6,c3k,m,Masjid Raya Pakning
+rey,c2b,m,
+mkj,b5m,m,Masjid
+lxk,b7f,u,
+5oq,7jx,u,
+44a,5gy,u,
+11is,76h,s,Surau
+10rp,100f,u,
+12bd,10ml,s,Mushola
+qjc,u96,u,
+p0p,vjf,m,Masjid
+11hc,ahw,m,Masjid Al-Falah
+yg8,xkg,s,Mushola
+ypa,wlk,u,
+xzw,rmh,u,
+xp8,q7p,s,Mushola
+wxv,or3,u,
+n0f,10j2,s,Langgar
+naq,ymp,u,
+xw5,osu,s,Mushola
+10cx,zml,s,Mushola
+114f,xeg,s,Mushola
+10mq,9pc,u,
+10ob,8z6,s,Mushola
+zb7,and,s,Mushola
+z6b,bo2,s,Mushola
+10e1,9vl,s,Mushola
+z7w,c3g,s,Mushola
+yq1,c7t,s,Mushola
+109w,8rl,s,Mushola
+11rq,6u2,u,
+11uy,6v8,m,
+11vj,6vp,m,
+110a,7nq,m,
+111j,71t,u,
+111b,71p,m,
+z6j,bo0,m,
+zjk,9ue,m,
+11em,a0r,m,
+12fq,5qp,m,
+844,vhq,u,
+1k5,z0e,m,Masjid Nurul Iman
+gn,ak7,s,Surau Al-Hidayah
+s8l,bn7,u,
+104j,8vj,m,Masjid Koramil
+zy2,90i,m,
+h6u,atk,m,
+vnb,orp,m,
+10fy,826,m,
+10n0,8bi,m,
+5l6,6gt,m,
+1190,7g1,m,

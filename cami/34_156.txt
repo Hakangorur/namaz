@@ -1,0 +1,171 @@
+s0x,y8o,m,Nizam-E-Mohammedia Masjid
+rql,y8x,u,Mohammedia Masid
+rqf,y1p,m,Bee Saheba Masjid
+ryw,y62,m,Masjid E Azher Shah
+s4i,y2a,m,Mohammedia Masjid
+zog,10dk,u,
+zmj,12ff,u,
+zje,12gq,u,
+svk,ys1,u,
+t3v,ynl,u,Majid -e-Aqsa
+ybx,pm3,u,
+oqy,11za,m,Majid-E-Omer Farooq C Block (Basti Dawakhana)
+z9g,vnc,m,Masjid
+z5y,vnw,m,Fareed Masjid
+yz5,vjs,m,Tauheed Masjid
+103m,scf,m,Mosque
+ysy,sgq,u,
+wh2,11de,u,
+otq,z5s,m,Omer Shah Masjid
+so8,109l,u,Massjid
+101t,qe3,u,
+z6c,oot,u,Jumua
+oxh,12bv,m,Masjid e Fatima Naimatullah
+oxu,12db,m,Masjid-e-Quba (Ahle Hadees)
+oyb,127g,m,Farah Masjid (Mehdaviya)
+p0s,1270,m,Masjid Abul Hasnat AHLE SUNNAT UL JAMAT
+ovg,1265,m,Masjid-e-Harmain (Ahle Hadees)
+r4g,z4y,m,Jamia Masjid Ramnaspura
+r6j,z9k,m,Masjid Noor
+rcz,zro,m,Jamia Masjid Hakeem Mir Wazir Ali
+rjx,zen,m,Jamia Masjid Chanda BiBi
+y2p,rsx,m,Indra Nagar Mosque
+oqs,uzb,m,Rajendra Nagar Masjid
+y1g,x6r,u,
+tsb,y0m,m,Mosque
+yqp,wwc,m,Mosque
+tjp,wjo,u,golkonda fort
+zu1,t0j,u,
+tm7,10la,m,||Masjid e Mahboob Shahi
+uqj,z8y,u,Alamgiri
+reg,10kb,m,Mosque - Shah Ali Banda
+rpn,105n,m,||Masjid-E-Rohella
+uno,11qg,m,Masjid
+vob,ug7,m,Masjid-e-Bilal
+y00,yl3,u,
+zpj,10db,u,khadar jhanda
+r51,svz,u,
+s97,11lb,u,Darga kamli wale shah sahab
+s9t,11mm,m,Masjid
+s5b,11hu,m,Kali Masjid
+s8o,11ep,m,Osmania Masjid
+sd3,11go,m,masjid
+s8i,11i2,m,Noor masjid
+s7p,11hp,u,alawa bibi
+t11,10kg,m,Afzalgunj Masjid
+t15,10nq,m,Jamia Masjid
+s69,10ob,m,khader Yar Khan Masjid
+u3z,10ke,s,Shia Imami Ismaili Muslim Prayer Hall||Ismaili Prayer Hall
+vkd,uwu,m,Jamme Masjid Qutub Shahi
+105m,zac,m,Masjid-e-Ilahiya
+ujp,w7j,u,Ghouse- Ka-Chillah
+u6a,113e,m,BogulKunta Masjid
+tk7,y9n,m,Masjid e Gulam Rasool
+z6j,ut4,m,Parvath nagar Masjid||Parvath nagar Masjid-e-Ali
+p5v,lab,m,Jama Masjid
+q8m,ry8,m,Masjid-E-Himayath sagar
+zw1,10i3,u,Majid-E-Miskeen shah quadri
+12gh,rj0,m,Qutub Masjid Mosque
+qql,w17,m,Masjid-E-Faizul Quran
+spt,12k3,m,جامع مسجد عثمانیہ صرفخاص پلٹن||Jama Masjid Osmania Sarf-e-Khaas Palton
+sxe,12hy,m,مسجد حسینی||Masjid-e-Hussaini
+t0c,12a9,m,مسجد محی الدین انیسہ بیگم||Masjid-e-Mohiuddin Unnisa Begum
+t0z,11zd,m,صحیفہ مسجد||Masjid-e-Sahifa
+smp,115s,m,||Jamia Masjid Dar-ul-Shifa
+s8k,12fi,m,Masjid e Saliheen
+t3d,12fb,m,||Masjid Idara-e-Milia
+su0,11a4,m,مسجد حاجی کمال||Masjid e Haji Kamaal
+q6a,yzn,m,Masjid e Saliheen
+qhp,z5j,m,Masjid E Osman Zun Noorain Ahle Hadees
+qtq,z0o,m,Masjid e Assalaam Ahle Hadees
+rsy,y43,m,Masjid e Summaiya Ahle Hadees
+y8l,10go,m,Spanish Mosque
+viu,zqz,u,
+xa9,xa3,u,
+zbo,11dg,u,
+104n,sap,u,
+us8,w2n,m,Mosque
+rym,111m,m,||Masjid e Lashkar Jung
+t3u,11mn,u,
+umk,ulv,m,Great Mosque
+10j8,11mt,m,Jamia Masjid Hasmatpet
+qqu,p9c,m,Masjid-E-Razzaq
+ic5,uk1,u,
+s0y,y8t,m,Nizam-E-Mohammedia Masjid
+svj,ys3,u,
+t3w,ynn,u,
+vix,zqz,m,Khairatabad Mosque
+rtb,10ji,m,Mecca Masjid|مسجد مكة
+u3y,10kf,u,Shia Imami Ismaili Jamat Khana
+p95,w9p,u,
+v09,uad,m,Masjid-e-Sayeeda Moin
+up0,ul2,m,Masjid-e- Noor Qutub Shahi
+10k1,11mr,m,Jamia Masjid Hasmatpet
+10wc,11un,u,Eidgah Hasmatpet
+10xr,11vi,u,Hasmatpet Qabristan
+zfm,t80,u,
+p95,w9p,m,Premavathipet Qabrastaan Mosque
+oxh,12bv,m,Masjid e Fatima Naimatullah
+oya,127h,m,Farah Masjid (Mehdaviya)
+p0t,1271,u,
+oqy,11z6,u,
+r4f,z4z,m,Jamia Masjid Ramnaspura
+r6i,z9k,m,Masjid Noor
+rjw,zen,m,Jamia Masjid Chanda BiBi
+qyp,zk9,m,Masjid Qutub Shahi
+s61,11ov,m,Masjid
+w9u,12ev,m,Qutub Shahi Jamia Masjid
+wja,1272,m,Masjid e Firdoos
+w9l,121r,m,Masjid e Omar
+wdq,12jf,m,Rahimia Masjid
+u8w,zbv,m,Mallapaly Masjid
+rx9,10av,m,Masjid
+srl,117u,u,Aza Khana E Zehra
+smt,115c,m,جامعہ مسجد دارالشفاء||Jamia Masjid Dar-ul-Shifa
+shh,10p5,u,بادشاہی عاشور خوانہ||Badshaahi Ashoor Khana
+y0y,11af,u,Shia Imami Ismaili Khoja Jamatkhana
+t0v,11zf,m,صحیفہ مسجد||Masjid-e-Sahifa
+tsc,y0m,u,
+uwr,106t,m,Shahi Masjid
+11eq,vyv,u,
+xa9,xa4,m,Masjid E Khairul Anam
+11kf,oi0,u,Aqsa
+121f,y4g,m,Masjid e mohammedia
+ujc,ui7,m,
+v72,vx8,m,
+u50,103x,m,Ek Minar Masjid
+zgd,t8s,m,
+zfz,t87,u,
+ydj,y9j,u,BK Guda Mazid
+zhm,w1f,m,mohammedia masjid
+vf2,u49,m,Masjid-e-Umar Farooq
+uwu,uc0,m,Mumtaz Masjid
+t3m,12ff,m,idar-e-milia masjid
+ra6,12jw,m,salar mulk masjid
+ovb,1260,u,
+uix,vmo,m,Masjid-E-Habeeb
+spw,12ku,u,
+zgn,t7t,m,
+s9a,11yq,u,
+sbv,11ml,m,Masjid
+o5r,10uy,u,
+sg5,10u6,m,جامع مسجد دیوان دیوڑی||Jama Masjid Dewaan Dewdi
+zj8,12gv,u,
+wk3,wrs,m,Masjid Chiraan Palace
+v0x,11m4,m,Masjid
+126b,pfq,m,Tree Mosque
+y5x,10aa,u,
+11kd,uxk,m,Masjid-e-Mohammadia
+wsg,yxz,m,Jame Masjid Bi-Saheba
+z0t,nkx,u,
+xlp,x21,m,Mosque
+wvy,tz7,m,Masjid-e-Qutub Shahi
+x34,zjs,m,Masjid E Subhani
+sq0,12kt,m,جامع مسجد عثمانیہ صرفخاص پلٹن||Jama Masjid Osmania Sarf-e-Khaas Palton
+p69,l5l,u,Aashoor Khana
+qdg,st9,u,
+pqk,smk,u,
+rcx,zs8,m,جامعہ مسجد حکیم میر وزیر علی||Jamia Masjid Hakeem Mir Wazir Ali
+zbk,11w4,m,
+qxp,zwy,m,||Masjid e Pyaaru Miyan
+reh,10im,m,الله مسجد||Allah Masjid - Shah Ali Banda

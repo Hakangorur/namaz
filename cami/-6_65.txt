@@ -1,0 +1,92 @@
+10wf,uja,u,
+11at,v4v,m,Masjid Sheikh Amin
+zuz,z2d,u,
+110r,v2e,m,Al Jumaa Mosque
+10i2,x7i,u,
+100j,xwe,u,Baraza Kuu la Waislam BAKWATA
+10iu,x6m,u,
+10c8,z52,u,
+10q6,y4w,u,
+107h,yfk,m,Mecco Masjid
+10ht,ym9,u,
+xiu,vlr,u,AL-MASJID IBRAHIM
+xv1,wgv,m,Masjid al ghazal
+x55,w3i,u,
+wwv,w0n,m,Al-Masjidil-Istiqaama-Iseni
+z3u,vnl,u,
+xve,wh8,m,Masjid al ghazal
+ywe,voy,u,Al_Masjid latwif
+y6r,wge,m,Masjid Riyaadha
+y5m,vnr,u,
+wsk,x2k,u,
+xnd,x2u,u,
+102p,vy1,u,BAKWATA
+zti,wnk,m,Al Masjid lah
+10ko,wq2,u,Twaqah
+zzt,wg4,m,Masjid Madiynah
+zjr,ve7,m,Masjid Tawfiq
+zk0,vez,m,Masjid Tawfiq
+111s,v31,u,Msikiti wa Ijumaa
+zv0,vcj,u,Madrasat Ar Rahman Igogo
+zgm,vm8,u,
+10u3,uzl,u,
+112y,vcl,m,Masjid Abeid
+10z9,vlu,m,Masjid Noor
+115w,v17,u,
+10x2,vsu,u,Al-Madrasatu Jumbe Islamiyya
+1162,uyh,u,
+1123,vbe,u,
+1272,wov,u,
+1202,wbi,u,
+12hh,up6,m,Masjid Shamsiyat
+1294,ujm,m,Masjid Hudaa
+122p,uv2,u,
+10b6,trn,m,Burhani Masjid
+1243,dbx,m,
+10q5,y4w,m,
+10ht,yma,m,
+107j,yfo,m,
+10ik,x7p,m,
+10cb,z54,m,
+10o2,vt9,m,
+zzr,wg5,m,
+10le,w58,u,
+10kz,wq2,m,
+102r,vy0,m,
+x55,w3l,m,
+y6q,wgc,m,Masjid Riyaadha
+yws,vpb,m,
+wwq,w0s,m,
+xnd,x2w,m,
+xiu,vls,m,
+yfk,woz,m,
+xh9,w7s,m,Butimba A
+10wa,uj5,m,
+1125,vbd,m,
+10d8,tve,m,
+10f7,tvx,m,
+11au,v4v,m,
+1161,v1e,m,
+1164,uyi,m,
+1133,vcm,m,
+zk4,vej,m,Masjid Twaq
+10vv,ve3,m,
+10w6,vdc,m,
+10w8,vca,m,
+110o,v2b,m,
+10wt,vbt,m,
+zvb,vcu,m,
+111s,v31,m,
+1105,uzi,m,
+zwy,vn3,m,Madrasatul Hudaa Igogo
+1105,v19,m,
+10w0,vbg,m,
+zya,vfz,m,
+10u4,uzo,m,
+11l1,wbr,m,
+1201,wbj,m,
+12hc,upe,m,
+12hg,up1,m,
+1295,ujk,m,
+122o,uux,m,
+11oq,uxb,m,

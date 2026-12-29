@@ -1,0 +1,6 @@
+11cn,4mr,m,Zaviya Mosque
+120v,461,u,
+121n,4wn,m,Badulupitiya Mosque
+sqx,qza,m,Mohideen Jumma Mosque
+11rc,4me,m,Badulla Jumma Masjid
+1076,5ib,m,Rockhill Mosque

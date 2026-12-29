@@ -1,0 +1,26 @@
+ysg,cwf,m,Zincirlikuyu Mahallesi Yunak Cami
+4sm,f87,m,Gölyazı Mahallesi Yeni Camii
+4dy,f9f,m,
+4fa,f5p,m,Gölyazı Mahallesi Erenler Camii
+sn8,ytm,m,
+rjp,114w,m,
+2jn,55,m,Yapalı Mahallesi Camii
+yl3,kr1,m,Tuzyaka Mahallesi Kışla Camii
+4ng,f1a,m,Gölyazı Mahallesi Kürşat Camii
+ih3,2nl,m,Hacı Efendi Camii
+kbl,2hl,m,Sağlık Mahallesi Camii
+k1d,68t,m,Karayusuf Camii
+z4q,hob,m,Tuzyaka Mahallesi Hatip Camii
+zfh,ge6,m,Tuzyaka Mahallesi Tevfik Ağa Camii
+z8u,h1o,m,Tuzyaka Mahallesi Merkez Cami
+zp5,48j,m,Beşkardeş Mahallesi Camii
+qr,yd,m,Günyüzü Mahallesi Yeşil Camii
+1kt,2wn,m,Günyüzü Mahallesi Hacı Hasan Camii
+xp3,si,m,Osmanlı Camii
+x4x,8hq,m,Zincirlikuyu Mahallesi Torunlar Camii
+x0h,8wk,m,Zincirlikuyu Merkez Camii
+wse,bcx,m,Zincirlikuyu Mahallesi Adalı Cami
+t17,2qi,m,Yukarı Uzunkuyu Camii
+xdm,ks,m,Sultan Selim Camii
+sa0,2xf,m,Aşağı Uzunkuyu Camii
+xqo,ci,m,Ömeranlı Mahallesi Merkez Camii

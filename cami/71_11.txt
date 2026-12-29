@@ -1,0 +1,95 @@
+10rj,oll,m,مسجد العلامة عبد الحميد بن باديس
+e0y,cst,u,
+ieu,3t7,u,
+ihp,4k1,u,
+3zj,9q1,u,
+4fi,8ki,m,مسجد سبع رقود
+5k0,8p0,m,|مسجد
+49y,8it,u,
+cn,42q,m,مسجد الشيخ أحمد ميهوبي
+8i6,xnv,u,
+f8t,10k8,u,
+b64,125m,m,Vieille mosquée
+37b,wxq,u,
+255,xpz,u,
+be,vnw,u,
+5yt,ilg,u,
+10w5,nw2,m,مسجد العتيق||Masdjid al-Atiq
+10os,nie,m,Mosquée Omar ibn Khattab مسجد عمر ابن الخطاب|مسجد عمر ابن الخطاب
+zdk,121i,u,
+u0f,wdg,u,
+h93,7lk,m,مسجد الرحمة ماء عذب
+iab,rhq,u,
+gkx,lyu,u,
+bvm,llb,u,
+fbu,rju,u,
+i29,6xy,u,
+lo2,zfb,u,
+xfw,uk7,m,Mosquée EL Imām Mālik ibn Anas
+gmk,bf6,m,مسجد اولاد دريس|مسجد أولاد إدريس
+ix2,11a3,u,
+p9w,ti7,u,
+12b6,dye,m,مسجد حمزة بن عبد المطلب
+tuf,q4g,m,مسجد الشط
+cy8,mhy,m,|مسجد
+hc4,cl,u,
+4jc,9f1,m,مسجد عمر بن الخطاب
+xfu,uk7,u,
+ri4,b0h,u,
+r3k,8i9,u,
+nrr,a7s,m,مسجد علي بن أبي طالب أولاد مبارك
+ugr,ccb,u,
+h6u,107,u,
+hp3,17y,u,
+ifl,70z,u,
+hr3,7rz,u,
+gvj,8ee,u,
+pt9,dkm,u,
+ozl,2kh,u,
+nqc,2ld,u,
+th4,1qu,u,
+1292,6o7,u,
+11in,42x,u,
+10in,10on,u,
+m40,ja4,u,
+msh,i4n,u,
+l5x,8vn,u,
+jv8,75f,u,
+wvo,7q0,u,
+r6z,et5,u,
+tgc,itv,u,
+s0s,hiv,u,
+msi,i4k,u,
+xk8,3df,m,مسجد التوبة
+xqq,34r,m,مسجد البشير الإبراهيمي
+137,4rs,m,مسجد عمر بن الخطاب
+oq1,17v,m,مسجد أبي عبيدة عامر بن الجراح
+pix,fn,m,مسجد التوبة
+ofq,rol,u,
+e0y,csu,m,
+xu5,3j8,u,
+y7n,2zd,m,مسجد سعد بن العاص
+uc3,cwd,u,
+ojb,wr,m,مسجد الامام الشافعي
+9kw,vsm,u,
+ajz,vcf,u,
+9yi,vzk,u,El Atik
+oum,hd,m,مسجد ابو بكر الصديق
+o5y,7t,u,
+o3t,ng,m,مسجد عبد الحميد بن باديس
+vbl,dxu,u,
+pbt,13j,m,مسجد عمر بن الخطاب
+l2w,cey,m,
+ai1,vs3,m,
+a9c,1r8,m,مسجد الصلاح
+dle,bvm,m,
+da7,bo8,u,
+atv,nh,u,
+d6k,12hc,u,
+8nn,abn,m,مسجد الحسين بن علي
+7k0,cnm,m,مسجد الحمام
+89h,a9t,m,مسجد الفرقان
+n6h,xut,u,
+dg8,v5m,m,
+g58,tw1,u,
+83r,xkh,m,مسجد السلام

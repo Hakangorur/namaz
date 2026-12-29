@@ -1,0 +1,14 @@
+grf,32s,m,||Masjid
+h1z,2bf,u,
+dqp,1l4,u,
+dk4,ro,u,
+i90,3ea,m,مسجد الذخيرة الكبير||Al Dakira Big Mosque
+c5z,5w,u,
+ear,1a2,m,Fish Market Mosque
+e96,j0,m,Al Khor Mosque|مسجد الخور
+ido,3l9,m,مسجد شاطئ الذخيرة التاريخي||Al Dakira Beach Historical Mosque
+xeh,17c,u,
+rcz,49u,u,
+glf,1qq,m,مسجد الهدى||Al Hoda Mosque
+go0,1ed,u,
+gh3,1ds,u,

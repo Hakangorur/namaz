@@ -1,0 +1,3 @@
+gc1,10e8,m,Masjid Ghuroba
+bv0,rje,m,Masjid
+gbz,10e8,m,Masjid AL Ghuraba Baiturrahman

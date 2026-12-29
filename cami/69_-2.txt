@@ -1,0 +1,35 @@
+xkp,yym,u,
+uv5,3s7,u,
+ypq,cm7,u,
+ykr,loc,m,مسجد معاذ بن جبل
+o2o,szm,u,
+nz2,ste,u,
+o62,suz,m,مسجد البدر
+olx,syz,u,
+wrc,3gx,u,
+wws,3a1,u,
+x38,3gs,u,
+777,yo8,m,
+mgp,wzs,m,مسجد عائشة أم المؤمنين رضي الله عنها||Mosque "Aicha Oum Almo'eminine"
+mdk,xa1,m,مسجد علي بن أبي طالب||Masjid Ali Ibn Abi Talib
+lxd,xoy,u,
+ehc,lqc,u,
+emf,lkm,u,
+46y,dmb,u,
+xfj,yp5,m,مسجد عبد الرحمان بن شيبان
+z72,6mn,u,
+lm1,wxz,m,مسجد بلال بن رباح
+lbo,xce,m,مسجد عمر بن الخطاب
+l50,wra,m,مسجد الخلفاء الراشدين
+x39,3gq,u,Othman Ibn Affan;عثمان ابن عفان|عثمان ابن عفان
+wwd,2x8,u,Saïdat;سعيدات|سعيدات
+k6l,2s5,u,سيدي يوسف||Sayyidi Yusuf
+om1,j4u,m,Abou Bakr Essedik
+ovn,imn,m,
+orz,icf,m,
+wwp,3ae,u,
+wo0,38g,u,graba
+lqz,x9b,m,مسجد أبو بكر الصديق
+gta,p0d,u,
+mgs,wzg,u,
+m1o,wwf,m,مسجد أبو موسى الأشعري

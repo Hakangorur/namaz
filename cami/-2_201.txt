@@ -1,0 +1,138 @@
+zv,dx1,u,Musola
+324,607,m,Masjid Hj Alisma Alius
+mef,u85,m,Masjid Syuhada' Palangki
+10mb,5c0,u,
+m2w,m0u,u,Mushala Sawah Taratak
+m9l,mdr,m,Masjid Al Falah
+mla,mh8,u,Mushallal Nurul Mukmin
+7fs,bgj,m,Masjid Agung Al Munawarah Talang
+ygr,39m,m,Masjid Taqwa
+m5g,jjv,m,Masjid Baiutun Nur
+g6d,c6o,u,
+tla,b1n,m,Masjid Raya Sulit Air
+48i,8m3,m,
+30x,8q5,m,
+3ma,960,m,
+4iv,9sv,m,
+5vh,9eh,m,
+68j,ab0,m,
+60o,ace,m,
+6gn,a7e,m,
+7l9,bc6,m,
+7ns,b9s,m,Masjid Raya Talang
+8gl,b5i,m,
+93p,bqw,m,
+940,b8g,m,
+8sx,bty,m,
+adx,bco,m,
+aku,bdc,m,
+a44,bfp,m,
+af3,c35,m,
+9ij,bxr,m,
+9hz,bmq,m,
+9i5,bo6,m,
+9ea,bki,m,
+9xn,ako,m,
+am3,ahd,m,
+axs,b3t,m,
+bik,bhb,m,
+ciy,bml,m,
+bfl,bsi,m,
+b57,bq6,m,
+bnr,b6s,m,
+de6,by5,m,
+dax,bv5,m,
+dtg,bwk,m,
+efd,bya,m,
+eb6,b9y,m,
+csb,bs5,m,
+d20,bsu,m,
+ekm,bkx,m,
+ery,bqf,m,
+f3f,bty,m,
+far,bs4,m,
+g41,bwo,m,Masjid at-Tauhid
+g90,bqp,m,
+gfl,ax0,m,Masjid Nurul Iman
+gf6,akj,m,
+gts,bk2,m,
+gtv,arq,m,
+h9p,af1,u,
+htm,b0c,m,
+gl1,bv9,m,
+gp7,ac9,s,Musholla Fisabilillah
+haz,9zi,m,Masjid Nurul Hidaiyah
+hr2,9n6,u,Mushalla Nurul Yatim
+irm,9gk,m,
+hzl,9kt,u,Mushalla Nurul Haq
+i3o,9jf,u,
+i44,94e,m,
+i8s,9e9,m,
+i66,a73,u,
+isi,8sf,m,
+jcw,92q,m,
+jeu,9gl,u,
+khp,8hy,m,Masjid Taqwa
+krf,714,m,
+k5t,7jy,m,
+l0u,741,u,
+lbi,7w7,m,
+lyh,76v,m,
+m3j,766,m,
+lz0,7dw,u,
+m0r,7nx,u,
+lvd,7gi,u,
+ngo,7wc,m,
+n9q,7ug,m,Masjid al-Anshar
+p89,763,u,
+q14,7st,m,
+pqv,7a4,m,
+w7f,4sa,u,
+wqq,4le,u,
+wx6,4rp,u,
+ynx,4w0,m,
+xbc,4ra,m,
+xtc,3wh,m,
+ggn,cbi,m,Masjid al-Fithrah
+gby,cbl,u,
+gd6,chs,u,
+gbn,c6b,m,
+ghf,c54,u,
+gis,ccv,u,
+gb5,cl9,m,
+g7z,cm4,u,
+gjo,cj1,u,
+f68,ce9,m,
+fg5,cvi,m,
+f95,cwh,s,Surau Aur Kuning
+fqo,clc,m,Masjid Agung Al-Muhsinin Solok||Great Mosque of Al-Muhsinin Solok
+q6i,x9t,m,Mesjid Istiqlal
+px2,y64,m,Mesjid Taqwa
+clc,bji,u,
+o86,lfj,m,Masjid Agung Sawahlunto
+omk,lgn,u,
+10pj,lz9,s,Surau Lokuak
+10lm,m2r,s,Surau Pincuran
+10m9,m9c,s,Surau Sumur Darek
+10lw,mf4,m,Masjid Raya Taluk
+10wl,lxu,s,Surau Seghawang
+10kd,m50,s,Surau Loban
+10fx,m9u,s,Surau Basorah
+1120,m86,s,Surau Nibuang
+11dc,ljj,s,Surau
+2n2,77e,m,Masjid Aburrahman
+yx1,2a0,m,Masjid Ikhlas
+zl5,17j,m,Masjid Raya Batu Taba
+kru,8d4,m,Masjid Jami' Aur Duri
+lw9,7f6,m,Masjid Raya Sumani
+wp7,k77,m,Mushallah Nurul Ulum
+x5m,ka1,m,Mushallah Nurul Hidayah
+x5x,khk,m,Masjid Nurul Huda
+wxz,kiu,m,Mushallah Nurul Ihsan
+x7g,kwu,m,Mushallah Nurul Iman
+y05,jsn,m,Mushallah Tasnim
+xtm,kab,m,Mushallah Darul Himah
+xhq,kcj,m,Mushallah Nurul Yaqin
+xv7,kz4,m,Mushallah Babul Khairat
+y0i,ko4,m,Mushallah Babussalam
+lc0,kdn,m,Masjid Raya Silungkang

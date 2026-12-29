@@ -1,0 +1,30 @@
+2o5,7kq,m,Masjid Nurul Iman
+80u,8gy,u,
+6td,9uz,m,
+6zn,uzu,u,
+ce3,p6o,u,
+alz,p62,u,
+7c3,ae1,m,Masjid Raudhatul Jannah
+7w7,vuq,s,Mushollah Al Muhajirin
+853,v87,u,
+1uh,1g3,m,Masjid Darul Khulud
+3wr,8ne,u,
+4hy,8as,m,Masjid Darul Falah
+70a,9nj,m,Masjid An-Nur
+1a1,n7w,m,Masjid Al-Jihad
+8dn,va3,m,Masjid Agung At-Taqwa
+mh2,oxp,m,Masjid Al-Hidayah
+jw0,j5d,m,Masjid Besar Nurul Huda
+igx,hrr,s,Langgar Al-Munawwarah
+en8,gjh,s,Musholla Al-Ikhlas
+7tn,9sv,u,Islamic Center Malinau
+61g,bw9,m,Masjid Al-Muhajirin
+3zu,8jb,m,Masjid Darussalam
+78n,9vv,m,Masjid Al-Khairaat
+5ef,815,m,Masjid Agung
+6mo,988,m,Masjid Washiatul Islam
+64z,97m,m,Masjid Al Kautsar
+4b9,9dh,m,Masjid ISTIQOMAH
+89x,uzh,m,Mesjid Fastabiqul Khairat
+8fk,vvc,m,Masjid Al-Jihad
+8j4,w32,s,Musholla Al-Hikmah

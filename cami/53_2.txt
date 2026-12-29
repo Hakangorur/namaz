@@ -1,0 +1,14 @@
+10l2,64d,u,زاوية الشيخ بــاي
+10c3,6hu,m,Mosquée Emir Abdelkader|مسجد الامير عبدالقادر
+101z,5zy,m,Mosquée Belal ben Rabah|مسجد بلال بن رباح
+104o,64x,s,مصلى العـيد 18 فيفري
+10aw,63k,m,مسجد عمنات Mosquée Ommanate|مسجد عمنات
+10zm,5wr,m,Mosquée Hamza ben Abdelmotaleb|مسجد حمزة بن عبد المطلب
+10l0,61e,m,Mosquée Musaab Ibn Omir|مسجد مصعب بن عمير
+zqu,6bq,m,Anas Ibn Malik مسجد انس بن مالك|مسجد انس بن مالك
+10dl,5ug,m,Mosquée Kasbet Maikhaf مسجد قصبة ميخاف|مسجد قصبة ميخاف
+zu0,6ia,m,Mosquée Sidi Elaâbed|مسجد سيدي العابد
+zsw,69a,m,Mosquée Abi Saâd Elkhedri مسجد ابي سعد الخدري|مسجد ابي سعد الخدري
+10qx,5xr,m,Mosquée Jdid مسجد جديد
+10c2,6i2,m,
+glk,skx,m,Mosquée Saad ibn Mouad|مسجد سعد بن معاذ

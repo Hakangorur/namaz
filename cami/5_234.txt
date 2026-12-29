@@ -1,0 +1,58 @@
+qkg,xns,m,Masjid At taqwa
+r1d,yov,m,Masjid Baitur Rahman
+jwt,11zc,s,Mushola
+oyy,s31,u,
+xt6,qfr,u,
+11uw,n46,u,
+yku,qqq,u,
+mkd,z8b,u,
+nwp,vff,m,Masjid An Nur Bhayangkara
+nsb,vjx,s,Mushollah Al Hijrah
+q5k,the,u,
+ref,sog,u,
+pu3,rh2,u,
+pha,rkj,m,Masjid Sultan Maulana Muhammad Kasimuddin
+pl7,qki,m,Masjid Jabal Nur Yakin
+q6f,uq0,u,
+r8k,vqq,m,Masjid Sirojul Huda
+ppn,s3k,m,Masjid Jami' Habib Ahmad Alkaf
+rc8,sa7,m,Masjid Jami Nurussalam
+q01,uw3,m,Masjid Al Aqsa
+pul,qtu,m,Masjid Al Asnawiyah
+qpg,r2u,m,Masjid Jami Al Amin
+qnt,r6y,u,
+pzr,pwu,m,Masjid Al-Munawwarah
+q1b,rzd,u,
+qhg,rwi,u,
+rrz,s5d,u,
+r37,t7f,m,
+qxp,rjb,u,
+ray,s26,u,
+r78,tsb,m,Masjid Darul Aman
+sh4,tyv,m,Masjid Al Anshar
+szz,t4v,u,
+pib,s1w,u,
+o9k,rn2,m,
+oup,rqe,m,
+q9p,s61,u,
+q9a,re7,s,Langgar Al Ihsan
+jpa,wbr,m,
+kab,keh,u,
+j59,iu7,u,
+n3w,5av,u,
+rsp,sej,u,
+qsx,soc,m,Masjid Al Furqon
+r6n,si7,u,
+po3,t8c,u,
+pfo,v3y,u,
+r1l,usd,u,
+r2a,vz6,m,Masjid Al Muttaqin
+r7l,w9l,m,Masjid Al -Barokah
+re6,wjm,m,Masjid Al Hikmah
+pzc,sc8,s,Langgar Al Ikhlas
+jow,12ax,m,Masjid Baiturrahman
+ovr,p06,m,Masjid Jami Al-Fattah
+pu6,qk5,m,Masjid Jami Darul Falah
+qgu,sry,m,
+qk9,s6k,m,Masjid Agung Istiqomah
+qkv,sq5,m,Masjid Iana Tuthalibin

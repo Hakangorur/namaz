@@ -1,0 +1,123 @@
+zx9,g2s,u,مزگەوتی مۆریاس
+dj5,11lg,u,مزگەوتی تەکیە
+n5g,e7l,u,مزگەوتی کانی ڕەش
+9k1,e3s,u,
+98g,eh2,u,خلفا راشدين
+rem,sg3,m,مزگه وتی به رکیو||Barkew Mosque
+8td,ecf,m,مزگەوتی ئیمان||Eman mosque
+930,e3n,m,مزگەوتی حەسەنە ڕەشی بازگان||Hasanarashy Bazrgan Mosque
+8j9,ehr,u,مزگەوتی ئیحسان
+8nd,en0,u,مزگەوتی کانی توو
+8c4,eib,m,Mzgawti Gawra|جامع الكبير|Big Mosque
+912,ciw,u,
+7ls,f31,u,
+bh1,bcz,u,
+833,e20,u,
+dph,115m,m,مزگەوتی شێخ اسماعیل||Shekh Ismael Mosque
+r0r,s3y,m,مزگەوتی ابوبکری صديق|مسجد ابوبکری صديق|Abu Bakr Sdiq Mosque
+qlo,sef,m,مزگەوتی محمد رسول اللە||Muhammad Rasulullah Mosque
+qv4,s8n,m,مزگەوتی عوسمانی کوڕی عەفان||Uthman Ibn Afan Mosque
+rs3,s7m,m,مزگەوتی بەهەشت||Bahasht Mosque
+rix,s81,m,مزگەوتی ئیمام غەزالی||Imam Ghazali Mosque
+rse,tbi,m,مزگەوتی امام بوخاری
+d9x,11o3,m,Bukhary Mosque|مسجد البخاري|Bukhary mosque
+dpk,127x,m,مزگەوتی عوسمان||Othman Mosque
+wyb,6b9,m,مزگەوتی ڕووناکی|مسجد روناكى|Runaki Mosque
+r9s,saq,u,مرگةوتى گةوره||mzgawty gawra
+r27,sx0,m,مزگةوتى عمرى كورى خطاب|مسجد عمر ابن خطاب|Omer Ibn Khatab Mosque
+qva,siz,m,مزگةوتى صلاح الدين||Salahaddin Mosque
+rw4,ths,m,مزگةوتى مريمة خاتووم||Khatu Mariam Mosque
+roe,swx,m,مزگةوتى گةيلانى||Gailany Mosque
+rwq,s64,m,مزگەوتی کەسنەزان||Kasnazan Mosque
+ryl,sxz,m,مزگةوتى دارالاحسان|مسجد دار الإحسان|Dar Al-Ihsan Mosque
+scl,t59,m,مزگةوتى ئيمان||Iman Mosque
+dfv,1245,m,مزگەوتی نور||Nur Mosque
+dov,11td,m,مزگەوتی شافیعی|جامع شافعي|Shafi'i mosque
+vs1,6h7,m,مزگەوتی کەسەنەزان|مسجد كسنزان|Kasnazan Mosq
+wvx,71t,m,مزگه‌وتی ڕزگاری||Rzgari Mosque
+tl6,dxk,u,مزگه وتی ریبواران||Rebwaran
+x02,6fh,m,مزگەوتی گەورە||Arabat Great Mosque
+dfl,11ww,m,مزگە‌وتی حاجی كریم||Haji Karim Mosque
+tub,hx3,m,مزگەوتی گرێزە||Greza Mosque
+w54,656,m,مزگەوتی شەهیدان|مسجد الشهداء|Shahidan Mosque
+ocq,d55,m,مزگەوتی سەلاحەدین||salahadin mosque
+dnd,10x9,m,مزگەوتی ابوبکری صدیق|مسجد ابوبكر صديق|Abubakr sddiq mosque
+ne2,10e4,u,Mzgawty Grdy go||Grdy go
+o73,dhq,m,مزگەوتی گەورەی زەڕایەن||zarayan mosque
+ctd,10yf,u,مزگەوتی دایک
+r3g,sc2,m,مسجد حاجي فتاح||Haji Fatah Mosque
+qbc,wzi,u,مزگەوتی گردەەنازی
+rry,qy9,u,مزگەوتی ‌حاچی عەلی فەرەچ
+dw,ryi,m,مزگەوتی گوندی گمە||mosque gmma
+jpq,xxd,u,مزگەوتی فیردەوس
+orw,e0w,u,مزگەوتی ئیبن سەلاحی شارەزووری
+nj6,dq5,u,مزگەوتی زوبێری کوڕی عەوام
+e3q,10ut,m,مزگەوتی حاجی ساڵح
+216,p6i,u,
+o8b,dwh,u,مزگەوتی تەقوا
+oni,dn9,u,مزگەوتی غفران
+oi6,e78,u,مزگەوتی شێخ مەعروفی نێرگزەجاڕ
+ef2,11st,u,مزگەوتی وەیسی قەرەنی
+dhy,10ue,u,مزگەوتی کاک ئەحمەدی موفتی زادە
+e9o,11nl,u,مزگەوتی ئیمامی عەلی
+f9g,100k,u,
+fi7,zvd,u,
+zx7,g2s,u,
+ec8,118z,u,مزگەوتی ھاوکاری
+ory,dw2,m,مزگەوتی نالی
+r9y,sat,u,مزگەوتی گەورەی سەیدسادق
+nzm,e2v,u,مزگەوتی حەزرەتی ئیمامی حەمزە
+oh7,elc,u,مزگەوتی حەزرەتی ئەبوبەکری سدیق
+p6g,f2a,u,مزگەوتی ئیمامی شافعی
+pb0,et0,u,مزگەوتی قازی محەمەد
+oq1,ery,m,مزگەوتی گەورەی شارەزوور||great mosque of sharazur
+ozs,e1b,u,مزگەوتی شەهیدان
+nvr,dus,u,مزگەوتی کەماڵ حامید
+nbv,ds3,u,مزگەوتی زەڕایەنی کۆن
+nfx,e4z,u,مزگەوتی مەلا عەبدولکەریمی مودەڕیس
+ofe,dg7,u,مزگەوتی پیر خدری شاهۆ
+o77,dhn,m,مزگەوتی گەورەی زەڕایەن||Zarayan Grand Mosque
+oox,d5e,m,مزگەوتی مەحوی||mahwe mosque
+ol6,cw8,u,darwaza
+o12,d9b,u,مزگەوتی شێخ ساحێب
+nws,dhd,u,
+o5p,d33,m,مزگەوتی مەولەوی||mawlawe mosque
+o7o,cru,m,مزگەوتی کانی ئاسکان||kane askan mosque
+on3,f9i,u,مزگەوتی مەلا عەبدلکەریمی مودەریس
+oz8,f71,u,مزگەوتی شێخ سەعیدی پیران
+tjc,b3y,u,مزگەوتی بێستان سوور
+tj1,b3z,u,مزگەوتی بێستان سوور
+jh0,y5x,u,
+do7,11jb,m,Pasha Mosque
+dx7,11q3,u,
+e30,11q1,u,
+elj,125g,m,مزگەوتی ئوسامە||Osama Mosque
+d91,12jp,u,
+ekg,10ih,m,Sheikh Marouf Mosque
+cb0,ydu,m,مزگەوتی پریس||Pris Mosque
+enn,10e6,m,Huzaifa Mosque
+eyq,105g,u,مزگەوتی صالحین
+e1j,10kn,u,مزگەوتی کوردستان
+e7r,11y3,u,مزگەوتی مسعەب
+czr,11uv,u,
+eom,12d9,u,مزگەوتی بیلال
+8yr,dvf,m,مزگەوتی عومەری کوڕی خەتاب||Omary Kwri Khatab Mosque
+8zs,cpu,u,
+8w2,d0f,u,
+8kz,dtj,m,مزگەوتی ئیخڵاس|مزگه‌وتی ئیخڵاس|mzgawti exlas
+987,dut,u,مزگەوتی حاجی کاکی
+8xw,dn5,m,
+8go,ebm,u,مزگەوتی شافیعی
+8y2,eb4,m,
+8xt,eak,m,
+8xt,eak,m,
+8xs,eax,m,
+8xn,eb5,u,خانەقای شێخ عوسمان
+lhu,4xs,u,
+9pt,drd,u,مزگەتی ئیمامی حەمزە
+9d4,dfi,u,مزگەوتی عەبدولکەریمی مودەڕیس
+elq,103v,m,Imam Ahmed Mosque
+ek8,10rw,m,Quba Mosque
+f6f,262,u,مزگەوتی مەسۆی
+eaw,264,u,مزگەوتی عەلیاوا
+e8j,11dc,m,Imam Malik Mosque

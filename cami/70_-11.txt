@@ -1,0 +1,74 @@
+pni,aqw,u,
+jks,oke,u,
+jai,oih,u,
+kvr,4sk,m,
+mrb,7ww,m,
+woy,stl,m,مسجد الدكار
+wro,t5t,m,مسجد السوق
+wou,tbq,u,
+d1j,i4d,u,Zaouia Daekaouia
+d4m,iar,u,Zaouia M'Dakka
+d0y,i95,m,Mosquée Sidi Salem
+d2x,i6d,m,Mosquée Souk
+d1v,i8k,u,Zaouia Issaouiya al Haouta
+d4t,imk,m,Mosquée Onsar
+cz8,idg,u,Zaouia Raysouni
+dky,hkx,m,Mosquée Sidi Bouker Hadad
+dok,h2z,u,Afassi
+d29,hqy,u,
+d71,ijw,u,Zaouia Aoutioui
+dv0,gvq,m,Mosquée Mohamed VI
+d1w,imu,m,Mosquée Sebannin
+d3n,iej,u,Zaouia Ibn Ayiba
+e0y,h43,u,
+d2i,ia0,u,Zaouia Tijania
+d2f,ibe,u,Zaouia El Aluia
+czt,iay,u,Zaouia Al Kadiriya
+d16,ibw,u,Zaouia Naseria
+d4j,ihe,m,Mosquée El Akel||El Akel Mosque
+czj,i6u,m,Mosquée Sidi Bouhansa
+cx9,ia8,u,Zaouia Chakoria
+ci7,iij,m,Mosquée Sidi Boujmaa
+dan,heg,u,
+ddc,gre,u,
+cf4,hyq,u,
+yo6,vie,m,
+c49,j8d,u,
+u8j,11sw,m,مسجد الفردوس
+d0a,i28,m,
+czq,ic2,m,Grande Mosquée المسجد الاعظم|المسجد الاعظم|Grand Mosque of Chefchaouen
+czq,i6u,m,
+wox,stm,m,
+wrn,t5s,m,
+d0a,i28,u,Molay Ali Ben Rachid
+d26,heo,m,Masjid Al Sounna
+d4i,ihg,m,
+c1d,h38,m,
+cul,i2n,m,Masjid Moulay Abdelrahman Chrif
+d5e,i1z,m,
+cxb,ia7,m,
+dl5,hkv,m,
+d00,hr4,m,Mosquée Hassan II||Hassan II Mosque
+dw7,h3t,m,Mosquée Al Mohasinin
+d1v,imy,m,
+d4t,iml,m,
+d2m,ifp,m,Mosquée Rif Andalous
+bvm,hpy,m,
+dao,hef,m,
+ck2,hr7,m,
+e82,gyc,m,
+c8e,ggr,m,
+ctr,hy0,m,
+c3x,hw2,m,
+c7d,inr,m,
+cib,iil,m,
+d2r,i69,m,
+duu,gvo,m,
+bog,iiu,m,
+cwl,i9j,m,Mosquée Ibn Jelloun مسجد ابن جلون|مسجد ابن جلون
+ct2,io8,u,
+ct8,h3d,u,
+crt,iut,m,Mosquée Jemma Bouzafar||Jemma Bouzafar Mosque
+8mc,gdn,u,
+86y,4cl,m,
+okf,b1m,u,

@@ -1,0 +1,31 @@
+pp,6kb,m,Masjid Al-Ghofur
+m73,abw,m,Masjid Baiturrahim
+pmt,c2q,u,
+k5x,hlb,u,
+o5n,9xp,u,MASJID NURUL ISLAM
+kp0,am0,m,Masjid Baabussalam
+pmg,gfb,m,Masjid
+pn6,g3x,s,Musholla
+peh,g7r,s,Musholla
+p7k,ghn,s,Musholla
+pj1,g3i,s,Musholla
+ps3,gav,s,Musholla
+mba,afy,s,Mushola Baitul Jannah Perum Graha Pesona
+m7a,abo,m,Masjid Baiturrahim
+xd7,s4n,m,
+ol7,a49,m,Masjid Al Amin
+pn9,b5r,m,Masjid Al Jihad
+p27,a07,u,
+p7e,abk,m,Mesjid
+pdl,ajh,m,Masjid Sirajul Muhtadin
+oxy,9ug,m,Masjid Nurul Huda
+pry,bgs,m,Masjid Al Hikmah
+pil,ch8,u,
+ojy,9il,u,
+orp,9mi,s,Musholla Mujahidin
+op7,9q2,m,Masjid Mujahidin
+o5u,bnr,u,
+ofk,b3q,u,
+nbf,9d6,m,Masjid Nurul Hidayah
+o5i,9ue,m,Masjid Agung Riyadlus Salihin
+t6i,ih8,u,

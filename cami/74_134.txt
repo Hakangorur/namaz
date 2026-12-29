@@ -1,0 +1,14 @@
+zan,drf,m,MA`RIFAT jom`e masjidi||Cathedral Mosque MARIFAT
+125p,j5o,m,NOMOZ XOJIBOBO jom`e masjidi||Cathedral Mosque NOMOZ KHOZHIBOBO
+z80,bx2,m,ABU ISO MUXAMMAD IBN AT TERMIZIY jom`e masjidi||Cathedral Mosque ABU ISO MUHAMMAD IBN AT TIRMIZI
+114n,tit,m,HAZRATI BILOL jom`e masjidi||Cathedral mosque HAZRATI BILAL
+10nw,w95,m,ISMOIL MIR-OXUR SHONAZAR O'G'LI jom`e masjidi||Cathedral mosque ISMAIL MIR-OKHUR SHOHNAZAR UGLI
+11ry,103n,m,ABU ISO MUHAMMAD AT-TERMIZIY jom`e masjidi||Cathedral mosque ABU ISO MUKHAMMAD AT-TERMIZIY
+q4s,gi0,m,jom`e masjidi||Cathedral mosque
+hzx,jw3,u,
+k3b,n1e,u,Kokildor ota xonaqosi||Kokildor Khanaka
+kij,elk,u,Hakim At-Termiziy maqbarasi||Al Hakkim at-Termizi mausoleum
+kav,nvg,u,Sulton-Saodat kompleksi||Sultan Saodat
+g1y,lt3,m,Murch bobo jome masjidi
+j28,p0d,m,Manguzar jome masjidi
+j00,oih,u,

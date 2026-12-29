@@ -1,0 +1,57 @@
+1rb,1t6,m,Masjid & Imambargah Shuhdae Karbala
+1rz,4fz,u,Central Park Community Centre
+2it,3yk,m,Masjid Bilal & Islamic Centre
+2ed,3do,m,Jamia Masjid
+5dc,9lu,u,Chadwell Heath Muslim Centre
+7a8,4kx,u,Samr Centre
+3w3,3pe,u,
+gr0,11qx,u,Hamptons Centre
+7a3,4sb,u,Clayhall Islamic Centre
+hsp,10ks,m,Chelmsford Mosque
+2m2,1w4,u,Islamic Centre Upton Park
+28r,86,m,Masjid Ilyas
+3fe,1ze,m,
+3ew,2gh,m,The Muslim community Centre & Mosque
+396,2bm,u,
+2xl,2k5,m,
+2vl,29n,u,East End Islamic Centre
+2vq,2ai,u,East End Islamic Centre (Maktab Building)
+69w,71u,m,Newbury Park Masjid
+616,6sf,m,Imamia Mission
+261,1u6,u,Plaistow Jamia Islamia
+2m2,30j,m,Baitul Ahad Mosque
+1kg,1dn,m,Masjid Al Habib
+1xq,26z,m,Masjid-al-Falah
+1tt,1ob,u,London Iqra Academy
+2c8,2sf,m,Masjid Ibrahim
+51b,4bw,m,Masjid-e-Owais-e-Qarni
+2n5,8ra,u,Darul Ummah Goresbrook
+37p,3xi,m,Jamia Masjid Newham
+3of,420,m,
+5nj,dup,u,Havering Islamic Cultural Centre
+3j4,cqp,u,Madina Foundation Dagenham East Islamic Centre
+c7t,7n,u,
+8or,n3a,m,Brentwood Mosque
+3fe,1ze,m,Quwwat ul Islam Masjid
+3l5,27n,m,Masjid Yousuf
+1mr,1qn,u,Darul Arqam Muslim Community Centre
+3a2,2tz,m,Al-Karam Mosque
+3sm,4f,m,Masjid Stratford
+59l,zo,m,Leytonstone Mosque
+3er,5ze,m,Al Madina Mosque Barking
+2dg,69z,m,Masjid Alnoor
+bkb,4d,m,Gilwell Mosque
+4cj,5s2,m,Ilford Central Mosque
+35h,tv,u,Khidmah Academy
+2w8,qy,m,Faizan-e-Madina Masjid
+4v7,5s,m,Masjid-e-Usman
+498,vb,m,Cann Hall Masjid
+3k7,1jr,m,Azhar Masjid
+2ta,1fz,m,Masjid Abdul Aziz bin Baz
+574,b36,u,Dagenham Aishah Islamic Centre
+3ny,19d,u,Imambargah Qasr-e-Abbas (QAS)
+3jw,1x0,u,Minhaj Ul Quran Centre
+485,1pv,m,Masjid Isa Ibn Maryam||Jesus, Son of Mary Mosque
+idk,10rw,u,Ali Reza Islamic Centre
+765,27h,u,Qurani Murkuz
+415,42s,m,Shah Jalal Mosque

@@ -1,0 +1,13 @@
+1dq,b22,u,
+1db,a2i,m,Masjid Al-Ikhsan
+1a9,c45,m,Masjid Al-Huda Bantar
+25y,e58,s,Surau Al-Khairiyah
+29w,erm,m,Masjid Al-Muttaqin
+1v7,cjv,m,Masjid Raya Sabilal Muhtadin
+ks,gz2,s,Surau Al-Ikhlas
+10m,g2w,m,Masjid Darul Ulum
+ui,g3a,m,Mesjid Raya Selatpanjang
+7w,gdu,m,Masjid Al-Kautsar
+3o,f8k,m,Masjid Tanwirul Muttaqin
+8a,hqv,m,Masjid Al-Muawwanah
+100,gct,m,Masjid Bahrul Ulum||Bahrul Ulum Mosque

@@ -1,0 +1,15 @@
+dxh,rt,m,Masjid Al-Ikhlas Kayowa
+de9,io,m,Masjid Nurul Bilad Noge
+fws,2zg,m,Masjid
+h05,4lx,m,Masjid Djami Batui
+h5u,4le,u,musolah
+gpk,47k,u,
+fai,295,m,Masjid
+exi,29h,m,Musolah
+evh,2h2,m,Masjid
+cia,231,m,Masjid Nonong
+de9,io,u,
+etd,1xl,u,
+ecj,1kg,u,
+h2l,41e,u,
+h01,43e,u,

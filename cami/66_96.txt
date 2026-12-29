@@ -1,0 +1,27 @@
+ui9,wv2,u,
+110n,x1g,m,مسجد دانشگاه
+11ej,s0p,m,مسجد النبی
+xyj,k1z,m,مسجد بین راهی||Mosque along the way
+101g,xgr,m,مسجد آیت اله کمالوند||Ayatollah Kamalvand Mosque
+10ma,yem,m,مسجد کمالوند
+yil,q85,m,مسجد امام حسن عسکری||Imam Hassan Askari Mosque
+zz8,lnw,m,مسجد شهرک بابا عباس
+10e9,tn8,m,مسجد بام
+11n1,uro,m,مسجد امام هاشم
+11md,vqc,u,
+v7r,qwt,m,مسجد شهید بهشتی
+11d2,vbq,m,مسجد
+10p6,pyv,m,حسینیه
+11mb,vq8,m,
+105t,qu8,m,مسجد حاج تقی حیدری
+12cr,s3b,u,مصلی الغدیر
+1155,qz8,u,توسلی
+11mz,rx1,m,مسجد شهید آیت الله مدنی||Mosque martyr Ayatollah civil
+z8s,pgk,m,مسجد امام علی
+zsj,wzr,m,مسجد امام رضا
+113j,x15,m,
+110l,x1m,m,
+1116,w96,m,مسجد||Mosque
+xzh,ork,m,مسجد امام حسین (ع)||Imam Hussein Mosque (AS)
+zp6,r9i,u,آیت اله مدنی
+zyo,lnk,m,مسجد شهرک بابا عباس

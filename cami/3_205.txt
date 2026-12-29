@@ -1,0 +1,91 @@
+r13,xey,s,Surau Omar Al-Khattab
+zib,y5s,m,Masjid Kg. Mohd Nor
+xtb,z5j,s,Surau Batu 7
+s1i,wuk,s,Surau Al-Hijrah
+qtc,wuv,s,Surau India Muslim Selatan
+sad,xq1,s,Surau Al-Ghufran
+rqa,xjj,s,Surau Ar Rahmah
+qwr,wye,s,Surau Arab
+rxg,xm8,s,Surau Al-Rahman
+qf7,xto,s,Surau Al-Ridhuan Jalan Kenangan
+q4n,xul,s,Surau Al-Taqwa SMK Dato’ Syed Esa
+qzq,x55,s,Surau Al-Muhajirin Gunung Soga
+qxo,ydk,s,Surau Saidina Abu Bakar Al Sidiq Kampung Johor
+qhp,wrr,s,Surau Al Falah (Kuarters JPS)
+prw,x07,s,Surau Taman Banang Hight
+qmx,yb0,s,Surau Taman Sri Penggaram
+qhg,ylv,s,SURAU AL-ALEEM
+r8p,yio,s,Surau Al-Muhajirin Gunung Soga
+r5b,xot,s,Hajah Fatimah Musolla
+t45,xeb,s,Surau Kampung Linau Besar
+st7,wh6,s,Surau Al Falah
+rsv,xzq,s,Kampung Kenangan Dato Onn Musolla
+rzm,y1n,s,Surau Al-Kauthar
+rmp,w3x,s,Surau An Nur Kampung Bintang
+t7t,zq0,m,Masjid Jamek Parit Besar
+y7g,c3q,m,Masjid Jamek Parit Jamil
+tw6,l5u,m,Masjid Sayyidina Umar Sarang Buaya
+vhi,szz,m,Masjid Jamek Parit Haji Rasul
+vtm,tva,m,Masjid Jamek As-Syakirin
+vjn,s6z,m,Masjid Jamek Engku Ahmad
+12ad,7hd,m,Masjid Jamek Nuruliman
+tq3,qwk,s,Surau An Nur Parit Siba
+rm5,pah,u,
+rh5,pyi,u,
+qhn,rxr,m,Masjid Jamek Nurulhuda Bagan
+qo9,xbs,m,Dato Bentara Luar Batu Pahat Mosque
+12ki,10gw,u,
+m9e,107a,u,
+ntb,10bb,s,Surau Abu Bakar As-Siddiq
+tb2,111q,m,Masjid Seri Beroleh
+10dp,to0,m,Masjid Jamek Kampung Sungai Lontok
+sd6,10ln,m,Masjid Jamek Seri Beroleh
+umn,k3b,u,
+uhx,kom,s,Surau Al-Hidayah
+pmj,wrz,s,Surau Kampung Petani
+w27,ktw,m,Masjid Al-Mutawaqililallah
+tw0,l5s,u,
+w6x,dvy,u,
+yaa,jl1,u,
+zv6,koj,u,
+zvg,gvs,u,
+10ku,ldp,u,
+wtx,qxt,u,
+10vp,gbm,u,
+z2u,gt5,u,
+10zx,lv0,m,
+y6m,c4d,m,
+u9t,t29,m,Masjid Jamek Batu Puteh Laut
+11sa,smg,m,Masjid Jamek Simpang Tiga
+vpb,eon,u,
+zek,ay5,m,Masjid Jamek Parit Jawa
+rhe,yfe,m,
+rh3,ygl,m,Masjid Sultan Ismail
+sqy,ydh,s,Surau Al-ikhlas Taman Maju
+xz1,lij,u,
+qqc,zcb,s,Surau Al Azim
+pyy,xq5,s,Surau An-Nur Taman Soga
+jgd,1242,m,مسجد جامع تنجوڠ لابوه
+nll,12fn,m,Masjid Jamek Ar-Rahmah
+obl,z9x,u,
+k8i,128a,s,Surau Kg. Muhibah Jaya
+11cw,z1q,m,
+11cr,z24,u,
+10qi,tqg,m,
+11bo,t0g,s,Surau Al-Mansur
+wt5,z5r,m,Masjid Jamek Tongkang Pechah
+u7j,yke,m,Parit Bilal Mosque
+r00,v4v,m,Masjid Ar-Raudhah Peserai
+r7e,u8d,u,
+r7e,tpr,u,
+qzc,reb,u,
+rbh,qzf,s,Surau Hj. Moin
+s0r,ocy,u,
+st2,mub,u,
+th2,lyf,u,
+vh0,i5v,u,
+vvz,h3j,u,
+x2n,d3s,u,
+10fp,a5b,u,
+11p0,930,u,
+uiy,k4b,m,Masjid Jamek Pekan Baru

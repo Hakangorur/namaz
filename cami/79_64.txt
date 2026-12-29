@@ -1,0 +1,69 @@
+80h,h3,m,
+ohq,yxu,m,
+om8,ye2,m,
+5zf,abn,m,
+62n,9f5,m,Fahri Altan Camii
+6wb,jzf,m,
+7fa,aj0,m,
+epy,kl6,m,
+c12,qfw,m,
+7cc,v0q,m,
+opz,c68,m,
+ofe,fcb,m,
+odx,lkx,m,
+122q,wy8,m,
+10f5,hgj,m,
+128t,mfc,m,Sinanlı Ulu Cami
+129y,mkj,m,
+7mh,bal,m,
+50a,bwa,m,Sultan Alparslan Camii
+3r9,btx,m,
+5zh,bbr,m,
+43y,4su,m,
+vb5,10hm,u,
+uyq,z6a,m,
+6gb,blz,m,
+6l3,b58,m,
+713,an8,m,
+6jx,an6,m,
+6kn,a4v,m,
+5k3,9hq,m,Sanayi Camii
+5z7,c34,m,İstiklal Cami
+9bd,dgr,m,
+hd7,7qg,m,
+jhn,610,m,
+slb,61h,m,
+zyu,glg,m,
+12ja,m1c,m,
+lv3,twt,m,
+hia,r0t,m,
+gzu,m1s,m,
+d9p,ht2,m,
+6ay,9bt,m,
+5v4,9y9,m,Yunus Emre Camii
+5fc,a9k,m,Hacı Muharrem Camii
+4y2,aqx,m,
+4nr,bko,m,Duatepe Şehitler Camii
+3nu,ax1,m,Toki Alime Hatun Camii
+8f1,9gh,m,
+c8q,xp7,m,
+11bt,10k0,m,
+5ek,cvo,m,Borsa Cami
+h75,rbj,m,
+8a,5sc,m,
+6wg,9du,m,Hz. Ebu Bekir Cami
+63e,ap3,m,
+5q1,980,m,
+2w1,e6m,m,
+o75,tpy,m,Başkent OSB Camii
+4p1,ax9,m,Süleymaniye Camii
+541,b32,m,Şentepe Ulu Camii
+5c5,az9,m,Esentepe Mahallesi Camii
+5eg,ao7,m,Gülveren Camii
+582,9cn,m,
+63p,6ea,m,
+7lt,a40,m,
+697,alx,m,
+wck,sdz,m,
+ycr,u6u,m,
+mj1,za5,m,

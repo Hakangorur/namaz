@@ -1,0 +1,74 @@
+j,ljg,m,Al Zouzo Mosque جامع الزوزو
+154,kx0,m,جامع المرفأ
+xu,ld9,m,Huryieh Mosque جامع حورية
+1f2,kv4,m,Batrla Mosque جامع البطرني
+zv,m5s,m,مسجد حسين عمر عاشور
+xx,m4l,m,مسجد الإمام علي بن أبي طالب
+yj,m4m,m,جامع الطاعة
+zt,lzd,m,جامع خالد بن الوليد
+2i2,lmg,m,جامع انجرو
+2bb,ls2,m,جامع الفاروس
+23q,m6v,m,جامع القعقع
+1wa,lm2,m,مسجد فاطمة الزهراء
+1xv,lph,m,جامع الرشيد
+1jp,m8k,m,جامع ياسين قلعة
+1lz,ltd,m,جامع الجود
+ja,nc5,m,Mohammad Hadi Mosque مسجد محمد الهادي
+la,nk9,m,جامع النور
+li,mw8,m,جامع فلسطين
+q9,mkf,m,Mosque immigrants جامع المهاجرين
+o8,m3e,m,جامع العراج
+3ga,mdo,m,Mosque of the Caliphs جامع الخلفاء الراشدين
+2ip,nst,u,جمع الإمام الحسن العسكري
+3n8,ng7,m,جامع بسنادا
+3iy,ocu,m,جامع مقبرة بسنادا
+3n4,km5,m,جامع النور و الأمل
+27y,mii,m,جامع الرسول الأعظم
+13b,l8h,u,الحمد
+132,lkk,u,صليبة
+14d,ln4,u,ضحى
+19k,lgx,u,بازار
+4f8,pqr,m,جامع سقوبين
+hg,la9,m,Al Hussein Mosque جامع الحسين||Hussain
+1f7,lp1,u,Obada bin elsamet
+ne,ln0,m,Rahman Mosque|جامع الرحمن
+2fg,n6u,m,جامع بستان الريحان
+73k,joa,m,مسجد عبد الله ابن مسعود|المسعود بن هاني
+s7u,sb0,u,الخضر||Al Khidr
+43x,let,m,جامع الإمام الحسين
+1ec,mg2,m,Al-Rawda mosque|مسجد الروضة
+1mu,ld3,m,Al_ajjan Masjed|جامع العجان
+18m,ls1,m,Ruslan Pasha Masjed|جامع رسلان باشا
+14t,kxf,u,
+h7,l9p,u,
+ke5,10zf,m,
+wv9,11jy,m,جامع كسب
+13l,l7r,u,
+23k,m6r,u,
+6bj,jbz,m,جامع الإمام محمد الباقر
+1i0,mpt,m,جامع ياسين
+2kr,llj,m,جامع الإمام جعفر الصادق
+2qh,mmi,m,جامع السيدة عائشة
+2o3,mob,m,جامع الأسعد
+1h8,lkm,m,جامع صوفان||Sufan Mosque
+1k2,llf,u,
+1jz,m8l,m,جامع ياسين القلعة
+1e4,lw8,m,مسجد المغربي
+xz,m4m,m,مسجد الإمام علي بن أبي طالب
+ye,m4y,m,جامع الطاعة
+219,lpg,m,جامع التريفي
+1co,lmo,m,Al-jadeed masjed|جامع الجديد
+235,lhr,m,جامع عمر ابن الخطاب
+1m3,lt6,u,
+3gc,mdn,u,
+2ri,mbq,u,
+n,lji,m,جامع الزوزو||Alzzouz Mosque
+zt,lzf,m,جامع خالد بن الوليد
+3n4,km7,u,
+3iq,nlx,u,
+3nh,nfu,u,
+282,ndo,u,
+ll,mw9,m,جامع فلسطين
+3hk,p0d,u,
+44n,mte,u,
+4f6,pqs,u,

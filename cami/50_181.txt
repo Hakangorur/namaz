@@ -1,0 +1,30 @@
+9wl,dzu,m,Upojala Mosque
+8zv,epg,m,Ballikandi Old Mosque
+9kf,dzf,u,Baitos Salam Jame
+8xg,ctd,m,South Volanipur Mosque
+9dg,ees,m,West Bhalikhandi Baity Sonit Jame Mosque
+99a,e3q,m,East Bhagichapara Jame Mosque
+9c7,cu1,u,Kalimund Temple
+8nf,dz4,u,Dokhinpara Jame Mosjid
+957,exc,m,North Dorshal Jame Mosque
+952,dva,m,Baitun Nun Jame Mosque
+95n,dus,m,Baitun Nun Jame Mosque
+94l,duy,m,Baitun Nun Jame Mosque
+9kb,dpz,m,Baitul Aman Shahi Masjid
+9ij,cva,u,Rounakari Temple
+9hx,cua,m,Mirkuhthava Mosque
+9fh,djt,m,
+afn,dok,m,Moddhombagun Kali Temple
+ado,e4j,u,
+9tr,dod,u,Rini Alim Madrasha
+acy,dpp,m,Moddhombagan Dubussunnat Jaime Mosque
+9pm,crv,u,Islampuri Dhakumarca
+9z1,ch4,u,Dharasalam Soiladohjame
+9vc,eiu,m,Lengura Mosque
+9mp,dhw,m,Teri Bazar Bono Mosque
+9rk,cri,u,Dhakumarca Islampuri Jame
+9u5,cns,u,Islampuri Dhakumarca Dariasalam Abasik Madrasha
+9pj,crv,u,Eid Garden
+73o,u2,m,Darul Ulum madrasha mosque দারুল উলুম মাদ্রাসা মসজিদ
+5xg,tx1,m,তানা মসজিদ||tana mosque
+5vt,u5v,m,dhamohol

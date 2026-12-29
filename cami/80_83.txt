@@ -1,0 +1,39 @@
+ol3,2dp,m,
+iy3,12u,m,
+ra8,49w,m,Demirciler Köyü Camii
+rgz,4d9,m,
+xx9,10m0,m,
+wbf,iza,m,
+w5c,hmt,m,
+12cr,p72,m,
+y8z,10bp,m,
+10iq,fqt,m,
+jny,41l,m,Aktaş Köyü Camii
+lxi,4rz,m,
+oie,7cy,m,
+pqk,96y,m,
+3h,5fx,m,
+1zc,4ri,m,
+2zw,jgr,m,
+wm,11u6,m,
+1rq,zc5,m,
+3ta,z9n,m,
+246,x8g,m,
+4n4,10k6,m,
+4g6,xst,m,
+121z,d5,m,
+vhk,4g0,m,
+n8z,268,m,Bahçeli Cami
+11po,k9d,m,
+r8k,n68,m,
+yf,b0v,m,
+z55,ak,m,
+11d3,c9,m,
+n6b,39z,m,
+mxd,3zk,m,Merkez Camii|المسجد المركزي
+ms2,3ty,m,İhsaniye Camii
+qvi,scf,m,Büyük Aslanpaşa Camii
+qsh,sjr,m,Merkez Camii
+qdz,sdh,m,101 Evler Camii
+14h,orp,m,
+1fq,jy4,m,

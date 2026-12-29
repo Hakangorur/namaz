@@ -1,0 +1,71 @@
+1ps,huh,m,Government Quarter Mosque
+15r,g42,m,Masjid ul mubarak
+15o,g42,m,Masjid ul Mubarak
+edj,og0,m,Masjidhe Mubarak and Madarasa
+1k9,fj6,m,Jumma Masjid
+lrt,k46,m,Mosque
+4p3,iqq,m,Village Road Mosque
+5oy,l8z,m,Governers Bodyguard Mosque
+3io,h7o,u,
+p2,f43,m,Juma Masjid
+3v0,7mx,m,Mosque
+85m,7k7,u,
+59p,gsw,m,Azad Nagar Mosque
+9au,4yz,m,Pattabiram Mosque
+2az,h6x,u,Dharga
+716,hk2,m,Madina Mosque
+7ij,jp5,u,
+4zc,lgw,m,Masjid d Qudusia
+1t8,ge6,m,Masjid-E-Hameediya
+29a,gc1,m,Masjid -E- Taqwa
+3w1,ges,m,Masjid E Haqqani
+6hw,jr9,m,Aysha Masjid
+w46,oia,m,Big Jamia Masjid
+86k,mt0,m,Mufaddal Park Bohra Masjid
+4wy,l1r,m,Triplicane Big Wallajah Mosque
+4aa,kyy,m,Triplican Lebbai Mosque
+4tn,l9e,u,
+725,me0,m,Saifee Mosque
+8o4,lfb,u,Madarsa Dawathul Huda
+7ai,mdw,m,Mamoor Mosque
+7fo,m5t,m,Maqdoomi Mosque
+1yk,il7,m,Ayesha Mosque
+ae,l1n,m,Masjid Allah
+7vu,mil,u,
+7ig,mfq,m,Ashraf Mosque
+7rv,mis,m,Edgah Mosque
+7vi,m8e,m,George Town Mosque
+6z4,lx6,m,Memon Mosque
+6z5,lru,m,Godown Street Mosque
+80s,lyf,m,E Islah Sazan Mosque
+7ge,lzm,m,Mualla Mosque
+42j,hkm,m,Masjid Mahmood
+3lt,esh,u,
+5e4,kxa,m,Ghulam Hussain Mosque
+8wk,831,m,Masjid e-Mubarak
+bb0,4nx,m,AMS Masjid
+6j9,kui,m,Periamet Masjid
+696,l0n,u,Siddique Sarai
+3p7,l7d,u,
+4k3,kyu,u,
+4up,l9i,m,
+4vw,kr4,u,
+263,i4h,m,Nawab Fazeelathunnisa Begum Sahiba Masjid
+491,jom,m,Thousand Lights Mosque
+8g8,lp3,m,The Cutchi Memon Masjid
+43k,l3j,u,
+54a,ko2,u,
+54q,knd,m,Makkah Mosque
+1k6,gvf,m,Nawab Sadatullah Khan's Jumma Masjid
+4x4,l01,m,
+639,d78,m,
+8qr,gpb,m,Masjid Nooriya
+472,kk6,u,
+30q,hue,m,Jamia Masjid (Shafi'i)
+4x7,d1c,m,
+5uv,kt4,m,Masjid Osmaina
+8xz,bw3,m,Masjid-un Noor
+6s5,hu4,m,Oruma House
+1zb,hj5,m,Dastageer Sahib Jamia Masjid
+4ur,l9f,u,
+2se,c3p,m,Masjid-e-Mohammadia

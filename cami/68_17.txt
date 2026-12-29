@@ -1,0 +1,20 @@
+r0t,s77,m,جامع التوحيد||Mosque
+pxn,wht,m,Mosquée Lortes||Mosque
+wbh,ma6,m,Mosquée ben Yakoub||Mosque
+xke,j86,m,Mosquée s.Ahmed Zarrouk||Mosque
+wwy,lnp,m,Mosquée Elbaraka||Mosque
+uqh,nfg,m,|مسجد
+uc0,oqz,m,الجامع الكبير لالة||Great Mosque
+w0k,m18,u,Ajjamaa Elkebir
+wbj,m9y,m,Mosquée ben Yakoub
+mwc,k9o,u,
+x2h,lja,u,
+utx,n2x,u,
+v52,mx9,m,
+v5j,my1,m,
+v5p,mw7,m,
+jhe,j9o,u,
+n2p,jry,u,
+ptk,ywm,u,
+x4j,jfj,m,Mosquée ennour||Mosque
+pg8,zyo,m,مسجد نشيو

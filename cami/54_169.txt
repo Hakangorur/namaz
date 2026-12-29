@@ -1,0 +1,21 @@
+2tv,xj5,m,Aaisa Jama Masjid
+2x6,xmb,m,Sugra Masjid
+36c,xjc,m,Khutwa Nuri Jame Masjid
+361,znd,m,Belhiya Jame Masjid
+3dv,z84,m,Dihtol Jame Masjid
+4hd,ph2,m,Noori Masjid
+5bq,ooa,m,Masjid Belal
+4no,pmu,m,Illu Rehman Masjid
+6v0,pa5,m,Umar Faruk Masjid
+8br,qdv,m,Noori Masjid, Bahuari pidari
+5z3,p1t,m,Noori Masjid
+808,qj8,m,Abakra Masjid
+65o,qf0,m,Nagardaha Masjid
+fb,zqi,m,Masjid
+aqr,x7j,u,Madina Masjhid
+avc,x7e,u,Madina Masjhid
+91m,vyt,u,Madina Masjhid
+8np,woq,u,Madina Masjhid
+83c,tm0,u,Madina Masjhid
+ljc,11rr,m,Jame Masjid
+bb8,12hn,m,Jamiya Masjid Beheri

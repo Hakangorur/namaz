@@ -1,0 +1,71 @@
+epd,qwl,m,Cemal Sönmez Çelik Cami
+dim,s4u,s,Mescit
+prn,dd1,u,Bașpinar
+gsa,wny,m,Mosque
+h4l,vxl,m,University Mosque
+pli,mp7,m,Zeytinlik Cami
+dsd,ry8,u,
+d9m,s7i,m,Ömeriye Mosque
+gs4,wpj,m,Hala Sultan Camii
+is0,32r,m,Kalkanlı Cami
+glj,1jw,m,Şeyh Nazım Kıbrısi Cami
+ded,s0n,u,
+ds4,s9c,u,Yenicami
+chh,166,u,
+cv0,ny,m,Salih Zeki Özkan Cami
+fsb,4ck,m,Mevlevi Cami
+ci5,88d,m,Gayretköy Cami
+nmu,49z,m,Tepebaşı Cami
+ok3,rbf,m,Camii
+nqs,5rq,m,Çamlıbel Cami
+pxe,59a,m,Şehit Allahverdi Kılıç Cami
+ekt,pbh,m,Cumhurbaşkanlığı Camii
+hwa,d3e,u,
+h4t,oyk,m,Dr. Suat Günsel Camii||Dr. Suat Günsel Mosque
+fhd,q4v,m,Ortaköy Camii|مسجد أورتاكوي|Masjed;Ortakoy Mosque
+n6g,89o,u,
+m3v,idy,u,
+ghx,lhg,m,Beha Hüseyin Köprülü Camii
+pw4,owu,u,
+pa8,oha,u,
+qbp,oqn,m,Ağa Cafer Paşa Camii
+ene,rmu,m,Yenişehir Camii
+fky,s2x,m,Ebu Bekir El Sıddık Camii
+dkl,rux,m,Turunçlu Fethiye Mosque
+dmc,s4n,m,Selimiye Camii|مسجد السليمية|Selimiye Mosque
+qjt,9jw,m,Karşıyaka Camii
+dnu,rme,m,Arabahmet Camii||Arab Ahmet Mosque
+dpp,rtl,m,Sarayönü Camii
+kcw,h68,u,
+mw4,kmp,u,
+gbf,smc,u,KKTC Din İşleri Başkanlığı
+ejl,r2u,s,Mescit
+dp0,s8u,m,Haydarpaşa Camii||Church of St.Katerina (14 c.)
+dvm,s4i,m,Akkavuk Masjid
+gq4,nlo,u,
+egp,smz,m,Küçük Kaymaklı Cami
+eph,qwh,m,
+ebk,5v0,m,Şahinler Camii
+e9u,5u2,m,Eski Cami
+dv6,2s7,m,Akçay Cami
+dnu,rxa,u,
+dft,3wb,m,Zümrütköy Camii
+pwa,laa,u,
+l09,u30,u,
+gw1,pfl,m,İsmail Safa Camii
+jyx,11gr,m,Tepebaşı Camii
+j30,111r,u,
+kdd,11fa,m,Başpınar Yeni Cami
+g8u,lbs,u,
+y4,zt5,u,
+d1m,s72,m,Τζαμί Μπαϊρακτάρη||Bairaktar Mosque
+9yu,64l,u,Τζαμί Περιστερώνα
+cyx,bb3,m,Tζαμί Δένειας
+dic,sh2,m,Taht-el-Kale Mosque
+55g,xuw,m,Mosque School
+dpo,ji0,u,
+iy1,2lf,u,
+g3v,q0s,m,Göçmenköy Nurettin Ersin Paşa Cami
+pfy,puh,u,
+q8l,f0v,m,Alsancak Zafer Bolkan Camii||Alsancak Zafer Bolkan Mosque
+ro0,2ny,u,

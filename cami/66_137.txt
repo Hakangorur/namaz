@@ -1,0 +1,25 @@
+ik9,sci,u,
+fd7,gz2,m,Nawabad Masjid
+dgr,hpj,m,د محمدخېلو جامع مسجد||Mohammad Khill Grand Masjid
+dnj,hq8,m,Mohammad Khill Old Masjid
+f2p,h3e,m,حمیدالله جان مسجد||Hamidullah Jan Masjid
+ena,gug,m,مسجد
+f7a,gx6,m,مسجد
+d6v,lwr,m,د ښارولي مسجد||Municipality Mosque
+cpr,kn6,m,د تتېوالو زوړ مسجد||Tatiwal Old Masjid
+cqc,kni,m,د تتېوالو نوی مسجد||Tatiwal New Masjid
+d26,m0g,m,د ښرنې د روغتون مسجد
+fnk,iha,m,کاکۍ مسجد||Kakai Masjid
+eu2,i62,m,د ممي د کلي مسجد||Mamai Masjid
+dxp,i13,m,د خانو مسجد||Khano Masjid
+dh3,lwr,u,
+did,m5m,u,
+ch4,70d,m,د اخندزاده خېلو مسجد
+j3x,ekk,m,د حاجي محمد علي جلالي مسجد
+gak,nro,m,د عمبرخېلو مسجد
+dgu,i2o,m,چکان مسجد||Chakan Masjid
+bs1,n3n,m,د عمبرخېلو مسجد||Amberkhil Mosque
+b67,m2d,m,ټوفیانو مسجد
+c70,n3x,m,Emnikhil Masjid
+d8v,m46,m,Sharana Grand Masjid
+eey,k4x,u,

@@ -1,0 +1,112 @@
+ens,kax,m,Napnapon Mosque
+ize,fox,m,Malalaga Mosque
+nlh,a97,m,Ligao Mosque
+ci8,pj4,m,Butril Mosque
+6b0,xqk,u,
+8m4,su3,m,Pinol Mosque
+k2s,fu6,m,Masjid Mina
+c2u,n73,m,
+cxs,iuj,m,Masjidel Badriatul Hashim
+d2p,iju,m,Tuansi 1 Mosque
+hew,e0y,m,Masjid Bulyok
+g14,enr,m,Masgid Omar Bin Alkhatab Radhiy Allah Anho
+9u8,s8u,u,Markadz Ummo Abdullah
+9uh,s7m,m,Masjid Da'awah
+gwp,hce,m,Tibuhol Mosque
+gjw,hms,m,Masjid Tibuhol
+gzs,erv,m,Makasasa SKSU Mosque
+g9x,ebi,m,Masjidul Rayyan
+b70,q0p,m,Mohammad Al-Gulanie Mosque
+axb,pyn,m,Mohamad Hassan Musa Alhusani Mosque
+ao5,q75,m,Mahaf Al Farwaniya Al Dini Mosque
+9uq,pyg,m,Langgal Mosque
+999,omu,m,Abu Bakar Assidiq
+9lp,plq,m,Mekka Donated Mosque
+b0m,mvc,m,Darul Uloom Mosque
+a9v,o1c,m,Masjidil Fil Falbin
+emf,h19,m,
+ci5,jkt,m,Mo'Asasatol Mindanao Al'Ahadithato Lita'Leeme Wattan Miyato Al'Filibin (MMEDFI P
+es5,h4s,m,Lupoken 2 Mosque
+ern,h5b,u,
+epr,gz0,m,Lupoken 3 Masjid
+99m,r4x,m,Tacbil Masjid
+ezs,gjg,m,Uno Mosque
+eyu,gne,m,Lupoken Mosque
+qmf,9fn,m,Masjid Batang Baglas
+e64,hma,m,Golden Mosque
+e69,hix,m,Mahad Mosque Wal
+dyu,hqb,m,Masjid Akmad
+pf0,8ae,m,Kidayan Mosque
+pev,93h,m,Green Mosque
+pud,90q,m,Mapanton Darusallam
+exn,h4x,m,
+c47,jtq,m,Sinangcangan Masjid
+f4a,gal,m,
+fue,fsm,m,Binasing Mosque
+f98,g2h,m,Baranayan Mosque
+c8h,lik,m,
+dd8,jh8,m,Datu Sabiwang Mosque
+bcx,m72,m,Tibulos Masjid
+c9z,mwz,m,MMEDFI Philippines
+cts,pj3,m,Butril Proper Mosque
+dpu,pml,m,
+bh3,ozc,m,Tantawan Mosque
+b84,p78,m,Masjid Pusaka
+bhy,pah,m,
+avi,qce,m,
+bsh,pbk,m,Kiram Mosque
+bxv,pbt,m,Mohammad Mosque
+tck,6f1,m,Masjid Norul Islam
+b55,p5d,m,Masget Sitio Masla Mama
+91x,orp,m,Masjid Fatima and Ali Albanna Yarhamahumullah
+aoh,ne4,m,Masjid A'Eshatol Alwiya
+b8j,moz,m,Masjid Marhoma Abidah Khaton Fatina
+l80,cnp,u,Madrasah Nurol Iman Al-Islamie
+l7v,cm7,m,Masjid Qatar
+lvy,bjh,m,Yoshioka Mosque
+iyy,dg1,m,Masjid Akol
+n47,aoe,m,Al-Hatab Bin Omar Moque
+b4z,p0w,m,Masjid Um Abdulaziz
+dir,jqj,m,Datu Manguda Sapal Mangacoy Bukid
+do7,k37,m,Kanipaan Mosque
+ohz,9tv,m,Esrael Mosque
+og1,b07,m,Bambanen Mosque
+czz,j79,m,Abubakar Mosque
+ukb,55f,m,
+9xz,oxk,m,Pusaka Masjid
+9o3,oum,m,Ustadz Nurodin Baguilan
+9hj,pus,m,Montawal Mosque
+98g,pzf,m,Masjidil Bin Rabah
+98d,pz3,m,Marhoman Mosque
+96b,q4a,m,Masjid Akhmad
+9nf,pvj,m,Nait Masjid
+9ik,ot5,m,Masjid Langgal
+9ik,owo,m,
+9c6,s27,m,Masjid Sitio Pusaka Da'Wa
+9f4,rz7,m,Masjid Aziza A. Ali
+a44,pw1,m,
+e8c,hgf,m,HJ. Rakim Agao Masjid
+e8p,htr,m,Masjid Saed Bin Badie
+abj,ol6,u,Mahad El-Haq Al-Islamie
+amt,ojt,m,Safiya Esmael Mosque
+aox,p7k,m,Ayon Mosque
+9p8,od2,m,Hadja Randa Mahmoud Qasim Tambi
+9ke,oa3,m,
+9w0,oeu,m,Crossing Mosque
+99e,qrd,m,Kuwait Barangay Kraan
+exg,ha1,m,
+cv6,j08,m,Barongis Mosque
+9qj,oj2,m,Kolong-Kolong Mosque
+et6,pgb,m,
+i10,dyz,m,Masjid Langgal
+d8u,iin,m,Tuansi 2 Mosque
+a7w,pvy,m,
+j9e,vhj,m,
+9dn,pma,m,Masjid Al-Rahbah
+q5o,7y7,m,Balinwang Mosque
+p25,8jj,m,Ma'Had Darul Hidaya Al-Islamiya
+aan,olm,m,Mahad El-Haq Mosque
+mj8,b64,m,Katug Mosque
+c49,pdu,m,Maryah Al-Kwaitiyah Mosque
+oyj,8k8,m,Ma'Had Darul Hidaya Al-Islamiya Mosque
+6qe,x7h,m,Masjid Mindupok

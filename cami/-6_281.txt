@@ -1,0 +1,20 @@
+pcf,qp4,m,Masjid Koya Timur
+z4p,fd8,m,Masjid Raya
+xj3,1as,m,Masjid Al-Aqsha
+y6u,gns,m,Masjid An Nur
+u6a,d8w,u,Al Anshor
+xcv,9u,u,
+xvo,goy,u,Masjis Taqwa Hamadi
+u9g,127x,m,Masjid Al-Hijrah
+z0m,hbn,u,
+t9u,ekw,m,Masjid Darussalam
+xb5,ep9,u,
+x1q,fz1,m,Mosque As Syuhada
+xne,feq,m,Masjid Al- 'askar
+v4i,akt,m,Masjid Baitul Makmur
+uwa,dq1,u,
+tg3,ea3,m,Mesjid Tanah Hitam
+xgk,20t,m,Masjid Al-Iman Asrama Koramil
+xfq,g7p,m,Masjid Al-Hamidi
+uyj,254,u,
+tqn,dtn,u,MASJID ANNUR PERMATA INDAH TANAH HITAM

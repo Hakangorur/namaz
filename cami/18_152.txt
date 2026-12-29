@@ -1,0 +1,71 @@
+rx9,rym,m,Pazhayangadi Juma Masjid
+11rw,p3i,m,Yafi Masjid
+11hb,p7q,u,Vattapally
+11zz,p6g,m,Jamat islami marquz masjid
+116y,pfo,m,Valiyakum Juma Masjid
+11mm,oz6,u,kunnumpuram palli Makaam
+12kk,qpi,m,Noor Masjid
+11w6,pdd,m,Masjidunnasir Ahamadiya Masjid Alappuzha
+125w,pa4,m,Civil Station Ward Masjid
+122v,p8k,m,Masjid Ul Abrar
+123c,ozl,m,Cutchi Memon Noorani Masjid
+11x3,oxu,m,Ali Muhamedsha Juma Masjid
+120a,p1a,m,Makam Masjid
+12db,p36,m,Padinjare Shafi Masjid
+124y,p6v,m,Masjid
+1279,q06,m,Saukar Masjid
+126f,pol,m,Makidusha Juma Masjid
+11z1,pf5,m,Salafi Masjid
+12cy,pqh,m,Vazhichery Masjid
+124b,pfk,u,AHMM Msjid
+121e,pr1,m,Gader Masjid
+rd5,s4g,m,Purakkad juma Masjid
+l8l,zhw,m,Haripad South Juma Masjid
+lds,yft,u,
+10j9,q2g,m,Thekkemahal Jumua Masjid
+e5w,12cd,m,Darussalam Masjid
+94p,12e8,m,Juma Masjid - Puthutheruve
+8dr,12a4,m,Clappana Juma Masjid
+126g,po8,m,Makidusha Juma Masjid
+v0p,rhz,m,Huda Masjid
+u03,r7t,m,Kakkazhom Juma Masjid
+j1h,y6o,u,MukkuvasseriL Hanafi Jama-Ath
+11xl,q43,m,Palace Juma Masjid
+wfn,qhu,u,
+10yn,pt3,u,
+bwd,1259,m,mosque
+11er,q2c,m,Rahmathul Islam Juma Masjid
+dus,1214,u,
+11vl,qx8,m,
+ne9,ytl,m,Juma Masjid Anary
+ynn,x9g,m,Mosque
+lpg,zfp,m,Haripad masjid
+wni,qr9,u,
+ltu,y9b,m,danapady jumma masjid
+lth,y3z,m,masjidul huda
+pde,t1u,u,
+rff,s5k,m,Purakkad Mosque
+ddu,11j1,m,Chirakkulangara masjid
+med,ug1,m,Pallana Juma Masjid
+lk4,uuo,m,Masjid Panoorkara
+urp,r8s,m,Salafi Masjid
+uqh,r6l,m,Sunni Masjid
+v2b,r3d,m,Ejaba Juma Masjid
+vn8,r0p,m,Masjid Ul Hidaya
+ju9,10p0,m,Muttom Juma Masjid
+e09,126g,m,Mohiyudheen Mosque
+dsm,12cw,m,Puthen Theruvu Juma Masjid
+ony,wsh,m,Noorul Islam Juma Masjid
+ryo,11pt,m,
+ogb,zid,u,
+sdf,rw0,m,Karoor masjid
+klc,v9d,u,Tharbiyathul Uloom Madrasa
+k5w,yeg,m,Karthikapally Juma Masjid
+jxu,yi4,u,
+e2o,11yf,m,Shaheedar Mosque
+mvs,u39,u,
+eou,11db,m,Majilis Masjid
+ei4,11n0,m,Masjidul Ihsan
+l8k,zi1,m,
+hd9,zg9,u,Muthukulam Muslim Jama-ath
+11ld,oun,m,Thaikkaav Masjid

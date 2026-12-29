@@ -1,0 +1,33 @@
+uq6,1y4,u,
+112r,1xs,u,
+10w5,2ic,u,
+vqa,2ll,u,
+xv7,1os,u,
+zh0,4lo,u,
+tr7,2kf,u,
+qdk,2yk,m,Masjid Jihad Akbar
+zjk,jm,u,
+11sd,f,m,Mesjid
+mcc,ow,m,Mesjid Lalemang
+11ta,2k6,m,Mesjid Lembang Bosang
+116a,ek,u,
+114s,1jb,u,
+128r,19j,u,
+11i3,26b,u,
+11xw,2jd,u,
+113d,3el,u,
+yv1,2t,u,
+vwh,2lw,m,Masjid Babul Khair
+x2x,2h2,u,
+y5x,2gb,u,
+ykp,2k5,u,
+zdg,3d1,m,Masjid Muhtadin
+zoj,3d3,u,
+vi3,wi,u,
+stt,2cc,u,
+10dl,b5,u,
+vxv,13v,u,
+qvs,o1,m,Masjid Nurus Sa'adah
+v0x,3on,m,Masjid Awaluddin Dato Ribandang
+sah,11g,u,
+10f0,1g3,u,

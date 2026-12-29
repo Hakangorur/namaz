@@ -1,0 +1,11 @@
+xf6,e9g,m,جامع مسجد|مسجد جامع|Jamia Masjid
+xh1,e0p,m,Madani Masjid
+xhy,dmm,m,Ghousia Masjid
+xmm,dij,u,
+x5r,enw,m,Makki Masjid
+wtj,eb9,m,Muhammadi Masjid
+xlo,e7v,m,Faridi Masjid
+wn9,vqo,u,
+2v9,edy,m,Engro Mosque Daharki
+aja,2xs,u,
+ald,31z,m,Dost Mohammad Khan Mosque

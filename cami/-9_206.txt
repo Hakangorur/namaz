@@ -1,0 +1,33 @@
+119a,jcd,m,Masjid Al Muawana
+115t,jfy,m,Masjid Qodim
+11sc,j3a,m,Masjid Syuhada
+zxi,k9n,m,Masjid Istiqomah
+11kr,j9c,m,Masjid Taqwa
+11dg,j19,u,Masjdi Baitul Jannah
+108j,k1v,m,Masjid Al Mutaqin
+10jy,jw1,m,Masjid Taqwa
+10tf,jrx,m,Masjid Baitul Amin
+p3i,5kq,m,Masjid Taqwa
+1d8,ira,m,Masjid Jamik
+lz,2zf,m,Mesjid Al-Muhajirin
+2vn,540,m,Masjid Al-Ihsan
+2w5,5h9,m,Masjid Raudhatul Muttaqin
+545,18x,m,Masjid Nurul Amal
+psk,5fn,m,Mesjid Jamie Al-Istiqomah
+v9c,9w2,m,Masjid Al-Muhajirin
+sfx,5se,m,Masjid Taqwa
+qwq,5en,m,Masjid Al-Munawwarah
+sx6,2ak,m,Masjid Al-Barokah
+sv1,36p,m,Masjid Nurul Falah
+3ny,6p5,m,Masjid Syuhada
+wdb,q6x,u,
+zfz,f1b,u,
+1102,jhf,u,
+wmy,drj,m,Masjid Baabul Jannah
+wp4,dza,m,Masjid Al Muttaqin
+wor,e61,m,
+103h,k2q,m,
+zka,ko0,m,
+10od,i7d,u,
+105i,ujd,u,
+114g,gw5,m,Masjid Al-Arafah

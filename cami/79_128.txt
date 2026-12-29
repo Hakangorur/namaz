@@ -1,0 +1,86 @@
+laz,qss,m,jom`e masjid emas
+kyd,v94,m,Masjidi baland jom`e masjidi|مسجد الكاتدرائية مسجد بالياند|Balyand Mosque
+kqo,ufh,m,XIYOBON jom`e masjidi||Cathedral Mosque of KHIYOBON
+rsz,yn5,m,Imom al-Buxoriy jom`e masjidi
+k5c,v44,m,Xo'ja Ismat jom`e masjidi|مسجد الكاتدرائية خوزا عصمت|Khoja Ismat Mosque
+j90,bjr,m,Islom Xo'ja jom`e masjidi|جامع الكاتدرائية "إسلام خوجة"|Cathedral Mosque Islam Khoja
+jnk,dxn,u,
+lhn,w6e,m,Masjidi Huja Sufiyoni Savri
+m6r,wpl,m,Xo'ja Orif Mohitobon jom`e masjidi|مسجد الكاتدرائية "خوجة عريف محيتوبون"|Khoja Arif Mаhitaban
+lzc,xs0,m,Dilkusho jom`e masjidi|مسجد كاتدرائية دلكوشو|Cathedral mosque Dilkusho
+kk9,uvk,m,Xo'ja Mirali masjidi
+li1,wgc,m,Shox Axsaviy jom`e masjidi|مسجد الكاتدرائية شاه أحسافي|Shah Ahsaviy Mosque
+meh,xsu,m,Mavlono Shamsuddin Mahbubi jom`e masjidi|مسجد الكاتدرائية مافلونو شمس الدين المخبوبي|Cathedral Mosque Mavlono Shamsiddin Makhbubi
+l1d,vsr,m,Imom G'azzoliy jom`e masjidi|مسجد الكاتدرائية الامام الجزولي|Imam Gazzoliy
+las,wc9,m,Said po Bandi Kusho jom`e masjidi
+l7g,weq,m,Poyi Ostona jom`e masjidi|مسجد كاتدرائية بويا أوستونا|Poyi Ostona Mosque
+lx9,yfs,m,SHAYX SA`DIY jom`e masjidi|مسجد كاتدرائية الشيخ سعدي|Sheikh Sadi Cathedral Mosque
+m0o,wbk,m,ABU BAKR AS-SIDDIQ jom`e masjidi||Abu Bakr As-Siddik
+vq1,kmc,m,Xo'ja Ali Rmonitaniy jom`e masjidi|مسجد خوجة علي روميتاني|Cathedral mosque of Khoja Ali Romitaniy
+vrg,gkg,m,Xo'ja Muhammad Boboyi Samosiy jom`e masjidi|مسجد خوجة محمد بوبوي ساموسي الكاتدرائية|Cathedral Mosque of Khoja Muhammad Boboi Samosiy
+l63,pr0,m,Chahor Bakr jom`e masjidi|مسجد الكاتدرائية شار بكر|Cathedral Mosque Char-Bakr
+qn8,cbb,m,Qizbibi jomʻe masjidi||Cathedral Mosque KYZBIBI
+1274,zza,m,Qo'qin jom`e masjidi|مسجد الكاتدرائية كوكين|Cathedral mosque Kukin
+akx,18l,m,Tursunbobo jom`e masjidi|مسجد كاتدرائية تورسونبا|Cathedral Mosque of Tursunbaba
+g5i,ct1,m,Xo'ja Rahmoniy jom`e masjidi|مسجد الكاتدرائية "خوجة رحموني"|Cathedral mosque "Khoja Rakhmoniy"
+ghn,euf,m,Abdujalil Turkistoniy jom`e masjidi|جامع الكاتدرائية عبد الجليل التركستاني|Cathedral mosque Abdujalil Turkistani
+hn6,ahq,m,Darveshi jom`e masjidi|مسجد الكاتدرائية "دارفيسي"|Cathedral Mosque Darvesi
+icb,hp2,m,Abdulloh ibn Abbos jom`e masjidi|جامع الكاتدرائية عبد الله بن عباس|Cathedral mosque Abdullah ibn Abbas
+ihn,e3i,m,Usto Farhod jom`e masjidi|مسجد الكاتدرائية "أوستا فرهاد"|Cathedral mosque Usta Farhad
+i5r,kr0,m,Samonchuq jom`e masjidi||Cathedral mosque Samanchuk
+h4e,e2k,m,Raboto'g'lon jom`e masjidi||Cathedral Mosque Rabotuglon
+114w,rmi,m,YOZDA AHMAD VALI jom`e masjidi|مسجد الكاتدرائية "ركوب أحمد فالي"|Cathedral Mosque of Yozda Ahmad Vali
+12dm,izh,m,Mulla Narzi jom`e masjidi|مسجد الكاتدرائية ملا نارزي|Mulla Narzi Cathedral Mosque
+10p4,tzx,m,XO'JA SAID PO'LOT jom`e masjidi|مسجد خوجة سعيد بولات|Cathedral mosque of Khoja Said Pulat
+xkn,ued,m,Bibi Saida jom`e masjidi|مسجد كاتدرائية بيبي سعيد|Bibi Said Cathedral Mosque
+wbk,sdg,m,Hazratibobo jom`e masjidi|مسجد حضرة بوبو الكاتدرائية|Hazrat Bobo Cathedral Mosque
+vv9,mem,m,Mahallai-bolo jom`e masjidi|مسجد الكاتدرائية في المحلة بولو|Cathedral Mosque of Mahalla Bolo
+set,mav,m,Xoki Mullopir jom`e masjidi|مسجد هوكي الملا بير الكاتدرائية|Hoki Mullah Pir Cathedral Mosque
+umw,mo7,m,Amir Hamza jom`e masjidi|جامع الكاتدرائية الأمير حمزة|Cathedral mosque Emir Hamza
+x4u,mz4,m,Eshoni Pir jom`e masjidi|مسجد كاتدرائية أشوني بير|Ashoni Pir Cathedral Mosque
+x2i,tls,m,HAZRAT UMAR jom`e masjidi|مسجد حضرة عمر الكاتدرائية|Cathedral Mosque of HAZRAT UMAR
+t7v,119u,m,Imom A`zam jom`e masjidi|مسجد الكاتدرائية بإمام عزام|Cathedral mosque of Imom Azam
+q9m,zuk,m,Xitoyon jom`e masjidi|قبة مسجد الكاتدرائية|Cathedral mosque Hition
+o3z,jgu,m,XO'JA AHMAD ZINDAFIL jom`e masjidi|جامع خوجة أحمد زندافيل الكاتدرائية|Cathedral Mosque of Khoja Ahmad Zindafil
+kye,u0o,m,Mahmud Tarobiy jom`e masjidi|جامع الكاتدرائية محمود الطروبي|Mahmoud Tarobi
+iaw,owo,m,Usmon ibn Affon jom`e masjidi||Cathedral Mosque of Usman ibn Affon
+rra,yz5,m,jom`e masjidi
+lad,vye,m,Masjidi kalon jom`e masjidi|مسجد الكاتدرائية مسجد كاليان|Kalyan Mosque
+kip,v5g,m,Volidayi Abdulazizxon jom`e masjidi|جامع الكاتدرائية الصالحي عبد العزيز خان|Validai Abdulazizkhan Mosque
+kp0,wdg,m,Мечеть Саллоххона
+l7w,wq9,m,мечеть Абдуллы Кучкара
+kkj,ybo,m,Shayx-ul Islom Sayfiddin Boxarziy jom`e masjidi|جامع الكاتدرائية شيخ الإسلام سيف الدين بوهرجي|Cathedral Mosque Sheikh-ul Islam Sayfiddin Boharziy
+kqj,uv1,m,Xalifa Xudoydod jom`e masjidi|مسجد خليفة هودويد|Khalifa Hudoidod Cathedral Mosque
+jg4,x5d,m,Piri-dastgir jom`e masjidi|مسجد الكاتدرائية بيري بيري|Cathedral mosque Piri dastgir
+ljx,xsv,m,Fayziobod jom`e masjidi|مسجد الكاتدرائية فايز آباد|Cathedral mosque Faizabad
+l1c,w3g,m,Xo'ja Kalon masjidi||Khoja Kalon mosque
+lfj,vfm,m,Boloi Havz jom`e masjidi|مسجد كاتدرائية بولوي هافز|Boloi Havz Mosque
+l91,wu2,m,Xo'ja Tabband jom`e masjidi|مسجد خوجة تابند الكاتدرائية|Khoja Tabband Mosque
+k70,vsi,u,Namozgoh
+ije,xqa,m,UMAR IBN HATTOB jom`e masjidi|جامع الكاتدرائية عمر بن الخطاب|Cathedral mosque UMAR IBN KHATTAB
+m0c,vse,m,Abu Hafs Kabir jome' masjid||Cathedral Mosque of Abu Khafsi Kabir
+l49,wn3,m,Oybinok jom`e masjidi||Oybinok Mosque
+ga0,7ep,m,Navrabot jom`e masjidi|جامع نافابات الكاتدرائية|Cathedral Mosque of Navabat
+l6h,w5v,m,Bozori kordi masjidi||Bozori Kord Mosque
+lh1,vmr,m,Jome masjid
+l46,w5k,m,Magʻoki Koʻrpa masjidi||Magoki Kurpa Mosque
+l8i,viq,m,Куй Ханако мечеть 17в
+l9m,w9y,u,
+l7z,w8z,m,Бозори Гул
+l76,vsj,m,Xo'ja Zayniddin jom`e masjidi||Khoja Zayniddin Mosque
+l1i,vsn,m,
+vop,kkz,u,
+jb5,118i,m,Shohi Najaf jom`e masjidi||Shahi Najaf Cathedral Mosque
+lno,un3,m,
+kzp,wlv,m,Xo'ja Bulg'or masjidi||Khodja Bulghor Mosque
+kvr,wgx,m,мечеть Ишони Пир
+kr0,wdy,m,Xo'ja Abdulloh Safedmo'y jom`e masjidi|جامع الخوجة عبد الله صفدي موي الكاتدرائية|Cathedral Mosque of Khoja Abdullah Safedi Mui
+kxu,vtt,m,мечеть Забиён Дабиён
+l4j,vlk,m,мечеть Равгангарон
+l1d,vzh,m,Pochchoqul Xo'ja masjidi||Pochakul Khoja Mosque
+lex,vyj,m,Tagban Bofon jom`e masjidi|جامع الكاتدرائية تاجان بوفون|Cathedral Mosque Tagban Bofon
+lew,w20,u,
+le5,w69,m,Мечеть Хожахо
+k5b,v43,m,Xo'ja Ismat jom`e masjidi|مسجد الكاتدرائية خوزا عصمت|Khoja Ismat Mosque
+lal,w0h,m,
+l12,vjs,m,Koʻkaldosh Masjidi||Kukaldosh Mosque

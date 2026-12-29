@@ -1,0 +1,41 @@
+tta,t1n,m,جامع آل كامل
+tt3,t3z,m,مسجد آل مسرعه||Al`Masraa Mosque
+v33,si4,u,
+ihd,mrg,m,جامع أويس القرني||Owais Al-Qarni Mosque
+y8t,pga,u,
+10fm,8p2,u,
+8vq,5bu,u,
+6to,2na,u,
+61h,20k,u,
+47l,p2,u,
+4rc,28z,u,
+2ih,15o,u,
+2jc,uj,u,
+280,nx,u,
+1061,8s3,s,مصلى العيد بالفائجة
+10a9,8hu,m,جامع الفائجة
+ygd,paz,s,مصلى العيد بثريبان
+y40,psz,u,
+xxj,pn1,u,
+y5s,pym,u,
+tt3,t3z,u,
+tta,t1o,u,
+lsj,j2v,u,
+7jp,p7v,u,
+7mc,pha,u,
+ih8,mrj,u,
+y8r,pgb,m,مسجد الهدى
+vcv,s58,u,
+854,x15,m,
+7yu,wo0,m,
+7mn,xo7,m,
+822,xdc,m,
+7pn,xi0,m,
+7uo,xcw,m,
+76j,x8o,m,
+7bd,xb2,m,
+7lj,wzq,m,
+7qa,x2e,m,
+7mh,xau,m,
+7j2,xfj,m,
+7dj,wve,m,

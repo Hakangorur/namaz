@@ -1,0 +1,67 @@
+2dy,hnh,m,Masjid Al Amin
+2ye,hfn,m,Masjid Besar Nurul Huda
+2mw,ik7,m,Masjid Ar Rahman
+248,ky8,m,Masjid Nurul Huda
+21x,kf9,m,Masjid Nurul Hidayah
+20c,kd7,m,Masjid An Nur
+4hs,f6y,m,Masjid An Nur
+3u2,fiv,m,Masjid Nurul Jihad
+fi5,z6p,m,Mesjid Al Sajadah
+125t,11xk,m,Masjid Nur Ikhlas|مسجد نور الإخلاص
+vv9,u3r,m,Masjid Jami Baitul Muqadas
+wyo,z6l,m,Masjid Jami Al Maghribi Icm
+xd4,vf7,m,Masjid Ambaipua
+xnf,11m8,m,Masjid Nurul Jannah|مسجد نور الجنة
+ydq,xwz,m,Masjid al Kautsar|مسجد الكوثر
+yxi,tn2,m,Masjid Al-Amin|مسجد الأمين
+10yy,11mx,m,Masjid Zam Zam|مسجد زمزم
+z96,zzf,m,Masjid Ummul Mukminin Khadijah Binti Khawailid|مسجد أم المؤمنين خديجة بنت خويلد
+zgr,zua,m,Masjid Istiqomah|مسجد الاستقامة
+tnb,11fs,m,Masjid Babul Taqwa|مسجد باب التقوى
+tkl,11h7,u,
+fi6,z6n,m,Mesjid Al Sajadah
+f4q,10j7,u,
+fex,xza,u,
+emg,wmy,u,
+df7,tws,u,
+uwx,zyi,u,
+upt,ymz,m,Masjid Ar Rahman Alebo
+umo,ya1,u,
+tmi,10ki,u,
+tfx,113i,m,Masjid Al-Madaniyah|مسجد المدينية
+z8u,11ur,u,MASJID NURUL FALAH
+103a,11jx,m,Masjid Al-Musafir|مسجد المسافر
+z6r,zj6,m,Masjid Fastabiqul Khairat|مسجد فاستبقوا الخيرات
+z54,zt8,m,Masjid Al-Muhajirin|مسجد المهاجرين
+cwv,7ei,m,Masjid Baitul Muttaqin
+12cc,125s,m,Masjid Jami al Mujahidin
+xc8,zqm,m,Masjid Nurul Misbah|مسجد نور المصباح
+v4u,z57,m,Masjid Babul Khairat|مسجد باب الخيرات
+zj8,10h1,m,Masjid Baburrahman|مسجد باب الرحمن
+zcp,10nj,m,Masjid Baitul Hikmah|مسجد بيت الحكمة
+ysy,1013,m,Masjid Al-Muksinin|مسجد المحسنين
+yik,yrq,m,Masjid Ldii Ranomeeto
+11u2,12ec,m,Masjid Quba|مسجد قباء
+11aa,12ku,m,Masjid Ar Rasul|مسجد الرسول
+ycb,10yj,m,Masjid An Nasir Konda
+129v,121y,m,Masjid Al Ainul Yaqin|مسجد العين اليقبن
+12ai,12hc,m,Masjid Ittifaaqul Jamaah
+10mi,1262,m,Masjid Jauharoh Fahd
+12fq,12dh,m,
+zv4,10p4,m,Masjid Baitul Izzah|مسجد بيت العزة
+106y,129j,m,masjid komplek btn beringin 1
+zzq,12dl,m,Mesjid Hidayatullah
+zr4,127e,m,masjid nurul iman
+z66,118j,m,Masjid Darul Istiqomah|مسجد دار الاستقامة
+ze3,11cj,m,Masjid Baiturrahman|مسجد بيت الرحمن
+z5o,115i,m,Masjid Mubarak Jai Kendari
+ztg,11tc,m,Masjid Fastabiqul Khaerat|مسجد فاستبقوا الخيرات
+12eg,yp3,m,Masjid Al Khairat|مسجد الخيرات
+d05,70q,u,
+b4e,11ug,m,mesjid
+awa,114s,m,Mesjid Al Muttaqin
+yzg,8d1,u,Manjid
+onl,120y,m,Masjid Jabal Rahmat
+o89,124a,s,Musholah Al-Hikmah Ambohale
+zyr,12jr,m,Mesjid Baruga Permai
+11hc,8mb,u,

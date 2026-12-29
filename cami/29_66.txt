@@ -1,0 +1,65 @@
+8fa,uwg,u,مقابر ودبلال
+xqd,opg,u,
+eua,v66,u,
+faq,vfa,u,
+fhc,v29,u,
+x2j,65l,u,
+x6d,5yd,u,
+x8x,5nq,u,
+j2b,njc,m,مسجد البرهانية
+yiv,ioc,u,
+yrb,ivc,u,
+10yd,k09,u,
+xa6,gd7,u,
+wdv,g4i,u,
+v72,g1k,u,
+vql,g46,u,
+jdo,vgf,u,
+ifk,ukm,u,
+ijs,upm,u,
+i48,tsa,u,
+51e,x4r,u,
+lc9,oxj,m,Masjid al-Fakie al-Khair|مسجد الفكي الخير
+kzy,p6j,m,
+hhd,r9x,m,مسجد اربجي العتيق
+czt,6gs,m,
+cg1,6z7,m,
+dbb,790,m,
+s05,lxf,m,مسجد البويضاء العتيق||Old Buwaideh Mosque
+i2e,n61,m,مسجد المصطفي
+c1c,sfb,m,مسجد الدوينيب العتيق
+12ji,87w,u,
+hhc,1181,u,
+h93,10ws,u,
+h6u,10jn,u,
+qu1,12fl,u,
+vxx,ygi,u,
+b8p,ti2,u,
+jks,tqy,u,
+f3d,v5p,u,
+and,zbm,u,
+b4t,xvf,u,
+dic,v1a,u,
+dou,w7i,u,
+gm0,x1d,u,
+yai,ig0,u,
+ld6,r81,m,Masjid
+kpx,s30,m,Masjid
+kuy,s8r,m,Masjid
+l8j,rne,m,Masjid
+lbr,s00,m,Masjid
+kmc,rgn,u,
+k2z,sa6,m,Masjid
+lh9,ota,m,Masjid Ansar as-Sunna|مسجد انصار السنه
+lab,p4y,m,Masjid
+k84,pb8,u,
+gto,oe3,m,مسجد عمار بن ياسر بالضقالة
+gxx,otd,m,مسجد الصحابة بالضقالة
+i91,n9r,u,ميدان المولد
+hwu,n7h,m,مسجد التوحيد
+iwt,n9s,m,مسجد الحبوب
+j27,n1g,m,مسجد انصار السنة
+jrn,n14,m,مسجد جمعية الكتاب و السنة
+jck,nfm,m,مسجد الامتداد الشرقي
+je4,nn4,m,مسجد الحاجة بخيتة
+gwu,nbj,m,مسجد اركويت

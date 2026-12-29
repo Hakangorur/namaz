@@ -1,0 +1,103 @@
+122a,36m,m,Jamia Masjid Hayat Un Nabi
+yln,mn4,u,Jamia Bilal
+hmq,k56,m,Jamia Masjid Ballo
+ho3,jtd,m,Jamia Masjid Pulwali
+hge,jnf,m,Masjid Mian Abdullah
+hn2,jju,m,Munawar Masjid
+11z5,2so,u,Alama Abdul Hakim
+120p,2pw,m,Jamia Masjid AhleHadith Tehsilbazar
+11ue,1op,m,Jamia Masjid Mohajreen
+11t7,1mq,m,Gepco Colony Mosque
+11nw,tf,u,Taj Dar-e-Madina
+1195,3lw,m,Jamya Masjid Yaadgar Usman Ghanni
+110f,3m2,m,Jammia Masjid Ameer Hamza
+1003,4br,u,Daska-Pasrur Road
+zei,4ug,u,Daska-Pasrur Road
+12db,35j,u,Rehman Gunj Mundi
+12et,3jb,u,Zainabia Imambargah
+1265,3vz,u,Ahle Hadith Majeed Pura
+122z,3uv,m,Masjid Chaudhriyan
+120m,3vq,m,Masjid Panj Tan Pak
+121k,3q9,u,Hafiz Khuda Baksh
+11v3,2mk,m,Usman Masjid
+11rk,2zp,m,Masjid AhleHadees
+8gd,sa0,u,
+6pw,99i,u,Ahmadiyya Baitul Zikar
+11vy,40x,u,Alkarm Hanfia Ghousia
+1293,45d,u,Iqbal
+121c,21p,u,Chaa Ajryaa
+11ok,34f,u,Haji Shah Maqsood
+120e,2t1,u,Molvi Ibrahim Mir
+1278,2ih,u,Hanfia Ghousia
+12d6,2k3,u,
+11qx,3x8,u,Al-Falah
+11pk,3em,u,Ada Passroryina Imambargah
+11hs,3cm,u,Tibba Memaraan
+11ek,2gv,u,Haji Sahib
+1169,2by,u,Makki (Saudi Wahabbi)
+114u,3ox,u,Ghousia Baba Bari
+11kj,3ja,u,Hameeda
+11ix,33p,u,Ghousia Rizvia
+11qx,2x4,u,Noor-e-Madia
+11qx,2ys,u,Loharan (Ahl-e-Hadees)
+1204,2m6,u,Mian Bahawal
+125r,2n0,u,Partan Wali
+124n,2f1,u,Chah Bagh
+11yv,20a,u,Mumtaz
+11xs,3mh,u,Ahle Hadees
+10wf,22w,u,Ummul Qura
+10ia,17o,u,Chiragh
+10mj,13d,u,Barkat
+122l,302,u,Deputy Bagh Jama
+120b,369,u,
+120b,3ax,u,Do Darwaza
+1253,3c1,u,Khara Khoo
+12a7,3mx,u,Abu Hanifa
+12ca,41t,u,Babul Shaheed
+1220,45s,u,Madina
+116d,7fb,u,Darbar Shreef Peer Syed Kaky Shah Sahib
+y62,3vr,m,جامعہ مسجد خاتون جنت
+y2s,40l,m,جامع مسجد حیات النبی
+yex,1e6,u,فیضان مصطفی
+zyy,5j,u,پیر بخاری بٹر
+vtv,6ep,m,جامع غوثیہ دارالعلوم
+voe,6v3,u,تاجدار مدینہ
+o0e,fmp,u,Syed Phol Peer Sarkar
+y2,82p,m,جامع مسجد
+1052,4pn,u,Mehar Faqir Mohammad & Mohammad Bibi Quran School مہر فقیر محمد اور محمد بی بی ق
+10qk,47v,m,Jamia Masjid Doburji Araian
+10md,4dp,m,Mowlvi Kareem Masjid
+10zv,3xp,u,Peer Abdul Nabi Mazar
+1052,4pc,m,Jamia Masjid Mehar Town جامع مسجد مہر ٹاؤن
+101d,4l6,u,Madrassah
+10s2,44p,m,Masjid Jamnu Wali
+6xo,11ov,m,مسجد بلال ڈلہوزی
+12a8,2ux,u,Ghosia Doongah Bagh
+1115,3zs,u,Janazah Gah
+wmy,2fk,m,Bilal Masjid
+wsx,2gn,u,
+qtp,frv,u,Jnazgah + Eidgah
+qp3,fu3,m,Anjuman Mosque
+qg6,fuq,m,Jamia Masjid Ali Ul Murtaza
+qfq,fh0,m,Jamia Masjid Farooq e Azam
+10yi,yk,u,Charagh Ahle Hadith
+1188,1xi,m,Usmania Masjid
+10xy,1ul,u,
+10bv,16x,u,Tablighee Markaz
+11rg,1mz,m,Jamia Masjid Qubaa
+11ln,1bi,u,Factory
+11q2,2ie,u,Eid Gah Anjuman-e-Islamia
+11lz,2np,u,Chitti Khanqah
+11fz,3l4,u,
+10zv,3xm,u,Darbar Haji Sahib
+8by,sie,u,
+8er,sso,u,
+11wk,27i,u,Eidgah Moulvi Ibrahim (Ahl-e-Hadees)
+11v6,3o2,u,Shahi
+wns,27x,m,Masjid Hanfia Gosia
+ws9,28f,m,Masjid Khatoon-e-Jannat
+wrj,26f,u,Eidgah
+jxs,btp,u,Daska-Pasrur Road
+11u0,31p,m,Shrine Mosque
+11nk,2yh,u,
+129j,3e1,m,

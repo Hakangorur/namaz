@@ -1,0 +1,51 @@
+zuj,o2c,m,
+10dl,mrx,m,مسجد الخضاري الشمالي
+z18,rnq,u,
+ybg,rjc,u,
+yp7,r9v,u,
+zw4,lq2,u,
+zmg,ld9,u,
+zih,lad,u,
+yeh,enf,u,
+x2g,g1d,u,
+vus,g5z,u,
+10d6,m3t,m,مسجد الصفار
+10lb,m5m,m,مسجد الخماسين
+10n9,m7p,m,مسجد ال قطيم بمشرف
+10mt,mam,m,مسجد ال مطلقة بمشرف
+107a,mce,s,مصلى عيد
+10hx,lxu,u,
+108y,lry,m,جامع ال مطرف
+z3w,p9g,m,مسجد
+ypb,qvk,m,مسجد ال جروان
+ywb,qlz,m,جامع متعب
+yoz,ria,m,مسجد السوق
+z6y,pdv,m,مسجد ال حصين
+z4f,ptq,m,مسجد محطة الهدلاء
+yjz,rax,m,مسجد الفوار
+xi6,t32,m,جامع محمد بن خال الحنابجة
+zlo,rhq,m,جامع نزوى
+xxo,t9w,m,مسجد آل وزرة
+ym6,fgu,m,جامع الشيخ خالد بن موفي آل مسيب
+yo2,fhr,s,مصلى عيد آل مسيب
+1018,pl4,m,مسجد
+zak,oco,m,مسجد ال نابي
+103q,pt6,m,مسجد ال ضحيان
+ziw,pi2,m,مسجد
+zwi,pkk,m,مسجد
+z32,omo,u,
+z8c,oi8,m,مسجد الخزان
+z7i,p5k,m,مسجد ال علي
+104r,jnt,u,
+zvz,jmv,u,
+10db,l1k,u,
+10mq,kpb,u,
+yb8,imu,u,
+x9c,j8p,u,
+x3n,u9r,u,
+zm2,jct,u,
+z8u,jvd,u,
+zzg,la8,u,
+107g,ldm,s,مصلى عيد الحزم
+104p,jnw,m,
+z2w,p65,s,مصلى العيد بالمعتلا

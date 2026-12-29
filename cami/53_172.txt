@@ -1,0 +1,51 @@
+mtq,712,u,
+db6,bjv,m,जमा मस्जिद||Jamaa Masjid
+d1y,cog,m,मस्जिद||Masjid
+fxi,dxc,m,मस्जिद र मदरसा||Masjid and Madarsa
+b59,eoj,u,दारु तालिम बताबिर्यत मदरसा||Daru Taalim Bataabiryat Madarsa
+dbg,k1p,m,मस्जिद||Masjid
+k70,1jb,u,
+ms6,8w,u,Mahajid
+o6z,ys,m,Masjid
+nn4,w7,m,Mosque
+k6m,g63,m,Noori Jame Masjid
+hbb,f1o,m,Jamiya Rajakiya Masjid
+h8w,exk,u,Jamia Dauda Shamse Raza
+ip5,eki,u,Madarsa Darud Tohid Asalfiya
+izn,enp,m,Jamiya Masjid
+mfm,fus,m,Pachwaari Tol Masjid
+m0t,c84,m,Purano Jama Masjid
+m1n,c7i,m,Naya Jama Masjid
+kmr,iw1,m,Jamya Masjid, Ramna
+fh9,gct,m,Ward Office Najik ko Masjid
+lqu,c16,m,Madina Masjid
+tqb,bs9,m,Al Nuri Masjid
+tqc,bqi,m,Abdullah Masjid
+ox6,e7b,m,Masjid ,Karjanha 8
+qqp,f5j,m,Darul Ulum Jamma Masjid
+7ae,hr0,m,नूर जामा मस्जिद||Noorijaama Masjid
+ba0,ezh,m,Masjid Koba
+976,igi,m,मस्जिद कट्टी||Masjid Katti
+e96,fyn,u,मज्जित
+9co,eop,u,मज्जित
+adu,jn4,m,मस्जिद र मदरसा||Masjid and Madarsa
+dq8,ikd,u,मज्जित
+dbx,ics,u,मज्जित
+f4r,i6q,u,मज्जित
+9xa,ek3,u,मज्जित
+e4m,fsf,u,मज्जित
+dy8,ft4,u,मज्जित
+dv2,fy0,u,मज्जित
+b6e,f1t,u,मज्जित
+b5u,es6,m,मक्की जामा मस्जिद||Makki Jama Masjid
+cj9,f71,u,मज्जित
+cv7,gfw,u,मज्जित
+dmj,fzf,m,मदिना मस्जिद||Madina Masjid
+b5b,f7f,m,Madani Masjid
+bc2,ex4,m,Madani Jame Masjid
+aqn,dc9,m,जामिया मस्जिद||Jamia Masjid
+b13,esj,m,Jame Masjid
+a3m,ek1,m,Jama Masjid
+c6a,gok,m,Jama Masjid
+bd8,erh,m,बलाल मस्जिद||Balal Masjid
+e1r,fmj,m,jame masjid

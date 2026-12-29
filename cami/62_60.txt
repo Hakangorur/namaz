@@ -1,0 +1,95 @@
+d71,6fv,m,مسجد التمليك||Al Tamleek Mosque
+a9i,a17,m,جامع كفر الدوار الكبير
+u13,wkp,u,
+uyr,wij,m,مسجد منصور قبودان
+u7d,wm0,m,مسجد الحد
+urx,wj1,u,
+ush,wmm,m,مسجد سيدى على الخلعى
+uhi,wlj,m,جامع العباسي
+uvh,whk,m,مسجد الصامت||Wafya Al-Samet Mosque
+jbb,8x,m,مسجد الفضالي
+lmx,15p,m,مسجد عباد الرزاق||Ebad al Razaq Mosque
+iel,2hw,m,مسجد ابو سرحة||Abo Sarha Mosque
+fmt,24b,m,مسجد جندي شهيد علي ابراهيم امين||Gondy Shahid Ali Ibrahim Amin Mosque
+jzp,y8,m,مسجد الصابرين والتنعيم||Al Saberin wa al Tanaim Mosque
+b87,9on,m,مسجد السلام
+b47,8sj,m,مسجد الرحمه
+azx,8x6,m,مسجد مساكن شركة مصر للغزل والنسيج||مسجد المساكن
+9t8,9ih,m,مسجد الفتح
+b95,8rn,m,مسجد العشر من رمضان
+ikq,d,m,مسجد رياض الصالحين
+iqn,85,m,مسجد فجر الإسلام
+i9x,80,m,مسجد الفردوس
+ied,ev,m,مسجد نور الإسلام
+inx,2v,m,مسجد الفتح
+imx,4v,m,مسجد التوحيد
+imv,6n,m,مسجد الصفا والمروة
+im9,1,m,مسجد العزيز الوهاب
+iap,4y,m,مسجد الشهداء
+idn,6u,m,مسجد الملك القدوس
+iiy,4h,m,مسجد الإمام الحسن
+ile,9d,m,مسجد السلام
+ib5,2a,m,مسجد خالد بن الوليد
+icm,4d,m,مسجد بلال بن رباح
+im2,7k,m,مسجد علي بن أبي طالب
+ikn,30,m,مسجد التوحيد
+isz,a1,m,مسجد الصحابة
+iux,8d,m,مسجد المتوكلين على الله
+iup,az,m,مسجد الإمام أحمد بن حنبل
+iq3,20,m,مسجد الرحمن
+ipt,m,m,مسجد عباد الرحمن
+ipg,3s,m,مسجد الرحمن الرحيم
+ih8,3y,m,مسجد الفردوس
+il4,1f,m,مسجد الإسراء والمعراج
+id5,3n,m,مسجد الرحمن
+i7m,7m,m,مسجد عباد الرحمن
+ils,q,m,مسجد الرحمن
+if6,2w,m,مسجد الصحابة
+iai,9p,m,مسجد عباد الرحمن
+ilx,6r,m,مسجد الرزاق
+irr,7s,m,مسجد أنس بن مالك
+ird,cn,m,مسجد الفتح
+ipk,ag,m,مسجد علي بن أبي طالب
+ir8,3u,m,مسجد نور الدين
+iid,40,m,مسجد الرحمن
+ihl,9u,m,مسجد المنان
+kqp,ko,m,مسجد ابو بكر الصديق||Abu Bakr Alsediq Mosque
+m5x,1dk,m,مسجد الرئاسة||Elre'asaa mosque
+lhd,o6,m,مسجد الروضة الشريفة
+aty,eng,m,جامع الجيزة الكبير
+mlh,2t2,u,
+lyq,2oa,m,
+v6p,whi,m,مسجد المحلي||Al-Mahaly Mosque
+v9n,wil,m,مسجد المشيد بالنور||al-Mushid bil-Nur Mosque
+tlu,wjh,u,
+kqq,ks,u,
+izn,3k,m,جامع الفلكي الكبير
+m5z,24a,u,
+m7i,2df,m,
+ovg,4ye,u,
+nut,52t,m,
+o9s,4tv,m,مسجد التقوى||Al-Taqwa Mosque
+kxr,6nv,u,
+kdp,5u5,u,
+o29,4q3,m,مسجد الرحمن||Al-Rahman Mosque
+p3i,5ix,u,
+n7u,4d7,u,
+nfn,4lc,u,
+nvq,4lv,m,مسجد اولي النهى||Oula Al-Noha Mosque
+mbd,2l3,u,
+lv0,1jb,m,
+lkq,ym,m,جامع المندره بحري
+jsk,6j,u,
+k7j,8c,u,
+ba4,2d,u,
+bg8,6l,u,
+c8r,w8,u,
+c7d,d8,u,
+3z1,6ro,u,
+3gl,6to,u,
+267,6iw,u,
+584,6mf,u,
+3lg,6nh,u,
+101,5ee,u,
+io1,3c,m,مسجد الفتح
+2t2,1070,m,

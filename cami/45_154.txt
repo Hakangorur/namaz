@@ -1,0 +1,3 @@
+dw1,kke,m,Jama masjid
+o2g,hha,m,Mohammadi Masjid
+nyv,hil,u,Jama Masjiz

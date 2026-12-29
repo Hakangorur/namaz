@@ -1,0 +1,23 @@
+dt3,lui,m,مسجد راه کربلا||Rahe karbala mosque
+fc0,l1t,m,مسجد ابوالفضل العباس||Ablfazl Alabbas mosque
+enn,k4s,u,حسینیه اهل بیت (ع)||Ahle Beit Place of Worship
+ewc,kuy,m,مسجد صاحب الزمان (ع)||Saheb Al Zaman mosque
+eej,kr7,m,مسجد امام رضا (ع)||Emam Reza Mosque
+e3g,ktc,u,حسینیه آل یاسین||Ale yasin Hoseiniyeh
+11w6,wh0,m,مسجد جامع آبدانان
+11w6,wh4,m,مسجد جامع آبدانان
+y59,zw7,m,مسجد امام سجاد
+y03,103x,m,مسجد امام حسن مجتبی
+z4f,xp4,m,مسجد جابر
+11k0,x38,m,مسجد هزاردر
+12d8,wuc,m,مسجد جوادالائمه
+11ws,wqb,m,مسجد امام موسی کاظم
+121g,xbe,m,مسجد باقرصدر
+11s0,vii,m,مسجد مهدی موعود
+118s,w7r,m,مسجد امام رضا(ع)
+z3m,yie,m,مسجد امام حسن عسگری
+eww,kix,m,مسجد جامع دهلران||Dehloran Central Mosque
+ei7,kgy,u,حسینیه سید الشهداء
+ets,k67,u,حسینیه امام حسین (ع)||Emam hossein Hosseiniye
+eu7,lf4,m,مسجد نبی اکرم (ص)||Nabi Akram mosque
+ep1,ka2,u,حسینیه ابوالفضل العباس (ع)||Abolfazl Al Abbas Hosseiniye

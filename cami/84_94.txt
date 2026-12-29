@@ -1,0 +1,166 @@
+xdt,ond,u,
+kg3,qok,u,
+krk,qh0,u,
+oek,e96,u,
+1e4,j5a,m,мечеть
+100k,32t,m,мечеть Курми
+r8p,ui4,u,
+qg8,fw7,u,
+3mq,gyl,m,Мечеть
+zb7,be,u,Тазият
+12ka,4a5,u,
+12jf,4a9,u,
+743,g6l,u,
+txd,gk3,u,
+u3j,g5g,u,
+u7z,fk1,m,первая мечеть которая была построена в 1950году примерно
+l6o,qj0,m,Мечеть 7
+l1m,qip,m,Джума мечеть
+u7x,g34,u,
+xnh,pd9,m,Старая Мечеть
+wp0,on9,m,Мечеть
+wgk,oxr,m,Мечеть
+xdu,ond,m,Мечеть
+xz1,p8h,m,Мечеть
+x7x,oas,m,Атбан Мечеть
+whu,oob,u,Молебная
+xz6,pob,m,Мечеть
+xny,oac,m,Мечеть Бекиниз
+jdh,3k3,m,
+jf9,r5p,m,Мечеть
+kjh,r93,m,Мечеть 28
+vm1,dak,u,
+vn3,dkp,u,
+lxu,qft,m,Мечеть
+n0w,q7e,m,Мечеть
+zlx,qnf,m,Мечеть
+wri,lnn,u,
+wqn,lvn,u,
+wfv,oiw,u,
+xe7,oyf,m,Джума Мечеть
+yv8,1c1,u,
+zat,cf,u,
+ujg,5d8,u,
+ujk,5da,u,
+8x3,ytd,m,
+7qf,z3d,m,
+7qg,za4,m,мечеть
+5k8,yxp,m,
+atr,11tb,u,
+ik,zjz,u,
+kk,x8o,m,
+lvz,2ss,u,
+aqy,7tt,m,мечеть
+9zo,7gj,m,мечеть
+8me,6oe,m,Мечеть
+t2m,200,u,
+nv9,k4a,u,
+o0h,jof,u,
+s8m,5sk,u,
+g33,oun,u,
+ixm,10d,u,
+jw2,nmd,u,
+jza,n77,u,
+kqi,n4n,u,
+otk,nmk,u,
+owg,m4l,m,Мечеть
+pou,k8e,u,
+qhl,fxp,u,
+je4,u7z,u,
+jhn,ugd,m,
+j46,trv,u,
+osx,nz4,m,Мечеть
+gjn,pbo,u,
+n29,wji,u,
+pm7,kb3,u,
+pls,k7k,u,
+r8r,ui2,u,
+qst,fsh,u,
+u4h,opy,u,
+fnl,wa3,m,Мечеть
+ue7,o4e,m,Центральная Мечеть
+rk0,ssm,u,
+rqk,svc,u,
+n6a,wn0,u,
+qsx,ik0,u,
+o71,msc,m,
+pdk,gls,m,
+q9o,feg,u,
+nyd,k5q,u,
+5zh,pv2,u,
+tje,pog,m,Квартальный мечеть №2а
+gmz,ubx,u,
+n12,k6b,u,
+n4w,jkh,u,
+kua,cmi,u,
+uge,ntg,u,
+pha,gho,u,
+62o,akp,u,
+h0v,boy,m,
+gxt,bl6,m,
+uq5,nd4,m,Мечеть
+or7,2fs,u,
+b34,6a0,u,
+8xi,aev,m,Мечеть
+8oe,6mx,m,Мечеть
+u4m,nrr,u,
+u2s,ntb,u,Молельная
+bmx,776,u,
+zsu,mft,u,
+p44,90u,u,
+v5p,o49,u,
+817,h6b,m,Мечеть
+9be,eak,m,Мечеть
+2zm,buv,u,
+p0s,94o,u,
+spt,qgs,u,Медресе
+z8o,k8,u,
+t26,qmu,m,Мечеть
+seg,qgj,m,Центральный джума Мечеть
+v32,9hv,u,
+uwe,9vo,u,
+uvp,9q2,u,
+3mr,gyl,u,
+zb6,bh,u,
+2g0,4zo,u,
+1e0,j5g,u,
+u19,av7,u,
+n8v,93u,u,
+luu,9tf,u,
+9wz,gxd,m,Мечеть
+h7w,dmg,u,
+d8h,91p,u,
+d4e,8xm,m,
+ros,roh,m,Мечеть с. Тагзиркент
+d8b,92u,m,
+zzm,kag,u,
+zvr,l1d,u,
+s1b,rvx,m,Мечеть с. Тагиркент
+zif,njv,u,
+zva,n74,u,
+l2i,ak1,u,
+skc,boc,u,
+sm9,bm7,u,
+ztc,mtq,u,
+ztf,mtd,m,
+we5,e26,m,квартальная мечеть
+vul,dxo,u,
+wgq,dxj,m,центральная мечеть
+vwv,e4p,u,
+wc6,dwx,u,
+wik,edx,m,мечеть
+wi5,e9r,u,Исахъала Магомеда
+wfk,elh,u,
+v3p,e8w,u,
+uop,exq,u,
+ufl,f73,u,
+ucz,fuo,u,
+u50,fph,u,
+v7j,dbc,m,
+v7d,db8,u,
+vk3,d2n,m,Мечеть
+sdj,qbb,m,Мечеть
+ru6,qwi,m,Мечеть с. Сусакент
+w72,8pz,u,
+woe,9h8,u,
+n6x,tzx,u,

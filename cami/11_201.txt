@@ -1,0 +1,129 @@
+dwl,2ty,s,Surau Al-Jannah Taman SP Saujana Permai
+1r5,2td,s,Surau Al-Falah
+cg2,vs2,u,
+bzu,scd,u,
+bx2,ryu,u,
+c70,s38,u,
+bwb,tgt,u,
+bpr,vgg,u,
+dsl,w52,m,Masjid Lama Pekan Baling
+abh,pux,u,
+ae3,ppu,s,Surau Al Hamdan Taman Sri Landak
+acs,pdh,s,Surau Al Akhlaqiah Kampung Landak Hilir
+9z7,pu4,u,
+d17,xd9,u,
+cxl,wxa,u,
+mql,v1a,s,Surau Nurul Hidayah
+3m,9j2,u,
+1go,8uq,m,Masjid Sungai Karangan
+1nz,8it,u,
+4nx,ajs,m,Masjid Darul' Ulum
+7i2,9xt,u,
+86m,ehq,u,
+7kk,l5b,u,
+aaz,nd0,m,Masjid Ubudiyah
+at7,nvl,u,
+8ep,byj,u,
+hrm,as,u,
+hv2,3r,u,
+ho0,lp,u,
+ihy,t3,u,
+b4z,54y,u,
+dkd,te,s,Surau Tol SP Utara
+cm9,a91,s,Surau Al-Ikhlas Taman Cempaka
+3kw,35i,u,
+fos,w6l,u,
+fck,yg0,u,
+9o,hkk,u,
+fuu,j2u,u,
+pgc,kkh,u,
+93c,j93,m,Masjid Kampung Besah
+bod,1gh,m,Masjid Sultan Abdul Halim
+orf,13x,m,Masjid Kampung Batu Tiga
+pge,288,s,Surau Ar Rahman
+8z2,ei,m,Masjid Qaryah Taman Keladi
+bl4,rh9,m,Masjid Al-Mak'bud Kampung Charok Bemban
+afm,2m,m,Masjid Al-Muhsinin Kampung Raja||Al-Muhsinin Kampung Raja Mosque
+cbj,1v5,s,Surau Al-hidayah
+i4d,a6g,u,
+2z0,4up,m,Masjid Jamek Sultan Abdul Halim
+7j8,71b,u,
+89e,9id,u,
+bej,64,u,
+l9l,uof,m,Masjid Darul Saadah
+9lr,fir,u,
+cu2,vv2,s,Surau
+bpv,sqs,u,
+d49,sps,m,Masjid Sungai Limau
+dl9,e3x,s,Surau
+8wr,2b7,s,Surau At Taqwa
+x8,42g,u,
+dm1,w1h,m,Masjid Ridzwaniah Pekan Baling
+8dj,4jd,s,Surau
+7zr,51m,u,
+8we,2ay,m,
+8h8,1hu,u,
+uau,3aj,m,Masjid Al Hidayah
+xb4,2mv,m,
+ych,fh,m,Masjid Ar-Rahman
+10ez,qo,m,Masjid Suthiyyah
+afu,2p,m,
+bef,64,m,
+emw,w3l,m,
+en6,w3j,m,Masjid Sultanah Bahiyah||Sultanah Bahiyah Mosque
+ogh,io9,m,Masjid Ar-Rahman
+2do,9k1,s,Surau
+4hg,2dw,m,مسجد المبارك
+f32,2wb,m,
+ngu,d06,m,Masjid Ubudiah
+vm9,k0m,u,
+o6r,35y,m,
+5k6,5i,m,
+fvq,2e3,u,
+gn7,2l8,u,
+ggt,2wl,u,
+g81,2pu,u,
+8mb,3xn,m,Masjid Bandar Puteri Jaya
+jky,gps,m,Masjid Al Ehsan
+c5a,tb6,m,Masjid Sultan Sallehuddin Tok Bandar Pulai
+my2,dgw,m,Masjid Al Islah
+o5f,a1w,m,Masjid Safwan
+cwb,ng,s,Surau At-Taqwa
+ch0,mx,m,Masjid Al-Muttaqin
+g6e,3es,s,Surau Al Muhsinin
+455,1f,m,
+hmz,ys,m,Masjid Al-Khairiyah
+a62,1mk,m,Masjid Batu 2
+e9m,a92,m,Masjid Al-Wajdi
+gjx,dpd,m,
+7pt,rgj,m,
+yf,49z,m,Masjid Nagore
+11sy,7c5,m,
+fuy,12e6,m,Masjid Al-Iskandari
+f48,15n,m,Masjid Al-Makmur||Al-Makmur Mosque
+nxx,h6j,m,Masjid Kariah Batu Lapan
+jgm,bnw,m,Masjid Kampung Kuala Sin
+8dy,1hz,s,Surau Asy Syakirin
+ej4,34i,s,Surau Mariam
+rmi,owb,s,Surau
+1105,7m,s,Surau
+zgh,3wf,s,Surau
+ied,ht9,s,Surau
+j8y,u6i,m,Masjid Al Ehsan
+lr8,ua1,m,Masjid Al Falah
+fdg,pv9,m,
+i15,urk,m,Masjid Nur Takwa
+cfi,v8j,m,Masjid Al-Muttaqin
+as9,3oe,s,Surau Attaqwa
+zva,5sa,m,Masjid Nurul Iman
+9ud,31p,s,Surau Al-Banna Bandar Mutiara
+7ow,c00,s,Surau
+87r,c52,m,Masjid Jamek Kuala Ketil
+ao7,qf8,m,Masjid Ehsaniah Pekan Kupang
+9p1,mxp,m,
+c1w,u3c,m,
+1fj,jx,m,Masjid Jamek Nurul Iman
+ari,v7r,m,
+rsd,p7f,u,
+cqu,eul,s,Surau
+ws,2o,s,Surau Al-Mukminun, Taman Perda Indah

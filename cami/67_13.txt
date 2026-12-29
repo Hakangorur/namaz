@@ -1,0 +1,47 @@
+6hz,gsv,u,
+8y,o7e,m,Mosquée El Djebadi|مسجد الجبادي
+4rb,11zz,m,مسجد خالد بن الوليد
+56y,11xa,m,Mosquée Er Rahman|مسجد الرحمان
+4d9,11yc,m,Mosquée Dhirar ben el-Azouar|مسجد ضرار بن الأزور
+47a,12fu,u,
+4ia,12gn,m,Mosquée El Atik|مسجد العتيق
+5db,12af,u,
+45d,114v,u,
+uu,xjw,u,Okba ben nafaa
+gn,xhe,u,
+4gb,z9v,u,
+500,xeg,u,
+4sm,ysl,m,Mosquée Abu Dhar Al Ghifari|مسجد ابي ذر الغفاري
+45r,x9i,u,
+3ki,mfw,u,
+3c3,mtc,u,
+20e,uvg,m,مسجد عمر بن عبد العزيز
+51g,12bn,m,المسجد الكبير
+1gf,buq,u,
+45s,x9j,m,Mosquée de l'Imam Malek;مسجد الإمام مالك|مسجد الإمام مالك
+4jz,x7o,m,Mosquée Abderrahmane El Akhdari;مسجد عبد الرحمان الاخضري|مسجد عبد الرحمان الاخضري
+5fu,z0z,m,مسجد علي بن أبي طالب
+5zt,wma,m,Mosquée El Rahma;مسجد الرحمة|مسجد الرحمة
+6dc,y1m,m,Mosquée El Sounna;مسجد السنة|مسجد السنة
+5k3,whl,m,Mosquée Bilal;مسجد بلال|مسجد بلال
+4zt,xeh,m,المسجد العتيق
+5m3,wrw,m,Mosquée Sidna Youssef;مسجد سيدنا يوسف عليه السلام|مسجد سيدنا يوسف عليه السلام
+4t3,ysn,m,مسجد أبي ذر الغفاري
+4tz,ych,u,
+519,z4a,m,مسجد عثمان بن عفان
+5i7,zd5,m,مسجد الأمير عبد القادر
+68u,wy2,m,Mosquée Ibrahim El Khalil;مسجد إبراهيم الخليل|مسجد إبراهيم الخليل
+2aa,uul,m,مسجد اول نوفمبر
+2g0,xg3,m,
+2p2,xq5,m,
+3c3,v8s,m,
+492,ysg,m,Mosquée Omar Ibn Abdulaziz|مسجد عمر بن عبد العزيز
+58w,yql,m,مسجد طلحة بن الزبير
+5ap,zjn,m,
+4ga,yol,m,
+n5,xz5,m,
+gd,xh4,m,
+1ka,utm,m,
+at,y06,m,
+7e3,grw,m,
+7lt,iwc,m,

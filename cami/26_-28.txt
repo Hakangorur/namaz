@@ -1,0 +1,29 @@
+10m8,ajb,m,koina central mosque
+alg,ift,m,
+aqs,hz3,m,
+atj,htk,m,
+ark,i25,m,
+aw9,i4d,m,
+b5k,i14,m,
+a45,ihw,m,
+bbm,ils,m,
+b3y,ioe,u,
+b7t,hpn,m,
+xvu,1er,u,
+shl,2bs,m,
+aew,i4t,m,
+a30,ixz,u,
+b1z,iz0,u,
+9pi,igx,u,
+t4i,bqf,u,
+t8x,bk7,u,
+t9a,bo2,u,Madarasa
+12ja,wc4,u,
+wrr,aln,m,Jau Kunda Mosque
+10mn,anl,m,Koina Central Mosque
+vgc,vv,u,
+blk,ivb,u,
+auu,i78,m,
+129c,x26,m,Mosquée de Madiali
+10m6,aja,u,
+shw,2bu,m,Suduwol Mosque

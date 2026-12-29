@@ -1,0 +1,81 @@
+qdi,p4x,m,Mosquée Tinissane مسجد|مسجد
+xwr,st4,u,
+lkf,qpx,m,Mosquée El Kaf مسجد الكاف ⵜⵉⵎⵣⴳⵉⴷⴰ ⵏ ⵍⴽⴰⴼ|مسجد الكاف
+xjp,e0a,u,
+rlz,rgz,m,Mosquée Beit Allah مسجد بيت الله|مسجد بيت الله
+rxe,qme,m,Mosquée Tagharrabt ⵜⵉⵎⵣⴳⵉⴷⴰ ⵏ ⵜⵖⵕⵕⴰⴱⵜ مسجد تاعرابت|مسجد تاعرابت
+pku,oru,m,Mosquée ouled jaber ⵜⵉⵎⵣⴳⵉⴷⴰ ⵏ ⵡⵍⴰⴷ ⵊⴰⴱⵔ مسجد أولاد جابر|مسجد أولاد جابر
+ys8,eiu,m,Mosquée
+jer,rlp,m,Mosquée ain sfaa
+w8r,dr0,m,Mosquée Ouarch
+q7n,lku,m,Mosquée Jdayen
+s63,n4g,u,Mousquée ouled boughlem
+u9p,m6o,m,Masdjid Beni Mahfoud مسجد بني محفوظ|مسجد بني محفوظ
+w7d,btj,u,
+v6e,bhq,u,
+w1f,bjt,u,
+vi3,bnb,u,
+wm9,ea7,m,Mosquée Al Imam Al Boukhari مسجد الإمام البخاري|مسجد الإمام البخاري
+xkf,m7o,m,Mosquée Tawhid مسجد التوحيد|مسجد التوحيد
+rxk,sqj,m,Mosquée Bou helalene مسجد بوهلالن|مسجد بوهلالن
+x8h,ckv,m,Mosquée Othmane Ibn Affane مسجد عثمان بن عفان|مسجد عثمان بن عفان
+11t3,2pe,u,
+xt7,roa,m,
+wxf,r5u,m,
+xvq,cbk,m,مسجد عمر بن عبد العزيز
+kd4,4sx,m,
+vxu,kcm,m,Mosquée
+x3j,ew1,m,Mosquée مسجد
+x9n,e6c,m,مسجد الإمام نافع
+uxi,frq,m,مسجد علي بن يخلف
+x7u,dic,m,Mosquée مسجد موسى بن نصير
+uzx,aye,m,Mosquée Arrahma مسجد الرحمة|مسجد الرحمة
+vd5,c09,m,مسجد الصفا و المروى
+wil,fb5,m,مسجد إبراهيم الخليل
+x1n,ekg,m,مسجد الإسراء Mosquée
+nmn,6pm,m,Mosquée
+rwx,12ia,u,
+yhe,up9,u,
+8ee,lhk,u,
+xhp,kro,u,
+yxb,ufq,u,
+wny,cjn,m,La Grande Mosquée Mohammed V مسجد محمد الخامس|مسجد محمد الخامس
+lw4,x43,m,Masjid Madjen Bakhta مسجد ماجن بختة|مسجد ماجن بختة
+wgp,dg4,m,Masjid Omar Ibn Al Khattab مسجد عمر ابن الخطاب|مسجد عمر ابن الخطاب
+wod,ezr,m,مسجد الإمام الشافعي Mosquée Al Imam Achafiî|مسجد الإمام الشافعي
+wuy,d3i,m,Mosquée al qods مسجد القدس|مسجد القدس
+wmn,eqd,m,Mosquée Al Nor مسجد النور|مسجد النور
+vya,ecn,m,Mosquée Maâd Ben Jabal مسجد معاذ بن جبل|مسجد معاذ بن جبل
+wcm,ehk,u,
+wlh,dzr,m,Mosquée Al Imam Ali
+10mo,uyt,m,مسجد عمار ابن ياسر
+k0b,21p,m,Masjid Oulad Daoud مسجد أولاد داود|مسجد أولاد داود
+jer,rli,m,Mosquée
+xww,d8g,m,
+xze,dj1,m,Mosquée Al Wifaq
+xf3,crq,m,Mosquée Hamza
+xez,c5v,m,Mosquée Om Al Qora
+xkk,dgi,m,Mosquée Assounna ⵜⵉⵎⵣⴳⵉⴷⴰ ⵏ ⵙⵓⵏⵏⴰ مسجد السنة|مسجد السنة
+wiv,d3y,m,Mosquée Al Atiq المسجد العتيق|المسجد العتيق
+z5o,ub7,u,
+vkw,etp,m,Mosquée مسجد خيبر
+rlz,rh3,m,
+rss,rmi,m,Mosquée Njajra
+qh4,qkd,m,Mosquée
+s7w,m3c,m,Mosquée
+zi6,10fg,m,Mosquée Al-Wafaa|مسجد الوفاء
+1017,10q6,m,مسجد بوزاكي
+jy9,59e,m,Mosquée
+p9k,9i2,m,مسجد تغاسروت
+1068,12jd,m,مسجد السلام
+xjr,dzf,m,Mosquée Al Hijra
+v5g,ij8,m,Mosquée Moulay Idriss
+w1z,eza,m,Mosquée Jabir ibn Abdullah
+sfb,gov,m,Mosquée Al Khadra
+nkf,vck,m,Mosquée El Hidaya مسجد الهداية
+u92,bry,m,Mosquée Ettawhid مسجد التوحيد|مسجد التوحيد
+y1h,cr6,m,Mosquée مسجد
+y32,cbq,m,Mosquée Al Karam|مسجد الكرم
+x5i,cxk,m,Mosquée Al Ghofrane مسجد الغفران|مسجد الغفران
+uch,f93,m,Mosquée Assalihin مسجد الصالحين|مسجد الصالحين
+qrg,dw7,m,Mosquée Al Mohsinine مسجد المحسنين|مسجد المحسنين

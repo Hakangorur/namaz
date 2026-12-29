@@ -1,0 +1,143 @@
+wa8,52i,m,Kemer Köyü Camii
+ncg,j7l,m,Adliye Cami
+xy7,d8z,m,Aksaz Camii
+oig,xw9,m,Kumkent Camii
+lpu,hbv,m,Güleç Cami
+hgt,jjg,m,Köşklübağ Camii
+fr7,ja3,m,
+iyg,lhx,m,
+4a9,251,m,
+mio,wil,m,
+kw9,v99,u,
+l9y,pq8,m,
+s3a,3zr,m,Ayıtdere Camii
+j3y,vrq,m,
+jha,xv3,m,
+hfm,wie,m,
+gzq,ud9,m,
+goq,tb5,m,
+stt,dde,m,
+rvp,bw1,m,
+qqy,aqv,m,
+ob5,912,m,
+k26,dyt,m,
+k46,eon,m,
+j64,e8d,m,
+irk,fxb,m,
+izd,i1g,m,
+hjz,imd,m,Çarşı Camii
+hhx,imp,m,
+6l,t4b,m,
+s9,s9y,m,
+30l,u8g,m,
+4wp,wnl,m,
+daf,fad,m,
+eb9,gce,m,
+e16,dgm,m,
+ajg,akb,m,
+7au,c8e,m,
+6vg,afl,m,
+hw2,psg,m,Hacıköy Küçük Camii
+i9r,ppn,m,
+hdn,lme,m,
+d3w,rqq,m,
+awe,jcb,m,
+9da,epw,m,
+d2r,grd,m,
+ewt,hiu,m,
+gfv,ib0,m,
+l,ecp,m,
+un,i93,m,
+2tv,jbt,m,
+jh5,9u9,m,
+ic9,7s0,m,
+i5o,7h0,m,
+gwt,au9,m,
+h39,cmc,m,
+hww,dd9,m,
+i3q,ecg,m,
+k67,78o,m,
+lrm,55m,m,
+fpy,aw9,m,
+d05,4kl,m,
+bur,7rb,m,
+dtz,9qu,m,
+elw,9zi,m,
+73i,3sq,m,
+47b,664,m,
+8a5,1nz,m,
+h7e,iq5,m,Alişdede Camii
+hi7,ig3,m,Ulu Camii
+ic8,hfk,m,İsmail Biryıldıran Cami
+teg,4sw,m,Bekirli Cami
+n5g,e1w,m,
+1x7,4hn,m,
+f04,ypn,m,
+6eb,mfe,m,Aşağıinova Camii
+heq,ik9,m,Hacıveli Camii
+iu0,kib,m,
+j2j,m1n,m,Doğtaş Camii
+hzn,i6w,m,Yeşil Ada Cami
+hmq,ioo,m,Kurşunlu Cami
+gwp,iwo,m,
+gpv,ile,m,Fatih Camii
+hgv,j4j,m,
+ika,kli,m,
+iin,k7l,m,Siteler Camii
+iai,kpz,m,
+j93,l6w,m,
+lo3,lqq,m,
+o96,o1q,m,
+v51,nia,m,Yalı Camii
+vd0,nft,m,Zeytinlik Camii
+v4a,mys,m,Karabiga Ulu Camii
+tfh,fst,m,Örtülüce Cami
+rfb,e82,m,
+q2x,dqp,m,
+nac,e60,m,
+nu8,6ac,m,
+pfm,3zt,m,
+ocr,hv,m,
+kk5,2dj,m,
+ktm,2tf,m,
+h6u,jor,m,
+ht3,km5,m,
+jn2,qlj,m,
+n1w,u0q,m,
+830,51r,m,
+1p3,4ab,m,
+23y,3lj,m,Adnan Cahit Demirci Camii
+2dp,3xg,m,
+2eb,48m,m,
+m3a,1098,m,Güvemalan
+570,po4,m,
+jov,su8,m,
+xj2,96n,m,Değirmencik Köyü Camii
+2qu,3om,m,
+2oq,44i,m,
+qnn,rot,m,Çeşmealtı Camii
+5wc,l7g,m,Camii
+2nh,n3d,m,
+ac1,xy,m,
+1yx,3be,m,75. Yıl Yunus Emre Camii
+ivg,sow,m,Aşağıdemirci Köyü Camii
+3yf,td8,m,
+914,yn3,m,
+b9t,11l3,m,
+dl8,11bc,m,Geyikli Cami
+fb,6ou,m,
+184,9z7,m,
+qi,3jn,m,
+5v,22e,m,
+i57,icn,m,Murat Başarı Cami
+lje,bqf,m,Ağaköy Üniversite Camii
+l4a,bln,m,
+knf,bit,m,
+lxz,9m6,m,
+q3g,5c8,m,
+ius,ohe,m,
+gtr,p45,m,
+gni,p1n,m,
+2bf,7da,m,
+47i,8t3,m,
+5dg,b21,m,

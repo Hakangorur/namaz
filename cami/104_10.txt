@@ -1,0 +1,55 @@
+ha8,fic,u,Centrum Al-Amal
+81j,7jg,s,Mili Görüş Utrecht Mescid-i Aksa
+828,7hb,u,Sultan Ahmet
+4y6,9cf,u,Essalaam
+app,tfz,u,Tahwid
+chd,u93,m,Mevlana Moskee
+ixf,rrf,m,ISN Haci Bayram Moskee
+7fw,6xp,m,Moskee Assoenna
+gqi,12c0,m,Masjid Ennour
+nwd,2tc,u,
+8xj,5u4,m,Moskee Zuilen
+8zl,628,u,ICCU
+93j,9uj,m,Bilal Moskee
+8k6,9jd,m,Omar-al-Faroukmoskee
+80f,j4r,m,Eyup Sultan Moskee Zeist
+7jg,8vl,u,El Fath
+9i6,dxx,m,Moskee Arrahman
+hmv,e1c,m,Mevlana moskee
+6d9,gx3,m,El Mottakien
+73g,81o,m,Ulu Moskee
+t4l,kuw,u,
+dgn,lhc,m,Fatih Moskee
+pzl,h3h,m,Attaouba Moskee
+81m,7j7,m,
+825,7h4,m,
+apq,tgb,m,
+byf,viw,m,Rahman
+crc,uzm,m,Moskee El Fath
+gdr,12i4,m,Yunus Emre Moskee
+gqj,12c1,m,Masjid Ennour
+fwp,n65,u,Islamitische Stichting Baarn
+80g,j4r,m,
+so0,f0c,m,Sultan Ahmet Moskee
+tcw,h33,m,Abou Bakr Assadik
+vez,o4i,m,Moskee Omar Ibn Al Khattab
+mvm,jiu,m,Stichting Moskee An-Nasr
+3k6,mky,u,Annasr
+3kt,mlv,m,Haci Bayram
+htp,dwo,m,Moskee Al Fath
+1sl,4fr,m,Taoba
+2nt,6w6,u,Islamitisch Cultureel en Educatief Centrum Sirat
+8ct,6mb,m,AAIIU
+8xi,5u4,m,Moskee Abi Bakr Issiddik
+8yp,8jv,m,Anwar-E-Quba
+8k7,9j6,m,
+6so,3ky,m,Islamitisch Cultureel Centrum Leidsche Rijn
+dn6,n2n,u,Stichting Islamitisch Centrum Soest
+o8x,2nl,m,Assoenat Moskee
+mso,jx3,m,HDV Selimiye Camii Moskee
+qye,cgj,m,Baitul Afiyat Moskee||Baitul Afiyat Mosque
+63x,6jc,m,Sayidna Ibrahiem Al Galiel
+4xw,9cu,m,
+5ui,7ac,m,Eyup Sultan
+9i9,dxk,m,
+2d1,dzi,m,Moskee Houten

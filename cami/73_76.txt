@@ -1,0 +1,55 @@
+ox3,ti,m,مسجد
+ue1,qzm,m,مسجد||Mosque
+ubm,rp5,u,||Mizgefta Seydan
+vfg,39p,m,
+tjh,2ab,m,Gürçay Mahallesi Camii
+10uo,wkw,m,
+1177,3tg,m,
+12dg,4an,m,
+10ft,wh1,m,
+pru,21,m,Hacı Ömer Arslan Camii
+10w9,tc7,m,
+w7y,8hg,m,
+y0s,92v,m,
+ygm,zlc,m,
+11l1,7vn,m,
+o9o,ys,u,
+tlh,4gx,m,
+yav,ivv,m,
+1069,5s0,m,
+124h,4qr,m,
+10t9,j15,m,
+xga,tdf,m,
+10jw,x41,m,
+10yt,vrx,m,
+yed,120o,m,
+zxc,j7l,m,
+12b1,yxf,m,
+rss,d6,m,
+uxh,qvm,m,|مسجد عين مرشد
+sky,pyo,m,
+109k,x19,m,
+u56,rq7,m,مسجد الشريعة
+10os,wmx,m,Ahmet bican camii
+10nj,woo,m,|مسجد
+10ls,wnx,m,|مسجد
+10ma,w0w,m,
+109x,wha,m,
+10e3,xhf,m,
+10oz,wv0,m,Suruç Ulu Camii|مسجد سروج الكبير
+115t,wwb,m,Altınova Cami
+kpm,92v,u,
+t6s,11eh,m,
+umd,r1i,m,مسجد||Mosque
+10qg,xbr,m,
+zsc,gou,m,
+kr2,n38,u,
+1065,nc8,m,
+v4w,xnm,m,
+115z,wky,m,Resulullah Camii
+105h,wu7,m,
+yyt,8jp,m,
+129u,9fu,m,
+vg4,27m,m,
+111m,wi1,m,Hicret Camii
+e0e,6xp,m,Mosque

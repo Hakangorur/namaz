@@ -1,0 +1,38 @@
+1hk,mfp,m,Ensar Camii
+2az,pr9,m,Pak Muhammad Jama Moschee Berlin
+1us,r5g,m,Mabet Camii - Moschee
+3xf,sea,u,Ikra Bashkimi
+37i,qmh,s,Mescid-Gebetsraum
+3r0,s7r,s,Tevhid mescidi
+21u,e6n,m,Markaz Rasulallah e.V.|مسجد مركز رسول الله
+2je,r5m,u,Indonesisches Weisheits- & Kulturzentrum
+2om,rom,m,Sultan Ahmed Camii
+4j8,swp,u,Interkulturelles Zentrum für Dialog und Bildung e.V.|المركز الثقافي للحوار والتاهيل
+4l8,t3u,m,Bilal Moschee
+18m,mp5,m,Osman Gazi Camii
+408,tjc,m,Al-Iman-Moschee
+2a,wa8,u,Islamisches Kulturzentrum der Bosniaken in Berlin
+4k3,t7s,m,Haci Bayram Moschee e.V.
+46c,tr0,m,Akşemseddin Camii
+3d6,s9k,m,Eyüp Sultan Moschee
+2,y7p,m,Deutsch-libanesische Al-Balagh e.V.|مسجد البلاغ الألمانية لبناني
+3rx,rsg,u,Mehmed Zahid Kotku Tekkesi
+16v,m63,m,Seituna Moschee
+30q,tzr,m,Ashab-i Kehf Camii
+3rc,fm6,m,Spandau Yeni Camii
+1c,rub,m,Semerkant Moschee
+1wn,o63,m,Moschee Al-Salam
+4t5,s25,m,Ditib Koca Sinan Camii
+3l9,qys,m,Al Firdaus Moschee
+4lr,thh,m,Mescidi Aksa Camii
+4sg,tff,m,İmam Cafer Sadık Camii|مسجد امام جعفر صادق
+4ys,skf,m,Turgut Alp Camii
+47a,qkt,m,Sülemaniye Camii
+7lw,qhs,m,Al-Khayr Moschee
+6pm,mn9,m,Tegel Selimiye Camii
+5l3,x7l,m,Khadija Moschee||Khadija Mosque
+3d3,s9h,m,
+2fh,qfd,m,Ayasofya Moschee
+2wi,klt,m,Kocatepe Moschee
+272,eyq,m,Büyük Camii
+7g0,q78,m,IGMG Medine Moschee Berlin

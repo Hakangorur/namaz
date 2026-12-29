@@ -1,0 +1,22 @@
+lom,7z6,m,Mosquée Sidi Abdennour||Mosque
+y2m,n7a,m,جامع الهدى الشوايحية||Mosque
+y5d,wve,m,جامع الرحمة||Mosque
+pjm,qlz,m,جامع العمايم||Mosque
+2b,ruh,m,Mosquée El Bhara||Mosque
+h8l,5ht,m,Mosquée Henchir Erroman||Mosque
+li2,dse,m,جامع الخمايسية||Mosque
+11it,gzz,m,جامع شيخ الوديان||Mosque
+12f3,hwu,m,جامع الغفران||Mosque
+1tv,303,m,Mosquée Ain Zekkar
+41m,122y,m,جامع عين البطوم||Mosque
+ti5,waw,m,جامع السعادة 2||Mosque
+tga,w35,m,جامع السعادة||Mosque
+3sz,aoj,m,جامع عين بوسعدية||Mosque
+685,wm9,m,جامع الرحمة صوغاس الشمالية||Mosque
+w2c,fj,m,مسجد بوجليدة
+6y2,12g6,u,
+c8z,uts,u,
+r3v,9gc,u,
+sq8,uzf,m,Mosquée Errahma
+sms,4h6,u,
+d3d,bxz,m,Mosquée Sidi Said||Mosque

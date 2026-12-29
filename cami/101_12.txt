@@ -1,0 +1,24 @@
+llp,hbb,u,Millî Görüş
+le9,7hj,m,Masjed Assunnah
+npm,12jt,m,Dürener Moschee
+l7h,7kn,m,Al-Imam Malik Moschee
+ulv,9wj,m,Emir-Sultan-Moschee
+rvm,elv,m,Mevlana Camii Moschee
+wre,feb,u,Hos Geldiniz
+l2e,hi7,u,Diyanet
+l10,9q0,u,Islamische Gemeinschaft
+l4o,709,u,Islamische Gemeinschaft e.V.
+kpk,8v7,u,Türkischer Integrations- und Bildungsverein Aachen e.V.
+pm8,9ky,u,Suffa
+lkh,7nh,u,Alevitisches Kulturzentrum Aachen und Umgebung e.V.
+uj6,los,m,DITIB Türkisch-Islamischer Kulturverein e.V.
+ld7,9e5,m,Yunus-Emre-Moschee
+lxl,bws,m,Bosnische Moschee Aachen (Dzemat Aachen)
+9p0,2da,m,Mosquée Attawba - Islamisches Zentrum|مسجد التوبة
+n5f,11m0,u,Rruga Ne Islam
+lu4,gsx,u,Integrations-und Bildungsverein in Stolberg e.V.
+ol6,jv3,m,
+mgn,8sv,m,Mansoor Moschee||Mansoor Mosque
+lku,5il,m,Bilal-Moschee
+nv8,10kb,m,Fatih Moschee
+vjk,d0j,m,Fatih Camii - Moschee

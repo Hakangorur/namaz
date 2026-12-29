@@ -1,0 +1,24 @@
+2ax,mln,m,Chandrapur Mosque
+21l,nkr,m,Nawdabas Mosque
+2ra,n0q,u,
+2qn,mdc,u,
+2pj,mix,u,
+om,m6f,u,
+np,lvx,u,
+jkt,5nc,u,বাউরা বাজার পুরাতন জামে মসজিদ
+r6y,zk,u,
+qpy,1jq,u,বড় মসজিদ||Boro Mosjid
+64,xnw,m,Jama Masjid জামে মসজিদ
+4nd,bce,m,South Parulia Ahle Hadis Mosque দক্ষিণ পারুলিয়া আহলে হাদীছ মসজিদ
+51f,ay2,u,Baytul hassan jame mosjid
+5c0,at4,u,বাইতুল মামুর জামে মসজিদ,দক্ষিণ পারুলিয়া
+5uu,aja,m,Parulia Jame Masjid
+9d2,awz,u,Hatibandha Medical Mosjid
+9kq,aze,m,School mosque স্কুল মসজিদ
+9ti,as7,m,Market mosque Hatibandha হাতিবান্ধা বাজার মসজিদ
+a64,ad1,u,দঃ গড্ডিমারী জামে মসজিদ
+fpb,8mp,m,Jame Barakhata Masjid
+fwu,88a,u,
+jcg,67h,m,Baura Rail Station Mosque বাউরা রেল স্টেশন মসজিদ
+put,2cy,m,Baitul Hamd Mosque, Mirzarcoat.
+qnx,1n1,u,বাইতুল আমান জামে মসজিদ

@@ -1,0 +1,63 @@
+mxi,kuw,u,Атаусыз кесене
+my2,kyp,u,Тәуке Хан кесенесі
+mxs,kxi,u,Есім Хан кесенесі
+mwm,kjv,u,Хан Мешіті
+mtv,kvp,u,Жұма мешіті
+mwz,kz8,u,Рабиғи Сұлтан Бегім кесенесі
+pkl,eub,u,
+tz1,1ol,u,
+luj,f8s,m,Кок мечеть
+nf0,nnn,m,Алпамыс батыр мечеть
+lmw,oh9,m,Мечеть Наз
+lz3,lq0,u,Намазхана
+mf0,m13,m,Алходжа ата мечеть-мавзолей||Alkhoja Ata Mosque-Mausoleum
+mn0,f61,m,Мечеть
+njd,m8w,u,
+nlr,lg6,u,Ынтымақ мешіті
+o1u,l9c,u,
+ou2,m7g,m,Ар-Рахман мечеть
+o9t,kna,m,Мечеть Ыждыхат
+nx4,k93,u,
+lro,jon,m,Фердоуси мечеть Ортак 2 Улицф
+lw0,j2l,m,Хазрети Абу-Бакир мечеть
+mk6,ikn,m,Игилик мечеть
+mc8,jgl,m,Фахриддин Абу-Бакир кажы мечеть
+nc5,k7c,u,
+n86,jmr,m,Магзаман мечеть
+mna,jbn,m,Ортак мечеть
+m9w,gv5,u,Намазхана
+mlj,hko,m,Туркестан мечеть
+mib,gsy,u,
+n46,g8w,u,
+mxq,gre,u,
+nu5,gjg,u,
+ne6,foo,u,Бекболат ата намазхана
+n67,fu4,u,
+n69,evc,u,Шилмембет ата
+lll,g3k,u,Абжаппар ата
+lap,gzm,m,Ак мечеть
+v69,k84,m,Мечеть
+ur0,jot,m,Главная Мечеть
+muf,kwk,u,Қылует жерастындағы мешіті
+la0,q4x,u,
+mkk,l3w,m,Ахмет Ясауи Мешіті
+12ey,10w4,u,Әмина мешіті
+12de,11nl,u,Намазхана Бургем
+zv1,o9o,u,
+ppr,kzz,u,
+lpj,hkj,m,Накыпалты мечеть
+n8c,h76,u,Ас-салам
+nds,ldi,u,әл Кәусар мешіті
+msc,g0g,u,
+mwm,kjw,u,
+mtq,luj,m,
+lmx,oh3,m,Төреқұлұлы Нәзір
+nj1,fba,u,
+lye,frt,u,
+o1o,iuh,u,Асанбай ата
+mer,l8j,u,Кумшык ата
+o1p,iu6,u,
+p24,o9n,u,Көк Мешіт
+mud,kwm,u,
+mtw,kvq,u,
+srs,1150,u,

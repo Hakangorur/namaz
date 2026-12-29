@@ -1,0 +1,86 @@
+ee,mp4,m,Masjid
+sxq,11cl,m,Valiyulloh jome' masjidi
+su4,tib,m,Toshmozor jome' masjidi
+sic,xo7,m,So'fon jome' masjidi
+pk6,rt0,m,Mulla To'raqul jome' masjidi
+nng,vc3,m,Ahmadali bobo jome' masjidi
+102h,hxu,m,Qutayba ibn Muslim jome' masjidi
+11g3,hjn,m,Xo'ja Porso jome' masjidi
+114q,ggd,m,Imom Zaxriddin jome' masjidi
+zp4,h7t,m,Abdulloh ibn Mas'ud jome' masjidi
+zwx,iag,m,No'mon jome' masjidi
+zdh,fm6,m,Galatoy jome' masjidi
+10uh,jya,m,Qashqar jome' masjidi
+s2n,onf,m,Toyiba jome' masjidi
+goq,8op,m,Qalbi chin ota jome' masjidi
+nfu,pq5,m,Ermatboy jome' masjidi
+o21,d1a,m,Abu Bakr Siddiq jome' masjidi
+dn0,iev,m,Yo'ldoshxoji jome' masjidi
+iab,y4d,u,
+gue,m5x,m,Mulla Mirajon jome' masjidi
+jkg,64o,m,Xuvaydo jome' masjidi
+kq2,vlk,m,Hazrati Umar jome' masjidi
+w2q,926,m,Oqmozor jome' masjidi
+z37,emg,m,Eshonguzar jome' masjidi
+1033,avl,m,G'ishtmon jome' masjidi
+11nq,c71,m,Muborak jome' masjidi
+znm,doa,m,Mo'yi Muborak jome' masjidi
+un7,nwk,m,Nur jome' masjidi
+zya,itl,m,Baraka jome' masjidi
+b2s,i02,u,
+9n5,hck,u,
+ai8,h9y,u,
+me3,g6,m,To'raxon hoji jome' masjidi
+11yc,imm,m,Mo'y Muborak jome' masjidi
+10eu,hdk,u,Said Akhmad Khuja madresse
+1198,i76,m,Shayx Muxiddin jome' masjidi
+xhb,g1l,m,Said Amir Xamza jome' masjidi
+10rn,hf2,m,Xonagoh jome' masjidi
+s94,muz,m,Ahmadjon qori jome' masjidi
+vv8,l2n,m,Jo'ydam jome' masjidi
+dhk,hfp,m,Ho'ja Ahmad Vali jome' masjidi
+o8s,ohq,m,Damko'l jome' masjidi
+wys,692,m,Oqbo'yra jome' masjidi
+wrd,143,m,Nurobod jome' masjidi
+uel,8y,m,Poloson jome' masjidi
+tg1,k,m,Oqduppi Eshon jome' masjidi
+11tv,7rp,m,Gufron jome' masjidi
+ect,m19,u,
+h3k,amv,u,
+gle,a4l,u,
+gyq,bd8,u,
+t6k,rgv,m,Qo'chqor ota jome' masjidi
+roj,ncd,u,
+uhs,mq0,m,Yangi chek jome' masjidi
+117o,gzd,m,Furqon jome' masjidi
+100y,gm6,m,Xudoyor xoji jome' masjidi
+aic,ha0,m,
+xzu,jkv,m,Muhamad Avliyo jome' masjidi
+11kv,kj7,m,Imom Burhoniddin Margʻiloniy jome' masjidi
+4t1,edy,u,
+e5w,ek0,m,
+z26,g5d,m,Gumbaz jome' masjidi
+n3n,10qx,m,Islom jome' masjidi
+10eq,hcw,u,Said Ahmad Haji madrasasi
+10r0,giv,m,Robiya xoji ona jome' masjidi
+119g,isb,u,Чиллахона Бурхониддин Маргилоний
+118f,itf,u,Мавзолей Пирсиддик
+117z,iul,m,Kaptarli mozor jome' masjidi
+wse,z5u,m,Imom Muhammad jome' masjidi
+y3t,f8n,m,Sarmazor jome' masjidi
+118h,hoq,m,Said Jalolxon to'ra jome' masjidi
+v71,j62,m,Umm-al Quro jome' masjidi
+ict,698,m,Ho'ja Abdullo jome' masjidi
+hpa,40s,m,Sirli jome' masjidi
+z1k,i4x,m,Sahobai Zayd Binni Xorisa jome' masjidi
+10l1,h5w,m,Ziyo jome' masjidi
+110a,h8x,m,Shirmonpazlik jome' masjidi
+zyw,elu,u,Ал-Бухарий
+zzi,elo,u,Ал-Бухарий
+wy2,h29,m,Abdulloh ibn Umar jome' masjidi
+uvo,lpv,m,Xo'jamberdiboy jome' masjidi
+yli,hil,m,To'rtko'l jome' masjidi
+zp3,gat,m,Jo'ra Olmon jome' masjidi
+11a6,buo,m,G'anijon ota jome' masjidi
+10bm,ir7,m,Poshshoxo'ja Eshonbuva jome' masjidi
+e6h,cm6,u,

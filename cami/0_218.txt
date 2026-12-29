@@ -1,0 +1,23 @@
+4tx,fqc,m,Masjid Besar Shaibul Kahfi
+ol7,pz0,m,Masjid Baitul Jamaiyah
+r0g,c4q,m,Masjid Nurul Islam
+rxq,cmo,m,
+mzk,2kx,m,Masjid Al Falah1
+llu,57c,m,Masjid Sabilul Muttaqin
+m3b,4f7,m,Masjid Sungai Batang
+nj2,1ha,m,Masjid at Taqwa Parit Banjar
+n66,27t,s,Surau at Taqwa
+4tv,fqe,u,
+cjp,ft4,u,
+1ne,qzo,u,
+1r1,s5k,u,
+20f,n25,u,
+1sn,mln,u,
+e4,nb3,s,Surau Saidil Mursaliin
+4w6,11e5,u,
+a3l,12is,u,
+207,tjq,u,
+1ng,tqh,u,
+qm4,vmh,m,Masjid Miftahul Jannah
+pr9,v4d,s,Surau Darul Falah
+mk8,3fj,m,Masjid Baitul Khoir

@@ -1,0 +1,45 @@
+oz6,tg0,m,Masjid Al Ihsan
+eeq,t9p,m,Mosque of Umar
+7ix,n57,u,Markham Islamic Center
+yxu,qqi,u,The Nigerian Islamic Center of Chicago
+8r2,reb,m,South Suburban Islamic Center Of Harvey
+ha2,40i,m,Mecca Center
+zi4,kwz,u,Muslim Community Center|مركز الجالية الإسلامية
+j2u,ifc,m,Masjid Al-Istiqamah
+9fx,rde,u,Ghousia Islamic Center
+x73,9sc,u,SABAH Islamic Cultural Center
+9g2,qqt,m,Light of Islam Masjid
+cvk,e5f,m,Palos Islamic Center
+36a,v3y,m,Light of Islam Mosque
+10ap,m1g,m,Makki Masjid
+seg,13f,m,Islamic Foundation
+t7y,srd,u,Downtown Islamic Center
+126d,n5w,u,Da'wah Center Chicago
+nx8,v51,m,Masjid Al-Faatir
+103q,k98,u,MASOM
+105b,k1e,u,Dar Al-Hadith|دار الحديث
+xsp,gdm,m,Islamic Community Center of Illinois (ICCI)
+11st,gql,m,Chicago Mosque
+11vp,fqr,m,Rumija Islamic Center
+ii3,ly4,m,Masjid Al Muhajireen
+z53,lpc,m,Chicago Central Mosque & Islamic Center
+109h,lwb,m,Madinah Masjid (sunni sufi qadri)
+11qy,mrk,u,Islamic Center of Chicago
+k4r,w0q,m,Mosque Maryam
+11ps,npf,m,Masjid Darul-Qur'an
+12e3,o2e,m,Dar ul Eimaan Islamic Community Center
+124s,n7h,m,Masjid Rahmat-e-Alam
+12cn,np1,m,Jamia Masjid of Chicago
+124q,pno,m,Masjid e Noor
+y7r,qlz,m,Masjid-e-Abubakr|مسجد أبو بكر
+12a9,q8g,m,Ismaili Jamatkhana
+hvy,vy8,m,
+hr8,kkm,m,Hometown Mercy Mosque
+u10,6lf,m,
+u0s,6md,m,Albanian-American Islamic Center
+o68,sxy,m,Al Sadiq Mosque
+1rd,cwr,m,
+heh,46l,m,Anjuman-e-Saifee Chicago
+h70,f7b,m,Mosque Foundation
+6wt,9uf,m,The Prayer Center of Orland Park
+12fc,l4t,m,Sacred Learning Center

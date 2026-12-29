@@ -1,0 +1,24 @@
+80e,dcx,m,Mosquée
+pmb,b5x,m,Mosquée Arrahmane
+ptk,amr,u,AREDOUAN
+ptx,ac7,m,Mosquée Al adarissa
+pxi,abh,m,Mosqué qobaa
+pod,azk,m,Mosquée Errahman مسجد الرحمن|مسجد الرحمن
+r39,11t1,u,jamaa
+qi5,abe,m,Mosquée Assafae مسجد الصفا|مسجد الصفا
+om2,947,m,مسجد محمد السادس
+qvl,brz,u,
+q6i,c32,u,
+rfz,arr,m,Masdjid Imam Malik مسجد الإمام مالك|مسجد الإمام مالك
+r0q,ant,u,
+qb0,b5n,u,
+vw2,ljw,u,
+rac,ah2,m,Masjid march 2
+skm,3lr,u,
+olz,94c,m,
+p3x,bv8,m,Ayat Mosque
+owk,fxi,m,Amagor Tasmit Mosque
+olm,ctb,m,Mohammed VI Mosque 10
+112z,97m,u,
+1181,9lu,u,
+qfe,bjh,u,

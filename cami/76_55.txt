@@ -1,0 +1,164 @@
+1eu,14h,u,
+hq2,102b,m,Hacı Hasan Camii
+6tt,ip7,m,
+hb5,bdy,m,Hacı Sinan Camii
+gqe,b0m,m,Mustafa Elmas Camii
+gpj,bj2,m,Hacı Fatma Boduroğlu Camii
+hh8,ban,m,Darulkurra Camii
+h9i,bik,m,Hacı İlyas Camii
+11p2,qby,m,
+9he,bz5,m,
+11rz,m14,m,
+xye,qs1,m,
+124k,st2,m,Süleyman Suat Camii (Yukarı Mahalle Camiisi)
+12e8,slf,m,Gökkaya Camii
+1226,ukk,m,
+rkm,ok1,m,
+e3m,ltj,m,
+v1f,15p,m,Aşağı Kızılca Yeni Camii
+xhp,ed0,m,Gökçeyurt köyü Camii
+lsu,gdi,m,
+myb,ql3,m,
+q00,5kl,m,
+fy8,xr,m,
+za4,if6,m,
+zih,g6x,m,
+x6l,pt2,m,
+ycx,w72,m,
+ow7,mm4,m,
+qv2,nyt,m,
+rji,pc1,m,
+q5j,pjc,m,
+juk,u0n,m,
+j4c,vpj,m,
+ir9,ynm,m,
+htu,zuj,m,
+6lt,i8p,m,Yeni Cami
+6by,i84,m,Narin Camii
+6n9,h8g,m,
+4qp,n7w,m,
+8oa,127v,m,
+6x4,z5o,m,
+5ek,v1e,m,
+55c,u3b,m,
+2bd,124y,m,
+120u,2t3,m,
+vzr,aip,m,Bağyurdu Çarşı Camii
+zoj,ixn,m,
+107m,k3r,m,
+y2u,s19,m,
+ygs,swq,m,
+kpz,wpv,m,
+jm1,wz4,m,
+oju,11o8,m,
+f24,jce,m,
+mfj,1gj,m,
+j5k,6g3,m,
+irm,anb,m,
+gsl,c37,m,
+fby,gli,m,
+cr2,3k,m,
+ho3,pul,m,
+hkr,r4p,m,
+h9u,sgw,m,
+eps,rjm,m,
+frv,omh,m,
+fhv,667,m,
+d6w,5h1,m,
+j5h,n0,m,
+fnl,ojb,m,
+ik7,jpk,m,
+ix2,li9,m,
+kw6,nkx,m,
+kvj,bvs,m,
+6l1,i7m,m,Gazazhane Camii
+6ku,hvj,m,Alaybey Camii, Tire
+jsy,12f2,m,
+11hu,h2c,m,
+uwq,yws,m,
+xzk,cuj,m,
+yf4,ft7,m,
+w54,cm2,m,
+vfj,6m4,m,
+125c,fni,m,
+11ys,fyo,m,
+1288,gv5,m,
+11qy,hgb,m,Cami
+11qd,g15,m,
+11w1,gqy,m,Cami
+126p,ejp,m,
+128y,kbi,m,Cami
+122s,kep,m,Cami
+11o3,f8v,m,Hasan Durmakoş Camii
+11vd,mc4,m,Cami
+11nl,m2u,m,
+9qj,hxh,m,
+6ht,hkj,m,Yeniceköy Camii
+7h2,gro,m,
+75o,i4h,m,
+6rk,iv4,m,
+7cy,hgi,m,
+hqw,112u,m,Çamlık Camii
+i6s,116x,m,
+iu0,11h3,m,
+ae5,s1h,m,
+6qt,u7c,m,
+6ta,i04,m,
+6sd,i1o,m,
+6hk,itj,m,Molla Çelebi Camii
+6en,jcy,m,Rum Mehmet Paşa Camii
+hwv,10hk,m,
+hzb,10uu,m,
+hkp,zam,m,
+h9x,10wn,m,
+h9e,b43,m,Hacı İbrahim Camii
+h22,b7p,m,Hacı Mehmet Tuzcuoğlu Camii
+h8o,bad,m,Pamuk Pazarı Camii
+haq,bou,m,Hacı Kemal Camii
+1176,fwo,m,Cami
+12ju,g6k,m,Pazar Camii
+1241,gd2,m,Cami
+vc5,2h7,m,Cami
+4g0,ur5,m,
+qku,nms,m,
+qd8,op8,m,
+10av,ooc,m,
+11zx,i92,m,
+11gu,fkr,m,
+11st,fbt,m,Hacı Ramazan Camii
+12ih,had,m,
+y7e,zxk,m,
+mwg,pf4,m,
+jtn,qd5,m,
+diq,ro1,m,
+l0d,z0r,m,
+i7y,1216,m,
+haq,10it,m,
+gve,109w,m,
+hho,zsh,m,
+5b0,54z,m,
+oth,2u2,m,
+azy,91,m,
+18k,10xj,m,
+128,11w5,m,
+786,v8l,m,
+8qo,sqp,m,
+18n,22g,m,
+11ph,hwb,m,
+125h,hcv,m,
+ukr,yk,m,Aşağıkızılca Mahallesi Camisi
+vvh,8mp,m,Yiğitler Aşağı Cami
+6gu,ilr,m,Doğan Bey Camii
+6ma,iqx,m,
+hlc,108q,m,Ödemiş Ulu Camii
+hak,zgd,m,
+hlc,105m,m,Hacı Abdi Ağa Camii
+6gm,i8p,m,Tire Ulu Camii
+a80,9u0,m,
+abc,all,m,
+ewn,4am,m,
+exw,85h,m,
+h10,8bg,m,
+12jk,ffj,m,
+58x,kj7,m,
+6c4,j7s,s,Ebubekir Ağa Mescidi

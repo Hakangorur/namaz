@@ -1,0 +1,46 @@
+5ia,gkp,u,Çapağan Məscidi
+4eg,jxv,u,Sərkərdələr Məscidi 10-cu əsr \ Aşağı Küngüt
+2mr,hwy,u,Fazil Məscidi
+69o,a2m,u,Köhnə Məscid \ Küdürlü
+cjb,q1i,u,Məscid
+jki,8jc,u,İnçə kənd Məscidi
+jea,erc,u,Kiş Məscidi
+dh0,dep,u,Qışlaq Məscidi
+fn4,e03,u,İslam Mədrəsəsi
+fgw,ehl,m,Ömər Əfəndi məscidi||Omar Efendi Mosque
+fjw,eys,u,İmam Əli məscidi
+fmg,est,m,||Mosque
+61g,sld,u,Miyanə Məscid
+85c,tq5,u,Muxas Məscidi
+9p1,nzd,u,Cəvahirlər Məscidi
+cch,ops,u,Amiranə Məscidi
+8r5,jdq,u,Halallıq Məscidi
+a44,boj,u,Ağ Minarələr Məscidi
+bmj,ch9,u,Ruhanilər Məscidi
+fmh,dze,m,Şəki Cümə Məscidi||Juma Masjid
+hrp,dup,u,Məhəllə məscidi
+iba,c2e,u,Cümə məscidi \ Oxud
+idv,chs,u,Həzrəti İsmayıl Məscidi \ Oxud
+gh8,ao7,u,Cümə Məscidi \ Qoxmuq
+9n5,9fd,u,Əlhəmdülillah Məscid
+eg5,d5r,m,Qışlaq məscidi 19-cu əsr||Gyshlag Mosque 19-th c.
+fpt,frw,m,Gilehli Minarə 18-ci əsr
+ft0,fsh,u,Minarə 1880 il
+fqe,ehk,u,Sarıtorpaq məscidi 19-cu əsr
+103e,45c,u,İlisu Ulu Cümə məscidi
+je8,erd,u,
+ns0,103q,u,
+t7k,y94,u,
+6ig,1097,u,Yaşıl Məscid
+5pw,zoc,u,Oğuz Baş Məscidi
+4o9,zie,u,Oğuz Cümə məscidi
+nf7,9fl,u,Meşəli Məscid \ Baş Şabalıd
+pdy,8on,u,İmam Rza Məscidi \ Baş Göynük
+bei,345,u,İmam Hüseyn Məscidi
+dey,s6,u,Ayət Məscidi
+f61,9zn,u,Cənnət Qülləsi Məscidi
+66b,2zc,u,Cümə Məscidi
+7fj,6c2,u,Zahir Məscidi
+1gz,hod,u,Həzrəti İbrahim Məscidi
+c9,jn6,u,Məhəmməd Peyğəmbər Məscidi
+cg,pg9,u,Cümhuriyyət Məscidi

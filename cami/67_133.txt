@@ -1,0 +1,40 @@
+svt,unm,m,مسجید طی راباط||Tay Rabat Mosque
+tr2,twp,m,مسجید دیکتور||Diktoor Mosque
+s94,v5q,m,مسجید توغی||Toghay mosque
+rlv,ykc,m,مسجید نلگگ||Nalgag mosque
+sxk,sjs,m,Naiqul mosque
+tvv,t2q,m,Rabat bazaar mosque
+u8u,s3v,m,Sorkhjoy mosque
+o6o,lvj,u,
+nyl,obm,u,
+ndy,e0t,u,
+qu0,ojf,m,Kakrak mosque
+pov,mhq,m,Mosque
+pd4,l9l,u,
+p1c,jpo,u,
+o90,joi,u,
+o6m,lvl,u,
+nyl,obm,u,
+mp7,owi,u,
+r8m,m2w,u,
+nne,ju6,u,
+k2y,jb4,u,
+jw3,les,u,
+n4q,h09,u,
+msm,f3p,u,
+ne1,e0u,u,
+nno,g5r,u,
+ntm,lxw,u,
+mfr,ora,u,
+mmk,li0,u,
+mc5,ltc,u,
+rm4,yka,u,
+sjo,ij5,u,
+sz2,75y,m,
+svt,unl,m,
+sxo,sjs,u,
+tr3,twp,u,
+tvs,t2r,u,
+u8x,s3s,u,
+lu3,gnk,u,
+s94,v5p,u,

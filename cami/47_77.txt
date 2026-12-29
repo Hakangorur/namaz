@@ -1,0 +1,50 @@
+usg,ge4,m,مسجد سليم حمادي الصبحي
+f65,5h1,u,
+ljs,mk9,u,
+l8f,mnb,m,مسجد العريش||Al-Arish Mosque
+jmh,nq2,u,
+jh6,nkj,u,
+izz,nlh,u,
+kod,n33,u,
+lu7,lzk,u,
+lfx,mw1,u,
+lob,myi,u,
+lik,mal,u,
+lbe,mby,u,
+lqg,m5l,u,
+kv5,md8,u,
+lrt,mkr,u,
+m3z,lc5,u,
+lkw,m33,u,
+lez,m72,u,
+m38,m71,u,
+m2u,mk1,u,
+lyk,mda,u,
+m3j,mqt,u,
+lxe,mr4,u,
+lqf,m5n,m,||Badr Mosque
+ioc,o5x,u,
+ipn,nyw,u,
+iw2,o58,u,
+jzr,nnp,u,
+jx0,nv5,u,
+k71,nlu,u,
+kgh,ndw,u,
+l6w,m4t,u,
+lc2,mqm,u,
+6v0,82i,u,
+6qi,8bg,u,
+645,8ib,u,
+66y,88x,u,
+6gk,7pm,u,
+ztp,v5j,m,مسجد
+men,lcl,u,
+xvj,fis,m,مسجد
+100i,ga4,m,مسجد
+1285,fs7,m,مسجد
+yjb,h15,m,مسجد
+xco,f6y,m,مسجد
+x2t,f4o,m,مسجد سالم المحمادي رحمه الله
+wqo,f0j,m,مسجد عبدالله الخليفي رحمه الله
+5e0,881,u,
+6b7,7tc,u,

@@ -1,0 +1,59 @@
+luq,xpc,m,Masjid Marh Balochan Station
+7my,12dr,u,
+b7r,v0i,u,
+aai,10aq,u,
+aa6,1088,u,
+af3,1067,u,
+afe,10f0,u,
+aid,109x,u,
+hpd,6np,m,Masjid
+2dj,5jb,m,Masjid City Housing
+1eu,gao,m,Sunni Rizvi Jamia Masjid Rasool Nagar
+pg,8fl,m,Jamia Masjid Al Mustafa
+d0v,l8r,u,Quran Mehal Dar-e-ul Ehsan
+d03,l8w,m,Jamia Masjid Dar-ul-Ehsan
+yhi,56r,m,ریحان مسجد||Rehan Masjid
+gxb,kl,u,
+3tk,12kt,u,
+3vi,12ke,u,
+luq,xpc,m,
+d03,l8w,m,
+d0z,l8t,m,
+eth,i4g,u,
+ew5,hyk,u,
+wgt,ubm,m,مسجد موٹروے سروس ایریا ساؤتھ||Masjid Motorway Service Area South
+whv,uaz,m,مسجد موٹروے سروس ایریا نارتھ||Masjid Motorway Service Area North
+10et,8qr,m,مسجد سیال موڑ موٹروے سروس ایریا نارتھ||Masjid Sial Mor Motorway Service Area North
+101n,8pr,m,مسجد سیال موڑ موٹروے سروس ایریا ساؤتھ||Masjid Sial Mor Motorway Service Area South
+9kp,xff,m,Jamia Masjid
+9hu,xdr,m,Masjid Bilal
+9fu,x8o,m,Masjid
+9qi,xgy,m,Masjid
+9q0,xqc,m,Masjid
+5iv,11lk,u,Jamia muhammadia ahle hadis
+5ek,11dr,m,Sabri Masjid
+5h9,115u,m,Khajoor wali masjid
+5v1,119a,u,
+25r,rv3,m,جامع مسجد|مسجد جامع|Jamia Masjid
+2bt,rus,u,Janazah Gah
+1k8,shf,m,جامع مسجد|مسجد جامع|Jamia Masjid
+1ry,stu,m,Jamia Masjid Hanfia
+4mh,xin,m,
+3w4,wex,m,
+2ey,txa,m,
+3ke,vx9,m,
+3uh,wbu,m,
+oa,r19,m,
+j8,r5v,m,
+144,rqo,m,
+89,plc,m,masjid
+24v,ipx,m,masjid
+1q2,ip1,m,masjid
+zi,l3x,m,
+tga,ssc,m,
+tgg,sd6,m,
+65d,124c,m,
+5ia,11gw,m,
+612,1135,m,
+5ix,11kw,m,
+5l2,11cl,m,

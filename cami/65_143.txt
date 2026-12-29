@@ -1,0 +1,32 @@
+ltj,lmy,m,Masjid Molvi Mohammad Hussain
+2lt,41i,m,Gausia Masjid
+5ei,1pp,m,Rehmania Mosque
+5a7,1ub,m,Noorani Masjid
+ezr,m9j,m,Sakina Masjid
+3hz,x3g,m,Jamia Masjid PAF Base Sakesar
+3af,wqq,m,جامع مسجد|مسجد جامع|Jamia Masjid
+mm6,2a9,u,
+n9h,2r6,m,Kot Bailian Mosque
+6u9,5n2,m,مسجد بلال||Bilal Masjid
+5qb,3hm,u,انوار مدینہ|أنور المدينة|Anwar e Madina
+5qe,3h6,u,فیضانِ مدینہ|فيضان المدينة|Faizan e Madina
+fq5,xif,m,Bahian Wali Masjid
+f2b,xcj,m,Bazar Wali Masjid
+f6r,xqw,m,Shaheed Masjid
+f5z,x50,m,Dhanian Wali Masjid
+f6b,xhj,m,Jahali Wali Masjid
+f8v,xep,m,Ada Wali Masjid
+f2g,x9h,m,Banhi Wali Masjid
+f6k,xla,m,Khaggi Wali Masjid
+ks3,z5k,m,Masjid Gulzar E Madina
+kax,4u1,m,Jamia Masjid Wandy Laly Khel
+lzg,6bn,m,Sher Khel Pai Khel Masjid & Janaza Gah
+m8o,6hq,m,Weralo Sahib Pai Khel Masjid
+m6k,69q,m,Kabbi Khel Masjid
+6uh,36o,m,Govt Central Model Masjid
+7lr,384,m,Mubarak Masjid Kalabagh Rd
+743,3bi,m,Nahar Colony Masjid
+tta,11f5,m,Khanal Masjid
+tgp,11dx,m,Masjid E Do Jahan
+tmc,1288,m,Mohammadia Jammia Masjid
+kij,4o9,m,Masjid Hazrat Ali RA

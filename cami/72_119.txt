@@ -1,0 +1,256 @@
+o5l,2q5,s,نمارخانه||Prayer Hall
+mps,5hx,m,مسجد توفیق||Towfigh Mosque
+m9a,8yp,u,
+pi1,2z7,m,مسجد حضرت رقیه
+lst,8bi,u,حسینیه و زائر سرای سیدالشهدا
+n2a,7i9,m,مسجد صاحب الزمان||Saheb-al-Zaman Mosque
+lqp,8fz,u,شرکت همیار زائر توس
+m7z,71h,s,نمازخانه||Prayer Hall
+m9g,8jm,m,مسجد صدیقی‌ها
+ix6,83m,m,مسجدالزهرا||Al-Zahra Mosque
+l70,9s3,m,مسجد امام حسین||Imam Hosein Mosque
+leg,9j7,m,مسجد شجره||Shajareh Mosque
+mle,3fz,m,مسجد المهدی||Almahdi Mosque
+qgb,48b,m,مسجد جوادالائمه
+pr7,6ud,u,
+p30,7l3,m,مسجد المهدی
+rj5,1qs,u,
+n5o,ccn,u,
+g22,d08,m,مسجد امام حسین علیه السلام
+nvz,6eg,m,مسجد چهارده معصوم
+mct,6l4,m,مسجد حضرت ابراهیم
+o8p,8na,m,مسجد غدیر باباعلی
+n98,86d,u,۱۲ امامی‌ها|12 الأئمة|12 emamiha
+n71,7to,m,مسجد سجادیه||sajjadiye
+n5q,80t,u,
+rv7,2h1,m,مسجد امام سجاد||Emam Sajjad Mosque
+kgw,6pu,m,مسجد و حسینیه سیستانی‌ها
+mvd,9ox,m,مسجد حضرت زهرا
+lpg,7fk,m,مسجد و حسینیه جواهری
+pss,3wf,m,مسجد امام علی||Imam Ali Mosque
+l10,75m,m,مسجد ابا عبدالله
+kx0,6xq,m,مسجد حضرت ابوالفضل
+k9x,789,m,مسجد جواد الائمه
+l58,7x4,m,مسجد صنعتگران
+kft,6jm,m,مسجد الرسول
+kg0,6j7,m,مجتمع فرهنگی و حسینیه جوادالائمه
+lqj,8hi,m,مسجد جفایی
+kmm,6ju,m,مسجد المهدی||Almahdi Mosque
+m67,80g,m,حسینیه تهرانی‌ها
+n83,975,u,
+lb1,6yn,u,حسینیه چهارده معصوم
+law,6ys,u,حسینیه شهید محمد حسین دلدار
+lw6,7ht,m,حسینیه انصارالحسین
+mik,77z,m,مسجد و حسینیه اخوان
+mib,7nk,m,مسجد و مجتمع فرهنگی خاتم‌الانبیاء
+kcb,70x,m,مسجد ولیعصر
+qn5,5dr,m,مسجد امام حسن مجتبی علیه‌السلام
+n4v,5ci,m,مسجد و حسینیه ولیعصر||Vali Asr Mosque
+l9a,8y7,m,مسجد الحمید
+mrn,8fe,m,مسجد مقبره
+mgj,80l,m,مسجد بناها
+m6d,8u8,m,مسجد گوهرشاد|مسجد جوهرشاد|Gowharshad Mosque
+pdp,9k9,m,مسجد فاطمه الزهرا
+nj9,8mh,m,حسینیه حضرت رضا
+ktl,7kh,m,مسجد چهارده معصوم
+l2e,9g8,m,هییت جاننثاران حسینی روستای نرم
+n0u,atn,m,مسجد جامع رضوی
+f9s,3sq,s,نمازخانه||Prayer Room
+n5r,8ky,u,حسینیه امام رضا۱
+ku9,6qz,m,مسجد فاطمیه
+zo,agw,u,میقات الرضا
+loq,9o7,m,مسجد شایسته
+lqq,a18,m,مسجد سجادیه
+lq1,a6g,m,مسجد امام هادی ع
+mns,8k9,m,مسجد کرامت||Keramat Mosque
+m0a,99g,u,حسینیه پیروان دین نبوی
+m1v,97l,m,مسجد قبله
+mhy,8qe,m,مسجد ملاهاشم
+lel,8b8,u,حسینیه سربیشه ای ها
+lmj,7rr,u,حسینیه و مجتمع فرهنگی مذهبی حضرت زینب (س)
+lyz,9b9,u,حسینیه
+nh6,8i5,m,مسجد امام حسین
+l9l,5of,m,مسجد علی اصغر||Mosque Ali Asghari
+l3a,5vp,m,مسجد ولی عصر
+lnv,a5q,u,حسینیه نقویه
+n4r,8m9,m,مسجد الهادی علیه‌السلام
+lpp,af4,m,مسجد امام جعفر صادق (ع)
+ptt,rue,u,آرامگاه خواجه محمد
+mci,85a,m,
+lo0,43x,u,
+l8p,3el,m,مسجد
+mom,625,m,مسجد نقویه
+kj0,7jx,m,مسجد موسی ابن الجعفر
+ncb,7ex,m,مسجد مسلم ابن عقیل
+mwl,77t,m,مسجد سناباد||Sanabad Mosque
+mj2,89b,m,مسجد امیرالمومنین
+n8j,6fo,m,مسجد الزهراء سناباد
+mez,9rc,m,مسجد حاج خاور
+nc7,7rz,m,مسجد حیدری ها
+pov,15t,m,مسجد غدیر باباعلی
+m26,6s2,m,مسجد ارشاد الرضا||Ershad-ol-Reza Mosque
+lrg,7n7,m,مسجد حاج فیض الله
+kyh,aad,m,مجتمع فرهنگی مذهبی جامعة الحسین
+ldt,75z,u,
+mwi,6p6,m,مسجد حسینه نصرت||Nosrat Mosque
+qcr,ace,m,مسجد ابوالفظلی باغو||Abolfazli BAGOO Mosque
+o47,8uz,m,مسجد حضرت امام علی النقی
+n19,57t,m,مسجد الزهرا||Al Zahra Masque
+oq3,5k7,m,مسجد و حسینیه غدیر باباعلی ۳||Ghadir baba ali 3
+m0j,7ei,m,مسجد و حسینیه قدس
+kmv,7vv,m,مسجد و حوزه علمیه حضرت سید الشهدا (علیه السلام)||Mosque
+gho,9cg,m,مسجد امام خمینی||Imam Khomeini Mosque
+mds,78e,m,مسجد امام حسین||Imam Hussein Mosque
+q19,2u3,u,حسینیه||Hoseyniyeh
+pyj,6ay,m,مسجد محسن ابن علی (علیه‌السلام)
+n86,apz,m,مسجد فقیه آیت الله سبزواری
+lh4,5a4,m,مسجد پنج تن||Panj Tan Mosque
+n1h,6zp,u,حسینیه حضرت فاطمه||Hazrat-e Fateme
+rhj,qg,m,مسجد علی ابن ابی طالب||Imam Ali Mosque
+roi,fe,m,مسجد حضرت ابوالفضل
+nf1,6rn,m,مسجد امام حسن عسگری|مسجد الإمام الحسن العسكري|Imam Hasan Mosque
+kh8,c86,m,مسجد امام حسن مجتبی
+r9m,r6,u,نمازخانه دبیرستان صفورا
+k9j,cjr,m,مسجد بقیع
+n1v,bnt,m,مسجد حضرت رقیه
+n41,bf2,m,
+nxw,8qb,m,مسجد حضرت زهرا
+kad,brx,m,مسجد موسی ابن جعفر
+ki3,c00,m,مسجد ابالفضل||Abolfazl Mosque
+q8u,9tc,m,مسجد امام جعفر صادق(ع)
+oc2,ads,m,مسجد چهارده معصوم||14 Masoom mosque
+o9x,ac9,m,مسجد سید||Seyyed mosque
+oi3,a6q,m,مسجد حاجی حبیب|مسجد حاجي حبيب|Masjede Haj Habib
+oj0,95t,m,مسجد||Masjid
+rxt,8i,m,||Mosque
+pyw,2uj,m,مسجد فاطمیه
+q4g,bz3,m,مسجد حضرت ابوالفضلی (علیه السلام)
+l63,7ok,m,مسجد چهارده معصوم (س)||14 mason
+lt3,79q,m,مسجدالرضا
+msi,oq,m,مسجد موسی ابن جعفر (ع)
+ojk,b3k,u,
+mac,639,m,مسجدالنبی
+low,6zj,u,
+lcn,5tn,u,حسینیه امام محمد تقی
+ftx,kqq,m,مسجد جامع امام خمینی
+moh,7be,m,مسجد امام صادق||Imam Sadegh Mosque
+nzz,7t5,m,مسجد امام علی ع
+pq8,bwg,m,مسجد امیر المومنین (علیه السلام)
+nic,51k,m,مسجد المهدی
+qi4,2js,m,مسجدالرضا||Masjed-Ol-Reza Mosque
+op0,9wt,m,مسجد و حسینیه امام حسن مجتبی||Imam Hasan-e Mojtaba Mosque
+lay,8bi,m,حسينيه آيت الله طبسي حائري||Tabasi Haeri Mosque
+lyh,awo,u,حسینیه رضویه معروف به حسینیه نه نه جان
+qt4,3uc,u,
+120r,1jl,u,
+ojj,e13,m,مسجد امام حسن مجتبی
+fhi,buj,m,مسجد امام حسن مجتبی
+f02,9ch,m,مسجد امام رضا
+k7p,7po,m,مسجد الرسول
+n4k,91m,m,مسجد حجت عجل الله تعالی
+pxu,8y4,m,مسجد امام رضا
+ouz,627,m,مسجد امام خمینی
+oko,765,m,مسجد توحید
+gl0,kpv,m,مسجد حضرت خدیجه
+k5r,dy3,m,مسجد صاحب الزمان
+jyl,b2j,m,مسجد جواد ائمه
+l53,bz5,m,مسجد حجت
+kyx,ard,m,مسجد بقیه الله
+jlq,9m4,u,
+o74,bvx,m,مسجد امام رضا
+see,kuv,u,
+ms9,c41,m,مسجد فاطمه الزهرا س
+mt2,bxt,m,مسجد امام حسین ع
+mcg,8t3,u,دارالقرآن
+pk2,139,m,مسجد عمار یاسر
+lbz,7jm,m,مسجد عباسی
+lqt,7hk,u,
+n9s,6vd,u,مهدیه امام خامنه ای
+nqz,16b,m,مسجد امام علی||Imam Ali Mosque
+omh,3fy,m,مسجد سجاد||Sajad Mosque
+nj1,adm,m,مسجد بلال||Belal Mosque
+mui,7sy,m,مسجد جوادالائمه||Javad-ol-aemeh mosque
+mfo,9br,u,گنبد خشتی (امام زاده سید محمد)
+m4v,96w,u,
+mc9,8qt,u,نعیم رضوان
+laf,7v9,u,حسینیه هراتی‌ها
+m65,73n,m,مسجد بیمارستان امام رضا علیه السلام||Imam Reza Hospital Mosque
+i9e,6wj,m,مسجد شهید خسروی
+mcc,ayy,u,زاءر سرای امام رضا
+mlx,2p3,m,مسجد امام رضا||Imam Reza mosque
+llh,8gm,m,مهدیه
+k3c,728,m,مسجد امام رضا
+rn7,3li,m,
+n2r,7u0,u,
+n6s,7xi,m,جعفری|مسجد الجعفري|jaffari mosque
+mxt,89s,m,مسجد حوض لقمان
+p0f,ahn,m,مسجد
+oz0,bal,u,
+p1f,b25,u,
+oug,b54,m,مسجد جامع دروی
+ogo,aky,u,
+oua,avp,m,مسجد
+mzo,80k,u,
+bek,eus,u,آرامگاه خواجه مراد||Khaje Morad tomb
+mf4,647,m,حسینیه و مسجد حجتی الندشت
+m47,56c,m,مسجدالرضا||Reza Mosque
+m4p,8w0,m,رواق امام خمینی|رواق الإمام الخميني
+ri1,14w,u,
+rng,1bb,m,مسجد جامع حضرت مهدی (عج) دانشگاه آزاد اسلامی واحد مشهد
+lsh,9jr,m,حسینیه سربازان حسینی
+m7c,8vq,m,اماکن متبرکه حرم مطهر امام رضا ع|الأماكن المقدسة في حرم الإمام الرضا (ع)
+lxm,9d8,m,مسجد موقت صاحب الزمان (عج)
+lnv,9yk,m,مسجد موسی بن جعفر (ع)ریگی
+lyn,98r,m,مسجد فیل
+kae,84l,m,مسجد امام علی علیه السلام
+mu1,87g,u,
+oi1,2to,m,نمازخانه
+l28,9bw,m,مسجد قمر بنی هاشم||Ghamare Bani Hashem Mosque
+rps,201,u,المنتظر
+l1c,9f6,u,حسینیه خیبری گناباد||Hoseinie Kheibery Gonabad
+mt2,3l9,m,مسجد قائم
+mb4,4ca,m,مجتمع فرهنگی و مسجد رضوان
+lvd,3ry,u,
+s4h,1ti,m,مسجد صاحب الزمان (عج)
+px2,81,m,مسجد امیرالمؤمنین
+cme,f6s,m,مسجد بهشت رضا
+csr,fh8,u,حسینیه شهدا
+la4,73o,m,مسجد امام خمینی
+lvt,4gx,m,مسجد
+o1i,4gp,m,مسجد قبا||Qoba Mosque
+o8y,5uo,m,مسجد المنتظر||Al-Montazar Mosque
+o9m,4x6,m,مسجد هجرت||Hejrat Mosque
+o9c,mm,u,منتظریه
+mcm,8l0,u,حسینیه نجف آبادی ها
+s4l,py,m,مسجد امام محمد باقر(ع)||Imam Mohammad Baqer Mosque
+u2j,4zo,m,مسجد کوشک مهدی
+mh2,b1d,u,
+q1y,1z0,m,مسجد
+oz8,6rl,m,مسجد
+s3f,e1,m,نمازخانه مدرسه
+pjw,7bw,m,مسجد
+nzu,8mq,m,مسجد حضرت ابوالفضل
+o4q,aow,m,مسجد ابوالفضلی||Abolfazli mosque
+p5h,pj,m,مسجد فاطمه الزهرا||Fateme Zahra Mosque
+mkm,8ap,m,مسجد آیت الله العظمی خویی
+oxl,944,m,مسجد امام حسن عسکری
+p5z,9o7,m,مسجد و حسینیه هفتاد و تن||72 Tan Mosque
+qe4,6jf,m,مسجد بزرگ امام رضا -ع
+ta4,1hv,m,مسجد ولیعصر
+oqb,6uq,m,مسجد امام موسی ابن جعفر
+o82,6i7,m,مسجد امام صادق||emam sadeq mosque
+lef,41i,m,مجموعه فرهنگی مجتمع جهاد کشاورزی
+pw7,4nz,m,
+m4s,8ht,m,مسجد ملا حیدر||mola hidar
+pgv,aze,u,
+n7n,19o,m,مسجد امام حسین (ع)
+11l7,1bm,u,نمازخانه
+mon,623,m,مسجد و حسینیه نقویه
+hgx,aup,m,مسجد بهمن
+jgg,8c2,m,مصلی الزهراء (س)
+m70,b0h,m,مسجد امام زین العابدین
+og9,1od,m,مسجد و حسینیه ثارالله||Sarallah Mosque
+orj,4iu,m,مسجد امام حسن مجتبی
+k81,beq,m,مسجد بازار مصلی
+nix,9ie,s,نمازخانه بانوان||Women's prayer hall
+nis,9i4,s,نمازخانه آقایان||Men's prayer hall

@@ -1,0 +1,6 @@
+jeu,qs0,m,Böyük Bazar məscidi||Big Bazar Mosque
+1l0,sw8,m,Kələdəhnə Məscidi
+jzo,r2u,u,İslam Universiteti (Mədrəsə)
+kgh,r6u,u,Kiçik bazar məsçidi
+wfv,gze,u,Məsçid
+lvk,q9r,u,Məçid

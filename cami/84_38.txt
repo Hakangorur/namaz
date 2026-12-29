@@ -1,0 +1,82 @@
+141,j8i,u,
+xmi,ko2,m,Hadrovića Džamija
+u8k,ox5,m,Džamija u Milješu
+7a9,afm,m,Škanjevića džamija
+bs,paa,m,Xhamia e Selitës
+1oh,11iv,m,Xhami
+ct,nwz,m,Xhamia e Katërkollës
+15u,rlt,m,Xhamia e Sukobinës
+zr,r0t,m,Xhamija e Dragajve
+2br,s53,m,Xhamia e Kravarit Poshtë
+3z6,r36,m,Xhamia e Kravarit Nalt
+4h7,s6o,m,Xhamia e Shtegvashit
+2ck,qej,m,Xhamia e Rashtishës Poshtë
+647,ek1,u,
+wa7,n1a,m,
+ufy,lgt,m,Džamija Kuće Rakića
+688,s4v,m,
+5dk,a5i,m,
+1il,j84,m,Džamija Krute
+3nv,p73,m,Xhamia e Rashtishës Nalt
+u9m,n5g,m,
+sgs,o9i,m,Džamija Šipčanik
+79x,afz,m,
+tgg,o0c,m,Džamija u Karabuškom polju
+1n9,t78,u,
+a3m,12jc,u,
+c4r,112q,u,
+d0c,116f,u,
+dok,10q7,u,
+e3c,zea,u,
+gs6,u6f,u,
+ked,wi4,u,
+gth,x9z,u,
+fr3,vm3,u,
+4er,z80,u,
+29d,crg,m,
+2wn,lwn,m,
+7bm,m7b,m,Džamija Runjit
+61o,odj,m,
+6eu,nyi,m,
+5x1,qd7,m,Džamija Arbnež
+5wp,pjm,u,
+6o9,nwj,u,
+w2q,qvo,m,Džamija Dinoša
+qet,m2r,m,Džamija Vladne
+p6h,mxl,m,Džamija Vranj
+cb2,git,m,Džamija Donji Murići
+bhf,h9n,m,Džamija Besa
+oie,pax,m,Džamija Kotrabudan
+ppg,gcr,m,Haverića Džamija
+bqe,fka,m,Džamija Gornji Murići
+2iu,kfc,m,
+6ta,9xn,m,Džamija Selimija
+xk1,jvc,m,Osmanagića džamija
+xrq,jzq,m,Starodoganjska džamija
+3l1,12jc,m,Xhamia e Plumbit||Lead Mosque
+359,121g,m,Xhamia Bahçallëkut
+vfy,r2a,m,Džamija
+18v,umb,u,
+5k7,uot,u,
+2gz,10pq,m,Xhamia e Zussit
+2e3,w1x,m,Xhamia Ana e Malit
+15q,y0a,u,
+21g,yct,u,
+h7c,105x,u,
+sct,pkw,m,Nizam Mosque
+3xn,11t3,m,Xhamia Pazarit
+3al,11y2,m,Tyrbe||Mausoleum
+72k,ljb,m,
+g8k,xyu,u,Myftinia Malesi e Madhe
+64c,ejp,m,Džamija Mikulići
+7ai,ad3,m,Omerbašića džamija
+91i,kxa,m,Xhamija Boboshtit
+3z0,b59,m,Džamija Dobra Voda
+115,e9u,m,
+76p,npm,m,Džamija Ćurjan
+71a,aic,u,
+7zo,io4,m,Džamija Tejani
+ac3,b76,m,Džamija Tuđemili
+g7z,xyy,m,Xhamia Koplik Qender
+2k1,fan,u,
+sdb,pbt,m,Ćazim-beg Mosque

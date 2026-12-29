@@ -1,0 +1,99 @@
+u4v,g3e,u,Friemersheimer Bildungs- und Kulturverein e.V.
+flq,e3r,m,DITIB Merkez Camii
+koe,2vf,u,Islamische Gemeinde Willich
+wl8,tad,m,Islamische Gemeinde Hamza Moschee
+bqw,y01,m,Masjid Bilal
+fxe,dpq,m,Yunus Emre Camii
+x7u,jng,m,Almogamma Moschee||Almogamma mosque
+gem,obe,m,Masjid Ar-Rahman
+11lu,ig4,m,Masjid Al Nour e.V
+11oq,inu,u,Yildirim
+her,myj,m,IKBS Düsseldorf Camii
+zqe,z7s,u,Integrations- und Bildungszentrum Essen e.V.
+gcn,o1h,m,El-Muhaxhirin-Moschee - Albanisches Kulturzentrum e.V.
+10he,lsu,m,Duisburg Meiderich Haci Bayram Camii|جامع دويسبورغ مايدرش الحاج بيرم
+123j,kdt,m,Uthman-II.-Moschee|جامع عثمان الثاني
+12jy,jfl,m,Masdschid Ali|مسجد علي
+zkq,1032,u,Ankara e.V.
+gt1,ci2,u,Alevitisches Gemeindezentrum Neuss
+v28,jeq,m,Dschamie Aya Sufia|جامع آيا صوفيا
+10zl,t4e,m,Atib Osmanli Camii Kultur- und Bildungszentrum e. V.
+gs5,m9e,m,Masjid Omar / Marokkanisch - Islamische Moscheegemeinde e.V.
+gtt,mc5,m,Maulana Moschee - Türk. Islamischer Verein e.V.
+hg5,muq,u,al-Markaz al-Islami - Islamisches Zentrum e.V.
+g1x,klb,u,Bosnisches Islamisches Kulturzentrum e.V.
+dk6,pts,u,Fidan - Türkischer Kultur und Sport e.V
+ka6,o8w,u,Islamisch Albanisches Kulturzentrum e.V
+h0k,n43,m,Sultan Murad Moschee
+g7e,ldk,m,Deutsch Islamische Moschee Stiftung DIMS
+gvr,q9a,u,Union der Roma - I.K.U.R. Düsseldorf. e.V
+ynt,frf,u,Homburger Verein zur Förderung der Bildung und Kultur e. V.
+zs1,115w,m,Ditib - Bin Merkez Camii
+1f,z0i,u,Abbes Alschakeri Gemeinde e.V.
+ows,4og,m,Merkez Camii
+oz9,52y,m,Ditib Krefeld Fatih Camii
+zrj,b91,u,Verein für Integration, Kultur und Bildung Moers Meerbeck e.V.
+11ry,711,u,Repelener Kultur- und Bildungsverein e.V.
+11rv,70b,m,Masjid Al-Huda
+11sq,76v,u,Türkisch Islamische Gemeinde zu Moers Repelen eV
+1076,7vi,m,Islamischer Gemeinschaft Moers (Masjid-Omar) e.V
+rpz,bgl,m,Yesil Camii
+ctm,wbq,m,Arrahman Moschee
+75y,vca,m,Oman Gazi Moschee
+xrw,t62,m,Fatih-Moschee
+4jl,yrx,m,Moschee Al-Muhsinin
+g7f,nk4,m,Fetih Camii Düsseldorf
+11m8,ikf,m,Fatih|مسجد الفاتح
+79f,ogk,u,IGMG
+pdv,10m8,u,
+yfq,sf3,u,
+74k,uyf,u,Islamische Gemeinde in Monheim
+7o3,ubb,m,DİTİB Osman Gazi Moschee
+j2z,mrz,m,DITIB Diyanet Merkez Camii Derendorf
+ipg,h5c,m,DİTİB Beyazit Camii
+6uk,qlc,m,Dormagener Moschee
+s9r,h5r,m,Yeni-Camii-Moschee
+2x6,wuk,m,Chorweiler Zentralmoschee
+9d6,zh2,m,Eyüp Sultan Moschee
+zrg,b91,m,
+43m,12fp,m,Mesxhidi Aksa Moschee
+o53,4u3,m,Yunus-Emre-Moschee
+pfe,760,m,Islamische Vereinigung Krefeld
+zap,bw8,m,Kocatepe Camii Moers
+w11,k81,m,Islamisch Albanisches Kulturzentrum e.V.|جامع النور
+wpf,jph,m,Madrasa Al-Furqan Moschee|مدرسة الفرقان|Madrasa Al-Furqan mosque
+wdq,j69,m,Ahl-al-Bait Islamisches Zentrum e.V.|مسجد مركز أهل البيت الإسلامي
+wm6,jcx,m,Hochfeld-Moschee|مسجد هوخفلد
+wjb,jiq,u,Sandzaks Kulturzentrum "San" e.V.
+8iv,ou9,m,Süleymaniye Moschee
+ynj,cko,m,مسجد السنة||Masjid Asunna
+owr,4ot,m,
+6v1,5u9,m,Diyanet Moschee Grevenbroich
+ke3,ori,m,Masjid Tauba - Islamische Moschee-Gemeinde e.V.
+jlz,yz9,m,
+247,twg,m,Neue Chorweiler Moschee
+yz2,qw2,m,Maryam Moschee||Mary Mosque
+zuz,i06,m,Sultan Ahmet Camii - Diyanet-Thyk-Islamischer Verein
+10qz,lvw,m,Suleymaniye Camii
+100h,hqf,u,Islamische Kulturgemeinde|المجتمع الثقافة الإسلامية
+100h,k02,m,Yunus Emre Moschee
+111m,ibv,m,Dschamie Yani Beeck|جامع يني بيك
+11jv,jhl,m,Moschee
+bj,oml,m,Haci Bayram Moschee
+zhw,b1f,m,Deutsch Libanesischer Kulturverein e.V.|مسجد الجمعية الألمانية اللبنانية الثقافية
+wmp,jlj,m,Al-Haddschi-Bayram-Wali-Moschee|جامع الحاج بيرم ولي‎‎
+12j8,lq8,m,Türkische Moschee|مسجد تركي
+12kn,12he,m,Salâhu d-Dîn Moschee
+1155,qxw,m,
+d6u,rep,m,Masjid as-Salam
+z84,zyf,m,Merkez-Moschee
+11qp,53d,m,Bosnische Moschee
+6jj,ur2,m,Osman-Gazi-Moschee
+10fd,kjj,m,
+fn9,r8m,u,Alevitische Gemeinde Düsseldorf
+tbk,ibq,m,Ayyub-Sultan-Moschee|جامع أيوب سلطان
+n68,q3n,u,
+czj,i57,m,Anadolu Moschee
+cvm,w58,m,Emir-Sultan-Moschee
+fqu,qc0,m,Ditib Eller Cami -Türkischer Kulturverein
+zte,10c5,u,Islamischer Verein der in Essen lebenden afghanischen Mitbürger e.V

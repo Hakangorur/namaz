@@ -1,0 +1,6 @@
+p15,sds,u,新华街清真寺
+og8,sf5,u,西关清真寺
+o70,u3b,u,土尔沟清真寺
+ou8,ska,u,清真女寺
+odj,svw,u,东关清真寺
+pwj,tcr,u,上堡清真寺

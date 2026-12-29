@@ -1,0 +1,9 @@
+mff,12ah,m,La Grande Mosquée|المسجد الكبير
+mg5,11o7,u,
+lqm,10rs,u,
+mp0,121q,u,Aire des prières des fêtes
+m9a,11uv,u,Sidi Ali benn Chatoui|سيدي علي بن شتيوي
+mor,121n,s,Salle de prière|مصلى العيد
+mlh,1228,m,Mosquée An-Nour|مسجد النور
+mx6,11km,m,Mosquée El-Fourkane
+mpp,12hn,m,Mosquée Salam|مسجد السلام

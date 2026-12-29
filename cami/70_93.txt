@@ -1,0 +1,45 @@
+nwj,11ln,m,مسجد حضرت عثمان (رض)
+kum,12cv,m,مسجد بدر
+o8g,12bg,m,مسجد ملا ویسی||Mala Vaisi
+nfh,12ca,m,مسجد ادب||Adab Mosque
+o2b,11wl,m,مسجد باقر خان وکیل||Bagher Khan Vakil
+oa9,11xk,m,مسجد وکیل السلطان||Vakil AlSoltan
+p9c,11u4,m,مسجد شهدا
+ohj,11dx,m,مسجد النبی||Alnabi
+ou6,y3q,u,خضر زنده||khezr Zendeh
+o52,10sm,m,مسجد مبارک آباد||Mobarak Abad
+nzi,10gk,m,مسجد نور||Noor
+n2g,11r5,m,مسجد خالد ابن ولید||Khaled Ben Valid
+mue,11lo,m,مسجد سلمان فارسی
+jw7,121v,m,مسجد خیبر
+pia,124q,u,مقبره شیخ سلام||Shaikh Salam
+pg9,11ur,m,مسجد النبی محله گردی گرول
+6kx,1mh,m,مسجد روستای دیو از ناو
+l8s,1152,m,مسجد خاتم الانبیا
+ap8,7z2,u,
+ju4,sfh,m,مسجد بزرگ
+gqr,10bc,m,مسجد شازده عبدا..
+lng,11it,u,فاروق اعظم
+oge,10uc,m,مسجد سید قطب
+oom,127l,m,مسجد جامع||Great mosque
+okr,12jr,u,حسینیه سنندج||Hosseiniyeh
+pxb,11dd,m,مسجد امام حسین (ع)
+onr,126j,m,مسجد دارالاحسان||Dar ul-Ihsan
+kb7,11y6,m,مسجد جامع نور
+nod,116v,m,مسجد بعثت
+ouu,10wf,u,
+opl,10qc,m,مسجد محمدی
+ofo,11us,m,مسجد نایب شکرالله
+pgz,12cy,m,مسجد حضرت فاطمه زهرا (س)
+p2p,12if,m,مسجد امین
+p9z,1284,m,مسجد محمدحسین برفی
+pni,129z,m,مسجد امام حسن
+oe0,125b,u,
+p4c,11ii,m,مسجد اصل۴
+p2x,11sy,m,مسجد شیخ سلیم
+o8b,12b4,m,مسجد ملاویسی
+ofe,12gi,m,مسجد والی||Vaali
+pey,11ny,m,مسجد محمدی
+odu,10fp,m,مسجد مسناو
+ldl,12jc,m,مسجد دانشگاه
+kuw,11ob,m,مسجد جامع قبا

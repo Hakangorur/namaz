@@ -1,0 +1,5 @@
+oun,zad,m,Бајракли џамија||Bajrakli Mosque
+tvp,108g,m,Борчанска џамија
+qpk,t01,m,Џамија Земун||Zemun Mosque
+rd0,pse,m,Месџид Земун
+n9r,rfr,m,Месџид Ледине

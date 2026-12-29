@@ -1,0 +1,170 @@
+jje,ng5,u,Mlscid
+tr1,18p,m,Geylani Camii
+i1b,qle,m,
+mbi,78o,m,
+w2d,5i5,m,
+s2t,ez4,m,
+qy5,446,m,
+r26,2j6,m,
+vpu,5gn,m,
+uzf,11u,m,
+yaj,as5,m,
+6j,tha,m,
+1u4,qng,m,
+t94,m8h,m,
+d0q,yfz,m,
+f1v,wjr,m,
+fus,zwb,m,
+fwk,d5o,m,
+et3,fp0,m,
+euy,g3h,m,
+ddo,62w,m,
+dpm,7uv,m,
+dhe,2hs,m,
+svw,il,m,
+m,tux,m,
+qi,u16,m,
+poq,12ab,m,Hicret Camii
+q7t,1286,m,Osmaniye Camii
+pee,yej,m,
+icf,113j,m,Bozköy Eski Camii
+hrr,ilt,m,
+vwl,dl9,m,
+11gf,cwk,m,
+km5,mfe,m,
+ols,bqs,m,
+t4p,1tf,m,
+q5k,2gs,m,
+dq8,1xc,m,
+4id,c8v,m,
+423,cb9,m,
+5kq,ems,m,
+djl,11gg,m,
+bim,125j,m,
+g1d,zvr,m,
+iwk,11u5,m,Mehmet Akif Ersoy Camii
+i77,11dc,m,
+dzf,1tv,m,
+a4,126,m,
+nq8,57x,m,
+hg2,e1r,m,
+gkt,4oo,m,
+h69,e2a,m,
+fqb,d7w,m,
+rio,20b,m,
+rvu,sr,m,
+sak,3ds,m,
+pxh,w4,m,
+rum,64,m,
+2mn,r7,m,Demirci Mahallesi Keçikıran Fatih Camii
+d55,qzy,m,
+idm,nn2,m,H. Sabri Öğretici Cami
+l0a,szu,m,
+dws,umo,m,Mahmutlu Camii
+dg0,xqz,m,
+lg9,sme,m,
+kxh,st0,m,Merkez Yukarı Mahalle Cami
+g03,y2e,m,
+m2o,trd,m,
+fb9,wff,m,
+i0j,qfc,m,
+ud4,rcm,m,Hantepe Cami
+u96,qrr,m,
+tn0,wzv,m,
+tjx,q59,m,
+sw0,mfq,m,
+wk0,sax,m,
+wdb,s3a,m,
+qb8,oa2,m,
+stz,llw,m,
+vd0,gjs,u,
+rrz,x1y,m,
+4bh,pmp,m,
+24t,qer,m,
+47e,nvx,m,
+mn6,kaq,m,
+s1d,gje,m,
+oa5,jjo,m,
+rj0,hub,m,
+s9h,ghp,m,
+ssz,29i,m,Ulu Cami
+sk3,22y,m,Kurşunlu Cami
+szd,2eg,m,
+s39,tl,m,
+sf2,18p,m,
+snv,ux,m,
+t3k,11i,m,
+t57,5l,m,
+ugk,1tt,m,Hastane Camii
+sih,2zr,m,İmamı Azam Cami
+t5r,2fd,m,Saatçioğlu Cami
+tqn,1pt,m,
+m8l,tp0,m,Yukarı Cami
+la6,smu,m,Güzelyurt Kilise Camii
+tly,th,m,
+s6d,f1,m,
+rhg,2nl,m,Atasayar Cami
+rld,374,m,
+rfs,3hf,m,
+rr3,3s7,m,Laleli Yeşil Cami
+skd,399,m,Ervah Cami
+sn3,2nt,m,
+su4,343,m,Somuncu Baba Cami
+t4e,2x6,m,Maraşlıoğlu Cami
+thp,2q6,m,Feriştah Hatun Cami
+t5h,1ya,m,Hashasbaba Camii
+ujy,q3r,m,
+sc4,1n6,m,
+t2k,2a0,m,
+t23,2ke,m,
+su8,2o7,m,
+ua9,r0o,m,
+rtk,1re,m,
+s59,2c4,m,
+ixk,bsz,m,Yeni Cami
+iz0,c5d,m,
+t1w,23h,m,Hacı Musa Camii
+uop,18e,m,
+vsp,54n,m,
+su8,11r,m,
+ilw,n0i,m,
+sxq,1y8,m,Salih Ağa Camii
+mhk,7he,m,
+r7g,o0,m,Çukurova Cami
+req,x6q,m,
+4o8,97l,m,
+4l5,9fh,m,
+jfs,79c,m,
+t63,l8,m,
+sni,1w,m,Süleyman Şah Camii
+tjk,1xw,m,Veysel Karani Cami
+qss,3h2,m,
+rrv,173,m,
+ka3,fz,m,Organize Sanayi Bölgesi Site Cami
+z1q,3hs,m,
+6g9,6zw,m,Akçakent Cami
+ldm,n0o,m,Belisirma Köyü Cami
+ig4,nrg,m,Ihlara Büyük Cami
+d7e,ju5,m,
+dck,jli,m,
+gwz,esa,m,
+g2i,err,m,Kışla Cami
+pmu,239,m,
+omy,42i,m,
+tke,2as,m,
+ki6,5kk,m,
+rjd,8j8,m,
+rrq,99w,m,
+tqc,acd,m,
+qwf,1de,m,
+tg1,1af,m,Abdülmetin Cami
+uyi,h5,m,
+vkm,2v,m,
+s1d,1dw,m,
+sap,1wz,m,
+u52,27e,m,
+1xc,pro,m,
+u4d,nq,m,
+td2,3l6,m,
+1ce,lel,m,
+rrt,27s,m,

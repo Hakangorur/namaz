@@ -1,0 +1,49 @@
+zlc,h2b,u,
+z5t,ie3,m,Mosquée Al-Karma||Mosque
+104a,lqb,u,
+zqj,l6i,m,Mosquée Fadhel Ben Achour||Mosque
+101h,lo3,u,
+107n,lzo,u,
+z6h,m7z,u,
+yxh,jso,m,جامع القدس||Mosque
+ufk,8rj,m,المسجد الكبير
+va5,92e,m,جامع الغفران||Mosque
+vnz,8gj,m,Mosquée El Ihsen||Mosque
+uz3,9c0,m,mosquée El Salem
+zyp,j7l,u,سيدي الفهري
+zxv,jf2,m,جامع طارق ابن زياد||Mosque
+ypl,hv9,m,جامع الكونية||Mosque
+z6d,hxs,m,جامع السلام||Mosque
+z44,h97,m,
+vny,8gb,u,
+z46,h8x,m,جامع سيدي عاشور
+2da,s4,u,
+2cq,o1,m,الجامع العتيق||Mosque
+zvp,no2,m,Mosquée Gofrane||Mosque
+zum,ndz,u,
+yxm,jsc,m,جامع القدس||Mosque
+zhu,j3w,m,جامع الأنصار||Mosque
+yh1,gw3,m,Mosquée de Oued Souhil||Mosque
+xxv,hpx,m,Sidi Sliman
+z6i,hxq,m,جامع السلام||Mosque
+zak,i1p,m,Mosquée El Rbat||Mosque
+z2f,i5u,m,مسجد السبيتة
+xv0,gbz,m,جامع سيدي محرصي||Mosque
+zad,hi0,m,Mosquée EL FALEH Nabeul||Mosque
+z8v,i8k,m,Grande Mosquée de Nabeul||Mosque
+ypj,hvc,m,جامع الكونية
+yt4,iwm,m,Mosquée Al-Rahma||Mosque
+yg2,epc,m,جامع أبو بكر الصديق||Mosque
+zct,ia6,m,Mosquée Sidi Boujèlèbia||Mosque
+z5h,i85,m,Mosquée SIDI ABDELKADER Nabeul||Mosque
+108e,lna,m,Mosquée Sidi Massoud||Mosque
+104q,llu,m,Market Mosquée||Mosque
+ujf,8vj,m,يوسف مسجد سيدي
+x21,dbp,m,Mosquee Al Ikhlass Mreaga
+w9t,by6,m,Mosquee El Fath
+vis,a9a,m,Mosquée Al Ber||Mosque
+zzi,j51,m,Grande Mosquée de Dar Chaabane||Mosque
+10hz,md8,u,
+1030,j5t,m,جامع سيدي الشريف||Mosque
+zx4,j8t,u,
+zyu,j7x,m,

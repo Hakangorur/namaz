@@ -1,0 +1,23 @@
+qp6,lsb,u,Tablighi Markaz
+gm0,kti,u,
+n07,bxi,u,
+eyk,dgw,m,
+ey3,dhy,m,
+eta,d4k,m,
+f3b,dr2,m,
+faf,e5c,m,
+ffi,es5,m,
+flo,fc7,u,
+fxc,fv5,u,
+g45,fnp,m,
+gns,fto,m,
+hlb,gb4,m,
+eh3,cob,m,
+e9l,cfy,m,
+ctx,95d,m,
+e2k,bd3,m,
+e97,b0e,m,
+eiw,d8p,m,
+rfr,mcj,m,جامع مسجد|مسجد جامع|Jamia Masjid
+117l,nv9,m,Masjid zarokuru
+11g2,o6k,m,Masjid

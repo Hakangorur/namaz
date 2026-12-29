@@ -1,0 +1,7 @@
+m8n,mej,m,مسجد عثمان بن عفان
+kpc,lrk,m,جامع المؤمنين
+kza,lwx,m,قرية الجواعنة مسجد الشيخ عاصي
+mts,mfh,m,|مسجد
+vix,okw,m,جامع قرية افيلة|جامع قرية ارفيلة|Arfilah masquest
+mh7,mhk,m,جامع عمر الفاروق||Omar Faruq Mosque
+q9b,qps,u,

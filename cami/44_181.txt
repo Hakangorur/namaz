@@ -1,0 +1,100 @@
+1207,gah,m,Borhanuddin Upazila Parishad Jame Masjid
+12ff,gst,u,থানা জামে মসজিদ
+wbj,45r,u,
+ft5,1j7,m,Goli Awlia Jami Mosque
+ik9,2my,m,Jan Mahmud Mridha Jami Mosque
+iji,2se,m,Gedu Mridha Barir Mosque
+ifc,2u5,m,Jowta Baytul Aman Jami Mosque
+i7d,239,m,5no Ward Rari Bari Mosque
+hhl,2g2,m,Sharif Barir Jami Mosque
+gwe,2ww,m,4no ward Usuf Hang Er Barir Mosque
+gfj,2dj,m,6no Ward Chowmohani Bazar Mosque
+gmj,62,m,Usuf Jomider Barir Jami Mosque
+g4c,1ns,m,Matabbor Barir Jami Mosque
+ffw,14s,m,Moddho Chargunia Mosque
+f3p,xl,m,Goran Bari Jami Mosque
+ahc,3o9,m,3 No Ward Jame Masjid
+aoa,3jg,m,Bhulu Mriddha Barir Samner Masjid
+aoo,3lo,m,Shanumolla Barir Darja Jame Masjid
+b1i,4ac,m,Hafez Khaner Barir Pasher Jame Masjid
+b39,3um,m,Rawshan Sikdar Barir Jame Masjid
+biz,3re,m,Char Borhan Cyclone Center Bazar Jame Masjid
+bhb,4gp,m,Madina Nayar Jame Masjid
+bg3,51v,m,Sadek Barir Jame Masjid
+c3j,47d,m,Naya Miya Barir Pasher Jame Masjid
+bwb,53z,m,Shahidul Huzurer Barir Jame Masjid
+c9a,526,m,Bow Bazar Er Pasher Jame Masjid
+ceb,5z9,m,Hamid Barir Samner Jame Masjid
+cqx,5cl,m,Joinopur Hujurer Jame Masjid
+cye,5uc,m,Edris Kha Barir Jame Masjid
+d7n,5ro,m,Saheber Bazar Gram Jame Masjid
+dm3,69h,m,Char-Shahjalaler Jame Masjid
+drz,63v,m,Dakkhin Char-Shahjalal Mosa Mriddhar Bazar Er Jame Masjid
+e29,6bd,m,Baitul Halim Jame Masjid
+yls,et7,m,Panjegana mosque of Deula Hosainia Hafijee Madrassa
+wd8,hof,m,Mosque Beside Kala Mia Mazi House
+yxg,fav,m,Chairman Bazar Darus Salam Jame Mosque
+yrb,fcn,m,Rari house jame mosque
+z8y,frv,m,Akon house Jame Mosque
+yur,frh,m,Matabbor house jame mosque
+ypr,eyb,m,Jame Mosque in front of Solimuddin Howlader house
+ygl,esj,m,Jame Mosque of Amanuallah Moulavi house
+xuh,fgi,m,Tulatli Jame Mosque
+y24,fno,m,Jame Mosque of Wahed Ali Mia house
+xib,edx,m,Al Fattah Jame Mosque
+x2c,f2h,m,Bhuiya bari Jame Mosque
+xhj,ghi,m,Mosque in front of Ponchom Ali
+x8y,gdz,m,Mosque in front of Kort House
+x00,fz5,m,Majhir Hat Mosque
+wqe,fxn,m,Mosque of Mijhi house
+x98,h06,m,Char Algi Fazle Karim Jame Mosque
+wzk,grg,m,Mosque in Front Of Adari House
+wqn,go5,m,Mosque Of Polpan House
+whb,grf,m,Mosque In Front Of Hawlader House
+yjz,gwk,m,Mosque of Nuru Bepari
+zc2,gq8,m,Talukdar Hut Jame Mosque
+yin,hep,m,Mosque of Chan Gazi Hawladar house
+y6y,hkc,m,Chan Miar Hat Jame Mosque
+xtt,hck,m,Mosque Of Kochor Uddin Sorder House
+xq8,htn,m,Mosque Of Monir Khan House
+xin,hw3,m,Mosque Of Goni Sikder
+xa2,hyv,m,Hajir Hat Bazer Jame Mosque
+w3u,hl2,m,Mosque In Front Of Haider Ali Munsi
+w01,hiu,m,Hajir Juma Mosque Borhanuddin
+wkc,fc2,m,Mosque of Mojom Bazar
+wau,ftx,m,Mosque in front of Sordar House
+w79,ges,m,Mosque Of Azher Mia Mal House
+vpj,fv7,m,Mosque Of Jomir Uddin Haji House
+vkf,h6i,m,Mosque In Front Of Medan Haji House
+vc0,h0c,m,Mosque Of Komor Uddin Hawlader House
+vw2,ga8,m,Mosque Of Mohibullah House
+w3g,fe4,m,Mosque of Mosed Hawladar house
+wr8,fi9,m,Mosque Of Rari House
+x8o,fct,m,Mosque in front of Kamal Hawladar
+xg2,ev5,m,Jame Mosque in front of Fokir bari
+xdq,eqq,m,Bepary bari Jame Mosque
+x0e,eal,m,Dalal bari Jame Mosque
+ws1,dwi,m,Jame Mosque of School bari
+ens,jjo,m,Charfasson College Mosque
+cnt,ydt,m,Natun Bazar Jame Masjid
+edl,xys,u,সেকান্দর মেম্বার বাড়ি জামে মসজিদ
+ff6,yzg,u,Adorshopara Jame mashjid
+fhy,zby,u,Anor Ali Mia mosjid
+gtv,111r,u,হাজী আবুল খায়ের বাড়ির দরজা জামে মসজিদ।
+ou3,1111,u,Manpura Launch Terminal Jame Mosjid
+nbz,117o,u,মাদ্রাসা মসজিদ
+m7k,11bk,u,চৌধুরী বাজাড় জামে মসজিদ
+m8f,11pu,u,পূর্ব সোনারচর আদর্শ পাড়া জামে মসজিদ
+lll,11i7,u,পূর্ব দহ্মিন সোনারচর জামে মসজিদ
+l6s,10di,u,Uttor chor jotin Jame mashjid
+ku3,10wm,u,Baitul Khalil Jame mashjid
+j3b,10gj,u,আলী হায়দর চৌধুরী জামে মসজিদ
+jc0,102b,m,Yunus Mawlanar Barir Dorja Mosque
+34y,113x,m,Namar Bazar jame Mosque
+flv,jro,u,
+efl,js0,m,Charfasson Upazila Mosque
+vyy,4ii,u,
+emu,jzu,u,Alia Madrasha Mosjid
+enp,jjo,u,Charfasson College Mosjid
+ed2,jy3,m,পৌর খাশ মহল জামে মসজিদ||Pauro Khash Mahal Jame Masjid
+elx,l8c,u,

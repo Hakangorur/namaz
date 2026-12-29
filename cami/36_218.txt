@@ -1,0 +1,6 @@
+nef,y06,m,清真北大寺||North Mosque
+nie,ybl,m,清真古寺||Ancient Mosque
+nic,yb5,u,
+m7q,10d5,m,南开清真寺
+n9o,y2r,m,清真东寺||East Mosque
+lya,10ew,u,清真南寺

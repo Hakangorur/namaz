@@ -1,0 +1,121 @@
+dio,72v,m,مسجد سيمالكة
+ot7,eqw,m,Cizre Ulu Camii
+dyd,an6,m,جامع سيد عبدالله
+dpg,b0e,m,جامع الكبير في ديريكا حمكو||Great Mosque
+e2f,b0n,m,جامع حجي جاسم||Haji Jassim Mosque
+jap,108o,m,
+pbe,dys,m,Hacı Fetullah Camii
+p7b,e4z,m,Hacı Ramazan Camii
+pjp,eha,m,
+p0t,etw,m,Hasan Basri Camii
+p0m,es9,m,Hacı Zakir Camii
+ore,fam,m,
+ots,f0h,m,
+otm,dxr,m,
+q6n,e1k,m,Hayırseverler Camii
+qk9,eeg,m,Hacı Ferhan Camii
+qj2,eja,m,Ercan Camii
+q8p,eib,m,Şehit M. Zeki Atak Camii
+pug,fum,m,
+r8r,e7r,m,
+pku,i4w,m,
+jic,80m,m,
+10g8,okz,m,
+10ul,t4f,m,
+hbp,36j,m,
+dlh,av2,u,
+qe1,d30,m,
+y6l,ivf,m,Atbaşı Köyü Camii
+urv,dvb,m,
+rnm,9a3,m,
+10e5,rjt,m,
+qsr,cst,m,
+df6,wd7,m,
+rxz,cm2,m,
+req,d5q,m,
+qej,glc,m,
+pnx,e4e,m,
+qdo,emh,m,Dicle Cami
+j5v,10ab,m,Çarşı Camii
+jb3,10fb,m,Neşe Camii
+jq4,10k0,m,Ş. Ebubekir Camii
+ijq,10og,m,
+jog,z15,m,
+jnv,zbh,m,Yenişehir Camii
+p03,ehq,m,Hz. Nuh Camii
+mi5,i58,m,
+otf,h5x,m,
+plo,g3t,m,
+prl,f8m,m,Cudi Camii
+pwo,e4r,m,Şeyh Sıraç Camii
+q0m,dv9,m,
+mkr,53c,m,Kocapınar Camii
+rby,70h,m,
+g4i,4b7,m,
+ejk,26c,m,
+pbm,ela,m,Huzur Camii
+q7j,1dl,m,
+pl7,eap,m,Dörtyol Camii
+pcj,e8o,m,İpek Yolu Camii
+1077,ndt,m,
+v6g,eo6,m,
+p9p,gxh,m,Hacı Ömer Camii
+p7x,eu8,m,
+pab,epn,m,Şeyh Seyda Camii
+p4d,djc,m,
+oe4,evz,m,Hz. Caban Camii
+z2o,fls,m,
+xue,8w2,m,
+jl2,yvo,m,
+iw9,1021,m,Merkez Camii
+iy8,z9x,m,
+joa,zvk,m,Hz. Yusuf Camii
+k0c,zeh,m,
+j91,1115,m,Hazreti Bilal Camii
+jld,10cl,m,Hz. Nuh Camii
+jnv,1050,m,Hazreti Hamza Camii
+iga,zon,m,Hacı Mehmet Ökten Camii
+jag,zou,m,Rahmet Camii
+iu6,10kb,m,
+oz0,etd,m,İbnül Esir Ciziri Camii
+p0p,eo8,m,Kumru Camii
+h1l,12i4,m,Mescid-i Aksa Camii
+pih,e04,m,Nergiz Cami
+pvj,di6,m,Peygamber Camii
+ed2,dkz,u,
+j2e,z1u,m,Miraç Camii
+pqa,e0y,m,
+p3t,ekx,m,Feqiyê Teyran Camii
+p3v,epw,m,
+p5m,ew2,m,
+q73,gzl,m,
+rlh,dny,m,
+rqe,dj7,m,
+ja6,xyt,m,Ahmede Xanî Camii
+o8e,eee,m,Küba Camii
+ojc,f7p,m,
+imh,12j5,m,
+igu,zhl,m,
+pu2,99m,m,
+nr0,aqh,m,
+lxi,bm4,m,
+kt0,fu,m,
+le4,7ml,m,
+nzb,6sw,m,
+rdh,6t7,m,
+p5y,eej,m,Seyit Nüsret Camii
+mpq,afc,m,
+h6k,127s,m,
+cxu,v5q,m,
+j5m,11b9,m,Nebi Camii
+ju8,r4x,m,
+jas,zy9,m,
+jbc,10me,m,
+j89,zb1,m,
+jwx,10p7,m,Fatih Camii
+uyi,dtf,m,
+j59,zzq,m,Nur Camii
+oid,elq,m,Hacı Sadık Diri Camiİ
+okv,e8i,m,Haci İsmail Camii
+ot3,eet,m,Mem û Zîn Mezarı
+npp,e4r,m,

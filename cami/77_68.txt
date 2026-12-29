@@ -1,0 +1,131 @@
+9jm,107w,u,
+ae5,11ec,u,
+u37,l0a,m,
+sue,z22,m,Karaburna Köyü Camii
+spu,zbk,m,Karaburna Meydan Camii
+pls,xt4,m,
+dsm,e30,m,Çatin Köyü Camii
+ppg,226,m,
+pqi,1lo,m,
+puo,1u4,m,
+m6f,3ab,m,
+kvm,4uh,m,
+k7p,52q,m,
+dyp,d2j,m,
+111r,qfp,m,
+11re,t1h,m,
+1293,wvn,m,
+123z,z4g,m,
+12d7,yol,m,
+10g5,4yn,m,
+znu,84z,m,
+z30,bbi,m,
+zsr,f0w,m,
+w4n,kcf,m,
+ui5,p7i,m,
+qwf,f3o,m,
+r61,f5s,m,
+rad,fay,m,
+sl2,g6j,m,
+su2,sgu,m,
+row,teq,m,
+rfa,tki,m,
+r57,odf,m,
+r47,otx,m,
+qrk,w1o,m,
+t78,zg0,m,Hz. Ömer Camii
+ht8,rnx,m,
+jnj,t2d,m,
+l3k,t61,m,
+lzx,rck,m,Hacıhalilli Mahallesi Camii
+mh9,o1a,m,Fakıuşağı Yeni Camii
+lba,k44,m,
+ktm,fdd,m,
+lo4,e01,m,
+meh,9ix,m,
+9x0,fyg,m,
+8lq,fx6,m,
+81l,eso,m,
+air,mgz,m,Ovaören Camii
+vbz,8nq,m,
+10td,jwa,m,
+11dj,ux5,m,
+b0,7ob,m,
+3i2,124t,m,Sanayi Camii
+4uz,snk,m,
+4xn,ss5,m,
+5n6,w29,m,
+5ty,w3o,m,
+5zc,w2w,m,
+5xj,vpd,m,
+8ri,v0a,m,
+b55,vn2,m,
+akb,1103,m,
+dnr,122s,m,
+oc2,yj9,m,
+o4f,yjf,m,
+i1q,nb8,m,
+hqe,j3z,m,
+i0p,ev6,m,
+g96,f67,m,
+579,429,m,
+7h4,38s,m,
+fy1,9q,m,
+fpl,czu,m,
+cxx,fm2,m,
+ktn,fge,m,Eski Cami, Sarıkaman Köyü
+xi6,du9,m,
+9jm,107v,m,
+2v2,34i,m,
+1vq,9oa,m,
+7bd,4id,m,
+hj3,1e7,m,Ortaköy Toki Cami
+our,7bu,m,
+jxq,mx,m,
+hm9,cor,m,
+xkf,113j,m,Kisecik Köyü Camii
+u09,wjs,m,
+2gy,pdz,m,
+2m2,pjd,m,
+68s,f6t,m,
+c64,ncp,m,
+ne4,hcv,m,
+4e6,iir,m,
+wr8,2od,m,
+i7r,3jf,m,Eski Sanayi Cami
+i9m,347,m,Merkez H. Ali Paşa Cami
+i29,2xb,m,Hacı Bayram Veli Cami
+hdi,36a,m,Yunus Emre Cami
+hw0,43h,m,Taptuk Baba Cami
+ifq,3ag,m,Sübhaniye Cami
+ioo,3me,m,Kebir Cami
+ieq,4a2,m,Esentepe Cami
+jib,58d,m,Yeni Sanayi Cami
+j91,3hq,m,Yeni Mahallesi Cami
+isv,2wh,m,Bedir Cami
+isc,2g4,m,Nuraniye Cami
+j7t,2pe,m,Hazreti Ebubekir Sıddik Cami
+ijc,1zd,m,Mehmet Efendi Cami
+ifc,2mv,m,İhsaniye Cami
+i74,2gv,m,Selimiye Cami
+i1n,2gg,m,Mevlana Cami
+hng,2ep,m,Fatih Cami
+hb3,7qr,m,
+hj2,85h,m,
+8eq,v7t,m,
+a4r,10bw,m,
+ao2,10p7,m,
+2pf,uq0,m,
+ag4,105m,m,Beyazıt Camii
+ags,wpk,m,
+f91,qkz,m,
+dnr,11rp,m,
+fxc,11vw,m,
+k7m,u5i,m,
+on7,76m,m,
+15y,cla,m,Göksügüzel Köyü Cami
+gr3,8g1,m,
+fd,tzw,m,
+j1h,4ov,m,
+hep,2st,m,
+hv6,2xn,m,

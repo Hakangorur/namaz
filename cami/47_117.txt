@@ -1,0 +1,72 @@
+143,fig,u,
+h8,bxa,u,
+8mh,hi,u,
+7yz,2zo,m,مسجد عبد الرضى سلطان||Abdul Ridha Sultan Mosque
+2pd,t4,m,Mosque|مسجد
+99u,4wd,u,
+91c,6ms,u,
+9bj,65w,u,
+5cx,5d5,m,Kasabi Mosque
+5rx,5ex,m,جامع الكويتي||Al Kuwaiti Mosque
+5w3,54b,m,Mosque
+61z,4sj,m,Mosque Juma Market
+98c,543,u,
+913,4oh,u,
+1b8,fxc,u,
+79z,7x0,u,
+5od,895,u,
+96w,51k,u,
+6mo,37b,m,||Mosque
+6h4,4oc,u,
+7sw,k5,m,مسجد السلام
+7dz,3ds,m,مبنى جامع السلطان قابوس بروي||Sultan Qaboos Mosque Ruwi Buidling
+5bm,7zm,m,
+1b9,fxb,u,
+94u,4vc,u,
+1fs,w3,u,Jamea Al-Baseer
+1wg,31,m,Masjid Al Salah
+7da,3ec,m,جامع السلطان قابوس بروي||Sultan Qaboos Mosque Ruwi
+61t,4st,m,jumma market mosque
+8rd,77f,m,مسجد حاج علي موسى||Hajj Ali Musa Mosque
+6xx,1y6,m,مسجد/جامع سلمى||Masjid Salma
+6iv,1f7,m,مسجد جامع وادي عدي
+6hi,15y,m,مسجد مراد
+6mu,2sm,m,مسجد
+6ke,31e,u,
+73a,28y,m,مسجد حلة السد|wadiadi
+8fj,yb,m,مسجد كلية الشريعة والقانون
+846,uv,m,جامع أبو بكر الصديق
+5od,894,u,
+99c,4wz,m,مسجد||Masjid
+9cv,4u2,m,مسجد الرسول الأعظم||Masjid Rasool Al Azam
+9hr,4l9,m,Masjid Azwa
+mz,cjc,u,
+dq,crq,u,
+i6,cq7,u,
+6ei,4yd,u,
+90y,36o,m,مسجد النور||Noor Masjid
+8xj,4rr,u,
+6h4,4wp,u,Eidgah
+50h,68j,u,
+9ic,4cv,u,
+a4d,3th,u,
+582,5p7,m,Abu Bakr Mosque
+9d2,5dx,m,
+64c,53g,m,Mosque
+9pc,bz,u,
+9cz,kp,u,
+7pb,3xm,u,
+86p,3te,u,
+8bo,41k,u,
+7z0,2zd,m,مسجد عبد الرضى سلطان||Abdul Ridha Sultan Mosque
+7sq,3ca,m,Imam Jafar Sadiq Mosque|مسجد الامام جعفر صادق
+7pd,2n6,u,
+9gn,47r,u,
+9ha,46r,m,مسجد الإمام المهدي عجل الله فرجه
+9jl,4oh,u,
+9n6,4q4,u,
+9et,4em,u,
+8y9,77c,m,
+900,769,m,مسجد الخور||Al Khor Mosque
+4hx,9pe,m,
+8tr,785,m,مسجد الزواوي||Masjid Al Zawawi Muscat

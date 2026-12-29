@@ -1,0 +1,12 @@
+qmu,p1c,m,Jamia Masjid Bhandar Kumta
+jmb,vzd,m,Dargah Masjid
+ig9,11f1,m,Juma Masjid
+cn3,101t,m,Jamia Masjid
+cht,xyo,m,Jamia Masjid
+4n7,h8n,m,Masjid E Ilahi Kgn Colony Bhalki
+3jn,xdc,m,Jamia Masjid
+39u,frl,m,Jamia Masjid Bhalki
+39f,fmo,m,Masjid-e-sarai
+16n,so,m,Jama Masjid
+6d,10sr,m,Jamia Masjid
+tm9,9ax,m,Khatiban Masjid

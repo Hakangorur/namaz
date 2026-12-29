@@ -1,0 +1,93 @@
+1q2,qcp,m,Şahin Mahallesi Camii
+hof,u3a,m,Sipahi Köy Camii
+tyq,hi2,m,Meşeli Köyü Camii
+vmf,xj4,m,İmampazarı Camii
+12iv,fiu,m,
+ytt,9b0,m,
+wl5,a66,m,
+vty,bm9,m,
+nhd,5j7,m,
+krm,2yf,m,
+j9z,69a,m,
+992,ejk,m,
+6na,dir,m,
+4hf,ecl,m,
+9gf,nls,m,
+o7,fo5,m,
+890,h46,m,
+38h,m5n,m,
+5ui,q4d,m,Doğanköy Mahalle Camii
+3c4,siy,m,Tekkeköy Mahallesi Camii
+i0p,1m1,m,
+j49,90v,m,
+pov,t2v,m,
+782,8ep,m,Türkobası Köyü Camii
+7nm,qg1,m,Mestanlar Mahallesi Camii
+4l5,sbb,m,Bağpınarı Köy Camii
+1v1,vji,m,Güneşli Mahallesi Camii
+day,jbh,m,Hasanpınar Köy Camii
+k5y,n2f,m,Başağıl Köyü Camii
+jgr,wv2,m,Turnacı Köy Camii
+gtm,113q,m,Kabahöyük Mahallesi Camii
+6bd,xw2,m,Cambazdere Mahallesi Camii
+qyi,129b,m,Kadriye Mahallesi Camii
+wz2,10c0,m,
+yd2,129u,m,Ertuğrulköy Köy Camii
+v6n,wq8,m,Kumköy Camii
+11aw,vb0,m,Naipyusuf Köyü Camii
+foo,jmx,m,Gazi Turhan Bey Camii
+4r0,2db,m,Karaağaç Köyü Camii
+kaa,e82,m,Habib Hoca Camii
+kjp,e9e,m,Halise Hatun Camii
+1du,y96,u,
+joo,du2,m,Fatih Camii
+14r,y1l,m,
+3rf,1082,m,Karacagür Köy Camii
+73s,11c1,m,Kutlugün Mahallesi Camii
+9b3,zhm,m,Hasköy Mahallesi Camii
+bav,xee,m,
+drd,u4n,m,Elmalı KöY Camii
+fkt,w13,m,Gazimehmet Köy Camii
+jbo,trn,m,Sultanşah Köy Camii
+kmd,pzq,m,Ömerbey Köy Camii
+no1,opv,m,
+nop,p73,m,
+ssa,ziv,m,Kuştepe Köy Camii
+txv,11yh,m,Doğanca Köy Camii
+gt7,p3q,m,Çöpköy Camii
+3of,goz,m,Bayramtepe Camii
+m7h,u93,m,Bildir Camii
+ngm,v0o,m,Bıldır Camii
+l4b,kkc,m,Malkoçköy Camii
+rln,t7n,m,Sazlımalkoç Camii
+lq1,y4r,m,Övenler Camii
+8gb,uwo,m,Subaşı Mahalle Camii
+dis,109b,m,
+b8r,qcl,m,Karabürçek Köy Camii
+d0z,s01,m,Yağmurca Köy Camii
+i3z,124x,m,
+krn,ecm,m,Muradiye Camii
+l2w,fko,m,Aşçıoğlu Mahallesi Cami
+cs5,ob,m,
+agw,28d,m,
+4o4,bqd,m,Alıç Köyü Camii
+qxv,wa0,m,Pehlivanköy Merkez Camii
+qrj,wok,m,Pehlivanköy Müftülüğü Merkez Camii
+pof,xqe,m,
+ujz,naa,m,
+uag,mxs,m,İstiklâl Camii
+bm1,ct0,m,Hamidiye Köyü Camii
+kfp,g0g,m,Atatürk Mahallesi Fatih Cami
+k8p,f6t,m,Gaziturhanbey Cami
+juw,eht,m,
+jyc,e7l,m,Ergene Camii
+kn8,e7j,m,
+kz6,etz,m,Mareşal Fevzi Çakmak Cami
+iu4,e7z,m,
+8ij,10m,m,
+1ls,8fj,m,Kozköy Köy Camii
+ddy,mju,m,Beykonak Köy Camii
+cah,g3z,m,Dereköy Köy Camii
+4bz,i98,m,
+7m0,iym,m,
+65x,lgr,m,

@@ -1,0 +1,90 @@
+tu9,12dk,m,Masjid Pasar Tua
+llc,t7h,u,
+bpd,ybx,m,Royal Mosque
+mbg,t85,u,
+mfw,tbf,u,
+mgx,t7x,u,
+mgn,t1e,u,
+mk4,sw5,u,
+mr5,so3,u,
+lqy,ty8,u,
+nmm,ts2,u,
+pbj,n2s,u,
+nk5,t1m,u,
+llh,t6f,u,
+k2r,oa3,u,
+tu8,12dl,m,Masjid Pasar Tua
+twv,12jc,m,Masjid Sidangolo Gam
+uci,127b,m,Masjid Perusahaan
+jwr,qm5,u,
+oep,mp7,u,
+mb7,u57,m,Masjid Al-Munawwar
+iau,t29,u,
+mqu,scs,u,
+n0d,sft,u,
+l8s,t40,m,Masjid At'Taubah
+lo4,tka,m,Masjid Annaafi
+lir,td4,u,
+nza,tsr,m,Masjid Al Awwabin
+as3,ssi,u,
+n53,tjk,u,
+bpe,ybk,u,
+ncp,t35,u,
+iai,tt9,u,
+m4w,tk6,m,Masjid Al Amiien
+ol7,t8x,u,
+d3a,ym8,m,Masjid Nurul Taqwa
+l6y,th8,u,
+mm6,t60,m,Masjid Al Islah
+lfl,tgx,u,MASJID AL'FAJRI
+mgt,twy,u,
+hdp,sqv,u,
+lwp,txv,m,Masjid Muhajirin
+lyq,ttc,m,Masjid Langgar Ijo
+lu9,tjw,u,
+plg,t3t,u,
+o2h,tq2,u,
+n13,tqf,m,Sultan Mosque
+k9d,sjr,u,
+lgs,t6b,u,
+nkl,tug,u,
+nmx,tx9,u,
+a2k,ta0,u,
+aan,t64,u,
+ae4,t0i,u,
+hxy,t7i,u,
+b14,xvd,u,
+nuu,tua,u,
+b0z,sm8,u,
+nyn,tnb,m,Masjid At Taubah
+nvn,tei,u,
+n1x,tfv,u,
+mgw,tl1,m,masjid Nurul Iman
+mir,tqr,u,
+mg8,syj,s,Mushola
+m4u,sup,u,
+lfy,tpi,m,Masjid Al Bahri
+lh4,trc,m,Masjid Darurrahman Kota Baru
+luu,tg7,m,Masjid Raudatul Jannah
+lnu,tkn,u,
+mdx,tkf,u,
+lzf,tmz,u,
+mc8,tng,u,
+mbk,ti1,m,Masjid Al Khairaat
+m6f,t9u,u,
+m0w,tb9,m,Masjid Al Mutathahirin
+fef,swt,u,
+h9y,tst,u,
+g2h,tg3,u,
+g3t,tec,u,
+g4v,u8v,u,
+fxs,ug8,u,
+h4d,tpw,u,
+d13,yyc,m,Masjid Ba'abul Jannah||Masjid
+dib,z80,u,
+k5c,o3n,u,
+cui,yk2,s,Musallah Al-Araf
+cxl,yok,m,Masjid Arrahman
+dap,z22,m,Masjid al Islah
+cjy,ymy,u,
+ksv,t4j,u,

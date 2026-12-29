@@ -1,0 +1,168 @@
+y6h,vf1,m,
+wdm,10md,m,İshak Fakih Camii
+wdg,zre,m,
+w9d,10ly,m,Kurşunlu Camii
+wj6,11fg,m,
+ffn,119u,m,
+far,3pu,m,
+h85,4or,m,
+dmc,fvf,m,
+npb,ijp,m,
+k58,lwx,m,
+61w,mgv,m,
+65e,mc1,m,
+vx,o1f,m,
+faq,8ke,m,
+wsw,10h5,m,
+z3b,10h6,m,
+z1c,12fp,m,
+yfd,yha,m,
+xdi,xwu,m,
+yot,ule,m,
+yta,saw,m,
+yxr,s15,m,
+10ky,rgg,m,
+121s,qc9,m,
+128t,q0o,m,
+wnz,zrw,m,
+yer,y3y,m,
+zfy,x3d,m,
+gs9,s84,m,Aslanbey Camii
+zoy,11iw,m,
+zqj,11vf,m,
+zwb,owo,m,
+gi0,w2e,m,
+ho5,wqg,m,
+g5w,z0o,m,
+hg9,q6l,m,
+imj,r07,m,
+lax,osx,m,
+q3g,g7f,m,
+r6b,mex,m,
+rpa,nd4,m,
+r2w,poe,m,
+qnl,of0,m,
+now,uks,m,
+l6,38n,m,
+x0,3ly,m,
+yb,381,m,
+15r,3ei,m,
+pe0,j7g,m,
+494,ks2,m,
+751,ixx,m,
+5ix,quf,m,
+3r4,rne,m,
+3qi,tey,m,
+1sm,118n,m,
+b2r,10l9,m,
+b50,1109,m,
+cid,v8t,m,
+c01,oct,m,
+azr,7yz,m,
+85l,46k,m,
+7v1,6rl,m,
+6vn,75z,m,
+6wl,vk,m,
+6bc,36d,m,
+fkq,wo,m,
+fj9,pi,m,
+z3d,10ia,m,
+wje,10bj,m,Aşağı Hisar Camii
+wem,10z8,m,Balıklı Camii
+x9p,89g,u,
+xqm,8x0,u,
+h6c,col,m,
+x3n,10v3,m,
+w6r,10ph,m,Ulu Camii
+wpb,11i5,m,Eyüp Sultan Camii
+wo3,11aa,m,
+zqe,zan,m,
+yqa,xtw,m,
+bf7,csu,m,
+6k5,8pd,m,
+jxv,neu,m,
+szj,68e,u,
+10wh,84h,u,
+10ap,2sm,m,
+xqn,8ww,u,
+lz4,17m,m,
+x8w,yvd,m,
+w4y,1266,m,Söğütlü Çeşme Cami
+w8t,12jz,m,Fatih Sultan Mehmet Camii
+vz6,123t,m,Azot Site Camii
+wxi,110i,m,
+wht,12ai,m,
+w4f,11dh,m,Saray Camii
+wa0,113l,m,Karagöz Ahmet Paşa Camii
+wun,zzt,m,
+xle,10f6,m,
+wp0,11rt,m,Laleli Camii
+wxa,yke,m,
+xcw,z6c,m,
+x1a,zr5,m,Dortyol Camii
+wnj,1007,m,
+waj,z63,m,
+w08,11et,m,Ahırardı Camii
+vru,11ty,m,Çinili Camii
+vow,11di,m,
+vsx,12kd,m,Duagür Cami
+wut,128p,m,
+woc,10ai,m,Lala Hüseyin paşa camii
+x3n,11ir,m,Şeker Fabrikası Cami
+x7b,114r,m,
+x2b,10gl,m,
+xbi,zz8,m,
+x3z,z89,m,
+wrs,z3y,m,
+wi5,zb9,m,
+w75,118e,m,Yeşil Cami
+f65,94q,m,
+e3r,8g8,m,
+z7e,12e0,m,
+z0a,11e1,m,
+z3h,1121,m,
+gtq,sn2,m,Müftülük Sitesi Camii
+giy,sly,m,Aslanapa Çarşı Camii
+gdf,st7,m,Aslanapa Yeni Camii
+xps,1119,m,
+y0j,vr8,m,
+w6n,10s8,m,Dönenler Camii
+wb4,11bx,m,Ali Paşa Camii
+wdx,115m,m,Sebilerenler Camii
+wa4,10t3,m,Analıca Camii
+wfb,10rn,m,Saadettin Camii
+wn0,1126,m,Meydan Camii ( Aslanbey Camii )
+xg7,y5r,m,
+xdk,ykd,m,
+x66,zhr,m,Nuru Osmaniye Camii
+lm2,18l,m,
+k5m,3ku,m,
+jyb,7pp,m,
+e4w,dyh,m,
+x9m,yb2,m,
+x0i,11rp,m,
+wjy,zyb,m,
+10yz,ubk,m,
+a8s,slj,m,
+pys,8bd,m,
+10js,6ma,m,
+11w5,40o,m,
+k3v,34j,m,
+hsj,ft2,m,
+ams,3ng,m,
+nra,sq3,m,
+npz,oeu,m,
+irt,b5s,m,
+ueo,79j,m,
+pvp,c6v,m,
+11y0,pt2,m,Dübecik Cami
+11o9,q9b,m,1. Alaaddin Keykubat Cami
+xaj,xfe,m,
+9ez,3g3,m,
+9xn,35c,m,
+eal,h8h,m,
+fs2,gmb,m,
+af8,lpa,m,
+xax,10d8,m,
+w79,yna,m,
+dy1,11wm,m,

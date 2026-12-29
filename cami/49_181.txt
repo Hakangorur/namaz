@@ -1,0 +1,110 @@
+qj4,50p,m,Kanda Para Mosque কান্দা পাড়া মসজিদ
+cgp,qmg,m,কেন্দুয়া উপজেলা পরিষদ জামে মসজিদ||Kenuda Upazila Parishad Jame Masjid
+clo,qex,m,থানা মসজিদ||Thana Masjid
+cmn,qb0,m,কেন্দুয়া বাজার মসজিদ||Kendu Bazar Masjid
+chp,qig,m,গুলবাগ মসজিদ||Gulbag Masjid
+d0u,r56,u,
+c3y,pcf,u,
+b0k,two,m,আল-তায়েফ জামে মসজিদ||Al-Tayef Jame Masjid
+cfm,rzn,u,
+cx6,s51,u,
+cmj,qqo,m,আরামবাগ জামে মসজিদ||Arambag Jame Masjid
+cca,rg0,u,
+cp6,qla,m,দিগদাইর মসজিদ||Digdair Masjid
+ci4,qbu,u,
+cfe,rvr,u,পাঞ্জেগানা||Panjegana
+cip,rt1,u,
+ei2,s0e,u,
+avd,hq7,m,||Sarati Baitul Aman Jame Mosque
+b67,gtf,m,||Atharabari Baitul Atiq Jame Mosque
+k88,5bu,m,Narun Bazar Jame Mosque নতুন বাজার জামে মসজিদ
+8ne,4yc,u,Bri-Debosthan moszid
+svn,1178,u,Eidgah
+tl7,i0h,m,Boro Bazar Mosque
+skz,icn,u,Baitul Jannat Jame Mosjid
+t2l,i0r,u,Katli Poschim Para Jame Mosjid
+spd,ifm,u,Nurella Jame Mosjid
+sna,hke,m,DC Office Mosque, Netrokona Sadar
+gpj,yft,u,Shahi Mosjid
+gpw,z7q,u,মদন বাজার জামে মসজিদ||Modon Bazar Jame Mosjid
+gk5,yur,u,জাহাঙ্গীরপুর জামে মসজিদ||Jahangir Pur Jame Mosjid
+hf2,ygz,u,Mosjid E Koba
+guv,yzd,u,সওদাগর পাড়া জামে মসজিদ||Soudagor Para Jame Mosjid
+twe,h21,m,College Masjid
+dde,qy4,m,তুকপাড়া জামে মসজিদ||Tukpara Jame Masjid
+nhl,jh9,u,Hazrat Shah Sultan Kamar Uddin Rumi (RA) Mazar Sharif
+nhi,jg7,m,Shah Sultan (R) Jame Mosque
+cuv,qxk,u,
+cto,qv9,u,
+ci4,r17,m,মদিনাবাগ জামে মসজিদ||Madinabag Jame Masjid
+syo,h0j,m,Sahi Mosque শাহী মসজিদ
+bxr,o0w,m,Raypur Baitul Aman Jame Masjid
+c5v,mnq,u,Mashka Bazar Jame Mosjid
+bwp,p1g,u,Hospital Mosjid
+byq,oay,u,Raypur Notun Eidgah
+c3a,ock,m,Raypur Notun Masjid
+nno,s10,m,Atpara Eidgah Jame Masjid
+jym,5hw,m,Gouripur Boro Masjid
+jgs,572,u,Pouro Eid Gah Math
+cg8,l2u,m,Sahitpur Bazar Jame Masjid
+c9q,khr,m,Perirchor Jame Masjid
+o0q,rtx,u,
+gkw,11j8,m,উচিতপুর বাজার জামে মসজিদ||Uchitpur Bazar Jame Masjid
+bzi,t3y,m,সাজিউড়া বাজার মসজিদ||Sajiura Bazar Masjid
+c35,s6y,u,
+c7z,qtg,u,
+h27,z7p,m,Imdadpur Mosque
+gxx,wvq,u,Alam Bajar Jame Mosjid
+gwk,yhh,u,Baitul Jannat Jame Mosjid
+gqr,yo5,u,কাঠ পট্টি মসজিদ
+hc4,10g,u,রামপুর-সিংজানী জামে মসজিদ
+hue,xv,u,মান্দার বাজার জামে মসজিদ
+b0k,two,m,
+avd,hq7,m,||Sarati Baitul Aman Jame Mosque
+b67,gtf,m,||Baitul Atiq Jame Mosque
+ci4,qbs,m,
+t8g,hsg,m,Muktar Para Jame Mosque
+t5y,113w,u,Gorosthan Mosjid
+kns,2rt,u,Shalihor Gaosul Azom Jame Mosjid
+knu,2sv,u,Shalihor Eidghah Mat
+nmy,q4,m,Kashigonj Bazar Jame Masjid কাশিগঞ্জ বাজার জামে মসজিদ
+qhm,4jz,m,Monati Purbo Para Jame Masjid মনাটি পূর্ব-পাড়া জামে মসজিদ
+qle,5tm,m,Jalsuka Kumudgonj Jame Masjid জালশুকা কুমুদগঞ্জ জামে মসজিদ
+qh0,6ad,u,Shyamgonj Jame Mosjid
+qvz,b8p,m,Hironpur Jame Masjid
+syn,h0j,m,Sahi Mosque শাহী মসজিদ
+ssw,hnq,m,Court Masjid কোর্ট মসজিদ
+slo,ho8,m,Netrokona Upazila Parishad Jame Masjid
+tf3,i3p,m,Patpatti Panjekhana Masjid
+uq5,iid,u,Netrakona Markaz
+ul9,tg6,u,উপজেলা পরিষদ মসজিদ, বারহাট্টা
+szd,10t5,m,Mohongonj Boro Masjid মোহনগঞ্জ বড় মসজিদ
+srf,11gg,m,Markhaj Masjid
+ebr,7pm,m,College Mosque
+a3o,8gp,u,Laxmiganj Bazar Central Jame Mosjid
+62g,cdu,m,
+a5r,9my,m,মাদরাসা মসজিদ
+a5j,8zl,m,
+cgl,qmh,m,
+cho,qih,m,
+cgx,r6d,u,ঈদগাহ
+d0u,r56,m,
+cmo,qb0,m,
+cc9,rg0,m,
+tvt,hc9,u,Netrokona Central Eidgah
+ddf,qy4,m,
+bxr,o0w,m,
+b1m,hmo,m,||Sarati Mosque
+bwp,p1l,m,
+c80,qtg,m,
+c3b,ock,m,
+cmj,qqn,m,
+c36,s70,m,
+ei4,s0e,m,
+nnp,s0x,m,
+hey,ygz,m,
+gkg,zjn,m,College Masjid
+gpv,z7q,m,
+cg7,l2v,m,
+c9q,khq,m,
+heq,gh,u,সিংজানী জামে মসজিদ

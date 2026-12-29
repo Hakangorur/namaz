@@ -1,0 +1,69 @@
+m9z,mz9,u,
+36j,ly2,u,
+53c,mqk,m,มัสยิดกลางประจำจังหวัดยะลา||Yala Provincial Central Mosque
+sg5,qfl,m,มัสยิดฮักกุลมุสลีมีน||Masjid Hakkul Muslimeen
+vub,pku,m,มัสยิดดาโต๊ะ||Masjid Dato
+pkw,l74,u,
+qyw,jee,u,
+r4r,k9m,u,
+rg5,klp,u,
+rhe,jcz,m,มัสยิดรายอฟาฏอนี||Masjid Raja Fatani
+rm2,k16,u,
+skw,kvl,u,
+tde,lau,u,
+tye,k1w,u,
+rq4,hap,u,
+rtd,inm,u,
+tnh,ig2,u,
+lal,tr,u,
+pli,elx,u,
+q9g,d8y,u,
+qnd,bgm,u,
+qv3,eje,u,
+rrx,d7f,u,
+rsq,dvm,u,
+s1e,f8x,u,
+s3q,dit,u,
+jtp,e2c,u,
+kl7,e39,u,
+kqt,ep5,u,
+jha,5m9,u,
+llj,ege,u,
+n38,8fx,u,
+nhz,am8,u,
+o1c,9x4,u,
+pi8,j2r,u,
+fow,gwv,u,
+frt,6hq,u,
+99k,36r,u,
+aih,fds,u,
+dzp,3l3,u,
+f7w,het,u,
+6to,gho,u,
+7y0,f5s,u,
+9g0,fmf,u,
+c22,g5n,u,
+d7z,7a7,u,มัสยิด นัจมุดดีน
+dki,7us,u,
+dv7,6e3,u,
+1g2,dl4,u,
+1ja,c4f,u,
+5lm,cyu,u,
+5sp,egh,u,
+er,a92,u,
+59i,5mk,u,
+27i,dq2,u,
+3d2,fbu,u,
+rxl,jpq,m,มัสยิดกลางจังหวัดปัตตานี||Pattani Central Mosque
+gxj,pww,u,มัสยิดบ้านบาโง
+s72,lae,m,Pattani Jaya Mosque
+k8j,10eg,m,Masjid Al-Falah
+rxv,joj,m,มัสยิดกลางปัตตานี||Pattani Central Mosque
+sfh,jkj,m,มัสยิดปากีสถาน||Masjid Pakistani Mosque
+ttl,jpg,u,มัสยิดยูโยด่านภาษี
+u4o,lvb,u,มัสยิดเเหลมนก
+ji1,oqz,m,มัสยิดนูรุลอิฮ์ซาน||Masjid Nurul Ihsan
+ss4,nd4,m,มัสยิดกรือเซะ||Krue-se Mosque
+548,mp0,m,หลังมัสยิดกลางประจำจังหวัดยะลา||Yala Provincial Central Mosque
+7gv,qkm,m,มัสยิดอัลฮารอมัยน์
+bu8,ttt,u,มัสยิดบ้านบูเกะกุง

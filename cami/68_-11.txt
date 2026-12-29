@@ -1,0 +1,55 @@
+40o,kmh,m,مسجد الحاج عباس
+pl,10d7,m,Mosquée Bilal Ibn Rabah مسجد بلال بن رباح|مسجد بلال بن رباح
+5eh,125b,m,Masjid Hay El Amal
+14v,10sf,m,Mosquée Anakhil مسجد النخيل|مسجد النخيل
+jdy,n1a,u,
+d5i,9a4,m,مسجد أهل الريف
+2nq,ya2,m,مسجد المدينة المنورة
+333,rou,m,مسجد السيد محمد مدني
+46c,gyk,m,مسجد
+518,dlt,m,مسجد التوبة
+2fw,hnf,m,مسجد
+20i,hip,m,مسجد
+2ab,z8a,u,
+2kt,xht,u,
+3aa,12cr,m,Mosquée Imam Malik
+3dj,123h,m,Mosquée Imam Ali مسجد الإمام علي|مسجد الإمام علي
+2bc,11zm,m,Mosquée Al Qods
+sjt,m67,m,
+1je,11hn,m,Masjid Al Baraka
+6sh,ox8,m,مسجد مولاي يعقوب
+ir,1018,m,Mosquée مسجد العنبرة|مسجد العنبرة
+2vi,10y9,m,Masjid Tariq Ibn Ziad مسجد طارق بن زياد|مسجد طارق بن زياد
+353,113c,m,Masjid Tghat مسجد تغات|مسجد تغات
+1hl,123o,m,Mosquée Taqwa مسجد التقوى|مسجد التقوى
+wt,11qf,m,Masjid Mouad Ibn Jabal
+kg,128j,m,Masjid Hay Anass
+df,11k5,m,Masjid El Karaouine
+2oi,10xi,u,
+2fi,10ic,m,Majid Al-Ihssane Mosque مسجد الإحسان|مسجد الإحسان
+2vu,10i5,m,Masjid Al Ikhlass
+47t,100s,u,
+4h4,10y7,m,Masjid Arrahma مسجد الرحمة|مسجد الرحمة
+4up,116o,m,Masjid Dayaa
+4zz,11pc,u,
+579,11w9,m,Masjid Ain Haroune
+13u,yf8,m,Masjid Abi Obaida Al Jarah
+1y2,11ku,m,مسجد الغفران
+3ac,12cr,m,mosquée imam malek
+1sb,1067,m,Mosquée El Fath مسجد الفتح|مسجد الفتح
+12l,yn6,u,
+1bg,zxz,m,مسجد خالد بن الوليد
+4cv,10lr,u,
+4mj,104d,u,
+4pe,10w2,u,
+2t6,yq4,u,
+zh,10aq,u,
+1hg,10kx,m,Mosquée Sa'd ibn Abi Waqqas مسجد سعد بن أبي وقاص|مسجد سعد بن أبي وقاص
+10g,zny,u,
+uw,zae,u,
+11x,zvb,u,
+1h0,114z,u,
+20a,122h,m,Mosquée Omar ibn el Khattab
+584,11mt,m,
+4nm,zrc,u,
+2kz,uo0,m,مسجد الضويات

@@ -1,0 +1,87 @@
+wlr,b7q,m,Mosquée Satina centre
+az7,f9m,u,Monsquée de Heire
+rkz,hzu,m,Mosquée Fadi Abbatoir
+nze,h33,u,
+hip,8pb,m,Mosquée pour les femmes
+hj0,8ph,m,Mosquée pour les hommes
+t87,hbg,m,Mosquée Elhadj Mamadou Companya de Hore Hollande
+ppb,h14,m,Mosquée Kansato
+5jw,5b5,u,
+ocp,ex6,u,
+3f1,ewr,u,
+uhm,uei,u,
+r7e,3ie,m,Mosquée de Koula Mawnde
+ms1,22y,m,Mosquée de Koula Tossorèrè
+mzr,75h,u,
+nwk,5fk,m,Mosquée Niogou
+v70,6wr,u,
+uit,7cb,u,
+vv8,12n,u,
+s2w,9bq,u,
+p6i,83x,u,
+jwx,50z,u,
+t11,ib2,u,
+s1t,f78,u,
+tuv,ge3,u,
+t2l,fy2,u,
+kov,c3h,u,
+h2f,c8j,u,
+rpn,hnk,m,Mosquée secteur CFEL
+ubf,k5c,u,
+rpp,hnk,m,Mosquée CFEL
+c1d,ef4,m,Grande Mosquée de Hindé
+nr4,f3c,u,
+pu3,9s,m,Grande Mosqué de Missidé Diari
+umu,6vj,m,Mosquée Ndantary Popodara
+t1u,6e2,m,Mosquée Sanniyabhà
+sy5,4yj,m,Mosquée Konkossorè
+xqc,2zh,u,Songoyabhè
+zj3,1zi,m,Mosquée Kolla
+okp,h6f,m,Grande Mosquée Karamoko Alfa de Labé
+nw4,gsd,u,
+ntb,hnq,m,
+gcc,x43,m,Mosque
+vvg,irm,u,
+vv1,iri,u,
+36b,z2p,u,
+1rq,ysr,m,Moschee
+oig,hii,m,Mosque
+oe6,g0e,m,Mosquée de pounthioun
+qu3,c2z,m,
+q0l,hzc,m,
+qgm,itb,m,Mosquée de Fadi
+oeg,dcr,m,
+qum,j9l,m,
+o8x,hwq,u,
+o83,hbh,m,Mosquée de Paraya
+nze,h32,u,
+r0p,i4u,m,Mosquée de Horé Fadi
+p81,i17,m,
+71v,5q2,m,
+ubd,k5g,m,
+nh3,hxz,u,
+nh3,hy1,m,
+q0e,hz9,u,
+ntc,hnq,u,
+nzf,akc,m,
+qta,8nf,m,
+10xy,qb,m,
+s2u,bgd,m,
+qu5,c2u,u,
+q8w,an2,m,
+q8w,amx,u,
+hp0,r6d,m,
+ibx,jqq,m,
+k0y,ky5,m,
+jfo,n53,u,
+jfp,n56,m,
+fma,r3x,m,Mosquée
+fm7,r3y,m,
+gip,qnj,m,Mosquée
+hks,orr,m,
+120t,5c4,m,
+2kp,874,u,
+11ee,4h2,u,
+4ks,7te,u,
+hyt,3m0,u,
+hqt,5da,u,

@@ -1,0 +1,18 @@
+11af,ww7,m,مزگه وتی تانجه رو||Tanjaro Mosque
+12j9,xt5,m,مزگەوتی گە ورەی هوانە||Big mosque of Hwana
+11k3,zjk,m,مزگەوتی ژاڵەی خواروو||Zhalay xwarw Mosque
+11mw,x3z,m,شهید مە ریوان||Shahid marywan Mosque
+xck,24n,u,مزگەوتی کونەکۆتر
+gtm,129z,u,
+rtn,1122,u,
+12jd,xtd,u,
+12k0,ylp,m,مزگەوتی سالار ئەحمەد شاسوار||Salar Ahmad Shaswar Mosque
+11ag,ww7,u,
+11mx,x3z,u,
+127d,7bq,u,مزگەوتی کانی مستەفا
+1ws,7y9,u,
+igt,ixo,u,مزگەوتی کچان
+uwa,10e5,u,
+lt4,lic,u,تەکیەی شێخ محەمەدی عەبدلکەریم کەسنەزانی
+10q7,zmo,u,مزگەوت
+w3b,zsq,u,زركؤيز الكبير

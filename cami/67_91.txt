@@ -1,0 +1,2 @@
+sqi,b2c,u,sumar
+iod,2jx,u,

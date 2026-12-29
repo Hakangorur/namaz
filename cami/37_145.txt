@@ -1,0 +1,59 @@
+114j,osu,m,Racecourse Masjid
+zaa,pym,m,Sayyed Ashiq Shah Bukhari Dargah Masjid
+z89,pye,m,Khoja Jama Masjid
+y40,p91,u,Syed Qadar Shah Vali
+x59,pld,m,Allana Center Masjid
+zuo,q8d,m,mosque
+zs3,os8,u,murga giran
+10e9,oyp,m,احمدیہ مسجد||Ahmadiyya Masjid
+yl1,pqf,m,Abdus Salam Masjid
+y5u,p93,m,Gol Masjid
+z26,pjj,m,Khatri Masjid
+11ly,o16,m,Maa Hajjani Masjid and Dargah
+z4s,pjk,m,Kazi Masjid
+zar,pyx,m,Masjid
+z2e,pul,u,
+zg1,pbb,m,Dhakhni Mohalla Masjid
+zwe,plm,m,Dawni Masjid
+zro,pet,m,Choti Masjid
+zth,pet,m,Masjid
+1062,qmg,m,Shafi Masjid
+hdt,uh0,u,
+zn9,p24,m,Ashrafi Jama Masjid
+yvq,olf,m,Dawoodi Masjid, Charni Road
+zde,piz,m,Raza Jame Masjid
+ze7,phu,m,Saifee Masjid
+zs6,os9,u,
+zmk,ofw,m,GrantRoad Masjid
+z2p,py2,m,Khoja Sunnat Jamat Masjid
+z2y,pr1,m,Masjid
+z2i,ppp,m,Minara Masjid
+yz4,ptk,m,Zakaria Masjid
+z9v,poc,m,Murgimohalla Masjid
+10o7,qfk,m,Narialwadi Kabristan Masjid
+10q5,qar,m,Jamali Masjid
+zp6,pel,m,Badi masjid
+zvc,pj2,m,Sangtarash Masjid
+zls,py9,m,ali masjid
+z4t,ppa,m,Chuna Bhatti Markaz Masjid
+zdq,pxt,m,Shaafi Masjid
+1225,pk5,m,
+119n,nuc,m,Haji Ali
+1195,nub,m,Haji Ali
+zqk,oy6,m,Arab Lane Masjid
+zom,p2a,m,Chhota Sonapur Masjid
+118z,nu0,u,Haji Ali
+ziz,pt0,m,Imamiya Masjid
+zeq,prd,m,Shirazi Mosque
+zh7,poy,m,Piru Lane Masjid
+zeu,pjf,u,Raudat Tahera
+zs8,pjh,m,Khalid bin Abdur Rahman Masjid
+z94,plr,m,Nawab Masjid
+z2f,plg,m,Hamidiya Masjid
+znc,pjb,m,Temkar Street Masjid
+zr1,pi9,m,Huzaria Street Masjid
+zr7,pgx,m,Chowki Mohalla Masjid
+zp2,pkl,m,Rasool Masjid
+zd6,pvk,m,Noor Masjid
+ynd,pmw,m,Juma Masjid
+118z,nu0,u,haji ali

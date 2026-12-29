@@ -1,0 +1,137 @@
+4wx,79l,u,
+6ou,7k5,u,
+3fr,bmt,m,Masjid Asshakirin
+aeg,hry,u,
+lu6,1g4,u,
+3cy,b70,s,Surau Al-Hadi
+3ow,7j8,s,Surau Al-Barakah (Surau Jumaat)
+546,69i,s,Surau Nurul Yakin
+4ks,7d2,m,Masjid Sungai Abong
+3nu,838,m,Masjid Al-Munir
+40q,bkq,m,Masjid As-Sajjadah
+l0y,23a,s,Surau An Nur
+kkn,2e2,s,Surau Ja'amat
+cad,lnu,m,Masjid Kampung Paya Redan
+8o4,jon,m,Masjid Al-Falah
+9t0,bc1,s,Surau Kampung Jorak
+b3e,7z2,m,Masjid Tanjung Selabu
+cen,jx0,m,Masjid Jame Sultan Alauddin Riayat Shah 1
+axo,l4q,s,Surau Al Ansar
+bm2,l9b,s,Surau
+fcs,chl,m,
+e8m,j2w,m,Masjid Lama Olak Sepam
+dpp,kbu,s,Surau Al-Nur
+e0b,jcz,m,Masjid Jamek Kg Olak Sepam
+dvz,i1o,s,Surau Kg Brohol
+dcc,g3j,m,Masjid Jamek Panchor
+64g,72e,s,Surau Taman Temiang
+353,6fb,s,Surau
+wod,ddz,m,Masjid Kampung Paya Jakas
+qtr,aga,s,Surau
+bov,k9d,s,Surau Naib Idris
+hye,lqx,s,Surau
+hrw,mbx,m,Masjid Jamek
+11qt,hiv,m,Masjid As-Syakirin UiTM Johor
+3lv,49a,u,
+inp,r1f,m,Masjid Jamek Al-Falah
+dz3,m9w,s,Surau
+d9j,46t,u,
+86g,jic,s,Surau Yukam Estate
+a4l,k0l,s,Surau Al-Hakim
+i7z,5ct,s,Surau
+126n,mq7,u,
+3q7,6rk,s,Surau Kita
+6o9,5zg,u,
+2cl,8au,u,
+1r2,6vb,m,Masjid Jamek Al-Husna
+ahd,lf0,s,Surau
+928,jz5,s,Surau
+lwe,8l4,u,
+jhf,pz4,m,Masjid Jamek Kg Baru Bt 28
+wxy,dwg,s,Surau Taman Pelangi, Jementah.
+3wk,6jz,m,Masjid Jamek Kg Kenangan Tun Dr. Ismail (1)
+118h,m0q,u,
+1lq,746,s,Surau Nur Salam
+4rk,88h,u,
+xkh,e2z,u,
+m59,eoi,u,
+gzk,cyr,u,
+h81,duj,u,
+hgd,eh7,u,
+g25,gds,u,
+hke,i75,u,
+hw6,imj,u,
+hww,ji2,u,
+j8w,lkn,u,
+5iu,qi8,s,Surau
+37o,xch,s,Surau Al-Kautsar
+be2,kvx,m,Masjid Pekan Pagoh
+be0,kvw,m,
+12fd,sko,m,Masjid Bandar Putra
+3fw,bmv,m,Masjid Asshakirin
+41e,c3v,u,
+3ew,blz,m,
+40o,bko,m,
+4ss,9s5,u,
+61r,90s,u,
+6mo,8nw,u,
+2zw,9ju,m,
+dsg,1e4,m,Masjid Jamil Al-Falah
+290,k1y,m,
+2ta,bsl,s,Surau An-Nur MRSM Muar
+547,69j,s,Surau Nurul Yaqin
+ccp,d6,m,Masjid Kariah Kampung Parit Penghulu
+7fn,ab3,u,
+9gp,4bf,m,Masjid Jamek Al-Istiqamah
+zvx,zii,m,Masjid Jamek
+z2h,10ro,u,
+11qr,hiv,m,Masjid As-Syakirin UiTM Johor
+ks8,2th,m,Masjid Jamek Bandar Tangkak
+3xc,5ek,m,Surau Kubu Bentayan||Kubu Bentayan Mosque
+6jh,3xz,m,Masjid Jamek Parit Bunga
+5rw,3x0,s,Surau As Syakirin
+1kn,lxu,s,Surau Nurul Hidayah
+1ww,l3q,m,Masjid Jamek Irsyadiah
+28l,k1p,m,Masjid Jamek Air Hitam Batu 15
+12k1,os8,u,
+128l,ral,u,
+bu1,hw1,s,Surau
+bm9,hvn,s,Surau
+bmh,hu9,s,Surau
+bfz,hsb,s,Surau
+bi8,hr7,s,Surau
+bee,hxd,s,Surau
+t9i,yaq,m,Masjid Al-Hidayah
+bma,5n3,u,
+b8s,hmq,s,Surau
+28b,5jq,s,Surau Parit Perupuk
+3nu,837,m,Masjid Al-Munir
+69q,3cd,m,Masjid Jamek Al-Firdaus Tanjung Gading
+bwz,hov,s,Musolla
+bgh,hj0,s,Musolla
+u5y,xjh,m,
+lzw,4yn,m,Masjid An-Nur
+391,xuy,m,Masjid
+3zl,y3i,s,Surau Sri Murni
+7k,yhu,m,
+b8x,4s6,m,Masjid Jamek Sungai Mati
+lyf,3y1,m,Masjid Jamek Kampung Payamas
+cqj,6ha,u,
+bxo,5ek,u,
+cl9,66z,u,
+ab4,bpu,s,Surau
+2zt,64o,m,
+29l,4gh,u,
+3x3,4s4,m,Masjid Sultan Ismail
+4aa,4qb,s,Surau Kenangan Tanjong Agas Ledang
+3ks,4iu,m,Masjid Jamek Sultan Ibrahim
+4kt,7d1,m,
+d3r,jsd,s,Surau Kampung Tanggul Aur
+w9,7lu,u,
+fd4,ago,u,
+fqx,b73,u,
+g4h,bjp,m,Masjid Bukit Gambir
+7i4,1x9,m,Masjid Jamek At-Taqwa
+8tu,sa,u,
+c10,kmq,s,Surau
+3t1,80v,s,Surau

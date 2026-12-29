@@ -1,0 +1,68 @@
+mm7,1tr,m,Grande Mosquée
+kwk,mmx,u,
+ffo,5j2,m,Mosquée de Taïba
+tj5,9sl,u,
+7se,4c2,u,
+11l7,imp,u,
+qqi,yad,m,Grande Mosquée de Keur Madiabel
+8b8,5xj,u,
+75m,62r,u,
+m2b,ksg,u,
+m8d,11kk,u,
+2sl,lii,u,
+h7g,ctu,u,
+h3g,b1f,u,
+fvh,9q7,u,
+eyh,atu,u,
+f5m,bz9,u,
+hbe,9jp,u,
+hu7,8w6,u,
+f90,85s,u,
+e2k,cqj,u,
+emx,dn4,u,
+j1n,axw,m,Grandre Mosquée Pakala
+bvd,aqe,m,Grande Mosquee Keur Samba Guèye
+buk,dmt,m,Grande Mosquee Keur Aïp Ka
+a6r,b18,m,Grande Mosquee Keur Ali Gueye
+hjv,fl0,m,Grande Mosquee Ndiayéne Keur Momat Tiané
+ipm,elp,u,
+ied,fvk,u,
+loe,27m,u,
+t0j,a2h,m,Mosque
+te1,a14,u,
+ss2,a12,u,
+t9z,a6b,u,
+ta3,a75,u,
+syj,9uq,u,
+g51,xk7,m,Mosquée
+g5l,xl5,m,Grande Mosquée Médina Thiamène
+sp0,bx0,u,
+ibr,1m4,u,
+x88,cs7,u,
+vg8,fdy,u,
+r24,yj2,u,
+pi7,ndr,u,
+lwv,h42,u,
+mpf,g9h,m,Mosquée de Missira Aliou
+9ds,7q0,u,
+k99,k9b,u,
+iqv,pg8,u,
+kbo,r88,u,
+k4p,ta5,u,
+ieg,nlc,u,
+i68,1143,u,
+kjp,sm1,u,
+kvp,sxz,u,
+hcm,thz,u,
+dqu,t6m,u,
+tut,ywt,u,
+11vk,ybh,m,
+11mt,xsb,m,
+11m0,xzo,m,
+123j,vel,m,
+1178,vu7,m,
+111b,x4b,m,
+4ih,xaw,m,Mosque
+jo9,5jx,u,
+12i9,otw,u,
+1cq,yy1,m,Saba Mosque

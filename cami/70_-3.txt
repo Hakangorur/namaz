@@ -1,0 +1,105 @@
+mz4,2j4,m,Mosque El islah مسجد الإصلاح|مسجد الإصلاح|Mosque El islah
+kps,36l,m,mosque siga مسجد سيقا|مسجد سيقا|mosque Siga
+n6a,9c7,m,Mosquée Oubada Ben Essamit
+lyj,9na,u,
+mne,95u,u,
+n7z,95t,u,
+muv,7yk,u,
+4hf,5ni,u,djamaa kebir
+4tx,5b5,m,Masjid ouled el khouan
+34l,6li,u,
+3xr,5ag,u,
+4sl,4vz,u,
+4ce,586,u,
+57i,4wi,u,
+5ut,lak,u,
+4x8,so1,m,mosquée sidi benchiha
+4w3,s6r,u,
+5fp,s11,u,
+5ix,rsv,u,
+mao,rqu,m,Mosquée Sayid Ali|السيد علي
+m9p,rll,m,Mosquée El Aatik|مسجد العتيق
+mdb,rsq,m,Mosquée Ibn Badis|ابن بديس
+nee,qvb,m,Mosquée Abou Bakr As-Siddiq|مسجد أبو بكر الصديق
+m7t,rnl,u,Zaouia de Boudali|زاوية أبو دالي
+n9j,sjj,m,Mosquée Khalid Ibn El Walid|خالد ابن الوليد
+neg,sc0,m,Mosquée Emir Abdelkader|الامير عبد القادر
+jb2,ix9,u,
+j72,jnt,u,
+6m6,vfg,u,Sidi Ahmed Bou Zarzour
+u9u,vea,u,
+njt,oma,m,Mosquée Ibn Majah
+n4l,oqh,u,
+ng4,o11,m,مسجد القدس
+nrd,oz0,u,
+mtu,8qb,m,Mosquée Mouad ben Djabel
+o65,ru8,m,مسجد حي مصطفى مولاي
+naa,80f,m,Mosquée Hamza
+net,99u,m,Mosquée Sidi Boucif
+ne7,8uf,u,المدرسة
+nl8,afr,m,Mosquée El Feth
+m3n,8a1,m,Mosquée Essaada
+lyh,82r,u,
+mdg,7mq,m,جامع فاطمة الزهراء
+n2j,857,m,Mosquée Abou Moussa Al-Achaari
+n93,86g,u,Sidi Brik
+m9j,9l7,u,
+tye,v6s,m,Mosquée Abu Saeed|مسجد أبو سعيد
+u72,vgd,m,La Grande Mosquée|الجامع الكبير
+bek,3qg,m,Mosquée de Hadjrat El Gatt
+n9c,sje,m,Khalid Ibn El Walid
+ttn,uo0,m,Mosquée Bilal ibn Rabah
+104l,rz2,m,مسجد سعد بن أبي وقاص
+vvj,llj,u,
+xec,t1o,m,مسجد أنس بن مالك
+wal,ou6,m,مسجد تارقة
+8w,ggb,m,مسجد ابي بكر الصديق
+qv,43s,m,مسجد الصحابي عقبة بن نافع
+qq,43s,m,
+94p,g1x,u,
+2tz,jzz,u,
+no6,9yz,u,
+kd7,c7j,u,
+jqd,5pl,u,
+4h2,27,m,Mosquée de Gouassir
+3sx,a4r,u,
+3h2,9iy,u,
+4cq,4qx,u,
+528,4du,u,
+ihl,7d,m,Mosquée Sidi Hsaine|مسجد سيدي حسين
+muc,rtg,m,Mosquée Es-Sayida Khadidja|مسجد السيدة خديجة
+nl0,9ad,u,Le Wali Sidi Boucif مقام سيدي بوسيف
+mzd,96x,m,Mosquée bilal Ibn Rabah
+nob,r1s,m,Mosquée Oussama Ibn Zeïd
+nyn,rj4,m,Mosquée Cheïkh Mohamed Bedjaoui
+oax,spv,u,
+loh,ehh,u,
+mj3,blw,u,مقام سيدي الصافي
+n3i,8vm,m,مسجد عائشة ام المؤمنين
+124s,lo0,u,ضريح
+d8n,4b0,m,
+ney,10ct,m,مسجد الإمام الرازي
+mjk,sit,m,Mosquée Talha Ben Ubaydillah مسجد طلحة بن عبيد الله|مسجد طلحة بن عبيد الله
+nme,se7,u,
+mx2,ssu,u,École coranique
+mxp,reh,m,Mosquée de Sidi Saïd|مسجد سيدي سعيد
+nkk,s5u,m,Mosquée Ibrahim El Khalil
+nh3,rvq,m,Mosquée Abderrahmane Ibn Awf
+m8y,s8o,u,
+n45,ac6,u,
+n98,av6,u,
+p7y,u8j,m,Mosquée Khaled Ibn El Walid
+p7q,u75,u,
+pyh,u4r,m,Mosquée Abi Der El Ghifari
+pif,umu,m,Mosquée Anès Ibn Malek
+pmh,uyn,m,Mosquée en cours de construction
+q56,ux9,m,Mosquée Ibn Al-Araba
+to3,v68,m,Mosquée Asma ben Aboubakr Essedik
+oi5,s6e,m,Mosquée Abu Daoud Al-Ansari
+o85,rfa,m,Mosquée Omar Ibn El Khattab|مسجد عمر بن الخطاب
+mif,1vy,m,Mosquée Muadh ibn Jabal|مسجد معاذ بن جبل
+h2k,7gy,m,Mosquée Khaled Ibn El Walid|مسجد خالد بن الوليد
+hb4,7gm,m,Mosquée Emir Abdelkader|مسجد الأمير عبد القادر
+hgm,7u4,m,Mosquée Malek Ben El Baraa El Ansari|مسجد مالك بن البراء الأنصاري
+w1w,ot9,m,مسجد عبد الرحمن بن عوف
+10e8,nq9,m,مسجد الكرامة

@@ -1,0 +1,24 @@
+qca,85u,m,Masjid
+quj,jcs,m,Jamia Masjid Sathghatta
+7h1,tpg,u,
+qck,85w,m,Masjid
+w2s,1eb,m,Jamiya Masjid
+usz,9l0,m,Makkah Masjid
+qnd,5k8,m,Masjid-e-mehmood
+qhi,736,m,Masjid-e-umar
+qgv,5bl,m,Madeena Masjid
+q3h,3ts,m,Mecca Masjid
+pyv,73u,m,Masjid E Touhid
+otr,9b2,m,Moti Masjid
+o7g,898,m,Masjid E Bilal
+o5t,ahl,m,Masjid E Quba
+lwz,e5s,m,Jamia Masjid
+k51,6r7,m,Masjid-al- Adal
+hih,ind,m,Noorani Masjid
+gtl,44n,m,Jamiya Masjid
+g6r,9qw,m,Bilal Masjid
+ejh,h44,m,Jamia Masjid
+bwr,2mk,m,Jumma Masjid
+b0c,m1r,m,Jamia Masjid
+aih,oww,m,Madina Jamiya Masjid
+p95,8ew,m,Noorani Masjid

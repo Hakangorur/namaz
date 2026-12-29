@@ -1,0 +1,126 @@
+t5h,a2m,m,Mosquée
+t09,9p4,u,
+t3y,9su,m,Mosquée
+q1a,bnq,m,Mosquée
+tje,a2d,m,Mosquée Mouzdalifa
+tp4,9i4,m,Mosquée Centrale de Guema
+tk8,9xo,m,Mosquée à côté de place Idi
+tab,9n1,m,Mosquée
+qpc,33p,m,Mosquée
+qs9,4ap,m,Mosquée
+qgy,397,m,Mosquée
+q92,2z6,m,Mosquée
+qgd,34a,m,Mosquée
+qrw,349,m,Mosquée
+qp1,3j5,m,Mosquée
+tdv,bck,u,
+s0r,9s2,u,
+rv3,9zf,u,
+tj9,als,u,
+s4r,b6v,u,
+tep,ai5,u,
+s9o,b0d,u,
+rvv,9t4,u,
+rxy,9u2,u,
+sc1,auk,u,
+trd,azm,u,
+sts,a6p,u,
+t9z,b8h,u,
+s7g,aw6,m,Mosquée de Maryam et Adam
+rzm,9wu,u,
+t27,azi,u,
+sgg,az3,u,Bienfaiteur Dr Marzouk
+s3z,asi,u,
+spb,afg,u,
+sf7,apo,u,
+svu,axq,u,
+sgx,bbf,u,
+s56,9ro,m,Mosquée marché Zongo
+s35,b0v,m,Mosquée d'Iman Sadikou D. M.
+siy,av3,u,
+ru6,9ps,u,
+sn6,ara,u,
+svt,axo,u,
+sgs,b89,u,
+t7e,b15,u,
+s2w,and,u,
+s33,azg,m,Mosquée Centrale Nouveau Quartier
+rvd,af6,u,
+ozo,ayf,u,
+p4b,b80,u,
+pao,bah,m,Mosquée
+t8q,bg6,u,
+t44,9tl,m,Mosquée
+q0c,9te,u,
+qce,8yv,m,Grande mosquée de Kpébié
+qgp,966,m,
+qmd,8yo,u,
+r5j,8wa,u,
+qsd,5xm,u,
+o3t,7vi,u,
+121f,9m2,u,
+11rf,9qh,u,
+yeq,9n6,u,
+uru,99r,u,
+ol4,b3i,u,
+rku,apf,u,
+pf1,ae0,u,
+pe0,9mn,u,
+ol6,awe,u,
+prf,aqr,u,
+qh9,all,u,
+of6,bka,u,
+s3h,9nf,u,
+p7m,9b8,u,
+pmq,aqd,u,
+s1w,a9v,u,
+r94,9jy,u,
+oqu,aoj,u,
+ovj,bb7,u,
+qyw,94p,m,Mosquée Sabuyo
+ptz,bc9,m,Mosquée du Campus
+q9u,9bp,u,
+pwa,9ts,u,
+pue,ag2,u,
+t5h,a2i,u,
+r8b,a1t,u,
+swp,bdt,m,
+q5t,a1b,m,
+qc6,8yk,u,
+qcf,8yw,m,
+px0,9ik,m,
+p6a,akt,u,
+pyc,a0s,u,
+qgi,963,m,
+yji,itf,u,
+11az,lcv,m,Mosquée de Binassi
+xc2,ha1,u,
+v7o,e06,u,
+tqb,dl9,u,
+qiq,bwj,u,
+oir,bof,u,
+q9w,6v9,u,
+n9k,7fh,m,Mosquée de Béyarou
+n4u,734,u,
+h4c,4tn,u,
+pce,k5s,u,
+m9f,m0k,u,
+mm5,lw3,u,
+r2w,fv0,u,
+pg1,gzw,u,
+g91,l84,u,
+ccu,l8k,u,
+gnr,k6o,u,
+hwo,imq,u,
+i08,ion,u,
+hj9,j0g,u,
+4ky,m7l,u,
+57l,m8o,u,
+7qk,mkd,m,Mosquée de Lafia Boudo
+oy4,72a,m,Mosquée Centrale de Gah-Non
+7ao,pa6,u,
+p7l,11y0,u,
+gru,r3q,u,
+3nz,44q,u,
+z1,4ls,u,
+69g,5c,u,

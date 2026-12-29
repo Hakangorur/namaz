@@ -1,0 +1,49 @@
+dv0,1dh,m,
+joc,cmd,m,
+ciw,k2y,m,
+ciu,nd9,m,
+ef7,pqz,m,
+fqz,rr2,m,
+of5,11uh,m,
+wro,su1,m,
+wtq,su7,m,
+ylj,wlv,m,
+a9l,w02,m,
+oq1,ysh,m,
+qhs,10pr,m,
+122e,b6u,m,
+tnk,hpd,m,
+jcz,h74,m,
+afn,2un,m,
+bei,7g3,m,
+gar,7yt,m,
+mo0,6o3,m,
+v2c,dp7,m,Çongar Camii
+uu3,27l,m,
+jdt,epv,m,
+n8z,e5c,m,
+wr3,149,m,
+11g0,3k7,m,
+121s,8yf,m,
+p32,maq,m,Deliilyas Camii
+p2g,m12,m,Deliilyas Merkez Camii
+z93,cyl,m,
+zkp,cot,m,Hanlı Camii
+x11,ebo,m,Güney Saray Camii
+x7p,ecl,m,Güney 1. Camii
+eew,y0i,m,
+l51,j84,m,
+l28,jwt,m,
+liv,eca,m,
+qco,p7t,m,
+1137,g98,m,Kayadibi Camii
+4ws,lgz,m,Kaftangiyen Camii
+2av,fus,m,Taşlıgeçit Camii
+5na,52u,m,Küçükkazancık Camii
+5re,4nr,m,Kazancık Camii
+1ak,2lt,m,Yahyabey Camii
+kzg,jdy,m,Ahmet Ağa Camii, Altınyayla
+m0,r2m,m,Dikilitaş Camii
+50i,ld4,m,Kaftangiyen Camii
+7tj,ff7,m,Methiye Camii
+7zb,b3z,m,Pazarsu Camii

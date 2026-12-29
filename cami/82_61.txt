@@ -1,0 +1,84 @@
+5mb,t2z,m,Kuba Camii
+4vy,rot,m,Orhan Gazi Camii
+579,ww8,m,
+5hk,1089,m,Melenağzı Cami
+1uu,1271,m,Uğurlu Cami
+3ud,124l,m,Nazımbey Köyü Cami
+35t,11ib,m,
+3at,y9l,m,
+3or,w5h,m,
+6db,jc3,m,
+93n,al6,m,
+73k,581,m,
+78m,6g5,m,
+43e,9ns,m,
+2b4,7h0,m,
+p7,na3,m,
+n7,oaf,m,Kirazlı Camii
+50,oim,m,
+4r,o24,m,
+az,qpc,m,
+um,qfz,m,
+3q,t0k,m,
+6tx,6oo,m,
+3sv,ca6,m,
+1wc,u9q,m,
+59t,y29,m,Caferiye Toki Camii
+6xr,2ma,m,
+785,290,m,
+1qj,11p7,m,Uğurlu Köyü Yenimeze Mahallesi Cami
+bq,8kp,m,
+9p,9tx,m,
+5y,9lg,m,
+58k,sv9,m,Alandere Camii
+5tp,q0z,m,Huzur Camii
+3se,qgo,m,Karşı Mah Camii
+51v,yrw,m,Caferiye Camii
+5ro,r4q,m,Yalı Camii
+3yc,1hi,m,Bakırlı Köyü Camii
+7x8,f1a,m,Ulu Camii
+17w,wl6,m,
+47o,r2v,m,Kocaali Merkez Camii
+2w2,b35,m,
+77e,eoz,m,
+7il,dim,m,
+vw,hy,m,
+1z3,3zh,m,
+3tr,zw8,m,
+1vi,8h7,m,
+2mu,fmh,m,
+2q0,7dy,m,
+4sq,6ky,m,
+4yw,7h1,m,
+2jr,1q9,m,
+1ip,41d,m,
+14j,3i0,m,
+6zg,hwy,m,
+5h7,ncs,m,
+5hf,qvs,m,Büyükmelen Camii
+5ho,zwz,m,Melenağzı Köyü İskele Cami
+4qv,n46,m,
+5fc,lyg,m,
+3n5,r1f,m,
+3rr,quz,m,Yeni Mahalle Camii
+165,uqf,m,
+5ae,u9i,m,Hacı Yusuf Özgenç Camii
+6s4,e8n,m,
+6zl,fh8,m,Aziziye Camii
+666,kzv,m,
+5nw,pam,m,Fatih Camii
+7uy,pi,m,
+9bl,44p,m,
+9fp,bga,m,
+7ul,e35,m,
+7aa,gso,m,Şeyh Şamil Camii
+1bb,10yg,m,
+7mu,eh2,m,Osmanlı Camii
+3us,rga,m,
+7n8,g40,m,
+860,egs,m,
+75j,e3g,m,
+6th,ga4,m,
+829,ag5,m,
+7g8,a3x,m,
+7gw,ez7,m,Pazaryeri Camii

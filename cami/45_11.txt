@@ -1,0 +1,18 @@
+m8k,2b6,u,
+mcs,1qv,m,Mosquée El Atik;المسجد العتيق|المسجد العتيق|Masjid el Atik
+m6m,3bb,m,Mosquée Hamza ibn Abd al-Muttalib;مسجد حمزة بن عبد المطلب|مسجد سيدنا حمزة بن عبد المطلب صورو|Hamza Ibn Abdelmoutaleb Mosques Soro
+lo6,205,u,
+m9l,10p,u,
+mag,1zg,m,Mosquée Mouslim Ibn Al-Hajjaj;مسجد الحجاج بن مسلم|مسجد الحجاج بن مسلم سرسوف
+mo8,3cc,m,مسجد خديجة ام المؤمنين
+n41,292,m,Mosquée Muslim ibn al-Hajjaj
+m6p,3b9,m,
+m8n,2ay,m,
+mh4,1fu,m,Fatima Zahra;فاطمة الزهراء|مسجد فاطمة الزهراء تهقارت
+lyt,3wf,m,Moussa Aq Amstane;موسى أغ أمستان|مسجد موسى أق امستان صورو
+l7m,2ux,m,Mosquée El Badr;مسجد جامع بدر|مسجد جامع بدر
+mas,1zo,m,
+m5o,196,m,Mohamed Belkabir;محمد بلكبير|مسجد محمد بن لكبير
+l8n,1bi,m,Moussa Aq Amstane;موسى أغ أمستان|مسجد موسى أق أمستان صورو
+l9k,1km,m,Mosquée Es Salam;مسجد حي السلام|مسجد حي السلام
+ni3,11x5,m,

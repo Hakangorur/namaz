@@ -1,0 +1,49 @@
+a9i,m53,u,
+c5y,oea,m,Qoʻshchinor jome masjidi
+fal,v22,m,Uchtepa jome masjidi
+eok,ivq,m,Mustafo jome masjidi
+deq,gpd,m,Yangiobod jome masjidi
+b0b,puj,m,O'ratepalik jome masjidi
+bjd,pae,m,Nijonlik jome masjidi
+b9n,owv,m,Qassoblik jome masjidi
+7s9,smv,m,So'loqli jome masjidi
+8nl,owl,m,Xo'ja Nuriddin hoji jome masjidi
+7rg,10uu,m,Imom al-Buxoriy jome masjidi
+b8g,r05,m,Ravalliq jome masjidi
+bly,o30,m,Xavastlik jome masjidi
+b79,nms,m,Jizzaxlik jome masjidi
+7u3,l6n,m,Jilli-g'ulli jome masjidi
+4i1,t1b,m,Nu'mon Ibn Sobit jome masjidi
+agt,sax,m,Toqchilik jome masjidi
+c34,qd1,m,Nabijon jome masjidi
+d1k,oqn,m,Masjid
+ede,smo,m,Mulla Olim jome masjidi
+71b,q26,m,Imomtepa jome masjidi
+ahg,rr0,m,jom'e masjid
+4k0,tyr,m,Hazrati Bilol jome masjidi
+86c,wbp,m,To'ptolobod jome masjidi
+1md,11vv,m,Nonisangil jome masjidi
+i64,z34,u,
+i6e,z23,m,Navbahor jome masjidi
+jo0,sdy,m,Samarqandquduq jome masjid
+x57,zq5,m,Qoramirzo ota jome masjidi
+tnh,orl,m,Umar ibn Xattob jome masjidi
+pa0,sto,m,Siroj jome masjidi
+10c0,lqi,m,Ar-Rauf jome masjidi
+9gd,pvr,m,Imom Buxoriy jome masjidi
+800,rp2,m,Qaliya jome masjidi
+aas,qui,m,Yakkaqayrag'och jome masjidi
+7oi,qvh,m,Usmon hoji jome masjid
+dk6,ouc,m,Yakkatut jome masjidi
+cty,np3,m,Imom A'zam jome masjidi
+6v7,qpz,m,Said Muxammad o‘g‘li Qudratxon jome masjidi
+6ng,t3z,m,Olmachi jome masjidi
+9uk,u9l,m,Qangli jome masjidi
+d4t,s1i,m,Qo'shbarmoq jome masjidi
+80e,rpb,u,
+8nl,owg,u,
+1296,t3w,m,Rahmon jome masjidi
+7z,6vj,m,Nuril Islom jome masjidi||Cathedral Mosque of Nuril Islom
+okr,zzw,m,Hidoyat jome masjidi
+bga,k8j,m,Sharilloq jome masjidi
+us6,vnn,m,Ismoil al-Buxoriy jome masjidi

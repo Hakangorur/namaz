@@ -1,0 +1,21 @@
+11fu,h1x,m,مسجد البريقة الجديد
+11b1,hm1,m,مسجد البريقة الكبير||Brega Big Mosque
+10xd,ht9,m,مسجد المثابة||Mosque
+10m3,h2s,m,مسجد حي الزعالي||Mosque
+11al,i3l,m,مسجد
+oor,d8r,m,مسجد
+r1a,1wh,u,
+pxc,t48,u,
+qs4,tsh,u,
+u2l,nmw,u,
+twc,985,u,
+p75,eqw,u,
+p5g,cup,u,
+ogv,br7,u,
+u67,9hd,m,مسجد البريقة القديمة|جامع لبريقه القديمه
+11hm,xet,m,مسجد الاربعين
+v2i,bl6,m,مسجد النوفليه
+vp1,d2t,m,مسجد
+10m6,h2i,u,
+vvr,atr,m,مسجد الثانية
+vba,5qe,m,مسجد الاولي - أبو ذر الغفاري|مسجد الاولي|Mosque

@@ -1,0 +1,9 @@
+taa,54x,m,Jama Masjid
+vcg,692,m,Al City Masjid
+ucs,5kt,u,BARCHI BAHADUR GRAVE
+wux,5wj,u,
+vcm,68v,m,Al City Masjid
+vft,5k3,m,Jama Masjid
+uot,5ll,m,MAHMOUD MOSQUE
+unx,5k4,m,DARGAH HAZRAT MASOOM MOSQUE
+unv,5l0,m,MOSQUE DARGAH HAZRAT MASOOM MIYAN RAHMATULLAH TALA ALIAH

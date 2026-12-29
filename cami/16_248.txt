@@ -1,0 +1,118 @@
+gj0,hjm,m,Masjid Al-Nur
+kn7,k0t,m,
+554,4vc,m,Masjid Tagaloan 1
+4fy,6ai,m,Masjid Nur ul Udha
+592,5sm,u,
+4bi,5og,u,
+6nz,4z1,m,Sitio Mapantao Masjid
+7yf,58q,u,
+4k2,6qm,m,Masjid Kapepeteda
+5m5,4x5,m,Sitio Tagalunan Masjid
+6b8,4xb,m,Sitio Quarry Masjid
+60g,4tb,m,Sitio Poblacion Masjid
+fgc,f2f,m,Mosque Fuentes
+27,l23,m,Masjid Abu Bak'r As-Siddiq
+j07,l1k,u,
+j1u,ktc,m,
+ekt,dd9,u,
+j5c,it3,m,Masjid Musa
+iwv,itp,m,Ramadan Mosque
+krt,mfo,m,Nor Masjid
+kkf,mer,m,Halal Masjid
+iaw,ob4,m,
+i4a,oe4,u,
+hu0,p6t,u,
+h6g,nxd,u,
+iwz,nsz,m,Samporna Masjid
+ixd,nx7,m,Pugaan Masjid
+im0,o6d,m,Masjid Abdul Racman
+jom,kz2,m,Ramko Cabaro Daringding Masjid
+jrj,ksj,m,Taguluan Masjid
+j3x,on3,u,
+jht,knh,u,
+z9,lnu,m,Al-Rashid Masjid
+yw,lvm,m,Masjid Omar Al-Farouk
+1h,mmj,m,Marawi Grand Mosque
+90v,c28,m,
+5jn,d6x,m,
+2ne,awr,m,
+fp,jnh,m,
+uf,l6q,m,Masjid Rahman
+gek,hih,m,
+a3i,g6f,m,
+992,gxj,m,
+8r4,h8w,m,
+863,hop,m,
+7rh,icj,m,
+52m,k3p,m,
+4lk,kdt,m,
+2zj,kqc,m,
+1br,l33,m,
+1f2,lah,m,
+2c6,icy,m,
+36b,kvc,m,
+29x,ktz,m,
+1o2,ke0,m,
+1sx,kbv,m,
+9e0,gu8,m,
+9jm,gq5,m,
+308,hkm,m,
+2s7,jqt,m,
+1ir,j0k,m,
+1pu,go7,m,
+17h,h5l,m,
+ae,erd,m,
+jt,pam,m,
+9i,pwf,m,
+1f,q2l,m,
+1,qbu,m,
+66h,vej,m,
+69q,ut1,m,
+75o,tlh,m,
+4sy,ruz,m,
+2nx,pmy,m,
+2rw,ptp,m,
+46k,rla,m,
+31g,rd3,m,
+3it,rly,m,
+4bg,qk9,m,
+2rg,q96,m,
+cn,on9,m,
+f8,oth,m,
+hf,o7l,m,
+1wn,o74,m,
+1xh,o6j,m,
+1b8,njq,m,
+1h9,nxn,m,
+202,nq9,m,
+2gx,mf8,m,
+2vg,p11,m,
+240,ol6,m,
+298,ojy,m,
+2xw,mnr,m,
+3sh,m7v,m,
+44w,lg1,m,
+dru,flw,m,
+wyd,mcu,m,Mosque
+7w,mjv,u,
+6hf,jdd,m,
+gej,hrb,m,Masjid Sultan Omar Dianalan
+xf,m08,m,JMM Matampay Masjid
+20,muo,m,
+cu,n3d,m,
+8g,nr1,m,
+3a,oeb,m,
+jn,mit,m,
+ni,k50,m,
+2oa,krs,m,
+8i3,hdd,m,
+1q,m5c,m,Hadrat Umar Al Farooq Masjid
+1hz,nm2,m,
+j0,mzi,m,
+69i,w3f,m,
+278,lo8,m,
+ier,o83,u,
+jrt,kwc,m,Lower Cabaro Masjid
+61t,ham,m,
+8qu,gqr,m,
+1dk,l02,m,

@@ -1,0 +1,5 @@
+c99,12gp,m,Masjid Desa
+m1h,6sq,m,Masjid Al-Iqra Matanga
+m7l,6l3,u,
+m8f,78p,u,
+vnt,3o,m,Masjid At Taqwa

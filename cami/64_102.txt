@@ -1,0 +1,99 @@
+m0t,o4d,m,مسجد ابوالفضل
+nat,u5e,m,مسجد حضرت ولیعصر
+f9b,12bj,m,مسجد صاحب الزمان||mosque saheb al-zaman
+tlu,t7g,m,مسجد الرضا
+f5e,11oa,m,مسجد امام رضا ع||Mosque Emam Reza
+1209,va2,u,
+vpa,aky,m,مسجد امام سجاد
+u0i,tlf,u,
+rgv,t16,m,مسجد جامع
+re9,tnf,m,مسجد باب الحوائج
+ejv,12de,m,مسجد امام حسن مجتبی (ع)
+xko,6l2,u,حسینیه ولیعصر
+vli,ajy,u,
+u1g,tgn,m,مسجد الزهرا
+ux4,tyl,m,مسجد النبی(ص)
+uwu,tvq,u,حسینیه حضرت ابوالفضل بختیاری ها
+t05,t6t,u,نمازخانه
+txu,naq,u,
+tkp,t6z,u,حسینیه
+tfq,jj8,m,مسجد
+abb,dze,m,مسجد مهدیه
+a7y,dpn,m,مسجد صاحب الزمان
+a3i,e0d,m,مسجد جامع
+a74,dqy,m,مسجد صاحب الزمان
+a71,ebc,m,مسجد امام حسین
+ss9,vdp,m,مسجد حضرت ولی عصر(عج)
+xvo,5xo,u,حسینیه
+xvt,5x5,m,مسجد
+lp6,xrd,m,مسجد حمل و نقل توکا
+qou,yg9,m,مسجد جامع
+u6e,q8k,m,مسجد جامع چمگردان
+u4p,q38,m,مسجد موسی ابن جعفر
+ub3,pnx,m,مسجد امیرالمومنین
+u5r,qlh,m,مسجد فاطمیه
+syr,ont,m,مسجد امام حسین
+11kb,v4i,u,حسینیه خوزستانی ها||Hosseinieh KhoozestaniHa
+114c,waj,s,نمازخانه||Prayer room
+114v,vy0,u,هئت چهارده معصوم
+sou,11lz,u,حجت ابن الحسن العسگری
+rs4,114u,m,مسجد صاحب الزمان
+10k6,10x2,u,حسینیه شهدای اشترجان
+quf,9ve,m,مسجد امام حسین (ع) روستای حاجت آقا
+yl,fpv,u,گلزار شهدا
+oi,fy3,u,
+102,fr7,u,آرامگاه ضرغام السلطنه
+sr1,zar,m,مسجد جامع بداغ‌آباد
+rxg,zac,m,مسجد جواد الائمه (ع)
+vo9,akd,u,مجموعه فرهنگی مذهبی هیت چهارده معصوم
+svn,enx,u,
+ek7,12dm,m,
+tem,ejw,u,
+f98,12bl,m,مسجد جامع شهر
+t1p,o67,u,مصلای قدیم||Mosala
+s1o,cyl,u,آرامستان
+u0g,sdy,m,مسجد مصلی زرین شهر
+ttr,suu,m,مسجد صاحب الزمان
+tu8,ts6,m,مسجد جامع
+tpg,tj4,m,مسجد امیرالمومنین
+uhl,t4s,m,مسجد امام موسی کاظم
+uct,tku,m,مسجد اعظم زرین شهر
+tit,tzk,m,مسجد صباحی
+twh,thg,m,مسجد امام حسن
+u42,t9i,m,مسجد امام جعفر صادق
+unh,s5j,u,
+u98,tyx,m,مسجد
+u40,tu1,m,مسجد امام حسین
+u00,shr,u,حسینیه
+tgw,szh,m,مسجد قائم آل محمد
+tcp,o2b,m,مسجد اعظم
+ue1,si7,m,مسجد امام محمد باقر
+u1j,qdp,m,مسجد صاحب الزمان
+4d1,bye,u,
+aed,e4o,u,حسینیه ابالفضل
+p9s,127o,m,مسجد امام حسن (ع)
+120f,vaa,m,مسجد امام رضا||Imam Reza Mosque
+128w,vmh,m,مسجد النبی||Al-Nabi Mosque
+11s5,uu3,m,مسجد الشهداء||Javad Alaemah Mosque
+127l,ul9,m,مسجد امام حسن عسکری||Imam Hasan Askari Mosque
+110t,tqw,m,مسجد صاحب الزمان
+11u2,u6z,m,مسجد امام موسی کاظم||Imam Musa Kazem Mosque
+10zk,uqj,m,مسجد امام صادق||Imam Sadiq Mosque
+11cr,ufs,m,مسجد امام محمد باقر||Mosque Imam Mohammad Baqir
+11dq,u1u,m,مسجد امام هادی||Imam Hadi Mosque
+11zg,vwt,m,مسجد امام خمینی
+11ff,vci,m,مسجد آیت الله بروجردی||Ayatollah Boroujerdi mosque
+1251,xiv,m,مسجد امام حسن عسکری||Imam Hasan Askari Mosque
+11zg,wgt,m,مسجد امیر المومنین
+11lv,wi5,m,مسجد امام حسین||Imam Hussein Mosque
+111u,vcq,m,مسجد امام حسن مجتبی||Mosque Imam Hasan Mojtaba
+qao,f3e,u,حسینیه چرمهین
+11qs,yeu,m,مسجد النبی||Masjed Al Nabi
+123p,y3t,m,مسجد قائم ایمان شهر
+1258,xyg,m,مسجد جامع||Masjed Jame
+10q7,10z3,m,مسجد جامع اشترجان
+10oi,10ri,m,مسجد حجت بن الحسن
+fs9,ccu,m,
+spw,zd2,m,مسجد موسی بن جعفر
+szm,z96,u,حسینیه شهدای بداغ آباد
+vxk,ok9,u,

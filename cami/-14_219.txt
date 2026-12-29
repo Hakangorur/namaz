@@ -1,0 +1,77 @@
+4uz,aa9,m,Masjid Al-Auliya' Ngalian
+4xd,a23,s,Mushola Al Hidayah
+2b1,sv6,s,Musholla Subah
+1kt,11g8,m,Masjid Baitut Taqwa
+17z,11nz,m,Masjid Al-Muttaqin
+5p4,zuf,m,Masjid An-Nahl KITB
+13z,1202,m,Masjid Sabilul Muhtadin
+1lo,11p8,m,Masjid Baitul Muttaqin
+7en,29j,m,Masjid Annur Purwoharjo
+7ol,2k9,s,Musholla Nurul Hidayah
+709,21o,m,Masjid Jami Al Hidayah
+9hq,130,m,Masjid At-Taqwa Kebagusan
+747,1tv,m,Masjid Ash Shofa
+3jt,ble,m,Masjid Baitul Makmur
+7gw,f9j,m,Masjid Al Fairus
+47i,blz,m,Masjid attaqwa
+72b,fep,s,Musholla Mangga
+73h,far,u,KETITAN Gate
+1y5,bnc,m,Masjid Sidodadi
+21r,blq,s,Mushola Nurul Huda
+24b,bmi,m,Masjid Baitul Izzah
+7dy,fef,s,Musholla Segodalem
+3mw,bj1,m,Masjid Cangkring
+8fh,dvc,m,Masjid SD Islam
+7z7,c8s,m,
+27m,85l,s,Musala SPBU Pertamina
+6qk,gtl,u,MASJID SHOLLU
+6mu,gr7,s,Mushola Al-Hikmah
+6iv,goj,m,Masjid Al Falah
+81m,ckc,m,
+7zr,cfe,m,Masjid Al Amin
+8gm,3b6,m,Masjid Nurul Huda
+54d,gn4,s,Musholla Berlian Lebo
+28k,t3l,m,Masjid Subulussalam
+74p,hp2,m,Masjid Agung Darul Muttaqin Batang
+273,sq0,m,Masjid Nurut Taqwa Subah
+1tk,tze,m,
+8vm,cji,u,
+3qb,ux4,s,Mushola At Taqwa
+3ug,uq3,m,Masjid Jami' Darussalam
+6lx,1cr,m,
+6ea,xip,m,Masjid Miftachul Huda
+76s,d70,u,
+8gv,dim,m,Masjid Agung Kauman Pekalongan
+46y,bl5,m,Masjid Attaqwa
+6wi,me0,u,
+9ci,diq,m,Masjid Al-Ikhlas
+52c,8d0,u,
+80m,91o,m,
+86d,9gk,u,
+805,8y7,s,Musala Nurul Iman
+8yd,9sv,u,
+9c1,8yn,u,
+2zp,baf,m,Masjid Podo
+6o,11hx,u,
+fu,11ub,u,
+1gc,vcn,m,Masjid Jami' Baitussalam
+rz,ld1,u,
+1sr,bl6,s,Mushola Kranji Timur
+2gk,bs7,m,Masjid Islamic Center
+42f,bjs,m,Masjid Istiqomah
+93r,cxc,m,Masjid Al-Ihsan
+3my,biw,m,Masjid Cangkring
+3jr,blp,m,Masjid Baitul Makmur
+3y7,usj,s,Mushola Darussaid
+3p4,q02,m,
+3xq,um7,s,Mushola Darul Fallah
+651,s29,m,
+710,i08,m,
+6yc,hpp,s,Musala Kantor Bupati Batang
+67b,hap,m,Masjid Baitul Muttaqin
+33o,r0y,m,Masjid Baiturrohim
+43u,vzz,m,Masjid Jami' Nurul Huda
+3pb,un9,s,Mushola Darussholihin
+80m,9ls,m,
+8m7,d16,m,
+5m3,kc6,m,

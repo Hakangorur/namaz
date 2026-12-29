@@ -1,0 +1,207 @@
+ydy,c5,m,Darou Alpha Mosque
+ll8,782,u,
+lfw,7ek,u,
+lj1,6wr,u,
+bj4,vx2,m,Mosquée de SESSENE
+zx4,ly4,u,
+kgp,8hr,u,
+nt4,6ad,m,Mosquée Keurikao
+nmp,69h,m,Mosquée Takhikao
+yk6,dec,u,
+zfc,ems,u,
+n19,5j9,u,
+ysc,ecx,m,Khalifa Ababacar Sy
+zce,es6,m,mosquée quartier arafat
+kdf,nv4,u,
+kdq,o2v,u,
+kd6,nfj,u,
+kpx,nnn,u,
+kn9,n1g,u,
+kkq,nam,u,
+100u,eis,u,
+kkn,nfh,u,
+kh5,nlz,u,
+kov,o5e,u,
+n2o,5e0,u,
+kdy,ojb,u,
+krj,og0,u,
+kd5,o9z,u,
+kkx,oad,u,
+lp4,595,u,
+ylx,di9,m,Mosquée Arafat
+gj6,90c,u,
+mm1,5zk,u,
+hce,xqd,u,
+uip,v1i,u,
+kjl,j83,u,
+k78,bl2,u,
+kax,e6e,u,
+j1y,s6z,u,
+owz,ei0,m,Mosquée Bangadj
+o8a,pzu,m,
+o9s,pwz,m,
+ml3,rsc,m,
+n2d,oa4,m,Mosquée Thila Ounte
+ook,pj0,m,
+p3w,o91,m,
+ils,p56,m,|مسجد جامع
+kkc,7ga,m,
+k9s,7fi,m,
+ksx,6z3,m,
+khz,70u,m,
+kfc,7pn,m,
+kqm,7bx,m,
+mwv,7u1,m,
+lb4,7ui,m,
+mnu,6sk,m,
+mcz,746,m,
+lvn,79o,m,
+lst,6r3,m,Grande Mosquée Diamaguene
+l4v,7nh,m,Grande Mosquée de Niamzatt
+lmh,7dk,m,
+ob0,5sd,m,
+o1c,5yl,m,
+o4l,631,m,
+nur,5cr,m,
+ngf,4no,m,
+k9d,4w6,m,
+kru,3o0,m,
+kk6,586,m,
+l6z,3dl,m,Mosquée Aïcha Oumout Mouminina Thiès chez maman
+keu,4bb,m,
+kt1,579,m,Masdjidu Rassoul PA1
+l9d,43o,m,
+l8m,4g9,m,
+je3,3mf,m,
+l8h,3cf,m,Mosquée de Thiès à côté de boutique alimentation
+ku7,3de,m,
+kfg,42t,m,
+k47,4b6,m,
+kgz,4o7,m,
+kxz,61s,m,
+kn4,62e,m,
+k1p,6u3,m,
+jj6,4v5,m,
+j9g,5xk,m,
+li6,4qu,m,
+lm1,5qd,m,
+kqz,34a,m,Mosquée et école Abou Darda رضي الله عنه
+10zi,yha,u,
+w1s,yr1,u,
+xed,yoe,u,
+111f,10f6,u,
+yv1,enr,m,mosquée thiande
+ud1,bec,u,
+rqf,act,m,
+tqg,d0s,u,
+ut6,ad4,u,
+w9a,d7g,u,
+ml0,2pa,m,
+kud,3vc,m,
+m74,5oz,u,
+m9i,533,u,
+m9f,64q,m,Mosquée Moussanté
+yx6,eh2,m,Grande Mosquée de Tivaouane
+kx3,4ik,m,Mosquée Mouride Mbour2
+lng,4ut,m,Mosquée Niakhaté
+lhp,4m1,m,Mosquée Citée Ousmane Ngom
+l05,3zc,m,
+l1h,3kg,m,
+lf2,3yf,m,
+mh6,5v5,u,
+l95,4y5,m,Mosquée pa Abou Dia
+krw,4sj,u,
+kr4,4s2,u,
+z9j,du8,m,Mosquée des HlM
+nf6,4va,u,HLM Thialy
+lw3,5of,u,
+kmt,5gi,m,Mosquée Ar Rahmaan
+kmu,5ge,m,
+ksy,5m0,m,
+xyp,dbc,m,
+ykz,dxq,u,
+yft,don,m,Mosquée de Djedah
+yp7,e2j,m,Mosquée de Ndoutt
+ybt,dqh,m,Mosquée de Keur Matar
+ly5,6lu,m,2eme Mosquée Diamaguene
+ysb,ede,u,Mausolé Serigne Babacar Sy
+ll8,6xd,m,
+m1w,61n,u,Mausolée Abdoulaye Yakhine Diop
+yg5,e16,m,Mosquée Renaissance
+xsm,dix,m,Mosquée de Pam
+xse,dlz,m,Mosquée de Pam
+ygz,esp,u,
+ktc,ewz,m,Mosquée de Tiénaba
+mok,5b5,m,Grande Mosquée HLM 10eme
+lu8,5hx,u,
+t2d,nh7,u,
+xic,g52,m,
+y66,elb,m,Mosquée de Lansarr
+yoz,ect,m,Mosquée Serigne El hadji Malick Sy Maodo
+1027,d7b,m,
+110n,c8f,m,
+10j0,aw7,u,
+yvv,dtl,m,Mosquée de Keur Mass
+m5u,6rd,u,
+jic,rb3,u,
+k4h,nm9,u,
+kdj,fr8,m,
+kfa,gma,m,
+840,a5n,u,
+6ci,acm,u,
+51z,8we,u,
+1vg,8po,u,
+ft9,7fx,u,
+dib,8uj,u,
+dw2,ccs,u,
+b49,bpy,u,
+z1w,wm2,u,
+f81,zz5,u,
+11t3,qcx,m,
+rrk,8q6,m,
+noc,783,m,
+yyb,d9o,m,Mosquée de Tamba
+m7p,tg1,m,
+iia,cs7,u,
+kan,dlv,m,Mosquée de Touba Guèye
+k6f,e2o,m,Mosquée de Keur Maguèye Ndaw
+lc5,eou,m,Mosquée de Khaye
+hzz,v5r,m,Mosquée de Darou S. Faye
+g5y,ska,m,Mosquée de Parar
+iow,tlt,m,Mosquée de Kaba Fandène
+ii2,tfe,m,Mosquée de Kaba Diak
+yzh,eyp,m,Mosquée des Cités Serigne Mansour Sy
+y1s,ed8,m,
+zsb,ejq,m,Cité Daara J
+zy7,ev3,m,
+z8d,ei0,u,
+ylx,di9,m,
+z8v,f1h,u,
+yaz,e83,m,
+za5,d2g,m,Mosquée Ibadou
+zi4,ehx,u,
+yr9,eeo,m,Mosquée des femmes
+kxj,5fb,m,Mosquée Parcelles Assainies 2
+owe,5ns,m,Masjidul Quba
+gr2,k4o,u,
+juk,wic,u,
+kxg,4hf,u,Ecole coranique Moquée Mouride Mbour2
+kw4,80q,m,Mosquée de Peyckouk
+2bu,2s8,u,
+etu,4g9,m,
+g8w,7aq,m,
+hce,xqe,m,
+kjj,j82,m,
+k77,bl1,m,
+bo3,1ws,u,
+lsw,txl,m,
+mdr,tc8,m,
+cpk,v2n,m,
+ibt,w93,m,
+llk,yh4,m,
+i2s,uah,m,
+enm,122w,m,
+gba,12kl,m,
+b75,vuf,m,MOSQUEE
+m5w,69p,m,
+n81,4m8,m,Mosquée Aya Seck

@@ -1,0 +1,140 @@
+xod,iun,u,
+y22,iy0,u,
+xex,if4,u,
+x9f,i2c,u,
+xm7,id2,u,
+xxi,iu4,u,
+y9w,itk,u,
+xnf,i45,u,
+xk2,huu,u,
+x4o,hr4,u,
+whd,h33,u,
+wj8,hr4,u,
+wvs,hz0,u,
+w96,gu8,u,
+vj3,jju,u,
+vbh,j5j,u,
+vcz,iy6,u,
+utu,j0r,u,
+u95,jbr,u,
+vqd,hwd,u,
+veq,g84,u,
+vlh,fzp,u,
+wcl,g2c,u,
+wp8,eok,u,
+wyk,bq3,u,
+wm0,f6l,u,
+txs,ia5,u,
+tpw,hxx,u,
+sr4,jin,u,
+tgz,jpn,u,
+tnh,jjy,u,
+qwg,j50,u,
+p2d,jnp,u,
+pkp,jny,u,
+nn3,kbj,u,
+o9y,k2x,u,
+oob,k2d,u,
+w81,4is,m,Masjid Jami' Uraso
+vdo,459,m,Masjid Nurul Yaqin
+vqk,5v8,m,Masjid Tede
+xxc,7b8,m,Masjid Bonglo
+zv9,934,u,
+t86,22g,m,Masjid Nurul Amin Rantebua
+tdk,4zt,m,Masjid Nurul Jihad Dampan
+qq4,3ww,m,Masjid Tambuanan
+twr,128,m,Masjid Nurul Hikmah
+ti0,v3,m,Masjid Nurul Arrashif Karangan
+rm0,6s,m,Masjid Quba Baladatu Mongsia
+nk7,2tj,m,Masjid Raya Nurul Jihad
+m8o,4ab,u,
+jmg,3iy,m,Masjid Kumila'
+jpf,476,m,Masjid Tabuan
+k52,5ht,u,
+jir,5x9,u,
+ij0,6wc,m,Masjid Lange
+frh,85r,u,
+wr2,hb3,u,
+mjk,33b,u,
+lk0,39u,u,
+m6v,10l,u,
+vwo,iiw,u,
+164,t33,u,
+158,sii,u,
+3cb,s7y,u,
+vbb,iek,u,
+zu0,grv,u,
+zgx,gs9,m,Masjid Graha Jannah
+zzv,gtg,m,Masjid An Nur
+1014,h3w,u,
+106i,gk4,m,Masjid Besar Nurussa'adah
+xa7,hvy,u,
+11z7,fsg,u,
+vbj,j5j,u,
+vj3,jjt,u,
+wvt,hyx,u,
+11yw,fer,m,Masjid Asy Syura
+11lz,for,m,Masjid Muchtarul Khair
+11ab,g08,m,Masjid Nurul Yasin Babul Khair Binturu
+10zz,fst,m,Masjid Fastabiqul Khairat
+zpg,gfv,u,
+1015,gxt,m,Masjid Al Salleang
+108b,djx,u,
+107h,9r5,m,Masjid Al Ikhlas Babaq
+10qv,c1b,u,
+10m4,cwc,u,
+yl2,gu1,m,Masjid Nurul Yaqin
+vkf,i50,u,
+xfi,i3o,u,
+2gn,sem,u,
+758,tah,u,
+10ko,fhg,m,
+9ne,s9i,m,Masjid Al Muhajirin
+a01,s9a,u,
+abt,s1i,m,Masjid Nurul Yaqin
+1sh,sdh,m,Mesjid Raya Murante
+1uz,ste,m,Mesjid Babussa'dah
+12it,etz,u,
+12fw,ex5,u,
+12i7,fl2,u,
+kgx,nkt,u,
+lb3,ogd,u,
+iep,q3g,u,
+s0,qxh,u,
+7a7,slr,u,
+6n6,sow,m,Masjid Al Qashash
+7wp,si9,u,
+948,scs,m,Masjid Raya Al Ishlah
+min,p6y,u,
+m0u,p1a,u,
+94y,so0,u,
+8xq,swy,u,
+8me,syi,u,
+7p7,sjz,u,
+6fo,std,u,
+5o0,t03,u,
+8kc,sgi,u,
+8vq,sdf,m,Masjid Nurul Iman
+c0w,o1b,u,
+8sz,ptu,u,
+8zh,pc0,u,
+bat,oup,u,
+ak1,oew,u,
+ass,ojq,u,
+axj,om0,m,Mesjid Nurul Huda Jambu
+9ur,o5w,u,
+95b,orl,u,
+vzi,ind,u,
+98w,rze,u,
+11hx,g6v,u,
+8aw,sbw,m,Masjid Agung
+89y,sb3,m,
+8bw,sco,m,
+10i2,gac,u,
+9ce,nii,u,
+9h7,o4i,m,
+9k8,o3z,m,
+9po,obn,m,
+12ac,f32,u,
+121j,ei9,u,
+10qz,gps,u,

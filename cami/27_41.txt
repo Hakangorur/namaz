@@ -1,0 +1,8 @@
+pv0,p16,m,Masjid Al-Rahmane
+p9p,otl,m,Grand Mosqué Al-Atiq المسجد الكبير العتيق|المسجد الكبير العتيق
+puv,os7,m,Mosquée d'Abéché مسجد أبشي|مسجد أبشي
+oxy,nm6,m,Mosquée de l'Université مسجد الجامعة|مسجد الجامعة
+oj1,pr3,m,Mosquée مسجد|مسجد
+qdz,prv,m,Mosquée Al-Rahman مسجد الرحمن|مسجد الرحمن
+q75,prz,m,Mosquée Goni Ibrahim مسجد غوني إبراهيم|مسجد غوني إبراهيم
+q5z,pmb,m,Mosquée de l'Aïd مسجد العيد|مسجد العيد

@@ -1,0 +1,26 @@
+iuy,12el,m,İncirci Mahallesi Camii
+hne,x7r,m,Uğurlubağ Hayırseverler Camii
+nqr,xs2,m,Kazancı Mahallesi Camii
+sdw,9jy,m,Mansurlıu İndresi Camii
+tx8,9ex,m,Mansurlu Mahallesi Camii
+df2,l3h,m,Yanalerik Mahallesi Camii
+7ct,9fb,m,Gökgöz Mahallesi Camii
+3b7,ae9,m,Eseler Camii
+3ss,ehe,m,Karapınar Camii
+3xl,933,m,Akdam Mahallesi Camii
+65p,p5e,m,Düzağaç Mahallesi Camii
+hjd,10lc,m,Kaşaltı Mahllesi Camii
+o59,64u,m,Burhaniye Mahallesi Camii
+pk8,6m7,m,Burhaniye Ademi Camii
+thd,3c,m,Çavdaruşağı Mahallesi Camii
+veu,1lj,m,Yeşilköy Mahallesi Camii
+vuy,1b8,m,Çağlalık Camii
+ywc,2v6,m,Koyuncu Camii
+ytu,2oe,m,Delialiuşağı Mahallesi Camii
+4u,rv5,m,Ayıcık Hacı Ali Kılıçkaya Cami
+kq0,11i8,m,Kaznacı Mahallesi Camii
+9pf,qvs,m,Horzum Yaylası Merkez Camii
+ya,gcr,m,Kızıllar Mahallesi Camii
+11bb,xg,m,Avlağa Mahallesi Camii
+1tl,fl2,m,Kızıllar Mahallesi Camii
+o7s,vwa,m,İslam Mahallesi Merkez Camii

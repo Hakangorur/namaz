@@ -1,0 +1,29 @@
+pxm,re2,m,مسجد
+q6g,xh0,u,حسینیه عاشقان ثارالله
+wh4,5ic,m,مسجد صالح آخوند|جامع مرحوم صالح آخوند|Salih Akhund Mosque
+pw9,wrh,u,
+qax,woh,u,سقاخانه میدان عباسعلی
+12eq,z0y,u,
+11ak,nkd,m,مسجد پسلق ایشان||Posalaq Ishan Mosque
+11kq,ngl,u,
+ydc,evd,u,زیارتگاه بهاالدین نقش بندی
+qdg,wpz,m,مسجد گلشن
+qmt,wvu,m,مسجد امام حسن عسگری
+qf6,x82,m,مسجد جامع گرگان
+pan,z1m,m,مسجد قدس گلشهر
+qih,wn4,m,مسجد المهدی
+oxh,xtv,m,مسجد علی ابن ابیطالب
+qkg,ybu,m,مسجد امام اعظم
+pyd,sor,u,محمد رسول الله
+12am,yhm,m,مسجد محمد رسول الله
+v2g,5nl,m,مسجد قبا
+mkb,8r7,m,مسجد جامع
+wzj,5gi,m,مسجد حاج حیدر بیباک||Haji Heydar Bibak Mosque
+rtx,6c5,m,
+mjh,2du,m,مسجد جامع صاحب الزمان
+set,ngb,m,مسجد جامع تخشی محله
+qhk,wzy,u,پیرتکیه سرچشمه گرگان
+mf1,8hp,m,مسجد رحیمی
+r92,z8f,m,مسجد بلال
+ul4,xbx,m,مسجد المهدی
+v5t,193,m,مسجد جامع آشوراده

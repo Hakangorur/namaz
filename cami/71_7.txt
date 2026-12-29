@@ -1,0 +1,29 @@
+xxc,jhs,m,مسجد التقوى
+nmo,p7y,m,مسجد الفلاح||Al-Falah Mosque
+cvs,u0s,m,|مسجد خالد بن الوليد
+mjn,hpl,m,مسجد عثمان بن عفان
+wlu,50q,u,
+wkh,6fh,u,
+d4a,122u,m,مسجد عبد الحميد بن باديس
+dic,tao,m,Mosquée Emir Abdelkader|مسجد الأمير عبد القادر
+dcd,tk1,m,
+tj7,lx4,m,مسجد عمر بن الخطاب
+za8,jch,m,مسجد ابي ذر الغفاري
+to9,kzc,m,Vieille Mosquée
+rmb,mxx,u,
+tp8,l2n,m,المسجد العتيق
+dj9,tu8,m,Mosquée Ali ibn Abi Talib|مسجد علي ابن أبي طالب
+dbj,u4x,m,Othmane Ibn Affane|مسجد عثمان ابن عفان
+zb4,qyr,m,
+12e7,jp5,m,
+tvl,cv7,m,
+tix,kkg,m,مسجد عبد المؤمن بن على
+sxx,ld3,m,
+uic,ldp,m,
+uf9,kt5,m,
+ui7,ki4,m,
+u09,kza,m,مسجد أبي ذر الغفاري
+t89,k75,m,
+t82,kv0,m,مسجد الفرقان
+bkj,am5,m,
+u1o,lnr,m,مسجد علي ابن ابي طالب

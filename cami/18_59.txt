@@ -1,0 +1,2 @@
+px6,lwm,m,Sector 1 Mosque
+px6,lwm,m,Mosque

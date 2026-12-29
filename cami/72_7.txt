@@ -1,0 +1,120 @@
+v4v,fc2,u,Sidi Saad Bentounes
+4gn,jlc,m,|مسجد قرية الخليفات
+2jd,jnn,m,مسجد أولاد عيسى
+c7w,eki,u,El Nour|النور
+11gt,1xx,u,
+12cp,yuy,m,Mosquée Tamalutt|مسجد ثامالت
+120k,10uu,u,Sidi Ali Ouyahia
+kyc,3x0,u,
+4ar,u5u,u,
+avc,eii,u,
+bx1,fyx,u,
+i2y,bgz,u,
+txx,aeh,u,
+v9n,12jp,u,
+7s,jnp,u,
+mzq,3p4,u,
+c2w,lfn,u,
+a18,5x5,m,Mosquée El Hadi
+yjr,u39,m,Lǧameε n waman grur|جامع أمان غرور
+ydx,uui,u,
+s9b,uvk,m,
+ruu,t3h,u,
+10au,pi4,u,
+10p7,jvy,m,Mosquée Ali Ibn Abi Taleb
+12d6,5be,m,Mosque Cheikh El Hemmami
+11zp,5n1,u,
+h0s,o94,u,
+h0y,osx,u,
+f6q,r88,u,
+sw3,uxb,m,Mosquée Ibn Badisse
+122f,y3x,u,Mausolé Sidi Mhemed Ben Abderrahmane (Bouqebrine)
+12aq,ygu,u,
+12co,yuw,m,
+12je,zbt,u,
+126u,we0,u,
+kb3,6l3,u,
+beu,erd,m,Mosquée Elnacer|مسجد النصر
+mlq,d9l,m,Masjid Ennour|مسجد النور
+mnj,dbf,m,Mosquée Alatig المسجد العتيق|المسجد العتيق
+mqa,dwu,m,Mosquée Tarik Ibn Ziad|مسجد طارق بن زياد
+c1s,dj1,u,
+aru,exu,m,
+9yr,fmz,u,
+b0v,fgt,u,
+123s,kyn,u,
+11va,kpt,u,
+tbt,tjy,m,Mosque omar ibn khetab
+ith,257,m,
+i3z,bg3,m,مسجد ابي بكر الصديق
+bhv,fke,m,مسجد محمد كتوا
+z5x,k86,m,مسجد بن هارون العتيق
+xh,tth,m,
+710,le2,m,
+71h,rp8,m,
+r4j,2p5,m,Mosquée Hamza
+r1z,pss,m,Mosquée said abid
+sko,pzt,u,
+t9t,u38,m,
+tug,su0,m,Mosquée Attakwa
+sk6,u1y,m,Mosquée draa el bordj
+txv,ukj,u,
+sl6,veg,u,
+v2l,v48,u,
+rin,uz3,u,
+mbt,wak,m,مسجد ابي هريرة
+poz,zho,u,
+t8f,10hk,u,Mosqée Tikboucht
+ui9,12g5,m,Mosquée Haizer
+t33,uhq,u,
+tdr,uyh,m,
+te7,uzo,m,
+te7,uzw,m,
+teh,uyw,m,Ecole coranique|المدرسة القرآنية
+y2b,pxi,m,
+slp,tc1,m,Mosquée en construction
+wp6,q86,u,
+ue5,p0p,u,
+uxy,pbr,m,
+uxw,pbq,m,
+q0i,n2d,m,Mosquée bilal ben rebah
+m9m,dnb,u,
+orp,j5n,u,
+qay,nwc,u,
+n41,dgv,m,Mosquée Aicha Om El Mouminine
+te7,uzo,m,
+te7,uzo,m,
+u0a,v32,u,
+u1t,tkr,u,
+10p8,jvp,u,
+zbe,kow,m,Mosquée Ben Haroun
+w2m,ncf,m,Mosquée de Mergeb
+zzb,lxo,m,Mosquée El Madjen
+zso,nww,m,Mosquée Chaabet Ikhlef
+hox,9k5,m,
+rwx,18x,m,
+rw3,lsa,u,
+mji,cuk,u,Ecole Coranique
+ms1,cnq,u,
+vh6,ze9,u,
+vgj,xin,u,
+ryz,oaj,m,Mosquèe
+uxy,pc1,m,
+uxy,pc1,m,
+mzt,cux,m,Mosquée Saad Ben Abi Ouakas
+lix,tdk,u,Zaouia Sidi Khaled|زاويــــة سيــــدي خالــــــد
+mph,ss7,u,
+sqg,uom,u,
+s9f,tai,u,
+mmk,qte,u,
+6i9,10qa,u,
+65w,1092,u,
+6bv,10hv,u,
+atx,lg7,u,
+7a1,10bv,u,
+6ex,11gd,u,
+6yb,118z,u,
+62c,y30,u,
+1hc,11zh,m,mosquée|مسجد
+16l,12ah,u,
+bqu,equ,m,مسجد العتيق

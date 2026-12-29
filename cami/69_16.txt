@@ -1,0 +1,16 @@
+vio,yoq,m,جامع الفرقان أولاد عبد الرحيم||Mosque
+sbl,vfv,m,جامع عبد الله بن تليل||Mosque
+s9h,stj,m,Mosquée Eskhirat||Mosque
+wb1,u64,m,مسجد الرحمة أولاد سالم
+jnw,4ii,m,مسجد سلمان الفارسي
+i73,4sc,u,
+zb4,fyw,u,
+k00,47c,u,
+cwc,zir,m,جامع حي السوق||Mosque
+s3v,kh7,m,مسجد أسامة بن زياد
+m12,tgp,u,
+h7s,rgm,u,
+k5w,4te,u,Zaouia Sidi Abdel Cherif
+ity,4cg,m,Mosquée El Abbas
+i52,567,m,Mosquée Omar Ibn Khattab
+j08,52z,u,khaled ben oualid

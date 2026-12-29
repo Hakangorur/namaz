@@ -1,0 +1,85 @@
+2k3,fhz,u,Qasımbəyli Məscidi
+lor,cgv,u,Cümə Məscidi
+mik,bx6,u,İsmayilli Məscidi
+qk2,tcz,u,Zavaro mascidi
+r28,u5o,u,Yuxarı Ərəkit Zəvro Məscidi
+afx,12d5,u,Əziz Peyğəmbərlər Məscidi
+r7u,w6g,u,Hacı Cahanbəxşə Məscidi \ Əhən
+qrc,tgv,u,Səfiyyə məscidi 18-ci əsr||Moscue of Safiyya Agholu 18th c.
+quc,tni,u,Badüvan Məscidi
+r43,u16,u,Aşağı Ərəkit Məscidi
+dg8,u5g,u,Mömünəxatın Məscidi
+evz,up4,u,Gözəl Həyat Məscidi
+az3,qyv,u,İlahi Məscid
+bi4,vib,u,Kümbəz Məscid
+9af,ttc,u,Göy Məscid
+ab5,ous,u,İnamlı Bəndələr Məscidi
+pt2,pg7,u,Namazxan Məscidi
+jqt,lzl,u,Yeni Məscid \ Yeniyol
+ltn,hc8,u,Maşallah Məscid \ Güyüm
+ks7,hui,u,Ağqoyunlu Məscidi \ Diyallı
+lk7,jct,u,Bərəkət Məscidi \ Sədiyan
+f0z,qzl,u,Yuxarı Məscid \ Pirəbülqasım
+ei4,m1x,u,Kiçik Məscid \ Şəbiyan
+n59,fau,u,Karvanlar Məscidi 13-cü əsr
+lnc,ck4,u,İsmayilli Cümə Məscidi
+lmj,cb0,u,Baş Məscid
+mi5,ahm,u,Həzrəti İsmayıl Məscidi
+m66,aey,u,Xəndan Məscidi
+lve,8st,u,İmam Həsən Məscidi
+m6f,bcr,m,Qaraqoyunlu Məscidi 15-ci əsr||Garagoyunlu mosque 15th c.
+mm6,bq7,u,Bazarməhlə Məscidi
+og2,6m9,u,Həzrəti Yunis Məscidi \ Qalıncaq
+m1u,63e,u,Yaşıl Məscid \ Göytəpə
+swh,83r,u,Şəxsiyyət Məscidi
+t78,58h,u,Topçu kənd Məscidi
+w5j,3op,u,Şumağallı Məscidi
+cva,1kp,u,Məscid
+h9a,8ig,u,Qardaşlıq Məscidi
+dvd,8fv,u,Camaat Məscidi
+fwu,efi,u,Zərzər Məscid \ Tubukənd
+r7l,w04,u,Əhən Piri
+8w6,13n,u,Ağpan Məscidi
+64q,sda,u,Kənd Məscidi
+4r,tyn,u,Məhşər Məscidi \ Qarabağlı Ağsu
+mys,fh0,u,Talıstan kənd məscidi
+r6r,bdj,u,Həzrətlər Məscidi
+dmc,4z,u,Həqiqət Məscidi
+jw6,5v1,u,Həşt Behişt Məscidi
+huu,4cg,u,Dostluq Məscidi
+fsa,3e6,u,Çayqırağı Məscid
+ger,3sh,u,Məcid Məscidi
+e0a,349,u,Əmir Məscidi
+hxl,8ff,u,Zəkat Məscidi
+cog,9w9,u,Məsməxanım Məscidi
+9vy,gvu,u,İnşallah Məscidi
+ga6,j5e,u,İmam Cavad Ağa Məscidi
+g3m,hlc,u,Yaşıl Məscid
+ipr,khx,u,Qələbə Məscidi
+l89,p0u,u,Yeni Məscid
+j84,o16,u,Dərgah Məscidi \ Maçaxı
+i3g,pgg,u,Diyarabad Məscidi
+esd,o7g,u,Aşağı Məscid \ Keyvəndi
+9il,330,u,Ağ Məscid
+99q,10js,u,Xanlıq Məscidi
+51e,ud1,u,Nuran Xatun Məscidi
+4uu,v6q,u,Cümə Məscidi
+5vt,tpm,u,Ağ Məscid 15-ci əsr \ Ağsu
+83i,mah,u,İmam Rza Məscidi
+647,rqv,u,Cümə Məscidi
+6op,qbt,u,El Məscidi
+8wu,f7g,u,Həzrəti Yəhya Məscidi
+72l,hw2,u,Bikəxanım Məscidi
+6le,j35,u,Bilal Əfəndi Məscidi
+6u4,mqn,u,Seyidxanım Məscidi
+3si,tu5,u,Fədailər Məscidi
+2kk,qgu,u,Nur Məscid
+2s2,njp,m,Məlikşah Məscidi
+1uy,lzs,u,İman Məscidi
+ul,yvr,u,İmam Həsən Məscidi
+2uu,dk2,u,İmam Həsən Məscidi
+2tb,h33,u,Cənnətməkan Məscidi
+1lt,hhc,u,Ağ Məscid
+1rs,iy4,u,Çiyni Məscidi
+1z5,j56,u,Azan Məscidi
+2c3,xp2,u,Sarı Məscid

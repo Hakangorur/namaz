@@ -1,0 +1,38 @@
+nsm,300,u,
+110z,q9a,u,Vətən Məscidi
+rzv,qv,m,Hacı Cəfər Məscidi||Haji Jafar Mosque
+s0v,xo,m,Cümə Məscidi||Juma Mosque
+fe4,11pd,u,Xıdırzində məscidi
+vn9,f48,u,Yaşıl məscid
+v2v,eia,u,Dünya məscədi
+xat,ei3,u,İmam Bağır məscidi
+ush,fof,u,Fatimei Zəhrəxanım məscidi
+vfv,78a,u,Ağ məscid
+wof,ag6,u,İmam Rza məscidi
+wrd,4o0,u,Göy məscid
+ydp,59u,u,Seyidlər Məscidi
+zac,5ez,u,Yaşıl Məscid
+yna,4u,u,İmam Zaman Ağa Məscidi
+ctl,6u2,u,Ağ Məscid
+dp8,qf,u,Ata Yurdu Məscidi
+cbj,98s,u,Xanmirzə Məscidi
+702,y84,u,Sahib Əzzaman Məscidi
+10m5,mfr,u,Çayyolu Məscidi
+zd0,mqg,u,Baş Məscid
+zhz,n0v,u,Təzə məscid
+xxa,nx5,u,Aşağı Məscid
+z35,njr,u,Köhnəbazar Məscidi
+11t1,pg3,u,Sarı Məscid
+10b5,od8,u,Hacı Zeynalabdin məscidi
+whd,oh1,u,Qışlaqlar Məscidi
+zf1,our,u,Yuxarı Məscid
+y9w,pze,u,Yaşıl Məscid
+111s,dr9,m,Şıxlar Məscidi 15-ci əsr||Shikhlar Mosque 15th c.
+126v,gy4,u,Səma Məscidi
+129t,i91,u,Qardaşlıq Məscidi
+1188,jfl,u,Yaşıl Məscid
+zxk,iii,u,Əzan Səsi Məscidi
+10br,h1e,u,Məscid
+nsl,2zz,m,
+p2b,4q9,u,I Nügədi kənd məscidi
+s3k,15t,m,Ərdəbil məscidi||Ardabil mosque

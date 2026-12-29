@@ -1,0 +1,4 @@
+ez0,85j,m,Mosquée du Chemin Vert
+c2t,bw1,m,Mosquée turque
+gi0,d3n,m,Mosquée
+coq,c17,m,Mosquée Maryam

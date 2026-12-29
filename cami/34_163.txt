@@ -1,0 +1,13 @@
+1t,kwn,m,Royal Mosque
+4j,lse,m,Masjid
+ae,kn0,u,Ha Garath Gholen Oliyobaba Gari Darga
+co,lqs,m,Masjid
+cx,kwd,m,Dal Galli Masjid
+ek,kxv,u,Hagarath Sayyad Abdul Khadir Gilani Gouse
+f0,kut,m,Gaje Sayyad Ababkar Sha Masjid
+ha,ljf,u,Gumshaeed Durga
+i4,ld8,m,Lababin Line Mosque, Ahalesunnathwal Jamat
+ku,lae,m,Mosque
+zt,m3k,u,Bilal Shadikhana
+16w,m5d,m,Mosque
+f0v,dbo,m,Masjid

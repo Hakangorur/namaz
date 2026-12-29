@@ -1,0 +1,162 @@
+qx6,9jw,m,مسجد سعد بن معاذ
+5u0,9me,m,مسجد القصبة
+2rv,5s1,u,
+v88,8bi,u,
+vjo,7pl,u,
+503,a5z,m,Mosque Al Sunah
+5pd,9as,u,
+5c0,8rd,u,
+69b,bxk,m,Mosquée Badr مسجد بدر|مسجد بدر
+60k,aq0,m,Mosque Al Houda
+5gl,80i,m,Mosque Al Massira
+638,au5,m,Mosque Afaylal
+vqc,92z,u,
+6al,b71,u,
+5ae,a8u,u,El Quds
+41x,8ur,u,
+4w3,88n,u,
+7c7,b1w,u,
+7nq,bqi,u,
+5h8,6rc,u,
+59p,8gj,m,مسجد خالد بن الوليد||Masjid Khalid Ibn Walid
+k4,pyg,u,
+1nn,oyc,u,
+65o,9c5,m,مسجد الإشارة
+643,9bs,m,مسجد الخندق
+tqn,dix,m,Mezquita Muley El Mehdi||Muley El-Mehdi Mosque
+1l1,c3h,u,
+6g0,i8i,u,
+64w,h6l,u,
+vq3,92y,u,
+tlv,5c9,u,
+rng,8tl,u,
+rci,2dw,u,
+mnk,2eb,u,
+j2y,2w1,m,مسجد العنصر (الخوايم)
+kse,8nr,u,
+o92,3wn,u,
+mwl,68s,u,
+nap,8o2,u,
+p17,a67,u,
+fkq,b2p,u,
+fvz,9uf,u,
+nt4,9g6,u,
+pkf,9y1,m,
+lie,8m1,u,
+gej,7c3,u,
+i2s,1be,u,
+8ko,3r7,u,
+awr,6ki,u,
+9pr,71a,u,Morabito Sidi Mohammed
+9oa,amb,u,
+ah1,axb,u,
+9oa,90a,u,الزاوية الخلانجية
+o8g,24,u,
+60k,99l,m,مسجد الإشارة
+626,95j,u,
+r8h,azx,m,Masjid Zawya Harrakia
+tte,9rb,u,Morabito Sidi Ibrahim
+tno,c3q,u,Morabito Sidi Embarek
+u5y,g7q,u,Morabito Sidi Bel Abbas
+5jz,aaj,u,
+5kq,a9t,u,
+5lp,aa2,m,
+5mi,abz,u,
+5gg,ai9,u,
+5g9,aey,u,
+5hj,afo,u,
+5hj,a99,m,
+5na,aau,u,
+59r,acq,u,
+5a6,aej,u,
+5bj,ad4,u,
+5bo,adl,u,
+5e1,ahj,u,
+5ez,aey,u,
+5dg,afu,m,Jadida Mosque
+5fj,aci,m,||Masjid Saqia El-Fouqia
+5g1,a9a,u,
+58b,a8i,m,
+5m3,a0x,m,
+5lp,9y2,m,||The Fasia Zaouia
+5l7,a03,m,||Masjid Mosaimedi
+5k5,a1s,m,
+5of,a3q,m,
+5mz,a66,m,||Al-Harraquia Zaouia
+5lh,a4s,m,||Masjid El-Fuqi
+5lp,a5l,m,||Zauia Sidi Ali Baraka
+5iy,a9h,u,||Abu Al-Abbas Sebti Zaouia
+5hw,a6b,u,
+5hv,a5i,u,
+5ib,a6r,m,||Masjid Loukach
+5h2,a3f,m,
+5ic,a3a,m,
+5j3,9wj,m,
+5kn,9u8,m,||Ben Qarrish Zaouia
+5p4,9uf,m,
+5nl,9pj,m,
+5p7,9pq,m,||El-Sania Mosque
+5p1,9q5,m,
+5mp,9pa,m,||Sidi Ahmed El-Naji Mausoleum
+5nm,9rt,m,
+5my,9tj,m,
+5ms,9s0,m,||Masjid Jadida
+5mr,9wl,m,
+5m2,9wo,m,||Mausoleum
+5m0,9w0,m,||Masjid Mosaimedi
+5nq,bbh,m,Mosquée Al Oumma مسجد الأمة|مسجد الأمة
+59q,avb,m,Mosquée Mohamed V مسجد محمد الخامس
+5eh,9g7,m,Mosquée Hassan II مسجد الحسن الثاني|مسجد الحسن الثاني
+7xx,clj,u,
+tp7,c5v,m,Mezquita de Sidi Embarek
+w2u,9lw,u,
+m5d,2bx,u,
+qsn,b9j,m,Masjid Sebaatou Rijal مسجد سبعة رجال|مسجد سبعة رجال
+t02,c1p,m,
+tu2,cug,u,
+usg,c42,u,
+sbp,3t8,u,
+sft,aq4,u,
+ur2,1sj,u,
+qff,ahj,m,Mosquée Al-Émira|مسجد الأميرة
+q8a,aqv,m,Mosquée Al-Hamraoui مسجد الحمراوي|مسجد الحمراوي
+tba,bzh,u,
+pr1,asg,u,
+eda,d6k,u,
+e3m,dxd,m,Masjid Sabaato Rijal
+eln,d2v,m,Masjid Mohamed VI
+9tb,h8z,m,Masjid Abou Bakr Assidik
+8lk,gx7,m,Mosquée Martil
+914,hav,m,Masjid Mohamed V
+9v8,go6,m,Masjid Omar bin Abdul Aziz - Ohariq
+9mw,g5l,m,Masjid Al Maqbara
+9la,gnf,m,Masjid Al Rahma
+tds,bnt,u,
+te3,cvw,u,
+t78,bvu,m,Mezquita de Puente del Quemadero
+twh,f9o,m,
+tjk,crs,u,
+s7e,5iw,u,
+4x6,b28,u,
+4yg,ak5,u,
+5ce,be2,u,
+qp5,aoy,u,
+rcx,alv,u,
+qvs,9yi,u,
+qq0,9ri,u,
+69e,bxm,u,
+5vk,983,m,Sidi Talha Mosque - مسجد سيدي طلحة
+5jq,ae7,m,Great Mosque
+1cq,563,u,
+5k3,9oj,m,Mosquée Place El Feddan
+egz,d5z,u,
+4wc,5kt,m,
+8ri,cer,u,
+5h6,awl,m,مسجد المصلى مشروع
+5y3,6um,m,Mosquee El Kebdani
+5qb,827,u,
+6qn,che,m,Mosquée Mohamed VI
+6x0,bcz,u,
+68f,ais,u,
+7qu,dn8,u,
+8pq,fdq,u,

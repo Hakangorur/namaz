@@ -1,0 +1,47 @@
+10n2,fmy,m,مزگەفتا حجی یونس زاوی||Haji Yunus Zawi Mosque
+qca,3uq,m,New Mosque
+nwq,uo0,u,
+nt0,dre,m,
+j55,j8o,m,مسجد في محطة بنزين
+rql,16o,m,مزگەوتی مەلا مجید||Mula Majeed Mosque
+rlj,185,m,Haji Arabi Mosque|جامع الحاج عرب|Haji Arab mosque
+12j8,h94,m,
+qjo,1e8,m,جامعا شێخ سەعید پیرانی|جامع شيخ سعيد بيران|Mosque of Sheikh Sa'id Pirani
+qmn,sq,m,Hijrat Mosque|مسجد الهجرة|Al Hijra Mosque
+rkd,1q5,m,جامع قاضي محمد||Qazi Muhammad Mosque
+r24,2j4,m,مزگەوتی بەرۆشکە|جامع بروشكة|Baroshka Mosque
+r7m,3j2,m,مزگەوتی پیشەسازی|مزگه فتا مه لا خاجه|Peshasazi Mosque
+irq,wme,m,مزگفتا باڤيان|جامع بافيان|Bavian Mosque
+rnv,5u,m,مزگەوتی مزوری|مزكه فتا مزيريا|Mzury Mosque
+rid,ku,m,مزگەوتی خەبات|جامع خبات|Khabat Mosque
+rdz,wb,m,مزگەوتی ابو بکری سدیق|جامع ابو بكر صديق|Abu Bakr Sdiq Mosque
+s39,b6,m,مزگەوتی گەلی|مسجد كلي|Galy Mosque
+rv0,b2,m,||Mula Araf Mosque
+qpf,3np,m,||Gunde Nzarke Mosque
+qrv,2b9,m,مزگەوتی مەهاباد|مهاباد|Mahabad Mosque
+qvn,v0,m,مزگەوتی سەربەستی||Sarbasti Mosque
+rob,p1,m,مزگه ڤتا كوردستان|مسجد كردستان|Kurdistan Mosque
+rfg,2sl,m,مزگەوتی الرحمە|مسجد الرحمة|Rahma Mosque
+3qh,ra1,u,
+o6p,h2y,m,جامع الشيخ نور الدين|جامع الشيخ نور الدين بريفكاني
+e7b,qm7,m,جامع عمر بن الخطاب
+m3c,idc,m,||Mamzdina Mosque
+nj6,ebi,m,مزگەوتی خوركێ||Khorke Mosque
+rep,2at,m,||Ibn Athir Mosque
+r15,1tf,m,Haji Ali Atrushi Mosque
+1tm,10jc,u,
+ed1,qar,m,Shekhan Big Mosque
+rx1,o,m,||Haji Mustafa Mosque
+qap,6bm,m,Husen Abdulla Mosque
+qrh,4y5,m,Rayan Mosque|جامع الريان
+qdn,45d,u,
+s06,5cy,m,مزگەفتا چاکان||Al-Abrar Mosque
+qan,4p1,m,Shahid Mula Amin Mosque
+q77,1jq,u,
+r76,40d,u,مزگەفتا مەلا شوکر
+3qi,r9y,m,
+10am,dap,u,
+r47,1c7,m,Salahaddin Mosque|جامع صلاح الدين
+ref,29w,m,Ibn Athir Mosque
+rf8,2so,m,Rahma Mosque
+qj3,d7,m,مزگەفتا حاجی حەمید||Haji Hamd Mosque

@@ -1,0 +1,11 @@
+elm,bez,m,مسجد معاوية بن ابي سفيان
+d0v,bnr,m,مسجد الصوان
+cbm,ao7,u,
+d10,a2r,m,مسجد ابوبكر الصديق
+bgu,b1d,u,
+cer,b7t,u,
+dst,cre,u,
+d10,a2z,m,
+deb,bqv,m,مسجد عبد الله بن عقيل||Abdullah Agel mosque
+cgq,ach,m,جامع ودان العتيق
+cbr,ao9,m,

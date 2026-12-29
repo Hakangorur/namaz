@@ -1,0 +1,9 @@
+er3,vd3,m,Osmanlı (Merkez) Camii
+hl5,uuo,m,Bademli Camii
+f5f,v4d,m,Fatih Camii
+f88,vph,m,Şehitler (Harput) Cami
+9lh,g04,m,Uğurlu Köyü Cami
+bme,m1m,m,Şahinkaya Köyü Cami
+ez9,v5a,m,Gökçeada Kent Müzesi
+a0e,ir8,m,Şirinköy Cami
+bgh,ye6,m,Eşelek Köyü Cami

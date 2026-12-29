@@ -1,0 +1,72 @@
+jzk,i59,m,Asılhan Bey Camii
+cs,jmt,m,
+16n,k82,m,
+yg4,i46,m,
+ze0,jcy,m,Tevfikiye Camii
+132,hfc,m,
+z86,12bb,m,
+u2m,128v,m,
+kn3,syj,m,
+k7x,usw,m,
+hmk,wz4,m,
+dy0,tm2,m,
+gal,kiz,m,
+gmk,hia,m,
+gew,fql,m,
+das,f4h,m,
+dp1,rdn,m,
+e5y,lff,m,
+i14,gmy,m,
+ktd,kpn,m,
+l94,lna,m,
+hrz,pbm,m,
+irs,r2f,m,
+h06,tww,m,
+evi,wu3,m,
+k75,m5i,m,
+pqc,5jp,m,Köprülü Mehmet Paşa Cami
+prw,5gd,m,Alay Bey Cami
+ngr,g1e,m,
+ila,nm0,m,
+7zw,r64,m,Keçikaya Camii
+1ng,z59,m,Fatma & Nuri Erkan Camii ve Kur'an Kursu
+bgy,vq0,m,
+bgc,sp4,m,
+l36,qve,m,Cami
+lsv,qf6,m,
+lxr,q1r,m,Ulu Cami
+m4h,qbj,m,Cami
+m5c,ptk,m,Zeytinli Camiİ
+vfl,neo,m,Cami
+wxk,oww,m,
+9xr,e3r,m,
+111b,i3d,m,Kumkale Camii
+3s2,125d,m,Ahmetçe Camii
+2em,96o,m,
+579,dcw,m,Murat Hüdavendigar Camii
+jb,6cp,m,Akliman Camii
+dfv,ktb,m,Cami
+m1j,cab,m,
+rmf,d9s,m,Cami
+xfx,cn2,m,Cami
+7mt,v88,m,Cami
+83e,ug4,m,Cami
+7sa,uzp,m,Cami
+8ev,vb3,m,Cami
+bh4,yf8,m,Cami
+ecs,xj7,m,Cami
+umt,xsp,m,Cami
+21k,p6z,m,
+20v,pfi,m,
+3i,i98,m,
+nbm,u08,m,
+ps7,myf,m,
+yxk,n33,m,
+su8,igp,m,
+8l1,uc9,m,
+m4g,pz8,m,Seferşah Camii
+mae,jq5,m,
+twy,kxh,m,
+4m2,zrj,m,
+2ma,986,m,
+yuw,k7w,m,Çıplak Köyü Camii

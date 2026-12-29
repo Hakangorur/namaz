@@ -1,0 +1,168 @@
+mcr,1td,u,
+mek,1vv,u,
+11h3,165,u,
+10pa,1ei,u,
+111m,1ep,u,
+11bd,19l,u,
+11z0,19b,u,
+120v,u7,u,
+126a,15y,s,Musholla al-Ikhlas
+12et,29s,u,
+1292,2m5,u,
+1286,1x0,u,
+12e7,1dp,u,
+rar,5zu,u,
+rgo,5ty,u,
+rh4,5ne,u,
+rtn,5cg,u,
+10c9,1k7,u,
+vka,9uh,u,
+wtb,be4,u,
+10z6,ket,m,Masjid Nurul Huda Sinargunung
+11ev,zz1,m,Masjid Nurul Iman Tanjunggelang
+12av,jex,m,Masjid Desa Airnau
+yto,g91,u,
+11i7,ewp,m,Masjid Al.Ikhlas Empati Sukumenanti
+11iu,h5f,m,Masjid Nurul Iman
+1272,h1e,m,Masjid Miftahul Jannah
+11m3,f69,m,Masjid Miftahul Jannah Empat Sukumenanti
+118f,f3a,m,Masjid Al.Ikhlas Empat Sukumenanti
+10ii,fj5,m,Masjid Al Hidayah
+108a,fkn,m,Masjid Nurul Iman
+zvu,fge,m,Masjid Nurul Iman
+xmm,lpu,m,Masjid Al.Hidayah Airpunggur
+xte,kho,s,Musholla Nurul Iman
+zxm,29,m,Masjid Al.Aqz Airhitam
+129g,2m6,m,Masjid Baiturahman Duriandepun
+rte,5ce,m,Masjid Al-Huda Dusun Kepahiang
+1144,191,m,Masjid Al.Huda Bumisari
+10sl,th,m,Masjid Mitahul Jannah Cugunglalang
+1117,1ek,m,Masjid Al.Muhajirin Merantijaya
+10ow,1eb,m,Masjid Al.Istiqomah Punggukmeranti
+10cp,1k7,m,Masjid Al.Falah Punggukmeranti
+zlk,1rm,m,Masjid Nurul Yaqin Surobaru
+zni,1pm,m,Masjid Mifthahul Jannah Surobaru
+zg6,1lc,m,Masjid At.Taqwa Suromuncar
+ytc,1eg,s,Mushola Al.Ikhlas Suroilir
+wuk,24r,m,Masjid Daruss Al.Ujanmas Bawah
+rnt,5qp,m,Masjid Al.Furqon Dusunkepahiang
+sft,4yn,m,Masjid Al.Hijrah Kutorejo
+rtu,5e4,m,Masjid Syuhada Dusun Kepahiang
+qvm,6yj,m,Masjid Istiqomah
+qif,771,m,Masjid Al Mutaqin
+qwr,6lq,m,Masjid An Nur
+rcj,69w,m,Masjid Ji Pasarujung
+k75,h3w,s,Mushola Nurul Iman Muara Langkap
+moz,hh4,m,Masjid Muhajirin Cintandibaru
+nmb,hiz,m,Masjid Nurul Iman Limbur La
+mc3,fwa,m,Masjid Al.Hidayah Talangpito
+otk,cy0,m,Masjid Taba Air Pauh
+p2g,bz1,m,Masjid Penanjung Panjang
+psz,9x9,m,Masjid Nurul Iman Tebing Penyamun
+prq,9en,m,Masjid Talang Karet
+pm1,8r5,m,Masjid Asy-Syariah Tertik
+q00,8ma,m,Masjid Istiqomah Taba Sating
+o7l,7em,m,Masjid Darussalam Kandang
+mt9,837,m,Masjid Baitur Tabapadang
+lfx,7v0,m,Masjid Al.Muhajirin Bayung
+n8k,9bj,m,Masjid Al.Muhajirin Temdak
+lvv,99h,m,Masjid Al.Muhajirin Talangbabatan
+kr3,a0r,m,Masjid Muhajirin Talanggelompok
+khu,ai6,m,Masjid Al.Muhajirin Tebat laut
+k3m,crr,m,Masjid Al.Muhajirin Airran
+n07,i91,m,Masjid Darussal Cintamandi
+n1w,iax,m,Masjid Al.Jihad Cintandi
+vp7,a24,m,Masjid Al.Falaq Mekar Sari
+vdo,9qk,m,Masjid Al Hidayah
+v0c,8if,m,Masjid Baiturrohim
+ri3,58i,m,Masjid Al-Falah Dusun Kepahiang
+rm2,6c4,m,Masjid Nurul Ikhwan DSCN1463
+rbz,6qr,m,Masjid Nurul Huda Pasarkepahiang
+r5t,6ss,m,Masjid Thoriqotul Jannah Pasarujung
+thf,gdz,m,Masjid SirAt.ul Jannah Batubandung
+u1v,frl,m,Masjid Nurul Yaqin Talangtige
+uz2,f5m,m,Masjid Nurul ImAn.TAl.angtige
+r9j,i1r,m,Masjid Taqwa Muhmadyah
+rkg,i8v,u,
+s6c,icm,m,Masjid Al Muhajirin
+rra,iq3,m,Masjid Al Jihad
+yy5,co1,m,Masjid Al Hidayah
+ym5,fvq,m,Masjid At Taqwa
+xp2,dmm,m,Masjid Baitul Iman Pematangdanauairles
+z0a,e42,m,Masjid Nurul Huda
+sx8,i5o,m,Masjid Arrahman
+qk1,gcl,m,Masjid Nurul Iman Tababaru
+t5q,hzu,m,Masjid Nurul Muslim
+rah,5zo,m,Masjid Raya Miftahul Jannah Pasarkepahiang
+oy3,77e,m,Masjid Al.Khodrat Cirebonbaru
+pe1,6y7,m,Masjid Nurul Huda Kelilik
+qq6,5uv,m,Masjid Nurul Huda Tebat monok
+slk,7ak,m,Masjid Nurul Iman Westkust
+rqq,7to,m,Masjid Nurul Huda Endah
+rgl,76q,m,Masjid Nurul Ikhsan Westkust
+r7s,71h,m,Masjid Nurul Jannah Westkust
+nv8,99c,m,Masjid Nurul Iman Temdak
+w0j,aph,m,Masjid Al Huda
+w2p,aqq,m,Masjid Nurul Huda
+weh,b5j,m,Masjid Ar Rahman
+vst,asq,m,Masjid Al Muhajirin Suka Sari
+tfh,94b,m,Masjid Al.Muttaqin Tapakgedung
+t47,908,m,Masjid Taqwa Karangtengah
+ssg,96b,m,Masjid Nurul Iman Nantiagung
+vw8,aas,m,Masjid Baiturrohim
+sel,8vb,m,Masjid Syuhada Sinargunung
+qyv,7ik,m,Masjid Al-Hidayah Permu Bawah
+r26,7r4,m,Masjid Asyuhada Permu
+r2v,807,m,Masjid Al-Muhajirin Imigrasi Permu
+rpm,8js,m,Masjid Al-Ikhlas Sukerindu
+n0f,d7g,m,Masjid Al-Muhajirin Kota Agung
+qmk,86x,m,Masjid Nurul Ikhsan Imigrasi Permu
+qez,8bt,m,Masjid Syuhada Tabas Saling
+sq3,did,m,Masjid Muhajirin Bukit Menyan
+px5,g3v,m,Masjid Darul Hikmah Batu Belarik
+pht,f97,m,Masjid Nurul Iman Embong Sido
+mgj,f1o,m,Masjid Al.Ikhlas Embongijuk
+kuu,gur,m,Masjid Al.Hidayah Kembangseri
+mdq,g6e,m,Masjid Nurul Iman Pagargunung
+muz,fo3,m,Masjid Muhajirin Kebanagung
+p0y,h26,m,Masjid Syuhada Limbur Baru
+tqk,6zh,m,Masjid Al.Ikhlas Padangdonok
+uc4,5ei,m,Masjid Rissalah Babakanbogor
+ukq,5hd,s,Mushola Al.in Babakanbogor
+vj0,6it,m,Masjid Daruss Al. Barat Wetan
+vj2,7d9,m,Masjid Taqwa Airsempiang
+ugl,73s,m,Masjid Mualah
+126b,q0,s,Mushola Al.Ma'sum Bukitbarisan
+120s,uf,m,Masjid Al.Fathul Chair Bukitbarisan
+11yz,1a5,m,Masjid Thariqul Jannah Duriandepun
+12ed,1dd,m,Masjid Al.Falah Tabulan
+127n,1x8,m,Masjid Al.Hijaz Duriandepun
+12g8,306,s,Mushola Taqwa Batupar
+11z2,3l4,m,Masjid Al.Muhajirin Batupar
+12g4,2a4,m,Masjid Misthahul Jannah Duriandepun
+11bl,19p,m,Masjid Miftahul Jannah Pulogeto Baru
+11h9,16v,m,Masjid Darussal Pulogeto
+yd0,1kc,m,Masjid Al.Mutaqin Surolembak
+xf1,1yw,m,Masjid At.Taqwa Ujanmas Atas
+wo7,2gk,m,Masjid Taqwa Ujanmas Bawah
+tsi,3hk,m,Masjid Taqwa Pagargunung
+tew,3q3,m,Masjid Darul Mutaqin Kelobak
+sjr,4mc,m,Masjid Syuhada Tabatebelet
+s9i,4s2,m,Masjid At.Taqwa Karanganyar
+s0g,51w,m,Masjid Al.Hidayah Karanganyar
+id2,dx0,m,Masjid At.Taqwa Talangsawah
+j4t,ay8,m,Masjid As Sal Benuanggaling
+iq1,b8l,m,Masjid Al.Muhajirin Airselimang
+ilu,bgl,m,Masjid Taqwa Benuanggaling
+i2o,ciw,s,Mushola Muhajirin Sungaijernih
+s5c,58k,u,Ponpes Modern Darussalam Karanganyar
+r4t,5pg,u,Ponpes Al Munawawaroh Tebatmonok
+kvg,gut,u,Ponpes Al Amin Kembangseri
+t2v,420,m,Masjid Taqwa Pelangkian
+stf,4cb,m,Masjid Agung Baitul Hikmah
+10hh,1hi,m,Masjid Al-Mutaqin
+10mw,ejl,u,MASJID NURUL HUDA
+11z0,19a,u,
+mcq,1td,m,
+mej,1vw,m,
+mqz,fca,m,Masjid Jami' Keban Agung

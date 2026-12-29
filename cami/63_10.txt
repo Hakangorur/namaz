@@ -1,0 +1,95 @@
+ziu,twn,m,مسجد سيدي عبد القادر
+106a,tja,u,
+zq5,thb,m,مسجد الرحمة
+107u,tgg,m,مسجد الشيخ محمد بن الحاج عيسي مسروق عين بريص
+11xv,wfm,u,
+qa2,4c4,u,
+zdl,nhu,m,مسجد العقبتين
+1038,o7n,u,
+zm2,o3e,u,
+zr2,nye,u,
+116e,m29,u,ALMASJID ALKABIR - MSJD KHOUALED
+zdz,uqh,m,مسجد قباء
+ycm,qwr,m,مسجد الفرقان
+zv5,p5y,u,
+zeq,o3u,u,
+zt3,pa1,u,
+yj9,ot7,m,مسجد الهدي حي الشرفة Chorfa city Huda gama
+znb,p0y,m,مسجد الحاج عيسى
+ylc,qow,u,
+xls,qi2,m,مسجد الرحمان ـ حي 100 مسكن
+zq6,unh,m,مسجد العلامة عبد الحميد بن باديس
+yuv,qai,m,مسجد الامام علي ابن أبي طالب
+qa4,4c8,m,
+ykn,khv,m,مسجد الفجر||Al Fajr Mosque
+z5g,kj6,m,مسجد عائشة ام المؤمنين||Aicha Oum El Mouminin Mosque
+yqb,ox2,m,Mosquée Omar Ibn Abdelaziz
+116e,m27,u,ALMASDJID ALKABIR - KHOUALED
+z13,nlf,u,MASJID SIDI OMRAN
+z6h,nwr,m,Mosquée Sidi Mohamed El Jilani Ouled El Khir
+105l,nwo,u,MASDJID SOHAIB IBN SINAN EROUMI
+10xq,lzj,m,المسجد الغربي
+z1v,ncp,m,مسجد البدر سيدي عمران
+z9a,o7j,m,Mosquée Hamdat
+yg4,owe,u,
+yim,ot6,m,Mosquée El HOUDA
+ywr,o9m,u,MASDJID SIDI CHIKH
+z87,peu,m,مسجد أبو بكر الصديق
+zh0,pn3,u,
+znb,p0x,u,MASDJID SIDI ELHADJ AISSA
+z1m,om2,u,
+yjb,owa,u,
+y8j,o8m,u,
+wfg,rbi,m,masjid ELIMEM ALI - LACHOUEL
+wnw,r0c,m,Masjid ZOUBIR IBN ELAOUEM HAI ZOUAIER
+z04,nwx,u,
+101s,p85,m,Mosquée Abou Bakr Essedik
+zor,px7,u,
+yhs,o76,u,
+zg0,q84,m,مسجد عثمان بن عفان
+z17,ptu,u,
+10o2,pvh,m,مسجد التقوى
+112s,qml,u,
+zs9,o9o,u,
+xx2,pet,m,Mosquée El Atik
+wyz,pqu,m,MOSQUE ELKAWTHAR
+x55,pxi,u,
+x58,qa1,u,
+112q,q6l,m,مسجد الامام الغزالي
+11e0,pyz,u,
+wxd,r4q,u,
+x68,r41,m,Mosquée El Atik
+xek,qt9,m,مسجد عمر بن الخطاب
+xkh,pjh,m,MOSQUE OTHMANE IBN AFFANE
+xj3,pw5,m,مسجد علي بن أبي طالب
+wqj,rck,m,مسجد أزلاد نصير الرويسات
+wnf,sfk,m,MOSQUE SIDI MOHAMED LAMINE|مسجد سيدي محمد لمين
+x5l,sos,m,مسجد أبو ذر الغفاري
+z3d,qie,u,
+yxq,qlv,m,مسجد عمر ابن الخطاب
+ypd,ps7,u,
+ytu,q0u,u,
+115e,m92,u,
+11o9,m5m,u,
+zv3,p5v,m,Mosquée Sidi Baafou|مسجد سيدي بعافو
+zi8,qpr,m,Mosque BILAL IBN RABAH
+11fm,pyf,m,مسجد مصعب بن عمير
+y98,tsy,m,Mosquée Sidi Salah|مسجد سيدي صالح عين لقديمة
+ycm,uov,m,MOSQUE OTHMAN IBN AFFAN HAI REMAL
+xtr,u0x,m,Mosquée Hadj Belkhir|مسجد الحاج بلخير
+xzu,prf,m,MOSQUE BILAL IBN RABAH
+x8i,qx4,u,الزاوية القادرية
+wxv,paf,u,
+10ud,wf2,u,
+11jb,wfi,m,
+z33,tzz,m,مسجد سيدي سالم
+yy9,u6m,m,مسجد سيدي عبد الرحمن
+xki,tyr,u,
+zdl,npj,m,Mosquée Chahid Temam Ahmed
+zqz,u71,u,
+zjw,tha,m,مسجد بركة
+zia,nu3,m,Mosquée SIDI MOHAMED ELMEGHRAOUI|سيدي محمد المغراوي
+105n,nie,m,مسجد خديجة أم المؤمنين
+zt3,p9y,m,مسجد محمد عانو
+yw1,kxi,m,Mosquée El-takwa مسجد التقوى|مسجد التقوى
+yuv,p5b,u,المدرسة القرانية احمد تمام

@@ -1,0 +1,115 @@
+8ez,vd,m,Masjid Al Azhar - Desa Lalonggasumeeto
+7r,o1,m,
+mj,10c,m,
+ky,ne,m,Masjid Al-Khairat
+26t,6pc,m,Masjid Raya Kota Lama
+2f1,5zs,m,Masjid Nurul Iman
+2jr,517,m,Masjid Akbar
+2ml,4dt,m,Masjid Nurul Jihad
+2yw,8et,m,Masjid Al-Hidayah
+211,1wg,m,Masjid Baja Raya Al Hadid Korumba
+1r9,18,m,Masjid Al Mi'raj
+1el,1fn,m,Masjid Thalabul Ilmi
+at,7yg,m,Masjid Raoda Alfatah
+30a,2ez,m,Masjid Nurul Falah
+pg,97e,m,
+f9,k1,m,Masjid Al-Iqra
+gf,1ev,m,Masjid Al Muhajirin
+64,1xh,m,Masjid Ad Da'Wah
+29,w1,m,Masjid Al-Ikhlas
+ky,17o,m,Masjid Al-Mubarak
+8h,18h,m,Masjid Nurul Hikmah
+qt,1b1,m,Masjid Nur Saja'ah
+2mi,1aa,m,Masjid Agung Al-Kautsar
+18v,cv,m,Masjid Darul Mu'minin
+ot,o1,m,Masjid Al Khairat
+1tu,1y3,m,Mesjid Nurul Hijrah
+13t,32,m,Masjid An Nur Kendari
+25l,yx,m,Masjid Baitul Rahim
+pm,4f,m,Masjid Nurul Almi
+qh,j9,m,Masjid Babul Khair
+8v,3tq,m,Masjid Nurul Istiqomah
+2b,3nq,m,
+2pk,27b,m,Masjid Al-Munawwarah|مسجد المنورة
+i8,tv,m,Masjid Al-Hikmah
+13u,176,m,Masjid BTN 1
+19r,174,m,
+1y4,1hx,m,Masjid Baitul Djalil
+1fi,6vi,u,MASJID NURUL HIDAYAH
+my,71e,m,Masjid Babul Khair
+ed,8g1,m,Masjid Nurul Haq Nambo
+15o,5v7,m,Masjid Musyahada Abeli
+19y,63u,m,Masjid Baitul Mu'min
+5s,hd,m,Masjid Al Furqan|مسجد الفرقان
+am4,9e,u,
+2u5,4y,m,Masjid Miftakhur Khair|مسجد مفتاح الخير
+4jf,kt,m,Masjid Babussalam|مسجد باب السلام
+421,tn,m,Masjid Arrachmad
+3ii,18t,m,Mesjid Nurussalam
+2qq,3j9,m,Masjid Al Mizan|مسجد الميزان
+2ts,3a2,m,Masjid Fastabiqul Haerat|مسجد فاستبقوا الخيرات
+2nn,3tx,m,Masjid Babut Taqwa|مسجد باب القوى
+30k,22y,m,Masjid Al Mukhlishin Kemaraya
+2ru,2op,m,Masjid Nurul Jannah|مسجد نور الجنة
+26j,723,m,Masjid Babussalam Kendari Caddi
+2r7,2xh,m,Masjid Jabal Rahmah|مسجد جبل الرحمة
+t,8i,m,Masjid Al-Mumtaz
+1tj,7gn,m,Masjid Amaliyah
+yl,1f4,m,Masjid Nurul Jannah
+1ar,4b,m,Masjid Al-Munawwarah
+38n,6v,m,Mesjid Baiturrahim
+72a,cak,u,
+5rc,ckc,u,
+5q4,c83,u,
+5sz,buu,u,
+5s9,b8b,m,Masjid Baitul Makmur
+4zc,arz,m,Masjid Tapulaga
+4qf,9p3,m,Masjid Arridho
+2sh,6jx,u,
+2jq,715,u,MESJID NURUL HIKMAH
+1f2,8mp,m,Masjid At Taqwa Bungkutoko
+1ac,67z,u,Masji Al Miqad
+19m,6fq,m,Masjid Nurul Jannah
+2dk,5oe,u,
+2f0,5zt,u,
+2ep,5za,u,
+28a,1ne,m,Masjid Baitur Ridwan|مسجد بيت الرضوان
+2bc,1sf,m,Masjid Al Jaariyah
+384,lf,m,Masjid Jabal Nur|مسجد جبل النور
+ya,mf,m,Masjid Al Muhajirin
+1t3,dq,m,Masjid Al Ikhsan Pondambea
+1b4,1by,m,Masjid Al Istiqomah
+z6,78,m,Masjid Babul Jihad
+1ug,16v,m,Masjid Al Muhajirin
+7nh,68j,u,
+nx,o,m,Masjid Al-Kawakib
+xi,10x,m,Masjid Nurul Hidayah
+qy,2gr,m,Masjid Jami Asy Syifah
+2,3t3,m,Masjid Nurul Mulia
+mn,6ee,m,Masjid Nurul Iman Abeli
+8th,1g,m,Masjid Nurul Jihad|مسجد نور الجهاد
+85s,1cz,m,Masjid Al-Muslimin|مسجد المسلمين
+2wc,8o6,m,Masjid Nurul Islam
+2ig,26e,m,Masjid Nurul Syakirah
+2m8,21g,m,Masjid Al-Anshar
+2s4,1rw,m,Masjid Al-Muqarrabun|مسجد المقربون
+jb,4iy,m,Masjid An Nur Anggoeya
+2bs,5ai,m,Masjid Al-Madani|مسجد المدني
+1uk,yh,m,Masjid Sabilal Muhtadin
+3bj,jw,m,Masjid Al-Aydrus|مسجد العيدروس
+26o,1ea,m,Masjid Zaenab Latjinta
+3fy,44,m,Masjid Nurul Huda|مسجد نور الهدى
+50i,64,m,Masjid Al Ikhlas|مسجد الإخلاص
+2ru,7h2,m,Masjid Nurul Islam|مسجد نور الإسلام
+21t,p3,m,Masjid Nurul Huda Pondambea
+2b9,833,m,Masjid Safinna Tunnaja|مسجد سفينة النجاة
+1bt,7g0,m,Masjid Fajar Mulia
+k4,d3,m,Masjid H. Ismail
+ms,8nv,m,Masjid Al Ittihad Bungkutoko
+5hy,b70,m,Masjid Al-Ilham
+4e1,1p,m,Masjid Saghira
+1e5,6an,m,Masjid Nur Hidayah
+1jt,721,u,MASJID DIT POL AIRUD
+1fv,75e,m,Masjid Nurul Ni'mah
+vl,1el,m,Mesjid Nurul Jannah Bende
+1p2,3fs,m,Mesjid Al Alam Kendari

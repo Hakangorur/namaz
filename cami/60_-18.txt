@@ -1,0 +1,36 @@
+wxb,357,m,|مسجد أولاد محلة
+j10,bct,u,
+ktp,hlm,u,
+kzl,gdt,u,
+979,euz,u,
+zw9,9he,u,
+11al,dkl,m,Mosquée Oulad Aarfa
+10qa,aoa,m,Mosquée Mhaita
+zr3,8eb,m,Mosquée Badr
+10ur,aik,m,Mosquée Ennour
+1067,9ki,m,Mosquée Tasoukt Ighezifen
+ytq,1pn,u,
+z0s,78b,u,
+z4e,9k7,u,
+tjf,wk4,u,
+10k0,9dc,m,Mosquée Ferq Lahbab
+105b,9fl,m,Grand Mosquée الجامع الكبير|الجامع الكبير
+10hh,abs,m,
+1109,9tg,u,
+11ar,dk8,m,Mosquée Oulad Aarfa
+wvm,9n5,m,
+10st,9fz,m,Mosquée Arrahma
+1069,9kk,m,Mosquée Tasoukt Ighezifen
+wx8,351,m,|مسجد أولاد محلة
+10fy,9jv,m,Dar Baroud
+109t,7xs,m,Mosquée Sidi Belkass
+dl1,tk6,u,
+10hh,abs,m,Mosquée Hassan I
+107l,997,m,
+103d,9qy,m,Mosque Arrachad
+106n,92p,m,Mosquee Assarag
+106z,amh,m,Mosquée Nadim
+108a,a3t,m,Mosqué Belakchach
+10tg,b1j,m,Mosquée Bouikido
+10ie,8uv,m,Mosque Agafay
+vj6,9ww,u,

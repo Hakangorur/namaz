@@ -1,0 +1,7 @@
+uq6,bs1,m,Mesjid Raya Al-Muhajirin
+rtc,4al,m,Masjid Al-Jihad
+mep,iu8,m,Masjid Assalam
+nq8,h5y,m,Masjid Ar-Rahmah
+pdb,fvf,u,
+qgb,e5o,m,Masjid Al-Hidayah
+nwu,nos,m,Masjid Darul Muttaqin

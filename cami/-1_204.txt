@@ -1,0 +1,35 @@
+vto,mp9,m,Masjid At-Taqwa
+w8c,mhm,u,
+bzc,pga,u,Mushalah Khairun Nashihin
+roh,d1h,m,Masjid Nurul Iman
+8ef,y4w,m,Masjid Raya Nurul Iman
+ryr,ckr,u,
+7s4,vlb,u,
+yhd,8jj,m,Masjid Al-Khairat
+roi,d1i,u,
+z7d,8k5,u,
+12iv,8i4,m,Masjid Taqwatul Ikhsan
+swq,bwm,u,
+f7i,nd5,u,
+6en,yw2,m,Masjid Nurul Ibadah
+6nq,yu0,m,
+89c,yvd,m,Masjid Miftahul Jannah
+aml,jud,m,Masjid Al-Mukhlisin
+vto,mov,u,
+c1t,pqk,m,Masjid At-Taqwa
+9gw,m3g,m,Masjid Raya Al Mujahidin
+9nq,lkd,m,Masjid Al-Muttaqin
+9nh,kwz,m,Masjid Jami' At Taqwa
+9q6,moi,m,Masjid Nurul Hidayah
+9yg,mjo,s,Mushollah Niftahul Jannah
+a6o,mfa,m,Masjid Al-Ihsan
+acv,mmw,m,Masjid Al-Muslimin
+aq2,mkw,m,Masjid/Mushollah
+b62,mey,s,Mushollah "Miftakhul 'Ulum"
+av3,mvn,s,Musholla Nurul Hidayah
+awb,n5b,m,Masjid Mujahiddin
+9xg,m8j,m,Masjid Al-Muttaqin
+7w8,z3t,m,Masjid Nurul Huda
+8nj,z71,m,Masjid At-Taqwa
+820,yfu,m,Masjid Darul Ihsan
+969,y37,m,Masjid AL HIDAYAH

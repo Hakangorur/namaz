@@ -1,0 +1,91 @@
+3ak,7gj,m,
+87p,20p,m,Masjid Al-Muhajirin
+bqi,8pl,u,Majid Nurjadid
+7wl,bzd,m,Mesjid Kantalai
+b9c,bk1,m,Mesjid Babul Jannah
+dko,cp8,m,Mesjid Palabusa
+cei,cqo,m,Mesjid Kalipulipu
+8bt,dsk,m,MESJID AL-JABAR NUR
+8ge,a2w,m,Masjid Kantalai
+c4i,fq3,s,Mushola
+d10,eg7,m,Masjid Nurul Yaqin
+62t,bk2,m,Mesjid Nurul Falaq
+2ye,8ec,m,Mesjid Assbabu Salam
+7av,9qf,m,Masjid Kolese
+25l,9bk,m,Mesjid
+2d0,a1n,m,Mesjid
+2cc,aaq,m,Mesjid
+2oy,7i5,m,Masjid Al Ikhlas Kantor Kecamatan Murhum
+2ed,7xk,m,Mesjid
+20v,7h9,m,Mesjid
+2v8,8yo,m,Mesjid
+2vi,8pz,m,Mesjid
+2l1,b9h,m,Mesjid
+1no,epl,m,Mesjid
+1wr,ds2,m,Masjid Wakaisua
+1vu,e3u,m,Masjid Kabauria
+20r,7vi,m,Mesjid Keraton Buton
+3am,8ud,m,Mesjid Batulo
+3bo,85m,m,Mesjid Raya Baubau
+6v7,54d,u,
+2m5,8bc,m,Masjid Baitul Ma'mur
+cca,2xq,m,Mesjid
+7p9,cwu,m,Masjid Liabuku
+1136,yr2,m,
+10me,ywg,m,Mesjid Raya Kambowa
+mqi,119,m,Masjid Al-Ikhsan
+5j0,bld,m,Mesjid Al Muhajirin
+5bu,bl4,m,Mesjid Nurul Sabah
+1yd,ref,u,
+yc,fjj,m,Mesjid Karya Baru
+27q,d82,m,Mesjid Komba-komba
+1zw,dyn,m,Masjid Kompi 725
+1y3,ehq,m,Mesjid
+13k,fb1,m,Mesjid
+8fx,9uy,m,Masjid Kalia-Lia
+8ud,a4c,m,Masjid Kalia-Lia
+6c2,1jh,m,Mesjid Al-Jihad
+5r0,9jz,m,Mesjid Sukanaeo
+5ff,a20,m,Mesjid
+5gg,9lj,u,
+33j,9tu,m,Mesjid Babusalam
+l5v,nov,m,Masjid Lambunsango Timur
+8ed,a05,u,
+33d,89v,m,Masjid Tomba
+2ui,7yp,u,
+lnn,od1,m,Masjid Lambunsango
+31w,85b,m,Masjid Kanakea
+2zj,7j5,m,
+3df,7hr,m,Masjid Kaobula
+34o,79o,m,Masjid Wameo
+314,9h2,m,
+12k6,z4e,m,
+hke,g5q,m,mesjid
+unn,10c9,m,Masjid Konde
+1am,qxr,m,mesjid saragi
+2z9,95h,u,Mushala SMPN 1 Baubau
+1oo,6s1,u,mushala
+62w,bjq,u,
+c9d,f0a,m,Masjid Nurul Yaqin
+7b5,9qa,u,
+iww,5hk,m,Masjid SMA N 1 Gu
+jh9,5pm,m,Masjid Kanangka-nangka
+7v4,dbz,m,Mesjid Al-Amin
+b9c,bkc,u,
+34u,7s4,m,Mesjid Lanto
+75b,a21,m,Masjid Al-Arabiyah
+gcw,jz,u,
+2o7,95y,m,
+35x,812,m,Mesjid Syech Abdul Wahid
+2s6,7of,m,Mesjid
+2bk,7a1,m,
+2vr,7t7,m,Masjid Jami Asrah Batupoara
+277,7br,m,
+6v9,5bx,m,Masjid Desa
+e28,29n,u,
+2dh,6wh,m,Masjid Panti Asuhan Muslimin Bau - Bau
+2ww,7a4,m,Masjid Jabal Nur
+ab7,939,u,
+rwl,1qc,m,Masjid Miftahun Najah
+2p8,81l,m,
+a66,9bv,m,Masjid Al-Muhajirin

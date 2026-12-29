@@ -1,0 +1,51 @@
+bz9,me3,m,مسجد عمر بن الخطاب
+8nm,123v,m,جامع النور||Mosque
+dyv,zch,m,جامع الحمد||Mosque
+eoc,z3w,u,
+fkk,yv4,u,
+mhp,myv,m,جامع الماثلين||Mosque
+lcq,j0e,m,جامع الرحمة||Mosque
+fzb,4dk,m,Mosquée Teskraya||Mosque
+m1e,srn,u,Sidi Salem
+2fi,sr5,m,Mosquée Ain Ghellal||Mosque
+kjp,t1k,m,
+jc5,tfe,m,
+jsk,q9h,u,
+i6v,rxr,m,
+hy4,s3q,m,Mosquée Batha
+i00,vwd,u,
+ids,se5,m,
+idq,se7,m,Mosqueé Sayyida Aïcha
+i6g,r9l,m,Mosquée Fatima
+iqh,rrz,m,مسجد الاحسان
+jqr,t4x,m,
+jqy,t53,m,جامع الهداية
+jby,tfn,m,جامع الغفران
+l4v,sqk,m,Mosque Sidi Annan
+ljo,ssc,m,جامع عبد الرحمان
+ktq,scq,m,
+oki,qhf,m,
+oko,qhc,m,جامع الناظور
+lin,sxo,m,Mosquée El Médina
+juh,so4,u,
+jng,slb,u,
+kh7,qhb,u,
+kty,sd1,m,مسجد الفتح
+lvr,rm6,u,Jamaa El Bhira
+lgf,t29,m,مسجد القصبة||Masjid La Ksiba
+lwj,s5u,u,
+mi2,s3s,u,
+l9l,stv,m,جامع الربع||Mosque
+fm8,jgd,m,جامع فروة||Mosque
+2fh,sr8,m,
+lgh,swb,m,Sidi Mastari Mosque
+kl9,t3a,u,Angle Sidi Kacem
+kjp,t1r,m,مسجد المختار||Al Mokhtar Mosque
+bs9,moj,m,La veille mosquée de Menzel Bourguiba
+kej,qte,m,مسجد التوبة
+345,cj0,m,مسجد الشهداء||Masdjid ash-Shuhada
+i6z,ryo,m,الجامع الكبير بمنزل عبد الرحمان||Great Mosque house of Abdul Rahman
+j8j,s2z,u,
+4ve,wrt,m,جامع البسباسية||Mosque
+l95,rhx,m,جامع الشهداء||Mosque
+bqg,lt2,m,مسجد حي النجاح

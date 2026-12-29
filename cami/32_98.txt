@@ -1,0 +1,45 @@
+axs,vrd,u,
+ajt,v0s,u,
+a49,ter,u,
+arz,r0d,u,
+ajz,kt3,u,
+avy,kn4,m,مسجد سماكو
+40k,45c,m,مسجد
+2va,i2,m,مسجد الرملة
+3lu,ev,m,مسجد
+3aj,f9,m,مسجد العيدروس
+3uc,b7,m,مسجد الخير||Masjid al Khayr
+42l,34,m,مسجد الحداد||Masjid al Haddad
+4gx,j5,m,مسجد الحداد||Masjid al Haddad
+4pd,6v,m,مسجد الزهرة||Masjid az Zahrah
+4q0,1w1,m,مسجد الرحمن
+9sh,bfm,u,
+a74,bo6,m,مسجد مصعب بن عمير
+bla,kqc,u,
+9xn,jhu,u,
+4a9,2b,m,مسجد عمر||Masjid `Umar
+55t,x2,m,جامع دمون||Jami` Dammun
+3cu,d4,m,مسجد الرملة|مسجد العيدروس|Masjid al `Aydarus
+47z,ub,m,مسجد الإحسان||Masjid al Ihsan
+4j9,jm,m,مسجد الصديق||Masjid as Siddiq
+5wn,l9,m,مسجد التقوى||Masjid at Taqwa
+4tz,1nw,m,جامع الفجير||Jami` al Fujayr
+4m5,16,m,مسجد با حبليل||Masjid Ba Hablil
+4nf,13,m,مسجد با فقيه||Masjid Ba Faqih
+4p0,2b,m,مسجد الزهرة||Masjid az Zahrah
+4v8,hq,m,مسجد علي بن أبي طالب||Masjid `Ali Bin Abi Talib
+4wf,az,m,مسجد مولى العرض||Masjid Mawla al `Arad
+4t1,1a,m,مسجد الحداد||Masjid al Haddad
+4sv,3j,m,مسجد شهاب الدين||Masjid Shihab ad Din
+4z7,4r,m,مسجد الرحمن||Masjid ar Rahman
+50w,ps,m,مسجد بلفقية||Masjid Bilfaqiyah
+58q,uc,m,مسجد مشهور||Masjid Mashhur
+355,57g,u,
+b61,bo8,u,
+b92,bys,u,
+4k6,xp,m,مسجد الفاروق
+4my,1re,m,
+4sq,21c,m,
+4q7,1vz,m,
+4ud,1nl,m,
+bbb,mky,u,

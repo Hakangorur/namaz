@@ -1,0 +1,14 @@
+2hn,x9o,u,Məscid
+2aj,zdl,u,Seyid Mürsəl Məscidi
+3ss,zo6,u,Cümə məscidi Ağcabədi
+53k,415,u,Seyid Lazım Ağa Ziyarətgahı
+53b,41x,u,Cümşüd Məscidi
+tbf,9wj,u,İmamzadə Kompleksi
+53j,415,m,
+em,4c1,m,Dərbədər Məscid
+4dv,46f,m,Şöhrətbəyim Məscidi
+3o8,4p0,m,Ramazan Məscidi
+2g8,5i9,m,Müsəllim Məscid
+24t,5nl,m,Ocaq-Pir Məscidi
+14z,55g,m,Karvansara Məscid
+53a,41h,u,

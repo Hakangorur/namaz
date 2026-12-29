@@ -1,0 +1,22 @@
+fms,c1l,m,Masjid As Salam|مسجد السلام
+g75,6o2,u,Islamische Gemeinschaft Göppingen, Uhingen, Geislingen e.V.
+nr6,2iw,u,IGMG
+owf,zqs,m,Milli Görus Moschee
+nqy,32j,u,Ditib Islamische Gemeinde
+11bj,4oc,m,Mehmet Akif Ersoy
+njk,5qz,m,Türkisch-Islamischer Verein e.V.
+11j9,l38,u,Türkisch-Islamische Religions- und Kulturunion Gaildorf und Umgebung e.V.
+n48,nbq,m,IGMG Mevlana Camii Schwäbisch Gmünd
+fe1,c1y,m,Merkez Camii
+ng1,nd8,m,Arabisch-Deutscher Kulturverein e.V.|مسجد جمعية الثقافة العربية الألمانية.
+na9,opf,u,Islamische Gemeinschaft e.V.
+n5e,osb,u,Alevitisches Kultur Zentrum Schwäbisch Gmünd e.V.
+g6y,5xz,m,Verein Fathi Camii
+gql,2et,u,
+e14,mrx,m,Donzdorf Camii
+mt4,xfs,m,Ulu Moschee Heubach
+9xp,qc3,m,Yavus Sultan Salim Moschee
+sjd,9yo,m,Bilal-i Habeşi Cami
+3m3,w38,u,
+fbr,bwy,m,Göppingen Camii
+njq,n94,m,Sehitler Merkez Moschee

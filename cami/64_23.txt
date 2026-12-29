@@ -1,0 +1,13 @@
+3q9,3bk,u,
+1f4,zcb,m,مسجد
+1g6,101m,m,مسجد أولاد بدر
+1nb,yis,m,مسجد جعفر بن أبي طالب
+xs,35t,m,مسجد الشهداء||Mosque
+2w7,2w9,m,مسجد الزبير بن عوام||Mosque
+47v,2zi,m,مسجد|مسجد ابوبكر الصديق|Mosque
+10sv,lsy,m,مسجد القرار||Mosque
+unm,kpz,u,
+10sv,lsx,m,مسجد القرار||Mosque
+qs,iup,u,
+xq,35v,u,
+5iw,js,u,

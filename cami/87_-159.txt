@@ -1,0 +1,55 @@
+db7,8om,u,Toronto Islamic Centre (TIC) & Community Services
+cd6,ain,u,Regent Park Islamic Resource Center
+cxq,cbc,u,https://papemosque.ca/
+dyn,d0s,m,Masjid Mosque
+g3z,cca,u,Don Mills Jamatkhana
+bzm,8sz,m,Masjid Toronto
+esb,ge9,m,Baitul Aman Masjid
+dx5,cnd,m,Madina Masjid
+c51,ae4,m,Masjid Omar Bin Khatab
+k2u,lka,m,Jaame Masjid Scarborough
+fyi,1uw,u,Al-Hikmah Centre Inc
+cbm,4ux,u,Islamic Information & Dawah Centre International
+ccj,1h7,m,Albanian Mosque - Albanian Muslim Society of Toronto
+cc3,aba,m,Masjidur Rahmah
+e57,1gw,u,The Reign of Islamic Da'Wah
+awt,58m,m,Hamza Mosque
+f9w,3qu,u,Al Qalam Islamic Community Center
+iur,lly,m,Masjid Bilal
+lbu,kte,m,Masjid Al Jannah
+wgm,df9,u,al-Hussain Foundation Centre
+gzy,esv,u,Afghan-Canadian Islamic Community
+l2b,cri,u,Abu Huraria Centre
+gvu,k1j,u,Baitul Jannah Islamic Center
+ww2,zc5,m,Baitul Mahdi Mosque
+qy9,750,m,Dawoodi Bohra Al Masjid Al Saifee Anjuman-e-Burhani
+h9u,cuo,u,Ismaili Centre Toronto
+r9y,woo,m,Pickering Islamic Centre
+wgj,df6,m,
+qdm,i64,m,Jam'e Masjid Markham
+dx6,cnf,m,
+fsp,bgk,m,Masjid Dar Us Salaam
+jek,ico,m,Scarborough Muslim Association - Jame Abu Bakr Siddique Masjid
+mzu,jxl,m,Islamic Foundation of Toronto
+r4i,10sd,u,Sayyidah Zainab
+btw,3ig,m,Jami Mosque
+gai,ft5,u,Islamic Research Center of Canada Inc.
+h3g,eqh,u,
+k2t,lkc,m,Jaame Masjid Scarborough
+htb,i20,m,Salaheddin Islamic Centre
+qd6,313,m,Jaffari Community Centre
+ogc,ijd,u,Ismaili Jamatkhana Scarborough
+eyo,h5c,m,Baitul Mukarram Islamic Society
+o0d,7pf,u,Imam Mahdi Islamic Centre
+olg,kug,m,Islamic Institute of Toronto
+l63,od3,m,Spiritual Society Canada
+iw2,hjs,u,Al-Huda Islamic Centre
+n90,crl,m,Masjid al-Faisal (Islamic Society of Willowdale)
+emu,25y,m,Masjid El Noor
+i69,gw8,m,
+jzj,104,u,Imdadul Islamic Jamat
+kun,gxa,m,Masjid Huzaifah
+xp1,76d,m,Islamic Society of York Region
+v9m,i7l,m,Masjid Darul Iman
+d4z,dwx,m,Faith Mosque
+mq8,rw9,m,Usman Gousi Mosque

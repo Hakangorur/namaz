@@ -1,0 +1,255 @@
+7xx,rsf,m,Masjid An-Nur
+7r5,ron,m,Mesjid Al-khairaat
+7dw,rlq,m,Masjid Nurul Khairat
+5cp,rca,m,Masjid Al Amin Palupi Mandiri
+9rr,v3q,m,Mesjid Al-Faruq Bukit Dadavi
+5nh,seh,m,Masjid Ar Rahmah Tinggede
+5md,vgw,m,Masjid Al-Ikhlas JM Kaleb
+9gq,p9e,m,Masjid Husnayain||Husnayain Mosque
+5nk,seh,m,Masjid Ar Rahmah
+81y,u04,m,Mesjid Al Irsyad
+7te,v1y,m,Mesjid Al Istiqamah
+7my,vrg,m,Mesjid Al-Muttaqin
+589,uoo,m,Mesjid An-Nas
+7h7,vqw,m,Mesjid Baitul Haq
+9np,t1s,m,Mesjid Nur Hasanah
+7pm,umu,m,Mesjid Nurul Muqarrabin
+e2b,tj1,m,Mesjid Al Ahsar
+5iv,rgh,m,Mesjid Al Hidayah
+epm,ul6,m,Mesjid Al Hijrah
+5it,rqt,m,Mesjid BTN Palupi
+54p,rq3,m,Mesjid Nurul Iman
+rb5,ien,m,Masjid Haqqul Yaqin
+7h7,rfs,m,Masjid
+8xl,qic,u,
+5je,umk,m,Masjid Nur Alim
+7js,tqr,u,MASJID AL AMANAH BPN
+c87,ucg,s,FATEK Musholla
+qjb,o8l,m,
+8oq,sad,m,Mesjid Undata
+avx,tc5,m,Masjid Al-Ikhlas
+8lr,rzk,u,
+97u,pzr,m,Masjid Al-Mujahidin
+a3c,tyu,m,Mesjid Jabal Nur
+9y5,t64,m,Mesjid Ulil Albab UNISMUH
+8u3,sor,u,
+9ei,stb,m,Masjid Uswatun Khasanah
+8xn,sy9,m,Masjid Al Tarbiyah
+a9e,pgt,m,Mesjid Sublul Khairat
+8e7,s76,m,Mesjid
+cnv,tez,u,
+906,te6,m,Masjid Ar Rahman
+bid,p0v,m,Masjid Al-Abraar
+fcx,nf9,m,
+ebl,nxu,m,
+bem,omh,m,
+bqs,ogt,m,Masjid Jabal Nur
+bz4,olh,m,Mesjid Nurul Hidayah
+bbw,p4b,m,
+arj,ovc,m,Masjid Al Mubarakah
+9gp,p9e,m,
+9sw,omx,m,
+b0e,ode,m,Masjid Al Huriyyah
+o5p,qbr,m,Masjid Nurul Iman
+nbd,rgo,u,
+nd7,rs9,m,
+nxr,riy,m,
+knx,ruq,m,Masjid At-Taubah
+kob,s2h,m,Masjid PLN
+kfo,rz6,m,Masjid Jami Tawaeli
+kp4,rn0,u,Mushalla LDII
+kxj,rig,m,Masjid Al-Ijtihad
+627,sfy,m,Mesjid Al Jihad
+6pn,tr1,m,Mesjid Al-mustaqim
+1to,tbm,u,
+7yu,r22,m,Mesjid Al Aisyah
+7xo,rlf,m,Masjid Al Ikhsan
+7zj,qto,m,Mesjid An Nur Pogego
+7q5,r6y,m,Mesjid Jamaah Tablig
+7ny,rik,m,Mesjid Al Kautsar
+7pm,q9o,m,Mesjid Nurul Ikhlas
+7ot,qpr,m,Mesjid Al Ikhlas
+7tn,qwn,m,Mesjid Babus Salam
+1kh,t3o,u,
+vd,ssw,u,
+rw,ryk,u,
+8h9,qaw,m,Masjid Nuuruttaubah
+b2e,tg5,m,
+btg,tdf,u,
+7j2,pw6,u,
+7lk,q1u,u,
+4ki,sne,u,
+4j2,sei,u,
+4de,rxc,u,
+6ib,rmt,m,
+5j4,st1,u,
+bw5,usw,m,Baitul Makmur Mosque
+7z0,sn0,m,Mesjid Kompleks DPRD
+7gn,q94,m,Mesjid An-Naim Balaroa
+86q,r78,m,Mesjid Agung Darussalam Palu
+7tc,q8n,m,Mesjid Al Hidayah
+7k6,qeg,m,
+75a,q5r,m,Mesjid Ar Rahman
+8hc,qso,m,Mesjid Al Abrar
+6xp,q54,u,
+6xu,qd3,m,
+72i,ry0,m,Mesjid Babul Rahman
+71d,qss,u,
+7en,rz8,m,Mesjid Jami Istiqamah
+7fk,rw6,m,Mesjid Al Ikhsan
+69e,s5r,m,Mesjid Babul Falah
+6y0,t15,m,Mesjid Darussalam
+7j5,s7a,m,Mesjid Babul Jannah
+7n4,s25,m,Masjid Al Tihhat
+6yu,sah,u,
+5p4,qgt,m,Mesjid Al Ahsar
+5ok,qvh,m,Mesjid As Syakirin
+8hi,syd,m,Masjid Al Haq
+4dl,tl1,u,
+6dp,rj2,m,Mesjid Penginapan Alam Raya
+5z9,rfm,m,Masjid Quba
+71g,r3c,m,
+6w9,rpf,m,
+72t,r72,m,
+6wi,rdy,m,
+66c,uad,m,Mesjid Jami Al Amin
+66q,tsw,m,Mesjid Al Ikhlas
+672,upx,m,Mesjid Salman
+75p,ths,m,Mesjid Darul Hamka
+7ef,tbx,m,Mesjid KPPN
+7lm,swj,m,Mesjid Raya Baiturrahim Palu
+7iu,tva,m,Masjid Al Istiqamah
+7ji,u3m,m,Mesjid Al-Bayan
+710,tc4,m,Mesjid Umar bin Khattab
+60c,t7f,m,Mesjid Al Falah
+6a0,t64,m,Mesjid Darul Amin
+6ml,t4n,m,Mesjid Al Mu'minin
+6sf,t6r,u,
+6bm,te8,m,Mesjid Miftahul Jannah
+7k5,sj3,m,Masjid Ar-Rahman
+7sq,san,m,Masjid Al Ukhuwah
+5c7,ubn,m,Masjid Mizabur Rahmah
+5hc,uhv,m,Masjid Al Ikhwan
+5kj,uba,u,
+5s3,u9l,m,Masjid Nurul Amin
+753,tug,m,Mesjid Al Muhajirin
+5cy,uob,m,Mesjid At-Ta'lim
+4f0,ucs,u,
+57u,ugd,m,Masjid An-Nur
+4my,uz7,m,Mesjid Al Ikhsan
+638,qed,m,
+c1d,ug7,m,Mesjid Darul Hikmah
+3qx,w78,m,Masjid An-Nur
+2ql,vpp,u,
+8fd,t6k,m,Mesjid At Thuhuriyah
+8av,t09,m,Mesjid Babussalam
+829,q4b,u,
+6yh,qge,m,Masjid Imam Muslim
+8tw,u7u,m,
+49a,wq3,u,
+3qh,wfe,m,Masjid Al Mujahidin
+422,vqm,m,Masjid Al Fat
+432,w3v,m,Masjid Al Ikhlas
+7z7,tbf,m,Mesjid Jannatul Firdaus
+83h,tga,m,Mesjid Al Ikhlas
+7sk,teo,m,Masjid Al Khairiyah
+7wl,t56,m,Mesjid An-Ni'mah
+7gf,rbh,m,Mesjid Ar Rahman
+7m8,r38,m,Masjid Al-Muhajirin
+6a2,svy,m,Masjid Ainun Jaariyah
+bzf,tpi,m,Mesjid Dewan Dakwah
+6rs,txx,m,Mesjid Nurul Hidayah
+6xd,tts,m,Mesjid As Syahid
+k06,rlk,m,Masjid Al Qadar
+73p,rij,m,Mesjid Nur As Syahadah
+k1o,rf9,m,Masjid Al-Mujahidin
+6t6,spb,m,Mesjid Al Jariah
+k06,s13,m,Masjid Al-Mustakim
+7dv,rly,m,Mesjid Nurul Khairat
+6an,ugl,u,
+6f5,uai,m,Mesjid Uswatun Khasah
+769,ueo,m,Mesjid Rodhatul Jannah
+86z,rnu,m,Mesjid Jami
+8e0,tax,m,Mesjid Baitul Khidmat
+c4b,tj4,m,Mesjid Al Istigfar
+byf,tcj,u,
+ch6,tk4,m,Masjid Raodha
+7j2,rr5,u,
+78d,rt9,m,Mesjid Al Qalbu
+7ps,u7g,m,
+c22,v3w,m,Mesjid Al Aqsa
+7w3,si4,m,Mesjid Al-Maarif
+80c,sam,u,
+7ew,t7y,m,Mesjid SMAN 2
+7wb,tsg,m,Mesjid Istiqlal
+7v4,u0o,m,Mesjid Al Khalwad
+bap,u5t,m,Masjid Al Muhajirin
+buj,v4d,m,Masjid Al-Aqsa
+bmb,u4d,m,Masjid Babul Awwabin
+7v1,ub3,m,Mesjid Al Ikhlas Tanamodindi
+6h8,ufr,m,Mesjid Al Marwah
+q1g,h9c,m,
+laj,f5v,m,Masjid Al Munawarah
+k53,gl3,m,
+kj7,g86,m,
+1wp,w70,m,Masjid Daeng Lando
+1c8,w0w,m,Masjid Rt 04 Dusun 02
+1yr,w42,s,Mushola Al Manah
+1gk,uug,s,Mushola Al Ikhsan
+1dh,ug0,m,Masjid Ar Rahman
+hyr,m73,m,Masjid Al-Furqon
+hl1,maj,m,Masjid Al-Mubarak
+gun,mn8,m,Masjid Loli Saluran
+ir2,gq6,m,Masjid Al-Fatah
+b1,ss2,m,
+hw3,e2d,m,
+jrt,edg,m,
+pmy,omq,m,Masjid Babul-Jannah
+q26,ojo,m,Masjid Ar-Rahman
+q98,ocj,s,Musala Al-Hairat
+st3,o1q,u,
+v56,pw0,u,
+u,y5v,s,Mushola
+2t2,wzn,u,
+ml0,euy,m,Masjid Ampompai
+7i,wl7,s,Mushola
+28t,tfl,u,
+6mv,s1l,m,Mesjid Al Ikhlas
+x2k,phy,m,
+qw1,spq,m,
+w8u,quu,u,
+5ni,seh,m,Mesjid Ar Rahmah
+11t7,p76,u,
+csg,o2l,m,
+9rx,v3i,m,Mesjid Al Faruq Bukit Dadavi
+ax7,tlo,m,
+6cz,vbs,m,Mesjid Bandara
+6g2,rdb,m,
+6be,v7k,m,Masjid Al-Muqarrabin
+5yz,qlx,m,
+3k0,q6i,u,
+1gq,rv9,u,
+u7,wez,s,Mushola Al Zikran
+852,qh7,m,Masjid Al Mubarak
+8m2,qdo,m,Masjid Al Amin Bumi Bahari
+8y9,rb5,m,Masjid Argam Bab Al Rahman
+793,pu9,u,
+75h,pvq,u,
+hij,l4v,s,Musala Al-Khabir
+ife,g8n,m,
+il2,hch,u,Mushalla Al-Muhajirin
+kxt,11lt,s,Musholla Nur Hidayatullah
+8cx,qjb,m,Masjid Iqra
+ca,xde,s,Mushola
+dl,xmj,s,Mushola Al-Azhar
+er,x3f,s,Mushola
+ld,wi1,m,Masjid At Tartib
+1ec,ukx,u,
+py,ul1,s,Mushola
+2p4,w51,u,
+2lr,wpg,m,Masjid Nurul Ilmi
+1kf,w5m,m,Masjid Al Muhajirin
+437,vsa,u,
+365,w4i,m,Masjid Al Falah
+b2o,oo1,m,Masjid Norazli
+7kq,pbd,u,

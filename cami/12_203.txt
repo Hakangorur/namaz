@@ -1,0 +1,44 @@
+ujl,1dm,m,มัสยิดยุมอียะห์||Jumiyah Mosque
+ug2,17z,m,มัสยิดปากีสถาน||Pakistan Mosque
+trb,19v,u,
+y44,p2d,u,มัสยิด​อัล–อิฮซาน
+qsq,ktv,u,
+s8y,jyt,u,
+tmf,qfo,u,
+23f,z2l,u,
+2v3,z3q,u,
+1lj,xps,u,
+2kj,1143,u,
+jw,rkp,u,
+se,119o,u,
+2il,xu6,u,
+2yt,sos,u,
+4qo,tfz,u,
+727,12j5,u,
+8fp,t7u,u,
+ivg,p7e,u,
+d7h,pba,u,
+gq6,omn,u,
+ivw,qk4,u,
+jmz,p4x,u,
+jt0,zk2,u,
+o61,vd5,u,
+o7l,oo7,u,
+wql,pb5,u,มัสยิดบูรณะ
+uzd,1jv,u,มัสยิดบือแนยือราโม
+rog,2yz,u,มัสยิดสะโล
+sjh,7dt,u,มัสยิดบือแรง
+1pz,ztz,u,
+11d6,c2r,m,มัสยิดตะโละมาเนาะ||300 Years Mosque
+x90,oxf,m,||Masjid Raja (Masjid Jamií Menara)
+v4b,ovg,m,||Masjid Jamaiah Jakaniah
+va6,ovu,m,มัสยิดอิสติกลา||Masjid Istikla
+7jx,eu9,u,
+wqy,ou5,m,
+1sq,zjf,u,
+z1d,m6x,u,
+y8o,otz,u,มัสยิด​ประจำ​จังหวัด​นราธิวาส​
+16k,118v,m,Masjid Jubli Perak Sultan Ismail Petra|مسجد جوبلي بيراك السلطان إسماعيل بيترا|Sultan Ismail Petra Mosque
+yei,ofv,u,มัสยิดราเซาะห์เปาะโก๊ะ
+xn4,m1b,m,มัสยิดมหาวิทยาลัยนราธิวาสราชนครินทร์
+vk5,oql,m,

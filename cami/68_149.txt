@@ -1,0 +1,382 @@
+5k2,on3,m,Masjid Bilal
+qq,li9,m,Jamia Masjid, Gogoo
+2q3,oh2,m,Shah-i-Hamdan Masjid
+2sj,okf,m,Jamia Masjid Gousia
+h0,mss,u,
+213,nhv,m,Masjid Abu Bakr
+1mq,ohx,m,Masjid Shah-i-Hamdan
+1dk,odi,m,Masjid Ameer-i-Kabeer
+ow,nrg,m,Masjid Abu Hanifa
+1mu,ov9,m,Jamia Masjid Salfia
+1kj,ou3,m,Jamia Masjid Hanafia
+16c,p2u,m,Masjid Ahl Hadith
+151,tkn,u,Imam Bara
+5g,pak,m,Jamia Masjid
+117,n3t,m,Masjid Syed Jafar
+6li,n12,m,Medical College Masjid
+1so,p2l,m,Chinar Masjid
+6ur,kkx,m,Masjid Rehmat
+5z5,ppn,m,Masjid
+j3,p7a,m,Masjid
+lp9,n4i,m,Jamia Masjid Manigam
+2e3,o1n,m,Masjid Umar
+111,n8h,u,
+110,nj0,u,
+1vs,n47,m,Masjid Aisha
+2aa,mi9,m,Jamia Masjid Goripora
+rj,nd9,m,Masjid Abu Bakr
+11y,nud,u,
+17f,ogw,m,Masjid Ismail
+6pv,nin,m,Masjid Khairuz Zamaan
+6n1,nhz,m,Sona Masjid
+6lr,nh0,m,Qazi Masjid
+6l2,ncz,m,Maidan Masjid
+a79,9g6,m,masjid shareef
+a7u,9kd,u,imambargah Bonichakal
+7j0,lpz,m,Masjid Hanfi
+7k5,lqa,m,Masjid Jamia Ahlihadees
+8cw,b0k,m,Masjid-e-Iqra
+7sb,b5l,m,Masjid-e-Aqsa
+79i,afm,m,Jamia Masjid Nowpora
+7qt,b9t,m,Masjid-e-Ibrahim
+7x7,b8v,m,Masjid-e-Muhammadiya
+7bk,amu,m,Masjid-e-Muhammadiya
+7xh,be9,u,Eidgah Kawoosa Khalisa
+7zx,b9a,m,Jamia Masjid Kawoosa khalisa
+85u,b7h,m,Masjid-e-Asraar
+4c4,7l3,m,Jamia Masjid Rathsun
+7kk,9vi,m,Jamia Masjid BuchiPora
+4mg,5u2,m,Jamia Masjid Aripanthan
+4q7,5z3,m,Masjid e Ibrahim
+7ws,bft,m,Shahi Kirman Masjid
+7x9,a2f,m,Masjid-e-Zohaan
+834,aal,m,Masjid-e-Al-falah
+7lm,b2b,m,مسجد طہ
+8z0,dc0,m,Jamia Masjid Narbal
+91f,dg4,m,Jamia Masjid Narbal
+8gy,bz7,m,Jamia Masjid Checki-Kawoosa
+5dn,cqq,m,Jamia Masjid Naidgaam
+5vr,f1l,m,Jamia Masjid PethDaharmuna
+8f2,tpl,m,Masjid Vakeel Colony
+qg,l7o,m,Masjid Bilal
+151,l38,m,Masjid Umar
+2v7,mke,m,Masjid i Ibrahim
+5aw,l93,m,Masjid Salafia
+8rk,hkn,m,Masjid Umar bin Khattab
+27w,ngm,m,Jamia Masjid Sanat Nagar
+6j8,kvt,m,Umer Masjid
+9wr,npt,m,Masjid Usmaniya
+2j3,odh,m,مسجد نور||Noor Mosque
+fnn,rp,m,Masjid Bilal - Pamposh Colony
+6po,ndj,m,Bayjaqi Masjid
+61y,nws,m,Masjid Nooh
+6c5,b8b,u,Old Jamia Russu
+66m,atu,m,Al-Athari Mosque
+66l,axn,m,Masjid Taqwa
+6bb,b60,m,Masjid Tawheed, Russu
+875,oew,u,
+6rf,nd2,m,Shokhi Masjid
+873,tf8,m,Masjid Al-Huda Jamiat Ahli Hadith
+7z5,u26,m,Masjid Puhloo
+8sw,tvu,m,Masjid Rehmatanlil Alimeen Jamiat Ahlihadees
+8bt,tbo,m,Jamia Masjid Brein
+85e,ths,m,Masjid Bulle
+8rc,ths,m,Masjid Hussain
+9dx,tsh,m,Ahlul Hadith Masjid
+na,vvy,m,Molvi Masjid
+5xn,obu,m,SP College Masjid
+asn,6sv,m,Masjid Umer
+3ox,ooh,m,Masjid Huda
+3dr,opu,m,Masjid Arafat Hanafia
+5hb,oer,m,Masjid Imam Zaman
+4rj,mv8,m,Masjid Kausar Hanafia
+gk4,ivo,m,Masjid
+b10,6ya,m,Jamia Masjid Muslim Ibn Aqeel
+671,prr,m,Jamia Masjid Buchwara
+1hs,nv4,m,Al hadeeth Masjid
+6xx,kz2,m,Bait Ul Salaam Mosque
+5g1,orb,u,
+2f6,ot5,m,Jamia Ahlihadees Masjid Nowgam
+59f,l41,m,Masjid Abu Bakr
+bnh,nnd,u,
+bjm,o38,u,
+gg2,kmu,m,Jamia Masjid
+hfd,k2c,m,Jamia masjid
+h4g,k5q,m,Masjid Shareif
+hbt,k5t,m,Masjid Shareif
+3nd,sjt,m,Masjid Imam Ali (a.s)
+3oa,sct,m,Masjid Jamia Hanfia Pandrethan
+3so,sb5,m,Masjid
+3oe,sj6,u,Imam bargah
+3ck,sr1,m,Habba khatoon Masjid
+fxm,k15,m,Jamia Masjid Saloora
+6nf,mj1,u,Darul Uloom Muhamadiya
+6mu,mm6,m,Masjid Shareef Hazrat Abdullah Arabi RA
+6je,m8m,m,Chana Mohalla Masjid
+77r,otj,u,Syed Ali Syed Wali Syed Nabi Astaan
+4ys,oii,m,Masjid Ikhrajpora
+t,mm0,m,Masjid Ibrahim
+587,ng0,m,Masjid Iqra
+1y2,ooq,m,Jamia Masjid Gulshan Nagar
+202,opm,m,Masjid Bilal
+2ry,mgh,m,Masjid Hasan
+2bz,n29,m,Masjid Sharief Hamdaan
+8hu,ii2,m,Masjid Iqbal
+51l,llg,m,Masjid Jami Ahli Hadees
+2p5,on2,m,Jamia Masjid Ahlihadees
+372,nvw,m,Masjid Owais Qarni
+3jy,o7o,m,Masjid Rehmat
+284,ns6,m,Masjid Hanfia Lal Nagar Chanpora
+2r7,ntw,m,Masjid Abu Bakr Sidiq R.A
+2hc,lro,m,Ahlihadees Masjid Muhammad Peerbagh
+xo,o25,m,Jamia Masjid Bait Al Noor
+vm,n4r,m,Sheikh ul Alam Jamia Masjid Rawalpora
+2z5,m45,u,Syed Haider Simnaani (RH) Hyderpora
+3br,ojp,m,Masjid Jamia Abu Bakr Sideeq R.A
+12s,nzd,m,Masjid Jamia Ahlihadees
+2xr,ok0,m,Masjid Usmaan
+1on,n0w,u,Jamia Syed Jafar
+2fy,nsu,u,Jamia Ahlihadees Chanpora
+1a3,pho,m,Masjid Hafsa
+1uq,p7r,m,Masjid Sharief Wanbal
+1dy,vw6,m,Masjid Sharief Drangbal Pampore
+2zz,thl,m,Masjid Dar Ul Huda Panthachoek
+14q,pl6,m,Masjid Umer
+316,tqc,m,Hanfia Jamia Masjid
+7mf,nc5,m,Masjid Sharief Kawdara Chowk
+78g,n44,m,Masjid Sharief Jamallata Chowk
+6rc,nm7,u,Astaan Syed Ashbab Saheb
+6x5,n8h,m,Pathar Masjid Nawab Bazar
+7d1,mkf,m,Masjid Sharief Sekidafar Chowk
+6oh,n8n,m,Masjid Sharief Zaldagar
+6qa,nay,m,Masjid Jamia Ahlihadees Zaldagar
+6uc,n7d,m,Masjid Sharief Shah Mohalla
+65x,nq2,m,Masjid Salfia
+76y,mi7,m,Latter Masjid Sharief Safakadal
+69t,nee,m,Masjid Hangia Chotta Bazar
+743,mj5,m,Masjid Sharief Safakadal
+a55,ncf,u,Astaan Sheikh-ul-Aalam
+9un,nmj,m,Masjid Sharief Mukhdoom Poora Nowshera
+9pw,oi6,m,Masjid Shah-E-Wilayat
+b0l,pjv,m,Masjid Owais Karni (RA)
+9u6,oiw,m,Masjid Jamia Ahlihadith
+9ky,ogq,m,Hanfia Masjid Lalbazar
+aou,p9l,m,Masjid Sharief Umar Colony A
+auh,pgb,m,Masjid Sharief Umer Colony A
+7iq,myf,m,Mehboob Ul Alam Masjid (Tengpora Masjid)
+zi,n6h,u,Eidgah Wanabal
+3c1,mzc,m,Masjid Abubakr
+3gk,n2g,m,Masjid
+wdz,7qq,m,Masjid Umar|مسجد عمر
+wmd,7ij,m,Jamia Masjid Patushay
+wql,7ih,m,Mosque
+wsv,7fb,m,Malik Masjid
+woo,74j,m,Masjid Rehmat
+1ep,n2n,m,Masjid Ameer Kabeer
+7pt,p11,u,
+5ri,oas,m,Samandar Bagh Masjid
+3x9,r28,m,Masjid e Mustafa
+45l,r0j,m,Jamia Masjid Soiteng
+40g,pmd,m,Masjid Shareif Khalid-bin-Waleed
+44b,pwo,m,Jamia Masjid Padshahi bagh
+3qp,rme,m,Masjid Abu Bakar Bagander Lasjan
+lbv,cw6,m,Jamia Masjid Chewa
+aza,mvr,u,Jenab Sahib Anchar
+7zi,oh1,m,Akhund Mullah Shah Mosque
+6hy,mwp,m,Gole Market Masjid
+8ob,nnk,m,Masjid Sahibe Zaman
+7lh,nw7,m,Jamia Masjid
+7ye,no5,m,Masjid Umar (ra) Sheesh Bagh
+84a,nrc,m,Masjid Arkam(ra)
+7z2,o50,m,Baba Dawood Khaki Masjid
+7ya,o3f,m,Baba Adam Masjid
+7cf,o9c,m,Hamambal Masjid Sharief
+6xg,orb,m,Masjid Shukar Baba Katrew breng
+5nj,nwu,m,Hanfia Haji Masjid
+a9a,ni9,u,
+lad,dfw,m,New Colony Pahlipora Jamia Sharief
+65w,myj,m,Noor Masjid
+a8x,nu9,m,Masjid Muaviyah
+a9n,nsw,m,Shahi Masjid
+b32,o0t,m,Masjid Tawheed
+bod,o12,m,Masjid Hyder
+bkt,oa7,m,Masjid Tawheed
+asg,nbx,m,Masjid Rehmat
+axx,n5z,m,Malik Sahib Masjid
+b0i,n5r,m,Masjid Usmania Shagi Mohalla Soura
+9u8,ns6,m,Masjid Al-Farooq
+9m3,o7x,m,Imambara Zari Mohalla
+5to,kv8,m,Masjid Shahi Hamdan
+77d,nkg,m,Masjid Aishan Sahab Sarfi
+7he,ooh,m,Masjid Abu Hurairah (AS)
+b8v,sqm,u,
+a9d,9ko,m,masjid jinabe zainab s.a
+dg3,noc,m,Masjid-e-Hamza
+9s7,qim,m,Professor Masjid
+a2q,nsl,m,Masjid Siddiqui
+ahb,nyw,m,Masjid Hanafiyah
+aqb,o4a,m,Masjid Muhammadia
+amt,nvf,m,Dhooin Bhagh Masjid
+aej,o2k,u,Markazee Jamia Ahle-Hadees
+a4z,oa3,m,Muhajir e Millat Masjid Sharif
+266,85m,u,CENTRAL JAMIA MASJID ALI AL-MURTAZA
+26i,869,m,DARASGAH SYED ALI KHANSAHIB BUKHARI
+24x,7zo,u,SHAH-I-HAMADAN JAMIA MASJID CHEWDARA-B
+fnr,rg,m,Masjid Bilal
+ftf,in,m,Masjid Abu Bakr r.z
+6j9,kvv,u,
+9zo,n9n,m,Budshah Masjid
+90q,nx9,m,Madin Sahib Mosque
+91g,ny6,u,
+7e8,o20,u,Jamia Ahlihadees Kundangar
+79u,nxm,m,Rangar Masjid
+7b8,nv7,m,Bazaar Masjid Ahlihadith
+713,nqj,m,Shah-e-Hamdan Mosque
+6vq,nwc,m,Hanfiyah Masjid
+9qj,nbr,m,Sheikh ul Alam Masjid
+9li,nbn,m,Sultan-ul-Arifeen Mosque
+7pb,olo,m,Masjid Ghazali
+7pl,ocr,m,Syed Shabuddin Masjid
+bty,og2,m,Masjid Owais Karni
+bzy,obz,m,Masjid Alamdar
+ql,117g,m,Najar Masjid
+vx,11ai,m,Masjid Farooq e Azam
+vk,1130,m,Ahle Ahdees Masjid
+9a2,nxh,m,Masjid Imam Ali (A.S)
+9zu,qe3,u,
+ahx,n41,m,SKIMS Masjid
+aai,n7e,m,Masjid Muhammad
+9zp,nvf,m,Masjid Abu Hanifa
+9zv,o1r,m,Masjid Noor
+a07,o81,u,
+brm,ns3,m,Jamia Hanfia Masjid
+cc6,nro,m,Masjid Usmaan-E-Gani
+ax1,nrg,m,Masjid Abu Bakr
+a9x,o4c,m,Tawheed Masjid
+8nm,nsb,m,Masjid Abu Turab
+9il,ojv,u,Ansar-i-Shareef
+9cy,oa5,m,Usman Masjid
+7zi,oa0,u,
+82n,o5z,m,Masjid Umar
+ap9,np9,m,Masjid Khalid bin Waleed
+atq,nm0,m,Bilal Masjid
+ass,obv,m,Masjid Taqwa
+ajl,oli,m,Masjid Salaf as-Saliheen
+aou,ol6,m,Masjid Baitul Mukarram
+arh,oqo,m,Masjid Ibrahim
+av1,nf9,m,Masjid Shah-i-Hamdan
+azj,nas,m,Masjid Abu Bakr
+a9h,nfg,u,Jamia Ahle Hadees
+9z4,osx,m,Masjid Rouzat-ul-Jannah
+a0u,ons,m,Jamia Masjid Botshah Mohallah
+9b1,n6q,m,Masjid Hanfia Gilli Kadal
+99b,n4x,m,Masjid Ahli Hadith Gilli Kadal
+9vh,nyg,m,Masjid Qadeema
+9rc,ny8,m,Muhammadiya Masjid
+aya,o98,m,Masjid Habibullah
+9lx,nrv,m,Hamdaniya Mosque
+95c,o3c,m,Masjid Abu Bakr
+8zx,o48,m,Masjid Zainab
+6qy,ktx,m,Masjid Zubair
+9sq,po0,m,Masjid Mirza Bagh KU
+a05,qf3,u,
+bgq,t98,m,SKUAST Mosque
+96i,ou7,m,Masjid Darul Uloom Bilaliya
+5vd,pod,m,Sulaiman Masjid
+bsg,o8f,m,Masjid Muhammadia
+chc,oqc,m,Masjid Umar
+ch8,oim,m,Masjid Gousia Rangpora
+5c6,nu1,m,Masjid al-Noor
+5ev,o76,m,Masjid Aisha
+4uu,omq,m,Masjid Numan Hanifiyah
+b67,n8t,m,Masjid Salman Farsi
+93u,nmd,m,Masjid Hanfiya Sheri bhat
+a1s,n5i,m,Gole Masjid
+8va,nyy,m,Adalat Masjid
+87y,nvq,u,
+8dn,o38,m,Hijrat Masjid
+8c5,o7o,m,Alamgiri Masjid
+brx,nhq,m,Masjid Ahle-Bayt
+615,n5q,m,Masjid Huda SMC
+gmv,l1f,m,Markazi Qadeem Mirani jamia Masjid
+gtb,ljm,m,Jamia Masjid Beehama
+7de,nge,u,
+7gc,ndt,m,Malchimar Masjid
+7du,n1i,m,Masjid Abu Bakr
+9dk,ov5,m,Imambara Abul Fazl Abbas Baghwanpora
+7cv,nom,m,Zarab Khana Masjid
+7u6,mgp,m,Masjid Madina Eidgah
+6g1,ksq,m,Tawheed Masjid
+8k6,ni5,m,Masjid Moula Ali a.s
+8sn,nme,m,Masjid Ibraheem
+75u,mx3,m,Masjid Jamia Syed Kamal Din Madni
+71f,mua,m,Masjid Mulla Aakhoon Tayib
+75q,n34,m,Kaka Sahib Masjid
+712,nbw,m,Syed Hamid Sahib Masjid
+6q4,k1n,m,College Jamia Masjid
+6cz,kf5,m,Bismillah Masjid
+66h,kkj,m,Hamza Masjid
+aze,63x,m,Zahoor Khan Mosque
+ank,6nq,m,Jamia Qadeem Hanjiwera
+aou,6ga,u,Jamia Jadid
+asj,6st,m,
+3d4,lux,m,Masjid Khalil
+7zz,obs,m,Zakir Masjid
+80e,oc0,u,
+80c,obb,m,
+7zp,oco,m,Masjid Aisha
+7zu,odu,m,
+7zp,oal,m,
+7er,o5c,m,
+7eu,ncl,m,Masjid Rintan Shah
+7ai,nmv,m,Gadyar Masjid
+ahv,nqs,m,Masjid Ahli-Hadith Sofi Mohalla
+9t2,n4s,m,Balakh Sahib Masjid
+7re,ook,m,Masjid Haider
+79e,oe4,m,Masjid Rozabal
+7pg,nw1,m,Qazi Masjid
+7pz,nw0,u,
+90g,nxa,m,
+7od,o9z,u,
+7ow,ow2,m,Zindshah Masjid
+7yv,mlq,u,Eidgah Shah-i-Hamdan
+a8t,phz,m,Syed Masjid
+ag6,pca,m,Masjid Ismail
+71l,nr5,m,Shah-i-Hamdan Masjid
+9i6,ton,m,Mosque
+9s5,qi9,m,Professor Masijd
+9ix,qg6,m,Boys' Hostel Mosque
+3o4,sj2,u,Imam Bargah
+5ov,prp,m,Masjid Syed Yaqoob
+73d,nle,m,Pathar masjid
+mck,9da,u,
+1dw,vwb,m,
+7lh,nw7,m,Jamia Masjid
+na,pda,m,Masjid Milat
+5q1,pbq,m,TRC Masjid
+5wz,n1f,m,Ahmadiyya Masjid Srinagar
+a17,pvt,m,University Masjid
+5ce,nje,u,Dastgeer Sahab
+83e,mp2,m,Aali Masjid
+bs7,na2,m,Jamia Masjid Buchpora
+3l6,m0r,m,Masjid Anwar
+bm4,nwt,m,Masjid Illahi
+8j3,o5x,m,Mohammadiya Masjid
+8ew,nep,u,
+8hu,nox,m,Masjid Noor-ul-Huda
+76u,ohd,m,Masjid Dastgeer Sahib
+8ys,nz5,u,Imambara Madin Sahib
+9ny,nld,u,
+7ex,o4q,m,Naqshband Sahib Masjid
+7tf,o2q,u,Jamia Ahli Hadith Nowhatta
+7eb,n7f,m,Bulbul lankar Khanqah
+7eq,nbb,m,Masjid Hanfiya Jamia Awal Owaisi
+6kv,mei,m,Mughal Mohalla Masjid
+5ra,koz,m,Masjid
+5pw,kw4,m,
+7rs,nu9,m,Sher-i-Kashmir Masjid
+7qz,nrt,m,Khan Masjid
+6bo,m2q,m,Masjid Munnawar
+5r7,l5t,m,Masjid Bait ul Kareem
+6qd,l81,m,Anjum Masjid
+a0o,nin,m,Masjid Hubbi

@@ -1,0 +1,165 @@
+5c7,10mg,u,
+93e,1005,m,La mosquée de Moudoufing
+k3,10yu,u,
+buy,1230,u,
+3du,118o,m,Mosquee de Kalabancoro Nerekoro
+6i6,x3r,m,Mosquée de Sibiribougou
+a2t,10eg,u,
+9k4,zna,u,
+ad4,yjv,m,
+7ev,10ml,u,
+4an,uus,u,
+5v8,127h,u,
+ks9,tus,m,Mosquée Mahamadou Camara||Mahadou Camara mosque
+js5,xof,u,
+rg3,v9l,u,
+csh,zmx,m,Mosquée Samè||Samè Mosque
+jh4,vf4,u,
+b6p,10s9,u,
+nqp,kob,m,Mosquée Magnambougou||Magnambougou Mosque
+at3,10ze,u,
+4iz,12hh,u,
+18k,108x,u,
+1u6,10ao,u,
+6rz,11xg,u,
+aop,zlb,m,Mosquee des Frères Musulmans
+jmr,yk2,u,
+bku,124q,u,
+9yy,zth,u,
+4tv,xaf,u,
+642,ww0,u,
+7lg,12bp,u,
+d0s,11wc,u,
+aty,11xb,u,
+bi8,12g3,u,
+but,10e0,m,MOSQUÉE AL HOUDA
+2fm,116x,u,
+3zb,12ce,u,Grata Missiri
+43h,12ew,u,
+63r,11bx,u,
+1d3,zow,u,
+esn,y7x,m,Mosquée de Sokôrô
+6tl,10xm,u,
+5t3,11h2,u,
+1fv,z2u,m,Mosquée Sunite
+1ka,z5y,u,
+19x,yva,m,
+132,yvo,m,
+4mv,10ik,u,
+4bs,1096,u,
+60t,10wl,u,
+j9v,y3s,m,
+6nq,1170,m,
+7o8,107q,m,
+iso,wu7,m,
+2v2,10ek,m,mosquée de tiebani
+28m,1096,u,
+1d2,zom,u,
+5ar,vdu,u,
+7o5,107i,u,
+6nz,1173,u,
+6gw,11oh,m,
+b2z,115z,m,
+9sl,1040,m,
+fmm,oa8,u,
+9q1,11ag,m,
+9od,11f6,u,
+9pq,112u,u,
+k4a,vwm,u,
+jvn,vwx,u,
+70e,10xx,u,Ousmane
+70g,10y4,m,
+70f,10xt,m,
+ihu,x2b,m,Mosquée de N'tominikoro
+314,uav,u,
+eec,vuz,u,
+cxy,zmr,m,
+4qp,y14,m,
+1j3,121o,u,
+2h8,z88,m,
+8a1,yz2,m,Mosquée Arahamane
+8ny,z0b,m,
+8ph,zcz,m,
+9hc,ztb,m,Mosquée du Haut Conseil Islamique du Mali
+8iy,zq2,m,
+67k,wm1,m,
+8sk,zbi,m,
+77g,yao,m,
+9d5,116s,m,
+7sj,10ot,m,
+7xr,11jx,m,
+5w6,12gc,m,
+993,108f,m,Mosquée Ougouba
+5ic,1299,u,
+96x,10nu,m,
+7t8,11a5,m,
+5p8,11zm,m,Mosquée Al Walideyni
+8mp,128t,m,Grande Mosquée
+86q,125b,u,
+6g3,xnk,m,
+8vs,128e,u,
+4u7,11xr,m,
+4k5,1268,m,
+89x,11ra,m,
+5tn,yhq,m,
+5de,x5s,m,
+71y,xgd,m,
+9r4,zm7,m,
+90g,yt0,m,
+9xm,y2c,m,
+9vw,xiq,m,
+8of,ypt,m,Mosquée Tawhid
+51p,xim,m,
+3la,vlk,m,
+3lf,syi,m,
+3bf,1229,m,
+1yx,z7r,m,
+21h,zax,m,
+257,10lu,m,
+29o,zc9,m,
+2h0,zky,m,
+1yh,10ol,u,
+1nr,zjt,m,
+qu,10n8,m,
+270,11n7,m,
+55o,12dq,m,
+4p1,12hm,m,Mosque haidara
+4f2,10vd,m,Mosquée de Kalabancoro Koulouba
+anz,11ow,m,
+9es,zbn,m,
+ann,103r,m,Mosque Al-Firdous
+7a4,zz0,u,
+810,11t2,m,Mouhamed Niazi
+50z,10ex,m,
+7mr,11cj,m,
+7tb,11oo,m,
+aj9,yqi,m,Mosquée de Thiam
+a51,z3y,m,
+axu,1084,m,
+b0l,11p5,m,Mosquée de Dravela Bolibana
+6nx,106u,m,Mosquée Kampo
+k2o,wtb,m,
+hnn,xyf,m,Mosquée du Camp
+isy,usm,m,
+8yn,zx6,m,
+2z7,zki,m,Mosquée de Tiebani (Famakan Kanouté)
+gpa,yl5,m,
+gay,yv0,m,
+71r,xuo,u,
+70n,xoh,u,
+ho5,x7z,m,
+hoc,x7z,u,
+68r,11cb,m,
+60r,10wg,m,
+dgp,11ci,m,
+egt,10xg,m,
+c0u,z3n,m,
+5as,wwc,m,Mosquée Cité SOTELMA
+hgk,xko,m,Mosquée de Médine
+a55,111f,u,Association Mondiale de l'Appui Islamique
+h8u,xxd,u,
+ioq,woq,u,
+8xo,10pk,m,mosque du cimetiere
+jfc,wxh,u,
+j6i,w83,m,Mosquée de Malibougou
+7m7,12bg,u,

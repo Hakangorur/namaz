@@ -1,0 +1,23 @@
+ywl,6v9,m,Mohammadiya Masjid
+yml,6rz,m,Masjid E Ayesha
+xoo,5tf,m,Khadri Masjid
+x7c,4cw,m,Al Quba Masjid
+x1b,5om,m,Masjid E Rizwan
+x0c,4r0,m,Taqwa Masjid
+wxo,48e,m,Masjid E Shahwali Ullah
+wnc,514,m,Quba Masjid
+wf5,4s8,m,Kalandariya Masjid
+w9z,4pd,m,Hanfiya Masjid
+vzm,5jo,m,Masjid E Ameena
+vbi,8yi,m,Al-huda Jumma Masjid & Arabic School
+v1k,flh,m,Masjid-e-mohammedi Ahle Hadees Tadasa
+uak,euy,u,Madeena Masjeed Tank
+rl7,fx4,m,Hafezya Masjid
+rf2,fx8,m,Masjid E Quba
+q1y,gm6,m,Masjide Sadath
+pcv,em9,m,Masjid-e-Bilal
+o29,e32,m,Masjid -E- Quba
+nne,e5a,m,Masjid -E- Bilal
+hic,ghz,m,Jamia Masjid
+fx0,p0q,m,Madeena Masjid
+foe,oid,m,Jamiya Masjid

@@ -1,0 +1,84 @@
+l1c,ont,m,Dürdane Sultan Camii
+11ak,dof,m,Mescid-i Kebir Camii
+xgl,jn0,m,
+xw3,j21,m,
+10l2,dy0,m,Çayiçi Fatih Camii
+z8f,eix,m,Hacıbey Camii
+1201,e6b,m,Adımbaşı Camii
+11v9,ctk,m,Toparlar Gayasarlıoğlu Camii
+rw3,nau,m,Cami
+up4,h1b,m,Kavakarası Mah. Cami
+ro1,h8u,m,Ekşiliyurt Mah. Cami
+qhq,ikc,m,Yıldırım Cami
+nb7,m2z,u,
+r4d,jyf,m,Cami
+i3w,pk5,m,
+h2m,ogq,m,
+z6z,wux,m,
+107e,v5z,m,
+10yp,ttc,m,
+1192,rce,m,
+10ke,7fa,m,
+zs1,9f6,m,
+iei,zt5,m,
+lv8,ds8,m,
+pos,kd7,m,
+khf,y8n,m,Camiyanı Camii
+qnd,9ye,m,
+osw,k5y,m,Dalaklı Vakıf Camii
+gwy,nx7,m,
+iz2,11yz,m,Cami
+p8s,8g4,m,Cami
+pbj,byp,m,Cami
+ps5,axe,m,Dalyan Camii
+yof,a0d,m,Cami
+10w9,eqh,m,Cami
+11gg,d1i,m,Toparlar Mahallesi Camii
+zfa,hp7,m,Zeytinalanı Mah. Cami
+zv6,gnn,m,Yangı Mah. Cami
+121h,g59,m,Cami
+svw,fmv,m,Cami
+vi4,l0y,m,Cami
+wig,phx,m,Cami
+v80,l5k,m,Cami
+p5e,mba,m,Cami
+p0d,j9c,m,
+q2i,kj1,m,Merkez Çarşı Cami
+fx7,ovu,m,Cami
+r1q,kot,m,Merkez Çaylı Cami
+kgf,nof,m,Cami
+m4k,nli,m,Cami
+mz5,o0q,m,Cami
+nwm,o1w,m,Cami
+o6x,kzx,m,Dikmekavak Camii
+m4c,kgs,m,Akıncı Camii
+kuv,jgm,m,Güzelyurt Camii
+jrv,j9g,m,Cami
+gif,fqo,m,Sarıgerme Mah. Camii
+lj8,c07,m,Cami
+kim,n3w,m,Cami
+jd4,nr2,m,Cami
+lga,nec,m,Cami
+mpp,o1v,m,Cami
+mth,oqo,m,Cami
+lmd,obu,m,Cami
+kdv,qq3,m,Cami
+mbv,pu5,m,Cami
+ipi,fsm,m,Cami
+n0o,irl,m,Yeşil Yurt Cami
+ocq,k2b,m,Dalaklı Hacılar Cami
+pkv,kw9,m,Cami
+rbu,e6p,m,Eskiköy Mah. Camii
+oi2,hkv,m,Dereköy Mah. Camii
+q3k,j8j,m,
+r7i,cux,m,Eskiköy Mah. Yeni Camii
+q2y,ezj,m,Okçular Mah. Cami
+qig,jcp,m,Karaburun Mah. Camii
+q5z,kwk,m,Merkez Akşemsettin Cami
+r1d,i6a,m,
+jig,y7g,m,Göcek Camii
+atb,u0c,m,
+tky,10mh,m,
+xck,o8n,m,
+m4k,10z5,m,
+kaz,o5g,m,

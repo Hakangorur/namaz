@@ -1,0 +1,16 @@
+psz,hfe,s,Surau As' Saadah
+v2h,j3m,u,
+rd0,h9b,m,Masjid Akhbar Khan Bingkul||Akhbar Khan Bingkul Mosque
+9oi,y9z,m,Masjid Ar Rahman Tenom||Ar Rahman Tenom Mosque
+bkh,ysn,m,Masjid Hidayatullah Kallang Tenom||Hidayatullah Kallang Tenom Mosque
+7au,4v3,u,
+6l2,4lj,m,Masjid Haji Abdullah
+10pc,n7r,m,Masjid Cahaya Iman
+w42,jr9,m,Masjid Nur Ehsan
+qlm,ig8,s,Surau Petronas
+q7y,hi8,s,Surau Al Jami
+spo,fa2,m,Masjid Datuk Hj. Mohd. Dun Banir
+qqi,j0d,m,Masjid Daerah Beaufort
+gi7,7nd,m,
+got,7ra,m,
+9ej,yso,s,Surau Al-Falahq

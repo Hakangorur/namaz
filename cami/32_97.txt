@@ -1,0 +1,92 @@
+3zt,11jr,m,مسجد مولى عيديد مول القبة|مسجد مولى القبة|Masjid Mawla al Qubbah
+42j,12a2,m,Alhohri Mosque
+49y,12c1,m,جامع تريم||Jami` Tarim
+45x,12bb,m,مسجد الحصاة||Masjid al Hasat
+47c,12gk,m,مسجد المحضار||Masjid al Mihdar
+466,12eq,m,مسجد عاشق||Masjid `Ashiq
+48l,12ft,m,مسجد الهجير
+4ae,12el,m,مسجد الحبوضي||Masjid al Hubudi
+49y,12gf,m,مسجد الحبشي||Masjid al Habbashi
+4ao,12gx,m,مسجد زين بن عبيد||Masjid Zayn Bin `Ubayd
+4bb,12hl,m,مسجد مقالد||Masjid Maqalid
+4ca,12gu,m,مسجد مديحج||Masjid Mudayhij
+4br,12ei,m,مسجد علوي السمين||Masjid `Alawi as Samin
+4bt,12dg,u,رباط تريم;Rubat Tarim
+4cn,12da,m,مسجد بابطينه|مسجد با بطينة|Masjid Ba Batinah
+xy,rnu,m,مسجد عمر بن الخطاب
+20q,txm,u,
+22l,u57,u,
+3g5,wmo,u,
+257,10jp,u,
+26d,112x,u,
+1sj,121y,m,جامع ثبي
+39a,1192,m,مسجد الرحمن||Masjid ar Rahman
+3wo,11rr,m,مسجد النور||Masjid an Nur
+44r,1220,m,مسجد خرد||Masjid Khard
+4bi,123p,m,مسجد سوية||Masjid Sawiyah
+4ep,12dy,m,مسجد با خطفان||Masjid Ba Khatfan
+4e7,12hx,m,مسجد با جذيعة||Masjid Ba Judhay`ah
+4hz,12cn,m,مسجد سرجيس||Masjid Sarjis
+4hf,12bd,m,مسجد با شميلة||Masjid Ba Shumaylah
+4ne,12gw,m,مسجد سرور||Masjid Surur
+4rh,12hw,m,مسجد دحمان||Masjid Dahman
+4q7,12kt,m,مسجد الشيخ عيديد||Masjid ash Shaykh `Aydid
+38p,11d0,m,مسجد بن حم||Masjid Bin Hamm
+4aq,10d1,m,مسجد الرحمة||Masjid ar Rahmah
+3xv,11ms,m,مسجد حمد||Masjid Hamad
+3zd,11wl,m,مسجد حسن||Masjid Hasan
+3zn,120v,m,مسجد بن عتيق||Masjid Bin `Atiq
+38w,114t,m,مسجد المهاجر||Masjid al Muhajir
+42j,1241,u,الجبانة||Al Jabbanah
+43l,125l,m,مسجد السلطان||Masjid as Sultan
+44f,124y,m,مسجد با حرمي||Masjid Ba Harami
+458,125v,m,مسجد با رشيد||Masjid Ba Rashid
+47l,1243,m,مسجد قسيمي||Masjid Qusaymi
+48c,1231,m,مسجد حسن السقاف||Masjid Hasan as Saqaf
+48g,126b,m,مسجد الوعل||Masjid al Wa`l
+4ba,125b,m,مسجد النفيع||Masjid an Nafi`
+4az,128m,m,مسجد السلطان||Masjid as Sultan
+4bk,1272,m,مسجد فضل با مقاصير||Masjid Fadl Ba Maqasir
+4d0,12fn,m,مسجد با علوي||Masjid Ba `Alawi
+4e4,12e0,m,مسجد السقاف||Masjid as Saqaf
+4g8,12cr,m,مسجد بروم||Masjid Burum
+4g8,12eg,m,مسجد الشيخ علي||Masjid ash Shaykh Ali
+4f5,12eu,m,مسجد العيدروس||Masjid al `Aydarus
+4ek,12gv,m,مسجد مسعود||Masjid Mas`ud
+4fd,12it,m,مسجد السكران||Masjid as Sukran
+4g8,12g5,m,مسجد الخلع||Masjid al Khal`
+4hy,12hg,m,مسجد با يعقوب||Masjid Ba Ya`qub
+4j3,12g1,m,مسجد حمد بلفقية||Masjid Hamad Bilfaqiyah
+4in,12de,m,مسجد الكاف||Masjid al Kaf
+4kk,12cf,m,مسجد درويش||Masjid Darwish
+4m9,12dw,m,مسجد عبد الله بن شيخ||Masjid `Abd Allah Bin Shaykh
+4cd,129g,m,مسجد خميس||Masjid Khamis
+4dq,128u,m,مسجد با جرش||Masjid Ba Jarash
+4if,12ad,m,مسجد جمل الليل||Masjid Jamal al Layl
+4hq,128d,m,مسجد فضل||Masjid Fadl
+4iv,1279,m,مسجد الرباط||Masjid ar Ribat
+4j8,124a,m,مسجد حسين مولى خيلة||Masjid Husayn Mawla Khaylah
+4la,120n,m,مسجد حسن||Masjid Hasan
+4e5,12be,m,مسجد الشيخ حسين||Masjid ash Shaykh Husayn
+4qt,12d2,m,مسجد حسن الكاف||Masjid Hasan al Kaf
+4ni,12ix,m,مسجد الماس||Masjid al Mas
+4p8,12iu,m,مسجد با هارون||Masjid Ba Harun
+4yl,12be,m,مسجد الرحمة||Masjid ar Rahmah
+4tx,12gq,m,مسجد عمر||Masjid `Umar
+1px,11fj,m,جامع عثمان
+49a,10xr,m,مسجد مولى عيديد||Masjid Mawla `Aydid
+3zo,10gt,m,جامع الروضة||Jami` ar Rawdah
+41x,10um,m,مسجد الحبيب عبد القادر بن أحمد السقاف||Masjid al Habib `Abd al Qadir Bin Ahmad as Saqaf
+4cd,10p5,m,مسجد التوفيق||Masjid at Tawfiq
+3q9,10mk,m,مسجد الكاف||Masjid al Kaf
+4mi,104f,m,
+4ki,10hg,m,
+489,10qu,m,مسجد أبو قصي||Masjid Abu Qissi
+563,zt9,m,
+57w,zwe,m,
+42d,119c,m,مسجد البر||Masjid al Birr
+492,1163,m,مسجد التقوى||Masjid at Taqwa
+47n,11cl,m,مسجد سهل||Masjid Sahl
+4aq,10d5,m,
+44j,10ad,m,مسجد الأبرار||Masjid al Abrar
+23a,xyw,m,

@@ -1,0 +1,193 @@
+ib5,j55,m,Xhamia e Dushkajes - Kaçanik
+1cy,ybf,u,Хоџа Абдулкадер Арнаут
+qq,olm,u,
+sbg,c0e,m,Xhamia e Vogël
+sk1,bu7,m,Xhamia e Bardh
+z8p,xd8,u,
+sqr,w9n,u,
+ree,d0r,m,Xhamia
+rr4,7k8,m,Xhamia e Manastircit
+w0z,coy,u,
+vlc,bl3,u,
+vv1,81o,m,Xhamia||Mosque
+vlr,9wr,u,
+rd5,ach,u,
+s5s,dlb,u,
+u6m,dn9,u,
+rr0,bnl,u,
+sno,d76,u,
+a42,mwr,m,Xhami e Seçishtës
+g3w,f2j,u,
+lew,ds5,u,
+j1g,go4,u,biqec||Biqec
+js6,gud,u,
+ks6,e1w,m,Xhamia, Doganaj||Mosque, Doganaj
+n46,hnm,u,
+igc,jou,u,
+uqe,3w9,u,
+zb1,37w,u,
+pkt,102a,m,Xhamia Godenit
+11be,5yy,u,
+v3x,fmu,m,Xhamia ne Pojat
+hkf,jv8,u,Koxha Sinan Pasha
+hj0,ji8,u,
+w7u,7mv,m,Xhamia e Koshares
+12bl,v88,m,Xhamia e Bresalcit
+sno,d78,m,
+isv,hu4,m,
+26n,wv9,u,
+26n,wiv,u,
+311,v1g,u,
+30e,w2u,u,Mehmed efendi sadik
+pi,xti,u,
+rr,xr2,u,
+2v8,wtl,u,
+2uk,xc2,u,
+2iy,x18,u,
+skc,bn7,m,Xhamia e Madhe
+tux,10kd,u,
+upx,qms,m,Xhamia e Terpezës
+rek,d0v,m,
+iqd,u9h,m,
+rr4,bnj,u,
+quq,ab1,m,
+smw,67s,m,
+nr7,lq9,m,
+7wa,cn3,m,
+53i,pwl,u,Џамија Никиштане
+czy,e6r,m,
+89l,8dz,m,Xhamia e Fshatit Nerasht
+7yg,8qf,m,
+3fc,ahc,m,
+6fa,gff,m,
+3er,zzk,m,
+25p,m2g,m,
+hcn,10gh,m,
+s02,q3f,m,
+omr,vk0,m,
+rnk,y25,m,
+tij,yl8,m,
+qk8,wzi,m,
+1193,t5k,m,
+10gd,wuk,m,
+zkx,nt2,m,
+w0,xgb,m,Малик Бег Џамија||Malik Begu Mosque
+wse,i63,m,
+10ad,y63,m,
+ndw,f4y,m,
+olo,odi,m,Gërmova Mosque
+mep,s4d,m,
+mj5,vm6,m,
+y9p,p20,m,
+w3q,vjr,m,
+upv,v0b,m,
+q53,ucu,m,
+okd,tvg,m,
+qnj,jod,m,
+p9s,mld,m,gjamia
+7c1,10fg,u,
+7ec,1080,u,
+7ht,10d7,u,
+qef,doa,u,
+sgs,11el,m,Xhamia Zheger
+36,xpd,m,Ќосе Кади џамија||Kose Kadi Mosque
+am,xrd,m,Худаверди џамија||Hudaverdi Mosque
+9su,5v1,m,
+9oh,6tc,u,
+1f8,xak,m,Џамија Милост
+5n,xlh,m,Мустафа паша џамија||Mustafa Pasha's Mosque
+4t,pjl,m,Хусеин-шахова џамија||Husein Shah mosque
+vbo,e98,m,Xhamia
+v3p,fmx,u,
+wnk,11iw,m,Xhamia vjetër||Old Mosque
+5g,xpr,m,Араста џамија||Arasta Mosque
+lwr,u48,m,
+10fg,z7m,m,Xhamia Dardania II
+kxz,j5r,m,Xhamia e Stagovës
+jtf,ey5,u,
+ken,8oq,m,Xhamija - Elezaj
+aw1,nk5,u,
+4a,y25,m,Султан Муратова џамија
+8z,y34,m,Иса-бегова џамија
+cx,xxl,m,Алаџа џамија||Aladza Mosque
+kx,y46,m,Јахја-пашина џамија||Yahya Pasha Mosque
+26,xr2,m,Мурат пашина џамија||Murat Pasha Mosque
+wyy,116b,m,Xhamia e Fshatiti Velekincë
+ovt,rpa,m,Xhamia e Vitisë
+11pj,dhf,m,Xhamia
+yh7,10fc,m,Xhamia "Ebu Hanife"
+znu,10c6,m,Xhamia "Mulla Idrizi"
+zuu,109g,m,Xhamia Madhe
+103e,103c,m,Xhamia Medresesë '' Atik Xhamia''||Mosque of Madrasah
+z02,z58,m,Xhamia "El Kudus"
+wj5,wek,m,Xhamia e Fshatit Cërrnicë
+tx0,bqe,u,
+gs,xlv,m,Муслихудин Абдулгани - Дуќанџик Џамија||Muslihudin Abdulgani - Dukjandzik Mosque
+1gi,yct,m,Чаир Џамија||Chair Mosque
+1fp,xtq,m,Ухудска Џамија||Uhud Mosque
+a1,yco,m,Хаџиќазимова џамија
+wxd,1od,u,
+27s,y50,m,Бедр Џамија||Bedr Mosque
+1ty,yss,m,Абдуфетах Ефенди Џамија||Abdufetah Efendi Mosque
+hc,y5o,m,Хатунџук Џамија||Hatundzhuk Mosque
+ey,yb2,u,
+dl,xpl,m,Хаџи Балабан Џамија||Haji Balaban Mosque
+ne,xur,m,Хаџи Фемих Џамија||Hadji Femih Mosque
+rr5,7k8,u,
+jx0,ush,u,
+nbd,ttf,u,
+xmw,299,m,Xhamia
+o3r,j1k,m,Xhamia
+y6s,djd,u,
+qny,81b,u,
+z8q,xd8,u,
+qv9,wii,m,Xhamia Aziz Sadiku||Aziz Sadiku Mosque
+sqq,w9m,m,
+ze0,fij,u,
+xgd,cp8,u,
+ktx,2ck,u,
+129s,3r4,m,Xhamia e Kraishtes
+zzd,e3m,u,
+10h4,ejr,u,
+yo1,h4g,u,
+uz3,m4e,u,
+sxc,eq3,u,
+ozr,bb3,u,
+orv,c0w,u,
+pjs,bfi,u,
+r0y,bof,u,
+10s0,g2u,u,
+yo1,79t,m,Xhamia e Muzeqines
+v8h,303,m,Xhamia Petrovë
+xai,31x,m,Xhamia e Shtimes
+y8h,5wi,m,Xhamia Rashincë
+yis,4vt,m,Xhamia
+1051,6t5,m,Xhamia
+z9g,8nq,u,
+11hc,91j,u,
+10f9,106q,u,
+2it,w93,m,
+27,opd,u,
+v25,sw8,u,
+t4x,lp2,u,
+t4a,cc2,u,
+boy,pqq,u,
+cm2,dhc,u,
+ng1,rgl,u,
+zxj,zug,u,
+pkt,102a,m,Xhamia e Godenit
+wyk,116g,u,
+s2j,q4t,m,Xhamia e Pozheranit
+zkj,z8c,m,
+rcf,nlu,u,Xhmia Fshatit
+rzf,n2c,u,
+vpd,s98,m,
+8n,tl4,m,Taftalidzhe Mosque
+6g,yd0,m,Чазим Беут Џамија||Qazim Bey Mosque
+6y,nqp,u,
+yb7,1156,u,
+pk5,ih3,u,
+chx,k97,u,
+b0v,mmc,m,Xhamia e Lagjes së re
+q8n,hl5,u,
+56t,2sm,u,

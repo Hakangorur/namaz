@@ -1,0 +1,20 @@
+3wp,cne,u,
+2xb,cs9,u,
+4fm,csg,u,
+5ra,coc,u,
+5fs,ct2,u,
+5iv,cuu,u,
+5fd,d3e,u,
+55t,d6o,u,
+4wv,d9z,u,
+4jq,deo,u,
+415,dlg,u,
+3xj,def,u,
+3xu,d4g,u,
+4bk,czb,u,
+4hn,d1l,u,
+4no,cvo,u,
+5sn,bla,m,مسجد منوخ بن فارس أبو اثنين
+5a2,bm0,m,مسجد العيد الأول برماح
+5e9,bc4,m,مسجد علي أبو اثنين
+52i,bhk,m,مسجد آل عايد

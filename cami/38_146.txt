@@ -1,0 +1,20 @@
+r45,115d,m,Muslim Masjid
+ci0,il1,m,Jamma Masjid
+8nz,d1y,u,Haji Bakhtawar Shah Baba
+8px,dku,u,Meer Sultan Shah Baba
+i2b,923,m,Madina Tabligi Masjid
+i1b,9gb,m,Inaam masjid
+iu8,a14,m,Kali Masjid
+9gf,fgq,u,Paach Peer Sarkar
+18u,1pq,m,Iqra the Truth Masjid
+13q,1s8,u,Temporary Temple
+15f,1ou,m,Masjid
+18v,1pp,m,The Mosque
+g0q,f60,m,Raza Jama Masjid
+2oc,1ky,m,Jama Masjid Nerul
+2lf,808,m,Masjid-E-Suffa
+3kh,5we,u,
+j0r,a96,m,Makbara Masjid
+iua,a1b,m,
+cum,2bo,m,masjid ali
+212,y9,m,Seawood Dargah & Sunni Masjid

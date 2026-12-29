@@ -1,0 +1,5313 @@
+smu,mwy,u,
+s8c,sok,u,Asyifa, Montong Gamang
+kxz,mgy,m,Masjid
+xwt,uro,m,Masjid Bangle
+8hr,i2n,m,Masjid Dusun Mawun
+vjq,v9e,m,masjid Solong Lauq
+vsy,v5w,m,masjid nurul jihad solong deye
+yqu,ul0,m,Masjid Nurul Huda Dusun Lunggu
+z3r,ul2,u,mushalla Baiturrahim
+rvg,72n,m,Masjid Nurusolihin
+gzw,uff,u,MASJID NURUL HIDAYATUL ISLAM
+h44,ucf,u,MASJID AKSABUL JANAH
+gv0,u8y,u,MASJID JIHADUL AKBAR
+k8i,fvf,m,Masjid Darek
+vt6,8j4,m,Masjid Karang Sukun
+ue1,8oj,m,
+zi9,w9a,m,Masjid Dinamarita||Dinamarita mosque
+pnc,rxd,m,Masjid subulussalam Durian
+71w,osp,m,
+zs8,kfq,u,
+zt2,ifl,u,
+z7j,hvw,u,
+szc,gxz,u,
+tge,gyv,u,
+t1q,hkn,u,
+svp,hew,u,
+t98,hip,u,
+t68,hc1,u,
+pii,h0s,m,Masjid Darul Yakin
+pn7,gvl,s,Musalla
+rgg,row,m,
+qny,s3p,m,Masjid Gunung Malang
+z07,5ez,s,Musolla
+mjm,dd6,m,
+mag,d6o,m,Masjid Ainul Yaqin Lendang Sedi
+m2u,cgf,m,
+zrx,5f9,m,Masjid Nurul Yaqin
+l58,d8u,m,
+r17,rxy,m,
+s5z,s2o,m,
+1076,57u,u,
+spi,rm9,m,
+psd,pbn,m,
+pff,p4c,m,
+11aj,4py,s,Langgar
+y79,9ue,m,Masjid Gegetu
+ygj,aas,m,Masjid Dusun Buwuh
+10nt,56m,m,Masid Nurul Iman
+qw7,t78,m,Masjid Mumbang
+q9h,syd,m,Masjid Karang Tengak
+pq8,q48,m,Masjid Iwan
+pqu,p5m,m,
+r7q,opi,m,Masjid Cerore
+qkd,p1i,m,Masjid Prantap
+rjy,ogd,m,Masjid sumbekdaye
+xyh,t95,m,MASJID BUAL
+pvl,og9,m,Masjid Talun
+yqt,9vd,m,
+104w,b1f,m,
+pp2,oho,m,Masjid MT.batu II
+q2v,p4k,m,Masjid Mt. Batu I
+pz5,oo9,s,Musalla Talun
+qgl,p5b,s,Musalla Allisah
+ras,oh0,m,MAJLIS Taklim Al-Gafuriyah sumbek
+pc7,p2i,s,Musalla Muhali
+pei,pd2,m,
+pcd,p2c,m,
+qzm,qoh,m,Masjid Bakong
+q6o,pex,m,
+q01,p8d,m,
+12i4,55o,m,Masjid Dusun Duduk Bawah
+qkp,ql3,m,Masjid Kopok Kenawa
+p77,oul,m,
+p2w,op0,m,
+orc,olr,m,
+r8v,ocd,s,Musalla Sumbek
+rc1,ogz,m,Muslla Sumbek1
+oco,odg,m,
+nne,hd3,m,Masjid Sukarara
+nm9,hd9,m,Masjid Asasudtaqwa Sukarara
+puz,pqu,m,
+puv,pkl,m,
+p2p,pfd,m,
+yer,7yz,m,Masjid Al Halimi
+noq,hhe,s,Mushola Sukarara
+11ro,b6z,m,
+qcr,p6f,m,Masjid Muncan 1
+qeq,pcf,m,Masjid Muncan 2
+p0s,ouj,m,Mushalla Mertak Kudung
+p40,o6l,m,
+11sl,6ac,m,
+q7u,ola,m,Mushala Sinom
+orl,ogm,m,
+tzd,rec,m,Masjid NurulL Islah Lingkok Lendang
+vrk,qdj,m,Masjid Seganteng
+w18,r33,m,
+yea,8bk,m,Masjid Baitul Hidayah
+yh1,88g,s,Langgar Assaidiyah
+ygf,7p9,s,Langgar
+vs0,9a3,u,MUSHALLA MATARAM MALL
+yxr,7tl,s,Langgar
+y4d,6r0,u,
+vgw,me0,m,MASJID PANCOR DAO
+v18,n09,m,
+v4f,mym,m,Masjid Kembang Kerang
+vou,onc,m,Masjid Montong Dao
+zni,94j,m,
+fbe,huh,m,MASJID NURUL FALAH
+fcx,hyb,s,Musholla
+c75,fow,m,Masjid Batu Ampun
+cbo,f82,m,Masjid Jangkih Jawe
+bqt,edz,m,MASJID KELING
+cjb,f5x,s,Musholla
+bxh,f7n,m,Masjid Bunpandai
+cn8,fyl,m,Masjid Batu kliang
+c8u,eem,m,Masjid Modak
+dfy,ggm,m,Masjid Teboh
+p5u,qzi,m,Mushalla Lukmanul Hakim
+1198,5x4,m,
+qdf,qhg,m,Masjid Kenawa
+o96,rjy,m,
+x70,t9e,m,Lendang Jaran
+oz6,pqi,m,Masjid Babussalam Lanji
+otm,pve,m,Mushalla Darussolikin Montong bagek
+qrt,pst,m,Masjid Penyawung
+q7q,rzm,m,Masjid Baitul Mukaram Ontok Timur
+qld,qqt,m,Masjid Siluman
+qsx,rob,m,Masjid Annuriani Dasan Baru
+q93,qtt,m,MASJID SILUMAN
+ptd,ref,m,Masjid Sodikul Amin Bodo Berak
+qwy,qxl,m,Masjid Al Abror Enjer
+qdp,rs1,m,Masjid Ontok Barat
+qia,r54,m,Masjid Retoto Timur
+qgd,q57,m,MASJID IMBO DASAN BARU
+oxg,ocq,m,Mushalla Montong Sadok
+qrh,to2,m,Masjid Skoleh
+wya,968,m,Masjid Monjok Kebon
+wnc,91z,m,Masjid Almukmin, Monjok Pemamoran
+fds,hb4,s,Musholla Miftahul palah
+pac,pvt,m,Masjid Darmaji
+vcn,qtz,s,Musholla Punikasih
+d2v,bcz,m,Masjid Pandan Tinggang
+e6g,b3a,m,Masjid Ataqwa Batu Jangkih
+pve,reb,m,Mushalla SMPN 6 Kopang
+c1z,eln,m,Masjid Kesambik 1
+pun,p1x,m,Mushalla Ponpes Assolihiyah Lopan
+f3e,hht,m,Masjud Bat Eat
+f9z,de2,s,Musholla
+nyd,rhp,m,Masjid Al-Amin
+m9e,noc,m,masjid miftahul jannah
+vtb,rjp,s,Musholla Langgalawe
+lqe,nib,m,
+kon,p84,m,masjid bongor
+qth,p4w,m,
+tjj,rg7,m,
+cpv,bh9,m,
+udz,r6c,m,Masjid Nurul Iman Keranji
+wlj,sx6,m,
+dib,bo9,m,Masjid Jagiran
+uvu,qhe,m,Masjid Jurang Dai
+umo,qgq,m,Mushalla
+tzf,qfr,m,MASJID SUBAHNALA
+i0s,i4m,m,Masjid Masjuring
+tqt,fzy,m,Masjid Repok Medas
+gpq,go6,s,MUSHOLLA
+fvm,gkt,m,Masjid Dangah
+c27,epq,m,Masjid Kesambik 2
+ffm,hco,s,Musholla Gubuk tengak
+fhs,hdd,s,Musholla Jontlak
+f28,10ek,m,Masjid Al-Muntaha
+dlk,11m5,s,Musholla Repoq Bembek
+c7o,129c,m,masjid Ujung Betok
+csc,10bu,m,Masjid Ujung
+tkm,ki2,m,MASJID SALAM SUKUR
+txf,khc,m,MASJID BANTENG KESELET
+nkv,mgh,m,
+mqi,kv7,m,MUSHALLA PERTANIAN PETERNAKAN
+n3t,rvs,u,
+f7y,mt0,u,Mushalla Gubug Blong
+xm2,6kz,u,MUSHALLA NURUL JIHAD
+xo5,7uo,s,Surau Selaparang Airport
+gf2,hfc,m,Masjid Ular Naga
+i6k,ib4,s,Musholla Barebelek
+gdu,h2h,m,Masjid Kentawang
+g3z,h84,m,Masjid Lendang Jowet
+ho6,hy4,s,Musholla
+ita,ieb,m,Masjid Tenandon
+ie4,i62,m,Masjid Buntimba
+ii3,i5y,m,Masjid Buntimba
+byj,eu1,m,Masjid Serero
+cik,elv,s,Musholla
+gpk,dhq,m,Masjid Sape
+gdy,h02,u,Mushalla
+hge,el1,u,
+zfu,teb,s,Musholla
+c7j,fi3,s,Musholla
+m0y,o22,s,musolla embung enjek
+i5c,i79,s,Musholla
+hoc,i7m,u,Mushalla
+hql,oas,u,MASJID GAMPUNG
+i4a,n9a,m,Masjid Gilik
+l6d,v5f,u,
+gf4,hi0,s,Musholla
+gbc,haa,u,Mushalla
+flg,hf0,s,Musholla
+yix,74x,m,Masjid Abdul Jabar
+yq7,6vq,m,Masjid Al-Ikhlas
+y4e,9va,m,Masjid Baitul Izza
+xl3,biw,m,Masjid Baitulrahman
+ti1,8j5,m,Masjid Baiturrahim
+sr0,bi6,m,Masjid Baiturrahman
+y6d,a90,m,Masjid Dusun Buwuh
+xqj,9kp,m,Masjid Dusun Gegutu
+ykq,7rk,m,Masjid Jamiq Nurussalam
+wyc,bra,m,Masjid Nurul Hasanah
+yqm,8jj,m,Masjid Nurul Jannah
+yam,beq,m,Masjid Ridayatul Solihin
+10bj,bj0,m,Mesjid Ainul Yakin
+10d2,7v0,m,Mesjid Al-Abror
+zn8,727,m,Mesjid Al-Attaqwa
+zpb,6wd,m,Mesjid Al-Falah
+1018,5qn,m,Mesjid Al-Hidayah
+10c2,6bv,m,Mesjid Al-Hikmah
+1105,7sb,m,Mesjid Al-Ijtihad
+11lh,7ow,m,Mesjid Al-Ikhlas
+z8b,616,m,Mesjid Al-Ikhlas
+z81,762,m,Mesjid Al-Kholidi
+10je,8qh,m,Mesjid Al-Minawwarah
+yx2,aja,m,Mesjid Al-Muhajirin
+ysa,5z9,m,Mesjid Al-Muhajirin
+znz,6j4,m,Mesjid Al-Muhajirun
+zqy,8uc,m,Mesjid Al-Mukminin
+10w5,ad9,m,Mesjid Apitaik
+10f2,abq,m,Mesjid Arrahman
+ytb,9i7,m,Mesjid Babussalam
+ztt,7nq,m,Mesjid Baitu Rahman
+1098,6bz,m,Mesjid Baitu Taqwa
+10ci,5yn,m,Mesjid Baitul Aman
+12jo,467,m,Mesjid Baitul Arifin
+zcn,6yp,m,Mesjid Baitul Ibadah
+zid,84c,m,Masjid Baitul Muttaqin||Baitul Muttaqin Mosque
+zeb,8ry,m,Mesjid Baitul Rahman
+10fq,5zx,m,Mesjid Baitullah
+yso,5s1,m,Mesjid Baiturahman
+zrj,71j,m,Mesjid Baiturohman
+zhs,a6l,m,Mesjid Baiturohman
+z9p,7ct,m,Mesjid Bitil Atik Perempung
+yzj,b8g,m,Mesjid Darul Ubudiyah
+yrn,9ta,m,Mesjid Darussalam
+z7x,6sd,m,Mesjid Dusun Arom Manis
+11pw,6k4,m,Mesjid Dusun Orong
+12e9,6f0,m,Mesjid Dusun Penanggak
+zw6,6sb,m,Mesjid Dusun Sandik Bawak
+yrk,ayu,m,Mesjid Gubuk Baru Penimbung
+zr4,6mv,m,Mesjid Hassah
+118b,9n9,m,Mesjid Hidayatullah
+104a,7h5,m,Mesjid Khayangan
+ywc,7vu,m,Masjid Kusisa Al-Taqwa
+10bg,7i2,m,Mesjid Lendang Re
+zr8,7dj,m,Mesjid Medas
+zkv,6r9,m,Mesjid Mihzul Islam
+10v7,93b,m,Mesjid Muhajirin
+117j,940,m,Mesjid Baitul Hidayah
+10m9,73e,m,Mesjid Nurul Hidayah
+129v,70k,m,Mesjid Nurul Huda
+119u,53i,m,Mesjid Nurul Huda
+zp2,70n,m,Mesjid Nurul Huda
+yus,8rq,m,Mesjid Nurul Huda
+11uy,9q2,m,Mesjid Nurul Ihsan
+11s4,5gf,m,Mesjid Nurul Iman
+11b0,73b,m,Mesjid Nurul Iman
+yvr,8mg,m,Mesjid Nurul Iman
+ztq,b8s,m,Mesjid Nurul Istiqomah
+w5y,euz,m,Mesjid Nurul Miraj
+10ck,73y,m,Mesjid Nurul Taqwa
+1011,757,m,Masjid Nurul Yakin Bengkaung Lauk
+z94,b8t,m,Mesjid Penimbung
+125y,67v,m,Mesjid Polombo
+zkt,794,m,Mesjid Puncang Sari Timur
+100n,5kv,m,Mesjid Safinatul Taqwa
+zu4,869,m,Mesjid Silaturohman
+11ec,7qo,m,Mesjid Syiarul Islam
+yle,6ng,s,Mushola Al-Ikhlas
+w7y,en7,s,Mushola Darussalam
+sbq,6z0,s,Mushola Nurul yaqin
+snr,7um,s,Mushola Pusaka Nurul Iman
+v3m,e3a,u,Nurul Amal
+10tv,alo,s,Surau Abdullah Qobis
+zb1,a2b,s,Surau Al Ikhlas
+y9m,9wc,s,Surau Al-Gufron
+zil,7fs,s,Surau Al-Ikhlas
+zek,6tn,s,Surau Al-Ikhlas
+zfg,7n5,s,Surau Al-Ishlahul Insan
+zp5,6rk,s,Surau Al-Muhajirin
+yub,6t2,s,Surau Al-Muhajirin
+115d,7lv,s,Surau Annur
+zlj,9zy,s,Surau As-Shidiqi
+zs5,7ic,s,Surau As-Syakirin
+z4n,826,s,Surau Assalam
+zu1,5pu,s,Surau BTN Griya Asri
+z4e,7qa,s,Surau Baitul Marhamah
+1183,7ad,s,Surau Bunian
+10bf,6er,s,Surau Darussalam
+10s3,6uc,s,Surau Djabal Tsur
+11mt,4nf,s,Surau Dusun Duduk
+zd4,63n,s,Surau Dusun Segenak
+100x,7bb,s,Surau Kayangan
+zf4,7fj,s,Surau Mustofa
+11je,5pm,s,Surau Nurul Hidayah
+11er,5eo,s,Surau Nurul Hikmah
+zdu,88f,s,Surau Nurul Hikmah
+zcc,5c6,s,Surau Nurul Hikmah
+11iz,7ks,s,Surau Nurul Qomar
+zhy,5tg,s,Surau Perum Puri Meninting
+zg4,6bm,s,Surau Toyyibusulaiman
+11rp,b77,u,
+11b8,6dy,u,
+119c,7ba,u,
+1194,5x4,u,
+110p,9ee,u,
+10yk,7z2,u,
+10yf,6t6,u,
+10po,b8y,u,
+10le,8c9,u,
+10l1,bld,u,
+10ky,at9,u,
+10ds,b7g,u,
+10cp,9cu,u,
+1063,7i1,u,
+zxw,5ip,u,
+zmv,6yk,u,
+zms,5tk,u,
+ziv,aqb,u,
+zch,b3v,u,
+zbb,aw3,u,
+z48,aoy,u,
+z2x,8dm,u,
+yyy,8t4,u,
+yyu,95w,u,
+yvd,6eh,u,
+yqe,8sy,u,
+ypb,6fo,u,
+ymn,97j,u,
+ymh,6fr,u,
+yja,7tv,u,
+ygs,ay7,u,
+ydv,7w8,u,
+ydw,7tg,u,
+ydr,7pk,u,
+y7b,9uj,u,
+y33,9fw,u,
+y07,aji,u,
+xoh,a3j,u,
+xk3,c8c,m,Masjid Embung pas
+xix,d5u,u,
+xat,blg,u,
+wyj,cit,u,
+wxd,co5,u,
+wwx,bz0,u,
+wsy,bun,u,
+wc4,e0n,u,
+vnz,e2q,u,
+t90,89l,u,
+t0k,8be,u,
+sii,a6k,u,
+s9u,a8g,u,
+s9j,9r9,u,
+xfv,5vc,m,Awa Mesjid Hamida
+xtu,8va,u,Baiturrahim
+w3d,790,u,Islamic Center Al-Hunafa'
+xvx,8io,u,Jami Baiturrahman
+weh,8vp,u,Masjd Al- Ikhlas
+uiq,85u,m,Masjid Al- istiqlal
+wbw,8g1,m,Masjid Al-Amin
+wka,9jo,m,Masjid Al-Falah
+x4h,6a7,m,Masjid Al-Hidayah
+wzy,6bv,m,Masjid Al-Ikhlas
+w7v,938,m,Masjid Al-Ikwan
+w3w,a3i,m,Masjid Al-Istikomah
+wzs,86u,m,Masjid Al-Istiqomah
+wmu,7l0,m,Masjid Al-Mujahidin
+vws,8tg,m,Masjid Al-Shakina
+wbd,7nj,m,Masjid Raya Al-Taqwa||Al-Taqwa Great Mosque
+wnl,7ge,m,Masjid Alfalah
+wbs,925,m,Masjid Ar-Rahmah
+vn3,a6u,m,Masjid At-Taqwa
+wcz,98j,m,Masjid At-Taubah
+w3w,74k,m,Masjid Ba'abul Hikmah
+waz,8jv,m,Masjid Baitul Muqaddis
+xbj,84j,m,Masjid Baiturrahim
+xbm,867,m,Masjid Baiturrahman
+voo,7sd,m,Masjid Darul Arqom
+wqo,a3a,m,Masjid Darussalam
+va3,ap2,m,Masjid Jamik Qubbatul Islam
+wna,8ar,m,Masjid Miftahul Jannah
+wjj,7p0,m,Masjid Muhajirin
+vt1,8j6,m,Masjid Mustaqim
+wvt,9k0,m,Masjid Mutiara Islam
+x0t,92b,m,Masjid Nurul Falah
+urc,80j,m,Masjid Nurul Falah
+v17,ady,m,Masjid Nurul Hidayah
+wvv,8l6,m,Masjid Nurul Hidayatul Muttaqin
+wjs,8p5,m,Masjid Nurul Huda
+v66,8b7,m,Masjid Nurul Huda
+xes,8d5,m,Masjid Nurul Iman
+ws4,89j,m,Masjid Nurul Iman
+xfd,8bp,m,Masjid Nurul Yaqin
+woa,9cl,m,Masjid Nurul Yaqin
+wfh,8c9,m,Masjid Nurul Yaqin
+vls,7tf,m,Masjid Nurullah
+w1t,8kt,m,Masjid Pusaka Mataram
+wle,9x1,m,Masjid Qubbatul Islam
+wfw,6z4,m,Masjid Raudatussa'adah
+wd4,9rw,m,Masjid Raudhatul Janah
+wiz,7ly,m,Masjid Raudlatul Jannah
+w3g,9eq,m,Masjid Riya Dusshalihin
+wss,91g,m,Masjid Sajidun Jayid
+v3f,8hx,u,
+ww5,6g6,m,Mesjid Abu Bakar
+w0l,9yu,m,Mesjid Agung Al-Muttaqin
+x21,64b,m,Mesjid Al-Abror
+wex,5wy,m,Mesjid Al-Amin
+w2l,67l,m,Mesjid Al-Falah
+vgh,716,m,Mesjid Al-Falah
+un3,b2o,m,Mesjid Al-Falah
+vak,62n,m,Mesjid Al-Faqih
+w6t,6gr,m,Mesjid Al-Furqon
+vhb,6xj,m,Mesjid Al-Furqon
+x88,6ba,m,Mesjid Al-Haq
+x1i,6fn,m,Mesjid Al-Hidayah
+u1m,8hh,m,Mesjid Al-Hidayah
+w6u,b8w,m,Mesjid Al-Husna
+y53,8pr,m,Mesjid Al-Ikhlas
+xdg,698,m,Mesjid Al-Ikhlas
+vbi,6iw,m,Mesjid Al-Ikhlas
+uki,9q9,m,Mesjid Al-Ikhsan
+vty,6po,m,Mesjid Al-Ikhwan
+w91,5wy,m,Mesjid Al-Istiqomah
+x1a,66c,m,Mesjid Al-Jihad
+wpf,6e6,m,Mesjid Al-Mizan
+wr5,61n,m,Mesjid Al-Mujaahidin
+y7y,5j8,m,Mesjid Al-Mujahidin
+tn5,8zx,m,Mesjid Al-Muttaidah
+wqx,5tt,m,Mesjid Al-Muttaqin
+tla,8v7,m,Mesjid Ash Shobirin
+wnk,b50,m,Mesjid Assayyidah
+xcw,5q4,m,Mesjid At-Taqwa
+wrp,b55,m,Mesjid At-Taqwa
+x1s,5tf,m,Mesjid Babussalam
+tv3,7c2,m,Mesjid Babussalam
+wvp,66o,m,Mesjid Baitul Ghafur
+xox,5pa,m,Mesjid Baitul Iman
+xaf,aax,m,Mesjid Baitul Makmur
+vp6,6ol,m,Mesjid Baitul Rohman
+x3w,75l,m,Mesjid Baitullah
+xfb,7pv,m,Mesjid Baiturrahman
+x8t,79s,m,Mesjid Baiturrahman
+wai,669,m,Mesjid Baiturrahman
+wjt,6j3,m,Mesjid Bakti Pancasila
+wyw,7lr,m,Mesjid Darul Fakhur
+tuk,7t9,m,Mesjid Darul Islam
+x8z,akg,m,Mesjid Darul Muj Tamin
+x7r,5z3,m,Mesjid Djamiq Lebai Sandar
+xnq,65c,m,Mesjid Hakul Yaqin
+wre,6ky,m,Mesjid Hayyatul Abiyan
+xc9,6mg,m,Mesjid Iman Salam
+ty5,9va,m,Mesjid Islahuddin
+uf2,al9,m,Mesjid Istiklal
+wts,6r6,m,Mesjid Jami Baitul Amin
+tz9,95q,m,Mesjid Khusnul Hotimah
+vmw,6tj,m,Mesjid Mabrur
+uup,bdp,m,Mesjid Makrifatullah
+u59,az6,m,Mesjid Mambual Hasanah
+xpx,79n,m,Mesjid Maumuslimin
+whi,apw,m,Mesjid Miftakhul Khoir
+x87,b32,m,Mesjid Mujahidin
+tsz,8oi,m,Mesjid Nurul Arifin
+xk5,5ol,m,Mesjid Nurul Bahar Lingkungan Bugis
+x1p,5jt,m,Mesjid Nurul Bahri
+wrk,5k0,m,Mesjid Nurul Hadist
+wwt,7fd,m,Mesjid Nurul Hikmah
+vto,6dy,m,Mesjid Nurul Hikmah
+wxh,5mn,m,Mesjid Nurul Hilal
+w2z,bxw,m,Mesjid Nurul Huda
+uj6,aot,m,Mesjid Nurul Huda
+wz3,6xp,m,Mesjid Nurul Ikhlas
+xgt,5pt,m,Mesjid Nurul Iman
+ukm,ajg,m,Mesjid Nurul Iman
+u7q,5vk,m,Mesjid Nurul Jannah
+ue3,b84,m,Mesjid Nurul Maghfirah
+wt5,607,m,Mesjid Nurul Qomar
+wol,az4,m,Mesjid Nurul Yakin
+uth,5qy,m,Mesjid Nurul Yakin
+xej,7mq,m,Masjid Baiturrahim
+ty2,8tq,m,Mesjid Pusaka Al-Hamydi
+w4r,6it,m,Mesjid Raudatul Jannah
+u5i,aho,m,Mesjid Raudhatul Akhrot
+tor,8hy,m,Mesjid Rawdathul Khoir
+vld,7qm,m,Mesjid Riadul Jannah
+vjh,5wm,m,Mesjid Riafu Solihin
+urh,9ql,m,Mesjid Subulassalam
+vml,6lw,m,Mesjid Uswatun Hasanah
+x8o,5sj,m,Mesjid Zulfa
+xfd,a9o,m,Mesjid nn
+xv6,8tn,m,Mesjid
+wyx,6oe,m,Mesjid
+wt6,75q,m,Mesjid Ryadlul Mutaqin
+wja,5oh,m,Mesjid
+w8u,5jo,m,Mesjid
+unl,8rp,u,Muhsolah
+xft,5ln,u,Mushalla Al-Huda
+wvw,6rc,s,Mushola Al-Ghani
+wwc,6lc,s,Mushola An-Nur
+vnf,97d,s,Mushola Baitul Huda
+w29,7rf,m,Musala Baitul Ikhlas||Baitul Ikhlas (Small Mosque)
+xcm,6ip,s,Mushola Jami'atul Fukro'walmasakin
+w69,9b1,s,Mushola Karang Kemong
+w6n,980,s,Mushola Komplek Akasia "Al Igbal"
+w3u,98c,s,Mushola Lailatul Ijtima
+w3d,a7i,s,Mushola Nurul Huda
+sv3,6lk,s,Mushola Nurul Iman
+xq4,621,s,Mushola Umum
+vmi,869,s,Mushola
+xuc,8nm,s,Musholah Daruttawon
+xgq,9dk,s,Musholah MTSN 2 Mataram
+wla,96q,s,Musholla Al Mabrur
+v1t,a7m,s,Musholla Al Ikhlas
+xaz,7mr,s,Musholla Al Kassyaf
+wd0,9h6,s,Musholla Al Saroh
+v67,aw3,s,Musholla Al-Jama'ah
+xa9,7c8,s,Musholla An Nur
+wp1,82t,s,Musholla Ar Rahman
+xcd,7eq,s,Musholla Arrahman Arrohim
+uqx,6zz,s,Musholla As Sidiqqi
+woa,8al,s,Musholla Babus Salam
+wks,a7w,s,Musholla Baitul Iman Thopati
+wiw,7nf,s,Musholla Darul Ihsan
+wof,7ko,s,Musholla Darul Muttaqin
+wt9,8jl,s,Musholla Jamiatul Muslimin
+wyd,7b2,s,Musholla Miftahul Jannah
+wq0,8ce,s,Musholla Nurul Aitan
+wqn,7p7,s,Musholla Nurul Hidayah
+x04,8kf,s,Musholla Nurul Hidayat
+wzd,8bc,s,Musholla Nurul Iman
+tzo,9qc,s,Musholla Nurul Qomar
+v07,aoj,s,Musholla Nurul Yaqin
+uzv,8hn,s,Musholla RT 3 Lingk. Kr. Anyar
+uv3,8g2,s,Musholla RT 5 Lingk. Kr. Anyar
+uvp,8lc,s,Musholla RT 6 Lingk. Kr. Anyar
+txo,9sr,s,Musholla Raudatul Taklim
+wzz,7xc,s,Musholla Taman Udayana
+y0w,8ev,s,Musholla
+xt9,8rm,s,Musholla
+xrq,8j9,s,Musholla
+xrp,8bg,s,Musholla
+xmz,9eo,s,Musholla
+xam,a6h,s,Musholla
+x8w,abp,s,Musholla
+x79,a7c,s,Musholla
+x75,a9k,s,Musholla
+x6q,76f,s,Musholla
+w5a,7w9,s,Musholla
+vz6,7kz,s,Musholla
+wcm,9dg,s,Mushollah Raudatussampat
+uwh,8yo,u,Musolah Al- Mujahidin
+v63,86x,u,Musolah Al-Mujahidin
+vqj,6ue,u,Nurul Hidayah
+u0h,ax9,s,Surau Abror
+vol,68m,s,Surau Al _ Ishtomah
+vkf,72l,s,Surau Al-Hidayah
+u2c,94k,s,Surau Al_Atwipin
+tvs,5y5,s,Surau Al_Barokah
+udw,b56,s,Surau Al_Faizin
+uj2,asj,s,Surau Al_Hikmah
+v7u,65n,s,Surau Al_Husaini
+wti,6gq,s,Surau Al_Ihsan
+vc4,5nn,s,Surau Al_Ijtihad
+v8h,6gx,s,Surau Al_Ikhlas
+v6e,5xn,s,Surau Al_Ikhlas
+v0r,60r,s,Surau Al_Ikhlas
+uis,b92,s,Surau Al_Ikhlas
+um8,9rb,s,Surau Al_Ikhsan
+v6y,662,s,Surau Al_Majidah
+vlu,5zd,s,Surau Al_Muzhar
+tsd,6uy,s,Surau Ar- Rafi
+ukm,an3,s,Surau Assyidikin
+u5z,ae9,s,Surau BTN Babakan
+wob,9sv,s,Surau Babussalam
+tsj,7j9,s,Surau Baitu Rahman
+whb,atc,s,Surau Baitul Amal
+tum,9xk,s,Surau Baitul Ghafur
+uz7,60v,s,Surau Darussalam II
+txz,a01,s,Surau Ibadurahman
+udt,any,s,Surau Nurul Amin
+wj9,9wp,s,Surau Nurul Hidayah
+vlg,6c4,s,Surau Nurul Hikmah
+u7o,b1v,s,Surau Nurul Hikmah
+wov,9vp,s,Surau Nurul Huda
+wyz,5xy,s,Surau Nurul Iman
+v2n,b7l,s,Surau Nurul Iman
+ucz,9t2,s,Surau Nurul Iman
+u0b,9wy,s,Surau Nurul Iman
+w32,bvd,s,Surau Nurul Mubafah
+xgp,79k,s,Surau SLB Negeri Kota Pembina Mataram
+wje,9v4,s,Surau Suluhuttaqwa
+vj4,6az,s,Surau
+uue,bwv,s,Surau
+u93,ax8,s,Surau
+t1m,6i9,s,Surau
+xmr,9gt,m,mesjid
+y58,8fx,u,
+xvq,91h,u,
+xpf,9cp,u,
+xp6,9ad,u,
+xa7,73p,u,
+x9z,6wi,u,
+x9j,9u9,u,
+x8q,a7d,u,
+x5n,9vp,u,
+x1m,8hz,u,
+wzq,8fx,u,
+wzk,93n,u,
+wye,96b,u,
+wxc,7oy,u,
+wv2,8kq,u,
+wum,85h,u,
+wtz,6x4,u,
+wtn,89f,u,
+wsz,9f9,u,
+ws6,85c,u,
+wr7,9xm,u,
+wqw,8ap,u,
+wm3,994,u,
+whn,9a9,u,
+wgm,7ch,u,
+wfp,91c,u,
+waf,9fx,u,
+vw7,9z3,u,
+v6t,8r6,u,
+v5l,apg,u,
+v55,8a4,u,
+v3u,8rc,u,
+x4w,vzo,u,Mushalla Darul Iqomah
+8c9,le9,u,
+sv0,nql,u,
+qv1,lst,u,
+s6a,j5l,u,
+qk0,luq,u,
+r7l,lit,u,
+rd4,m4n,u,
+rco,l9v,u,
+cym,9bj,m,Masjid Aik Kerit 2
+cvi,afl,m,Masjid Mensimbur
+aes,9df,m,Masjid Nurul Yaqin
+b9k,98l,m,Masjid Nurulijtihad
+jjy,jld,u,MASJID BAITURRAHMAN DUSUN MENTOKOK
+jqz,jpl,s,Musholla
+jt7,jpj,m,Masjid Selanglet
+m3v,bqx,u,
+taa,10dw,u,
+t8p,10sf,u,
+sv1,10ll,u,
+tis,10o7,u,
+tfw,10pg,u,
+tfq,10mk,u,
+tfn,10r9,u,
+teq,10sf,u,
+tm9,10lc,u,
+t4y,10xp,u,
+t0n,10pd,u,
+szh,1107,u,
+sy2,10r8,u,
+t7f,10zx,u,
+s70,10q6,u,
+ute,ngs,u,
+uau,ncb,m,Masjid Nurul Ihsan Sengkol II
+qes,e36,u,
+q3z,dt9,u,
+q2w,dkh,u,
+qsv,fe8,u,
+qis,dwe,u,
+q5v,931,u,
+pgu,b1k,u,
+p0y,bbo,u,
+opv,bjt,u,
+o3d,aum,u,
+og9,9sn,u,
+n9u,7u9,u,
+p2o,6j1,u,
+p1m,6i3,u,
+njz,8vc,u,
+nf7,705,u,
+n5a,8qz,m,
+ku7,6ph,u,
+mvj,bj9,u,
+gdd,kxa,u,
+gi9,kmp,u,
+g6y,kqw,u,
+h3j,l2l,u,
+h0y,kmf,u,
+her,kqb,u,
+ysw,pi7,u,
+yzn,q9a,m,Masjid Semotoh
+xfp,om8,u,
+x4a,o9h,u,
+wam,mqg,u,
+vbo,oh1,m,Masjid Al-Aminin
+vf0,whj,m,Masjid Kotaraja
+v22,v0t,u,
+wwo,u62,u,
+xj9,vqw,u,
+tr7,wws,u,
+ufa,wzl,u,
+vci,te2,u,
+v0e,uaj,u,
+w1y,u82,u,
+w0i,tf8,u,
+xzp,wxj,u,
+uzr,yq5,u,
+vx1,113w,u,
+vtm,1134,u,
+tq1,zbp,u,
+utp,zuu,u,
+suf,zhs,u,
+soe,xcc,u,
+m18,5t5,u,
+vvq,fk2,u,
+y7a,h0s,u,
+wtp,fyy,u,
+z4t,gyz,u,
+xcw,hqu,u,
+ymz,b95,u,
+s9s,8ev,u,
+q6w,91a,u,
+pxy,95q,u,
+rz5,8w4,u,
+otn,8ln,u,
+oq6,8io,u,
+n15,85e,u,
+lpx,5of,u,
+s4i,6v3,u,
+nai,m73,u,
+n2n,lcl,u,
+my9,knh,m,Masjid Agung Praya
+pm8,gs6,s,Musalla
+cj5,11xs,u,
+zqn,xnq,u,
+l2a,ji6,u,
+jik,ik6,m,Masjid Jamik Baiturrahim Penujak
+jhm,ib0,m,
+ita,ie9,u,
+l55,jkt,m,Masjid Hidayatussalikin
+vds,jmb,u,
+v1y,ji7,u,
+v1b,jp3,u,
+uhk,jjz,u,
+y5w,cio,u,
+xmm,bdz,u,
+xt1,dj0,u,
+zu8,cs3,u,
+zip,d7t,u,
+zhu,cug,u,
+xz2,de8,u,
+o7d,7dj,u,
+s8o,6xg,u,
+pc7,8wk,u,
+nqr,6eh,u,
+tqk,jdi,u,
+tlc,jm1,u,
+v2d,iug,u,
+unc,i74,u,
+ubn,i3l,u,
+u4s,hxd,u,
+u0s,ifz,u,
+tzl,ipy,u,
+tp8,ig2,u,
+ud6,frj,u,
+ubj,fls,u,
+u2w,g5p,u,
+uns,dkk,u,
+ufy,d6f,u,
+uex,dy9,u,
+ud6,dvv,u,
+uaz,drt,u,
+u6i,ds9,u,
+r8m,epl,u,
+wia,dlq,u,
+ybc,fem,u,
+xc0,czf,u,
+yej,fzo,u,
+y1b,dlg,u,
+tdh,5su,u,
+tk7,5x8,u,
+uic,6k1,u,
+zn4,quh,u,
+ytt,pue,u,
+ysf,p3u,u,
+yhz,pqn,u,
+xu8,pm3,u,
+xqn,ph7,u,
+ygp,phv,u,
+y7o,oly,u,
+xit,ocv,u,
+ymb,lq2,u,
+ygc,lpc,u,
+y7s,lif,u,
+xfy,l05,u,
+x1b,l2x,u,
+wtw,la4,u,
+we6,jm3,u,
+wdf,kq4,u,
+w9l,jmd,u,
+w51,m19,u,
+w4a,m9r,u,
+w3e,l2c,u,
+vw4,kpl,u,
+vj4,jrk,u,
+xre,mhr,u,
+xoz,m3c,u,
+xie,map,u,
+ww8,m57,u,
+wrp,lk5,u,
+wor,jnj,u,
+vua,jeg,u,
+wpm,iwd,u,
+wej,ir7,u,
+vkh,j1u,u,
+vhz,kal,u,
+wck,nrz,u,
+w4v,nac,u,
+w4e,lr6,u,
+w18,ncc,u,
+vr1,lo5,u,
+vla,m2f,u,
+vhb,luc,u,
+ts2,ihy,u,
+tpu,irf,u,
+u4w,h1o,m,Masjid sintung
+uxw,gvo,u,
+uoh,jq7,u,
+un7,k5h,u,
+uit,iy4,u,
+uie,iuy,u,
+u5q,je6,u,
+tf2,j52,u,
+tfs,gi3,u,
+tf4,g3g,u,
+t85,gzu,u,
+t4d,gly,u,
+t3f,g6s,u,
+sui,gak,u,
+wpa,i3o,u,
+waz,gwg,u,
+ve6,i3w,u,
+vkb,ipw,u,
+w3z,izd,u,
+tfs,k1m,u,
+sgq,fi5,u,
+t9i,fbw,u,
+thb,fh2,u,
+tfd,ezw,u,
+te3,ex6,u,
+tds,fbs,u,
+t9r,eqw,u,
+t9l,eaw,u,
+txe,fo2,u,
+tb4,fd9,u,
+upc,f8w,u,
+umm,l3g,u,
+uhx,l5r,u,
+u7k,n2r,u,
+u6z,mvj,u,
+u5q,kxk,u,
+u2t,n8q,u,
+tzy,l4e,u,
+tvl,m8y,u,
+tu3,n76,u,
+tti,lcm,u,
+tst,lzh,u,
+tp5,o6n,u,
+tjz,mpu,u,
+tfk,n11,u,
+t7f,o1o,u,
+t14,oak,u,
+skv,prm,u,
+t34,pec,u,
+sfq,pel,u,
+r78,pj8,u,
+s1i,pby,u,
+rrn,pkq,u,
+u0a,nt1,u,
+ukx,mi4,u,
+ud7,mzv,u,
+vjm,lg0,u,
+u9r,jzw,u,
+t2e,h4p,u,
+sts,h82,u,
+sih,fw9,u,
+sc8,ex1,u,
+s5a,eyd,u,
+tof,es5,u,
+rxh,iga,u,
+r7l,ife,u,
+sbw,k4p,u,
+rx7,jon,u,
+t2g,ko0,u,
+sx0,kta,u,
+sq6,k2r,u,
+sjo,kyh,u,
+u59,dkc,u,
+tae,daj,u,
+tp7,dc9,u,
+sgt,ntb,u,
+rvl,nou,u,
+qjx,mch,u,
+qas,m8d,u,
+q4e,mog,u,
+q24,m0l,u,
+q0h,mc9,u,
+pvd,m14,u,
+t6o,m2h,u,
+ssg,mlq,u,
+s0n,mal,u,
+rup,lu2,u,
+rpi,mnn,u,
+rno,mb8,u,
+tig,lai,u,
+tb4,kdh,u,
+t6o,ku7,u,
+syn,lcj,u,
+spt,lty,u,
+tdp,ia6,u,
+t9l,hs0,u,
+t2u,idr,u,
+spz,i4y,u,
+sme,iko,u,
+rxz,jcs,u,
+ss0,fwg,u,
+sqc,gyq,u,
+snf,fww,u,
+tqx,h5k,u,
+rek,f9h,u,
+s3z,hjn,u,
+otd,hc7,u,
+ok2,guy,u,
+obc,iho,u,
+ou5,gix,u,
+oti,g1b,u,
+opb,for,u,
+oz3,j57,u,
+p4s,k14,u,
+p1u,jg9,u,
+oe6,k5l,u,
+nst,l2i,u,
+pir,m3h,u,
+ov4,m7e,u,
+olw,m4u,u,
+ofx,loq,u,
+nk6,lpf,u,
+niu,l82,u,
+nes,lgw,u,
+r5l,kwr,u,
+qxs,ksq,u,
+qmf,kmj,u,
+qm4,kgm,u,
+qjb,kg1,u,
+pb9,l5a,u,
+pab,kn0,u,
+pa2,lc6,u,
+p7a,k7x,u,
+p6c,lnm,u,
+ork,kmh,u,
+ooc,k2s,u,
+olm,la7,u,
+ol0,jrr,u,
+ojh,lka,u,
+o9j,kcm,u,
+s2p,l7j,u,
+rx5,ka2,u,
+nal,o6v,u,
+n0l,ond,u,
+mvn,oyz,u,
+moi,ols,u,
+mj6,o7d,u,
+mst,o5q,u,
+mwd,ntp,u,
+mkl,nir,u,
+mw1,mu6,u,
+n3y,n4o,u,
+oct,pav,u,
+o1v,ox7,u,
+nw2,oqz,u,
+osk,plo,u,
+ohz,pfm,u,
+o9z,pl8,u,
+nrt,oth,u,
+np6,pmb,u,
+nkb,pje,u,
+n69,rda,u,
+pva,lw4,u,
+pun,kot,u,
+pqq,kca,u,
+qc5,je3,u,
+qb3,jnh,u,
+q0n,l59,u,
+sin,kqn,u,
+rp4,l9x,u,
+qmz,k3w,u,
+qfy,j18,u,
+vwl,nye,u,
+vs3,nn1,u,
+vrf,nfo,u,
+vgv,n8w,u,
+usd,me0,u,
+r9m,vlj,u,
+r8z,u44,u,
+pf4,uon,u,
+oyq,uze,u,
+pfw,ttn,u,
+qo8,v86,u,
+qiu,u6n,u,
+qzo,u75,u,
+pj4,voj,u,
+on9,ugx,u,
+mna,pwx,u,
+mwm,q41,u,
+m6e,q34,u,
+mtk,rr5,u,
+i57,u0j,u,
+i0m,sqf,u,
+pkk,skp,u,
+pk5,stp,u,
+pat,t26,u,
+oc0,omk,u,
+m0e,c5b,u,
+lnj,bb8,u,
+laq,cdk,u,
+xia,zvu,u,
+wir,101e,u,
+wej,10nu,u,
+t6h,11zj,u,
+s5j,12gc,u,
+syg,104s,u,
+sg1,11d7,u,
+s67,10l9,u,
+svp,109w,u,
+skd,10ke,u,
+ruy,10pw,u,
+ru6,1126,u,
+r74,11hl,u,
+qvk,10ce,u,
+qve,1158,u,
+qqv,10xz,u,
+qlq,11a0,u,
+ren,zzx,u,
+q4y,10pf,u,
+qb6,124t,u,
+q12,11qa,u,
+pxg,115k,u,
+pvw,11ln,u,
+pyq,10ev,u,
+pb0,10on,u,
+p6z,10qn,u,
+p1e,10lq,u,
+q1h,10fa,u,
+r40,12an,u,
+r3a,129i,u,
+q5d,zxh,u,
+q53,103c,u,
+pss,103o,u,
+pk5,1035,u,
+rts,wba,u,
+rsu,vx1,m,Masjid Baitul Amal Terara
+qzo,x42,u,
+plc,tl6,u,
+owh,tar,u,
+otx,tg5,u,
+ooe,tpi,u,
+ogz,u1x,u,
+ogv,to8,u,
+o85,uml,u,
+lr3,rtf,u,
+ll8,rzb,u,
+tx3,dhh,u,
+tkq,h8k,u,
+hxg,kfb,u,
+fns,l1u,u,
+fmj,lcl,u,
+faz,mlp,u,Masjis Jamiq Segkol
+f6k,mmr,u,
+fw0,n9r,u,
+f1j,psv,u,
+drx,pma,u,
+da9,ok8,u,
+d8s,p7w,u,
+cm7,o6l,u,
+ck8,nps,u,
+m49,58n,m,
+lcr,6jb,m,
+izh,6ue,m,
+iiw,60g,m,
+o7g,9it,m,
+nla,5or,m,
+drq,hst,u,
+apg,k10,m,Masjid Al Ihsan Bun Gumbuk
+cgj,p4j,u,
+bs1,q9x,u,
+fmn,u5j,u,
+pn6,fyk,u,
+pmp,fhy,u,
+pcy,ffv,u,
+nl5,k20,u,
+nex,l2o,u,
+psz,mk1,u,
+pn3,lo9,u,
+pmh,lb7,u,
+sp0,m9p,u,
+s78,kps,u,
+ttf,q0h,u,
+trw,our,u,
+tdw,pc4,u,
+syb,p03,u,
+xat,p2w,m,Masjid Gontoran
+woo,ppj,m,Masjid Benjor
+win,pli,u,
+vgj,mzw,u,
+v6d,nck,u,
+u5i,p1f,u,
+u06,pm9,u,
+v3j,kwl,u,
+uoz,llb,u,
+v29,ife,u,
+sgx,m6w,u,
+se5,mkp,u,
+ryx,kvx,u,
+smi,vv1,u,
+sfk,w9u,u,
+u1c,frd,u,
+rhu,hn5,u,
+r3a,f6t,u,
+qom,fks,u,
+ql9,fku,u,
+op6,hj2,u,
+o5l,gq9,u,
+nv6,gic,u,
+o2o,gzy,u,
+niv,h5g,u,
+n32,hgj,u,
+mn7,ib1,u,
+mmk,hxq,u,
+m0u,hmz,u,
+lsa,hxb,u,
+li8,hxj,u,
+o9t,fhf,u,
+o79,fql,u,
+o92,eks,u,
+mfa,hdk,u,
+ozn,f1k,u,
+os4,evc,u,
+oqg,eq4,u,
+o80,f0b,u,
+or6,dhj,u,
+op9,dhn,u,
+ojb,dvb,u,
+nj6,fpf,u,
+qb2,f4o,u,
+q86,f13,u,
+oi9,dl0,u,
+obl,d4n,u,
+o8w,dds,u,
+o34,d8w,u,
+qkj,eel,u,
+qcn,e3e,u,
+qa1,dn0,u,
+q8c,ds2,u,
+s2u,o98,u,
+s1g,p3p,u,
+s9g,osi,u,
+t7e,ory,u,
+ssl,pkn,u,
+rmm,p0w,u,
+rdh,ohg,u,
+ta3,nr9,u,
+uem,lxu,u,
+tcu,ld4,u,
+tfi,j1q,u,
+t51,jqx,u,
+ss9,jtg,u,
+sj4,jol,u,
+snf,j0z,u,
+rjk,jeu,u,
+syh,hvg,u,
+so8,hsz,u,
+skx,hla,u,
+ti1,m48,u,
+u2k,o46,u,
+v12,npo,u,
+u0u,mlq,u,
+tma,ns3,u,
+tf5,o4c,u,
+rzz,qib,u,
+znv,11q5,u,
+yoq,11q1,u,
+xka,1269,u,
+ytw,11bn,u,
+x58,11g0,u,
+wxi,11p4,u,
+wq9,11pi,u,
+qyz,wg8,u,
+qx4,vim,u,
+qoy,xco,u,
+qhy,vj2,u,
+qce,wwj,u,
+q7y,wlb,u,
+q6j,w9v,u,
+q1v,wmk,u,
+pwe,wf1,u,
+pto,we4,u,
+rfx,z8o,u,
+mhq,li6,u,
+kt1,sev,u,
+jex,rqh,u,
+j9a,rwp,u,
+iuy,r2x,u,
+nfy,rkz,u,
+msb,rpf,u,
+mly,rpa,u,
+md3,rot,u,
+lvn,sci,u,MASJID ASY-SYAFI'IAH
+lld,t7v,u,
+l6s,stb,u,
+ov0,qu0,u,
+ot6,qvd,u,
+o78,qx8,u,
+o2c,qvf,u,
+nvy,r23,u,
+i66,z9r,u,
+hoh,zec,u,
+hfr,z71,u,
+gh4,zq1,u,
+g9b,zss,u,
+fwo,103a,u,
+fld,10p1,u,
+fi5,zl1,u,
+f7m,zh1,u,
+q72,g4n,u,
+t0y,cqs,u,
+u2e,zby,u,
+tht,zut,u,
+t6v,1027,u,
+u8o,107y,u,
+t5c,zfe,u,
+urw,xdj,u,
+tfb,zgl,u,
+tdj,z45,u,
+t5k,zwr,u,
+t88,x9n,u,
+sui,wzz,u,
+sr4,w3v,u,
+sjz,wke,u,
+sdb,ws4,u,
+owa,113m,u,
+nzg,11f8,u,
+nql,11jz,u,
+hk4,11fb,u,
+hi8,10vf,u,
+jxu,129k,u,
+jrn,12cv,u,
+jpm,11xi,u,
+ifh,11s9,u,
+i5c,1153,u,
+i2a,112t,u,
+hpm,11es,u,
+mf8,za2,u,
+mci,yvo,u,
+m7v,zrz,u,
+m44,zkz,u,
+mxx,yk2,u,
+nm5,y9a,u,
+m9p,y5n,u,
+lp4,zle,u,
+lfz,zrc,u,
+le8,zx3,u,
+l9s,zss,u,
+l6d,ztt,u,
+l46,ztu,u,
+l2v,zjw,u,
+l0i,zce,u,
+l0d,z1y,u,
+rbb,z75,u,
+rb1,zct,u,
+r74,z9h,u,
+pd7,z2z,u,
+nvr,xcg,u,
+nly,z23,u,
+n13,10a8,u,
+mzk,10ft,u,
+n2s,zhc,u,
+muc,10h4,u,
+mri,10nj,u,
+mge,10ok,u,
+m87,10od,u,
+m40,10m1,u,
+lmn,103f,u,
+llz,10hr,u,
+lf7,110i,u,
+l6h,105d,u,
+ku0,10w0,u,
+rdm,1140,u,
+ur8,tw6,u,
+ujo,ts1,u,
+v7r,trr,u,
+uuu,t5y,u,
+wan,tf1,u,
+utr,tbg,u,
+vr3,tow,u,
+ovh,fr3,u,
+q2o,hud,u,
+p9l,h7t,u,
+mky,hbz,u,
+lo3,hk6,u,
+loy,is8,u,
+srg,n6r,u,
+oyd,11py,u,
+ogs,1219,u,
+klf,hcj,u,
+mpx,ia1,u,
+jid,pcg,u,
+j4q,p6j,u,
+j8e,py4,u,
+j52,pm9,u,
+k2o,v5s,u,
+jyy,v3q,u,
+jvz,v79,u,
+jvo,vag,u,
+jtl,v05,u,
+jtk,uzk,u,
+jt1,vc9,u,
+jrd,v6w,u,
+jq6,v2j,u,
+jm4,v08,u,
+jl5,uzs,u,
+ji6,x6g,u,
+hk3,wpw,u,
+grj,xgo,u,
+gp4,x3c,u,
+fqi,x3t,u,
+fp7,xzh,u,
+oao,ds1,u,
+o9a,e19,u,
+nga,e9w,u,
+fph,pwo,u,
+feh,nuu,u,
+r3q,zht,u,
+qim,zyo,u,
+qga,zpq,u,
+tzx,zdu,u,
+tg9,zk2,u,
+yhj,v4x,u,
+zlx,x7t,u,
+1065,yr2,u,
+yg8,x9y,u,
+y9h,yug,u,
+y3z,zce,u,
+y2w,x8y,u,
+y2j,zdf,u,
+xyx,yx0,u,
+xm8,1078,u,
+xd1,zv4,u,
+x68,10be,m,Masjid Ketembong
+x66,10ln,u,
+110e,zbo,u,
+n9b,ju7,u,
+my6,kaf,u,
+ipw,uh3,u,
+i4t,ujk,u,
+h94,uhl,u,MASJID BAITURRAHMAN
+gwi,vme,u,
+hlw,vr1,u,
+nab,v7w,u,
+o3e,ue7,u,
+pph,uxx,u,
+pgw,u90,u,
+pi2,v1l,u,
+pqj,u8q,u,
+pse,vlm,u,
+ppq,ve0,u,
+nby,vv1,u,
+hmg,10hb,u,
+hkd,11qi,u,
+hh3,11k0,u,
+qbx,zg9,u,
+jb4,5k0,u,
+k7d,m5i,u,
+km0,lux,u,
+kbj,n77,u,
+j9p,nki,m,Masjid Darul Mukmin Ngolak
+iy0,msu,u,
+iwf,pl8,u,
+ita,pze,u,
+h57,tf8,u,
+h0l,tg4,u,
+gy9,tc4,u,
+gxq,syj,u,
+gw4,svg,u,
+iej,rb1,u,
+hx4,trs,u,
+hnz,tq4,u,
+hlx,tdk,u,
+gmr,skv,u,
+ek7,sak,u,
+h19,sb3,u,
+hg8,s4r,u,
+ier,ubz,u,
+j34,wtz,u,
+ifp,xdk,u,
+jma,10ai,u,
+jf3,10d9,u,
+j8c,104k,u,
+igf,zra,u,
+jxo,zew,u,
+jwo,z8g,u,
+kuk,xol,u,
+j5m,z5g,u,
+lcq,xu9,m,Masjid Nurul Yaqin Pepao Barat
+l6w,y6m,u,
+l2t,y49,u,
+kzc,xz9,u,
+l1r,10eg,u,
+kwg,10wa,u,
+kq6,10j4,u,
+koo,ylh,u,
+knb,yrr,u,
+kn0,yz0,u,
+kkt,10pj,u,
+kjm,zke,u,
+kj5,10jv,u,
+ki9,zvm,u,
+kh8,10jh,u,
+kgz,10ds,u,
+kgd,zrm,u,
+kdd,1041,u,
+k8f,zyl,u,
+k6t,yx0,u,
+k59,z9k,u,
+lpo,zcn,u,
+ljh,11g6,u,
+mih,11e6,u,
+mgs,10y4,u,
+mg1,110w,u,
+mac,10ww,u,
+lyg,113e,u,
+lud,10xr,u,
+yxa,10tn,u,
+wz0,yef,u,
+ww6,y18,u,
+wth,xqm,u,
+wje,y3u,u,
+y69,y99,u,
+x9h,yyl,u,
+x0k,yt7,u,
+was,xgv,u,
+xmj,x1q,u,
+x6c,xav,u,
+ycd,102f,u,
+y5e,105c,u,
+zbb,zzx,u,
+z4a,10hp,u,
+z2w,zwp,u,
+x0l,zdb,u,
+wt6,zpk,u,
+wpe,ztr,u,
+y4w,zv2,u,
+11a4,yzk,u,
+117j,zv9,u,
+10nu,zhl,u,
+10iy,zm3,u,
+x7m,120l,u,
+wfa,120w,u,
+jci,12fs,u,
+ily,10r6,u,
+ibv,10zf,u,
+i8g,10zk,u,
+jlx,zu3,u,
+jkk,zzh,u,
+jcc,101e,u,
+jms,zaa,u,
+jjr,yo4,u,
+j6r,yo8,u,
+h34,zuc,u,
+h1j,zvk,u,
+f4a,10os,u,
+vz9,hu6,u,
+vpt,hb3,u,
+viw,h5p,u,
+w3g,ha0,u,
+w2f,hei,u,
+y35,i2r,u,
+vyv,h1t,u,
+y12,dw1,u,
+y6v,g7p,u,
+y1z,fux,u,
+xoj,g2r,u,
+x3e,gbd,u,
+vm8,e4i,u,
+vl5,cx6,u,
+xqq,a87,u,
+xd3,8aw,u,
+qv4,zmw,u,
+v7m,10sw,u,
+uav,zw4,u,
+u80,zjl,u,
+uww,zef,u,
+rz0,brw,u,
+u8p,fp7,u,
+u7h,fmu,u,
+pkp,afm,m,Masjid Haya Perumda Lobar
+p80,adl,u,
+nbc,yz2,u,
+mpk,bu6,u,
+n0b,bsl,u,
+nr5,9my,u,
+m0o,xyp,u,
+mxn,wzg,u,
+nrl,w8n,u,
+nh2,syk,u,
+ni2,trn,u,
+o2o,s9w,u,
+nte,r86,u,
+njj,s2x,u,
+ngy,qzv,u,
+n5b,qo1,u,
+opm,rv5,u,
+oo8,t60,u,
+ol7,syt,u,
+ozc,t1b,u,
+plj,shz,u,
+p8b,svh,u,
+pfa,t44,u,
+q31,u7l,u,
+py9,uii,u,
+pvw,ug6,u,
+qdv,v89,m,Masjid Nurul Ain - Bunter
+q42,vod,u,
+jka,113e,u,
+nwg,wa6,u,
+ndn,yik,u,
+n53,yd1,u,
+mz2,ysq,u,
+o8j,v2a,u,
+pjt,xfe,u,
+oka,101u,u,
+oe3,zeb,u,
+mr4,zgl,u,
+jym,zn3,u,
+hfj,12io,u,
+zm3,jxh,u,
+yty,k0f,u,
+y7l,k68,u,
+y03,k15,u,
+zh5,jna,u,
+zd6,k50,u,
+yqw,jfc,u,
+xlq,hdw,u,
+maa,qn0,u,
+qcd,a92,u,
+q42,ath,u,
+mlm,6fa,u,
+m9p,6sb,u,
+lzd,6u5,u,
+lnu,6c2,u,
+lhr,5up,u,
+l4d,5pw,u,
+o4f,af2,u,
+o4c,9o2,u,
+o3v,9j5,u,
+nta,a2a,u,
+nor,9np,u,
+nm5,a37,u,
+ne4,9zq,u,
+mxw,6n3,u,
+m7y,67n,u,
+qp8,a8z,u,Majid
+qmz,a4l,u,Majid
+r9w,j3e,u,
+r82,jnf,u,
+r4p,jes,u,
+s62,k9q,u,
+spa,ki2,u,
+slo,kbk,u,
+qzb,l3o,u,
+v0r,kf8,u,
+x4d,npf,u,
+wwr,nj8,u,
+yhe,kyd,u,
+ybr,lw7,u,
+y0t,kuq,u,
+xe7,lo2,u,
+x80,n3h,u,
+x1g,mp7,u,
+xsl,ljz,u,
+xmw,mxf,u,
+xe6,n8q,u,
+wzy,lrr,u,
+yzx,lbi,u,
+w5y,ka2,u,
+w1v,lmw,u,
+vy9,mu9,u,
+vio,mis,u,
+uok,nwe,u,
+uln,nmp,u,
+uli,ndj,u,
+u7m,nmk,u,
+tnb,lic,u,
+tgf,llm,u,
+njs,ibs,u,
+nuk,i1y,u,
+npo,hpe,u,
+mwb,giv,u,
+mk6,gtd,u,
+mgi,ip9,u,
+md5,j9y,u,
+mex,kix,u,
+m8k,kx8,u,
+q41,12ao,u,
+sir,109c,u,
+mli,bdi,u,
+o3f,f09,u,
+jl9,emv,u,
+jgb,eoa,u,
+jf1,etb,u,
+jcy,eno,u,
+jr3,cmd,u,
+jf2,cti,u,
+j0r,dwm,u,
+i7r,el1,u,
+jp9,dv9,u,
+k2i,d1n,u,
+jzq,d7r,u,
+jtp,djf,u,
+jpr,dgu,u,
+jfy,d71,u,
+j7e,cfq,u,
+ky2,bsi,u,
+ktg,bda,u,
+ko4,bpm,u,
+khv,bub,u,
+kfc,bsf,u,
+c3n,n84,u,
+c0f,n7l,u,
+cnt,n6a,u,
+cle,m2y,u,
+cek,moz,u,
+ce9,mmb,u,
+ce9,mk6,u,
+c9s,mb2,u,
+d9t,hgz,u,
+dlu,hju,u,
+dab,h4h,u,
+avo,jga,u,
+be3,klw,u,
+f10,qk7,u,
+e3i,mk5,u,
+efu,pej,u,
+eel,pxp,u,
+gdx,slu,u,
+g1m,sfd,u,
+eba,r7m,u,
+dxs,r5q,u,
+m80,gjo,m,Masjid Nurul Huda Batu Bolong
+l8o,hk9,u,
+l7c,hfe,u,
+np8,bdl,u,
+o5h,atp,u,
+nci,aqb,u,
+xni,c6c,u,
+yiu,7d8,u,
+l25,xxm,u,
+k7n,znd,u,
+ks8,11ei,u,
+kjp,116x,u,
+k73,11af,u,
+k0i,11ke,u,
+ofu,1089,u,
+rno,xc3,u,
+pv1,zdp,u,
+xio,pw9,u,
+x8s,qgp,u,
+x71,q2p,u,
+xe5,phi,u,
+yml,qmc,u,
+y71,q64,u,
+ywy,qq5,u,
+ysm,qjb,u,
+yot,qs6,u,
+wms,qo3,u,
+wm2,ri1,u,
+wek,qpj,u,
+wef,rk7,u,
+wea,rdx,u,
+wrl,rsc,u,
+wo5,rra,u,
+vsj,qpr,m,Masjid Seganteng timur
+vsg,p2a,m,Masjid Bagek Nunggal Lauk
+wyg,pdf,m,Masjid Selewat
+z95,qwq,u,
+ydv,qbv,u,
+xd5,pno,u,
+z41,ny9,u,
+z2x,pio,u,
+z2i,oct,u,
+z0u,o4b,u,
+y2d,nmf,u,
+ykp,nwq,u,
+yl1,o83,u,
+ye3,o5v,u,
+wuk,nb9,u,
+wqn,mu4,u,
+wq5,ncm,u,
+xui,nx5,u,
+wp8,nuq,u,
+xzd,quy,u,
+xwb,qsp,u,
+xvp,puh,u,
+xvo,qpt,u,
+xtx,q3g,u,
+xjf,qsb,u,
+xg4,ql1,m,Masjid Penginem Lauk
+xae,q84,u,
+x0n,q12,u,
+w9q,pl2,u,
+zaw,qam,u,
+yz6,q1a,u,
+xwp,p7b,u,
+xrx,p1r,u,
+xnf,ri0,u,
+xec,rdd,u,
+xdp,r08,u,
+wn8,p2q,u,
+ygb,rml,u,
+y8y,rv9,u,
+y2a,re5,u,
+yfu,r7j,u,
+z64,s12,u,
+yoq,s2i,u,
+z34,rjl,u,
+yib,sir,u,
+y2f,ryy,u,
+y4v,rjo,u,
+yq3,rcq,u,
+xpz,s90,u,
+xpb,s5m,u,
+x0i,r7t,u,
+wz1,qpg,u,
+vo0,ny1,u,
+zi8,o93,u,
+z9n,nxx,u,
+y97,qkh,u,
+xuo,qff,u,
+xnx,pj0,u,
+uj1,oj1,u,
+uut,o9g,u,
+ujg,or1,u,
+vg1,o0r,u,
+v48,o40,u,
+uxv,p2m,u,
+uut,opz,u,
+uk3,pco,u,
+ugq,nrl,u,
+vpr,k8j,u,
+wtm,mi0,u,
+yxs,u8m,u,
+yqd,txp,u,
+y9i,th6,u,
+y6w,toz,u,
+y0n,txm,u,
+yfj,u5t,u,
+ymv,tmt,u,
+xtc,trg,u,
+xo1,u0s,u,
+x00,ud6,u,
+xid,tff,u,
+x1s,trv,u,
+wvp,tg6,u,
+whp,tx7,u,
+n0m,lol,u,
+mul,m0p,u,
+qfl,9fd,u,
+qeh,9jp,u,
+qeg,9b9,u,
+qcw,axp,u,
+qb0,axd,u,
+qa4,aby,u,
+q92,ael,u,
+q1z,aet,u,
+st3,a6d,u,
+srr,ah1,u,
+spp,9r4,u,
+sn1,amy,u,
+s7b,65p,u,
+rde,7ls,u,
+tcp,88u,u,
+jyv,jz4,u,Mushalla Are Putek
+jzd,k13,u,Mushalla Karang Baru Timur
+yjm,fxf,u,
+p09,8ms,u,
+oib,9v3,u,
+11my,7m4,m,masjid At-taqwa sidemen daye
+uzl,dbo,u,
+wg8,h8l,u,
+wcv,hqg,u,
+vnm,ho0,u,
+x7b,hgk,u,
+vmn,hg2,u,
+utn,h0m,u,
+ulp,h0o,u,
+ugw,git,u,
+ikf,h36,u,
+ioh,hd3,u,
+ipx,hnz,u,
+j78,ifa,u,
+jju,ibf,u,
+grq,hat,u,
+gq4,haq,u,
+gpv,hnu,u,
+hn8,hsi,u,
+hge,i7l,u,
+hfa,i22,u,
+y5y,12a6,u,
+qgo,7gq,u,
+rsr,789,u,
+q1c,6lf,u,
+ovi,6s7,u,
+odu,78k,u,
+o7h,76g,u,
+rf0,9yh,u,
+re5,9v2,u,
+rdu,9x8,u,
+rdg,a09,u,
+vf6,cvp,u,
+aga,rg1,u,
+9zm,r81,u,
+drb,qrd,u,
+dm5,qkk,u,
+g8g,djz,u,
+gk5,e4o,u,
+fgj,gk1,u,
+ijy,hrj,u,
+nrf,nc2,u,
+h49,eo3,u,
+kbg,fn6,u,
+zdf,9yx,s,Surau
+zc5,9zo,s,Surau
+zcb,9zu,s,Surau
+vwa,rl3,u,
+vta,r1b,m,Masjid Goak Lauk
+vmt,rk3,m,Masjid Langgalawe
+ve1,qd2,u,
+v05,qad,u,
+ufx,q6o,u,
+wch,sed,u,
+x3v,suu,u,
+x0c,smy,u,
+wzw,t4j,u,
+wok,szt,u,
+wfe,svc,u,
+gqj,h6t,u,
+gp2,gz9,u,
+rhq,hh7,u,
+que,hyu,u,
+qu4,i5n,u,
+qix,huw,u,
+qk2,hk0,u,
+rg7,inj,u,
+rd0,imo,u,
+ra5,ihv,u,
+vcy,7nb,m,Masjid As-Syuhada
+qae,gta,u,
+qdc,hd6,u,
+sng,bvs,u,
+db4,nzq,u,
+d9t,o7w,u,
+d5v,oh4,u,
+esq,mu5,u,
+ehl,n5h,u,
+eer,pnl,u,
+gmq,rei,u,
+gha,rmp,u,
+duv,q25,u,
+gqt,r4r,u,
+i0i,pf0,u,
+i4w,sqw,u,
+hvc,su8,u,
+hsz,ur6,u,
+c2r,mlx,u,
+cbg,mkd,u,
+em5,meo,u,
+heg,kkj,u,
+hbb,lj7,u,
+hao,klm,u,
+mqh,n03,u,
+nja,n1h,u,
+nni,mzk,u,
+egl,o8s,u,
+dyj,niq,u,
+enu,sa2,u,
+fey,o00,u,
+f9r,od7,u,
+dhj,pto,u,
+8mv,q74,u,
+8xj,rh0,u,
+a98,lrx,u,
+bf7,jeq,u,
+hwn,sqf,u,
+evh,hdp,u,
+ces,yt,u,
+bql,1pv,u,
+bb5,1ko,u,
+dhs,v1,u,
+d3w,22w,u,
+cy5,3it,u,
+cp4,3kt,u,
+cdd,3k5,u,
+88p,13v,u,
+9un,cg,u,
+bjm,58s,u,
+b3t,6am,u,
+gyn,37z,u,
+gm0,3ok,u,
+ggg,2xh,u,
+a9s,d0y,u,
+dwf,geb,u,
+cww,f63,u,
+gbm,hcj,u,
+bds,dpg,u,
+cs9,hed,u,
+cju,hia,u,
+f3x,m86,u,
+c1u,hji,u,
+9oq,e4i,u,
+ar6,di7,u,
+a60,6qv,u,
+fbk,4hc,u,
+fbi,3xr,u,
+f3h,59n,u,
+f1m,50a,u,
+exs,45t,u,
+etn,446,u,
+eod,4w2,u,
+dnd,10yr,u,
+dcf,111b,u,
+dcr,12a1,u,
+8dx,11a6,u,
+7nc,zl2,u,
+785,zsz,u,
+6rp,10jw,u,
+9p8,z5c,u,
+c0q,1161,m,Masjid Pemongkong
+bt6,1118,u,
+f66,11em,u,
+epk,122o,u,
+dz5,127v,u,
+hjm,121x,u,
+re7,hmt,u,
+rc1,hlf,u,
+s53,fve,u,
+ryc,fph,u,
+rvb,fk9,u,
+rrg,ggf,u,
+rbo,f60,u,
+qvs,hgc,u,
+stg,hjj,u,
+p73,jn7,u,
+pof,kxu,u,
+q0w,lb6,u,
+q44,kam,u,
+px0,l3s,u,
+phe,jpz,u,
+pfx,jlw,u,
+p0s,jk7,u,
+pv2,jky,u,
+pnt,jxy,u,
+puy,igq,u,
+ql3,jdn,u,
+qji,ja4,u,
+qh4,j4b,u,
+ti0,h5k,u,
+sa1,i1l,u,
+u6y,11nt,u,
+ty1,11m4,u,
+ti9,11gr,u,
+snf,128n,u,
+mvx,x0o,u,
+mm1,wl9,u,
+mgc,x2m,u,
+mb6,x76,u,
+ni5,wv2,u,
+naq,y0n,u,
+fth,vdu,u,
+wg8,vjn,u,
+w90,vgq,u,
+who,vqt,u,
+wc2,u5o,u,
+v81,v8r,u,
+yk8,vfq,u,
+ww3,v9m,u,
+xh9,vgs,u,
+wwq,viq,u,
+ver,w3j,u,
+xmx,va6,u,
+wsu,ude,u,
+o7d,jmu,u,
+o5i,jlf,u,
+qqn,kiv,u,
+ql4,k8g,u,
+xs9,nhk,u,
+wp3,luc,u,
+uyc,mlc,u,
+s8b,lmu,u,
+vvs,rwo,u,
+sdl,qob,u,
+skj,qlx,u,
+sox,ri5,u,
+yr7,wyk,u,
+vmh,wd9,u,
+vpk,wbw,u,
+vcp,y0c,u,
+uu3,zmr,u,
+q1s,117h,u,
+uuj,lxb,u,
+ums,lb6,u,
+v1f,lh1,u,
+tve,mvx,u,
+u2c,of6,u,
+qs4,k55,u,
+qjc,jvm,u,
+tx0,q5c,u,
+sya,qwn,u,
+tmp,qwy,u,
+tcu,qmw,u,
+t67,qjf,u,
+t2k,r13,u,
+u3h,r0p,u,
+v22,ofm,u,
+q7s,h9f,u,
+q7n,hik,u,
+rz9,g8k,u,
+ufa,10gw,u,
+tve,zzc,u,
+y97,v5d,u,
+qg8,w8n,u,
+vxd,rb6,u,
+wqd,s9j,u,
+tlz,rnd,u,
+tk4,riz,u,
+tjg,rfc,u,
+tn0,r43,u,
+sxn,qai,u,
+qvj,k03,u,
+qeb,jzw,u,
+puy,la5,u,
+wly,drd,u,
+wu8,ek7,u,
+we5,cyw,u,
+qsx,f4m,u,
+967,ts1,u,
+80s,un8,u,
+94p,ufd,u,
+auz,t6f,u,
+b9b,uq1,u,
+c4m,8gr,u,
+b04,bkm,u,
+95p,dyy,u,
+usr,w4t,u,
+uoi,wcd,u,
+acc,l5e,u,
+bh9,knr,u,
+vpe,u84,u,
+x23,wi6,u,
+wkj,wm4,u,
+v94,x88,u,
+v1n,wyp,u,
+qno,h3a,u,
+rno,hrl,u,
+yyl,v73,u,
+xws,v8m,u,
+ykl,u75,u,
+atq,iy7,u,
+ahe,f7o,u,
+7zw,jaw,u,
+10t8,f8h,u,
+c9f,ah3,u,
+njf,78q,u,
+of6,6yt,u,
+o8b,8lr,u,
+nx4,8dg,u,
+ljw,4k4,u,
+l67,4ju,u,
+n9a,7lp,u,
+pp8,5rs,u,
+eb2,iyx,u,
+dit,jay,u,
+pu8,j2p,u,
+oph,iij,u,
+p1t,hyk,u,
+oxt,hpb,u,
+r3q,jt0,u,
+l2h,sv9,u,
+kk3,syi,u,
+k4l,ssd,u,
+bv9,gbd,m,
+mao,sed,m,
+m1c,tg2,m,
+llr,t1w,m,Masjid Baitul Islam
+mz3,sju,m,
+n3j,se6,m,
+mof,sdo,m,
+nco,sjy,m,
+maq,to2,m,
+nnp,smm,m,
+y4r,10qp,u,
+y1u,10jp,u,
+xxz,11bh,u,
+n11,m7h,u,
+o0i,mtt,u,
+nmp,nr2,u,
+ojm,n4k,u,
+ohw,ms7,u,
+o9k,ncb,u,
+o8m,n7k,u,
+o7f,mhv,u,
+o5z,luy,u,
+o03,m08,u,
+nsp,m7j,u,
+phr,mef,u,
+pg1,m4z,u,
+p7i,m29,u,
+nt4,lt0,u,
+ziz,10n6,u,
+pcu,l20,u,
+ph1,l18,u,
+o10,zdp,u,
+ntl,wkb,u,
+poi,wdn,u,
+rly,wvf,u,
+ri5,wnn,u,
+qc5,wok,u,
+psb,vzd,u,
+olu,v3o,u,
+nte,10la,u,
+nja,zvz,u,
+my4,z23,u,
+yr2,y2m,u,
+yes,yk4,u,
+y2s,xl8,u,
+xuf,xkc,u,
+k04,10ns,u,
+j7o,10as,u,
+yps,10g3,u,
+xgf,wfm,u,
+yhx,wdz,u,
+vve,xj6,u,
+v2o,1134,u,
+usy,11mj,u,
+u3b,10gl,u,
+ver,100f,u,
+vq7,z6m,u,
+vmb,yy7,u,
+uqa,xwo,u,
+u1i,wc1,u,
+tsw,waw,u,
+10f3,yjs,u,
+v0x,zz5,u,
+urd,vnn,u,
+ukp,vxu,u,
+fqx,y6o,u,
+j8c,xj0,u,
+j4i,xr0,u,
+mjn,ykh,u,
+m59,w0f,u,
+m23,wkn,u,
+10ae,1219,u,
+woe,112v,u,
+vri,10u0,u,
+uju,110v,u,
+ugq,10qs,u,
+udu,10sq,u,
+ubr,117c,u,
+u8g,z8f,u,
+vxw,y07,u,
+vre,yoi,u,
+vcf,yx1,u,
+xhp,vbx,u,
+s5w,x8l,u,
+ldk,t51,u,
+jsf,v0x,u,
+jqf,uwu,u,
+jwg,vgl,u,
+jav,usw,u,
+icc,tsj,u,
+diz,jz4,u,
+cr0,jvh,u,
+cdy,jo0,u,
+cgc,khj,u,
+ett,n6t,u,
+mlk,7wa,u,
+mfl,7uj,u,
+mcw,7s6,u,
+n6x,a4z,u,
+mty,bbg,u,
+ms5,b4k,u,
+mpm,azw,u,
+lwp,7g8,u,
+py7,zji,u,
+q9t,un1,u,
+q46,ui0,u,
+q06,uur,u,
+q9z,tnd,u,
+ols,kds,u,
+qke,gkj,u,
+pea,jj4,u,
+onf,kiv,u,
+h6c,pez,u,
+pxb,rn9,u,
+pv9,rro,u,
+pzg,r3c,u,
+qh6,p92,u,
+qd9,ldp,u,
+t56,kpk,u,
+qjx,pno,u,
+qdr,pq8,u,
+qck,pov,u,
+n5h,ims,u,
+nxi,j0s,m,Masjid Waker
+nes,ivx,u,
+mln,h56,u,
+mzy,gqk,u,
+trq,fdx,u,
+tic,fd0,u,
+u8l,g9j,u,
+u5e,ga0,u,
+odr,igg,u,Balai Desa Puyung
+ol9,ied,u,
+oj0,ivt,u,
+ohy,ind,u,
+oob,j8p,u,
+qsb,gyu,u,
+rz1,efr,u,
+wn7,tb2,u,
+wp4,tru,u,
+w80,tnn,u,
+vwm,tn2,u,
+urz,swy,u,
+uc2,t3p,u,
+u3f,sar,u,
+u32,spi,u,
+tun,sae,u,
+tnn,sds,u,
+tep,s2u,u,
+s18,pm3,u,
+rz3,paz,u,
+ngo,kgq,u,Hamadi Salim
+11n6,7m7,m,Masjid Sidemn
+vim,kz4,m,
+gxq,7et,m,Masjid haris
+vh9,k4w,u,Mushalla
+vhw,kak,m,Masjid Baiturrahman
+v1k,jnd,u,Mushalla
+v0m,jmx,u,Mushalla
+v09,jly,u,Mushalla
+uwe,jog,u,Mushalla
+v2w,jcg,u,Mushalla
+v1y,ji3,m,Masjid Al-Azhar
+v28,ifd,m,Masjid Sirajul Huda
+uoj,jq3,m,Masjid Qomarul Huda
+v19,jp0,m,Masjid Nurul Iman
+vj8,kig,u,Mushalla
+nv8,thg,m,Masjid Al-Muttaqin Jangka
+nxh,tor,m,Masjid Piling
+ofb,sv0,m,Masjid Penuntut
+unv,pz7,m,Masjid Jadot
+v63,poz,s,musolla lalu hartawan jeranjang
+vas,ptd,m,Masjid Nurul Huda (Jeranjang)
+u3s,p7t,m,Masjid Al-Khairot (Beneng)
+p99,nlx,m,Masjid Abian Tubuh
+nrf,nbx,m,Masjid Al Muttaqin
+ojq,n4g,m,Masjid Attaqwa
+nkt,mgh,m,Masjid Baiturrahman
+nje,n1e,m,Masjid Baiturrahman
+o8o,n7j,m,Masjid Budandak
+nsp,m7i,m,Masjid Daruttauhid
+oal,nlj,m,Masjid Gerepek
+nji,mry,m,Masjid Imadul Jihad
+o7g,mhr,m,Masjid Lirrahman
+o0j,mtn,m,Masjid Nurul Hikmah
+ohz,ms5,m,Masjid Nurul Ihsan
+p1a,n1q,m,Masjid Nurul Iman
+or5,nry,m,Masjid Nurul Islam
+ol9,nul,u,Mushalla
+nfz,mz6,u,Mushalla
+wqx,oyg,m,Masjid Dusun Kabar
+w07,p4v,m,Masjid Bagek Nunggal Bawak
+vwp,odx,m,Masjid Keluncing
+wm4,oms,m,Masjid Jengguar
+uuk,qkp,u,mushalla tanggak
+jmc,iid,m,Musola Babul Khair, Karang Puntik
+jni,icl,s,Musolla
+v0x,97o,m,Masjid As-Syuhada
+o6e,qix,u,
+j7e,pwz,u,
+pag,akb,s,Musala Perumda Lobar
+vtj,1291,u,MASJID NURUL HUDA GAPUK DAYA
+lix,so4,s,MUSOLLA ALMUMTAZ
+rj0,f9c,m,Masjid Dasan Puntik
+rkt,fqd,u,
+r9k,g9q,u,
+ghd,5gh,m,Masjid Al Muttaqin Candi Manik
+jyt,jtp,u,Mushalla
+k55,jvl,u,Mushalla Gubuk Jaran
+u9c,k1x,u,Mushalla Mi Nurul Islam
+wvl,fce,m,Masjid Lumbung
+1009,bu5,m,Masjid Gegerung
+z8h,bkf,u,
+10cu,65v,u,
+10bc,bip,u,
+zqt,8ue,m,Masjid Al-Mu'minin Limbungan Utara
+z1h,al3,u,
+ym1,5x3,m,Masjid Surau Nurul Kholiq
+yhk,5zg,m,Masjid Darul Ishlah
+zym,6ev,m,Masjid Nurul Falah Dusun Aiq Are
+zcp,6yr,m,Masjid Baitul Ibadah Dawung
+zds,6oe,m,Masjid Al Barkah
+z7v,6s9,m,Mesjid Dusun Arom Manis
+yur,8rj,m,masjid nurul huda
+zae,6cf,m,Masjid Ataqwa
+ys9,5z4,s,Musholla Ali
+yua,6sx,s,Surau Al-Muhajirin
+yvr,6m2,m,Masjid Baiturrahman Montong Pace
+ypa,6fi,m,Masjid Al -Huda Ireng Daya
+ygf,aax,m,masjid dusun buwuh
+yai,6kb,m,Masjid BIHA Kebon Talo MUHAJIRIN
+y12,5j8,s,Musholla Al Amin
+xp0,5p6,m,Masjid Baitul Iman
+xk9,5oc,m,Masjid Nurul Bahar
+xh5,5pp,u,
+xft,5lh,u,
+x1t,5jr,u,
+xsd,6he,m,Masjid At-Taubah
+xnr,65c,m,masjid haqqul yakin
+wjq,6j0,m,Masjid Baitussalam
+wjd,5o7,m,Masjid An Nur
+wrm,5jx,m,Masjid Nurul Hadist Banjar
+wqz,5tq,m,Masjid Al-Muttaqien
+x8n,5se,m,Mesjid Zulfa
+wxg,5mn,m,Mesjid Nurul Hilal
+ww9,5t7,m,Masjid Nurul Huda
+wt3,603,m,Masjid Nurul Qomar
+wr6,61h,m,Masjid Al Mujaahidin Lingkungan Tangsi
+wrf,6kv,m,Masjid Hayatul Abiyan
+wzx,6bt,m,Masjid Al-Ikhlas Lingkungan Sukaraja Perluasan
+x4f,6a9,m,Masjid Al Hidayah
+x1i,6fo,m,Masjid Awwalul Hidayah
+xcd,6md,m,Masjid Iman Salam
+zmt,6yh,s,Musholla SDN 1 Sandik
+zn9,723,m,Mesjid Al-Attaqwa
+xhc,62d,m,Masjid SMP Negeri 10 Mataram
+xdf,695,m,Masjid Al-Ikhlas
+zkr,78z,m,Masjid AT-Taqwa Puncangsari
+zkr,6r2,m,Masjid Al-Khaer, Sandik
+zp9,6wa,m,Masjid Al Falah Dusun Sandik
+zp6,70i,m,Masjid Nurul Huda Puncang Lendang
+1017,5qh,m,Mesjid Al-Hidayah
+100k,5ks,u,
+100v,5fp,m,Masjid Batu Layar
+10fn,5zy,m,Masjid Baitullah
+10ci,5yl,u,
+10c0,6bu,m,
+yv8,6eg,u,
+yxc,ayu,u,Mushala
+yrj,9t5,u,MASJID DARUSSALAM MAMBALAN
+wvp,66i,m,Mesjid Baitul Ghafur
+vwq,8th,m,masjid ak-shakina
+wnd,921,m,Masjid Al Mukmin
+up6,6o0,m,Mesjid Nurul Huda
+uyb,7f3,m,Masjid Asyafiyah
+uxz,7if,m,Masjid Al-Mustafah
+uxz,7an,m,Masjid Al-Raisyiah
+xfb,7pv,m,Mesjid Baiturrahman
+z2m,816,m,Masjid Al-Kautsari||Al-Kautsari Mosque
+zkn,7vl,s,Musala Al-Amri
+s4s,rmo,m,Masjid Pendagi
+rmj,qzf,m,Masjid Kayun
+sk7,s8r,m,Masjid Mentinggo
+r2l,sfq,m,Masjid Bebak
+sbb,r4p,m,Masjid Darussalam Kopang
+sdi,qoa,m,Masjid Al-Khaerat Jelojok
+r17,rxy,u,MASJID LINGKUNG
+sou,ri6,m,Masjid Ngorok
+r7q,r5u,m,Masjid Puyung
+9nb,lac,m,Masjid Mong Kute
+fav,mlp,u,
+onb,9so,s,Mushola Mekarsari
+vi1,bk0,m,Mesjid Arrahman
+vbc,ba8,m,Mesjid Muqarrabin
+vc7,b65,m,Mesjid Haqqul Yakin
+uag,ajh,m,Mesjid Syamsul Huda
+v0j,ah4,m,Masjid Baiturrahim
+vnq,6h0,m,Mesjid Darul Mukhlisin
+z06,5ez,s,Musolla
+i4l,l62,m,Masjid BIL
+w7r,7a3,u,
+my6,kaf,m,Masjid Nurul Islam
+11q5,6jx,m,Mesjid Dusun Orong
+sgz,9y5,u,
+sj3,9ym,u,
+tkt,78a,u,
+tkv,789,m,
+suy,93c,m,
+shg,8xk,m,
+s9q,9k0,m,
+sdj,90f,m,
+seq,8js,m,
+shd,8qc,u,
+sjn,8at,m,
+sx7,7sw,m,
+rr3,6zi,u,
+rsl,6rb,u,
+vje,5wo,m,
+ycb,eo0,u,
+d6d,mpc,m,Masjid Kuno Rembitan
+l4u,2l6,m,
+tdu,cpi,m,Masjid
+tgu,cqa,u,
+ja6,2ss,u,
+v6a,go4,u,
+t7d,gro,s,Musholla TPU Sisik
+rey,sxf,m,Masjid Bepe Gonjong
+ssz,suu,m,Masjid Bingkok
+rn0,t2y,m,Masjid Embungkarung
+rnb,skk,m,Masjid Gonjong
+wqd,s9i,m,Masjid Lendang Telaga
+s8c,sok,m,Masjid Montong Gamang
+r29,tjv,m,Masjid Montong Tanger
+qk3,srn,m,Masjid Nyanggi
+rej,r0e,m,Masjid Pendem
+wfb,svd,m,
+v8p,s0a,m,Masjid Repok Binag
+vvp,rwq,m,
+tjx,riv,m,Masjid Nurul Amin
+ype,tcq,m,Masjid Talun Ambon
+tfx,t03,m,Masjid Serumbung
+u2z,sph,m,Masjid Lendang Ara
+qzl,qog,u,
+qwx,qxo,u,
+qko,ql4,u,
+qw1,ozx,m,Masjid Lingkung Muncan
+q46,qa4,m,Masjid Babussalam Semparu
+rdg,ohg,u,MASJID SUMBEK
+ysl,5s0,u,
+r7k,ife,m,Masjid Al Ittihad
+sfm,r18,u,Santren Petak
+sf9,r3c,u,Santren Gubuq Alang
+sgc,qxn,u,Santren Jelojok
+sin,qug,u,Mushalla Bhineka I
+sm5,qvi,u,Mushalla Bhineka II
+sag,qts,m,Masjid Btn Kopang
+pii,h0t,u,
+yll,5mr,m,Masjid Al-Ikhsan
+scp,r83,u,Mushalla Kajanan
+sar,qx8,s,Surau
+s94,r8o,u,Mushalla Pengompan
+sax,r3a,m,Mushalla Barat Masjid
+sa7,r06,u,Mushalla Banjar
+s5x,r4w,u,Mushalla Karang Anyar
+wj5,934,m,Masjid Al-Ishlah
+wl6,879,m,Masjid Jamiq Assiddiqi
+s7h,r6t,u,Mushalla Montes
+s7g,rbj,s,Surau
+s53,raw,u,Santren
+s65,r9z,u,Santren
+skj,qlw,u,Mushalla Petak
+sav,rqa,u,Mushalla Baiturrahim
+s8e,rdy,u,Mushala
+s7i,rhy,s,Surau
+so2,qt2,u,Mushalla SMAN
+smf,qyg,u,Mushalla SMPN Kopang
+sus,s45,m,Masjid Lingkok Bakek
+dwj,z2b,u,
+f5b,yrc,u,
+1097,6c2,m,
+r8z,rv3,u,Mushalla Kebun Gatep
+vso,at2,m,Masjid Nurul Yaqin Karang Tumbuk
+10c0,68r,u,
+zbt,5iw,m,Mesjid Nuru Syuhada
+v88,ff0,u,
+tb4,fd9,s,Musholla
+t9e,fbz,m,Masjid Baiturrahman Bagu
+sm0,rfw,u,Mushalla MI Ngorok
+nsb,d58,s,Musholla Nurul Ikhsan
+o4u,cmh,s,Musholla Darussalam Embung
+nzz,d2q,s,Musholla Nurul Hikmah
+nto,cpd,s,Musholla
+nye,cna,s,Musholla Hidayatun Nabawi
+nnw,dfk,s,Musholla Aik Jambe
+o35,d8w,s,Musholla Nuril Anwar
+nyw,cxl,m,Masjid Nurul Haq
+o4c,ct6,s,Musholla Baiturahman
+bxd,f7n,u,
+cbo,f7z,u,
+dll,fe7,m,Masjid Lendek
+fcq,hdj,m,Masjid Jamik Mangkung
+dwd,geb,m,Masjid Open
+dmg,fxt,m,Masjid Orogendang
+dt9,eog,m,Masjid Al Mansyuriah
+dwd,fac,m,Masjid Pelas
+oho,cw5,s,Musholla Embung
+ooi,cyg,m,Masjid Nurul Janah
+nwt,dbr,s,Musholla SMP Negeri 3 Kuripan
+obn,d4l,s,Musholla Baiturahman
+m2v,cgf,u,
+106h,6oy,m,Mesjid Nurul Hidayah
+olg,10ak,m,Masjid Sakra
+xys,fdp,u,
+s0h,qpw,m,Masjid Bajur
+spj,rm7,u,Mushalla
+s9y,qrg,u,Mushalla
+oeq,ckn,s,Musholla Al Hamidah
+ngg,dgr,s,Musholla Aik Jambe
+r6o,s57,s,Surau
+rag,s4a,u,Mushalla Babussalam
+rgq,ry5,m,Masjid Nurul Mujahidin Bore
+z87,87i,m,Masjid Baital Falah||Baital Falah Mosque
+s3s,r64,s,Mushola
+tjj,rg7,u,
+tlw,rnd,m,Masjid Dasan Luah
+u4f,rom,m,Masjid Kedondon
+tja,rf9,m,Masjid Al-Munawarah
+uk8,s0b,u,MASJID APIT AIK
+uug,rzp,u,MASJID BISOK BOKAH
+uws,rod,m,Masjid Lendang Tengai
+tzc,ree,u,
+tun,sae,m,Masjid Geria
+u3e,saq,u,MASJID JURIT
+tnm,sdr,m,Masjid Karang Lebah
+ter,s2w,m,Masjid Al-Zinnur'ain
+psc,pbq,u,MASJID AR-RAWIYAH BUNGKEM MONGGAS
+pff,p4d,u,mushalla baital makmur
+yqb,8sx,m,Masjid Nurul Jannah
+z9x,9g9,m,Masjid nurul Mujahidin
+s6c,suz,u,Mushalla
+sab,sx5,s,Surau
+xvu,8il,u,
+zsh,a2l,s,Musholla Al-Amin
+yqm,7m3,m,Masjid Al-Mabrur
+ylq,7n6,u,
+wmr,qo4,m,Masjid Nurul Jannah Aik Bukak
+yq2,7o6,m,
+zlz,9bd,m,Masjid Baiturrahman Dopang
+zw4,6sj,u,
+yyu,95t,m,Masjid Baitul Gafur Desa Ranjok
+yge,7pa,u,
+rl5,sx8,m,Masjid Embung Karung 2
+ns4,d1w,s,Musholla Baiturahman
+wei,qpj,m,Masjid Mesoran Aik Bukak
+pdz,py3,u,
+y07,rkg,m,Masjid Setiling
+pqu,p5n,u,Santren Rejeng
+ycb,stv,m,Masjid Bare Eleh
+yia,sir,u,
+r7p,opi,u,
+rmx,s8e,m,Mesjid
+rjx,ogh,u,
+ra0,qnp,m,Masjid Sekambis
+xyf,t97,m,Mesjid
+zwl,9gu,u,MASJID AR-RAHMAH APIT AIK GUNTUR MACAN
+10w0,64v,s,Surau Taqwa
+10vb,637,m,Masjid Kekeran
+wff,t84,u,Santren Wahap
+z7k,t6l,m,Masjid Pertanian
+yso,t07,m,Masjid Nyeredep
+o93,ckv,m,Masjid Nurul Hidayah Embung
+1184,6l6,m,
+zcz,8i6,m,Mesjid Miftahul Jannah
+pz4,oo9,u,
+phq,ow5,u,AN-NUR MAS-MAS
+pei,pd0,u,MASJID AT-TAQWABBAGE
+11e7,7k8,m,Masjid Nurul Hidayah
+10e9,8gn,m,Masjid Baitul Mukmin
+pzz,p8n,u,MASJID LOPAN
+p2t,ope,u,MASJID MERTAK NAO LAUK
+p77,oum,m,Masjid Mertak Nao
+ord,ols,u,MASJID JONTAK
+p3z,o6n,u,MASJID BAJUR
+ocq,odh,u,MASJID MONGGAS
+nm9,hd8,u,
+nnc,hd3,u,
+11a1,7m9,m,Masjid Baiturrahim
+oe9,ic9,u,jami
+puu,pqu,u,MASJID KELUNCING
+puw,pkm,u,Santren Sabi
+p2i,pfn,m,Masjid Bundatu
+yzc,8dg,m,Masjid Daruttaqwa
+zod,9e2,m,Masjid Al-mustaqim
+ziw,9ey,m,Mesjid Al-Ikhlas
+z91,b8q,m,Masjid Penimbung
+yrh,ayt,m,Masjid Gubuk Baru Penimbung
+z5e,b83,s,Mushola Al-Ikhlas
+ygp,ay5,m,Masjid Qurratul Ain Ketapang
+yzf,b8d,m,Masjid Darul Ubudiyah
+ztm,b8n,m,Masjid Nurul Istiqomah
+11ip,bgd,u,
+10ab,8gh,m,Masjid Medas Bedugul
+ze8,8rw,m,masjid Baitul Rahman
+107i,8js,m,Masjid Baital Izzah
+p0r,oum,u,
+p17,cu0,u,
+ydu,7w6,u,
+ydv,7tg,u,
+10ti,8pz,m,Masjid Darussalam
+ywk,83b,s,Surau Al-Ikhlas
+zp2,6rf,u,
+zst,98w,m,Mesjid Nahdhatul Jannah
+xtb,trg,u,
+zfl,7y6,m,Masjid Baital Ilmi||Baital Ilmi Mosque
+orj,ogo,m,Masjid Sampi Jawe
+vse,qpq,u,
+vrj,qdj,u,
+w16,r32,u,MASJID GOAK DAYE
+vtf,ph7,u,MASJID TERATAK
+yq6,6vt,u,
+yeq,7z1,u,
+yja,7tv,u,
+y4c,9v8,u,
+yiu,7d9,m,
+yld,6nh,u,
+yr8,69d,u,
+tuz,7m2,m,Mesjid Jami' Al-Ijtihad
+vdj,fsl,u,
+go5,gpl,u,MASJID IBADALLAH KELAMBI
+y5v,cin,u,
+dvc,ey7,s,Musholla
+eem,bds,s,Musholla Nurul Hidayah
+e80,9kz,m,Masjid Gerintuk
+eqo,ass,m,Masjid Renseng
+dok,atk,s,Musholla Al-Habib
+e3p,ahp,m,
+fb2,i99,m,Masjid Kateng
+evh,hdp,m,Masjid Batu Samban
+fgi,gk1,m,Masjid Remitan
+e4f,ejy,s,Musholla Lendang andus
+fd7,dt2,m,Masjid Enduik
+fbd,huh,u,
+f3a,hhv,u,
+d3i,fhg,u,MASJID TOJANG
+cwv,f63,m,Masjid Rempung Gedang
+104w,b1f,m,Masjid Al-Muttaqin
+ce2,ewx,s,MUSHOLLA
+ffn,hg1,s,Musholla Attaqwa
+6xu,qhs,u,
+taa,s3i,s,musholla
+qld,qqu,u,
+qde,qhh,u,
+o94,rjx,m,Masjid Presak
+z7n,9ad,m,Mesjid Baitul Hidayah
+otm,pve,u,
+oz5,pqk,u,
+yzk,q97,m,Masjid Semotoh
+osk,plo,u,
+w2l,sqm,u,Mushalla
+vcx,sgm,m,Masjid Kuang Rase
+oxg,ocq,u,
+wcg,sed,u,
+plx,qde,u,
+ujg,qyl,u,Mushalla Batu Lilih
+v3h,r9q,m,Masjid Selusuh
+q07,qg7,m,
+pg0,qt2,u,
+pnm,qz8,u,
+p4u,r46,u,
+pwt,qqw,m,MASJID ANYAR SILUMAN
+q68,qj4,u,MASJID RUKET
+vqc,s3t,m,Masjid Paok Rengge
+vlb,rv6,u,Mushalla
+vrf,sjq,m,Masjid Dasan Baru
+nss,cuc,s,Musholla Nurul Hikmah
+xgs,szu,m,Masjid Lingkung
+pxi,skk,u,
+x3t,suu,m,Masjid Sumbek
+wom,szt,u,Mushalla Peseng 4
+wzv,t4i,u,Sumbek
+vqz,svx,m,Mushalla Lingkok Godak
+q54,sbz,m,Masjid Lombas
+q7p,rzn,u,
+qi9,r55,u,
+qdp,rs3,u,
+qgc,q59,u,
+xlv,svo,m,Masjid Rabuli
+t2k,r12,m,
+sho,sny,u,Mushalla Mt Arim
+sx3,skt,u,
+u3l,sr1,u,
+u6o,sno,u,
+dq8,e2i,m,Masjid Emboan
+fk5,fhy,m,Masjid Nangker
+ggo,glr,u,MUSHALLA KELAMBI II
+ec4,dn7,s,Musholla Baudandak
+t0c,rfi,u,Mushalla Layari
+r8a,sxa,m,Masjid Montong Bulok
+fqa,dqu,s,Musholla
+pac,pvu,u,
+wmt,6qe,m,Mesjid Al-Muttaqin
+wid,73i,u,Lapangan Tenis Perumahan Bank Mandiri
+nm4,dcg,m,Masjid Nurul Palah Aik Jambe
+nuz,dfm,u,
+usu,60r,m,Mesjid Al-Abror
+f7f,f35,m,Masjid Panggongan
+vzh,7fg,m,Masjid Al-Arham
+eyt,f6p,m,Masjid Panggongan
+f3k,ei1,m,Masjid Aik Kerit
+qp7,a8z,u,
+c6t,b86,m,
+ek1,brs,u,MASJID PEREK
+f9h,d7d,m,Masjid Lender
+f0m,dbs,m,Masjid Rumpang
+xoi,wbf,m,Masjid Syafa'aturrogibin
+xgf,wfm,m,
+wmv,6qd,u,
+rtg,t43,s,Surau
+ur9,r8l,u,Mushalla Senyiur
+va7,r64,m,Masjid Nurul Iman Punikasih
+tqc,r2u,m,Masjid Selojan
+tn1,r44,m,Masjid Slojan
+upe,qsn,m,Masjid Senurus
+u3e,r0q,m,
+v70,qtb,s,Musholla Punikasih
+ve0,sw8,m,Mesjid
+uc3,t3p,s,Surau
+rdz,t2o,s,Surau
+pza,stw,u,
+q1d,t3p,u,
+qeo,smq,u,
+puo,p1w,u,
+qos,tf1,u,
+gc6,f5c,m,Masjid Bolor Gejek
+g8h,djt,u,MASJID TABAER
+g73,d7w,u,MASJID RATI
+u9s,snk,u,
+yl6,suh,s,Surau
+xxj,som,m,Mesjid
+nyc,rhq,u,
+o8h,s0i,u,
+o8g,s0g,u,
+thc,fh0,m,Masjid Baiturrahim Mesaleng
+tic,fd0,u,Santren Kampung Baru
+h45,eo2,u,MASJID OTAK DESA KABOL
+txb,fo3,m,masjid Medas
+t7j,feu,u,Santren Tenges-Enges
+m1w,nva,m,masjid mt rapi
+u1c,frd,u,
+iej,rb2,u,
+vta,rjq,u,
+vw8,rl2,m,Masjid Langgalawe Daye
+vmq,rk3,m,
+l46,ncv,s,Musala Nyambung
+u2y,g5p,m,Masjid Peneguk
+l20,on1,s,Musala Penyambungan Tembeng
+kwc,nj1,m,
+kx6,mjx,s,Musholla Al Hasan Tongkek
+u5e,ga0,u,
+u8m,g9h,u,
+lw2,nkb,u,
+lgx,n6q,m,Masjid Gerantung 2
+lmg,olc,m,Masjid Guntur
+kmd,obv,m,masjid batunyale
+kzx,mmq,m,Mesjid Nurul Iman Tongkek
+k0i,p3w,u,
+k6l,ouu,m,masjid sanggeng / bagek tenten
+mzv,k1n,u,NURUL ISLAM
+qeq,pch,m,
+qy1,p7x,u,
+r06,qac,u,
+qnf,pz8,u,
+gnr,fh6,s,MUSHOLLA
+gsj,nxc,m,Masjid Jamik Desa Kawo
+i4a,n9c,u,
+syd,fcn,u,Santren Kebon
+tf3,g3h,m,masjid Bagu Dasan
+uuk,qkp,s,MUSHOLLA tanggak
+m37,nq2,s,musolla
+spu,ltu,m,masjid pagutan
+gyb,nwb,s,Mushola Pengadang
+s8a,lmu,u,
+sjo,kye,u,
+sln,kbk,u,
+sij,kqr,u,
+sx0,kta,u,
+spa,ki2,u,
+t2f,ko2,u,
+tb3,kdi,u,
+sp1,m9o,u,
+qxt,tpq,u,
+q6n,ro8,u,
+ptr,q7l,u,
+nmo,nr2,u,
+oui,oqs,u,
+s2m,l7n,u,
+wqn,t0q,m,Mesjid
+x0c,smz,s,Surau
+x86,sec,m,Mesjid
+h0q,o7u,m,Masjid Karang Daye
+ryw,kvz,u,
+s78,kpt,u,
+h0c,o1g,s,Mushola Bale Nalong
+foc,ftm,u,
+gvn,o9r,s,Mushola Gubuk Derik
+gwb,nzs,s,Mushola Karang Jangkong
+gtw,o4z,s,Mushola Dayen Kubur
+i1y,ooa,m,Masjid Wareng
+gwj,ojq,s,Mushola Serang Angin
+h6d,pez,u,
+pl2,riu,u,
+pzp,rfd,u,
+qq7,pud,u,
+gpb,nuz,s,Mushola Balemontong II
+gqv,o1n,s,Mushola Buntereng
+gl4,ns4,s,Mushola Balemontong I
+tqs,fzz,u,
+gxz,nop,s,Mushola Batu Bangka
+wol,sp0,s,Surau
+w4h,ryc,m,Mesjid
+uvt,qhe,u,
+umn,qgs,u,
+tzc,qfr,u,
+u2n,r4t,s,Musholla Lecing
+u5a,r53,s,Mushola Lecing
+td9,fwp,u,wkap bagu dasan
+x4w,vzn,u,Mushalla Darul Iqomah
+xhh,w5v,m,Masjid Nurul Hidayah
+z1u,vip,m,Masjid Nurussalam
+yt7,vkg,m,Mushalla Alhidayah
+zco,vis,m,Mushalla Misbahul
+zt1,vhw,m,Mushalla
+vt8,r1b,m,
+uzq,qoa,u,Mushalla Embung Dao
+eqy,dq7,m,Masjid Kending Sapi
+hn6,hsi,s,Musholla
+ho5,hy3,u,
+x25,vtd,m,Masjid Ainul Yaqin
+wqx,vsz,s,Musholla
+tqh,svb,u,
+fvk,gkr,u,
+fph,g85,s,Musholla
+fpz,fur,s,MUSHOLLA
+gfk,f54,s,MUSHOLLA
+v6v,7cz,u,
+wf1,75k,u,Mushalla
+102x,vix,m,Mushalla
+wk9,71z,m,Mesjid Raudlatul Muttaqin
+cj3,11xt,s,Musholla
+c2f,11bs,u,Ar-Rahman
+tkl,ki3,u,
+txd,khe,u,
+w35,6x3,m,Masjid Kampus IKIP
+w4r,74o,u,Baabul Hikmah
+vy0,7av,m,Masjid Al-Mujahedin
+o5i,jle,u,
+jij,ik5,u,
+j4o,j9b,s,Musholla
+my8,knf,m,Masjid Agung Praya
+mbh,lj0,m,Masjid Jami' Praya
+k10,jvd,m,Masjid Karang Baru
+ojc,dva,u,
+o90,eks,u,
+ojy,ebs,u,
+ng8,e9w,u,
+ita,ieb,m,
+jbi,iyl,m,
+j96,j3c,m,
+jc1,iul,m,
+jhk,ib1,u,
+j6v,is4,m,
+j95,ipz,m,
+jbg,ij7,m,
+iil,jlm,m,Masjid Ketapang
+ptz,kcy,m,
+m9g,kly,m,
+mcb,mxm,u,
+m2b,n88,u,
+mb6,lzq,u,
+u0o,845,m,Mesjid Al-Achwan Maghfurulah
+uce,8h8,m,Mesjid Raudhatul Jannah
+umo,8r1,m,Mesjid Nurul Salam
+v6a,8ta,m,Mesjid Baitul Gafur Gebang
+vjh,97e,m,Masjid Nurul Huda
+vda,7ux,m,Masjid AL- Muhajiiz
+xek,7mp,m,Masjid Baiturrahim
+v5h,82n,m,Masjid Raudhatul Janah
+t52,89q,m,
+q17,a3k,u,
+wtl,80u,u,
+wgp,83h,m,Masjid Al-Ikhlas
+wmn,7ck,m,Masjid At-Taqrim
+wf6,7j2,m,Masjid Al- Hidayah
+wi5,7iz,m,Masjid Riadussolihin
+l2a,ji8,u,
+l55,jkt,u,
+12gv,4nj,m,Masjid Dusun Batubolong
+nku,mgg,m,Masjid Buse
+na0,lqb,m,Masjid An-Nasri
+o0j,mtt,u,
+qaz,c92,u,
+px0,e89,u,
+mqi,kv6,u,MUSHALLA PERTANIAN PETERNAKAN
+r9y,9wd,m,
+pu1,adn,u,
+c0o,1160,u,
+wow,78p,m,Mesjid Nurul Yaqin
+wsk,7d1,m,Masjid Nurul Huda
+wx6,73k,u,
+n4i,dk2,m,
+mvi,dl8,m,Masjid Hidayatul Islam
+mvi,dll,m,Masjid Hidayatul Islam
+p35,cnq,u,
+o8v,dds,u,
+p5o,cu4,u,
+pa4,crj,u,
+p9y,cu0,u,
+ozx,d8s,u,
+lji,f7e,m,Masjid Desa Ungga
+qcq,ccy,u,
+m43,l8z,u,
+rk6,5v3,m,
+r09,n9z,m,
+qtq,ncw,m,
+r69,n73,m,
+qch,ngx,m,Masjid Karang Timbang
+qyn,ncd,u,Yatofa
+qqk,nw0,m,
+r5v,nta,m,Masjid Runtak
+qz9,mwh,m,
+qgo,7gq,u,
+q1p,7l0,m,
+q5s,7hr,m,
+pvq,7mv,m,
+q1b,6le,m,
+q8u,6ld,u,
+n3s,rvt,u,MESJID AL-ABROR KEREMBONG
+f7x,mt2,u,
+vpz,8uk,m,
+pr0,o07,u,
+qis,n60,m,Masid Are Jongkor
+q2c,o9c,m,Masjid Menteang
+rd6,n02,m,Masjid Nyiur Ende
+wb6,72v,u,Al Misbach
+xmo,9gs,u,
+vs9,a48,m,Masjid Nurul Falah
+vgx,am5,m,Masjid Baturahim
+vgs,aox,m,
+vet,cce,m,Mesjid Nurul Yakin
+vf8,cvq,m,Mesjid Nurul Hidayah
+vu9,jeg,u,
+g9q,e5t,u,
+ncs,12ef,m,Masjid Al.Muhajirin Teliah Gelenter
+94m,ufa,u,
+dil,eu5,s,Musholla Raik
+gk3,e4o,m,Masjid Montong Emot
+ftv,en4,u,
+gps,hnv,m,Masjid Perempung
+gf3,hfc,u,
+gdu,h2d,u,
+grr,hav,m,Masjid Al-Mansyuriah Sangkong
+gq3,haq,u,
+g3w,h83,u,
+gp2,gz9,m,Masjid Selong Paok
+gdx,h02,u,
+gbm,hcj,u,
+gli,gyd,s,Musholla
+gqk,h6t,s,Musholla
+gxi,h7i,u,Mushalla
+gf4,hi0,u,
+gqw,hqu,u,Mushalla
+hji,hjx,m,
+hj6,hgv,m,Masjid Buras
+ie0,i62,u,
+ii2,i5y,u,
+idr,hwz,u,
+gap,ej4,m,
+fze,dy2,s,Musholla
+got,dqq,u,
+h2h,dvc,m,
+fnz,epd,u,
+gdi,oce,s,Mushola Dusun Gonjong
+xix,wex,s,Mushola
+ewp,bjs,m,
+gjn,dd1,m,
+gdq,enm,u,
+wre,72m,m,Mesjid Raudhatul Jannah
+llz,ot1,m,
+lgq,n9k,m,Masjid Gerantung 2
+lvr,p2g,m,Masjid Bual
+lu6,p9i,s,Musala Bual Pancor
+ldj,o8i,s,Musala Krg Bejelo
+lpd,oz4,s,Musala Lendang Koak
+wcw,98m,u,Mosjid At - Taubah
+zfs,tec,u,
+okc,101r,u,
+wck,9d0,s,mushollah paudatussampat
+lc4,nje,m,
+m2j,non,s,Musolla Presak
+lyf,pax,s,Musala Bual Daye
+lyt,p71,s,Musala Mujahidin
+l9s,o7d,u,
+rhs,hna,m,Masjid Raden Nune Umas
+qsr,fe6,m,Masjid Ubung
+nxf,j0t,u,
+re7,hmw,s,Musholla SMPN 1 Jonggat
+n2n,lcl,m,Masjid Rancak
+s40,hjo,m,Masjid Loang Tune
+rkt,fqf,m,Masjid Mertak
+que,hyu,u,
+ql7,fkw,m,Masjid Aik Are
+s10,dcr,u,
+rwf,dr1,u,
+tio,d91,m,
+tac,dal,m,Masjid Medain
+tp6,dc9,s,Mushola
+u59,dkc,u,
+ijw,hrj,m,
+hoc,i7m,u,
+hge,i7l,u,
+m0y,uph,m,masjid
+r3p,998,m,
+rf3,9f8,m,
+r7e,8g2,m,Masjid Kembar Banyumulek
+r6m,8mj,u,
+r6h,8eq,m,Masjid Kembar Banyumulek
+r1h,8rh,m,
+qhv,8qg,m,
+lcr,v7m,u,
+jtl,v05,u,
+jtk,uzk,u,
+kq8,tz3,u,
+kmi,u3x,u,
+kq6,u26,u,
+l4j,u06,u,
+kv9,u0e,m,
+lpc,u0u,u,
+hf9,i23,u,Mushalla Jurang Are
+hk9,i4o,m,
+flh,hf0,u,
+w4n,7jg,u,Mushalla
+lqa,fm5,u,
+lll,eyx,u,
+m81,gjm,u,
+psp,cbf,u,
+lya,vjo,u,
+lwi,vgx,m,Masjid Besar Janapria
+m33,ubq,u,
+m7d,upa,u,
+mg8,v18,u,
+mui,u76,u,
+lkm,lsj,u,
+lgh,mqk,u,
+mwu,svx,u,
+kga,t0o,m,masjid lengkok teres
+mog,vhl,u,
+iuy,r2x,u,
+zga,vem,m,
+zuj,vbn,m,Masjid Ittiladul Islam
+1038,v7y,m,Mushalla
+10f7,vgr,m,Mushalla
+xvg,w05,m,Masjid Nurul Jannah
+xzr,vuz,m,Mushalla Nurul Yaqin
+s5b,bum,m,
+nga,kqe,u,Mushalla Melase
+vmh,wd9,u,
+ttg,uri,u,
+ar6,di7,u,
+a2e,ekz,u,
+ffv,b6g,m,Masjid Montong Sidu
+uzk,dbp,u,
+tas,69d,m,
+rm6,7vg,m,
+rso,789,m,Masjid Perampuan
+k1s,jqi,u,Mushalla Singgah
+9v1,cwo,m,Masjid Nurul Iman
+x80,f7m,m,
+bdr,dph,m,Masjid Jowet
+wim,pli,u,
+wom,ppq,u,
+w9q,pl2,u,
+cli,9vs,m,Masjid Montong Ajan
+suz,nqo,m,Masjid Barabali
+s69,j5k,m,Masjid Pengenjek
+r7j,lit,u,
+rcm,l9w,u,
+rd5,m4l,u,
+w0z,104e,m,
+xws,111b,m,Masjd
+w6n,zwv,m,
+vtl,1133,u,
+v75,10dz,m,
+vlk,10ng,m,
+v2o,1133,u,
+xi9,zvv,u,
+wqa,11pj,u,
+y69,y99,u,
+1064,yr2,u,
+y2w,x8v,u,
+c9x,chd,m,Masjid Jabon
+c3n,9hw,m,Masjid Batun Dace
+coh,8ft,m,Masjid Aik Ngembul
+ax2,cnu,m,Masjid Kapal
+boo,cc3,u,Mushalla Dasan Baru
+g6j,a4w,m,Masjid Puri Mandana
+ffo,a2t,m,Masjid Batu Putih
+g7a,as7,m,Masjid Babussalam Kelanjur I
+gp6,a90,m,Masjid Nurul Hidayah Kelanjur
+gar,9ux,u,Mushalla Darul Ijtihad
+bfl,c4s,m,Masjid Dasan Baru
+btk,c61,u,Mushalla Lengkok Dalam
+aii,anm,m,Masjid Serangan
+a9s,d10,m,Masjid Rujak Tengak
+dbj,8h4,m,Masjid Rentung
+9oa,ddo,m,Mushalla Ta'limussibyan
+fn2,atu,u,Mushallla
+z17,ogl,u,Mushalla
+b9n,dwz,m,Masjid Ketapang Jowet timur
+9o4,civ,s,musolla
+zi7,o92,u,
+t3k,8ln,u,
+s7d,cd8,m,
+vw4,6th,u,Mushalla TVRI NTB
+ghe,5gh,m,Masjid Dasan Baru
+v6c,7k6,m,Masjid Al- Mubarok
+urc,75y,m,Mesjid Baiturrahman
+utz,70f,m,Mesjid Nurul A'la Karang Pule
+v45,7q7,m,Mesjid Nurul Iman
+uqy,7di,m,Mesjid Nurul Iman
+tty,7qw,m,Masjid Nurul Falah Baitul Makmur
+hl0,8xx,m,Masjid Baitussolihin Lendang Garuda Mareje Timur
+m5b,bjm,m,Masjid Dsun kesume
+lnj,bb9,m,Masjid Dusun Bantir
+m3u,bqv,m,Masjid Dusun Kemuning
+laq,cdk,m,Masjid Dusun Kondak
+m0c,c5c,m,Masjid Dusun Pesanggrahan
+s6r,9ps,m,Mesjid
+srn,9o6,m,Mesjid
+tv2,9tt,m,Mesjid Darul Hidayah
+10ad,1218,m,
+117i,zv9,u,
+nl3,k1z,m,Masjid Juring
+n1f,jtf,m,masjid wakan
+v6d,779,m,Masjid Baiturrahman
+vj6,762,m,Mesjid Al-Munawar
+uyw,75q,m,Masjid Badrussalam
+v0c,783,m,Mesjid Biturrahim
+uv6,77j,s,Musholla
+uui,798,s,Musholla Darul Iman
+uxy,70k,m,Masjid Sabilul Jannah
+v4e,6zg,m,Masjid Kekalik Manggis
+v14,7ax,s,Musholla Darul Mutaqin
+sv0,10ll,u,
+td7,110g,m,Mushalla
+tbp,10yp,m,Mushalla
+t4z,10xp,u,
+sy4,10r6,u,
+szh,1107,u,
+svo,1102,m,
+swq,111g,m,
+tsc,10te,m,Mushalla
+tsy,10oe,m,Mushalla
+t77,112d,u,
+t7e,10zw,u,
+tmg,10zt,u,
+scd,10v3,m,
+sh6,114g,u,
+s71,10q8,u,
+tma,11qu,m,
+tt5,11d2,u,
+twn,gg8,u,
+u4t,h1o,u,
+hty,uea,m,
+qrg,w1f,u,
+mjx,63d,m,
+o7e,9it,u,
+jx3,yw2,m,
+jx8,x31,m,
+ivn,x8y,m,
+siu,7ux,m,Mesjid
+snq,7uq,u,
+tp6,o6o,u,
+uau,ncb,u,
+v4c,myl,u,
+utd,ngs,u,
+v18,n0a,u,
+vgu,me3,u,
+pjx,d79,u,
+rat,e00,m,
+r8e,bzk,u,
+u03,ct3,m,Masjid Nuruddin
+tlk,bx2,m,Masjid Nurul Iman
+tyu,c15,u,
+tro,bzp,u,
+tvr,bxm,u,
+tjq,bmo,u,
+tks,bh8,m,Masjid Darul Quran Bengkel
+tua,cg0,u,
+tjk,c59,m,Mesjid
+ulg,clh,m,Masjid Jihadul Akbar
+uth,bb7,m,Mesjd Al-Mijahidin
+uud,bfa,m,Mesjid Ma'rifatullah
+v44,bfh,m,Mesjid Darul Muflihun
+vnj,bn8,m,Mesjid Besar Nurul Hidayah
+rtv,x53,m,
+s35,wzx,m,
+sfe,yt7,u,
+w6i,dhz,m,Baiturrahman
+xcx,hqu,u,
+yag,ber,u,
+q5t,931,u,
+oya,8uv,m,
+psx,c09,u,
+o3c,aup,u,
+phg,bnf,u,
+p8w,bfh,u,
+o2l,9dv,m,
+omk,blb,u,
+og9,9so,u,
+o2t,9ax,m,
+okn,9jj,u,
+nz2,aq9,m,
+o6a,a4p,u,
+owu,beb,m,
+o9z,b1a,m,
+p0z,bbp,u,
+ocf,b7v,m,
+opu,bjw,u,
+p6a,aqo,u,
+pgt,b1k,u,
+ohk,bbb,m,
+os0,bmz,u,
+o5p,9dv,u,
+n9u,7u9,u,
+oax,74j,m,
+ocq,71s,m,
+o5t,6n3,u,
+n59,8r0,u,
+njy,8vb,u,
+nf7,705,u,
+mvv,78k,u,
+mqz,6aa,m,
+mvi,bj9,u,
+may,8h9,m,
+mlh,bdi,u,
+gdc,kxa,u,
+g6c,lrn,u,
+gi8,kmp,u,
+g6x,kqy,u,
+h0w,kmh,u,
+h3k,l2l,u,
+hep,kqc,u,
+fak,kwu,u,
+ikl,ypw,u,
+bm5,4jb,m,
+yqz,oni,m,
+ysw,pi7,u,
+yzi,ouh,m,
+x49,o9i,u,
+wqv,oyi,u,
+xfo,om8,u,
+wam,mqg,u,
+vbo,oh2,u,
+vot,one,u,
+v0d,uak,u,
+ujo,ts1,u,
+twv,v67,u,
+vey,whe,u,
+u5i,uo5,u,
+v1x,v0u,u,
+uk6,uyg,u,
+v67,u50,u,
+ukp,vxu,u,
+vbf,vrj,u,
+s5m,ve9,u,
+un9,uts,u,
+vtk,uqo,m,
+wdb,ug6,m,
+wwn,u63,m,
+xoi,u8r,u,
+xws,urs,m,
+zz2,uvb,u,
+y4z,vg3,m,
+vt1,v61,m,masjid dusun solong
+wlu,uxz,m,Masjid Kanjol Jawa
+w94,uzh,m,masjid dusun pesanggrahan
+x22,uu6,m,masjid dusun camek
+yqu,ul1,m,
+xj8,vqs,u,
+x4c,veg,m,
+va7,xla,m,
+tr6,wws,u,
+u1i,wc2,u,
+ufb,wzi,u,
+tsw,waw,u,
+t8c,x5t,u,
+t8c,x9k,u,
+sof,xc6,u,
+ssp,xjj,u,
+tdj,z42,u,
+t5b,zfe,u,
+t0b,zpz,u,
+t18,z2g,u,
+suh,zhn,u,
+smi,vv4,u,
+saw,vlo,u,
+soe,vfv,u,
+uvu,uiq,m,
+w1x,u82,u,
+xzp,wxh,u,
+uzq,yq7,u,
+vx0,113w,u,
+tmy,ym8,u,
+tuo,ytc,u,
+thj,yir,u,
+u1b,ykb,u,
+uau,zw4,u,
+tur,10cv,u,
+tpz,zbm,u,
+tap,y9o,u,
+u8n,107y,u,
+wej,10nu,u,
+v7q,zlp,m,
+tsg,zl7,u,
+upa,ylo,u,
+tpn,yzv,u,
+vjl,xxb,m,
+vzm,z1p,m,
+txa,zf9,u,
+wma,z1p,u,
+vp3,yhe,m,
+wna,x1h,u,
+sr5,107c,m,Masjd
+u5m,xcb,m,
+qyx,b6u,m,
+ras,azb,m,
+rww,amq,m,
+s1d,asm,u,
+ruj,anm,m,
+m17,5t6,u,
+l2h,5uf,u,
+lr1,jxy,m,
+hxf,kfd,u,
+jxd,mqq,u,
+iy1,mst,u,
+lzb,jsd,m,
+vvr,fbd,u,
+y77,h0s,u,
+ydb,hjv,m,
+wtp,fyu,u,
+wfe,fk3,m,
+wfi,fo7,m,
+z7g,hvw,m,
+z4r,gz0,u,
+zc9,h14,u,
+ws3,gu8,m,
+xjf,hp5,u,
+107v,kwm,u,
+zzs,kp1,m,Masjid China-Pakuan Narmada
+z4v,kt4,m,
+zhh,jie,u,
+ymy,b96,m,Masjid Nurul Ikhlas
+yr7,bb5,u,
+pnr,98c,m,
+peh,95a,u,
+qes,9wd,m,
+qvf,aj3,m,
+qto,a9w,m,
+qce,a92,u,
+q1a,as9,m,
+qeg,9ba,u,
+q4d,98p,u,
+q6v,91c,u,
+q4n,9m4,u,
+qll,bj0,u,
+qjz,bbz,u,
+s9r,8ev,u,
+snt,87m,m,Masjid Ahsin
+sqr,8n2,m,Masjid Nurul Huda
+snc,8tr,m,Masjid Miftahul Janah
+sra,8qf,m,Masjid Asalam
+ruh,8x7,m,
+rz3,8w4,u,
+s9s,9xr,m,Mesjid Asasut Taqwa
+snt,9my,m,Masjid Daruttaqwa
+s80,c7u,m,
+qxr,7f6,m,
+qqd,7ht,m,
+r6e,7bj,m,
+olq,8hu,m,
+ncn,8a9,u,
+n15,85d,u,
+pgr,8ia,m,
+nla,5os,u,
+o3j,5fs,m,
+mkk,5ef,m,
+lo5,58c,u,
+lpv,5of,u,
+m45,58n,u,
+s2i,6z6,m,
+sa2,64b,m,
+s8m,6cw,m,
+s4h,6v0,u,
+s41,77e,m,Masjid Nurul Aitam
+se5,5mz,m,
+sgx,5ow,m,
+suq,7db,m,
+n9b,ju7,u,
+nai,m74,u,
+m6q,krm,u,
+m08,ktm,m,
+m2y,jxm,u,
+o52,jte,u,
+uia,9zo,m,Mesjid Al-Iman
+ugs,9wl,m,Mesjid Al-Iman
+su9,ani,m,
+qk1,hjz,u,
+qvs,hgc,u,
+qdb,hd6,u,
+q7m,hil,u,
+q2o,hud,u,
+py2,9hh,u,
+pcm,cfs,u,
+p4u,cgv,u,
+oxb,cac,u,
+pin,ce3,u,
+pns,bbs,u,
+q42,ath,u,
+q70,brm,u,
+rz1,efr,u,
+s8e,enu,u,
+sc8,ex0,u,
+c7n,129d,u,
+gdc,117x,u,
+gdn,112n,u,
+gi5,1113,u,
+zqm,xnq,u,
+k66,it4,u,
+mi3,jzc,m,
+tss,lzg,u,
+t6o,ku8,u,
+uhk,jju,u,
+vdr,jmc,u,
+tti,lcl,u,
+vj3,jrk,u,
+syo,lcj,u,
+rph,mnn,u,
+ukw,mi5,u,
+u7p,mdd,u,
+tvk,m8x,u,
+ud7,mzw,u,
+ssd,mlv,u,
+vkh,j1u,u,
+tzz,l4e,u,
+tu3,n76,u,
+u2t,n8q,u,
+uhw,l5r,u,
+ry6,n9k,u,
+v1a,jp4,u,
+vhy,kai,u,
+v1u,ji8,u,
+umm,l3g,u,
+u5q,kxl,u,
+tjx,mpv,u,
+usc,mdz,u,
+noz,ahy,u,Mushalla
+nw2,apn,m,
+vvg,axq,m,Mesjid Kebon Doren
+xfn,d6k,m,
+w2z,cwr,m,Masjid Al-Abror
+wi8,dlp,u,
+x4k,cmj,u,
+x9c,cxt,m,
+xan,blh,u,
+xml,bdz,u,
+xt0,dj1,u,
+ziq,d7s,u,
+zu8,cs3,u,
+zht,cug,u,
+w3w,b2d,m,Mesjid Al-Ikhlas
+wy3,brb,u,
+xk2,c8c,u,
+xz2,de9,u,
+o7c,7dj,u,
+t6z,5wm,m,
+s8m,6xg,u,
+rvc,72p,m,
+sjy,6y4,m,Masjid Al-Ikhlas Mastoeno
+snz,6i8,m,
+pg4,8zj,m,
+pc7,8wj,m,
+s59,7g2,m,
+rwd,6zr,u,
+rwp,6zb,u,
+n65,7ar,m,
+nqr,6eh,u,
+rvo,6gv,m,
+rw3,6z5,u,
+f76,irz,u,
+f4m,ilq,m,Masjid Kateng
+dmm,i3c,u,
+nst,l2i,u,
+vgi,mzx,u,
+qjx,mcm,u,
+vgv,n8w,u,
+tqj,jdi,u,
+tla,jm0,u,
+u4q,hxd,u,
+ts3,ihx,u,
+u0r,ifz,u,
+v2c,iuf,u,
+tp8,ig2,u,
+unc,i74,u,
+ubm,i3n,u,
+ubh,fls,u,
+ud5,frl,u,
+vdl,fi6,m,
+ugo,buj,m,Mesjid Nurul Huda
+uf2,cy2,u,
+url,cc9,m,Mesjid At-Taqwa
+uex,dyc,u,
+u6j,ds9,u,
+u99,czg,m,Mesjid
+unr,dkm,u,
+ub1,drt,u,
+ud5,dvv,u,
+r8l,epk,u,
+p5h,ebn,u,
+ufy,d6e,u,
+paw,eqn,u,
+wl2,g4x,u,
+w8l,fli,u,
+vj9,fcj,m,
+ybb,fel,u,
+yes,yk5,u,
+xbz,czf,u,
+wxx,cwr,m,Masjid Al-Ihsan
+wye,ciu,u,
+wj8,ctj,m,Masjid Najmul Huda
+y1a,dlf,u,
+yd7,fjj,u,
+yei,fzo,u,
+yel,fmp,u,
+ydi,fkg,u,
+tdh,5sv,u,
+t3a,60a,u,
+tk7,5x8,u,
+tr0,5so,m,
+tr2,5u3,m,Masjid Badrussalam
+u4o,6tj,m,Mesjid Nurul Yaqin
+v4x,6b3,m,Mesjid Mujahidin
+ul0,5wx,s,Surau Nurul Jannah
+ump,672,s,Surau Al-Ikhlas
+v1m,6sb,m,Masjid Al-Hidayah
+va1,6rv,m,Mesjid Al-Jihad
+uri,6o6,m,Mesjid Al-Mujahidin
+us1,732,m,Masjid Darul Jihad
+uib,6k1,u,
+usp,75j,u,
+usq,753,u,
+uib,7it,m,Masjid Nurul Huda
+tqv,6qg,m,Masjid Nurul Hidayah
+tte,7a5,m,Masjid Nurul Huda
+t2j,62u,m,
+xqn,ph7,u,
+xu7,pm3,u,
+ysl,p3q,u,
+yhz,pqo,u,
+yts,pue,u,
+zn3,quj,u,
+y7n,olz,u,
+ygo,phv,u,
+xiq,ocv,u,
+wtu,la5,u,
+wde,kq5,u,
+w4z,m1b,u,
+w9k,jme,u,
+x1a,l2x,u,
+ymb,lq2,u,
+w49,m9t,u,
+we6,jm3,u,
+w3d,l2c,u,
+ygb,lpb,u,
+y7r,lif,u,
+vw3,kpn,u,
+xrb,mht,u,
+xoz,m3c,u,
+ww5,m5b,u,
+wrp,lk6,u,
+xid,mar,u,
+wop,jnl,u,
+wpm,iwd,u,
+wej,ir8,u,
+vla,m2f,u,
+vr0,lo5,u,
+w17,nce,u,
+w4r,nae,u,
+vhb,luc,u,
+w4e,lr7,u,
+wcj,ns1,u,
+xl3,biw,u,
+tpt,irf,u,
+uxw,gvo,u,
+tf0,j57,u,
+uis,iy5,u,
+uid,iux,u,
+un6,k5i,u,
+u5p,je8,u,
+uog,jq9,u,
+t83,gzv,u,
+t4d,glz,u,
+suh,gal,u,
+t3g,g6t,u,
+tfr,gi3,u,
+v9r,gc9,u,
+vhk,g25,u,
+waz,gwg,u,
+wpa,i3o,u,
+ve6,i3y,u,
+vka,ipz,u,
+w3y,ize,u,
+tfr,k1n,u,
+sgm,fia,u,
+t9p,eqy,u,
+t9k,eax,u,
+tfc,ezw,u,
+tds,fbs,u,
+te2,ex6,u,
+upa,f92,u,
+tfk,n11,u,
+t7f,o1o,u,
+u6z,mvj,u,
+v37,gcs,u,
+t13,oak,u,
+skv,prn,u,
+sop,q9c,m,Mesjid
+sbh,q26,m,Mesjid
+t34,pea,u,
+sfo,pek,u,
+s1h,pbz,u,
+rrn,pkp,u,
+rac,pyc,m,Mesjid
+r78,pj8,u,
+u09,nt2,u,
+vjl,lg1,u,
+u9r,jzw,u,
+stq,h83,u,
+t2e,h4p,u,
+sih,fwa,u,
+s59,eyf,u,
+tof,es6,u,
+rxg,igb,u,
+rx6,joo,u,
+sbw,k4q,u,
+sq6,k2r,u,
+ty2,d1h,u,
+syf,cnj,m,
+sgs,ntc,u,
+rvm,nou,u,
+qje,mpp,m,
+q0g,mce,u,
+pvc,m16,u,
+q4d,mol,u,
+qat,m8d,u,
+rnl,mbb,u,
+s0m,mam,u,
+t6k,m2f,u,
+rup,lu3,u,
+tif,laj,u,
+sme,ikt,u,
+t2s,idt,u,
+rxx,jct,u,
+tdo,ia6,u,
+t9k,hs1,u,
+spy,i4x,u,
+s41,eln,u,
+ss0,fwg,u,
+sqc,gys,u,
+sne,fww,u,
+tqu,h5k,u,
+skn,cvv,u,
+sqq,d6i,u,
+rj1,f9c,u,
+ok0,guw,u,
+obc,iho,u,
+otc,hc7,u,
+otg,g1c,u,
+opc,for,u,
+ou5,giw,m,
+oz2,j57,u,
+p4r,k14,u,
+oe5,k5l,u,
+p1t,jgb,u,
+ov5,m7f,u,
+nk7,lpe,u,
+nit,l83,u,
+pir,m3m,u,
+ofx,lop,u,
+nes,lgv,u,
+p79,k7w,u,
+pva,lw9,u,
+nzg,krd,u,
+q0n,l58,u,
+ovr,l67,u,
+pun,kov,u,
+ojg,lkb,u,
+olo,la6,u,
+p7f,m2g,u,
+pb9,l5c,u,
+pqr,kc9,u,
+pa1,lc6,u,
+pab,kn2,u,
+p6c,lnm,u,
+r5m,kws,u,
+rx4,ka1,u,
+n0l,one,u,
+naj,o6w,u,
+mvm,oyz,u,
+moi,ols,u,
+mj6,o7e,u,
+mst,o5r,u,
+mwc,ntq,u,
+mkl,nir,u,
+n3x,n4n,u,
+mw1,mu5,u,
+o1t,ox8,u,
+oct,pau,u,
+o9x,plc,u,
+ohy,pfn,u,
+np5,pma,u,
+nkb,pje,u,
+nrt,oth,u,
+n69,rda,u,
+n7q,rws,u,
+qb3,jni,u,
+qc2,je4,u,
+vih,l0s,m,Masjid TGH Ahmad Mali
+qfz,j16,u,
+rp3,l9y,u,
+qmz,k3y,u,
+vwp,odx,u,
+vs1,nn4,u,
+vrf,nfo,u,
+vwg,nyc,u,
+rr8,vjk,u,
+rhg,u2j,u,
+r8y,u43,m,
+rbd,u1x,u,
+r9n,vlf,m,
+rui,ufy,u,
+pf3,uon,u,
+oyp,uzc,u,
+pfv,tto,u,
+qiu,u6n,m,
+qo7,v86,m,
+pfq,w4p,u,
+on8,ugy,u,
+mn9,pww,u,
+mwk,q41,u,
+m6d,q37,u,
+mtk,rr6,u,
+i56,u0l,u,
+i0l,sqi,u,
+pk9,su2,u,
+pat,t27,u,
+pkk,skq,u,
+oby,oml,u,
+yka,wup,u,
+wir,101f,u,
+yg9,x9v,u,
+xml,x1l,u,
+wt6,zpl,u,
+xyz,ywz,u,
+yr6,wyj,u,
+xd1,zv4,u,
+y3x,zcg,u,
+wpe,zts,u,
+zly,x7p,u,
+xm8,1078,u,
+y2m,zdf,u,
+tfb,zgl,u,
+uhp,z1q,u,
+uwv,zef,u,
+rkm,y6i,u,
+s29,11ao,u,
+s5j,12gc,u,
+r76,11h5,u,
+s4h,y49,u,
+rfk,yxm,u,
+rx8,116c,m,
+r6e,ye2,u,
+rg1,z8l,u,
+rb2,zct,u,
+rji,yj9,u,
+s0o,12gw,u,
+r74,z9h,u,
+ruy,10pw,u,
+ru8,1129,u,
+sdv,101p,m,
+s66,10l9,u,
+sgf,102d,m,
+sg1,11d8,u,
+lf4,110l,u,
+mci,yvl,u,
+kwg,10wa,u,
+lpo,zcp,u,
+l2v,zjy,u,
+ks8,11ej,u,
+ljh,11g6,u,
+ku0,10w1,u,
+kmb,11qt,u,
+m7t,zru,u,
+l6c,ztu,u,
+m46,zl0,u,
+l45,ztv,u,
+kgg,zrn,u,
+lly,10ht,u,
+le8,zx1,u,
+lcp,xu9,m,Masjid Nurul Yaqin Pepao Barat
+l2t,y4a,u,
+l0i,zc9,u,
+l0e,z1y,u,
+k0j,11ke,u,
+m9j,y5n,u,
+t6g,11zm,u,
+tft,11p8,u,
+su1,124r,u,
+sk6,10kf,u,
+svq,109u,u,
+qrt,10io,m,Masjid
+qlj,119j,u,
+qvl,10ce,u,
+qqv,10yb,u,
+r1k,109g,m,Masjid
+rep,zzv,u,
+qvc,115g,u,
+r24,zye,m,Masjd
+qzu,10n7,u,
+qn7,10h1,m,Masjd
+q4y,10ph,u,
+q0t,11pv,u,
+qau,124p,u,
+pyo,10ew,u,
+p1d,10lq,u,
+r41,12ag,u,
+q54,103b,u,
+r3b,1298,u,
+psu,103l,u,
+q5f,zxd,u,
+q1h,10fa,u,
+pk5,1035,u,
+rso,vx1,u,
+rtr,wbb,u,
+qzm,x3x,u,
+owf,tar,u,
+pla,tl1,u,
+ogy,u1y,u,
+ooe,tpk,u,
+otw,tg9,u,
+ogu,toa,u,
+o82,umo,u,
+lr3,rtf,u,
+ll7,rzb,u,
+rll,xot,u,
+qwx,xmu,u,
+txb,bqu,u,
+utf,dw7,m,
+uyi,e24,u,
+shw,dud,u,
+s75,dvc,u,
+tkq,h8k,u,
+fau,lg8,u,
+fnr,l1v,u,
+ecq,k3l,u,
+ere,k52,u,
+fmj,lcl,u,
+f6j,mmr,u,
+ex3,khk,u,
+fvy,n9t,u,
+ha7,nt9,m,Mesjid
+ck8,npt,u,
+cm5,o6m,u,
+drw,pm9,u,
+f1i,psx,u,
+d8r,p7w,u,
+da8,oka,u,
+8o0,lap,m,Masjid Jamitambihuk Ghaafiliin;Masjid Jamiq Tanbihul Ghopilin
+8dn,fy7,u,
+dkk,ilb,u,
+drp,hsu,u,
+dpu,idd,u,
+d16,jbf,u,
+diz,jyy,u,
+cr0,jvi,u,
+apg,k10,u,
+cgj,p4j,u,
+bs1,q9x,u,
+fsb,uak,m,
+fus,u6w,m,
+fml,u5j,u,
+g74,u6l,m,
+f8r,tpb,u,
+pd1,ffv,u,
+pmp,fhy,u,
+pn5,fyl,u,
+n7s,lz4,m,
+nex,l2o,u,
+psy,mk5,u,
+pn2,lob,u,
+pmg,lb6,u,
+t1y,pvx,u,
+sxl,qai,m,Mesjid
+ttf,q0h,u,
+tlk,q94,m,
+syb,p04,u,
+tdv,pc5,u,
+trx,oup,u,
+u07,pm2,u,
+v6c,ncl,u,
+u5h,p1g,u,
+xar,p2w,u,
+v3j,kwk,u,
+uoz,llb,u,
+v28,ife,u,
+se5,mkp,u,
+sgx,m6x,u,
+qsx,ygl,u,
+sue,ut4,u,
+sfk,w9v,u,
+v19,fz6,u,
+ste,bvg,u,
+snd,bvs,m,Masjid Al-Mujahidin
+op9,hj2,u,
+o5l,gq9,u,
+nv5,gib,u,
+o2o,gzy,u,
+n30,hgk,u,
+niu,h5h,u,
+m0t,hmz,u,
+mn4,ib2,u,
+mmk,hxr,u,
+lsa,hxb,u,
+li8,hxj,u,
+o78,fqn,u,
+o9t,fhf,u,
+mfa,hdl,u,
+ozm,f1k,u,
+oqf,eq6,u,
+os6,evd,u,
+o7z,f0c,u,
+op7,dhm,u,
+pfb,dos,u,
+p8d,dql,u,
+p3g,d41,u,
+or6,dhl,u,
+p49,ehg,u,
+p6j,dy5,u,
+p03,e56,u,
+nj5,fpf,u,
+oia,dl2,u,
+q0q,dvf,u,
+qb0,f4r,u,
+q85,f13,u,
+s2s,o9a,u,
+sej,o58,u,
+s9g,osg,u,
+s1g,p3p,u,
+sau,ptr,m,Mesjid
+t7d,ory,u,
+ssk,pkn,u,
+rml,p0v,u,
+ta3,nr9,u,
+uem,lxv,u,
+tct,ld5,u,
+t4y,jr0,u,
+sj1,joj,u,
+tfh,j1s,u,
+ss9,jth,u,
+snd,j11,u,
+rjk,jeu,u,
+syh,hvg,u,
+so4,ht3,u,
+skx,hla,u,
+ti1,m49,u,
+u2k,o47,u,
+wbr,dmy,u,
+rzy,qib,u,
+v11,npo,u,
+tf5,o4d,u,
+tm9,ns3,u,
+u0u,mlq,u,
+zcu,11jh,u,
+znu,11q4,u,
+yoq,11q1,u,
+zdk,12k2,m,
+xkb,1269,u,
+x5a,11g0,u,
+wxh,11p5,u,
+ytw,11bn,u,
+qoz,xck,u,
+qyy,wg6,u,
+q6f,w9u,u,
+qca,wwk,u,
+pez,wxx,u,
+qx3,vih,m,
+qhy,vj3,m,
+q7x,wlb,u,
+q1w,wmi,u,
+q7w,yga,u,
+qcv,xw6,u,
+qlb,yk5,u,
+qvt,yyw,u,
+mhq,li6,u,
+kt1,sew,u,
+j9a,rwo,u,
+jew,rqi,u,
+k40,s38,u,
+k41,sdr,u,
+jzs,shg,u,
+l9l,szn,u,
+nfy,rky,u,
+l6s,sta,u,
+lld,t7u,u,
+lvm,scj,u,
+msb,rpf,u,
+md3,rou,u,
+mm0,rpb,u,
+o2d,qvd,u,
+nvy,r23,u,
+o77,qx8,u,
+ot7,qvd,u,
+ouz,qu1,u,
+f7l,zh2,u,
+gh5,zq2,u,
+i0e,z43,u,
+g9a,zst,u,
+hog,zed,u,
+fle,10p1,u,
+fi4,zl1,u,
+f28,10ej,u,
+hfr,z6z,u,
+i5z,z9o,u,
+fwo,103b,u,
+q70,g4s,u,
+s6s,bww,m,
+t0z,cqm,u,
+u5w,bpg,u,
+va0,ett,m,Masjid Al-Aqidah
+uzj,elg,m,
+rtj,dp1,u,
+u2e,zbz,u,
+tht,zur,u,
+uru,xdi,u,
+t5k,zws,u,
+suh,x00,u,
+sjo,tqc,u,
+si4,u27,u,
+rzl,tv8,u,
+tfq,vet,u,
+u3r,vd2,u,
+sev,v9b,u,
+sk0,wkb,u,
+sdb,ws2,u,
+sr4,w3v,u,
+vsg,uwm,u,
+nqk,11jz,u,
+nzi,11f5,u,
+o32,1264,m,Masjid Montong Tangi
+owc,113l,u,
+ifg,11s9,u,
+jpn,11xh,u,
+jxu,129j,u,
+jyl,12js,u,
+jrn,12cw,u,
+i2a,112t,u,
+hpk,11em,u,
+i59,1154,u,
+hk4,11fc,u,
+hi7,10vg,u,
+mxw,yk2,u,
+nm1,y98,u,
+og0,y0y,u,
+lp3,zle,u,
+l9r,zsr,u,
+lg0,zrb,u,
+rbb,z75,u,
+nvr,xcf,u,
+ovo,yoo,u,
+oph,yk6,u,
+mrh,10nk,u,
+mzj,10fu,u,
+my2,zhb,u,
+m42,10m0,u,
+l6k,105a,u,
+nly,z24,u,
+mue,10h8,u,
+n12,10a8,u,
+mgf,10oj,u,
+lmn,103e,u,
+m86,10oc,u,
+rdl,1140,u,
+sv8,tr2,u,
+sy6,tll,u,
+tco,tuv,u,
+tlr,tvp,u,
+ovh,fr3,u,
+p9l,h7u,u,
+mky,hbz,u,
+lo2,hk7,u,
+lox,is8,u,
+srh,n6s,u,
+oyc,11pz,u,
+ogr,1219,u,
+kle,hcl,u,
+mps,ia5,u,
+j7a,p8r,u,
+j4o,p6k,u,
+ju3,p8r,u,
+jic,pch,u,
+j8e,py4,u,
+j52,pma,u,
+jq6,v2k,u,
+jyy,v3r,u,
+jt2,vc9,u,
+jw1,v79,u,
+jvp,vaf,u,
+jm4,v08,u,
+jl4,uzs,u,
+jrd,v6x,u,
+k2n,v5u,u,
+ji5,x6g,u,
+hk5,wpu,u,
+fia,xh9,u,
+fqh,x3t,u,
+grj,xgp,u,
+gp3,x3d,u,
+fp8,xzd,u,
+ec1,wfe,u,
+d5m,uyt,u,
+eyf,tif,u,
+egz,tly,u,
+o9a,e1a,u,
+oan,ds2,u,
+fpi,pwn,u,
+feg,nuu,u,
+r3p,zhs,u,
+qg9,zpr,u,
+qim,zyn,u,
+tg9,zk3,u,
+zaj,uyz,u,
+yhi,v4y,u,
+z2i,uyo,u,
+1067,wua,u,
+y9h,yud,u,
+x67,10bd,u,
+x65,10lo,u,
+110d,zbo,u,
+ipw,uh3,u,
+i4u,ujk,u,
+h95,uhl,u,
+hlw,vr1,u,
+gwi,vmd,u,
+n5r,uiv,u,
+o3d,ue6,u,
+pgw,u90,u,
+pqi,u8p,m,
+nby,vv1,u,
+o8s,wjs,u,
+o48,wfd,u,
+oi0,wx4,u,
+ojm,wmp,u,
+p0y,wb1,u,
+hkd,11qi,u,
+hh3,11k1,u,
+hme,10h9,u,
+qbw,zg9,u,
+pwt,ztg,m,Masjid
+r2o,80m,m,
+r97,9s7,m,
+re3,9v3,m,
+rdt,9x8,m,
+jb3,5k1,u,
+jhe,523,u,
+joy,n3e,u,
+jv1,mf9,u,
+k7b,m5i,u,
+klz,lux,u,
+kbi,n78,u,
+lai,lzh,u,
+lmi,lxc,u,
+lwi,m1y,u,
+ky1,mgx,u,
+j9o,nkj,u,
+jfs,nex,u,
+it9,pzf,u,
+iwg,pl7,u,
+hly,tde,u,
+hx4,trt,u,
+hnx,tq5,u,
+gy8,tc5,u,
+h58,tf8,u,
+h0k,tg5,u,
+gxq,syk,u,
+gw3,svg,u,
+gmo,skt,u,
+ek7,sak,u,
+hg8,s4r,u,
+h14,sb5,u,
+ier,uby,u,
+j33,wu1,u,
+ifp,xdk,u,
+igf,zrb,u,
+jf2,10d9,u,
+j8b,104l,u,
+jm9,10ai,u,
+jwn,z8g,u,
+jxn,zex,u,
+kuk,xom,u,
+j5m,z5g,u,
+ilf,yta,u,
+kzb,xz9,u,
+l6w,y6m,u,
+kh8,10jh,u,
+k8f,zyk,u,
+k59,z9k,u,
+l1r,10eh,u,
+knb,yrr,u,
+ki9,zvm,u,
+kdd,1042,u,
+kjl,zke,u,
+kkt,10pj,u,
+kq7,10j5,u,
+kj9,10jr,u,
+kon,ylh,u,
+kgz,10ds,u,
+k6w,yx0,u,
+kn0,yz1,u,
+mab,10wx,u,
+mg1,110w,u,
+mih,11e6,u,
+mgt,10y3,u,
+luc,10xr,u,
+lyh,113i,u,
+gy6,11ev,u,
+106l,110m,m,
+yx9,10tm,u,
+10de,119y,m,
+wje,y3r,u,
+ww8,y14,u,
+wyz,yef,u,
+wtg,xqj,u,
+x9h,yyl,u,
+x0l,yt7,u,
+was,xgv,u,
+x6a,xas,u,
+x0m,zde,u,
+y5e,105c,u,
+y4w,zv2,u,
+ycd,102f,u,
+z4a,10hp,u,
+zbb,zzw,u,
+z2x,zwp,u,
+11a4,yzk,u,
+10ix,zm3,u,
+10nt,zhl,u,
+116x,11ed,m,
+x7l,120l,u,
+wfa,120x,u,
+x1j,10sm,m,Masjd
+jci,12fs,u,
+ily,10r6,u,
+i8f,10zk,u,
+ibu,10ze,u,
+jkk,zzh,u,
+jch,101e,u,
+jlx,zu2,u,
+jyk,yo6,u,
+jmr,zaa,u,
+j6o,yo9,u,
+jjp,yo4,u,
+fyi,11p3,u,
+gf5,129r,u,
+exk,xze,u,
+ei6,y69,u,
+h1j,zvk,u,
+h34,zuc,u,
+f4a,10os,u,
+vps,hb4,u,
+vz9,hu6,u,
+viu,h5q,u,
+w2e,hei,u,
+w3g,ha0,u,
+vyu,h1u,u,
+y34,i2u,u,
+y22,fuv,u,
+y6t,g7q,u,
+xol,g2s,u,
+x3g,gbb,u,
+woc,g5e,u,
+y12,dw2,u,
+vcf,djh,m,Mesjid
+vm8,e4i,u,
+vnz,e2r,u,
+vcj,dse,m,
+vr3,c76,s,Surau Nurul Hidayah
+vl4,cx7,u,
+vr6,cd4,m,Mesjid Nurul Huda
+vno,d3j,s,Mushola Nurul Hikmah
+xab,aay,s,mushola baitul makmur
+x8x,akf,u,
+xqo,a87,u,
+x77,a7c,s,mushola abdullah
+xak,a6g,s,mushola nurul huda
+x8k,a7f,m,masjid riya dusshalihin
+x75,a9m,s,mushola al - aksho
+xxe,8pu,m,
+xub,8nn,u,
+xwg,946,m,
+xv3,8tm,m,
+xqf,9ks,u,
+xmx,9em,u,
+xp5,9aa,s,mushola mtsn mataram
+xu5,8dy,s,Musala
+xtp,8v9,u,
+xbf,84m,u,
+xbh,868,u,
+xf9,8br,u,
+xen,8d4,u,
+xd1,8au,u,
+wu4,8gg,u,
+x1j,8hz,u,
+wvv,8l7,u,
+wzc,8bd,u,
+wuz,8kp,u,
+x05,8kg,u,
+qv3,zmw,u,
+v7m,10sw,u,
+u7z,zjl,u,
+jyv,jz3,u,Mushalla Are Putek
+jzd,k13,u,Mushalla Karang Baru Timur
+qom,fks,u,
+ryz,brw,u,
+u8p,fp8,u,
+u7g,fmu,u,
+pko,afm,u,
+p7y,adl,u,
+prd,abt,u,
+nbc,yz2,u,
+mpj,bu6,u,
+n0a,bsl,u,
+nr3,9mz,u,
+nos,9np,u,
+mxm,wzh,u,
+m0o,xyq,u,
+nrk,w8n,u,
+ni8,tr9,u,
+nk3,tyq,u,
+nlm,uip,u,
+nh4,sy2,u,
+n4x,v7s,u,
+my8,vlx,u,
+njk,s2x,u,
+n5a,qo1,u,
+ngx,qzv,u,
+o2n,s9x,u,
+nte,r87,u,
+ocq,s5n,u,
+oa5,sf8,u,
+opl,rv5,u,
+opd,s39,u,
+oo8,t60,u,
+ol6,syu,u,
+ofc,sv1,m,Masjid Penuntut
+okg,sdq,u,
+ozc,t1c,u,
+p8b,svi,u,
+pp9,ta5,u,
+pb1,skg,m,
+put,t4l,u,
+plj,si0,u,
+pwh,twe,u,
+pfc,t40,u,
+pvw,ug7,m,
+q33,u7e,m,
+py9,uij,m,
+qdu,v8a,m,
+q41,voe,m,
+jka,113f,u,
+o49,w53,u,
+mz1,yss,u,
+ndn,yil,u,
+o2s,vzb,u,
+o3z,x3b,u,
+nwi,wa3,u,
+n54,yd1,u,
+nut,v6k,u,
+noa,vnx,u,
+o8j,v26,u,
+p2r,u5w,m,
+rkb,tkl,m,Mesjid
+rdz,up4,u,
+rmp,ug5,u,
+oe2,zeb,u,
+pge,y5s,u,
+ogg,z2o,u,
+mr4,zgl,u,
+mf8,za2,u,
+jym,zn5,u,
+hfi,12ip,u,
+mqn,z9p,u,
+y7l,k68,u,
+ytx,k0f,u,
+y03,k14,u,
+zm3,jxh,u,
+zh4,jna,u,
+yqw,jfb,u,
+xlq,hdx,u,
+zd6,k50,u,
+maa,qn0,u,
+r55,9se,m,
+mlk,6fc,u,
+l4d,5pw,u,
+lhq,5uq,u,
+o4f,af2,u,
+o3v,9j6,u,
+o4c,9o3,u,
+nt9,a2a,u,
+ne4,9zq,u,
+nm5,a38,u,
+m7y,67n,u,
+mxw,6n3,u,
+r5e,9v2,m,
+re1,9t0,m,
+rhq,hh7,u,
+r82,jnf,u,
+r4o,jes,u,
+r9v,j3e,u,
+s62,k9q,u,
+v0q,kf8,u,
+xmw,mxf,u,
+x4a,npf,u,
+xe5,n8p,u,
+x1g,mp7,u,
+xs8,nhk,u,
+wkj,n58,u,
+x00,n3o,u,
+wwr,nj7,u,
+x80,n3h,u,
+ybq,lw7,u,
+y0s,kuq,u,
+yhc,kyd,u,
+xe6,lo1,u,
+xsk,ljz,u,
+wzx,lrs,u,
+yzx,lbi,u,
+w5x,ka2,u,
+w1u,lmw,u,
+vy8,mu9,u,
+vin,mis,u,
+uln,nmq,u,
+uok,nwe,u,
+ulh,ndj,u,
+u7m,nmk,u,
+tnb,lic,u,
+tgf,llm,u,
+ymf,6ft,u,
+yit,74z,m,
+ykk,7rm,u,
+njr,ibt,u,
+nuj,i1z,u,
+npn,hpf,u,
+mwb,giw,u,
+mk6,gtd,u,
+mgh,ip9,u,
+md4,j9y,u,
+lyu,lbt,u,
+m8j,kx8,u,
+m15,led,u,
+mex,kix,u,
+jyc,nv4,u,
+gzv,ufh,m,
+q42,12ac,u,
+sir,109c,u,
+ogr,aj4,u,
+v50,fc0,u,
+vq7,fy0,u,
+o3f,f0a,u,
+jl7,emw,u,
+jf0,etb,u,
+jcy,enn,u,
+jg9,eoa,u,
+jot,cj6,u,
+jr2,cmd,u,
+je4,cae,u,
+jf1,cti,u,
+i7q,el1,u,
+j0q,dwn,u,
+jp8,dv9,u,
+jpq,dgv,u,
+jto,djf,u,
+jfx,d72,u,
+jzo,d7q,u,
+k2h,d1n,u,
+j7d,cfq,u,
+ky1,bsi,u,
+ktf,bda,u,
+kfb,bsg,u,
+ko9,bpo,u,
+khv,bub,u,
+a5z,6qw,m,
+as6,7pt,m,
+a97,682,m,
+7iy,emo,m,
+aqv,dz4,m,
+9oq,e4i,m,
+8lz,hsw,u,
+da6,mrg,u,
+czd,mo1,m,Masjid Babussalam
+c3m,n85,u,
+c0g,n7m,u,
+ce8,mmc,u,
+clb,m30,u,
+cej,mp0,u,
+cns,n6a,u,
+ce9,mk7,u,
+c9r,mb3,u,
+d9u,hgx,u,
+daa,h4h,u,
+dlu,hju,u,
+avo,jga,u,
+be2,klw,u,
+8h1,kxa,u,
+e3i,mk4,u,
+f10,qk7,u,
+efu,pej,u,
+eel,pxp,u,
+g1l,sfe,u,
+dxs,r5q,u,
+eba,r7l,u,
+gdz,slv,u,
+cr7,aff,m,
+l7b,hfe,u,
+l8o,hk9,u,
+np7,bdl,u,
+nch,aqc,u,
+o5h,atq,u,
+o9f,avs,u,
+xnh,c6f,u,
+wsv,buo,u,
+yqg,7dw,u,
+y07,6rb,m,Mesjid Nurul Anuar
+l25,xxm,u,
+k7n,zne,u,
+kjo,116x,u,
+k73,11af,u,
+oma,1088,m,Masjd
+s1s,yz7,u,
+ofu,108b,u,
+rnn,xc3,u,
+u7e,boq,u,
+x8r,qgo,u,
+x72,q2p,u,
+xim,pwa,u,
+xe4,phi,u,
+yml,qmd,u,
+y6z,q65,u,
+yot,qs6,u,
+ysl,qjb,u,
+ywx,qq5,u,
+we9,rdx,u,
+wm1,ri1,u,
+wef,rk8,u,
+wo5,rra,u,
+wrk,rsd,u,
+vsf,p2b,u,
+wm5,omr,u,
+w4s,ow7,u,
+wyf,pdh,u,
+z94,qwq,u,
+ydu,qbw,u,
+xd5,pno,u,
+ydb,qs6,m,
+z2w,pip,u,
+z0u,o4b,u,
+y2c,nmf,u,
+z41,ny9,u,
+z2i,ocu,u,
+yko,nwr,u,
+wqm,mu5,u,
+ye3,o5v,u,
+wq5,ncm,u,
+yl0,o84,u,
+wuk,nb9,u,
+xui,nx5,u,
+wp8,nur,u,
+xwa,qsp,u,
+xvn,qpu,u,
+x0n,q12,u,
+xg4,ql2,u,
+xjg,qs9,u,
+xtx,q3h,u,
+xzc,quy,u,
+xad,q84,u,
+zaw,qan,u,
+yz4,q19,u,
+xwp,p7b,u,
+xng,ri1,u,
+wn8,p2q,u,
+xec,rdd,u,
+xdq,r03,u,
+xrw,p1s,u,
+y2a,re4,u,
+y90,rv4,u,
+yga,rmi,u,
+yfu,r7j,u,
+z63,s12,u,
+yoq,s2i,u,
+z33,rjl,u,
+y2f,ryy,u,
+y4y,rjl,u,
+yq2,rcq,u,
+x0i,r7t,u,
+xpa,s5m,u,
+xpy,s91,u,
+wz0,qph,u,
+vo0,ny1,u,
+vlf,nrp,u,
+z9m,nxy,u,
+xnw,pj0,u,
+y97,qki,u,
+xuo,qff,u,
+ufg,o6a,m,
+uj1,oj1,u,
+uk2,pcp,u,
+v47,o41,u,
+vg1,o0r,u,
+uus,o9f,u,
+uus,oq0,u,
+uxu,p2o,u,
+ujg,or1,u,
+v3w,pcw,u,
+ugp,nrl,u,
+vpq,k8j,u,
+wtl,mi0,u,
+y9h,th6,u,
+yxr,u8m,u,
+yqc,txm,u,
+y6w,toz,u,
+y0m,txm,u,
+yfi,u5t,u,
+ymv,tmt,u,
+xnz,u0o,u,
+x1s,trw,u,
+wvp,tg6,u,
+xib,tff,u,
+whp,tx7,u,
+wzz,ud6,u,
+lus,mp8,u,
+lry,lp4,u,
+n0m,lol,u,
+muk,m0p,u,
+pvn,dku,u,
+qcv,axo,u,
+qa4,aby,u,
+qeg,9jp,u,
+qfl,9fc,u,
+qb0,axd,u,
+q92,ael,u,
+q1y,aet,u,
+sn0,amw,u,
+srs,ah1,u,
+spp,9r4,u,
+st3,a6e,u,
+sdz,8t8,m,Mesjid Nur Hidayah
+qr7,7nl,m,
+rde,7ls,u,
+s7d,65o,m,
+syr,6h6,m,Mesjid Nurul Abror
+stt,6h0,m,Mesjid Nurul Hidayah
+ta4,6fi,u,
+syx,6bf,s,Surau Al_Mujahidin
+sxg,6gc,m,Mesjid Nurul Hidayah
+t3i,6gp,s,Surau Daarunajah
+t60,6g0,s,Mushola Darunnyah
+tay,7ul,m,Mesjid Baitu Rahman
+yjl,fxg,u,
+x6f,8hv,u,
+103c,9gf,m,Mesjid Quba
+z22,95a,m,Mesjid Baitul Gafur
+oia,9v3,u,
+ui3,cw4,u,
+uhn,c3r,u,
+we4,cyw,m,Mesjid
+x7b,hgl,u,
+vnl,ho0,u,
+wg8,h8m,u,
+wcv,hqg,u,
+vmm,hg3,u,
+v6d,fah,u,
+ugv,giu,u,
+uto,h0k,u,
+ulp,h0p,u,
+ike,h36,u,
+iog,hd3,u,
+ipx,hny,u,
+j76,ife,u,
+jju,ibf,u,
+w90,5x4,m,Mesjid Al-Istiqomah
+wex,5x5,m,Mesjid Al-Amin
+y5x,12a6,u,
+z9k,7ng,m,Masjid Al-Islahuddiny||Al-Islahuddiny Mosque
+y8e,929,m,
+odt,78k,m,
+o7h,76a,u,
+rf0,9yh,u,
+rdh,a09,u,
+9zn,r81,u,
+ag9,rg2,u,
+boi,tl7,u,
+auy,t6g,u,
+drb,qrd,u,
+dm5,qkl,u,
+e4r,td4,u,
+e7r,shj,u,
+ed0,swk,u,
+dws,tgh,u,
+ed8,u9j,u,
+f77,v9z,u,
+e5m,vlp,u,
+f23,vcy,u,
+dgi,vik,u,
+ddt,vff,u,
+f92,ueb,u,
+if3,h6s,u,
+ih1,hbf,u,
+nrg,nc2,u,
+ent,sa1,u,
+x7s,5z3,u,
+kbf,fn6,u,
+k8k,fvn,u,
+x1z,64e,m,Mesjid Al-Abror
+x1c,66c,m,Mesjid Al-Jihad
+zhr,a6o,m,Masjid Baiturohman
+tdf,pyu,u,
+vas,ptd,u,
+ve3,qd0,u,
+ufw,q6q,u,
+v04,qad,u,
+uee,uyo,u,
+qu1,i5q,u,
+qiw,hux,u,
+ra4,ihv,u,
+rd0,imo,u,
+rg7,inj,u,
+qac,gte,u,
+reh,uzg,u,
+cvm,mpk,u,
+db3,nzq,u,
+d9s,o7w,u,
+d5u,oh4,u,
+esp,mu5,u,
+ehl,n5i,u,
+eeq,pnl,u,
+duv,q26,u,
+gmp,rej,u,
+gha,rmp,u,
+gqs,r4r,u,
+i0i,pf1,u,
+hvb,su8,u,
+i4v,sqx,u,
+hsz,ur6,u,
+jlr,nxp,u,
+c2r,mly,u,
+cbg,mke,u,
+em4,meo,u,
+heg,kkj,u,
+ham,klp,u,
+hbb,lj7,u,
+m5v,m8q,u,
+mqg,n03,u,
+nja,n1h,u,
+nnh,mzk,u,
+dyj,nir,u,
+egl,o8s,u,
+d4n,sot,u,
+f9r,od7,u,
+fey,o01,u,
+a0p,sr9,u,
+8hf,tbc,u,
+8mu,q75,u,
+dhi,ptq,u,
+8xi,rh0,u,
+a98,lrx,u,
+bf6,jev,u,
+hwp,sqc,u,
+bfh,vfl,u,
+c97,v4s,u,
+d8l,vbj,u,
+bql,1pv,u,
+cep,yu,u,
+bb4,1ko,u,
+bn4,4oa,u,
+bh6,3vn,u,
+cdd,3k5,u,
+cp3,3kt,u,
+cy4,3is,u,
+d3v,22x,u,
+dhr,v2,u,
+88m,13y,u,
+b3s,6am,u,
+bjm,58s,u,
+h9j,3o4,u,
+h5t,40l,m,Masjid Assasul Taqwa
+gyp,37w,u,
+gm0,3ol,u,
+ggf,2xi,u,
+aow,c80,u,
+csa,hea,u,
+eg2,jg7,u,
+ecv,jb8,u,
+cjt,hia,u,
+c1u,hji,u,
+euh,k9x,u,
+f3w,m86,u,
+fbc,3xr,u,
+f1i,50i,u,
+fbe,4ha,u,
+exr,45t,u,
+etn,447,u,
+eod,4w2,u,
+f3i,59o,u,
+dcf,111a,u,
+dnd,10ys,u,
+cs9,10bu,u,
+dln,11m4,u,
+dz1,127r,u,
+dcq,12a1,u,
+8dv,11ab,u,
+7na,zl7,u,
+6jg,z44,u,
+6on,zm6,u,
+784,zsu,u,
+6rm,10k2,u,
+71e,123w,m,Masjid kaliantan
+9cv,zhb,m,
+9p8,z5d,u,
+bt5,1118,u,
+f66,11em,u,
+epj,122o,u,
+hjm,121w,u,
+gx9,10xy,u,
+rc4,hld,u,
+s53,fve,u,
+rrf,ggg,u,
+ryb,fph,u,
+rva,fk9,u,
+rbo,f60,u,
+stf,hjk,u,
+p72,jn8,u,
+poe,kxu,u,
+q0v,lb6,u,
+px0,l3s,u,
+p0r,jk9,u,
+phc,jpy,u,
+pfy,jlw,u,
+pnt,jxx,u,
+pv1,jky,u,
+pux,igr,u,
+ql2,jdn,u,
+qjg,ja7,u,
+qh4,j4a,u,
+ti0,h5j,u,
+sa0,i1m,u,
+rx3,d9d,u,
+ty1,11m4,u,
+sne,128l,u,
+u6x,11ns,u,
+ti7,11gr,u,
+mb6,x76,u,
+mgc,x2m,u,
+mvx,x0n,u,
+mm0,wla,u,
+ni4,wv3,u,
+naq,y0n,u,
+qh6,y2q,u,
+f3o,vt8,u,
+fth,vdv,u,
+w8w,vgp,u,
+wg7,vjn,u,
+whq,vqo,u,
+vjq,v9e,m,
+wc2,u5o,u,
+vf4,uwu,u,
+v81,v8r,u,
+xj4,vjt,u,
+xh9,vgt,u,
+ves,w3h,u,
+yk8,vfq,u,
+wwp,vir,u,
+xn2,va6,u,
+umg,v0d,u,
+wsu,udf,u,
+nv0,jrt,u,
+o7d,jmu,u,
+ql5,k8f,u,
+wp3,luc,u,
+uyc,mlb,u,
+vpl,wbt,u,
+vco,y0c,u,
+u5e,xr0,u,
+uu3,zms,u,
+q1j,117f,u,
+uui,lxa,u,
+ums,lb6,u,
+v1e,lh1,u,
+tve,mvx,u,
+u2c,of6,u,
+qjc,jvm,u,
+qs1,k55,u,
+tx0,q5d,u,
+sya,qwn,u,
+t67,qjb,u,
+tmp,qwy,u,
+tct,qmw,u,
+v22,ofm,u,
+q7s,h9f,u,
+rz8,g8k,u,
+ufa,10gw,u,
+tve,zzc,u,
+ypk,v3f,u,
+y96,v5d,u,
+qg4,w8n,u,
+n3d,kvm,u,
+o59,jdy,u,
+oxt,hpa,u,
+vxc,rb6,u,
+pux,la5,u,
+qvi,k03,u,
+qeb,jzv,u,
+wly,dre,u,
+wu7,ek7,u,
+rhw,e82,u,
+r3b,f6u,u,
+qsx,f4m,u,
+rwg,7w1,m,
+967,ts1,u,
+80s,un7,u,
+9sa,u3w,m,
+b9a,uq1,u,
+c4k,8gr,u,
+b04,bkn,u,
+9n1,cxn,u,
+95o,dyz,u,
+usr,w4q,u,
+uoi,wcc,u,
+acd,l5d,u,
+bh9,knp,u,
+twv,uh5,u,
+u4f,u3g,u,
+ues,ubj,u,
+vpf,u84,u,
+v94,x83,u,
+wki,wm5,u,
+v1m,wym,u,
+x22,wi1,u,
+qnn,h3a,u,
+rnn,hrl,u,
+yyj,v71,u,
+xwq,v8k,u,
+ykl,u75,u,
+tz3,cmx,u,
+tvc,cik,u,
+atv,iy7,u,
+ms4,b4k,u,
+n6y,a4z,u,
+ahc,f7n,u,
+7zv,jb0,u,
+cgc,khj,u,
+cdy,jnz,u,
+10t7,f8j,u,
+c9f,ah3,u,
+nje,78r,u,
+szh,dij,u,musola darul falah
+nx3,8dg,u,
+o8a,8lr,u,
+ljv,4k4,u,
+l67,4ju,u,
+n9a,7lp,u,
+u0k,e9c,m,
+tmp,dwq,m,
+uy3,efg,u,
+v3g,e36,m,
+uy6,e7t,u,
+w65,ef4,m,
+v8z,eqd,m,
+vwg,dsc,u,
+u6v,bq6,u,
+u7t,br6,u,
+uj2,be5,u,
+uhx,byx,u,
+uio,bv8,u,
+ets,n6u,u,
+tl0,bgj,u,
+d9s,mmo,u,
+v33,d1n,m,
+opg,iij,u,
+pu8,j2p,u,
+p1s,hyk,u,
+r3q,jt0,u,
+okz,jrr,u,
+ood,k2r,u,
+orj,kmk,u,
+rmw,eat,u,
+s1o,ccc,m,
+t98,hip,u,
+s8c,buy,m,
+ro2,bxi,u,
+rvw,by1,u,
+snz,bne,u,
+s33,bfm,u,
+rx8,blw,u,
+s2f,bl4,u,
+s1a,bt5,m,
+s3c,bsg,m,
+jkw,ick,s,Musolla
+jj7,ii3,s,Mushola
+qhz,bdu,u,
+r14,e1s,u,
+l2h,sva,u,
+kk3,syk,u,
+k4k,ssd,u,
+a7z,kxr,u,
+8mc,g9o,m,
+bvc,gb9,m,
+may,sej,m,
+m1b,tg5,m,
+lmq,t45,m,Masjid Laeq
+llq,t1y,m,
+ldj,t53,u,
+n3m,sdw,m,
+moh,sdg,m,
+ncp,sjo,m,
+mal,tnt,m,
+opu,sld,m,
+nnr,smv,m,
+csa,u8k,m,
+e9z,ueg,m,
+otd,swx,m,
+fci,82k,u,
+jsv,ina,m,
+jmv,ikh,s,Musolla
+tvp,glh,u,
+mzy,gql,u,
+y1t,10jp,u,
+y4r,10qp,u,
+xxz,11bh,u,
+x56,12f1,m,Masjid
+n10,m7i,u,
+o8l,n7l,u,
+ohw,ms8,u,
+nsp,m7j,u,
+o5y,luy,u,
+o03,m08,u,
+ojm,n4j,u,
+o7d,mhu,u,
+o9j,ncb,u,
+olw,m4s,u,
+n7v,m1g,m,
+phr,mef,u,
+pg1,m4z,u,
+nt3,lt1,u,
+ziy,10n6,u,
+pct,l20,u,
+ph1,l18,u,
+o0z,zdp,u,
+ntk,wka,u,
+oi2,wbw,u,
+p99,wga,u,
+thm,gk0,u,MUSHALA
+mlm,h56,u,
+rly,wvf,u,
+ri5,wnn,u,
+qxc,xyr,u,
+qc2,xpu,u,
+p67,vrn,u,
+qc5,wok,u,
+olu,v3o,u,
+nja,zvy,u,
+ntg,10l5,u,
+my4,z23,u,
+k03,10nt,u,
+j7r,10ar,u,
+yr2,y2m,u,
+y2s,xl9,u,
+xug,xk7,u,
+10px,12fy,u,
+yps,10g3,u,
+yhy,we0,u,
+vvf,xj6,u,
+tgd,gyw,u,
+usy,11mj,u,
+tuw,10nj,m,Mushalla
+u3a,10gk,u,
+veq,100g,u,
+vq6,z6n,u,
+vmd,yy3,u,
+uqa,xwl,u,
+10f3,yjs,u,
+v0w,zz5,u,
+urb,vnl,u,
+fqx,y6d,u,
+j8c,xj0,u,
+j4i,xr0,u,
+mjn,yki,u,
+szc,gxz,u,
+t1p,hko,u,
+m58,w0g,u,
+m22,wko,u,
+qke,gkj,u,
+u8g,z8f,u,
+ubp,117d,u,
+vri,10ty,u,
+ujt,110v,u,
+udu,10sq,u,
+wod,112w,u,
+ugn,10qr,u,
+vch,ywz,u,
+vxw,y07,u,
+vrf,yog,u,
+l8g,dk4,u,
+xho,vby,u,
+s5w,x8l,u,
+g8o,81a,u,
+fr1,8a7,u,
+hd0,8g5,u,
+jsf,v0y,u,
+jqf,uwu,u,
+jwg,vgl,u,
+jau,usx,u,
+icb,tsj,u,
+t56,kpj,u,
+mpm,azw,u,
+mtx,bbg,u,
+mfl,7uk,u,
+mcw,7s6,u,
+mlk,7wa,u,
+ure,hv3,u,
+svo,hew,u,
+qsc,gyu,u,
+owy,ws6,u,
+ovk,wnk,u,
+q47,ui0,m,
+q06,uur,m,
+q9s,un1,m,
+b01,78,m,
+pea,jj4,u,
+ols,kdt,u,
+onf,kiv,u,
+vyl,99a,m,Masjid Nurul Iman
+w67,9b0,u,musolah karang kemong
+w52,9g3,m,Masjid Nurul Yaqin
+w3m,9et,m,masjid riya dusshalihin
+wbp,924,m,masjid al rahman
+vqd,8b7,m,
+vxx,8pl,m,masjid ak-shakina
+w7s,934,m,masjid al -ikwan
+uvb,89o,s,Musholla RT 4
+v0h,8a8,m,Masjid Al-Istiqomah
+vpe,8a4,m,Masjid Hidayatullah
+w6s,b8t,m,Masjid Al-Husna
+sah,79u,s,Mushola
+w3c,a7f,s,mushola nurul huda
+ve6,amr,u,
+ved,ao5,u,
+vfg,aps,u,
+tzr,8ci,m,Masjid Fatahillah
+n5g,imt,u,
+nes,ivx,u,
+trq,fdx,u,
+ol8,iee,u,
+obd,ilo,u,
+oiz,ivt,u,
+ohx,ind,u,
+oob,j8o,u,
+r9j,g9t,u,
+wn6,tb1,u,
+wp3,trt,u,
+s18,pm3,u,
+rz3,pb0,u,
+n93,lsz,s,Musalla
+ocf,is4,m,
+ld4,odw,m,Masjid Tembeng
+anl,g1,m,
+zjo,60t,m,Masjid Al-Jihad
+j3n,5aj,u,
+skb,rea,u,Mushala
+l7e,54k,m,
+jnu,ig3,s,Musolla
+j0o,pvg,u,
+k5n,g19,s,Musolla
+mhp,78h,u,
+w4n,6iu,m,
+w6o,6gx,m,
+w6s,6gn,m,
+v0d,98d,m,Masjid As-Syuhada
+vmk,6lw,m,
+vwo,6jg,m,
+vtj,6e1,m,
+pz1,g6u,m,
+pnd,f7z,m,
+pxo,f3a,m,
+vqg,6u8,m,
+voa,6rg,m,
+vms,6t6,m,
+vd9,6se,m,
+vci,6yo,m,
+vgc,70z,m,
+vh5,6xf,m,
+v31,6zz,m,
+vbb,ggd,m,
+wjq,8p2,m,masjid nurul huda
+ww2,6g5,m,Mesjid Abu Bakar
+x0o,6dy,m,
+wth,6gn,s,Surau Al_Ihsan
+wwa,6la,m,
+wyu,6oa,m,
+x1j,6hy,m,
+wpe,6e5,m,Mesjid Al-Mizan
+wzg,93n,m,masjid al - amin
+x0o,92f,m,
+wso,91g,m,masjid sajidun jayid
+p2r,s1a,u,
+wvq,9jz,m,
+wy0,9mz,m,
+wl6,96r,s,musholla al mabrur
+obs,qc0,m,
+wec,8vq,m,masjid al - Ikhlas
+xvm,91f,m,masjid Baitul Rahman
+xm0,930,m,
+xzg,96u,m,
+j7d,pwn,u,
+t58,8eq,m,Masjid Alfaraq
+t8x,89s,u,
+tco,88t,u,
+q6c,12k9,u,
+krf,quh,u,
+vzk,7o1,m,Masjid Jami' Al-Awwabien
+wec,7sb,u,Islamic Center NTB
+llu,mmr,u,
+nkv,pzs,u,
+ram,wxg,s,Musholla Kis-Kis
+xgm,9dn,s,mushola mtsn mataram
+xdj,9jf,s,mushola baitul makmur
+rvi,8st,m,Masjid Najmul Huda
+nqb,p4d,u,
+znv,6j4,m,Mesjid Al-Muhajirun
+wys,5xo,s,Surau Nurul Iman
+y54,8pm,m,masjid al - Ikhlas
+zic,84c,m,Masjid Baitul Muttaqin
+ygx,8sr,m,Masjid Darul Muhajirin
+pcy,7ux,m,
+x49,8jt,s,Musala Khairudini
+mqg,opr,u,
+x8r,abo,s,mushola al mukmin
+y60,ehk,s,Langgar Kuno Karang Bayan
+y2a,egf,m,Masjid At Taqwa Karang Bayan
+pe8,isz,u,
+vpj,ch2,m,
+lt2,sx3,s,MUSOLLA
+u7k,n2s,u,
+sql,i2p,m,
+whe,aq5,m,masjid miftakul khoir
+x84,b2z,m,Masjid Muhajirin
+lxp,mfm,m,Masjid Darus Salam Perumnas Tampar Ampar
+m3v,luv,s,Musholla Karang Bali
+m0a,lt1,s,Musholla Punik - Tiwu Lesung
+lx7,mm6,s,Musholla Al-Ikhlas RT 04
+j3v,r7,u,
+t68,hc2,u,
+zr0,6mt,m,Mesjid Hassah
+zts,7np,u,
+yt4,9i6,m,Masjid Babussalam
+woj,az1,m,Masjid Nurul Falah
+z0t,82a,u,
+zrv,5f8,u,
+jg3,6m3,u,
+k0h,7lk,u,
+jmo,78c,u,
+lfb,e7q,u,
+m07,drz,u,
+lja,dhy,u,
+hp0,b,u,
+i2c,3v,u,
+ug1,w8m,m,
+tn0,wcd,m,
+tl3,vq1,m,
+119k,a5t,u,
+tum,12g2,m,Masjid jami
+mz2,sjg,m,
+8hf,lwn,m,Masjid Nurul Bilad
+liy,so5,m,AL-MUMTAZ
+y1g,c4y,s,Musholla Litbang
+9m1,ck5,s,musolla

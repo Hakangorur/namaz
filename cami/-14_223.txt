@@ -1,0 +1,120 @@
+1cg,goo,m,Masjid Desa Ngrojo
+9jz,6np,m,Masjid Jami Baitusshomad Desa Mrayun
+hkp,hg5,u,
+hkw,h74,u,
+h3u,hel,u,
+fhf,hxm,u,
+fsl,ini,u,Daarut Thulab
+h06,hit,u,
+gkv,hdd,u,
+fqu,jhj,u,
+d6a,12ag,m,
+iq5,f45,s,Musholla
+2uz,gfu,m,Masjid Misbah
+ao4,vwe,m,Masjid Al-Hijrah
+czb,11kh,u,
+aax,buy,m,Masjid Sunan Kalijogo
+aqu,c52,u,
+a4d,bz3,u,
+9xi,bvr,s,Musholla Ar-Rohmah
+gr4,lr5,u,
+gsd,l8n,u,
+gae,lwt,u,
+31o,gl5,u,
+25p,g5b,u,
+2zh,gaw,u,
+25t,gn6,u,
+26u,gm5,u,
+23p,gk1,u,
+2d2,gky,m,Masjid Al-Falah Bangilan
+2ee,g89,u,
+20s,gc5,s,Musholla At-Taubah
+ao6,byw,s,Musholla At-Taubah
+gvi,l1k,m,Masjid Ar-Rohmah
+gtn,kye,u,TPQ Ar-Rohmah
+gqn,lph,m,Masjid Jami' At-Taubah Bancar
+gn3,lnz,u,
+2h3,gn0,u,
+gud,l2f,u,
+grw,lel,s,Musholla Nurul Iman
+gw3,lv2,u,
+gma,lxl,u,
+gt9,lgd,u,
+gux,lye,u,
+get,mfv,s,Musholla Al-Abbasy
+3ge,fsu,u,
+3a6,fy5,m,Masjid Baitul Muttaqin
+32c,gm2,s,Musholla An-Nur
+2q3,gnw,u,
+2na,gea,u,
+2p5,gi3,u,
+2nu,gbl,u,
+2rm,gat,s,Musholla Nur Huda
+2xo,gai,u,
+2v8,g74,m,Masjid Nur Hikmah
+2g2,gol,u,
+2ah,goc,u,
+27e,gld,u,
+2as,gh3,s,Musholla Ash-Shoba
+aig,bo6,s,Musholla Baitul Jannah
+aam,bzl,u,
+2l2,gj7,u,
+2g9,gju,m,Masjid Lawas Raden Rajidin Kauman Bangilan
+2c6,gda,u,
+29l,gb1,u,
+27o,g9c,u,
+2ar,gdp,u,
+2lz,g7b,m,Masjid Keramat Dopyak Bangilan
+2h2,g4r,u,
+2h2,g22,u,
+c0f,mzu,m,Masjid Al-Ghofur Dampung
+c0v,mxi,u,
+bwy,n5n,s,Musholla Nurul Jadid Dampung
+c0k,n5w,u,
+bzk,n7k,u,
+byo,n34,u,
+ev7,tzl,u,
+et0,ttq,s,Musholla An-Nur Merkawang
+eut,tx6,u,
+eu9,u0w,u,
+evw,u32,m,Masjid Al-Kubro Merkawang
+eq4,u3x,s,Musholla Al-Falah Merkawang
+eq7,u31,u,
+es3,u09,u,
+er0,tvc,s,Musholla Ash-Shidiqiyyah
+ef1,u54,u,
+eke,u5b,u,
+eos,u04,u,
+edx,tno,m,Masjid Raudhatul Jannah
+pgp,4u1,u,
+ht5,gms,m,Masjid Baitul 'Atiq
+hjk,i98,u,
+fpq,jh3,u,
+ebz,qio,u,
+60d,hd,u,
+9od,5r7,u,
+r31,3q7,u,
+p5t,6zg,u,
+mdo,4ts,u,
+mcy,5rg,u,
+m8h,6g7,u,
+mzg,9sa,u,
+nbt,9dq,u,
+n2q,9lg,u,
+mt4,a0k,u,
+q10,7y,u,
+qrp,9x,u,
+ift,254,u,
+hbx,1dh,u,
+jgv,2o9,u,
+iug,456,u,
+jiu,4w3,u,
+gl3,5oo,u,
+l5v,1hn,u,
+f2t,ho,u,
+fz7,1gy,u,
+bch,hx,u,
+cua,2pu,u,
+4ro,km,u,
+72c,8f9,u,
+an3,7zw,u,

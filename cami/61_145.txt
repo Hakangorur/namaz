@@ -1,0 +1,24 @@
+ws0,fj1,u,Jamia Musjid AL Jannat
+i94,b7c,m,Masjid-e-Khizra
+iad,b2c,m,Jamia Masjid
+4bo,27d,m,Masjid
+4a2,29t,u,Imambargah Qasr-e Zainab
+4b7,28l,u,Imambargah Qasr-e Hussain
+hdv,bho,u,
+k91,tr,u,Dera Syed Saleem Raza Shah
+h95,bac,u,
+p42,wry,u,Darbar Shareef Killian Wala
+zwc,o8f,m,Masjid
+uki,6wf,u,
+hez,atc,m,Eid Gah Masjid
+tzr,9sx,u,
+tyq,a65,u,
+ube,ap,m,جامعہ مسجد ابو سفیان چک 337 گ ب ڈھولن||Jamia Masjid Abu Sufyan Chak 337 GB Dholan
+u7q,cc,m,جامعہ مسجد عشرہ مبشرہ چک 337 گ ب ڈھولن||Jamia Masjid Ashra Mubashra Chak 337 GB Dholan
+485,mkq,m,جامع مسجد
+ye3,h6m,u,
+uxv,dr5,m,fatima masjid
+un6,dqa,u,eidgah janajazagah
+xxj,s3z,m,Jagranwan Mosque
+xv7,rqq,u,
+rdy,3tv,m,Jamia Masjid Muhammadi Rajana

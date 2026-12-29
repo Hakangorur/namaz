@@ -1,0 +1,24 @@
+on9,c5k,m,Masjid e Azam
+omg,ch2,u,
+py3,c5f,u,
+q7f,cu6,m,Mosque
+p7v,ehh,m,Abu Aqil Masjid
+pmt,e71,m,Nimrah Masjid
+q2u,chm,m,Farookia Masjid
+wp4,e5m,m,Fathima Masjid
+rra,3a0,m,Rabbani Mosque
+ouu,bmp,m,Eidgah Masjid
+ouh,ejp,m,Yarub Masjid
+ok1,e1t,m,Ghousiya Masjid
+o8b,bzn,m,Juma Masjid
+mwt,ds9,m,Jamia Masjid (bodyguard)
+ozt,8e8,m,
+vn2,ghf,u,
+vcy,5mv,m,Mosque
+ola,c4q,m,Masjid-e-azam
+wld,eky,u,
+wld,eks,m,Masjid-e-Ala
+nw8,bps,m,Mosque
+nvd,c30,m,Masjid-O-Makan Hazral
+pkk,ejk,u,
+pen,dkk,m,Quba Masjid

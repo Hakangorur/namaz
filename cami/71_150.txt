@@ -1,0 +1,6 @@
+s71,prw,m,New Mosque
+s7f,prs,m,Old Mosque
+sqs,i0w,m,Manfiura Mosque
+sv2,usi,m,Bisil old mosque
+7wu,5ay,m,Imam Bargah Mosque
+84b,5az,m,Imam Ali Mosque

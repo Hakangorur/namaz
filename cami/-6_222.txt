@@ -1,0 +1,7 @@
+lc7,cqa,m,Masjid Agung Sukamara
+ma0,cw4,s,Surau Nurul Falah
+mlv,d6y,m,Masjid Al-Aqsha
+mwu,dbr,m,Masjid Nurul Arafah
+lpf,cq9,u,Baitul Ma'mur
+9lu,ynu,m,
+lyj,cpk,s,Surau Al Bahrain

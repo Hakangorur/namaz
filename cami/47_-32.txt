@@ -1,0 +1,12 @@
+frq,3x0,m,مسجد البيعة
+f62,4yf,m,مسجد السنة||Masdjid Assunna
+i2e,6eq,u,
+elf,46y,u,
+4qo,80h,u,
+g5f,5sc,m,Masjid an-Nasr مسجد النصر|مسجد النصر
+i2f,6em,m,
+epd,4ri,m,Mosquée Eddarham
+ehk,3vo,m,La Grande Mosquée|الجامع الكبير
+f64,4yg,m,
+ele,46x,m,
+f5t,4ac,m,Mezquita|مسجد

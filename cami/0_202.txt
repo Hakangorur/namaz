@@ -1,0 +1,456 @@
+11ma,wzl,m,Baitul Ikhlas Islamiyah Mosque
+z8p,vko,m,Darul Aman Mosque
+124u,yrg,u,Al-Ihsan
+10rf,vg3,m,Masjid Nurul Ikhlas
+1058,v6b,m,Masjid Alqodariyah
+1077,tyx,m,Masjid Baitul Muttaqin Merak Sakti
+10ba,tuh,m,Masjid Siratul Jannah
+zw1,zeu,u,Ash-Shobirin
+zs2,z9c,u,Al-Marzuqin
+zu4,uyh,m,Masjid Al-Huda Pekanbaru
+z0i,uvh,m,Masjid Al Anshor
+xxz,xdi,m,Masjid Al-Ihsan
+xud,x74,m,Masjid Al-Amin
+xjx,xib,m,Masjid Paripurna Al-Ikhwan
+x12,xd5,m,Masjid Jihadurrahman
+xh8,x2t,m,Masjid Nurul Iman
+y5r,xuk,m,Masjid Baitul Muttaqin
+xty,xwz,u,Mushalla Muhajirin
+vvm,wu9,m,Masjid Al-Azim
+tnl,j4f,m,Masjid Bahrun Fiil Jannah
+vw1,zlp,s,Musholla Al Mubaroqah
+11nc,1250,m,Masjid Al-Fatihah
+11v3,11ze,m,Masjid Al-Mustaqim
+11yw,11wj,m,Masjid Baitus Sakinah
+11wm,11r3,m,Masjid Al-Aqsha
+114b,124m,m,Masjid Abu Bakar
+11te,114i,m,Masjid Al-Munawwarah
+1204,111z,m,Masjid Nurul Ikhwan
+10mg,11ts,m,Masjid Miftahul Huda
+wpn,wo4,u,Mushala Nur Adillah
+wnt,vtg,m,Masjid Ar-Rahman
+10ji,v4z,m,Masjid Nurul Jadid
+y33,rx6,m,Masjid Amal Mulia
+y6n,ryc,s,Mushola Az Zikra
+cdm,ipy,u,MDTA NURUL HIJRAH
+w9c,zbl,m,Masjid Syuhada
+wsd,zg9,m,Masjid Al Mukhlisin
+11gu,122c,m,Masjid Darun Na'im
+11km,11ws,m,Masjid As-Suwailim
+ssh,78x,m,Masjid Jami' Air Tiris
+10f4,11fb,m,Masjid Al-Ubaidah LDII
+zxd,11gt,m,Masjid Raudhatul Muhibbin
+zru,11jz,m,Masjid Almh Haya Mazid Samah Thahailah Al Muthairi
+105a,10pt,m,Masjid Al-Ghaffar
+10d4,10fe,m,Masjid Shiraatal Mustaqim
+10gk,10mq,m,Masjid Baitul Ihsan
+10qv,111s,m,Masjid Al-Ihsan
+10s4,10xl,s,Mushola Nurul Huda
+11md,10hs,m,Masjid Nurul Hikmah
+10k6,117h,u,
+10hw,100m,s,Mushola Al-Furqon
+10a7,zvs,m,Masjid Jamiatusshalihin
+10gn,zrx,m,Masjid Mujahidin
+10a1,zjm,m,Masjid Abu Bakar
+1210,wui,m,Masjid An-Naas
+11za,wm1,m,Masjid Nurul Jannah
+12gb,wit,m,Masjid Darul Amal
+11si,sxb,m,Masjid Raudhatul Jannah
+11oi,sn8,m,Masjid Baitul 'Alim
+zcf,vdt,s,Musholla Ukhuwatun
+w1q,zqb,m,Masjid Nurul Amin
+wem,zk5,m,
+10ro,10h2,m,Masjid Al-Amiin
+10u9,11av,m,
+115v,zf8,m,Ar Rahmad
+1213,yz4,u,
+xcc,xgw,m,Masjid Baiturrahman
+zjw,zbc,m,Mesjid
+zn6,zfs,u,
+1210,11fj,m,Masjid Raudhatus Sholihin
+122x,101p,u,Nurul Iman
+1299,zdw,u,Nurul Hidayah
+12j2,zce,m,Masjid Ar-Rahman
+1026,tsz,u,
+zr6,vfd,m,Masjid Darussalam
+y7f,y9e,m,Mesjid Iqrar
+wn0,xhi,m,Mesjid Nurul Yakin
+12ip,10qb,u,Tsamaratul Iman
+w9m,xiy,m,Masjid Raya Kubang
+113c,vvt,u,Al-Jihad
+z51,z1d,m,Mesjid Al- Hidayah
+11dw,xe0,u,Fatimah
+126z,xb2,m,Masjid Al-Aqsa
+11fd,xqv,m,Masjid Amal Khairat
+123s,ykf,u,
+10gt,wyp,m,Masjid Al Mukmin
+10yn,wsz,u,Ar-Raudah
+11r2,yfv,m,Mesjid Asy-Syakirin
+10tm,yxt,u,
+12f6,xq3,u,
+zu7,und,m,Masjid Nurul Huda
+10t2,vcp,m,Masjid Al-Ikhlas
+106f,s04,m,Masjid Buluh Cina
+z17,u9w,m,Masjid Nurul Jannah
+zk5,qw0,m,mesjid ar-rahman
+11an,rbu,m,Masjid Baitull Jannah
+10vu,s8s,m,masjid ubudiyah;SPBU KM 2
+zc3,tdr,u,MASJID NURUL FALLAH 2
+118m,zxv,s,Mushola
+z43,s9l,m,Masjid Khairul-Anam
+zsx,sfl,m,Mesjid
+yiu,ts9,m,Masjid Taqwa
+z8y,t6i,s,Musholla Ruhul Ibadah
+z61,twt,m,Mesjid Al-ihlas
+115v,w3l,u,Masque Wahidin
+z3f,sfo,m,Masjid Al-Ikhlas
+zx8,s48,m,Masjid Baitul Ma'mur
+107d,sbq,m,mesjid al-fajar
+10vl,s5t,s,musholla griya taman anggrek
+10xq,snu,s,Musholah
+111c,ryw,m,
+10jn,w8r,m,Masjid Al-Ikhlas
+y1z,u4x,m,Masjid Gufron
+zs7,uje,s,Mushola Al-Hidayah
+xb9,u12,s,Mushola Perumahan Kalimasa Permai
+zrt,svr,m,Mesjid Ikhlas
+xi6,top,u,LAILATUL QADAR
+xjm,t45,u,Darul Hikmah
+xmp,tjf,u,Nurul Huda
+x07,t57,u,Halba
+x7c,tdn,m,Mesjid
+z1i,v08,m,Mesjid Al-Jami'ah
+12bu,x5b,m,Al-Iklas
+101a,xf7,m,Mesjid Istiqomah
+10rh,sjp,s,Mushola Al-Ikhlas
+yjg,urb,m,Masjid Tauhid
+107v,sml,m,mesjid istiqomah
+rgx,hh9,m,masjid ar rahma
+zdb,qug,u,al-huda
+10f0,s1c,m,Masjid Al-Faizin
+z8s,rin,u,
+zej,rgu,u,
+10c7,tud,m,mesjid abdurrahman bin auf
+qxo,1io,m,mesjid miftahul jannah
+yzb,vkf,m,Masjid Nur Ikhlas
+10el,rvx,u,Nur Ikhlas
+z5o,v31,m,Masjid Babul Iman
+zca,zmw,m,Masjid Al-Muhajirin
+z2x,102z,m,Masjid Amaliyah
+xon,tph,m,Mesjid Raya
+zw5,qoj,s,Surau Balenggek
+yyj,100g,m,Masjid Muslimin
+zi6,s09,m,Masjid Al-Fathul
+1175,rsr,m,Mesjid Miftahul Jannah
+10c8,wwn,m,Mesjid PTPN V
+vwh,u03,m,Masjid Raya Kubang
+ztr,r2s,u,mushalla paradise
+y7e,wk9,u,al jamiah
+10uu,wvk,u,
+rc5,ggw,m,mesjid al-hidayah teratak padang
+10lg,wna,u,
+11v0,uyk,s,Musholla Darul Jannah
+11od,rei,m,Mesjid Al Huda
+107n,ski,m,Masjid Raudha
+11xh,v2s,s,Musholla Raudhatul Muslimin
+108v,srd,s,Mushollah Ar-Rahman
+10ad,sld,m,Masjid Nurul Iman
+y7s,wk1,m,mesjid aljamiah
+zzq,snl,m,Masjid As-Shohwah
+zlc,vot,m,Masjid Nurul Fajar
+zza,tv8,m,Masjid Abu Ad Darda'
+wuu,tb5,m,Masjid Nur Alia
+ysn,u2d,u,Mushallah Ar-Rahman
+10jj,sd1,m,Masjid Nururrahman
+w7c,z1v,u,
+11mj,xma,u,Al-Azhar
+yqr,wbp,u,Muslimin
+y5f,w92,u,rumah bangkit
+wt9,xo5,m,Masjid Al-Amin
+10e6,s9i,u,Mushalla Alhamdulillah
+zv1,ypk,m,Mesjid Bandara SSK II
+zpd,tl0,m,Masjid Al-Mukhsinin
+107b,s10,m,Mesjid Buluh Cina
+q9b,wkt,m,Masjid Raya Lubuk Sakat
+ypo,t79,m,Masjid Ruhul Jadid
+yem,tfh,u,Al-Wihdah Islamic Center
+wrf,sx8,m,Masjid Haqqul Yaqin
+11ip,y2q,m,Masjid Shiratal Mustaqim
+11v8,y34,m,Mesjid Darussalam
+1292,yyq,u,Al Muqaddis
+12fx,z07,u,Quba
+12j9,ywu,u,Nurul Falah 2
+12hr,yd4,m,Masjid Istiqomah
+127a,ycp,u,Al-Munawwarah
+109q,wci,m,Mesjid Arrosyidin
+y9q,wn4,m,Mesjid Miftahul Hidayah
+y5v,x1v,m,Mesjid Thariqah Jannah
+yg9,wvv,m,Mesjid Nurul Ihsan
+y3c,x9s,m,Mesjid Al iqra'
+xp5,xv8,m,Masjid Aulia
+ydi,xv8,m,Mesjid Baiturrahman
+xy2,y4s,m,Mesjid Ar-rahman
+y5n,ylp,m,Mesjid ramatullah
+11yc,xcd,m,Masjid Nurul Yaqin Muhammadiyah
+11ye,xvn,m,Masjid Al-Ikhlas
+12aj,ylw,u,Al-Muhajirin
+11r7,xn2,m,Masjid Al-Azhar
+11m8,xsw,m,Masjid Fatimah
+12b6,xeu,u,Nurul Muhsinin
+12g1,wy5,m,Masjid Tawakkal
+123s,wz4,m,Masjid Nuruzzakirin
+ztk,wsl,m,Masjid Lillah
+113y,whr,m,Masjid Al'iman
+10tm,y6b,m,Mesjid Al-ikhlas
+zyr,sod,u,Darul Jannah
+11ze,znp,m,Masjid Al ikhwan
+11sa,zmn,u,Mushalla Amaliyah
+1235,zha,u,Mushalla Rahmatu
+10fd,1162,m,Masjid Nurul Jannah
+10j1,112a,s,Mushola Al-Ikhlas
+11y7,z1k,u,Al-Furqan
+11z6,z56,m,Masjid Al Furqon
+10zr,zp8,m,Masjid Sidratul Muntaha
+10pz,108s,m,Masjid Al-Amin
+10h3,zdu,m,Masjid Al-Fayyadh
+1185,1056,m,masjid As Salam
+12f4,zvb,m,Masjid Al-Muhajirin
+11x6,z0v,m,masjid nurul jamaah
+11sj,zrq,u,MESJID HIDAYATULLAH
+129c,ze0,u,MESJID NURUL HIDAYAH
+rsp,i8m,s,Surau Sarikatul Ubudiyah
+11jf,zx1,u,MESJID NURUL IMAN
+1201,z7e,u,
+pkl,1g8,m,Masjid Al-Muttaqin
+pch,1a3,m,Masjid Al-Ikhlas
+q4w,20q,m,Masjid Al-Amal
+xe6,10fs,u,
+rah,95f,m,Masjid Jami'atul Huda, Pulau Jambu
+rxx,aag,m,Masjid Baiturrahman
+r74,9y1,s,Mushola Amal Ikhlas
+s31,aby,s,Musholla Al Fattah 2
+rpt,9zl,s,Surau Al-Ikhlas
+rni,9qp,s,Surau Raudatul Jannah
+ri9,9t1,m,Masjid Al-Hidayah
+rxl,9zz,m,Masjid Zaid bin Arqam
+rre,9uo,m,Masjid At-Taqwa
+10wj,vkn,u,Amal Maghfirah
+113d,vvt,m,
+12jr,yte,u,Mushallah At-Tamim
+ria,9sz,m,Masjid Al-Hidayah
+r9y,9u6,m,Masjid At-Toyyibah
+r75,9y1,s,Mushola Amal Ikhlas
+rre,9uo,m,Mesjid At-Taqwa
+rxk,9zz,m,Masjid Zaid bin Arqam
+rpt,9zl,s,Surau Al-Ikhlas
+rni,9qo,s,Surau Raudatul Jannah
+10j4,u2z,m,Masjid Al-Hijrah
+rxw,aae,u,
+11m9,wzl,m,
+116p,w31,m,
+zzz,w0h,m,
+z8v,vk9,m,
+124r,yrh,u,
+10t4,vcn,m,
+10r8,vfw,m,
+10b9,tuh,u,
+ro8,i23,m,Masjid Ubudiyah
+yjv,xen,u,Mushalla
+zw0,zeu,u,Ash-Shobirin
+wjb,vqa,m,Masjid Al - Ikhlas Griya Taman Anggrek
+116q,wqc,m,Masjid Tabrani||Tabrani Mosque
+rmf,axr,m,Masjid Babussalam
+r71,amd,m,Masjid Adat Bersejarah Jami'
+r3g,aiu,m,Masjid Jami' Istiqlal
+11t3,y9s,m,Masjid Rahmatullah
+120d,ya0,u,
+10b9,12cc,m,Masjid Baiturrahman
+10ig,12fo,m,Masjid Darul Uswah
+v3w,js9,m,Masjid Al-Ikhlas
+109w,124l,m,Masjid Al-Arif
+sln,1128,m,Masjid Raya Nurul Islam
+xo4,xii,m,Masjid Muhajirin
+toi,vvk,m,
+v81,ux0,m,Masjid Al-Ghazali
+wyo,wo2,u,Mushalla Ar-Rahim
+wfr,whv,m,Masjid Madinatul Qur'an
+wsz,w05,m,Masjid Abbasiyah
+11a3,11ta,m,Masjid Al-Mukarramah
+1136,1210,m,Masjid El Medina
+10vs,12a4,m,Masjid Nurul Huda
+u4a,jdw,m,Masjid Bilal Bin Rabah
+x8f,ndt,m,Masjid Al-Muhajirin
+1007,x8g,m,Masjid Al-Ikhlas
+1200,11ko,s,Mushola SMAN 10
+122g,11kf,s,Mushola SMPN 9
+11f5,11hl,m,Masjid Nurul Iman
+11nk,11nm,m,Masjid Awaludin
+112h,11vc,s,Mushola Al-Hidayah
+12f8,1148,s,Mushola SM
+128l,1199,s,Mushola Ar-Rahman
+11oi,11hs,m,Masjid Nurul Islam
+xzf,tdi,m,
+wq0,11pg,m,Masjid Fastabiqul Khairat
+10zr,12gh,u,Mushala Nurul Ikhwan
+wi2,wqp,s,Surau Tuo
+1218,r4r,m,
+11t1,y9l,m,
+vpf,3l8,m,Masjid Al-Hikmah
+vqd,3v2,m,Masjid Al-Hikmah
+z45,wjb,m,Masjid Raya Al-Fuqon Beringin Indah
+zmb,u3q,m,
+10f6,11ff,u,
+10pz,108s,u,
+10qu,111v,u,
+10d4,10fe,u,
+120z,wui,u,
+12a7,whq,s,Mushola Nurul Hasanah
+11u9,who,m,Masjid Al-Hidayah
+vwz,sxn,m,
+10l6,td6,s,Mushola Nurul Imamah FKIP
+10pg,tea,s,Musholla Rektorat UNRI
+10i8,t6d,s,Musholla FISIP
+10ia,thn,s,Musholla FKIP
+10cw,tcu,m,Masjid Arfa'unnas
+10mu,t1k,s,Musholah
+110q,szz,s,Musholla Al Jazari
+10vz,11o7,m,Masjid Nurul Ikhlas
+11ae,107q,m,Masjid Ar-Rahman
+12ag,106p,m,Masjid Al-Firdaus
+vqc,v3p,m,Masjid SMAN Plus Propinsi Riau
+zr7,vfe,m,
+109c,vys,m,
+10nw,vyh,m,Masjid Perum Pemda
+woo,zwe,m,Masjid Al-Muhajirin
+1109,uvw,m,Masjid Al-Muchlisin
+11hd,vfe,m,Masjid Baitul Arsy
+zf1,wsc,m,Mesjid Al-Manar
+zu5,uyi,m,
+zm4,v54,m,mesjid Al muhajirin
+wp7,zez,u,
+118y,wwi,m,Masjid Al Muhajirin
+y66,x56,u,Mushalla At-Taubah
+y5u,x1v,u,
+yg6,wvt,u,
+10as,tzq,m,Masjid Al Bayyinah
+1077,tyz,u,
+105u,unb,u,
+10kg,ulk,m,Mesjid Dinas PU
+10k9,uk9,s,Mushola SMK Taruna
+10bq,u6m,m,Masjid Al-Mukminin
+104m,u7c,m,Masjid Baiturrahim
+10lh,uvg,u,Musola
+zow,wcb,u,
+zt4,x2q,u,
+12b8,y4c,m,
+11v3,vio,m,
+12g8,wis,u,
+z1s,w8x,u,
+11ra,xmx,m,Masjid Al-Azhar
+10yq,v3a,m,Masjid Yasin Al- Munatsir
+11bh,v50,u,
+1245,xo1,u,
+qh9,1he,m,Masjid Islamic Centre Kabupaten Kampar
+qci,1jb,m,Masjid Al-Hidayah
+qbu,1qa,s,Musholla MDA HR Subrantas
+qae,2cv,m,Masjid At-Taubah Bangkinang
+pr1,eg,m,Masjid Baitul Makmur Stanum
+o9e,1l7,u,
+qr8,243,m,Masjid Al-Kiram Bangkinang
+qmb,1tp,m,Masjid Raya Muhammadiyah Bangkinang
+pww,13n,u,
+q3x,2sw,u,
+q3z,2yh,u,
+pud,2fe,s,Musholla STIE
+qty,a2z,u,
+qm3,9vs,u,
+rkt,3s0,u,
+qlm,24b,u,
+rp1,4x1,u,
+rdx,4zb,u,
+qur,2pz,s,Mushollah Mualimin Bangkinang
+qhy,1uv,u,
+zoz,t3w,m,Mesjid Baitulmesjid
+x2h,t03,u,
+xa7,t1q,u,
+pye,245,m,Masojik Dopan ESEMPE DUO
+y11,zhb,u,
+y3d,zm6,u,
+xyh,zf4,u,
+yhp,z2t,u,
+yy4,t0o,m,mesjid hidayah
+zg0,v9p,m,Mesjid Al-Mutmainnah
+yv9,uf6,s,Musholla Nurhasanah
+zef,te9,m,Al-Munadzirin
+11gw,rwp,s,musholla
+yn7,tp0,m,Masjid Baiturrahman
+z05,tl1,m,
+105e,v5s,m,
+11ye,xcc,m,
+12b6,xeu,u,
+xtd,toe,u,Mushalla
+zkr,wbs,s,Musholla
+zs1,u3y,m,Masjid Al-Fitrah
+zaa,roe,m,Masjid Bani Ali Al-Izhar||Bani Ali Al-Izhar Mosque
+11rd,zbd,m,Mesjid Raya Nurussalam
+zik,v1s,m,Masjid Bundar
+xst,uar,s,Musholla Al-Madani
+zj9,r9e,m,Masjid Nurul Huda Mustamindo
+11em,rzw,m,mesjid al karim
+zr3,tu7,m,Masjid At-Tin
+xh4,ztm,u,
+ygj,t78,u,Baiturrahim
+ys4,vuu,m,Masjid Asy-Syuhada
+vtz,x40,s,Musholla SMA
+104i,z5f,m,Masjid Al-Ikhlas
+zzi,snk,m,Masjid As-Shohwah
+rqi,5pa,s,Surau Al-ikhlas
+ym4,vsy,m,Masjid Arafah
+z5h,vzc,u,
+116w,vd0,u,
+x1v,10kf,u,
+zya,rey,m,Mesjid Al-Jami'ah UIN SUSKA Riau
+z7p,ref,m,Al-Munazirin
+yme,s0g,u,
+y6t,s7q,u,
+xxz,sh6,u,
+qy9,9uc,u,
+qsp,9rk,u,Masojik Jodoh tompek bacewek wang nyosowan
+qsj,2gv,m,Masjid Istiqomah||MASJID ISTIQOMAH
+zxe,sa0,m,Masjid
+rv2,8ri,m,
+pqj,2ff,m,
+q21,1tr,m,Masjid Babussalam
+q1c,1oh,m,
+zpc,tkz,m,Masjid Al-Mukhsinin
+107b,sc1,m,mesjid al fajar
+106y,s10,m,Mesjid Darul Hikmah
+117x,sba,m,Mesjid al-'adli
+zza,tv8,m,
+10gt,sfy,m,Masjid Alhamdulillah
+yft,yom,m,Mesjid An-Naba
+y5m,ylq,m,Masjid Rahmatullah
+11l3,tj3,m,Mesjid Darel Mutsaqoffin
+12hp,yd4,m,Masjid Istiqomah
+10va,s86,m,
+122p,11nx,m,Masjid Uswatun Hasanah
+ysf,wq1,m,Mesjid Raudhatul Jannah
+107r,smj,m,Masjid Al-Istiqomah
+zys,sod,m,Masjid Darul Jannah
+x3b,tmy,u,An Nur
+yxv,sj6,m,MASJID
+xsj,vw8,m,Masjid Al-Muhajirin
+10ma,uoq,m,
+y95,w9r,m,Masjid Al-Jihat
+yjh,wky,s,Musholla Nurul Yaqin
+z5c,v2v,m,Mesjid Purwodadi
+xqp,10ba,m,Masjid Rahmatullah
+wwj,10zx,m,Masjid AL-HIKMAH
+wy5,seq,u,Mushalla Baiturrahman
+x41,seg,m,Masjid Uswatun Hasanah
+z8q,u0i,s,Musholla Babul Kahirat
+z6y,xnr,u,
+yu8,xvx,u,
+xop,x84,m,Masjid Nurul Hidayah
+10w8,wfm,m,Masjid Ihsan
+xe6,10fs,m,

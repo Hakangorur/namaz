@@ -1,0 +1,4 @@
+cmv,ahj,m,Mezquita La Jota|مسجد قباء
+dib,83u,m,Mezquita Abi Bakr
+ccf,9iq,m,Mezquita Umar Ibn Khattab|مسجد عمر ابن الخطاب
+b3v,a6s,m,Mezquita

@@ -1,0 +1,73 @@
+668,mgx,m,مسجد سید الشهدا
+51d,lzb,u,
+jcw,62u,u,
+n16,4uv,m,مسجد طفلان مسلم
+or0,3ns,u,
+n1l,4nw,u,
+vxr,rss,u,
+kcs,3tp,u,
+lxs,3w2,u,
+lrt,2dw,m,مسجد امام رضا||Imam Reza mosque
+koq,2ux,m,مسجد امام محمد باقر||Imam Mohammad Bagher mosque
+ktc,36z,m,مسجد امیر المؤمنین
+hop,8m4,m,نمازخانه عمومی
+m3m,4yp,u,زیارتگاه عباسعلی||AbasAli
+mhh,97e,m,مسجد فروزی
+lzu,1wm,m,نمازخانه
+ir6,8hu,m,مسجد||Mosque
+lfr,2s7,m,
+m1z,9d4,m,نمازخانه
+nkm,423,m,مسجد ابوالفضل||Abulfazl Mosque
+nd8,4kw,u,تکیه ابوالفضل
+mzw,61j,m,مسجد امام زمان||Emam Zaman Mosque
+obd,30j,m,نمازخانه
+n2k,5dr,m,حسینیه ثارالله
+ml5,2vf,m,مسجد امام حسین ع
+5li,m72,m,مسجد الرضا(ع)||Mosque
+l1z,amu,m,مسجد ابوالفضل||Abolfazl Mosque
+lzc,9se,u,نمازخانه
+fsi,10la,m,مسجد ابوالفضل
+mtu,60d,m,مسجد آیت الله
+n0y,68p,m,مسجد کربلایی صادق
+mum,62w,m,مسجد گنج
+mwo,67g,m,مسجد پامنار||Pamenar Mosque
+lw1,5lm,m,مسجد طالبی||Talebi mosque
+mhm,6hw,u,صفه عزاخانه
+mio,5sn,u,تکیه گلبازخان
+l1p,a4d,m,مسجد چهاردده معصوم
+mme,809,u,
+lqn,6w6,u,نمازخانه
+5i4,mli,m,مسجد حضرت ابوالفضل
+6hn,cnt,m,مسجد جامع
+ng5,2zv,m,مسجد
+nvm,2k6,m,مسجد بقیةالله (عج)
+jun,7w3,m,مسجد دانشگاه شهید باهنر
+jun,7w3,m,مسجد امام باقر ع||Imam Bagher Mosque
+a1v,d57,m,مسجد امام علی
+a1v,d57,m,
+mat,5xy,m,مسجد آقا غلامعلی||Agha Gholam Ali Mosque
+mkx,6ir,m,مسجد جامع کرمان||Jameh Mosque of Kerman
+ml6,2vg,u,Emam Hasan
+9y7,cym,m,نمازخانه
+mkc,9yk,u,حسینیه شهدا
+kfu,4kh,m,مسجد امام سجاد||Imam Sajjad Mosque
+kz2,7z5,u,
+ml7,623,m,مسجد حاج آقا علی (چهل ستون)||Haj Agha Ali Mosque (Chehel Sotun)
+mje,606,m,مسجد امام صادق||Imam Sadegh mosque
+mg7,6af,m,مسجد وکیل||Vakil Mosque
+npn,2cz,m,مسجد امام علی
+n15,23y,m,مسجد خاتم الانبیا
+jgt,2sg,u,نمازخانه
+k2t,2b9,m,مسجد امام جعفر صادق||Imam Jafar Sadiq Mosque
+itj,5zn,m,مسجد||Mosque
+mho,9yq,m,مسجد صاحب الزمان||Saheb al Zaman Mosque
+nt8,3dv,m,مسجد الائمه||Al Aeme Mosque
+lu9,67f,m,مسجد قائم||Qaem Mosque
+mge,62i,m,مسجد گنجعلیخان||Ganjali Khan Mosque
+js5,2kv,m,مسجد حضرت ابراهیم
+l66,al8,m,
+l66,als,m,مسجد جامع سراسیاب فرسنگی
+l6i,al9,m,
+l6g,al2,m,
+l63,amd,m,
+m89,cl6,u,

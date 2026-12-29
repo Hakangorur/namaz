@@ -1,0 +1,245 @@
+51h,nxb,u,
+650,mgm,u,
+853,gwt,u,
+h2z,lwe,u,
+gnq,mbr,u,
+evu,k2t,u,
+9oj,sct,u,
+aid,sxh,u,
+a4v,t15,u,
+a3r,sk9,u,
+fuf,e40,u,
+j4l,dgl,u,
+gam,f49,u,
+zlv,2c4,u,
+zg3,xj,m,مسجد مدينة مصعب بن عمير الجامعية
+mjj,uxu,u,
+mhb,ug5,u,
+3wo,n0m,u,
+3n2,mzo,u,
+3i9,n0p,u,
+4iy,n1z,u,
+t5k,6qe,u,
+sh7,678,u,
+msk,2t6,u,
+n25,35j,u,
+y1e,95,m,مسجد بلال بن رباح
+ax1,5c1,u,
+8kw,6po,u,
+jyf,10m0,u,
+pya,lif,u,
+qb1,l4x,u,
+plo,n4k,u,
+pmj,no3,u,
+t4c,sky,u,
+euf,ju2,u,
+mma,uq1,u,
+i2t,1q8,m,
+1124,6ew,m,مسجد مجمع ساريا
+otk,qvj,m,
+p1s,phs,u,
+c45,3kz,m,
+jy0,58q,m,
+ga6,2sx,m,
+129b,5qh,m,
+129x,634,m,مسجد الفاروق
+121l,655,m,
+11zk,6ba,m,
+v5c,hrh,m,
+yha,chj,m,
+11pz,741,m,
+11ln,5rf,m,
+11u3,4vp,m,
+11t3,538,m,
+11n6,5cp,m,
+10rd,58j,m,
+10xg,53g,m,
+1143,58m,m,
+11a2,51c,m,
+11af,567,m,
+10pa,50e,m,
+10rg,4a7,m,
+10po,4h3,m,
+10zx,4am,m,
+112v,4j5,m,
+11dj,4qb,m,
+11l7,4ie,m,مسجد ابو بكر الصديق
+11zi,5br,m,مسجد الصحابة
+11p3,65b,m,
+11iq,6y6,m,
+11ps,6nc,m,
+11s4,6so,m,
+123x,6z9,m,
+124a,6iv,m,
+1228,6oy,m,
+11yb,6mz,m,
+zy2,3c5,u,
+zhv,3j7,u,
+116w,7ko,u,
+deb,fig,m,
+dsm,frp,m,
+6u0,20n,m,
+839,3yi,m,
+a54,1sm,m,
+c8o,cy,m,
+6cx,100c,m,
+74c,10ss,m,
+68p,w1e,m,
+6hk,vvw,m,
+11ro,at8,m,مسجد الابحاث البيطرية
+z5b,et,m,مسجد الخليل
+w4k,f9,m,مسجد عبد الله السجاء
+uk9,p6,m,مسجد تبن
+ur0,e6,m,مسجد الهداية
+zmh,86,m,مسجد النور - الكلاكلة صنقعت
+ytn,144,m,مسجد الجمارك
+zbx,1rt,m,مسجد الاندلس م 6 الجديد
+11mj,4cv,m,مسجد الطريقة التجانية
+11k9,3q3,m,مسجد خالد بن الوليد
+11i0,3ia,m,مسجد الصحابة
+126t,438,m,مسجد الاهري مربع 23
+11yp,5l4,m,مسجد الرحمة
+yyv,3hv,m,مسجد الاندلس مربع 7
+11v0,4ax,m,مسجد
+119b,49d,m,مسجد بلال ابن رباح
+10p2,43x,u,
+10zk,4ra,m,مسجد النور المنصورة مربع3
+v6u,h2r,u,
+p9l,i1g,u,
+ohh,g38,u,
+hhd,128t,u,
+zk2,2n0,u,
+1065,320,u,
+zmv,314,u,
+110w,38h,u,
+10vo,3by,u,
+10pq,3aw,u,
+104b,2qg,u,
+10ij,26x,u,
+10co,30d,u,
+zz5,31q,u,
+ydm,368,m,
+ybq,3gj,m,
+z5f,3hq,m,
+zmy,3ci,u,
+zbf,3cq,m,
+zaf,3j3,m,
+zgh,2w8,u,
+zox,2sl,u,
+zz6,2jw,u,
+zsv,2lv,u,
+zx1,2qq,u,
+1000,2qr,u,
+zv5,3hz,u,
+107u,3ix,u,
+k6t,3wy,u,
+jpn,48k,u,
+jy0,45o,u,
+jqa,5gs,u,
+jrb,5or,u,
+k5j,5mb,u,
+k9d,57q,u,
+k83,4dh,u,
+jsv,4ix,u,
+jud,504,u,
+k4x,504,u,
+k95,4u9,u,
+q4h,5kw,u,
+10nw,6a8,u,
+10ss,co4,m,
+12i7,hny,m,
+11f7,5u3,u,
+11f4,5tk,u,
+zmt,3cl,m,
+xcj,eu,u,
+10tv,3gr,m,
+104c,2qf,m,
+10pg,3al,m,
+10pd,3ax,m,
+iq2,1bo,u,
+lq4,2fa,m,AL- Filab South Mosque
+wwl,32g,m,AL- Amal Mosque
+m27,2h6,m,AL-Filab Mosque
+mcu,2lm,m,Masrah Vllage Mosque
+mcr,355,m,
+msk,2t6,m,Ibad AL - Rahman Mosque
+n26,35e,m,
+nlg,2ro,m,مسجد ود بلول العتيق||Masjid Wad Balool Ateeg
+nm6,2cv,m,مسجد ابو دروس||Masjid Abu Darous
+o34,2if,m,مسجد غمار||Masjed Gammar
+ofk,2jv,m,مسجد بلال بن رباح||Bilal ibn Rabah Mosque
+okn,2f8,m,
+hbs,1x0,u,
+oym,3fr,m,مسجد الخيرشكرالله||Masgid AL- Khair Shukr Allah
+ouj,3ri,m,
+p48,3pc,m,مسجد شكرالله العتيق||Masjid Shukr AL-Ateeq
+njf,32z,m,مسجد اللدية الجديد||Masjid AL- lidiya New
+nw3,354,m,مسجد ود بلول الشرقي||Masjid Wad Baloul East
+pdj,20e,m,
+q4x,260,m,مسجد بر الوالدين||Masjid Birr AL - Walidayn
+qrp,15a,m,مسجد حاج احمد||Masjid Haj Ahmed
+q7d,1c9,m,مسجد تريعه البجه العتيق||Masjid Turiat AL- Baja AL-Atiq
+q5m,1s7,m,
+omr,3zi,m,مسجد الوالدين||Masjid AL-Walidayn
+ocw,3qh,m,مسجد السلمانية شرق||Masjid ALSalmaniya East
+oox,3mt,m,مسجد امتداد السليمانية شرق||Masjied Imtidad AL-Salmaniya East
+jrt,1sq,m,مسجد طيبة||Masjid Taybah
+jig,1p1,m,مسجد السلام||Masjid ALSalam
+q2g,2k2,m,
+sch,1no,m,مسجد النور||AL- Noor Mosque
+rzr,1zc,m,مسجد بشير الجعلى||Masjid Basheer AL- Jaali
+rvw,23w,m,مسجد طيبة الحسناب||Masjid Taiba AL-Hasanab
+rv9,1jw,m,
+yfl,3jg,m,
+11pj,43o,m,
+zy6,3cb,m,
+zhr,3j6,m,
+r7h,1x1,m,AL- Khashieen Islamic Mosque|مسجد الخاشعين الاسلامى
+116w,7kp,m,
+11k8,6d7,m,
+12gj,lae,u,
+12e0,la1,u,
+12e1,lbt,u,
+zxv,fio,u,
+10c5,eiu,u,
+12c0,eup,u,
+x9d,pq3,m,Wad Badr Mosque
+1130,40,m,مسجد الصحابة||Sahaba Mosque
+10b8,2op,u,
+10rh,2y1,u,
+110r,38s,u,
+12ip,4ao,m,مسجد وخلاوي الشيخ الجيلي
+123f,4ju,u,
+122c,4ty,u,
+12iv,74j,u,
+xj4,3m,u,
+ys7,ox,u,
+yfp,v6,u,
+ysn,1ba,u,
+yqb,122,u,
+zn1,1os,u,
+12gw,baz,u,
+xql,cs,u,
+y1e,95,u,
+unc,1w,u,
+v15,t8,u,
+rzv,2ax,u,
+s6u,1yb,u,
+rs7,14m,u,
+i11,k9,m,
+i6u,u5,m,
+hxp,uc,m,
+gwh,22p,m,
+11b2,6t6,u,
+11df,6zb,m,مسجد المدينة الخيرية
+11iz,6p3,m,مسجد العقلي
+11kj,6cx,m,Masjid
+ufz,io,m,مسجد التقوى (مسجد السوري)
+ubu,113,m,مسجد الوالدين (الشقيلاب النوذجية)
+11d2,5v,m,مسجد ود عمارة
+10yw,gz,m,مسجد الصفاء
+1092,7g,m,مسجد الصحابة
+1062,l9,m,مسجد عثمان بن عفان
+ztf,qt,m,مسجد الاندلس مربع 3
+zu5,k6,m,مسجد الاندلس مربع 2
+zme,7x,m,مسجد النور

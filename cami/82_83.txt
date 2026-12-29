@@ -1,0 +1,83 @@
+kpq,o0m,m,Beşağıl köyü camii
+zws,c64,m,
+zrt,b9x,m,
+zsl,a5u,m,
+ywr,98a,m,
+xl3,90r,m,
+10yg,urc,m,
+dzx,p6v,m,Orta Mahalle Camii
+ruk,e7i,m,Aksu Mahallesi Camii
+zj2,eew,m,
+zpn,ccg,m,
+11p4,5eg,m,
+10sa,20p,m,Kemalpaşa Sonbaylar Mahalle Cami
+104z,26g,m,
+10eq,2nn,m,
+nmv,8ld,m,Murgul Erenköy Köyü Camii
+11a9,wx7,m,Maralköy Camii
+zoi,ugu,m,
+jgk,11zu,m,
+meo,78d,m,
+mvg,8e6,m,
+ohp,g4y,m,
+s8b,dda,m,İç Kale Camiİ
+sar,dxy,m,Yeniyol Mahallesi Camii
+skn,ee0,m,
+sep,ej6,m,
+tl3,9sw,m,
+ubx,8rs,m,
+xom,ci7,m,
+10g6,ec4,m,
+zir,8w8,m,
+1071,8r3,m,
+109p,4pm,m,
+10la,ckc,m,
+nyi,kl0,m,
+9c4,yr7,m,
+ocx,mhp,m,
+pl1,lu9,m,
+t04,yq,m,
+q2l,mi1,m,
+qs7,mnm,m,
+he6,ma4,u,
+do9,q3f,m,
+ll5,51x,m,
+eqh,snn,m,
+ev3,10f0,u,
+s9x,97r,m,Elmalı Merkez Camii
+t1k,8nr,m,Düzköy Köyü Camii
+yke,d8o,u,
+y3a,ah9,m,Güreşen Köyü Kurşunlu Mahallesi Camii
+113g,201,m,
+1216,2fz,m,Kemalpaşa Camii
+ykn,gpc,m,
+ygp,f0w,m,
+uw8,ih6,m,
+dzs,orh,m,Artvin Merkez Camii
+h2p,sfe,m,
+lp5,ikd,m,
+o28,jfi,m,
+pbw,iqj,m,
+dsj,oi5,m,Halitpaşa Cami
+ys9,ax2,m,Güreşen Köyü Camii
+sm2,a8a,m,
+jfk,5t3,m,
+iiv,ljm,m,Ormanlı Köyü Uzundere Mahallesi Merkez Camii
+e6t,poz,m,Salih Bey Camii
+g6w,svy,m,
+n0d,9pt,m,
+ve5,gf,m,
+dv6,o5y,m,
+dm8,oc8,m,
+g1h,3rw,m,
+96e,rch,m,
+7q8,mrq,m,
+jbu,ltq,m,
+eck,ntu,m,Yeni Mahalle Merkez Cami
+grt,rbv,m,
+lm2,i9v,m,
+mo7,g5u,m,
+q34,c0m,m,
+lji,4wy,m,
+10wt,g8b,m,Muratlı Camii
+rz7,dmo,m,Borçka Merkez Camii

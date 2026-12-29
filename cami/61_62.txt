@@ -1,0 +1,74 @@
+uns,9e7,u,منزل الحاج عبدالله عبداللا
+zc6,jna,m,مسجد أبو قرع
+j1j,1ba,u,
+sa1,s8y,m,المسجد الكبير بقرية دروة
+12y,c48,u,
+26h,bjt,u,
+9n4,7nj,u,
+1064,b8y,u,
+f8d,s9i,m,Abou Bakr El-Sedeek Mosque
+7mh,5af,m,مسجد بلال ابن رباح
+7ka,5ee,u,
+7o0,5gq,u,
+7jd,5hp,m,المسجد البحري
+789,5jf,u,
+7dy,5hv,m,المسجد القبلي
+7od,5s2,m,مسجد عمر بن عبدالعزيز
+3dn,gmp,u,
+zzu,11t9,u,
+um2,9ey,m,مسجد التوحيد
+tks,zh4,m,Al-Noor Mosque
+tfy,1025,m,مجمع البستان الإسلامي||Al-Bustan Mosque
+thd,1077,m,مسجد الواحد||Al-Wahed Mosque
+t9h,zc9,m,مسجد المهدي||Al-Mahdy Mosque
+sv8,zf6,m,مسجد الدعوة الاسلامية||Al-Daawa Al-Islameya Mosque
+tip,yxz,m,Belaal Mosque
+tb3,z3d,m,مسجد عوض الله||Awadallah Mosque
+tlc,z4s,u,
+df2,10d2,m,مسجد ومجمع المصطفى
+df0,108b,m,مسجد الانوار المحمدية
+dda,10cr,m,مسجد الخطاطبة
+dbe,108r,m,مسجد السناجرة
+dec,1069,m,( مسجد الشوادفية ( ولا تجوز فيه الصلاة لأن به قبر
+dby,zy8,m,مسجد المدينة
+d5z,108b,m,مسجد ابو بكر الصديق
+d7u,10ck,u,الجمعية الشرعية
+dc4,10g7,u,الجمعية الشرعية
+ix4,kug,m,مسجد القدس
+t2q,zf3,u,مجمع الايمان||Mogmaa Al-Eman
+6mx,118x,m,مسجد هندسة
+7fm,11pb,m,||Mosque of the Martyr Ahmed Abu Ahmed
+4vk,fu,m,مسجد سيف||Seif Mosque
+yv9,6qr,m,
+atu,8bk,m,مسجد عباد الرحمَن
+anx,70i,m,مسجد دعوة الحق
+aqu,76m,u,
+agk,6gl,m,
+aee,7wj,m,مسجد السماحي
+ad5,821,m,مسجد العليمي
+ajk,83x,m,المسجد البحري
+6ou,11w0,m,جامع الفتح||Al-Fath Mosque
+10my,f2s,m,مسجد السلام
+10ue,f5u,m,مسجد على بن ابى طالب
+11xn,s6r,m,مسجد المتولي
+11uj,s3a,m,جامع أبو الوفا
+od7,zq,m,مسجد الهادي
+og2,wt,m,مسجد الصمد
+ohw,sb,m,مسجد العزيز
+ovr,9mf,u,
+p30,9p8,u,
+1i4,uxv,u,
+1ge,uqa,u,
+783,wwe,u,
+77t,wkl,u,
+crq,y6e,u,
+cht,xw2,u,
+n3r,3c,m,مسجد الدماطي||Al-Damaty Mosque
+mbf,12,u,المنشاوي
+imx,l0m,m,مسجد النور
+ina,le9,m,مسجد الحمادى
+ifs,l5q,m,مسجد السلام
+hgf,ztd,m,الجامع الشرقي
+he1,zp6,m,مسجد ابوبكرالصديق
+hi5,zmk,m,المسجد الكبير
+i5m,n0t,m,مسجد الحاجة منى||Masjid Elhaga Mona

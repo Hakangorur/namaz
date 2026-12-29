@@ -1,0 +1,11 @@
+jx4,rw,u,
+hb8,kri,m,Masjid DusunV Pelawe
+j8a,npq,m,Masjid Desa Pelawe
+gzu,l8m,s,Mushola
+hhn,lbb,m,Masjid
+v43,ert,m,Masjid Ruhul Mukminin
+jx0,rz,m,
+e76,3ui,m,Masjid Almuhajirin Darussalam
+itk,3u3,m,Masjid Al-Ikhlas
+hz8,462,m,Masjid Al-Muhajirin
+jwt,rq,m,Masjid Agung Darussalam

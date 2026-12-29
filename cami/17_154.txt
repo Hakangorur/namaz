@@ -1,0 +1,64 @@
+h66,297,m,Town Jumua Masjid & Hidayathul Anam Madrasa
+n1r,tqr,u,
+e22,10a2,m,Rahmat Juma Masjid
+ef0,zub,u,
+z6o,omh,m,Vembadi Mosque
+z7o,ohc,m,Syed Suleiman Pirjade Mosque
+10aa,7i2,u,muhideen muslim jamaath
+ijw,zvs,u,
+7zg,4w,m,Markaz Masjid
+xfc,kob,m,Jamia Masjid and Islamic Center
+btq,5e8,m,Thottumukku Mosque
+acv,5mn,m,Vinobanikethan Jumua Masjid
+aqu,3do,m,Muhiyudheen Masjid Mannoorkonam
+55v,7vz,m,Juma Masjid
+4hy,7hc,m,Juma Masjid Kallod
+42i,7aa,m,Pezhummoodu Central Masjid
+5ez,83k,m,Kuttichal Masjid
+was,2yu,u,
+gut,sy4,u,Dana palli vasal
+2b6,36f,m,padavancode juma masjid
+r6,6e4,m,Kattakkada Town Masjid
+y7,11i,m,Juma Masjid, Pallimukku, Peyad
+xqv,yn5,u,
+uc1,3tk,m,Shaikh Muhiyudeen Masjid
+12b,1ef,m,Juma Masjid
+fv,4sr,u,
+dcw,k0,u,
+c2q,58,u,
+c1o,23p,m,Vanchuvam Juma Masjid
+niq,jl,u,nettikunnu muslim jamaath
+cau,60j,m,Chennanpara Masjid
+b5x,48l,m,Al Rifa Sunni Jamia Masjid
+acv,5mm,m,Vinobanikethan Juma Masjid
+6b2,2fp,u,
+46,58s,m,
+d5k,6lw,m,Town Masjid
+7zg,4u,u,
+p9,9rg,m,Juma Masjid, Poozhanadu
+vmo,46n,u,Kulathupuzha Muslim Jamath
+bhm,52e,m,iruthalamoola masjid
+b9v,4hj,m,Tholicode Jumua Masjid
+bb9,1ot,m,
+h4w,2w4,m,Town Juma Masjid and Hidayatul Anam Madrasa
+uk,66s,m,Kattakkada Jumua Masjid
+b82,48i,m,Tholicode Town Masjid
+bhq,4oq,m,Pulimood Mosque
+bgq,443,m,Mosque Thevampara
+bzg,3ys,m,Thevampara Maoque
+c81,3xo,m,Thevampara Muslim Jamath Noorul Islam Masjid
+can,4tt,m,Sharaful Islam Masjid
+btv,5e1,m,Thottumukku Juma Masjid
+b7s,4zx,m,Chittikonam Mosque
+ip0,4hf,m,Edavam Juma Masjid
+jfa,5ef,m,Idinjar Muhiyudheen Masjid
+n0w,ue,u,Salafi Jumua Musjid, Kollayil
+hur,3y6,u,Muhiyeedhin Masjit
+hdd,3om,u,Puthanpalli Muslim Jama Ath
+gna,4et,u,Daivapura Muslim Jama Ath
+fxm,4tb,u,Manja Paara Muslim Jama Ath
+gcu,51r,u,Town Muslim Jama Ath
+hit,49s,u,Chittoor Muslim Jama Ath
+b4k,1n0,m,Sharaful Islam Town Madrasa & Masjid
+bdt,1mj,u,
+10m2,jhs,m,Sulaiman Nabi Jumma Masjid

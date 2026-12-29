@@ -1,0 +1,104 @@
+fyk,nes,m,Masjid Nurul Iman||Nurul Iman Mosque
+tv,j5t,u,Islamic Center Menggala
+fu4,nz9,m,Masjid Al-Hidayah||Al-Hidayah Mosque
+f6s,nkn,m,Masjid Nurul Huda
+gpx,h7e,m,Masjid Miftahul Jannah
+bdh,de0,m,Masjid Raudhatul Qulub
+k8g,6wc,m,Masjid Khoirul Iman
+jb1,6qf,m,Masjid Sirojul Huda
+dkj,sdg,m,Masjid Taqwa
+jad,apf,m,Masjid al-Hikmah
+fnl,cac,m,Masjid al-Hikmah
+g7s,hi4,u,
+gh3,h91,u,
+gro,iar,u,
+g8p,muo,u,
+ht5,mqz,u,
+f9z,nsw,m,
+fd3,jwo,u,
+gj4,l5p,m,
+flm,lkd,m,
+fn3,rqa,m,
+g23,tsq,m,
+gcb,vrx,m,
+glb,w5m,m,
+h59,vzw,m,
+i9o,v3m,m,
+iwc,w6u,m,
+is5,xv5,m,
+gpr,yti,m,
+hcr,z18,m,
+fgq,z8c,m,
+jxf,10kr,m,
+o0j,11la,m,
+oot,vu8,m,
+el5,h7i,m,
+fsq,hmv,m,
+wae,ca4,m,Masjid al-Hikmah
+byb,o7t,u,
+gmb,hvq,u,
+gg1,eh8,u,
+d9v,hb6,u,
+b9z,g0r,u,
+9pg,hvp,u,
+10nu,aqq,u,
+fy2,m9s,u,
+j5v,fk5,u,
+j1s,h30,u,
+i7r,i19,u,
+pmn,1201,u,
+ohk,ydd,u,
+tx,j5u,m,
+nxo,t82,u,
+kdy,nwx,u,
+gdd,tuv,u,
+knz,xxz,u,
+a7h,fyj,u,
+9v7,hhy,u,
+ris,smu,u,
+g15,me5,m,
+ffm,kzy,m,
+i7x,it1,u,
+ihp,8i6,m,Masjid Agung Mulya Jaya
+c0,gvs,s,Mushola Al Mas'Ud
+lx,i83,m,
+rwd,584,u,
+lnf,698,u,Musola
+yzx,zke,u,
+115f,10rs,u,Baitul muttaqin
+f6r,nkm,m,
+123z,y0u,u,
+gpu,h7c,m,
+gc3,h1w,u,
+gl4,l29,u,
+gib,mst,u,
+fyi,net,u,
+g2w,h6m,u,
+ghv,l0f,u,
+g83,l62,u,
+gha,mqg,u,
+glu,n3v,u,
+grf,naw,u,
+fov,lun,u,
+gt5,hr7,u,
+gpx,g5r,u,
+gm1,gxp,u,
+hqt,lxj,u,
+iop,lxq,u,
+jzs,m4v,u,
+gjl,eyb,u,
+ge2,emm,u,
+fiw,ic7,u,
+f04,j4m,u,
+jwq,6vs,m,Masjid Darussalam
+jnp,6po,m,Masjid LDII
+jxm,6yw,u,Musola
+k5d,76x,u,Musola
+kc6,71l,u,Musola
+kat,783,u,Musola
+j69,67t,u,Musola
+jvn,6kh,u,Musola
+k08,6ux,u,Musola
+kaj,6to,u,Musola
+k0g,78s,u,Musola
+jqo,6qi,u,Musola

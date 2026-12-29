@@ -1,0 +1,52 @@
+6qi,lrk,m,Hasanoba Cami
+257,dfu,m,
+230,de6,m,
+3di,adt,m,Uzunkuyu Mahallesi Göztepe Camii
+9d8,ais,m,Küçükaşlama Mahallesi Camii
+zqe,ocr,m,Yenikent Mahallesi Camii
+1006,8yp,m,Yağlıbayat Mahallesi Camii
+tes,gtk,m,Beşağıl Mahallesi Camii
+tqo,fku,m,Yenikuyu Camii
+akn,ogx,m,Hotamış Mahallesi Şabanlı Camii
+hxo,4de,m,Karatay Belediyesi Termal Tesisleri Camii
+h4l,3dt,m,İsmil Mahallesi Uygulama Takva Cami
+dr0,elf,m,Sazlıpınar Mahallesi Camii
+1g4,lns,m,Karakışla Mahallesi Camii
+76,sbf,m,Yenikuyu Mahallesi Camii
+2p8,zbt,m,Sandıklı Mahallesi Samuk Yaylası Camiİ
+4g8,p5a,m,İslik Mahallesi Yeni Camii
+ave,or4,m,Hotamış Mahallesi Hakkı Hoca Camii
+bgo,yca,m,Yeniceoba Camii
+h4v,xeg,m,Böğürcük Yayla Camii
+hbb,o8k,m,Yelekli Yaylası Camii
+fzm,lf4,m,Akçayazı Mahallesi Derbent Yukarı Cami
+fco,js2,m,Akçayazı Mahallesi Camii
+hen,icl,m,Akçayazı Mahallesi Yeniyayla Cami
+m27,moz,m,Fevzi Paşa Mahallesi Demiryalı Cami
+m8x,ikw,m,Akçayazı Mahallesi Kuzukuyusu Camii
+tu4,fkb,m,Coka Camii
+sx7,fy5,m,Yenikuyu Camii
+t95,12a3,m,Çingir Yaylası Cami
+w4q,mik,m,Beşağıl Mahallesi Yellikuyu Cami
+12dr,jfg,m,Akörenkışla Mahallesi Eğrikuyu Camii
+zme,jhk,m,Akörenkışla Mahallesi Hoyuk Cami
+xrc,dij,m,Ağsaklı Mahallesi Camii
+4pb,p8n,m,İslik Mahallesi Camii
+7y7,i3y,m,Ortaoba Mahallesi Camii
+73h,g7j,m,Kayacık Mahallesi Camii
+5ta,aiz,m,Uzunkuyu Mahallesi Feriz Camii
+3be,axk,m,Uzunkuyu Camii
+6gc,7f9,m,Sürgüç Mahallesi Camii
+8td,2cc,m,Türkmenkarahüyük Mahallesi Camii
+gqx,3dr,m,İsmil Mahallesi Büyük Cami
+gyj,306,m,İsmil Çeşmeli Camii
+h0l,3mc,m,İsmil Mahallesi Gölbaşı Camii
+go5,3py,m,İsmil Mahallesi Tekke Cami
+gm3,33i,m,İsmil Mahallesi Yeşil Camii
+atr,onz,m,Hotamış Mahallesi Taşpınar Camii
+b7f,oyw,m,Hotamış Mahallesi Abdülkadir Geylani Camii
+axl,ob8,m,Hotamış Mahallesi Bilali Habeşi Camii
+gid,3dt,m,İsmil Mahallesi Hacı Gani Camii
+dz6,zzt,m,Apak Yaylası Camii
+u9,5wn,m,Adakale Mahallesi Camii
+bd0,aeq,m,Büyükaşlama Camii

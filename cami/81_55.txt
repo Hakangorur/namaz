@@ -1,0 +1,52 @@
+11qa,2kf,m,Saffet Konmaz Camii
+11sm,3ws,m,Camii
+bsj,c6k,m,Saraylar Mermer Camii
+11gf,kv,m,Armağan Camii
+11sb,7vg,s,Özcanlar Köfte Mescidi
+11sc,774,m,Seyitler Camii
+11se,775,m,
+g6,v4t,m,Ballıpınar Camii
+oy,q7u,m,Ormanlı Köyü Camii
+h6,f3a,m,İlhan Camii
+8z7,fum,m,Asmalı Camii
+80r,cn7,m,Topağaç Camii
+67o,7kf,m,Gündoğdu Merkez Camii
+116g,2iy,m,Selimiye Camii
+6m6,48c,m,Marmara Merkez Camii
+8zu,2s4,m,Çınarlı Köyü Camii
+116f,fa,m,Haci Sabri Cami
+11jc,zy,m,Bahçelievler Camii
+10wh,2s,m,Yeni Kamil Ağa Camii
+gh,lh5,m,Turan Camii
+11lz,6aw,m,Gazi Süleyman Paşa Camii
+10ki,yi9,m,Durak Camii
+10vf,10v,m,Eski Camii||Eski Mosque
+116p,r4,m,Cami
+11cg,2h,m,Çınarlı Yeni Cami
+10v9,197,m,Rüstem Paşa Camii||Rüstem Paşa Mosque
+11cl,20f,m,Cami
+11d7,1pq,m,Cami
+1143,1ht,m,Soğukkuyu Camii
+1148,396,m,Cami
+11f3,48n,m,Osmanlı Can Cami
+11g2,509,m,Gazi Murat Bey Cami
+10h9,t4l,m,
+112h,sm1,m,
+111e,s2t,m,
+125l,ri6,m,Lütfullah Camii
+10we,14v,m,Orta Camii||Orta Mosque
+113z,15p,m,Hasan Efendi Camii
+11xm,7jw,m,TOKİ Cami
+10ow,pb,m,Özdoyuran Camii
+10s4,jc,m,Kamil Ağa Camii
+11zm,69h,m,İlahiyat Fakültesi Tatbikat Camii
+10du,wng,m,Eseler Hacı Ahmet Camii
+12fa,qhu,m,Hacılar Camii
+11ko,18v,m,Süleyman Mehmet Efendi Cami
+113j,1pk,m,
+117t,zr,m,Sohteoğlu Cami
+11rm,zkn,m,
+12fb,pcq,m,Hacı Yusuf Aksoy Yeniçiftlik Sahil Camii
+1097,v25,m,Miraç Camii
+10rf,xjg,m,
+1096,z80,m,Camii

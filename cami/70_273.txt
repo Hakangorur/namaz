@@ -1,0 +1,3 @@
+dot,smx,m,名古屋モスク||Nagoya Mosque
+zds,in7,m,岐阜イスラミックコンプレックスムスリム文化センター
+eda,l2d,m,The Japan Mosque

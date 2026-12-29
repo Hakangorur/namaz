@@ -1,0 +1,5 @@
+p9e,ps1,m,Masjid-E-Yousuf
+pby,q0m,m,Farooq Masjid
+p6i,pyt,m,Madina Masjid
+oaj,ptw,m,Masjid E Furqan, AhleHadees KMR
+osj,pxu,m,Tahsil Masjid

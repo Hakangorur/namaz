@@ -1,0 +1,77 @@
+o5w,n73,m,Masjid PPI Sadeng
+oln,e3v,u,
+o81,gaz,u,
+quf,dmb,m,Masjid Ar Rahmah
+rsy,dl1,u,
+kdd,10ga,m,Masjid Al-Bir
+vnv,478,m,Masjid Al-Ghoits
+rzq,621,u,
+x29,dm2,m,Masjid Al-Amin
+r13,lab,m,Masjid Al-Bilal
+ric,kyx,m,Masjid Ar-Rofiah
+rpd,kyc,m,Masjid Al Balad
+qhw,kw2,m,Masjid Alfurqon
+wqb,q9n,m,Masjid Taqwa
+rtg,k5t,m,Masjid Al Furqon Gangsalan Lor
+w74,kcp,u,
+nws,g96,s,Mushola Wediombo
+pyj,10u5,m,Masjid An-Nur Pule
+tet,bo,m,Masjid umar bin khattab
+oxi,dup,u,
+rj2,ltg,u,
+wrn,wdo,u,
+125k,c25,m,Masjid At - Taqwa Ngebrak Timur
+w4v,kom,u,
+w74,kct,u,
+wi4,ka1,u,
+wc9,kdw,u,
+x5j,ko5,u,
+tdd,kcf,u,
+t2h,kxf,u,
+wkt,lfy,u,
+wcw,lpn,u,
+ww0,mg0,u,
+wni,m1q,u,
+uqp,lhq,u,
+vjt,m10,u,
+x3i,jiy,u,
+rzl,625,u,
+vdf,l1n,m,
+v9s,l5h,m,
+ui3,l78,m,Masjid As Shomad
+tyl,kvy,u,
+twb,l96,u,
+tzs,lu8,u,MIFTAHUL IMAN
+v76,mui,m,Masjid Al Mustaqim
+v7k,noy,m,Masjid Al-Mu'min
+ulb,oei,u,
+sxi,lws,u,
+st6,l3b,u,
+t0o,m7x,u,
+r1u,g57,s,MUSALA DARUSSALAM
+r8j,gkt,m,Masjid Al Mu'min Jepitu
+qw4,g6s,m,Masjid Al-Mujahidin
+rag,gd7,u,
+qso,glg,u,Musola Baitul Hidayah
+po1,kue,m,
+qm6,jt0,m,
+r43,ib9,m,
+11hw,6r0,m,
+z7i,o78,m,Masjid Al-Huda Sawahan
+10kp,xsj,m,
+xop,y5z,m,
+v8q,121l,u,
+xof,oe6,u,
+wvn,olq,u,
+qov,kst,u,
+u6m,jup,m,
+s2p,543,m,
+rd4,88f,u,
+11m9,4rc,u,
+t2x,kgm,m,Masjid Al Falah Abdulatif
+w7q,lcb,m,Masjid Al Munawaroh Saban
+w8u,l2t,m,Masjid Baitul Hikmah
+t9y,jx0,m,Masjid Al Amin
+t0n,k2v,m,Masjid An Nur Ngepoh
+x59,jw3,m,Masjid Moroseneng
+1143,iet,u,

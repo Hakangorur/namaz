@@ -1,0 +1,64 @@
+91f,yxe,s,Mushola
+189,jkq,m,Mesjid Al Istiqamah
+1rn,jxa,m,Masjid Darul Muflihin
+c0m,12ka,s,Mushola
+fng,y21,m,Masjid
+97y,xyd,s,Mushola
+9k4,xii,s,Mushola
+9po,xhr,s,Mushola
+9q4,xms,s,Mushola
+a1l,xhv,m,Masjid
+9zx,xoh,m,Masjid
+9mn,100l,s,musollah
+9rk,10cf,m,Masjid
+9p7,108d,m,Masjid
+9fw,zos,u,Moshola
+91n,y7k,s,Mushola
+8zt,yei,s,Mushola
+92l,y09,m,Masjid Da'watul Haq
+961,xa6,m,Masjid
+9g9,wi1,s,Mushola
+9kw,w8j,m,Masjid
+940,z0c,s,Mushola
+948,xok,s,Mushola
+2dw,11kp,m,Masjid Asy-Syajarrah
+9cf,xiy,m,
+wiq,o4d,u,
+xdz,pg3,u,
+11a9,w61,u,
+yao,pz7,u,
+p1y,mly,u,
+1i3,kca,u,
+1f3,k10,u,
+18a,jkr,u,
+1gc,j8b,u,
+21m,jnk,u,
+1t9,ium,u,
+16z,l79,m,Masjid Agung Al Anwar
+1e7,kxy,u,
+1hc,ksi,u,
+1kg,kle,m,Masjid At-Taqwa
+1cn,kaf,u,
+10pe,kiw,u,
+f31,upx,u,
+fez,xi1,s,Mushola
+f7z,xck,m,Masjid
+fsg,y7z,s,Mushola
+fpw,y1b,m,Masjid
+fv8,yf9,s,Mushola
+i2o,xpp,u,
+im7,xfq,u,
+iks,xcv,u,
+11o,jur,m,Masjid Nurul Anwar
+bvy,12jt,m,Masjid
+bbs,12jw,s,Mushola
+9kj,vn0,s,Mushola
+9m2,vsl,s,Mushola
+9m9,vx2,s,Mushola
+aj4,xl7,u,Mushalla Darurrahman
+a8p,xr4,s,Mushola
+afq,xsa,s,Mushola
+9h7,xnh,s,Mushola
+9ar,xqr,s,Mushola
+97j,xih,s,Mushola
+a0y,10z5,m,masjid

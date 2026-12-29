@@ -1,0 +1,61 @@
+ru5,c5u,m,Mosquée de Sampirindhi
+uyz,bkk,m,Mosquée de NDantary Samantan
+uez,bje,m,Mosquée de Horé Dounkiré
+mg3,m5j,u,
+mc3,n7f,u,
+8n2,275,u,
+fl9,2td,m,Mosquée Bhoundhou Tély
+9v2,5ih,m,Mosquée Bagnan Lafou
+91r,782,m,Mosquée Péguéti
+nxq,baa,u,
+5w8,31z,u,
+6et,362,u,
+60l,1b5,m,
+sjn,vi8,m,
+8kw,7rv,m,
+12b,dgi,m,
+19d,exg,m,Grande Mosquée de Dalein centre
+5sc,a9j,m,
+6ln,2l7,m,Mosquée Kourahi Bombi
+1yi,jt,m,
+1gy,1g1,m,Mosquée Ndita
+1hz,1xc,m,
+mi,2dc,m,
+jy,s5,m,Mosquée de Féréya
+2ry,1da,m,
+2jn,6m,m,
+fgy,54,m,
+enk,1v8,u,
+eni,1vb,m,
+ftb,1wa,m,
+dsc,2a5,u,
+dsj,2a5,m,
+ds6,2a7,m,
+cgg,1js,m,
+522,5h1,m,
+6ae,5ge,m,
+ow7,c2p,m,Grande Mosquée de Yembering
+3my,3p1,u,
+3mt,3p2,m,
+4kz,4te,u,
+4l1,4ti,m,
+76r,l6,m,
+7na,1z7,u,
+7n7,1za,m,
+9i2,3g5,m,
+8n2,278,m,
+9id,1tl,m,
+45r,2sa,u,
+45u,2se,m,Mosquée Bokira
+4tg,3ce,m,
+3gu,24i,m,
+3gs,24e,u,
+416,tc,u,
+415,th,m,
+57y,28r,u,
+582,28t,m,
+3jt,146,m,
+1e3,632,u,
+pd,7ei,u,
+42w,qxo,u,
+c3,u7,u,

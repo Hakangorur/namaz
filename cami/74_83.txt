@@ -1,0 +1,102 @@
+8ek,v4m,u,مزجفتا جوند||Mizgefta Gund
+atj,nqa,m,
+c2l,jlb,m,
+c9e,iio,m,
+g2m,di7,m,
+gsj,hqf,m,
+9wn,u7,m,Balaban Camii
+brt,kja,m,
+b6c,7jt,m,Bakacak Mahallesi Camii
+12jn,6be,m,Tavşanlı Mahallesi Camii
+okk,47l,m,Güngören Mahallesi Camii
+kbw,zp5,m,
+10bf,vpr,m,
+eq5,prg,m,
+ekq,mzv,m,
+pjp,t0s,m,Hacı Salih Camii
+qov,v1z,m,
+rke,zcr,m,
+q5s,tog,m,Sefine Camii
+13h,y26,m,
+1o1,zry,m,Mezgevte Girkê Legê ya kevn
+f96,kc2,m,
+z97,eeu,m,Tanyeri Mahallesi Camii
+sgh,ep3,m,
+py5,s2w,m,
+11q8,woo,m,
+113a,loy,m,Haci Ali Camii
+1109,lv3,m,Kılavuz Merkez Camii
+q81,tgd,m,İdil Camii
+qpg,ts8,m,Bilali Habeşi Camii
+qat,uoi,m,Şeyh Nurullah Camii
+12kp,gbs,m,Kısmetli Mahallesi Camii
+8rh,3c5,m,Ocaklı Mahallesi Camii
+9j6,545,m,Söğütlü Mahallesi Camii
+10kw,49b,m,Ortaca Mahallesi Camii
+kgm,10xo,m,
+113l,ldf,m,Evliya Camii
+h4g,y3d,m,
+ghl,ttr,m,
+hm3,ig5,m,
+j1r,k6r,m,
+l66,xng,m,
+qco,tue,m,Allah - Muhammet Camii
+zwa,c4n,m,Yuvalı Mahallesi Camii
+qx3,12n,m,Eğlence Mahallesi Camii
+cin,dha,m,
+dql,eya,m,
+h1w,dhq,m,
+hga,d7r,m,
+hmw,imy,m,
+109g,vvc,m,
+n7i,g6p,m,
+mx3,dfz,m,
+n65,dhh,m,
+y5p,28o,m,Altıntaş Mahallesi Keferze Camii
+za0,3gk,m,Dolunay Mahallesi Camii
+pip,spm,m,Hacı Ahmet Camii
+113s,m6y,m,Seyid Abdurrahman Camii
+10w5,lu2,m,Mehmet Emin Çelik Camii
+11ky,vqb,m,
+116h,lpb,m,Camii
+n7v,1mm,m,Yayvantpe Mahallesi Camii
+1ej,z6o,m,جامع المنصور
+1146,lyq,m,Şeyh Seyda Camii
+ca8,m8u,m,
+qgs,tss,m,Şeyh Hasan Camii
+qf3,t5t,m,
+pzt,tmw,m,Hacı Ali Camii
+pwh,t04,m,Yeni Konutlar Camii
+qgf,u4q,m,Nur Camii
+qu8,tdj,m,
+u99,s10,m,
+vn,yml,m,
+1g9,zs3,m,
+xlg,hdk,m,Beğendi Mahallesi Cami
+10g3,w1c,m,
+104o,wbk,m,İmam Şafii Camii
+xba,mxf,m,Bostanlı Mahallesi Camii
+5d8,yfq,u,
+qbr,u1b,m,Yeni Camii
+qj8,tor,m,Salihiye Camii
+tl5,okd,m,
+s4j,mxc,m,
+n2w,oxw,m,
+jeu,s1r,m,
+b0h,7nu,m,Bakacık Mahallesi Camii
+kxp,n62,m,
+ldh,xw5,m,
+n76,dzr,m,
+n2y,de8,m,
+7o6,5i5,m,İkiztepe Mahallesi Cami
+wxc,vh4,m,
+k7c,zot,m,
+103x,wug,m,
+10wu,ss7,m,
+s10,3d0,m,Çandırlı Camii
+zub,ag5,m,Yarımca Camii
+dtl,111a,m,
+yv4,zca,m,
+bxb,hgk,m,
+q8h,u8g,m,İdil Merkez Camii
+egf,cls,m,Kocadağ Mahallesi Camii

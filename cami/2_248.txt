@@ -1,0 +1,11 @@
+7z7,qnd,m,Masjid An Nur Ongkaw|مسجد النور
+9tm,r6w,m,Masjid Al Mujahidin Blongko|مسجد المجاهدين
+6wi,pt4,m,Masjid Ongkaw
+74s,tov,m,Masjid Al Mustaqim Tiniawangko|مسجد المستقيم
+29w,nse,m,Masjid Baiturrahman Tanamon Utara|مسجد بيت الرحمن
+21i,nwp,m,Masjid At Taqwa Tanamon|مسجد التقوى
+1z6,nr5,m,Masjid Al Ikhlas Tanamon|مسجد الإخلاص
+1sg,nwm,s,Musholla Tanamon
+41,npa,m,Masjid Al Ikhlas Mondatong|مسجد اللإخلاص
+5v,nzn,m,Masjid Besar Mondatong
+k4,nuw,m,Masjid Al Musyafir Durian

@@ -1,0 +1,5 @@
+pdo,o06,u,
+l75,1hp,u,
+itn,iui,m,
+iu2,iuw,u,
+xex,rm,u,نمازخانه ایستگاه

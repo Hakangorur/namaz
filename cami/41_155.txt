@@ -1,0 +1,49 @@
+ywf,i61,m,Rabiya Masjid
+yzr,i66,m,Masjid-E-Musheer
+s6e,i6w,m,Markaz Masjid Badnera
+s5w,i2s,u,JAMA MASJID JUNI BASTI BADNERA
+sdu,icc,m,Harmain Masjid
+sak,i4o,m,Masjid E Almas Badnera
+xfr,jip,u,
+xfc,ix5,m,Ajmer Masjid
+xga,izm,m,Bohra Masjid
+xiw,ikk,m,Mosque
+10ez,jns,m,Navab Masjid
+z0p,is5,u,Majid-E-Fatema
+yss,is5,m,Masjid-E-Khizra
+yrj,ifo,m,Noornagar Masjid
+yja,ivg,m,Wahadat Masjid
+yyl,jbf,m,Mosque
+y1i,iyw,m,Masjid Siddique
+y8u,ix0,m,Mosque
+y8a,j1q,m,Masjid Zakariya
+xoy,j80,m,Ratanganj Masjid
+zbm,hyi,m,Usmaan Masjid Sufiyan Nagar
+ymh,i7c,m,Masjid e Salman Farsi Raz
+yrb,i7u,m,AnwaareRaza Masjid
+yds,icl,m,Masjid Shah Bahlool
+ydg,ifp,m,Masjid E Chishtiya Quadriya
+y4m,ihk,m,Rasheediya Masjid
+y9p,iok,m,Masjid-E-Mohammadia
+y6o,ie9,m,Masjid-E-Ayesha
+y3f,inq,m,masjide quba
+y12,ilg,m,Mahdavia-masjid-e-jamat khana
+xyo,ijq,m,AQSA Masjid
+xuk,ihg,m,Masjid E Arafat مسجد عرفات
+xt0,imq,m,Masjid Siddique-E-Akbar
+xkb,ifp,m,Madina Masjed
+xnd,ibw,m,Nagina Masjid
+xx7,ida,m,Mosque
+y8y,hr5,m,Tarkheda Masjid
+y6k,i5t,u,NIZAMIYA MASJID
+xx7,irg,m,Masjid-E-Noor
+yg6,i0q,m,Azizia Masjid
+xmp,in3,m,Mosque
+x7b,j6v,m,Jama Masjid Markaz
+x8d,j5c,m,Sagunpuar Mosque
+xme,jli,m,Hara Ratha Masjid
+wpl,kzx,m,Choti Alimgir Masjid
+vy0,j7s,u,Pahelwanbaba Shah
+yzo,i69,m,Masjid-E-Musheer
+ywe,i61,m,Rabiya Masjid
+x48,k8g,m,Usmania Masjid

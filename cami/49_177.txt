@@ -1,0 +1,118 @@
+107r,12jv,m,Jharghoria Masjid
+103x,10j4,m,West Keshail Baitul Noor Jame Masjid, Keshail, Naogaon
+10bt,x0a,u,Poschim keshail jame Mosjid
+101h,zdv,m,Sutahati Jame Masjid, Bhandarpur, Naogaon
+10bq,xna,m,Kobiraz para Jame Masjid, Badalgachhi - Akkelpur Rd, Naogaon
+zx0,v0p,u,Badalgachhi Kendriyo Mosjid, Badalgachhi, Naogaon
+10i6,svm,m,Chakrail Bottola Jame Mosque, Naogaon - Badalgachhi Hwy, Chakrail, Naogaon
+1189,qlt,m,Bottoli Jame Masjid
+11af,q2h,u,Matajihat Puraton Bazar Jame Mosjid
+11in,pyf,u,Bhabaninagar Uttarpara Jame Mosjid, Mataji Hat, Naogaon
+10kg,i1t,u,কালনা জাম‌ে মসজ‌িদ
+zrz,jg2,m,Garua Jame Mosque,Garua Road, Jame Mosque, Mohadebpur, Naogaon
+y01,j4z,u,
+yyf,j1l,m,Enayetpur Jame Masjid, Inayatpur Bus Stop, Adityapur, Naogaon
+x63,j4s,m,Baitul Mamur Jame Masjid, Mohadevpur, Naogaon
+wnr,j6g,m,Jahangirpur Ahlehadeeth Jame Masjid
+w0z,jdx,m,Upazela Proshashon Jame Masjid, Mohadevpur, Naogaon
+vci,k2d,m,South Hossainpur Jame Masjid, Mohadevpur, Naogaon
+vbq,kht,u,আখড়া বাইতুল হামদ জামে মসজিদ
+u7i,msq,u,
+t91,o7q,u,Tero maille Waqtia Jame msjid, Naogaon - Mohadevpur Hwy, Naogaon
+sdl,qkw,m,Chowmasia Jame Mosque , Mohadevpur, Naogaon
+s6o,qon,m,Nowhata Mor Jame Mosque, Mohadevpur, Naogaon
+rex,tsl,m,Hapania Bazar Central Jame Masjid, Hapania Bazar Bus Stop, Naogaon - Mohadevpur 
+re4,ufu,u,লক্ষণপুর পশ্চিম পাড়া জামে মসজিদ
+qco,vdu,m,Vanga Masjid More Naogaon, Naogaon - Mohadevpur Hwy, Naogaon
+psx,w5j,m,Naogaon Police Line Mosque, Naogaon
+p60,x4j,m,Upazila parishod Complex Mosque, Upozilla Porishad Rd, Naogaon
+oqb,xgm,u,নূর জামে মসজিদ
+o2q,y0v,m,Naogaon Central Mosque, Muktir More, Naogaon
+nwx,y3s,m,Tarafdar Para Jame Mosque, Kazi Para Rd, Naogaon
+nsl,yen,m,Naogaon Town Jame Mosque, Naogaon
+kj4,zie,m,Ilsabari Jame Masjid, Naogaon - Natore Hwy, Naogaon
+jaq,zrn,m,Chakbulaki Mosque, Natore Highway, Raninagar,Naogaon
+lp9,z5z,u,Baitul Rahman Jame Masque , Kazi Para, Naogaon - Natore Hwy, Balirghat, Naogaon
+lli,z15,m,Khan Para Jame Mosque, Naogaon - Natore Hwy, Balirghat,Naogaon
+lb8,zcj,m,Balirghat Jame Masjid, Naogaon - Natore Hwy, Balirghat
+im0,104e,m,Raninagar Bazaar Jame Masjid, Thana Rd, Raninagar, Naogaon
+ihf,zhh,m,Upazila Model Mosque and Islamic Culture Centre, Raninagar, Naogaon
+i7a,10b9,u,Bishnopur Jame Mosjid Raninagar, Raninagar, Naogaon
+hyy,yxh,m,Khatteshwar Raninagar Paschim Para Jame Masjid, Raninagar, Naogaon
+i9l,zcl,m,Chakmanu Purvapara Jame Masjid, Raninagar, Naogaon
+ho3,y6b,m,Chokadin kodomtole jame mosque, Raninagar, Naogaon
+hk5,x6h,m,Kashimpur Shahana Para Jame Masjid, Raninagar, Naogaon
+gjp,wtf,u,Dangapara Dakshin Para Jamemsjid, Naogaon - Natore Hwy, Naogaon
+h5h,x48,m,Kashimpur Big Mosques, Naogaon - Natore Hwy, Raninagar, Naogaon
+h5o,x8x,m,Kashimpur Charapara Jame Masjid, Naogaon - Natore Hwy, Raninagar, Naogaon
+go3,wwg,m,Kashimpur Dangapara Jame Masjid, Raninagar, Naogaon
+gbj,wgt,u,Sorborampur Jame Moszid, Naogaon - Natore Hwy, Naogaon
+foh,ww7,u,Durgapur Jame Mosjid, Naogaon - Natore Hwy, Naogaon
+f8d,x0g,m,Betgari Jame Mosque, Naogaon - Natore Hwy, Naogaon
+eb5,wts,m,Al-Aqsa Jame Masjid Ghoshgram, Ghoshgram, 3rd Gona Union, Raninagar, Naogaon - N
+chb,yyh,m,Akbarpur Baradanga Jame Masjid, Atrai, Naogaon
+c8e,yob,u,Hatiapara Jame Mosjid,Hatiapara, Atrai, Naogaon
+cdw,yrb,m,Magura Para Eidgah Jame Masjid, Atrai, Naogaon
+cwq,zmq,m,Taratia Jame Masjid, Atrai, Naogaon
+czn,yud,m,Uchal Dakshin Para Jame Masjid, Mirat, Naogaon
+cwc,yvt,m,Chota Danga Jame Masjid, Mirat, Naogaon
+aus,10om,m,Mohadighi namapara jame mosque, Mohadighi Rd, Naogaon
+azo,10nx,m,Mahadighi Uttarpara Jame Masjid, Mohadighi Rd, Naogaon
+agw,104n,u,Dighipara Jame Moshjid, Mohadighi Rd, Naogaon
+8uq,10k2,m,Kholapara Jame Masjid, Naogaon - Natore Hwy, Atrai, Naogaon
+aa5,106a,m,Chowdhury Para Jame Mosque, Naogaon
+2tx,zpz,m,Chakbala jame mosque, Chakbala, Natore
+8ja,10l8,u,Biharipu Rail Colony Wakt Khana, Atrai, Naogaon
+8rh,10nv,m,Atrai Station Jame Masjid, Ahshangong Atrai Station, Atrai, Naogaon
+7cz,106f,m,Raipara Jame Masjid, Thaoipara, Naogaon
+38c,zi5,m,Islambag Jame Mosque, Naldanga, Natore
+65,za6,m,Naldanga Thana Jame Masjid, Naldanga, Natore
+59a,ygp,u,Katila Mondalpara jame Mosjid
+tzq,w5r,m,Mondol Para Mosque
+u41,wan,u,
+jqc,eer,m,Kusumba Mosque কুসুম্বা মসজিদ
+nru,yk6,u,Baitul Mamur Jame Mosjid
+nkc,yyo,u,Al-Aksa Jame Mosjid, BTCL Campus, Naogaon
+wj3,jdi,u,Hospital Mosjid হাসপাতাল মসজিদ
+3x1,dwc,m,Naonagar Mosque
+qy8,wzn,m,বক্তারপুর ইউনিয়ন কেন্দ্রীয় জামে মসজিদ
+na0,xrf,m,Shahi Masjid Hat Naogaon
+t7c,lci,m,Shibrampur Madrasha and mosque
+xuw,wyj,u,
+10t5,zkz,u,
+ywq,10mv,m,Mir Para Jame Masjid
+12en,rrv,u,
+m64,11db,u,Amjhupi Jame Moshjid
+bbc,k56,m,Nordash Bazar Central Masjid
+a49,xd5,u,
+11vp,11h3,m,Mithapur Jame Mosque
+11o8,11zd,m,Mithapur Puratanhat Jame Masjid
+100y,113w,m,Keshail Mosque,Keshail, Naogaon
+wqz,ja7,u,Lichubagan Jame Masjeed
+wpc,jed,u,লিচুবাগান পূর্বপাড়া বায়তুল আতিক জামে মসজিদ
+usd,lu4,m,Shibrampur Highway Waktia Masjid, Highway, Mohadevpur, Naogaon
+kbz,zog,m,Baitul Ibad Jame Masjid, Ilsabari Naogaon, Naogaon - Natore Hwy, Naogaon
+d1t,xo9,m,Krishnapur Boro Jame Masjid, Naogaon - Natore Hwy, Mirat, Naogaon
+nsg,yer,m,
+10r6,gt1,m,Chakchaki Somaspur Central Mosque
+tsn,w5a,u,Eidgah
+3oa,bcm,m,Mohanpur Bazar Masjid মোহনপুর বাজার মসজিদ
+757,bxq,m,Keshorhat Jame Masjid
+a8j,cvo,u,টাঙ্গন পুরাকীর্তি মসজিদ
+bp1,ce0,m,Sabai Hat Jame Masjid
+l7p,fgp,m,Ferighat Jame Masjid
+nil,j24,m,Satihat Bazar Mosque সতীহাট বাজার জামে মসজিদ
+rt5,ry1,m,Pira Jame Masjid
+pi3,wsq,m,C&B Jame Masjid সিএন্ডবি জামে মসজিদ
+p34,x5w,m,Naogaon Upazila Parishad Jame Masjid, Naogaon
+ouo,xax,u,Chakmukter Jame Mosjid
+onh,xpi,m,Chak-E-Nayet Jame Mosque
+ofn,xvg,m,Godown Jame Mosque
+nzb,xx8,m,Chakdev Jame Masjid চকদেব জামে মসজিদ
+nvf,xyh,m,Ahle Hadis Mosque আহলে হাদিস মসজিদ
+nnw,y69,m,Naogaon Bazar Jame Mosque বাজার জামে মসজিদ
+nol,yin,m,Alu Potti Mosque
+nmz,yrr,m,Talebiya Mosque
+nkc,yql,m,Par Naogaon Dokkhin Para Jame Masjid
+sjw,p7p,u,Saraswatipur Bazar Jame Mosjid, Saraswatipur, Naogaon
+w5l,jgc,u,Bus Stand Jame Mosjid বাস স্ট্যান্ড জামে মসজিদ

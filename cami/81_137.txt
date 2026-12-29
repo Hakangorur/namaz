@@ -1,0 +1,42 @@
+rvm,cvz,m,Abu Bakr jome masjidi
+pho,6w3,m,Tolha ibn Ubaydulloh jome masjidi
+vi9,g6u,m,Yangi Chinoz jome’ masjidi (eski)||Yangi Chinaz (Old)
+rah,xh9,m,Yangi mahalla jome’ masjidi
+vmn,nf7,m,Xo‘ja Axmad Yassaviy jome’ masjidi
+vgn,lsz,m,Arslonbob jome’ masjidi||Arslanbab
+qs3,n2m,m,Gul jome’ masjidi
+kj8,z8x,m,Namozboy bobo jome’ masjidi
+ioa,10ne,m,Shoxruxiya jome’ masjidi
+xop,k36,m,Qozi jome’ masjidi
+yh4,hzn,m,Yallama jome’ masjidi
+1058,rsm,m,Xazrati Ali jome’ masjidi
+10ah,qsv,m,jom'e masjid
+z9l,ior,m,Saydrahmon to‘ra jome’ masjidi||Saydrahmаn
+35n,vqc,m,Xojiobod jome masjidi
+4u5,vyp,m,jom'e masjid
+594,dyk,m,Oydin jome masjidi
+fiv,n3j,m,Abduolim ota jome masjidi
+9da,p0x,m,Paxtakor jome masjidi
+qx1,bfh,m,Axmad Yassaviy jome masjidi
+166,js5,m,At-Temiziy jome masjidi
+xk9,2z7,u,Ильяс Ата мешіті
+nc2,30x,u,Бірлік мешіті
+ok2,3fg,u,
+ay3,v1,u,Молла Исмайл мешіті
+7mn,fs,u,
+3bh,ffl,m,Maxdumi A'zam jome masjidi
+u,4og,m,Madaniyat jome masjidi
+ltf,aqz,m,Ahmad ibn Malik jome masjidi
+g5x,q2j,m,Ittifoq jome masjidi
+c7k,i71,m,Islomobod jome masjidi
+i00,ofw,m,Mulla Negmurod jome masjidi
+fro,r5q,m,Uzunbuloq jome masjidi
+fvo,fai,m,Baxt jome masjidi
+ney,6g4,m,Paxtakor jome masjidi
+ppz,csp,m,Yangi hayot jome masjidi
+vys,fsd,m,Yangi Chinoz jome' masjidi||Yangi Chinaz
+754,imy,m,Shodmonxo'ja jome masjidi
+81k,hrs,m,Ziyo jome masjidi
+ojw,e8j,u,
+q83,389,u,Ақ Мешіт
+9b2,v86,m,Nushiravon jome masjidi

@@ -1,0 +1,429 @@
+sw5,uey,m,তেওয়ারীগঞ্জ বাজার জামে মসজিদ||Tewariganj Bazar Jame Masjid
+7lf,j6n,u,Upozila Jame Mosjid
+83t,iyp,u,Hospital Jame Mosjid
+7sm,j29,u,Kholipa porti mosjid
+80l,iyr,u,Markaj Mosjid
+urq,y28,u,Shanki Bhanga jameh mosjid
+goa,dl6,m,Tulatuli Bazar Masjid
+gou,dp2,m,Tulatuli Bazar Masjid 2
+grl,dnk,m,Choukidar Bari Masjid
+gvc,cjb,m,Poshchim Daniya Baliyakhandi Jame Masjid
+gkv,crd,m,Porir Hat Jame masjid
+frc,czf,m,Golder Bari Jame Masjid
+fy2,ctx,m,Talukder Bari Jame Masjid
+g90,ctq,m,Nakri Male Bari Jame Masjid
+gf5,c3u,m,Foraji House Jame Masjid
+gj5,cdo,m,Barkondaj Jame Masjid
+h2g,c7l,m,Baliyakhandi Masjid
+h39,c7l,m,Barkandaj Jame Masjid
+fxm,c88,m,Doctor Bari Jame Masjid
+fvv,dhb,m,Sluich gate Masjid
+f2s,drb,u,Abu Raj Mia'r Barir Jame Mosjid
+f64,dlg,m,Chowkider Bari Jame Mosque
+f6e,dlg,m,Bepari Barir Dorjer Jame Mosque
+fak,do0,m,Korar Hat Jame Mosque
+er6,dth,m,Nasir Majhi Jame Mosque
+er5,dtc,m,Nasir Majhi Bazar Jame Mosque Moqtob
+eom,dr0,m,Sristytola Jame Mosque
+hyt,bpk,m,Baitul Mamur Jame Mosque
+hv2,big,m,Mir Bari Dorjay Panjegana Mosque
+hsg,bhk,u,
+hip,be5,u,Haoladar barir mosjid
+hsy,bc7,m,Hawlader Bari Mosque
+how,b21,m,Mohammodia Jame Mosque
+hou,auz,m,Mosque in front of Hawlader House
+he6,au2,m,Porangonj Bazar Jame Mosque
+hak,b47,u,
+hf5,crx,m,Baitul Noor Jame Mosque
+fzk,ddj,m,Rahman Haowlader Jame Masjid
+hyt,bpk,m,Baitul Mamur Jame Mosque
+hv2,big,m,Mir Bari Dorjay Panjegana Mosque
+hsg,bhk,m,Mosque beside Tofazzol's house
+hip,be5,u,Haoladar barir mosjid
+hsy,bc7,m,Hawlader Bari Mosque
+how,b21,m,Mohammodia Jame Mosque
+hou,auz,m,Mosque in front of Hawlader House
+he6,au2,m,Porangonj Bazar Jame Mosque
+hf5,crx,m,Baitul Noor Jame Mosque
+3g0,eox,u,5 n. South Joynagar Union Complex masque
+6q4,fwf,m,Jame Mosque of Gohar Ali Forazi house
+6on,ft0,m,Jame Mosque of Rohimuddin howlader house
+6bq,foq,m,Mosque at Nobu Ullah Howlader house
+64w,fyi,m,Jame Mosque of Obaidul Munshi house
+67b,gqd,m,Jame Mosque of Ummad Ali Mal house
+5zp,gwj,m,Howladar hat Jame Mosque
+5rw,gtz,m,Jame Mosque of Goni Howladar house
+56w,g04,m,Mongal house Mosque
+528,g7p,m,Tazal mamber house Jame Mosque
+4z9,g7z,m,Zonu Talukdar bari Jame Mosque
+4yj,gko,m,Nur Miar hat Mosque & Madrassa
+4z6,g42,m,Zonu Talukdar bari Jame Mosque
+4rx,gb1,m,Mosque of Emam Uddin Hazi bari
+4vi,fvi,m,Baitul Falah Jame Mosque
+4y5,fde,u,Bepari house jame masque
+4jx,fqc,m,Sultan Mia house Jame Mosque
+4ei,g06,m,Mosque of Chan Hazi Howlader house
+46g,fz7,m,Mosque of Shamim Howladar house
+40p,fsl,m,Ahmader hat Mosque
+3x2,fnv,m,Ummal Quran Jame Mosque
+457,fh2,m,Mosque & Madrassa at Dofadar house
+3zw,fb7,u,Rahmat Jange jame masque
+3q9,f7k,u,Fojullah Mizi jame masque
+3lt,fah,m,Mosque of Ali Mia Ponchayet house
+3iv,f56,u,Reshot Ali Bepari Jame masque
+6sk,caa,m,Bangla bazar Fatema khanom Mosque
+6iw,cc5,m,Bhola Palli Biddut jama Mosque
+6bf,cdc,m,Guhor Sikder Jame Mosque
+62t,bv7,m,Mosque in front of Habi Chwokidar house
+5jz,d9q,m,Otorowdi Jame Mosque
+5ij,cfe,m,Miji house jama mosque
+56a,cj0,m,West Joynagar Jame Mosque
+4x4,ckx,m,Chan Mia Jame Mosque
+4qm,cox,u,Bottola Jame Mosuqe
+4xr,d5u,m,Howladar house Jame mosque
+4rf,d5u,m,Hiji house jame Mosque
+4sn,cz0,m,Montaz Bari Jame Mosque
+4ma,cxd,m,Mal house of Jame Mosque
+4bm,d00,m,Zafor bari Jame Mosque
+43m,d5a,m,Abadulla Foraji house Jame Mosque
+4cn,dl3,m,Bahauddin house Jame Mosque
+49m,dhn,m,Munsi house Jame Mosque
+4bi,dy8,m,Mosque in front of Akram Uddin Hawlader house
+4e8,eby,m,Box e Ali Jame Mosque
+3u6,egu,m,Kasamiya Madrasa Mosque
+3pz,ee5,m,Mal House Jame Mosque
+3uf,e04,u,Yasin Forazi house Jame Mosjid
+3cp,ddo,u,Khayer hat Jame masque ( south )
+38e,ds2,m,Noni Shikdar house Mosque
+2zp,dix,u,Bepari house jame masque
+2rm,dfg,u,Sattar Molla house masque
+hak,b47,m,Mosque in front of Kala Mia Hawlader House
+6vo,ius,m,Eatimkhana Mosque
+6sx,imf,m,Eatimkhana Mosque
+6md,jgc,m,Gupto Ganje bazaar mosque
+6o6,j6p,m,Lahari Janggal jame mosque
+5r8,itq,m,Talpata jame mosque.
+6c4,ilr,m,Habu Midda house jame mosque
+6pb,it4,m,Al Aksa jame mosque
+6lm,iya,m,Charshuvi Madrasa Mosque
+6bc,j96,m,Soyal house jame mosque
+5wj,ixb,m,Khorshed haowlader jame mosque.
+5vh,ine,m,Keramotiea jame mosque.
+5vl,in4,m,Keramotiea jame mosque market
+5ux,ijf,m,Mosjidul Emam Jame mosque.
+5yk,i52,m,Rashid Foundation Jame mosque
+6go,htz,m,Foyzul Ulum Jame Mosque
+63t,hw2,m,Monu Matbor House jame mosque
+648,hu2,m,Askor Patwary house Jame Mosque
+617,hpj,m,Bokter Howladar house Jame Mosque
+5rf,i1g,m,Baitul Nur jame mosque
+5o8,hgp,m,Hakim Patwary house Jame Mosque
+5fw,hwq,m,Munshi House jame mosque
+56h,hsz,m,Mahajon bari Jame Mosque
+6d6,j6b,m,Talpata jame mosque.
+6c9,j12,m,Charshuvi Baitul Aman jame mosque
+68x,j2u,m,Rashid Mia house jame mosque
+5sf,jaf,m,Liakot Mia house jame mosque
+5rk,j93,m,Bosu patowary jame mosque.
+5i6,jad,m,Baitul jannat jame mosque.
+5em,j9l,m,Majirhat bazaar jame mosque.
+55p,idq,m,Sahjahan Kerani house jame mosque
+55f,i8h,m,Foyjul Haji House jame mosque
+50p,i6d,m,Mijirhat jame mosque.
+4qz,i4m,u,Borodholi fazil madrasa.
+6p9,isa,m,Talpata jame mosque.
+6q1,ihj,m,Baitl Mamur jame mosque
+6py,hyx,m,Munaf Bapari Jame Mosque
+4to,jbo,m,Aslam Frije Jame Mosque
+4rr,io7,m,Talukder para jame mosque
+4x9,iyy,m,Sorkari digir per jame mosque
+4w2,iqw,m,Hossen patowary house Jame mosque.
+4xr,ib5,m,Mieanuddin miea jame mosque.
+4x8,i5c,m,Keramot ali Bepari house Jame mosque.
+50p,hjg,m,Afiroddi Forize Jame Mosque
+58i,h4m,u,Apporodi Baperi Jame Mosuqe
+4yk,h4d,m,Islam Howlader house Jame Mosque
+53h,h1s,m,Nazimoddin Baperi jama mosque
+4x8,hqh,u,Mirada house Jame
+5ag,gx3,m,Rofik Member Jame Mosque
+hf5,crx,m,Baitul Noor Jame Mosque
+64g,jc4,m,Mach Ghat Mosque
+639,j6n,m,Ghosher Hat bazaar jame mosque
+6lg,c67,u,Masuma khanom madrassa mosjid
+7it,a2s,m,Balia Mosque and madrasha
+4s2,i6d,m,Borodholi Madrasa jame mosque
+5d0,hys,m,Borodholi Madrasa jame mosque
+6xw,9zr,m,Gabtola bazar mosque
+6rp,bjs,m,Mosque in front of Tonni bari
+6mz,bw9,u,Rari bari Tero Kandi Jame Mosjid
+6ht,car,u,Polli bidyut jame mosjid
+6lc,bic,m,Moktob beside Deowanbari mosque
+6y5,bea,u,Kaji bari mosjid
+75r,bgo,u,Baitul aman jame mosjid and madrasa
+7a6,b5k,m,Sohidulla master bari jame Mosque
+765,aww,m,Bottola Bazar Mosque
+73d,ay9,m,Sondi sikder bari Jame Mosque
+7ke,aw9,m,Baliarhat Jame Mosque
+7bu,ak5,m,Modhyo Balia jame mosque
+7df,a5w,u,Korban kha jame mosjid
+70q,amr,m,Jinnat Ali sorder bari jame Mosque
+6xs,9qj,m,Jinnat Ali sorder bari jame Mosque
+7bm,9vu,u,Goni Hajee Jame mosjid
+7bx,9ki,u,Goer Kha bari Jame Mosjid
+7mp,9nt,m,Notun hat Jame Mosque
+83d,9xs,m,Mollik bari mosque
+88w,aef,m,Napit Kopul Jame Mosque
+70z,bti,m,Keomadi Hawlader bari Jame mosque
+6wc,9ad,m,Bagmara bridge Mosque
+203,jcm,m,Joinpori Hasnin Ahmed Jame Mosque
+218,je7,m,Soyad Ahmed Howladar bari Jame Mosque
+1xj,j71,m,Bagulla house Jame Mosque
+212,isb,m,Baytul Aman Jame Mosque
+1x8,ity,m,Jugi bari Jame Mosque
+29a,hxg,m,Ponsied bari Jame Mosque
+22y,ik2,m,Maji bari Jame Mosque
+22z,i6p,m,3 no.moddo Batamara govt. Primary school Jame Mosque
+1pq,hxq,m,Daraga bari Jame Mosque
+1sl,hgc,m,Naju Doctor Jame Mosque
+1lx,j03,m,Baytulla Aman Jame Mosque
+1op,iz0,m,Kobair Member Jame Mosque
+1fw,il2,m,Bro Bari Jame Mosque
+1h0,hyy,m,Abdul Malak Melatri Jame Mosque
+1ri,h8v,m,Hafaj Sirajul Ulla Jame Mosque
+2k5,irf,u,Jonar Bapari bari Jame Mosquse
+2tt,is1,u,kalam miya asar Mosjid
+2uc,ig6,m,Midda bari Jame Mosque
+2t3,i2q,u,Osman dapry House Masque
+2mt,i2h,u,Masque of the Nazir Ahmad house
+23o,hs0,m,Khanka Bosiriya Jame Mosque
+27g,h70,m,Gandi bari Jame Mosque
+2qc,hfz,m,Mosque in front of the Jill Hawladar's house
+2el,h6l,m,Nowa bari Jame Mosque
+2gc,h8u,u,shohel house Masque
+2dc,htf,m,Mosque of Mollar Hat
+2h8,h8b,m,Jami Mosque of Mizan house
+2ot,hoj,u,Masque of Mogib mia house
+2jg,hbv,u,Masque of the Munshi House
+2l8,hcm,m,Azgar Hawaladar house of the Mosque
+2na,h9r,m,Osun Uddin Forije bari Jame Mosque
+1bd,hh2,m,South Batamara Baytunnur Jame Mosque
+1fe,h9q,m,Old bro Manik Unnion Porisod Jame Mosque
+1ss,gug,m,Manohar Ali Rari Bari Jame Mosque
+2br,ggk,m,Ocinuddin Hawladar Bari Jame Mosque
+2a0,g3g,m,Manan Hawlader Bari Jame Mosque
+1xa,gt5,m,Faraji Bari Panje khana Mosque
+2i2,gck,m,Abdul Ajij Moulabi Jame Mosque
+2q8,gfc,m,Patoary Bari Jame Mosque
+37w,gaa,m,Golam Saroar Jame Mosque
+2st,fhp,m,Adorsha para Baitulfala Jama Mosque
+36q,fj2,u,Moktab in front of Fajle korim Kholifa House
+3c0,g9z,m,Kobabbat Ali Jame Mosque
+3cl,gbk,m,Mokta of Kobabbat Ali Jame Mosque
+34d,g34,m,Dagar hat jame Mosque
+2to,gpa,m,Gafurgonj Bazar Jame Mosque
+2tu,ghd,m,Khakon Patoary Barir Jame Mosque
+2ig,grp,m,Male Bari Panjekhana Mosque
+2b8,gq5,m,Jomidar Hat Jame Mosque
+1zc,fs5,m,Faraji Bari Jame Mosque
+27d,flf,m,Easin Munsi Bari Jame Mosque
+2ef,fxx,m,Talukdar Bari Jame Mosque
+2gy,fnh,m,Gaji Bari Jame Mosque
+27s,f21,m,Baytul Nur Jame Mosque
+1w4,f08,m,Hafez Bari Jame Mosque
+1u8,fgw,m,Manikar Hat Jame Mosque
+1p9,fsr,m,Sanu Mia Bari Jame Mosque
+1l7,fsy,m,Keramatgonj Jame Mosque
+1dg,fv1,m,Saraj Office Jame Mosque
+161,fzl,m,Milon Bazar Jame Mosque
+wb,g6r,m,Sisu & Ganosiksha Centre of Baklai Bari Jame Mosque
+x2,g61,m,Baklai Bari Jame Mosque
+pq,fyv,m,Miji Bari Jame Mosque
+3d0,ibi,m,Kajal Miah Hat Jami Mosque
+2mz,gx4,u,Eid Gha field beside of Forije house
+3az,hij,u,Masque of Hawlader house
+3a5,hc0,m,Jami Mosque of Mage house
+3c5,hgn,u,Jame Masque of Mattbor house
+3gh,hcs,m,Eid ga Jami Mosque
+3jk,hgv,u,Pondet house Masque
+3kk,hpm,m,Mosque of Boyte house
+3l8,i1y,m,Milon Bepari House Mosque
+38u,ita,m,Ahamed Ali Sordar bari Jame Mosque
+3c9,ioa,m,Noyon bari panjkhn Mosque
+3kv,iqz,m,Naya house Mosque
+4rm,idz,m,Adirso Bazaar Jami Mosque
+3nn,gtm,m,Mostafijur Rahaman Jame Mosque
+3yp,gtp,m,Mosque in front of Boyati bari
+492,ghp,m,Saji Bari Mosque
+4hd,gny,m,Mosque of Samsal Haque Faraji House
+4wv,gkb,m,Nur Mia hat Mosque
+3v6,i2d,u,Eid ga of Harun Hat
+3yr,hku,m,Mosque And Maktab beside the of Fonar house
+461,hsk,m,Panjigana Mosque in front of the Haji Munshi house
+4aa,hpd,m,Zaker Mamber House Mosque
+4b5,hqn,m,Zakir Mamber Mosque beside Moktob
+4ik,ig8,m,Jami Mosque in Patwari Houses
+4gu,ina,m,Mosque Abdul Patwari house
+4ps,iwy,m,Aichak Mor Bazar Jami Mosque and Maktab
+6z1,d2u,m,Mosque of Sorkar house
+6xy,d24,m,Bangla Bazar Jame Masjid
+726,dcj,m,Mosque attaching with Shahji bari madrasa
+755,dmt,m,Mosque of Midda house
+6ir,d95,m,Soyol Bari Jame Masjid
+6l8,dl4,m,Azim Haowla Jame Masjid
+6f1,dr7,m,Sordar Hat Jame Masjid
+6rj,djk,m,Azim Rari Hawla Jame Masjid
+6wf,e2i,m,Jame masjid infront of Sofi Bepari House
+79g,e10,m,Queti mosque of Chaltotola
+782,e7g,u,Mosjid infront of Uttor Joynagar Dhali House
+6gq,e1u,m,Jame masjid of Ramgaji house
+6t8,enf,m,Abbas Ali Bepari Bari Jame Masjid
+75g,epd,m,Mosque in front of Haji Ali Ahammod bari
+6lm,esm,m,Didar Jame Mosque in front of Amir uddin house
+6xd,ewl,u,Jame mosjid of Kamal Hujur
+6uu,fh1,u,Dawlotkhan Azimuddin Bazar Jame Mosjid.
+69q,e70,m,Jame Masjid of Ali Faraji House
+6jv,fdn,u,Munsir hat Jame Mosjid.
+6gl,fld,u,Mosjidul Taqwa at Munsir hat.
+64r,fkr,m,Mosque in front of Babul's house
+66p,eow,m,Jomulla Forazi Bari Jame Masjid
+5wo,e51,m,Baitul Noor Jame Masjid
+61i,dzg,m,Jame Masjid infront of Seju Bepari
+60f,esb,u,Goni mier bari jame mosjid
+60s,eqz,m,Jame Mosque of Ohab Matabber
+5wr,ern,m,Jame Masjid Beside Farid Chairman
+5qd,ewn,u,Madrasatul Islamiea Darul Ulum
+5pm,ewq,m,Jame mosque in front of Chan kaji bari
+5qk,edj,u,Panjegana mosjid of Ajahar Sikder bari.
+5nf,e2u,u,Asraful ulum kowmi madrasa mosjid
+5jx,exw,u,Mosjid infront of Dowan House
+5he,egn,m,Jame Mosque of Samsuddin Hawladar
+5gr,f73,u,Kader chairman bari jame mosjid
+5bl,fch,m,Dorbesh Ali Hawloder Jame Masjid
+4xp,f4e,u,Ronju fokir bari jame mosjid
+4vb,fec,u,Nurjahan jame mosjid
+4vr,ez8,u,Basur Dhali jame mosjid.
+4qm,ey2,u,Mira bari jame mosjid
+4pm,em5,u,Rari bari jame mosjid
+4mk,efc,u,Kanchon Miyer bari jame mosjid.
+4k8,eg4,m,Patoary bari Jame mosque in the Southern side of Miyer hat bazar
+5n1,dav,u,Jame mosjid attached with Biplob Mia's brick field
+63e,cwi,m,Tajob Ali Munchi Bari Jame Masjid
+6qb,cwg,m,Abdul Aziz Bepari Bari Jame Masjid
+6j1,cir,m,Jame Masjid infront of 87 no. Maddo Joynagar Govt. Primary School
+72b,c6j,m,Al-Rifai Jame Masjid
+7at,c87,m,Khaser hat Jame Mosque
+7dw,cgs,m,Jame Mosque of Kobiraz bari
+7h2,c3f,m,Mosque of Uttar Joynogor School
+7os,cix,m,Mosque in front of Alom member house
+7q1,cli,m,Mosque of Samsu Bepari
+7d4,dh7,m,Mosque of shorif house
+7rc,dif,m,Queti mosque of Moffazol Chairman house
+7ya,dba,m,Eidgah mosque adjacent with Moulovi shako
+84z,c7n,m,Bottola Notun Mosque
+89a,c5q,u,Khaemul Insan Marassaye Kamal
+81w,cg7,m,Mosque of Biswas bari
+83r,cui,m,Queti mosque of Janata bazar
+93y,ck6,m,Mosque in front of Ujir Ali Boyati
+9bg,csl,m,Baitul Falah Jame Mosque
+9rc,d6a,m,Baitul Jame Mosque
+a1m,d77,m,Baitul jame Mosque
+9vf,chp,m,Mosque in front of Akhon house
+a3q,cg1,m,Mosque of Ismail forazi house house
+agh,cz3,m,Mosque in front of Hawladar house
+ale,d6s,m,Mosque of Pondit house
+ard,cp0,m,Mosque in front of Miji house
+46y,ctf,m,Jame Mosque in front of Minister's house
+451,d2a,m,Jame Mosque in front of Dalal's bari
+645,bfr,u,Sikdar bari Jame mosjid
+5dq,azu,m,Santir hat bazar Mosque
+4yg,ayo,u,Hazi bari jame mosjid
+5sj,bt5,u,Moddi Howlader bari jame mosjid
+5r3,bj8,m,Dakkhin Digholdi Masjid A Nabobi Jame masjid
+5s1,b61,m,Jame Mosque in front of Daroga Bari
+4wx,b7c,u,Kordo bari jame mosjid
+4xa,be2,u,Jame mosjid of Kasem kord bari
+5fj,c5f,u,Patwary bari jame mosjid
+5dl,c49,u,Chowkidar bari jame mosjid and madrasha
+4wa,bsu,m,Shikder bari Jame Mosque
+5id,cg6,m,Kadar Khan Nurani Hafezi Madrasha & Mosque
+4ux,c6x,u,Dakkhin koralia madrasha & mosjid
+4kf,c2h,u,Hashim matabbar bari jame mosjid
+4pb,clz,u,Bot tola bazar Jame Mosjid
+4ij,ccb,u,Matabbar Bari Jame Mosjid
+4hr,c7k,u,Mira bari jame mosjid
+4n9,bo8,u,Jame mosjid of Molla bari
+44q,ckh,u,Khonkar bari Jame mosjid
+3ys,cve,u,Fokir bari jame mosjid
+3m4,dgi,u,Al haz abdul goni Karimia Jame mosjid
+3j5,d9s,u,Jame mosjid in front of Khan bari
+4zh,ai8,m,Khan bari Jame Mosque with a tube well, toilet and pacca madrassa
+547,awx,m,Mosque in front of Ezab Matubbar bari
+5c2,aoo,m,Mosque in front of the Boro Hawalladar house
+5eq,ay6,m,Mosque in the western side of Shantir Hat Market
+5sg,apj,m,Mosque in front of Fakir's house & Madrasah
+693,aiu,m,Bepari Bary Jame Mosque
+6s5,akf,m,Mosque in front of Rari bari
+68w,azj,m,Rahmat Nagar Mosque with tube well
+53n,aew,m,Dakkhin Balia Baitul Noor Jame Mosque
+5e6,aci,m,Haji Khorshed Ali Khan Jame Mosque
+5sb,a8y,m,Jame Mosque of Munshi Khan's house
+61q,9yc,m,Mosque in front of Haji Minhaj Uddin Khan Bari
+6jk,9wu,m,Mosque in front of Ura Gazi Rari bari
+6t5,9yk,m,Madrasa, Mosque & pond in front of Sharif bari
+ltv,6f2,u,Anondo Bazar Nurani and Hafijiya Madrasa & mosjid
+knb,6u7,u,Beshu bepari house ar samne mosjid / madrasa
+k6c,6k2,u,sampur tulatuli mosjid .madrasa
+m1s,ap4,m,Rajapur Jame Mosque
+lub,aeu,u,Mofijul haque sardar bari masque
+m16,a2f,m,Pondit bari Mosque
+mcn,8uj,u,Khalek jamadar masque
+mdt,8fb,u,Mijan khan masque
+lef,8j6,u,South kandrakpur school masque
+ls2,81p,m,Hawladar bari Jame Mosque
+m78,7uz,m,Ismail Shikdar Jame Mosque
+mhn,7tt,m,Al Aksa Jame Mosque
+l9k,7tp,u,Khandaker nurani jame masque
+lj7,6pv,u,Buletar badh Jame mosjid
+m8j,5u9,u,Amir jomadar ar barir pase mosjid
+m77,5ji,u,Shohed Jomadar Jame mosjid
+kdg,80t,u,Mirer jame mosjid
+khg,7ca,m,Mosque in front of Ali Miji house
+k11,5yu,u,Moktob of Gol par jame mosjid
+k0x,5yq,u,Gol par jame mosjid
+llf,5kl,m,Jame mosque of Gulgulla bazar
+ljh,5bh,m,Jame mosque of Kader Gazi house
+lc3,5s4,m,Mosque in front of Sajahan member house
+kqe,5wd,m,Panjekana mosque in front of Hawlader house
+ksw,5sw,m,Jame Mosque in front of Hafijur member house
+kl1,5rl,m,Jame mosque in front of Shampur school
+kmr,5eg,m,Jame Mosque of Clozer Bazar More
+k18,738,m,Mosque in front of Siddiq Rari house
+jvx,6x0,u,Mofajol Foraji Bari Jame mosjid
+jrs,7k7,u,Panjekana Mosjid in front of Belayet Mal house
+jb5,7hh,u,Josim sordar house ar jame mosjid
+j83,79v,u,Tosildar pol ar pase mosjid
+88j,i8q,m,Mosque in front of Mohammad Ali Master house
+7xr,ier,m,Jame Mosque in front of Bokshi House
+7dy,ild,m,Purba Chorkholifa Haque Jahan Baitul Aman Jame Mosque
+78i,is6,m,Mosque of Chokidar bari
+6xy,iri,m,Mosque in front of Mahe Alam Patowari house
+xg2,ptg,m,Baitul Aman Jame Masjid (Markaz Masjid)
+xkk,pt6,m,Nur Mia Pandit Bari Masjid
+xnu,pok,m,Hospital Road Jame Masjid
+xmv,pz7,m,Baitul Mamur Masjid
+lc7,68o,u,Hawlader bari Jame mosjid
+e8q,bcm,u,
+vx6,1027,u,Molla Barir Jame Mosjid
+69y,aab,m,Mosque in front of Dakkhin Paschim Balia Govt. Primary School
+efl,b45,m,Bhola Govt. High School Mosque
+apo,e11,u,
+ebn,b2j,m,
+yo4,plf,m,Yeasin Sorder Jame Masjid
+yjx,pw0,u,
+802,iyy,u,Daulatkhan Markaj Mosjid
+der,bx4,m,Bhola Jela Eidgah Mosjid
+df4,bva,u,Bhola Jela Eidgah
+lr8,7pr,u,Janata bazaar Masque and Madrassa
+mbg,aav,u,Midda bari Masque
+lca,68n,u,Hawlader bari Jame mosjid
+k5x,7ko,u,Santir hat bazar ar mosjid

@@ -1,0 +1,84 @@
+317,633,u,
+77h,bj7,m,Masdjid Al Sada مسجد الصدى|مسجد الصدى
+6zl,bhd,m,Masdjid Hadji Dideh مسجد حاجی دیدهِ|مسجد حاجی دیدهِ
+3ay,bpm,u,Tentes de Prière خيام الصلاة|خيام الصلاة|Prayer Tents
+4pr,8x9,u,Al Haji Hassan Gouled الحاج حسن جوليد|الحاج حسن جوليد
+43n,99z,m,Mosquée مسجد|مسجد
+55x,aiw,u,
+6cr,ap4,u,
+5m6,7xv,u,
+55v,82s,u,
+4h8,b2d,m,Mosquée Al-Nadwat مسجد الندوات|مسجد الندوات
+4ie,7hz,m,Masdjid Al-Rahma مسجد الرحمة|مسجد الرحمة
+4t1,7tf,u,
+4eg,8h2,m,Masdjid Ali Dherer مسجد علي ذير|مسجد علي ذير
+4tu,8wb,m,Mosquée place Cheick Moussa مسجد ساحة الشيخ موسى|مسجد ساحة الشيخ موسى
+74f,azv,m,La Grande Mosquée Ottomane الجامع الكبير العثماني|الجامع الكبير العثماني
+4ln,6ri,u,
+4um,72b,u,
+4oh,6ay,u,
+40y,6li,u,
+5c4,btk,m,Masdjid Du Prince Salman مسجد الأمير سلمان|مسجد الأمير سلمان
+7tq,bdt,u,
+77r,b7j,m,Mosquée Nouri مسجد نوري|مسجد نوري
+74f,b9w,m,Masdjid Al-Hamoudi مسجد الحمودي|مسجد الحمودي
+8fn,b2g,u,
+77j,afj,u,
+5w2,afg,m,Grande Mosquée de Djibouti المسجد الكبير في جيبوتي|المسجد الكبير في جيبوتي
+zs5,mny,m,
+100t,ml5,m,
+6hf,b3z,u,
+6bx,bhc,m,Mosquée مسجد|مسجد
+5si,awt,u,
+5bw,7we,u,
+r2s,6t7,u,
+r1a,6el,u,
+3vc,914,m,ARKAM
+4gy,7v1,m,Mosquée Aïcha مسجد عائشة|مسجد عائشة
+4pv,8x6,u,Al Haji Hassan Gouled الحاج حسن جوليد|الحاج حسن جوليد
+504,8xd,m,Masdjid as-Safa مسجد الصفا|مسجد الصفا|Masjid as-Safa
+4t4,99e,m,Mosquée Zoubir مسجد الزبير|مسجد الزبير|Masjid as-Zubair
+4p3,8lh,m,Masdjid مسجد|مسجد|Masjid
+63a,axy,m,
+5oi,b8g,u,
+76r,ay7,m,Mosquée Abdulhamid Khan à Djibouti مسجد عبدالحمید خان در جیبوتی|مسجد عبدالحمید خان در جیبوتی
+40t,8jg,u,
+5jx,agr,m,Mosquée Al-Rahma|مسجد الرحما
+55w,7gz,u,
+4ph,5n1,u,
+4u4,631,u,
+4ul,72b,u,
+4j5,7dd,u,
+4d3,8su,u,
+46g,8nk,m,Masjid Ramadan مسجد رمضان|مسجد رمضان
+41u,7vn,u,
+4om,5ub,u,
+4ml,65n,u,
+501,6yi,u,
+50e,6y3,m,
+4y5,8ia,m,
+53p,8h8,m,
+5ak,8ic,m,Mosquée مسجد|مسجد
+5bk,7wc,u,
+5ma,7y2,u,
+5hi,7m9,m,
+4ln,6rh,m,
+4oh,6az,m,
+4h7,5oz,u,
+4h7,5oz,m,
+40w,6lh,u,
+40z,6lm,m,
+10eq,jny,m,
+10ex,jhm,m,
+10at,jmx,m,
+100p,lxr,u,
+7z4,bqo,m,
+4u8,638,u,
+4dg,8h4,u,
+4ce,654,u,
+4c1,652,u,
+4bl,65c,u,
+4uv,6l7,u,
+45a,89f,m,Mosquée Sirajudin
+4il,7hw,m,
+41y,7w3,u,

@@ -1,0 +1,50 @@
+fh8,nk5,u,Al-Amin
+ig9,1w8,m,Masjid Desa Wambuburo
+a9x,108g,s,Mushola Pantai Wantopi
+byw,128q,m,Masjid Batubanawa
+a3h,103k,m,Mesjid Al Falaq
+gml,m65,m,Masjid Raya Nurul Yakin
+8qi,utz,m,Masjid Desa Bonemarambe
+i65,o3j,m,Masjid Oengkolaki
+nib,nuz,m,Masjid al Falaq
+gab,lvz,m,Masjid Wajo
+dxw,tvp,m,Masjid Lalibo
+h1g,mkf,m,Masjid Moluni
+gdx,mp0,m,Mesjid Bagea
+ebm,w0d,m,Masjid Langkomu
+fun,11lu,m,
+fy1,11xf,m,Masjid Jami
+9ow,umb,m,Masjid Wambuloli
+7ja,yxa,m,Masjid Desa Lasori
+asl,104z,m,Masjid Desa Bungi
+nuk,90,u,
+ifu,1w7,m,Masjid Desa Wambuburo
+e11,3q2,u,
+coh,rpx,m,Mesjid Katukobari
+7il,ze8,m,Mesjid Inulu
+ra,3on,m,Masjid Talaga Besar
+1f7,5vk,m,Masjid Al-Munawarah
+1ne,63m,m,Mesjid Nur Hikmah
+1rj,5q8,m,Mesjid Talaga II
+r6,3ox,m,Mesjid Talaga Besar
+862,ngo,m,Mesjid Gumanano
+coo,kkg,m,Mesjid Wakambangura II
+bph,kli,m,Mesjid Wakambangura
+fce,lit,m,Mesjid Balobone
+df6,knd,m,Mesjid Napa
+g6a,lsa,u,
+g6a,lsb,m,Mesjid Watolo
+dea,oq7,m,Mesjid Desa Matara
+e98,o3s,u,
+e99,o3q,m,Mesjid Wasilomata II
+do8,o9w,m,Mesjid Wasilomata I
+g23,n16,m,Mesjid Liwu Wawono
+gs1,n4h,m,Mesjid Waingga
+kcc,oys,m,Mesjid Tanailandu
+l79,nr4,u,
+j28,omh,u,
+k7a,pv0,m,Mesjid Polindu
+ni6,nuv,u,
+o2o,obx,u,
+nts,o4z,m,Mesjid Terapung
+oxr,omp,u,

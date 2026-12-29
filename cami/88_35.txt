@@ -1,0 +1,121 @@
+c1m,lum,m,Džamija "Novo naselje" - u izgradnji
+c1a,mc2,m,Ahmed-agina džamija
+eeu,yf5,m,Džamija u Poljicu
+f6h,z3x,u,
+a8f,viq,u,Mekteb
+imu,eb0,u,
+kxi,hz6,u,
+pi5,ho1,u,
+i0h,10af,u,
+pfi,qkn,u,
+pi4,r6w,u,
+pm2,qrc,u,
+fjl,smi,u,
+odb,20e,m,Džamija Mudrike
+gk2,s15,u,
+qzy,120i,u,
+l19,gae,u,
+lra,gi0,u,
+i5m,g77,u,
+9on,y6k,u,
+rvv,uak,u,
+htm,q2j,u,
+h9z,10ci,u,
+did,10bi,u,
+a3p,mcx,m,Džamija Kruščica
+j69,wgs,m,Mesdžid Bare
+jij,xvd,m,Mesdžid Plahovići
+kne,zb3,m,Džamija Vakifa
+k64,z4i,u,Mesdžid Jezero
+ahf,upf,m,Džamija Merdani
+ied,k4d,m,Džamija Han Bila
+fp,4ld,m,
+cy9,boa,m,Džamija
+c1e,mbt,m,Ahmed-begova džamija
+dc1,kfa,m,
+hg5,cc8,m,Hadži Ali-begova džamija
+hns,d2n,m,Jeni džamija
+hkr,bvk,m,
+hhc,d3t,m,Šarena džamija
+eqr,kxi,m,Džamija Sadovače
+ed6,mes,m,Džamija Bukve
+eox,od7,m,Džamija Preočica
+dco,q7r,m,Džamija Počulica
+cxt,r3v,m,Džamija Vrhovine
+fdl,vui,m,Sultan Ahmedova džamija
+b53,q6s,m,Džamija Ahmići
+gs2,ekx,m,Džamija
+bcf,qgv,m,Džamija
+hnt,dai,m,Šumećka džamija
+hjx,d35,m,Lončarica džamija
+hdq,cxv,m,Konaturska džamija
+hon,czn,m,Džamija Kahvica
+hrc,d01,m,Džamija Zulići
+ho7,d4m,m,Varoška džamija
+hl5,cp9,m,Poturmahalska džamija
+hfg,cov,m,Lukačka džamija
+hnh,b2v,m,Džamija Kalibunar
+fee,vge,m,Kočevska džamija
+ep3,ycn,m,Džamija Lukovo polje
+fjr,wso,m,Ensar Džamija
+bp5,10bg,m,Gorička džamija
+bz4,zmd,m,Janjička džamija
+ct9,qxq,m,Vrhovačka džamija
+ijw,5tm,m,Džamija Malezija
+iuy,7an,u,
+phg,wdz,u,
+go5,rkn,u,
+ftu,rkm,m,
+f1l,uab,m,Temporary mosque
+ao4,123u,u,
+eqd,wmx,u,
+qki,pez,m,Džamija Jastrebac
+v9i,xly,m,Stara Džamija
+vf0,x8i,m,Džamija Mjestova Ravan
+uj5,xbr,m,Džamija Balačići
+uq2,xu0,m,Džamija Šahmani
+vk3,w5e,m,Džamija Jastrebac
+hhg,dcb,m,Osojska džamija
+fbf,w7u,m,Jalijska Džamija
+rln,o8a,u,
+mif,v6v,m,Džamija Sultan Mehmeda II El Fatiha
+g8k,w0q,m,Džamija Blatuša
+lqb,w1o,u,
+ma4,whg,u,
+n7l,xdt,u,
+n78,v1y,u,Mekteb Visegrad
+jty,u9x,m,Džamija Donja Vraca
+f9w,vm6,m,Potočka džamija
+f4g,w62,m,Sejmenska džamija
+eou,vhh,m,Džamija Trgovišće
+f0a,xch,m,Bijela džamija
+efq,zrv,m,Džamija Nur
+fzm,vhx,m,Džamija "Bosna"
+fq9,uxx,m,
+g3h,x7i,m,Džamija Talami
+flz,v06,m,
+fuh,uq1,m,
+fum,upi,m,
+fut,upf,m,
+fus,uqd,m,
+gzq,w4n,m,Džamija Pehare
+93l,11c4,u,
+kux,jqs,u,
+kvs,iut,u,
+eep,yf2,u,
+jlx,hyg,m,
+fva,upr,m,
+h5r,wdk,m,Džamija Šehida
+i0b,vm7,m,Džamija Donja Gračanica
+7kv,t3v,u,
+pqb,uj3,u,
+pfn,rp0,u,
+rhg,xc6,u,
+s1j,111f,u,
+ii7,u2m,m,Dzamija Pridrazici
+103m,5bj,m,
+55w,xud,m,
+ijd,t20,u,
+im9,tp4,u,
+sbw,w64,u,
+sdx,vzd,u,

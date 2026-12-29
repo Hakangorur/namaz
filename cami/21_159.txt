@@ -1,0 +1,31 @@
+jki,a3,m,Al Ameen Masjid
+j93,ac,m,Big Masjid
+jb3,5,m,West Masjid
+jti,2x,m,VKM Habula Masjid
+ja8,lf,u,Thawheed Marcus
+wao,pyx,m,Kappada Palli Mosque
+g4c,1eb,m,Melappalli Mosque
+gfx,14w,m,Fathimiya Masjid
+fvy,1lo,m,Chinnappalli Mosque
+g31,1sj,m,Rashidiya Mosque
+ggy,18f,m,Thaikkal Masjid
+g2y,1ax,u,Malekondazhi Noor Palli
+gz6,11k,m,Rahimiya Mosque
+glt,1pm,m,Masjidul Huda
+i1j,o0,u,
+i1i,mx,u,Daruga
+lun,b68,u,mohaiyadeen aandavar pallivasal
+w7l,p4z,m,(Name) Palli Mosque
+wji,pjt,m,Periya Palli Mosque
+we4,pjd,m,Thwheed Palli Mosque
+vvf,ohd,m,Puthuthurai Palli Mosque
+vy5,plm,m,Meera Palli Mosque
+u28,omg,m,Big Mosque
+j5v,m4,m,V.A. Jassim Hussain Masjid
+l56,qd7,m,Muhydden Jaamia Masjid
+ih8,d7,m,Melapali
+ftr,1rl,u,Periya Palli
+kxn,kij,m,Umar-bin-Khattab Masjid
+ky5,kiz,m,Old Masjid
+w30,pih,m,Kithar Palli Mosque
+w56,pl3,u,Ashura Palli

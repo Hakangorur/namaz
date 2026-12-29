@@ -1,0 +1,61 @@
+sf0,rpd,u,
+xsx,t56,u,Ahmadiyya Community Centre
+s23,s79,m,Dehiwala Jumma Masjid
+xb8,s6x,m,Panchikawatte Masjid
+5fo,zw8,m,Kalutara Mosque
+t0b,tdr,m,Jumma Masjid
+ug3,r91,m,Borah Mosque
+vdv,uik,m,Nawala Jumma Mosque
+xzg,ruf,m,Masjid Muhiadeen Khadiriya Thakiya
+w5n,t3l,m,Jumma Mosque
+r88,s92,m,Dehiwala Town Jumma Mosque
+yly,voy,m,Kohilawatte Jumma Mosque
+wjh,rnu,m,Dawson Street Mosque
+wvc,qyk,m,Java Lane Mosque
+wob,r1q,m,Tholappu Garden Mosque
+zt1,s2w,u,
+zin,sfg,m,Masjidur Rahumaniya Mosque
+zkv,sjw,m,Al Masidua Islahiya Mosque
+zk2,sqw,m,Jumma Mosque
+xjm,qj5,m,Fort Jumma Mosque
+xqx,sq6,m,Jumma mosque
+xwn,ssi,m,Masjidhul Salam
+v9u,uvk,m,Nooraniya Jummah Masjid
+qch,v2j,m,Masjid-Ul Jannah||Boralesgamuwa mosque
+11ut,vkt,m,Akbar Town Jumma Masjid
+jd0,v8h,u,gcjhdgh
+jsr,v17,m,Nakshabandiya Jummah Mosque
+10hc,szf,m,Zavia Mosque
+10ij,t0o,m,Zaviyathul Khairiya Jumma Masjid
+10ot,tab,u,MASJID UL BADRIYA
+10k0,snn,m,Noor Mosque
+10sq,swb,m,Al Masjidhul Ilahiya Mosque
+jhs,vag,m,Naleemiya Jumma Masjid
+ja4,urr,m,Dheeniya masjid مسجد
+ujx,rh6,m,Jumma Mosque
+wr8,r8s,m,Masjidul Akbar Jumma Mosque Slave Island
+q0t,sif,m,Jumma Mosque
+x83,t0z,m,Jumma mosque
+xtv,r5h,m,Jami Ul Alfar Mosque||Red Mosque
+5fb,102j,m,Nakshabandiya masjid
+xzr,rq0,m,
+vdv,uio,u,Nawala Jumma
+iwo,vwx,u,Asjidul Ibraheem Zaviya
+5ad,zvl,m,Darul Furqan Masjid
+fbi,122d,m,Masjidun NoorJummah Masjidh
+f44,12d6,u,
+vvx,r2e,m,Jumma Mosque Kollupitiya
+11h7,vk4,m,Bangala Watta Mosque
+w45,s4m,m,Dawatagaha Mosque
+wzx,s34,m,Maradana Jummah Mosque
+t3h,rse,m,Wellawatte Jumma Masjid
+zot,s39,m,Mutwal Jumma Mosque
+urn,sfv,m,Jawatte Jumma Masjid
+wlf,r4p,m,Wekanfa Jumma Mosque
+x8f,t0y,m,Jumma mosque
+wfu,r73,u,
+v9e,syg,m,Noor Jumma Mosque
+wgc,qyx,m,Shahul Hameedhiya Jumma Musjidh
+qm7,sis,m,Zeyneb Jumma Mosque
+xzh,rp4,m,Grand Mosque
+tuh,rds,m,Jumma Masjid

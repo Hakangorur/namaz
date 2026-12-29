@@ -1,0 +1,13 @@
+afg,iir,s,Prayer Room
+fw4,lft,m,アッサラームマスジド Assalaam Masjid||Assalaam Masjid
+3ev,7tb,m,Ja'me Masjid Yokohama
+c1u,hlr,m,広尾モスク||Hiroo Mosque
+e0c,waj,m,ヒラ マスジド||Hira Masjid (Gyotoku Mosque)
+sfj,mi1,m,バイトルアマンモスク||Baitul Aman Mosque
+4yz,gr4,m,Kamata Mosque
+cz5,dmf,m,東京ジャーミー||Tokyo Camii
+fum,l5c,m,御徒町モスク（仮称）
+ho6,hm0,m,マスジド大塚 Masjid Otsuka
+h41,n9f,m,ダールルアルカム・マスジド||Darul Arqam Masjid
+isz,qg5,m,マッキーマスジド Makki Masjid
+sfi,mi1,m,バイトルアマンモスク||Baitul Aman Mosque

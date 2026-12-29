@@ -1,0 +1,53 @@
+ht1,8zo,m,مسجد جامع امام ابو حنیفه
+gne,7os,m,مسجد انصاری
+fja,8zy,m,مسجد ریس باشی
+ggw,e0q,u,
+llt,oic,u,
+kai,mh5,u,
+k3k,ltf,u,
+evr,o6,u,
+hu9,3wz,u,
+i55,3mr,u,
+ia5,43q,u,
+wz2,63x,u,
+w6j,6ay,u,
+zxj,49p,u,
+h56,6cp,u,مرقد استاد شهید عبدالعلی مزاری||Shahid Mazari Tomb
+hdz,92h,u,
+hpi,az7,u,
+e6b,7f4,m,مسجد حضرت محمد رسول الله
+i6y,57,u,
+gfj,7um,m,مسجد جامع گذر قرغان||Guzar Qurghan Mosque
+wz0,644,m,
+f0m,jhy,m,
+cry,8u,m,Dehdadi Mosque
+hum,1gg,m,Takhta Pul Mosque
+g4g,8k2,m,شین جومات|المسجد الأزرق|Blue Mosque
+i7z,l4,u,
+hlj,kln,u,
+grv,9rh,u,
+gvm,54p,u,
+3nw,nst,u,
+hdy,92f,u,
+hed,8s7,u,
+hpj,az8,u,
+h58,6ci,u,
+eiy,c92,u,
+cti,a1k,u,
+ct5,ahc,u,
+ecn,c6l,u,
+e0g,bhj,u,
+ea2,bv6,u,
+cm7,9vx,u,
+cjn,9h1,u,
+jav,83c,u,
+eej,clj,u,
+j43,88w,u,
+heq,8hy,m,مسجد جامه نمبر 1 اتفاق
+ix9,8ab,u,
+ik2,8kx,u,
+ibh,8qm,u,
+e37,b68,u,
+hdn,765,u,
+drr,bc8,u,
+dtx,c7t,u,

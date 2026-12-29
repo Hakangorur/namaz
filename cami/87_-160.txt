@@ -1,0 +1,48 @@
+pfs,101k,u,Islamic Society of Vaughan
+gc9,nzq,u,Naqshbandi Sufi Toronto
+2q4,lda,u,Muslim Neighbour Nexus
+1df,7xh,u,Imam Bukhari Centre
+5sn,r9i,m,Muslim Welfare Center (Masjid and Food Bank)
+g1j,1039,u,Towfiq Islamic Centre
+iqj,udg,u,Canadian Islamic Civic Academy
+etl,nfs,u,Islamic Forum of Canada
+bjt,q0r,u,Canadian Islamic Union
+7pz,vec,m,966 ICNA Masjid
+9nd,vup,m,Masjid Adam
+hzn,vrs,m,Jannatul Ferdous Mosque
+68w,ide,m,Winston Churchill Mosque
+i73,usu,m,Rexdale Jame Masjid
+9n9,sef,u,Bab ul Ilm - Bani Hashim Society
+gqj,fcy,m,Mubarak Mosque
+3an,9i0,m,Islamic Community Centre of Milton
+ibo,hs9,m,Jamiat-Ul-Ansar of Brampton
+s5h,z9h,m,Baitul Islam Mosque
+5oc,v86,m,Masjid Rahmatul-lil-Alameen
+cx1,m94,m,Masumeen Islamic Centre
+7zg,1293,u,Bosnian Islamic Centre
+fxb,rfj,m,Malton Masjid||Anjuman-E-Anwarul Islam of Malton
+gky,x8n,m,Ummah Nabawiah Masjid
+2ci,lqb,m,westend islamic center
+1kb,qzb,m,Isna Canada
+27b,oma,m,Islamic Community Centre of Ontario (ICCO) MAC Masjid/Mosque
+6pw,p08,m,Masjid Al Farooq
+dmr,dx7,m,Mount Pleasant Islamic Center
+8pu,jcy,u,Meadowvale Ismaili Centre
+bm0,mhj,u,Sayeda Khadija Centre
+9mz,prx,u,Al Huda Institute Canada
+a7f,qed,m,Jame Masjid
+all,s0h,m,Baitul Hamd Mosque
+aa3,scv,m,Anatolia Islamic Centre
+g0g,sgr,u,Malton Islamic Centre
+8dt,kjt,m,Masjid Riyad Ul Jannah
+hc,ngx,m,Masjid Noor-ul-Haram
+ibb,vjj,u,Baitul Wahid
+9bi,ypz,m,Bosnian Islamic Association Gazi Husrev-Beg
+ggn,xal,u,Dar Al-Hijrah Islamic Center
+gth,11ci,u,Toronto and Region Islamic Congregation
+ra3,11lo,m,Masjid Vaughan
+fkp,f2k,m,Brampton Islamic Center
+av,k96,m,Al Falah Mosque
+h3p,nvn,m,Jame Makki Masjid Brampton||Makki Masjid
+4ib,rkl,m,Shalimar Islamic Centre
+9ng,sec,m,Bab ul Ilm - Bani Hashim Society

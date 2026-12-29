@@ -1,0 +1,42 @@
+7l1,kgc,u,
+7kv,koz,m,مسجد عمار بن ياسر الجديد
+kww,7k9,m,مسجد
+kej,8sj,m,مسجد عبدالله بن مسعود
+k6k,95j,m,مسجد علي بن طالب
+k7b,8ql,m,مسجد الخلفاء الراشدين
+k1m,9u0,m,مسجد ابوبكر الصديق
+k6q,azm,m,مسجد الصحابة
+kdd,avr,m,المسجد العتيق
+jjn,bmk,m,مسجد ابوهريرة||Abu Huraira Mosque
+jcw,byw,m,مسجد حمزة بن عبدالمطلب||Hamza Mosque
+j96,daz,m,مسجد
+5v6,k2j,m,مسجد عثمان بن عفان||Mosque
+i20,d4w,u,
+k9i,aq2,m,مسجد الرشيد||Mosque
+koj,8xx,u,
+jeu,b73,m,مسجد الشهداء||Mosque
+jp0,b84,m,مسجد||Mosque
+k1q,bct,m,مسجد زهير بن قيس||Mosque
+j9k,cbe,m,مسجد||Mosque
+iwy,dqm,m,مسجد عبدالله الفسي||Mosque
+mlw,3kp,m,مسجد نسيبة بنت كعب||Mosque
+ejr,evh,u,
+kqq,8a8,u,
+i8a,7j5,u,
+j47,d1t,m,مسجد فاطمة الزهراء
+jp2,b81,u,
+l0n,atq,u,
+k1i,bcx,m,
+fe2,e0h,m,مسجد
+kqk,8a1,m,
+7kc,l02,u,
+7l2,kow,u,
+5vg,k2g,u,
+lfc,5v0,u,
+fj4,l3f,u,
+4g8,xa6,u,
+m1o,5ll,u,
+kuo,9pd,m,مسجد الصفا والمروة||Safa Marwa Mosque
+kef,99o,u,
+jer,ch9,u,
+jey,b75,u,

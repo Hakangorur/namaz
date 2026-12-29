@@ -1,0 +1,140 @@
+5pr,2an,s,Prayer Room|غرفة الصلاة
+plt,95o,u,
+o8q,a81,u,
+mnp,bod,u,
+8y2,dql,m,Xhamia në Hajvali
+btw,blk,m,Xhamia "Dardania"||Mosque "Dardania"
+rdu,gxf,m,Xhamia e Dumoshit
+lox,1rl,m,
+m11,bw,m,
+cqa,2ad,m,Xhamia e Hades
+cwy,cnb,m,Xhamia e Osmonit
+cpw,d3t,m,Xhamia Alaudin
+czj,d2z,m,Xhamia Buzagi
+b36,cwv,m,Xhamia||Xhamia Bedri A. Kamberi
+lm3,6xu,m,Xhami
+itb,8jr,m,Xhamia
+gzy,5ow,u,
+d7k,d0f,m,Xhamia Jusuf Çelebiu
+czi,cez,m,Xhamia e Tophanes
+d7t,d0y,m,Xhamia Jusuf Qelebiu
+jwu,270,u,
+mug,504,u,
+ska,dsq,m,Xhamia "Rrahman Arbanashi"
+nx2,epe,m,Xhamia "Ramë Kadriu" Bellopojë
+c3g,dpe,m,Xhamia||Xhamia Ebu Bekr es-sidik
+rap,dm2,u,
+n3j,gc6,u,Xamia Halabak
+kd8,m7p,m,Xhamia Koliq
+fz2,g6x,m,Xhamia Makovc
+sk6,dsu,m,
+uhp,dpm,m,
+p7b,d8v,u,
+yyd,c2d,m,
+11vf,g2e,m,
+nwz,epi,m,
+n3l,gc3,u,
+npe,j65,u,
+r0k,eh6,m,
+plu,95n,m,
+xfs,i3z,m,
+a9m,bj1,m,Xhamia në Veternik
+8l6,4e2,m,
+fqa,h6x,m,Xhamia Makovx
+b24,kwd,m,
+rdt,gxl,m,
+p21,eti,m,
+ar4,8s1,m,Xhamia "Medina"
+6fg,q,m,
+pbs,s1,m,Xhamia Studimes
+1w5,8xj,u,
+6k4,8em,u,
+kdc,m7k,u,
+af2,1q2,u,
+it6,8k1,u,
+e7u,2av,u,
+10i2,bkr,u,
+lm9,6xe,u,
+je5,avr,m,
+car,1261,m,
+il4,pw3,m,
+zih,dd,m,
+11v6,b20,m,Xhamia e fshatit Kerpimeh
+11nt,98w,m,
+ax9,a5f,u,
+c39,ehf,m,Xhamia Mati 1
+pqw,jbv,m,Xhamia
+18t,9l0,m,Xhamia Lipjanit
+21e,3db,m,Xhamia Poturofc
+2wr,nz,m,Xhamia Magures
+b87,ets,m,Xhamia e Matit
+cm4,ctu,m,Xhamia 4 Llullat
+wz9,edu,u,
+crr,crl,m,Xhamia e Çarshisë||Çarshi Mosque
+k71,3um,m,Xhamia
+avg,4no,m,Xhamia e Lismirit
+khb,2jn,m,Xhamia Stanoc i epërm
+7r6,1uu,m,Xhamia "Medineja e Ndritshme"
+ad0,uc0,m,
+akt,704,m,Xhamia e Fushë Kosovës
+aln,1fw,m,Xhamia
+9tb,69s,u,
+ct6,cu6,m,Xhamia e Jashar Pashës||Xhamia Jashar Pasha
+i5n,y02,u,
+ca2,cyn,u,
+94s,1zl,u,
+fkt,823,u,
+ea2,a55,u,
+ea6,a5r,u,
+dgw,bhd,m,Xhamia Arbëri - Hoxhë Bahtir Majaci
+gnc,bhl,m,Xhamia e Bardhoshit
+1p3,h1t,m,Xhamia e Sllovisë
+b32,bsy,m,Xhamia e Emshirit (Kalabria)
+ndj,f2n,u,
+i4h,g64,m,Xhamia Siqeve
+fls,jyk,m,
+8y7,dqk,m,
+d7h,cgy,m,Xhamia e Llapit||Llapi Mosque
+dsu,ctm,m,Xhamia e Pajtimit
+fg9,8on,u,
+fx,dl4,u,
+cvv,cvx,m,Xhamia e Madhe
+vzt,d3t,u,
+5po,j3c,m,Xhamia e Janjevës
+5pw,j3s,m,Zyret e Xhamisë
+bh4,ca,u,
+fqb,3w4,m,
+f4l,5gl,m,Xhamia e Hashanëve
+oiy,qkh,u,
+csa,dce,m,Xhamia e Pirinazit
+15r,56h,u,
+h8,bfn,u,
+ccf,6gk,m,
+dn6,cdu,m,Xhamia e Fshatit
+w2r,abc,m,Xhamia e Paqes - Katunishtë
+14q,cgb,u,
+360,3ky,u,
+2zr,zi,m,Xhamia e Vjeter
+uu,g2o,m,Xhamia e Smallushes
+80k,5h5,u,
+b1l,78x,m,Xhamia e Re
+e34,dle,m,Xhamia te Bunari i Hajratit
+2z0,atl,m,Xhamia e Konjuhit
+qf,34u,m,Xhamia e Ribarit te madh
+mos,93n,u,
+ywj,gbj,m,
+hcq,60v,m,Xhamia
+5vi,r5w,u,
+vjd,eo9,m,Xhamia Met Podjeva
+udm,f14,m,Xhamia e Vjetër||Old Mosque
+v8l,fcb,u,
+ctk,etn,m,Džamija Sofalija
+ax3,ftd,m,Xhamia e Zllatarit
+d1h,com,m,Xhamia Hatunije
+db9,eea,m,Xhamia e Bledit
+un9,ghc,u,
+y9a,deh,u,
+rhi,j7h,u,
+ec3,5cf,m,Omer Bin Hatab
+enf,6zi,u,
+raw,dlq,m,

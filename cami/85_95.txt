@@ -1,0 +1,96 @@
+sf0,ars,u,
+zhi,14h,u,Молитвенная Комната
+z9l,1al,u,Молитвенная Комната
+11ih,cy,u,
+xio,305,u,
+zt1,3rj,m,
+xto,1p0,m,Центральная Мечеть
+xgk,16g,u,
+ira,f6b,u,
+xiu,1ij,u,
+w6b,1ij,u,
+vei,1s0,u,
+w2u,1q9,m,Мечеть
+ra1,aoi,u,
+89l,o65,m,
+ot3,c7l,m,Мечеть
+ykv,1rk,u,
+yr2,6t,m,Мечеть
+h0a,cxo,m,
+10u3,pw,u,Ан-Надирийя
+1009,3fy,m,
+3n7,tmc,m,
+hb2,duy,m,Центральная мечеть пгт. Манас
+ze4,47d,m,
+h0i,cxg,u,
+to2,8pz,u,
+q2v,b5w,m,Мечеть
+toe,8pk,m,
+th2,a4j,u,
+108p,u3,m,Мечеть
+tsn,amb,u,
+tly,9ff,m,
+yek,4hr,u,
+4se,ru2,u,
+bs4,dtw,u,
+10pm,15r,u,Хаджи Идрис
+ycn,4js,m,Мечеть пророка Мухаммада и центр пророка Исы
+z79,4vn,u,
+56x,thu,u,
+rtr,bdo,u,
+11bb,g2,m,Мечеть имама Шамиля
+uwy,42t,u,
+ux3,41r,u,Мадраса
+u8e,4ig,m,Мечеть им. Абу Бакра Р. Г.
+u90,4ia,u,
+u95,4il,u,Мадрасса
+u2,qda,u,
+ge0,4c2,u,
+z8w,1ic,u,
+w6h,1ip,m,
+w5x,2d1,m,Мечеть
+vrt,6at,m,
+irv,f60,m,Джума мечеть
+iot,f99,u,
+isf,ebn,u,
+jlm,ewg,u,Молебная
+i3s,e4p,u,
+ijw,fa0,m,
+6wa,gsx,m,Джума мечеть
+75i,gxd,u,
+7n1,gk5,u,
+7a6,gee,u,
+7i2,gtr,u,
+819,gt6,u,
+8aj,79v,m,Мечеть
+72n,h2b,u,
+71d,h60,u,
+6zy,gql,u,
+8kq,7u9,u,
+8kk,7w6,m,
+kt3,elx,u,
+ib3,er3,m,мечеть
+833,7vy,u,
+11a,rdl,u,
+gwg,ar4,u,
+8g5,88m,u,
+ld,qkr,u,
+cc2,gw9,m,Мечеть
+mw,q4l,u,
+gag,6q7,u,
+qi,qxy,u,
+8t9,885,u,
+g4y,5yh,u,
+gn9,31n,m,Мечеть корага бав
+g4b,5gu,m,Мечеть Баштатавул
+ggb,4n5,u,Медресе
+fkf,4da,m,Мечеть Париж аул
+fzx,4r1,m,Мечеть къонгураул
+g5r,4w4,m,Центральная Джума мечеть
+frp,733,u,
+g39,53v,m,Мечеть яр очар
+g9u,54w,m,Мечеть похлавул
+g3c,4ie,m,Мечеть на кольце
+g3m,493,m,Мечеть больницы
+g81,3n6,m,Горелый мечеть
+fjb,8zl,u,

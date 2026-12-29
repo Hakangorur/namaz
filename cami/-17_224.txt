@@ -1,0 +1,104 @@
+s31,a0r,m,Masjid Baiturrahman
+rx6,a1w,m,Masjid Darussalam
+uk6,vn,m,Masjid Besar Al Falah
+sis,cob,u,
+vib,cxs,m,Masjid Ar-Rahman
+ve6,d5w,m,Masjid Miftakhul Huda
+vo9,djo,m,Masjid Darussalam
+uq3,cyz,m,Masjid Al-Idris
+v7q,dex,m,Masjid Syuhada Haji
+qc1,cvy,m,Masjid Darus Sholihin
+ui9,ed0,m,Masjid Baiturrahman
+g1a,8eo,m,Masjid Nurul Huda
+fq6,8je,s,Mushola Al Jannatun Na'im
+vgx,662,u,
+utg,6ek,m,
+u5k,c65,m,Masjid jami diponegoro
+v1c,d41,m,Masjid At-Taqwa
+udt,dvu,m,Masjid Hidayatullah
+un5,df8,m,Masjid Baitul Mu'min
+11ps,70e,u,
+11kt,6vx,u,
+zel,7x4,m,Masjid Sunan Kalijaga
+vek,p9g,u,Galipat-Mbahman-Wlingi
+z4r,mmi,u,Galipat-Mbahman-Sukosewu
+vd8,e6g,u,Galipat-Mbahman-Bendil
+v94,eaf,u,Galipat-Mbahman-Bendil 2
+w6n,ds0,u,Galipat-Mbahman-Blitar Kota
+zqx,7oy,u,Galipat-Mbahman-Ponggok
+qsh,e0s,u,Galipat-Mbahman-Darungan
+x2j,5u2,u,Galipat-Mbahman-Dandong
+rql,toa,u,Galipat-Mbahman-Kesamben
+v61,e8s,u,Masjit Baitul Makmur
+uuc,cbd,s,Musholla Fatkhur Rohman
+dcm,10yw,m,Masjid Al-Ikhlas
+snf,jr9,u,
+qum,grl,m,
+sqk,jq1,u,
+shf,dd,m,Masjid Al Muttaqin
+ttk,111,m,Masjid Al Huda
+xmi,5eh,m,Masjid Jami Srengat
+xbg,5zz,m,
+o9v,12g1,s,Mushola Al-Hidayah
+vgx,663,m,
+rgm,9vr,u,Msjid Baitul Muttagin
+r50,a9z,m,Masjid Baitus Sholikhin
+qto,aee,m,Masjid Baitul Mujahiddin
+r8l,b0m,m,Masjid Jami At-Taqwa
+s02,ak6,m,Masjid Baitul Muttaqin
+sks,9fx,m,Masjid Nurul Muhtadin
+tan,6bo,m,
+i4b,s2q,m,Masjid Nurul Islam
+foy,12e4,s,Musholla Al-amien
+efn,b0o,m,Masjid Hidayatullah
+kzr,9rf,m,Masjid Jami' Nurul Iman
+q7t,9rw,m,Masjid Anharul Ulum
+qkg,b0v,m,Masjid Baitul Atiq
+xta,mjd,m,
+108o,gns,m,Masjid Besar Mustawan
+zdf,7uv,s,Musholla
+ujc,con,m,Masjid Agung Kepanjen Kidul
+tvg,clj,u,
+10lf,115q,s,Mushola Miftahul Huda
+10x3,11ox,u,
+10y9,10y1,u,
+10jf,1120,m,Masjid Darussalam al-Amin
+11qt,12bt,s,MUSHOLA
+11mx,126x,u,SABIHUL MAFRUH
+119q,124n,u,BAITUROHMAN
+1112,10tp,m,Masjid Amantubillah
+10fn,114u,m,Masjid Nurul Huda
+10oz,10v1,s,Mushola Ar-Rahmad
+10k6,10o0,s,Mushola Muhtajudim
+10am,113p,s,Mushola
+10sf,11wo,m,Masjid Baitul Ulum
+10av,11rd,m,Masjid Fuad Qolib Umar Sulton
+11ka,12an,u,AL-IKLAS
+11ao,122p,m,Masjid Al - Ikhlas
+114d,11uw,u,binti khuwailid
+10b1,10cj,u,ASH CHABUL JANAH
+10jr,10ec,u,BAITURROHIM
+zxt,10br,u,Miftahul Janah
+10o8,10gz,m,Masjid Nurulhuda
+w24,o1m,m,Masjid Raya Miftahul Jannah
+10w2,k3t,m,
+1066,fjk,m,Masjid Darul Kurmain
+z5z,7t7,s,Musholla
+st0,1cw,u,Galipat-Mbahman-Kalangan
+ur1,cq9,s,Musholla Al Fattaah
+10go,81,u,
+11lc,cc,u,
+otu,ytb,m,Masjid Ponpes Salafiyah
+v08,co0,m,Masjid Agung Kota Blitar
+ofq,pzn,m,Masjid Al Ma'ruf
+p55,pyc,m,Masjid Al Falaq
+pc2,qnh,m,Masjid Al Falah
+pd3,rg8,m,Masjid Nurul Huda
+p8p,s92,m,Masjid Baiturrahmah
+pyh,se4,m,masjid Baiturrahim
+r47,s79,m,Masjid Jamik Kesamben
+pex,fyk,u,
+qm0,cmb,u,
+u5k,cua,u,
+12cq,rje,u,masjit ptk dawung
+n7n,khi,m,Masjid Baitul Mustaqim

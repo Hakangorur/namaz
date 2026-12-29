@@ -1,0 +1,18 @@
+kgh,kjt,m,جامع مسجدمدنیہ
+kev,khz,m,جامع مسجدنورانی
+khi,kfp,m,مسجدانوارمدینہ
+l0q,kqt,m,جامع مسجدالراحمٰن
+kus,k6q,m,مسجدجنت الفردوس
+kk6,key,m,مسجدبلالؓ
+t8i,5cl,m,جامع مسجد
+tay,5ft,m,مسجد نور||Masjid Noor
+thk,4jg,m,جامع مسجد
+tf8,4i4,m,مسجد بھوجے والی
+t4x,5jf,m,مسجد امیر حمزہ
+t50,5yg,m,مسجد قاسمکی
+84g,a7s,m,Faisal Masjid
+84o,a2b,m,Al-Salfia Masjid
+7mt,9i3,u,
+8ha,aub,u,Eidgah
+kmm,kj3,m,Jamia Masjid Ghosia
+xop,t1y,m,Choti masjid

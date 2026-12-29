@@ -1,0 +1,24 @@
+bs7,g27,m,Mosquée d'Ali Sabieh مسجد علي صبيح|مسجد علي صبيح
+c04,g51,m,Mosquée Ar-rahma
+b94,f4j,u,
+bc2,gbz,m,Mosquée مسجد|مسجد
+jkd,n1f,m,Mosquée de Dasbiyo مسجد دعسبيو|مسجد دعسبيو
+a5i,u6r,m,Mosquée مسجد|مسجد
+ysz,4jb,m,Mosquée Karta مسجد كارتا|مسجد كارتا
+b23,f1d,u,
+wlo,12k5,u,
+glv,b92,u,
+gjo,ca9,u,
+gbl,cy9,u,
+bvx,f81,u,
+anb,eth,u,
+crh,ey,u,
+cs2,7i,u,
+cs5,7n,u,
+fxy,9se,u,
+h4i,amt,u,
+gfq,cxq,u,
+115,zih,u,
+138,zln,u,
+azw,gk7,m,
+qoy,yfz,u,

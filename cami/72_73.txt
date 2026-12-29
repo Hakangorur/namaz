@@ -1,0 +1,112 @@
+fpd,hma,m,جامع الصحابة
+1279,tbs,u,
+9n,lud,m,جامع الرحمن||Al-Rahman Mosque
+cvh,11yf,u,
+cl0,lzv,u,
+1en,dm3,u,
+jdp,g4r,m,جامع التوحيد
+aqb,oyi,m,جامع جب الصخر
+11z,d8g,m,الجامع الكبير
+gfh,1jv,m,
+im7,hb3,m,
+k0g,6hq,m,Hz. Bilal-i Habeşi Camii
+kmg,5oc,m,Fatma Bahadırlı Camii
+kpm,4yu,m,Mustafa Şevki Paşa Külliyesi
+kfo,a54,m,Fevzipaşa Mahallesi Camii
+kdn,bud,m,Oğulpınar Mahallesi Camii
+mrg,7ic,m,Akyayla Camii
+mmx,tex,u,
+h86,ofr,m,
+j52,anf,m,İbrahimpaşa Camii
+70s,9au,m,
+uu3,cyo,m,جامع بافللور
+rds,fb2,m,جامع سعد بن معاذ
+tpx,gvw,m,
+c5w,azy,u,
+byb,9tu,u,
+k1z,9cx,m,Çakıryiğit Mahallesi Camii
+dz6,e7e,u,
+x35,cg7,m,
+u40,eip,m,مسجد صلاح الدين
+xry,103o,m,جامع القرية
+xbc,2dy,m,Akpınar Mahallesi Camii
+u7u,ewj,m,جامع الثانوية الشرعية
+950,cfs,m,
+v1i,eb6,m,جامع الفرقان
+19u,mrl,u,
+1br,mu5,u,
+edq,10oc,m,
+nor,jpk,u,
+nrk,k1c,u,
+kj4,3pc,m,Hacı Abdullah Güzelen Camii
+kt7,3yr,m,ŞEhit Metin Keklik Camii
+lfy,4ck,m,Hz. Yunus Camii
+l2s,4zv,m,Kubbetül Sahra Camii
+ini,54s,m,Yenişehir Camii
+uac,ere,m,مسجد أبو بكر الصديق||Abu Bakr Al-Siddiq Mosque
+v4s,emk,m,مسجد طلحة بن عبيد||Talha bin Ubaid Mosque
+tkw,lka,m,جامع المنصورة
+u2u,fo9,u,
+v8v,gdo,u,
+u31,ehg,u,
+tx6,e2y,m,جامع سيدنا داوود
+9m,lu8,u,
+o1k,ayy,m,Bükülmez Mahallesi Camii
+luk,dmg,m,Kuşaklı Mahallesi Camii
+lzl,b5v,m,Alakuzu Mahallesi Camii
+i8d,cdx,m,Cilvegözü Mahallesi Camii
+lq4,8ca,m,Kumsat Hz. Muhammed Camii
+nvp,9fi,m,Bellene Mahallesi Camii
+o66,8c0,m,Davutpaşa Mahallesi Camii
+o77,6fh,m,Hz. Ömer Camii
+dxw,gyx,u,
+e90,qdj,u,
+e0t,qjk,u,
+un7,elx,m,مسجد عبد الرحمن بن عوف||Abdul Rahman bin Auf Mosque
+8l3,eu4,m,الجامع الكبير
+l8o,rbr,u,
+cq1,u0p,u,
+hhv,o2g,u,
+gq3,kq9,u,
+g2v,kgq,u,
+g1f,kyb,u,
+9tr,y46,u,
+d2p,s10,u,
+ayl,sw0,u,
+anl,otp,m,Grande Mosquée d'Atarib
+b1t,pd7,u,
+6qq,k65,u,
+6nj,k7t,u,
+80p,ehe,u,
+5qj,aji,u,
+aac,ij1,u,
+c9w,osj,u,
+cb8,onf,u,
+x3,d8e,m,مسجد الصحابة
+oh,cuc,u,
+cz,d22,u,
+15d,dcg,m,مسجد الأحمدو
+16o,ddf,m,جامع العاشوري
+teh,11wf,u,
+jr5,5fw,m,Hacı Halil Dergi Camii
+k8n,55d,m,Atike Hanım Camii
+69v,pgj,u,
+d2j,12bw,u,
+lz2,r2z,u,
+8gw,eg6,u,
+hj2,g62,u,
+j9h,59m,m,FATİH SULTAN MEHMET CAMİİ
+iys,5j9,m,Çifteminareli Camii
+jbh,5rg,m,Hacı Mehmet Karaçadır Camii
+jv2,5xn,m,İbrahim Halil Camii
+jsp,67v,m,Mübareek Camii
+k8a,6q2,m,Ayazlar Camii
+jzc,7kr,m,Toki Camii
+jtj,4p4,m,Hacı Suphi Çimen Camii
+jj2,4yk,m,Tevhid Camii
+j5h,8xr,m,Güverada Camii
+k7c,4qp,m,Hz. Hamza Camii
+lbv,4v2,m,Abuzer Camii
+h79,odp,m,
+kl7,56l,m,Hayrat Camii
+kp7,593,m,Çarşı Camii

@@ -1,0 +1,87 @@
+b8,qoz,u,Baniachong Shahi Eidgah
+1wx,sf5,m,Bibir Muqam Masjid
+wws,11mv,u,দামোধর তপী মসজিদ
+wwt,113k,m,New Masjid Mahmudpur
+128r,tpz,u,নীলপুর বাজার জামে মসজিদ
+10up,fli,u,আবুর হাটি জামে মসজিদ
+127i,hm6,u,আবুর হাটি জামে মসজিদ
+isx,imm,u,Shamarchar Hizbul Madrasa and Mosjid
+j94,jrt,u,Kartikpur Shantipur Eidagh Math
+jzf,iye,u,Shib Mondir,Shibtala,Kalampur.
+kal,k0q,u,Kartikpur East Jame Mosjid
+jpl,ix8,u,Kamalpur Noagoan Eidgaha Math
+j3z,i36,u,Noagoan Kamalpur Jame Mosjid
+ihw,i4g,u,Noagoan Chakbazer Mosjid
+jdg,k6r,u,Shantipur Jame Mosjid
+jke,k75,u,Kartikpur West Haty Jame Mosjid
+jma,k80,u,Islampur Jame Mosjid
+iil,i8s,u,Myti Jame Mosjid
+j95,j7x,u,Myti Notun Haty Jame Mosjid
+iy1,k2i,u,Kartikpur Kanda Haty Jame Mosjid
+j4u,ju7,u,Noarchar Jame Mosjid
+jk8,i5b,u,Madhupur Jame Mosjid
+jlz,hv1,u,Manikda Jame Mosjid
+r3z,rn3,m,Sharifpur jame mosque
+r9m,rlb,m,Sharifpur old jame mosque
+qud,r3h,m,Patna and Tegorhati jame mosque
+rvg,q12,m,Chatalpar jame mosque
+sz5,ojj,u,Hindo der deb sthan, Dottogram
+rl2,mis,m,Alinagar South para jame mosque
+rsu,ml7,m,Islampur neu haat mosque
+rub,mk7,m,Islampur Jame Mosque
+sfx,nic,m,Modhurapur Mosque
+u0e,oln,m,Dholkotob jame mosque
+ti8,ogb,m,Dholposhi jame mosque, south para
+scu,ngo,m,Vatipara mosque
+se9,n2y,u,Alinagar EastHati khanka sharif
+scv,n1w,m,Siddiknagar Jame Mosque
+sgh,mqb,m,Vastipara kazibari jame mosque
+shf,miu,m,Alinagar North para jame mosque
+sm3,mm2,m,Nurnagar jame mosque
+snf,mob,m,Pashanagar jame mosque
+snz,mko,m,Nayanagar new para jame mosque
+r6m,i4w,m,Sechoni Jame Masjid (Dakkhin Hati)
+qzs,ick,m,Anwarpur Jame Masjid
+h5x,g9w,m,Kashipur jame mosque and Idgah
+i6i,g5x,m,Shorifpur jame mosque
+ikf,hh8,m,Daudpur jame mosque
+j0l,hna,m,Daudpur govt. cluster village jame mosque.
+iqs,idy,m,Doulotpur jame mosque
+k9s,ban,m,Rahutola jame mosque
+i1r,cmj,m,Batyarabad jame mosque
+k26,dvh,m,Nijgao Jame mosque.
+jgg,eg3,m,Atgao purbo para jame mosque
+jom,e12,m,Atgao poshchim para jame mosque
+khe,d3k,m,Sonakandi jame mosque
+kj9,cdk,m,Shonakandi Notun Para Mosque
+kz0,cep,m,Mirzapur jame mosque
+6qi,gix,m,Hosenpur boro noya hati jame mosque
+73i,gap,m,Srihile jame mosque
+928,fsq,m,Mannanpur jame mosque
+9xl,f7d,m,Kartikpur bazar hati mosque
+9tv,en8,m,Kartikpur jame mosque
+5um,i4q,m,Sennagor islampur jame mosque
+5n6,hwd,m,Sennagor jame mosque
+9tk,j72,m,Yearabad jame Mosque
+ko8,rf4,m,Noruttompur Hojrot Sha Jalal Roh:Jame Mosque
+j3i,oxt,m,Dhonpur Karar Par Mosque
+iz0,p29,m,Chondonpur Jame Mosque
+ixp,p2j,m,Karar par Jame Mosque
+iyd,oq0,m,Dhonpur Panje Ghana Jme Mosque
+j0d,oew,m,Dhonpur Purbo para Baitush Salam Jame Mosque
+bkk,l4c,m,Mirzapur jame mosque, length 120 feet, width 45 feet
+42u,xgw,u,কাগাপাশা জামে মসজিদ
+20b,rsu,m,রাজবাড়ী জামে মসজিদ||Rajbari Jame Masjid
+guu,280,m,Gobindasree Bajar Masjid
+h03,2t4,u,Shanti Para Jame Mosjid
+heb,3hn,u,Nur-Pur Jame Mosjid
+1s4,74t,m,The GAYEBANA Masjid
+qzt,icm,u,
+x1b,yv0,m,Pagla Jame Masjid
+tul,e9,u,বানিয়াজুড়া মসজিদ
+z27,c98,u,শরিয়তপুর জামে মসজিদ
+ylc,cf2,m,Shantipur Jame Masjid শান্তিপুর জামে মসজিদ
+yco,cp7,m,Golokpur Bazar Jame Masjid
+12ek,h77,m,Noyahalot Mosque
+12ch,hqm,u,Jamalganj Eidgah
+20a,rsu,m,

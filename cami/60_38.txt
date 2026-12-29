@@ -1,0 +1,8 @@
+mhn,wjo,m,مسجد بشر||Mosque Bishr
+mm7,w7i,m,مسجد التوحيد|مسجد عيت زقزوق|Mosque
+mx1,xq2,m,مسجد أبوبكر الصديق||Mosque
+m14,wyz,m,مسجد الإسكان العام||Mosque
+mkf,ww6,m,مسجد عبدالله بن عباس||Mosque
+mya,w8v,m,مسجد خالد بن الوليد||Mosque
+np0,zjl,m,مسجد الامام عبدالعزيز بن باز||Mosque
+jsi,fbp,u,

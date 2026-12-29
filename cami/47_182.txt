@@ -1,0 +1,29 @@
+pgq,m6u,u,
+bgd,219,u,খাইয়ার বক্তার বাড়ীর কেন্দ্রীয় জামে মাসজিদ
+6vg,8xg,u,Shahebbazar Eidgah
+iti,7t,m,Masjid
+lw7,aa2,m,Monkashair Bazar Masjid
+1ia,d1w,m,Rasulpur Central Jame Masjid
+1ga,cpw,m,Rasulpur Gausia Jame Masjid
+1a3,csm,m,Rasulpur Dokkhin Para Masjid
+6c,ddg,m,Shim Pur Northern Para Baitul Mamur Jami Mosque
+119i,7my,m,Bangladesh Gas Field Jame Mosque
+10kc,87d,m,Dighir Par Jame Mosque
+10li,8d0,m,Maulavipara Jame Mosque
+b9y,cbl,m,নারায়নপুর দক্ষিনপাড়া জামে মসজিদ||Narayanpur South para Jame Mosque
+pdw,fbb,m,
+buw,c2i,m,বায়তুল নূর পাঞ্জেগানা মসজিদ||Baitul Noor Panjagana Mosque
+brs,cbk,m,
+bra,cbj,m,নারায়নপুর উত্তর পাড়া জামে মসজিদ||Narayanpur North Para Jame Mosque
+bio,cbp,m,Narayanpur Madhyapara Noore Madina Jame Masjid
+bbx,c73,u,নারায়নপুর দক্ষিণপাড়া কেন্দ্রীয় ঈদগাহ||Narayanpur Dakshinpara Central Eidgah
+bun,bhl,m,নারায়নপুর জামে মসজিদ||Narayanpur Jame Masjid
+b8h,c32,m,চাঁন মিয়া ফকির জামে মসজিদ||Chan Mia Fakir Jame Mosque
+s07,4ky,m,নূর-এ-মদিনা জামে মসজিদ||Noor-e-Madina Jame Masjid
+ruz,4pt,m,ভাতুরিয়া কেন্দ্রীয় জামে মসজিদ||Bhaturia Central Jame Masjid
+n1x,gtn,u,টনকী পূর্বপাড়া জামে মসজিদ
+nl1,gc9,u,টনকী কেন্দ্রীয় জামে মসজিদ
+ij8,5w,m,Coleege MOSQUE
+yri,7h4,m,Ulchapara Shahi Masjid
+1jh,d23,m,Rasulpur Eidgaha||Rasulpur Central Jame Masjid
+12ka,86w,u,Ghatura Kendrio Jame Mosjid

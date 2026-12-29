@@ -1,0 +1,20 @@
+10c3,v5d,m,Masjid As-Salam
+ztb,uqr,m,Masjid Al Munawaroh
+12bw,xwl,m,Masjid As-Shidiq
+10a3,tg0,m,Masjid Al-Muttaqin Dulisen
+10kl,t9o,m,Masjid Baiturrohman Tekik
+10cs,t4t,m,Masjid Al-Ikhlas Gelang
+10hf,t10,m,Masjid Baitussalam Tlogowarak
+11lq,mlr,u,
+11y3,mvd,m,Masjid Al-Furqon, Dusun Bungkus, Parangtritis
+10sm,pup,s,Mushola Parangtritis II
+10u7,poc,s,Mushola Parangtritis I
+zvd,vog,m,Masjid Baitussalam
+zyu,vbu,m,Masjid Baiturrahim
+11e6,w9i,m,Masjid Jenderal Soedirman
+11l8,oos,m,Masjid Jami Maulana Maghribi
+10y5,p1k,m,Masjid Parangkusumo
+10v2,paq,u,
+12hn,ocy,u,
+12ch,kk6,u,
+11br,p08,u,

@@ -1,0 +1,31 @@
+10k8,yy,u,
+vvj,6y6,m,مسجد أم القرى
+vtf,5xq,m,مسجد عبيدة ابن الجراح
+wk0,6qw,u,
+w3c,8c5,m,Mosquée Hay Lakdim
+vkk,8i3,m,mosquee Annahda
+vqv,8a8,m,mosquee Al Mohamadi
+u83,89d,m,Mosquee AL Kholafae
+vu4,8kz,m,mosquee Imam Nafie
+v5a,7si,m,mosquee Arrayane
+v8n,7xj,m,mosquee Othman Ibn Affane
+uqy,785,s,salle de priere lahouna
+v4r,7nu,m,mosquee Attawba
+vpo,7nz,m,mosquee Elhoria2
+vrc,7bw,m,mosquee alwahda
+v27,8o1,m,Mosquee Khalid Ibn Alwalid
+uhc,8gq,m,Mosquee Lmhareg
+ui1,73o,m,Mosquee Douar lahouna 1
+unf,7ko,m,Mosquee Attakadom
+uqd,7ri,m,Mosquee Ibrahim al khalil
+vi2,859,m,mosquee horria
+v5q,86d,m,Mosquee PAM
+vli,7ix,m,mosquee Mokhtar Essoussi
+vd0,7xe,m,mosquee Annour
+wej,7cg,m,mosquee Imam Moslim
+uwu,882,m,Mosquee Arrahman
+uqx,8z6,m,Mosquee Alouisi
+ujv,8pt,m,Mosquee Houssein ben ali
+uwt,7ff,u,
+v2q,71c,m,Mosquee Houtheifa ben yaman
+v88,7jc,m,Mosquee Arafat

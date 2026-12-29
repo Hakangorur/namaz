@@ -1,0 +1,34 @@
+h9g,c1u,m,Taher Al Hamidi Mosque
+b1s,75c,m,مسجد الحرابوه
+fv4,b4h,u,
+g06,bar,m,Young Muslims Mosque
+w6g,k6q,u,
+w1y,kbf,m,المسجد العمرى||Al-Omry Mosque
+ic9,kh8,u,
+12dx,qly,m,جامع نجع الحجيري
+12di,qyg,m,جامع عزبة الجبل
+rwv,ldi,u,
+g6z,jis,u,
+fw9,a8g,u,
+du9,9vb,u,
+ffr,avc,m,مسجد احمد نجم||Ahmed Negm Mosque
+ffj,arz,m,مسجد سيدى ابو الحجاج الاقصري||Sidi Abou Al Hagag Al Aqsry Mosque
+fll,a96,u,
+gey,am5,u,LX_NW_P002_MOSQUE002
+gds,aj7,u,LX_NW_P002_MOSQUE001
+gob,9ic,m,LX_SW_P005_MOSQUE001||Hassan Fathy Mosque
+et2,apz,u,
+ecu,a5u,u,
+fil,a81,u,
+fsb,bib,u,
+f4p,b35,m,Abu Ayad Mosque
+f37,ak3,u,
+fmk,b43,m,مسجد الحاج منصور||El Hag Mansour Mosque
+dy9,a9a,u,
+e5v,a8a,u,
+ggc,bfb,u,Elsaid Youssef Elhagagy
+gl2,bs3,m,El Sayeda A'esha Mosque
+gtk,bxn,m,El Salam Mosque
+h2p,bzm,m,Rifai Mosque
+hj4,cf8,u,Noor El Iman
+hb3,bvs,u,

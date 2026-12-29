@@ -1,0 +1,935 @@
+w3u,jo0,m,Port Link Jaame Masjid, Port link Rd, Chattogram
+vzb,kh6,u,Ijtema Maidan, Bhatiary, Chattogram
+w83,jc0,m,Ramjan Ali Bari Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Chattogram
+12e5,grz,m,Joramtal Railway Colony Jame Mosque
+122y,fvo,m,Khandkar Jame Masjid, Kumira, Chattogram
+1202,gs7,m,Dalas Filling Mosque, Sonaichhari, Chattogram
+10qi,hma,m,Ata Colony Mosque, Baraowlia, Dhaka - Chittagong Hwy, Sonaichhari, Chittagong
+111i,hsm,u,South Sonaichhari Tripura Para Primary School, Sonaichhari, Chittagong
+100b,hud,m,Abul Khair Group Masjid, Sonaichhari, Chattogram
+106x,hkg,m,Haydar Ali Chowdhury Jame Masjid, Sonaichhari, Chattogram
+zpv,hjr,m,Sonaichhari Jame Masjid, Sonaichhari, Chattogram
+1020,hcy,m,Sitalpur Gawsia Islamia Dhakil Madrasa Jame Masjid, Sonaichhari, Chattogram
+z7l,hkb,u,
+vxi,je2,u,22.413841, 91.751300
+vvk,jdf,u,
+vwy,jjo,m,Banur Bazar Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Chattogram
+vqn,ji0,m,Manullah Showdagar Jame Masjid, Haji Thobarek Ali Chowdhury Bari Chowdhury Bari 
+vkj,jiy,m,Abu Monsur Jame Masjid, Abu Monsur Jame Mosjid, Rd, Chattogram
+vlv,jms,u,Badsha Jame Mosjid, Tulatoli Rd, Chattogram
+vdb,j33,m,Baitul Aman Jame Masjid, Salimpur, Chattogram
+vgh,jnz,m,Shaheed Samsuddin Chowdhury Jame Masjid, Fouzderhat Station, Jolil Bazar, Chatto
+v79,j0l,m,Hajmir shah masjid, Salimpur, Chattogram
+va1,jmk,u,
+v1s,jpu,u,
+v1o,jqq,m,Foujdarhat Central Mosque, Salimpur, Salimpur Union, Chattogram
+uwx,jib,u,
+usr,jtr,m,Puraton Daiya Bari Jame Masjid
+yg1,hu4,u,
+xbv,ibr,m,Murad Choudhury Jame Masjid, Bhatiari, Chattogram
+xre,iv1,m,Qutub Abbas Shah Jame Masjid, Bhatiari, Chattogram
+uic,jn8,u,
+ugn,jwg,m,Banglabazar Jame Masjid
+u6m,jpo,m,TB Hospital Jame Mosque, TB Hospital, Fouzderhat, Salimpur Union, Chattogram
+tsp,k65,u,
+tt2,k67,m,Mohsen Fakir Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Chattogram
+tjy,ka0,u,
+tbr,k0h,u,
+t6s,jwo,u,
+xj4,ijb,m,Masjid, Bhatiari, Bhatiari, Bhatiari Union, Chattogram
+x0s,ie5,u,
+wnq,iwk,u,
+wke,j3a,m,Aptoris Limited Ibadatkhana,Mosque, Bhatiari, Bhatiari Union, Chattogram
+wcm,j0s,m,Hazi Badsha Miya Jame Mosque, Bhatiari, Bhatiari Union, Chattogram
+xdk,ir0,m,Hashnabad Jame Masjid, 4 no word, Bhatiary, Chattogram
+w4j,j01,m,Jane Ullah Munshi Bari Mosque, Jane Ullah Munshi Bari, Bhatiari Union, Bhatiari,
+w94,iv0,m,Khilla Para Jame Masjid, Unnamed Road, Bhatiari, Bhatiari Union, Chattogram
+xbh,iyk,u,
+x2i,ixx,u,Baba Magfirat Dewanbagh Sharif, Bhatiari, Chattogram
+wu3,j4g,u,
+wpq,jbu,m,Hazrat Hussain Shah (RA) Jame Masjid, Collage Para Road Bhatiary, Chattogram
+wjl,jdb,m,Shamni Para Jaame Masjid, Bhatiari, Bhatiari Union, Chattogram
+wnt,jqf,u,
+ta9,kl4,u,Modni Mosjid, Salimpur, Salimpur Union, Chattogram
+t48,krf,m,Waisul Qarni (RA) Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Latifpur, Chatt
+vuh,jq2,m,Boja Ghazi Shah Jame Masjid, Salimpur, Salimpur Union, Chattogram
+we9,lau,m,Baitul Noor Jame Masjid, Salimpur, Chattogram
+vm9,l15,m,Mukti Jodha Basti Nagar Jame Masjid, Salimpur, Chattogram
+ujz,k28,m,Jamal Kazi Jame Masjid, Salimpur, Salimpur Union, Chattogram
+u9u,k57,m,Land House Jame Masjid
+tzo,kaw,m,Nur Mohammad Jame Mosque, Fokirhat, Nur Mohammad Bari Road, South Salimpur, Chat
+u6t,koe,m,Sat Auliya (RA) Jame Masjid, Bayezid Link Rd, Chattogram
+tyf,kj5,m,Fakir Para Baitul Atiq Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Chattogram
+ubd,kea,m,Azizia Mubidia Hakimiya Jame Masjid, Bayezid Link Rd, Salimpur, Chattogram
+tta,kbu,u,
+til,ku7,u,
+tgr,l81,m,Baitus Salam Jame Masjid, Salimpur, Chattogram
+t7r,lh4,m,Nandon Housing Jame Masjid, Salimpur, Chattogram
+t58,l8l,m,Siddik e Akber Jame Masjid, Unnamed Road, Salimpur, Chattogram
+st4,la0,m,Colonel Hat CDA Jame Mosque, Salimpur, Chattogram
+sy5,k4k,m,Ahmadullah Kazi Bari Jame Masjid, Salimpur, Salimpur Union, Chattogram
+sz9,kpf,m,Siddiqe Akbor (RA) Jame Masjid, Nilambar Talukdar Road, Chattogram
+sz2,kvg,m,Makki Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Chattogram
+sf6,krz,u,
+skx,l5l,u,
+ss0,l4x,u,
+shc,kp0,u,
+s5u,kx6,m,Baitul Moqaddas Jame Masjid
+sa3,ktb,u,
+rzw,k5h,u,
+sb0,kqy,m,Zakerul Ulum Jame Masjid, Madrasa Rd, Chattogram
+sbx,kjr,m,Kutub Jame Masjid, Chattogram
+s6g,lc2,m,Ispahani Summit Alliance Mosque, Chattogram
+s56,llm,u,
+s19,lpa,m,PDB Jame Masjid, Chattogram
+s8v,l3s,m,Darogabari Furqania Madrasa and Mosque, Colonel Jones Road, Chattogram
+s1c,l4v,u,
+s33,krl,u,শাহ আছদ আলী বাড়ি এবাদতখানা
+s2y,ktf,u,Baitur Rahmat Jamea Mosjid, Colonel Jones Road, Chattogram
+rrl,loh,m,A K. Khan Jaame Masjid, Chattogram
+roc,lol,u,
+ri9,lgf,m,Goru Bazar Jame Masjid, Alankar more, Chattogram
+qt8,kmc,u,
+rba,kl6,u,
+q7i,kco,u,সাগড় পাড় মসজিদ
+qs9,kwh,u,
+qmg,kvr,m,Mohammad Hossain Chowdhury Jame Mosque, Chanmia Road, South Kattali, Chattogram
+qlz,l4a,u,
+qeg,kx8,u,
+qee,kk2,m,Baitul Mamur Jame Masjid, Unnamed Road, Chattogram
+qa3,ky8,m,Nowarish Khan Chy Bari Mosque, Unnamed Road, Chattogram
+qgh,kwk,m,Alhaj Ashraf Ali Jame Masjid, Goli Chipa Para, Chattogram
+q70,l1d,u,
+q0p,l0i,m,Phul Chowdhury Para Akbar Ali Jame Masjid, Phul Chowdhury Para, Chattogram
+q5h,lfn,m,Masjid-A-Baitul Azim, Halishahar Housing Estate, Chattogram
+rkz,ltw,m,Haji Abdul Ali Jame Mosque, Port Connecting Rd, Chattogram
+rl2,ly5,m,Honeymoon Tower Masjid,Honeymoon Tower (1st Floor)D.T.Road Abdul Ali Hat, Chatto
+rho,lv1,m,Baitul Moazzam Central Jame Masjid, Sagorika Rd, Chattogram
+rfj,lq9,u,
+r7x,lu7,u,
+qtm,m3x,m,Green View Residential Area Jame Masjid, R/A Port Connecting Rd, Chattogram
+psg,m97,m,AC Masjid Halisahar, Ac mosjid, Chattogram
+oz2,mkl,m,Port New Market Jame Masjid, Port Connecting Rd, Chattogram
+ov3,mn6,m,Baitul Araf jame masjid, Port Connecting Rd, Chattogram
+qjc,mbo,u,Hazrat Abdullah Shah (Rh.)
+qcv,mc4,u,Chan jamadar mosjid, Chand Jomadar, Mosjid Lane, Middle, Bow Bazar, Chattogram
+q28,mfh,m,Anondipur Jame Masjid, Anandipur Rd, Chattogram
+pk1,mfj,m,L Block Mosjidul Salam, L Block Jame Masjid, Port Connecting Rd, Chattogram
+p5v,mjq,m,Monsur Market Mosque, Halishahar Rd, Chattogram
+p0y,mlo,m,Port graveyard mosque, Chittagong Port Graveyard, Port Connecting Rd, Chattogram
+opw,n0t,u,
+pf4,mry,m,Singapore Somobay Somiti Market Mosque, Agrabad Access Rd, Chattogram
+pj6,n1l,m,Rowshon Mannan Jame Masjid, Agrabad Access Rd, Chattogram
+pf1,nes,m,Osmania Jame Masjid, Muhuri Para Road, Chattogram
+qje,mgm,m,Alhaj Monir Ahmed Jame Masjid, Noya Bazar, Chattogram
+qjk,mac,m,Notun Bazar Shahi Jame Masjid, Dhaka Chittagong Highway, Chattogram
+qla,mx7,m,Bow Bazar Jame Masjid, Bow Bazar, Chattogram
+qgz,n15,m,Boro Pukur Par Masjid, Fatema monjil, Boro pukur par, Chattogram
+qo5,myf,u,
+qdr,mil,u,
+q68,min,m,Basundhora Hazrat Abu Bakr Siddique (R) Jame Masjid Complex, Mayor road, Chattog
+pna,nyj,m,Pir Bari Jame Masjid, Halishahar Rd, Chattogram
+pm3,l72,m,Abbas Para Jame Mosque, Unnamed Road, Chattogram
+p5n,lhv,m,Physical Training College Mosque, Halishahar Rd, Chattogram
+p5x,l3f,u,
+ovy,m8g,m,Bandar Prodhan Jame Masjid, Port Colony Rd, Chattogram
+oyb,lgy,m,M. A. Aziz Masjid
+pf9,lwr,m,Sundobi Para Jame masjid, Lane No. 9, Chattogram
+p9m,ma9,m,Baitur Rahman Jame Masjid, Boropole Housing Society, North Halishahar, Chattogra
+ohd,lx2,m,Vuiya Gazi Jame Masjid, Port Link Rd, Chattogram
+o3o,ln6,m,Ashraful Ulum Madrasa Mosque, Ananda Bazar, Chattogram
+ob4,m1i,m,Nurkhan Chowdhury Zame Mosque, Sottar haji bari halisohor, Chattogram
+oct,ml5,m,Baittun Noor Mosque Graveyeard, Port Link Rd, Chattogram
+o6b,m35,m,Halima Hakim Forkania Madrasha & Mosque, Unnamed Road, Chattogram
+oqw,l4y,m,Hafej Muniruddin Nurullah (R) Jame Masjid, Halishahar Rd, Chattogram
+oiq,ls3,m,Safarnesha Jame Masjid, Munir Nagar, Jora pukur par, Chattogram
+ns3,lgn,m,Abdul Aziz Malum Jame Masjid, CEPZ Connecting Rd, Chattogram
+nnv,lli,m,Sachi Chawdhury Para Mosque, Alishahpara Rd, Chattogram
+noi,m3t,m,Khwaja Gharib Nawaz Jame Masjid, Maizpara, Big Grave Road, Chattogram
+nwi,mbw,u,১ নং সাইট জামে মসজিদ
+nlx,mfn,m,Abdul Mabud Saudagar Jame Mosque, Bus Stop, Ishan Mistry Hut, Chattogram
+nqs,lvk,m,Halishahar Islamia Complex & Mosque, Unnamed Road, Chattogram
+nll,m8t,m,Loharpul Mosque, Niscintapara, Chattogram
+ngy,m0l,m,Baitul Aman Jame Masjid, Kumari Dighir Par Jame Mosque, Chattogram
+ngn,ls6,m,Abdul Khalek Showdagor Jame Masjid, Alishahpara Rd, Chattogram
+n6k,lp1,m,Khanjahan Ali (RA) Jame Masjid, CEPZ Connecting Rd, Chattogram
+n78,luv,m,Baitul Izzat Jame Masjid, Mailer matha, Kalu member er barir west side, Chattogr
+nhl,m8v,m,Ali Sarang Jame Mosque, Halisahar, Chattogram
+na2,m8i,m,Hadu Sharang Jame Mosque, Hadu Sarang Bari, Chattogram
+n1x,lzk,u,
+mql,lo5,u,Baitur Redwan Jame Mosjid, Gazi barir kalshir dige road C.E.P.Z, Chattogram
+n0f,lr2,m,Washil Chowdhury Para Mosque, South Middle Halishahar, Kolshi Digir Par, Chattog
+mpl,ljz,u,
+ml3,kzs,m,CEPZ Central Mosque, CEPZ HP-DRS., Chattogram
+naq,lhf,u,Hajrat Jafar Ali Malum Moshjid
+naf,lh2,u,ঐতিহ্যবাহী হযরত জাফর আলি মালুম জামে মসজিদ
+o67,kmy,u,Prayer Place At Ananda Bazar Sea Beach, Chittagong Coastal Rd, Chattogram
+psa,m1e,m,G-Block Shahi Jame Masjid gul chattar, Port Connecting Rd, Chattogram
+q5c,lox,u,
+qa5,lko,m,Halishahar Housing Estate Central Jame Masjid, Somoy Rd, Chattogram
+q9y,ll1,m,A-Block Jame Mosque, Halishahar, Chattogram
+pyw,m3a,u,Halishahar H-Block Jame Mosjid, Halishahar,H-Block,Lane-02,Road-01,House-01, Cha
+q38,m3e,m,Khan Bari Baitush Sharaf Jame Masjid, Kalibari Mondirer pashe, Chattogram
+q69,lsb,u,Bashir-ullah Baituch Salam Masque, New I-Block, house13, Chattogram
+q1r,m7q,m,Old Qazir Hat Jame Masjid, Sayed Vila, House-07 Road-02, Chattogram
+qaj,m0f,m,Anandadhara Abdus Sobhan Jame Mosque, SH Villa, Halishahar, Chattogram
+qe6,lz5,m,Omor Jahan Jame Masjid, Halishahar Rd, Chattogram
+ql6,ljm,m,Hazrat Osman Jame Masjid, Bus Stand A block, Rd No. 1, Chattogram
+qjr,lbv,m,Baitun Nur Jame Masjid, Halishahar, Chattogram
+qfg,nef,m,Wapda Colony Jame Masjid, Eidgah, D T Road, Monsurabad, Chattogram
+qan,ncq,m,Madajjapara Mosque, Unnamed Road, Chattogram
+q7m,n4n,m,Hazardighi Jame Mosque, Eadgha, Chattogram
+q44,mug,m,Ramna residential area Jame Masjid, Road No-1, Masjid Road, North Agrabad, Chatt
+py8,mzy,m,Rongipara Choto Masjid, Unnamed Road, Chattogram
+q6j,n0r,m,Eidgah Hazar Dighir Par Munshi Para Mosque, Eadgha, Chattogram
+q08,mvy,m,Ali miya jamiya mosque, Shiraz Mansion, 351/b-2 Rd No 2, Chattogram
+pr9,msb,m,Agrabad Housing Jame Mosque, Unnamed Road, Chattogram
+poh,myc,m,Shantibag R/A Jame Masjid, Padda R/A Rd, Chattogram
+pup,mtm,m,Shyamoli Residential Area Jame Masjid Agrabad, Unnamed Road, Chattogram
+pvs,n5w,m,Rongipara Boro Jame Masjid, Padda R/A Rd, Chattogram
+pt5,nmc,m,Purbo Muhuri Para Jame Masjid, Unnamed Road, Chattogram
+psc,nkd,m,Rangipara New Jame Masjid, Muhuri Para Road, Chattogram
+pp0,nck,m,Muhuri Para Jame Masjid, Muhuri Para Road, Chattogram
+qe0,nju,m,Wali Miah Contractor Jame Masjid, Dhaka Trunk Rd, Chattogram
+prj,nio,m,Yakub Bin Hajar Mosque, Muhuri Para Road, Chattogram
+pt5,noj,u,
+pzt,nlw,m,Khan Shaheb Abdul Hakim Jame mosque, Mistripara Rd, Chattogram
+q77,nj8,m,Abdul Jalil Jam-A-Masjid, Khan Shaheb Abdul Hakim Mia Rd, Chattogram
+q76,new,m,Baitul Mamur Ali Jam-A-Masjid, Poschimpara Road, Chattogram
+q8s,ngq,m,Imambari mosque, Alhaj Bajlul Karim Chowdhury Lane, Chattogram
+puf,nbq,m,Muhuri Para Choto Masjid, Rahaman bari, North Muhuri Para Road, Chattogram
+q22,nqz,m,Askarabad Jame Masjid, Askarabad, Laboratory gali, Chattogram
+qbb,no8,m,Latifjan Bibi Jame Masjid, Dhaka Trunk Rd, Chattogram
+q5l,ny6,m,Askarabad Ghor Masjid, Askarabad D T Road, Laboratory lane, Chattogram
+q48,o3l,m,Dewanhat Chanaullah (s.) Masjid, Dhaka Trunk Rd, Chattogram
+prs,nw3,m,Baitul Jannat Jame Masjid, Agrabad, Chattogram
+pzq,nvw,m,Lal Masjid (Baitun Nur Jame Masjid), Mistripara Road, Agrabad, Chattogram
+ps0,o1r,m,Karnaphuli Market Jame Masjid, Sheikh Mujib Road, Chattogram
+pwi,o34,m,Sayeed Hasan Ali Masjid, Sheikh Mujib Rd, Chattogram
+q30,o7g,m,Masjid E Dewania, Dhaka Trunk Rd, Chattogram
+pvu,o4j,m,Agrabad Fire Station Masjid, Fire Service and Civil Defence, Chattogram
+pti,o64,m,Al Mustafa Jame Mosque, Sheikh Mujib Road, Shultan Coloni,Choumohoni, Agrabad, C
+pxb,o96,m,Baitun Noor Jame Masjid, Masjid Market, Dewanhat, Chattogram
+py9,oaa,m,Baitur Rahmat Jame Masjid,1 No Supariwalapara, Supariwala Goli, Masjid Market, C
+pug,okq,m,Baitul Hamd Jame Masjid, MOTIAR POOL, Pathantuli Rd, Chattogram
+pxf,oja,m,Baitul Aman Masjid, D.T. Road, Choto Masjid Goli, Dhonialapara, Chattogram
+pud,ogy,m,Baitur Ridwan Jame Masjid, Dhaka Trunk Rd, Chattogram
+ppx,ofv,m,Ghaibi Masjid, Pathantuli Rd, Chaumuhani, Chattogram
+pnv,oa2,m,Pathantuli Chattswarai Ghaibi Mosque, Pathantuli Rd, Chattogram
+poh,okp,m,Ear Ali Jame Masjid, Commerce College Road, Chattogram
+oy8,ocy,m,Baituch Challah Jame Masjid, Unnamed Road, Chattogram
+p3h,o58,u,Agrabad Par Railway Colony Jame Mosjid, Sheikh Mujib Rd, Chattogram
+pk0,oek,m,Mog Pukur Par Jame Masjid, Agrabad, Chattogram
+pe2,oom,m,Michipukur Par Jame Masjid, Jugi Chand Mosjhid Lane,West Mother Bari Bazar, Chat
+pbx,om9,m,Baitus Salah Jame Masjid, 12 Quarter Ln, Chattogram
+p3j,on3,m,Jugi Chad Masjid, Jugi Chand Mosjid Ln, Chattogram
+pei,ot5,m,Pelika Church and Maktab Mosque, Dhaka Trunk Rd, Chattogram
+p9y,oke,m,12 Querter Jamme Masjid, Commerce College Road, Chattogram
+p9n,or6,m,Late Daraf Ali Saudagar Jame Masjid, Dhaka Trunk Rd, Chattogram
+p39,opu,m,Baituchhalat Jame Masjid, Commander, No 1 lane, Chattogram
+oe5,ms7,m,Haji Idris Saudagar Jame Masjid, Abdul Latif Road, Bondor, Chattogram
+of8,my3,m,Baitul Falah Jam-E-Masjid, Port Connecting Rd, Chattogram
+o9z,mqy,m,Chittagong Port Jame Masjid, Port Colony Rd, Chattogram
+o4e,n0d,m,Custom House Jame Masjid, Port Colony Rd, Chattogram
+o9j,muj,m,Chittagong Port Hospital Masjid., Complex,Port Hospital, Port Colony Rd, Chattog
+o8s,n0j,m,Maqbool Ali Saw: Jame Masjid, Port Colony Rd, Chattogram
+o7f,n2k,m,Chattogram Port Authority Mosque, Route, Chattogram
+nyx,mxd,m,Port Training Institute Mosque, Port Link Rd, Chattogram
+m8n,lva,m,Darussalam Jame Masjid, Sayed corporation (1st floor) Bondartila, CEPZ Area, Cha
+mbn,llj,m,Baitul Aman Jame Masjid, M.A Aziz Road, Bandar, Adjacent to EPZ, Chattogram
+mfg,l6g,m,UP Apparels & Textiles Masjid, Unnamed Road, Chattogram
+lze,lxz,m,Ali Shah Masjid, M. A Aziz Road, Chattogram
+lz3,lrr,u,Asma Ali Forkania Madrasa & Moshjid, Modina Market Rd, Chittagong
+lr3,l3j,m,HKD International Mosque, HKD International (BD) Ltd., Chattogram
+lne,lmw,m,Haji Mohammad Ali Jame Masjid, Madraji Shah Road, Chattogram
+lf6,ldi,u,Muhammadia jamia Shareef Mosjid, Akmol Ali Road, Chattogram
+le0,lak,m,Humayun Bagh Jamey Mosque, Rosi Kabir Road, Chattogram
+lk1,lp1,m,Jannatul Ferdou Jame Mosque, Akmol ali road, Chattogram
+lb0,lfu,m,Alhaj S Alam Contractor Jame Masjid, Akmal Ali Road, Chattogram
+l9m,llh,m,Bagdad Sharif (RA) Jame Masjid, Qazir Street, Chattogram
+l9s,lga,m,S Alam Contactor Jama Masjid, Khalpar, Chattogram
+l8v,lrc,m,Wadudiya Jamea Masjid, Hawker Goli, Chattogram
+l5u,lw3,m,Alhaj Farsi Mia Jame Masjid, Haque Street, Chattogram
+ky9,lu7,m,HCBL Colony Masjid, Wasar Street, Chattogram
+l8g,lij,m,Baitul Hikmah Jame Masjid & Madrasah Complex, Akmal Ali Road, Chattogram
+l6h,m2o,m,Haque Saheb Jame Masjid, Khejurtola, M. A Aziz Rd, Chattogram
+kp1,l8h,m,Hajarat Khijir Jame Masjid, Housing Colony Rd, Chattogram
+kt9,lkq,m,Drydock Jame Masjid, Wasar Gully, Chattogram
+kxo,m59,m,Morhum Al Bela Khatun Ebadat Khana Mosque, M. A Aziz Road, Chattogram
+krj,lxm,u,Housing Colony Jame Mosjid, Housing Colony Rd, Chattogram
+ky8,m5h,m,Shafi Ahmed (B.Sc) Jame Masjid, M. A Aziz Road, Chattogram
+l29,lzh,m,Alhaj Jakir Hosaain Contractor Jame Masjid,, Wasi Gali, Joutho Abashik Colony Ro
+kik,lpz,m,Syed Ahmed Jame Masjid, Mokbul Ahmed, Chattogram
+kmg,m04,m,Baitur Rahman Ahle Hadis Jame Masjid, M. A Aziz Rd, Chattogram
+kq0,lps,m,Baitur Ridwan Jame Masjid, Housing Colony Rd, Chattogram
+kop,lw1,m,Alhaj maqbool Ahmed jama masjid 2, Housing Colony Rd, Chattogram
+k5d,mf8,m,Eastern Refinery Housing Estate Jame Mosque, M. A Aziz Road, Chattogram
+j9a,lz2,m,Late Md Mokhleshur and Ekhlachur Rahman Jame Masjid, Unnamed Road, Chattogram
+k0r,mdo,m,Muslimabad Khizir (AS) Jame Masjid, Muslimabad Rd, Chattogram
+jik,m0v,m,Begumganj Housing Jame Masjid, Unnamed Road, Chattogram
+jvk,lto,m,West Muslimabad Jame Masjid, Muslimabad Rd, Chattogram
+jxy,m4d,m,Alhaj Hafizur Rahman Jame Masjid, Unnamed Road, Chattogram
+rvx,nle,m,RNB Training Center Jame Masjid, Zakir Hossain Rd, Chattogram
+rtl,ofm,m,Omargani MES University College Jame Masjid, Zakir Hossain Rd, Chattogram
+rzo,ooy,m,Almas Khatun Jame Masjid, Zakir Hossain By Ln, Chattogram
+rxx,ofz,m,Nasirabad Shahi Jame Masjid, Zakir Hossain By Ln, Chattogram
+trk,lyx,m,Baitul Jannat Jam-e-mosque, Bayezid Link Rd, Chattogram
+tqw,my9,m,Bayezid Bostami Rah. Jame Masjid, Bayezid Link Rd, Chattogram
+tsw,nov,m,Baitur Rahman Jame Masjid and Noorani Madrasa, Bayezid Link Rd, Chattogram
+tt4,nkq,u,Baitur Rahman Jame Moshjid, Bayezid Link Rd, Chattogram
+uxg,pvn,m,Shah Amanat (RA) Jame Mosque, Oxygen - Kuwaish Rd, Chattogram
+vv8,s0d,u,Moulana Jalal Ahmed Shah(Rh.) Mosjid, Chittagong - Kaptai Rd, Chattogram
+vks,rxn,m,Quaish Burischar Jame Masjid, Kaptai Rd, Chattogram
+w4s,s4o,m,Haji Hamid Sharif Road Jame Masjid, Haji Hamid Sharif Road, Chattogram
+wls,s6g,u,Bathua Central Jame Masjeed, Haji Neyamot Ali Rd, Chattogram
+xgz,soj,m,Modunaghat Jame Masjid, Chittagong - Kaptai Rd, Chattogram
+x0n,sdu,m,Al Aqsa Jame Masjid, Abdul hakim mistri bari, Chattogram
+wqd,sck,m,Al Falah Jaame Masjid, Kaptai Rd, Chattogram
+urz,sks,m,Manhur Ali Chowdhury Jame Masjid, Chittagong - Kaptai Rd, Chattogram
+uj3,shh,u,Ejhar Chawdhury Jame Mosjid, Unnamed Road, Chattogram
+uyo,olo,m,Je. Bottoli Baitul Hamd Hashemi Shahi Jame Mosque, Chittagong - Rangamati Hwy, C
+vzd,om9,m,Baro Aulia Mukarram Jame Masjid, Chittagong - Rangamati Khagrachhari Rd, Chattog
+vkj,oga,m,Abdul Quader Jilani Jame Masjid, Tiger Rd, Chattogram
+whq,ooh,m,Baitul Aman Jame Masjid, Hathazari Road, Chattogram
+x2b,omo,m,Majhir Para Baitun Nur Jame Masjid, Chittagong - Rangamati Road, Chattogram
+12i8,noe,m,Hathazari Bus Stand Baitussalam Jame Masjid, Chittagong - Khagrachhari Rd, Hatha
+xhz,op5,m,Sultan Nashrat Shah Masjid, Chattogram - Rangamati-Khagrachari Highway, Chattogr
+xtp,om7,m,Syedna Hazrat Uthman bin Affan (ra) Al Ghani Zunnorain Jame Masjid, Hathajari Hi
+y7k,okq,m,Chona Gazi Bari Masjid, Chona Gazi Bari, Chattogram - Rangamati-Khagrachari High
+y2r,ood,m,Chowdhuryhat Mosque, Chattogram - Rangamati-Khagrachari Highway, Chattogram
+yqt,oij,m,Hazrat Inayat Ullah Sah (R) Jamee Mosque, Chattogram - Rangamati-Khagrachari Hig
+yih,ok6,m,Fatehabad Central Jame Masjid, Chattogram - Rangamati-Khagrachari Highway, Chatt
+zd5,ofm,u,Jamee Mosjid, Chattogram - Rangamati-Khagrachari Highway, Chattogram
+1108,o1f,m,Shah Abdul Malek Al-Qutubi Jame Masjid. Jobra, Hathajari, Chittagong - Rangamati
+114i,nth,m,NOASHAH PARA TAYUBA MOSQUE, Chattogram - Rangamati-Khagrachari Highway, Chattogr
+12cb,noy,m,Adudia Jame Masjid, Chittagong - Rangamati-Khagrachhari Rd, Hathazari, Chattogra
+11c7,nv1,m,Daruchuffah Jame Masjid, Chattogram - Rangamati-Khagrachari Highway, Chattogram
+11kt,nvc,u,
+10hj,odv,m,Sanaullah Para Jame Masjid, Chittagong - Rangamati-Khagrachhari Rd, Chattogram
+zzb,of4,u,Fatehpur Islamiahat Jame Mosjid, Hathazari, Chittagong - Rangamati-Khagrachhari 
+zu2,op3,m,Al Karim Jame Mosque, Chittagong - Rangamati-Khagrachhari Rd, Chattogram
+zb3,oht,u,Mohammad toki jame mosjid, Chittagong - Rangamati-Khagrachhari Rd, Chattogram
+y2t,os3,u,Rangamati Baitush Sharaf Jabbaria Adarsa Dakhil Madrasah, Chittagong - Rangamati
+w9l,onu,m,Hafez Shaker Jame Masjid, Chittagong - Rangamati-Khagrachhari Rd, Chattogram
+w8j,oop,m,BRTA Masjid, BRTC Chittagong Bus Depot, Chittagong - Rangamati-Khagrachhari Rd, 
+vox,okb,u,Baytun Nur Jame Mosjid, Chittagong - Rangamati-Khagrachhari Rd, Chattogram
+v9e,on2,m,Kulgaon Jame Masjid, Hathhazari Road, Kulgaon, Baluchara, Bayezid, Jalalabad, Ch
+uth,opa,m,Baitun Noor Jame Masjid, Maize Para Rd, Chattogram
+ufk,otn,u,Hazrat Abdur Rahman Shah(R.) Jame Mosjidr, Chattogram - Rangamati-Khagrachari Hi
+ujn,oql,m,Shah Altafur Rahman Jame Masjid ( Without Loudspeaker), Rangamati Khagrachhari R
+12kd,nqu,u,Hosen Market Jame Mosjid, Hathazari, Chittagong-Hathazari Raujan Highway, Chatto
+huk,sp2,u,Mohammad Ali Jame Miosque, Chittagong-Anwara-Banshkhali Rd, Anwara, Chattogram
+is5,sq6,m,Baruthan Meah Bari Jame Masjid, Chittagong-Anwara-Banshkhali Rd, Anwara, Chattog
+j30,sli,m,Ilyach Khan Shahi Jame Masjid, Chittagong-Anwara-Banshkhali Rd, Anwara, Chattogr
+jb2,so3,u,Hazrat_Umar_Farooq_(RA)_Masjid, Chittagong-Anwara-Banshkhali Rd, Chattogram
+k6q,sfd,m,Fazil Khan Hat Central Jame Masjid, Chittagong-Anwara-Banshkhali Rd, Daulatpur, 
+lum,s6d,m,Jafor Ali Jame Masjid , Chittagong - Anwara Rd, Daulatpur, Chattogram
+mia,soy,m,Karnaphuli Upazila Parishad Jame Masjid, Chittagong-Coxs Bazar Hwy, Chattogram
+mhv,sop,m,Ashrafiya Chairiya Baytuchalam Sunni Jama Masjid, Chittagong-Coxs Bazar Hwy, Cha
+n36,tek,m,West Thana Mahira Central Jame Masjid, Kusumpura, Chittagong-Coxs Bazar Hwy, Cha
+n3j,tkb,m,Baitus Salam Jame Masjid, Kusumpura, Chittagong-Coxs Bazar Hwy, Chattogram
+i3e,sp4,u,Chatori Bazar Jame Mosjid, Chatori Choumohoni Bazzar, Anwara-Banshkhali Rd, Anwa
+j0b,sfv,m,Baruthan Zamindar Bari Jame Masjid, Chittagong-Anwara, Chattogram
+jc0,shz,m,Hazrat Ali Fatir (RA) Shahi Jame Masjid, Chittagong-Anwara-Banshkhali Rd, Daulat
+pod,pz1,m,Abu Syed Dobash Jame Masjid, RM Bhabon,Amzad Ali Lane(Damma Pukur Par), Firingi 
+uur,sak,m,Abu Bakar Jame masjid, Mukim Kha Chowdhury house, Chattogram
+ux1,sfm,m,Hazrat Shamsuddin Auliya (RA): Jame Masjid, Road, Mazar Gate, Rangunia, Chattogr
+jcl,mfj,m,Baitul Mamur Masjid, Golden Beach Rd, Chattogram
+i8y,mgj,u,Prayer Place (Temporary), Chittagong Coastal Rd, Chattogram
+ic7,o9s,u,Hazrat Belal Habsi (Ra) Mosjid, Potenga Rd, Chattogram
+icp,nye,m,Omar Faruk Jame Mosque, South Para Road, Chattogram
+i4m,mn1,m,Ampara Jame Masjid, Sea Beach Rd, Chattogram
+pf3,ouc,m,Madarbari Railway Pump Jame Masjid, Dhaka Trunk Rd, Chattogram
+hrm,n3b,m,BNA Masjid, Naval Academy Rd, Chattogram
+ujv,ozl,m,Baitus Salam Jamy Mosque, Masjid Road, Chattogram
+umd,ppe,m,Bokshu Nagor Masjid, Nayar Hat, Oxygen, Baksu Nagar, Bayezid, Chattogram
+upv,se5,m,Siddiquia Nezamiya Jame Masjid, Unnamed Road, Chattogram
+s15,m0v,m,Khwaja Chishtia Jame Masjid, Kaivalyadham Malipara Road, Chattogram
+s0p,lvi,m,Rajjak Alishah Jame Masjid, Zakir Hossain Road, A.K. Khan Mor, Akbarshah, Pahart
+ru8,mko,m,Akbar Shah (Rah:) Jame Masjid, Zakir Hossain Road, Pahartali, Chattogram
+pgp,oxx,m,Hazrat Moulana Mir Mohammad Akhtar Shaheb Masjid, Majhirghat Rooad, Chattogram
+pjz,oya,m,Madarbari Jame Masjid, West Madarbari Ward, Chattogram
+pq7,p1k,m,Collegiate School Masjid, Ice Factory Rd, Chattogram
+pbn,p09,m,Baitul Izzat Jame Masjid, Majhirghat Road, Chattogram
+s92,r1i,m,Shah Waliullah Residential Jame Masjid, CDA Ave, Chattogram
+oyk,ooe,m,S.R.V. Station Jame Masjid, Strand Road, Chattogram
+p21,p2i,m,Haji Nazumia Saudagar Jami Mosque, Strand Road, Chattogram
+pa1,pvi,m,Bandar Residential Area Jame Masjid, Unnamed Road, Chattogram
+pc3,pzj,u,Khanekayeh Naqshabandia Muzzadadiah, Hazi, Koloni, Bridgeghat, Firingi Bazar Rd,
+pln,p4d,m,Majheer Masjid, Kamal Gate Rd, Chattogram
+plk,p95,m,Sharif Masjid, N Nalapara Rd, Chattogram
+piq,p4s,m,Kamal gate Mazar Mosque, Kamal Gate Rd, Chattogram
+p9h,pgu,m,Sadarghat Thana Masjid, Strand Road, Chattogram
+pjy,p54,m,Baitun Nur Jame Masjid, Kamal Gate Rd, Chattogram
+pkw,pdr,m,North Nalapara Jame Masjid, N Nalapara Rd, Chattogram
+pqa,pr4,m,Alkaran Jame Mosque, Huseyn Shaheed Suhrawardy Rd, Chattogram
+jv1,pf9,m,Temporary ansar camp laldiarchar masjid, Incontrade Ltd, Potenga Rd, Chattogram
+juz,pey,u,Laldia Jame Mosjid,Incontrade Ltd, Potenga Rd, Chattogram
+k9y,pcq,m,CBC Mosque, Potenga Rd, Chattogram
+kia,md7,m,G E M Staff Colony Jame Masjid, M. A Aziz Road, Chattogram
+kbz,n0o,u,Nasim Chowdhury Jame Mosjid, BIDC Rd, Chattogram
+k16,n2h,m,Sayed Ali Sareng Jame Mosque, E Katghar Rd, Chattogram
+knw,o1y,m,Soto Masjid, Potenga Rd, Airport Rd, Chattogram
+jnv,mmg,m,Baitusalam Jame Masjid, 40 No. Ward, Dampara, North patenga, Chattogram
+jd4,mq9,u,Taiubia Taheria Jame Mosjid, Unnamed Road, Chattogram
+idu,mx5,u,Fulchori Para Jame Mosjid, Fulchari Para Rd, Chattogram
+jec,nob,m,Maijpara Gauchia Sultani Mosque, Unnamed Road, Chattogram
+kmv,ocf,m,Chittagong Dry Dock Mosque, Airport Rd, Chattogram
+ip9,nz6,m,South Patenga Duriya Para Munsur Ali Sarang New Jame Masjid, Nizam Market Rd, Ch
+k2r,npn,m,Morhum Alhaj Kalamia Sawdagor Natun Jame Masjid, East Katgar, North Patenga, Cha
+jvt,nzb,m,Hazrat Farooq Azam (RA) Jame Masjid.,Unnamed Road, Chattogram
+ikd,o2x,m,Chandpu Railway Mosque & Madrasa., Nizam Market Rd, Chattogram
+ikz,oa3,u,Baitul Aman Jame Mosjider Koborsthan, Potenga, Chattogram
+ikh,nu9,u,Moddom Dail Para Jame Mosjid, Saint Martin, Chattogram
+j4d,owb,m,Bijoy Nagor Munshi Sardar Jame Masjid, Bijoy Nagor, Chattogram
+jga,otx,m,Airport Colony Jame Masjid, 14 No Colony Rd, Chattogram
+lkg,m3m,m,MES Masjid, Airport Road, Chattogram
+m6e,mg5,m,Hazrat Ali Shah (Nayahat) Jame Masjid, Ali Monshi Rd, Chattogram
+mg2,m21,u,Baitun Noor Jame Mosjid, Labour Colony Rd, Chattogram
+mgk,ltw,m,Chattogram Port Dock Workers A/A Jame Masjid, Labor Colony Rd, Chattogram
+m7a,m3e,m,Box Ali Munshi Mosque, Ali Monshi Rd, Chattogram
+mm5,mcc,m,Hazrat Abdul Aziz (rh) Mazar Sharif Mosque, South Halishahor, EPZ, Bandar, Chatt
+mnp,m25,m,Haji sha jamal Sawdagar jame mosque, EPZ, Bandar, Chattogram
+n4v,m4s,m,Shamsul Alam Masjid, M. A Aziz Rd, Chattogram
+n0q,mfi,m,Syed Hafeez Qari Abdul Haque Shah (RA) Jame Masjid., Unnamed Road, Chattogram
+ry0,n02,m,Foys Lake Jame Mosque, USTC, Zakir Hossain Rd, Chattogram
+rxo,ne8,m,Jhautala Wireless Colony Old Jame Mosque, Zakir Hossain Rd, Chittagong
+mwk,mgp,m,Khanka Sharif Mosque, Unnamed Road, Chattogram
+n4e,mah,m,NMI mosque, M. A Aziz Road, Chattogram
+mqc,mes,m,Hazi Fokir Muhammed Sowdagor Mosque, Unnamed Road, Chattogram
+obh,nnd,m,Bandar Mosque, Mooring Rd, Chattogram
+phk,r28,m,Hamidkhan Wakffo Estate Jame Masjid, Chor Chaktai, Chattogram
+p22,p9i,m,Old Custom Mosque, Strand Road, Chattogram
+pan,q1e,m,Bridge Ghat Baitur Riduan Jame Masjid, Shib Barir Mhuke,Firinghee Bazar, Kothoal
+oss,oi4,u,Munshi Bari Jame Mosjid, Bangla Bazar, Majhirghat, Strand Road, Chattogram
+onx,o57,m,1 No Jetty Gate Jame Mosque, Port Internal Rd, Chattogram
+pwn,pqg,m,Al Masjidu Baitullah Mosque, Jubilee Rd, Chattogram
+ptd,prr,m,Collectorate Jame Masjid, Court Building, Rd No 2, Chattogram
+ppe,pwo,m,Hajrat Habibur Rahman Shah (Ra.)Mosque, H.S. Showrawardy Road, Chattogram
+q19,put,m,Shahi Jame Masjid, Loyal Rd, Chattogram
+q8s,phd,m,Talebia Jame Masjid, Nandan Kanan No 1 Ln, Chattogram
+q1l,ppk,m,Musaphirkhana Jame Masjid, KC Dey Rd, Chattogram
+qvd,phe,m,Ashkar Dighir Purba Par Masjid, E Ashkar Dighi Ln, Chattogram
+qqu,prk,m,Jamal Khan PDB Colony Jame Masjid, Jamal Khan Rd, Chattogram
+qsi,oof,m,Railway Colony Jame Masjid, Shahid Saifuddin Khaled Rd, Chattogram
+qf0,pbj,m,Love lane markaj mosque, Love Ln, Chattogram
+qe5,opr,m,CRB Central Jame Masjid, Bangladesh Railway Eastern Headquarter, C.R.B. Rd, Chat
+pwy,pmp,m,Darul Fazal Market Mosque, Jubilee Rd, Chattogram
+r0k,oy8,m,Jamiyatul Falah Masjid Open Field, Reboti Mohan Ln, Chattogram
+r6g,ovz,m,Dampara Aladi Jamadar Waqf State Jame Masjid, Paltan Road, Chattogram
+rhp,p26,u,Mehedibag Shahid Mirza Lane Jame Mosjid, Mahedibag Rd, Chattogram
+rp1,oxr,m,Premier University Mosque, O.R. Nizam Rd, Chattogram
+s1f,p5k,m,Hillview R/A Jame Masjid, Hill View Rd, Chattogram
+rsu,qbm,m,Jamtola Masjid Koborstan, Arkan Rd, Chattogram
+sa3,pqa,m,Abdul Qadir Jilani Jame Masjid, Mirzapul Rd, Chattogram
+sco,q6t,m,Sholokbahar Jame Masjid, Abdul Latif Road, Chattogram
+rpv,q56,m,Ahamudura Rahman Jami Mosque, Urdu Ln, Chattogram
+rsv,r58,m,Rahattarpul Jame Masjid, A G Road, Chattogram
+sfv,ppu,u,Mosjide Belal, Mirzapul Rd, Chattogram
+sbx,qth,m,Yasin Hajjee (Rh.) Jame Masjid., CDA Ave, Chattogram
+q8t,r83,m,Neyamot Noor Jame Masjid, Shah amanat bridge, joined road, Chattogram
+s2g,r1c,m,Alhajj Ismail Sawdogor Jamee Mosque, A G Road, Chattogram
+pzx,rc7,m,Jilani Jame Masjid, Chittagong-Coxs Bazar Hwy, Chattogram
+q0b,ra9,m,Gafur View Jame Masjid, Chittagong-Coxs Bazar Hwy, Chattogram
+old,rer,m,Taibiya Jame Masjid, Masterhat Bazar, Shikalbaha
+rmo,r8n,m,Bakalia Jame Masjid, A G Road, Chattogram
+r9a,nar,m,Railway Workshop Gate Jame Mosque, Ambagan Road, Chattogram
+qsc,ol6,m,Govt. Officers Colony Jame Masjid, CDA Ave, Chattogram
+tx4,nyj,m,Gausul Azom Jame Masjid, Bayazid Bostami Rd, Chattogram
+tta,p52,m,Muradnagar Azizia Jame Masjid, Chattogram Hathajari Highway, Chattogram
+ppg,pzd,m,Kotowali Jame Mosque, Kotwali Cir, Kobi Nazrul Islam Road, Chattogram
+t0p,pld,m,Hazrat Hamza Khan (RA) Shahi Jame Masjid, Hamjarbag Rd, Chattogram
+t9p,pim,m,Oli Mia Khan Jame Masjid, Chittagong - Rangamati Hwy, Chattogram
+snz,pse,m,Syed Nesar Ahmed Jame Mosque, Mohammedpur Road, Railgate no.1, Chattogram
+svj,prp,m,Hashemia Jame Masjid, Sunnia Madrasha Rd, Chattogram
+vmr,vqr,u,চট্টগ্রাম দরবার শরীফ
+rrq,pbw,u,শাহসুফি সৈয়দ বদনা মিয়া শাহ্ (রহঃ) এর রওজা শরীফ
+pjj,qow,u,
+ti0,o4n,u,Shersha Colony Baitul Mokkarram Shahi Jame Mosjid
+tg5,o7a,u,Shershah Dighir Par jame Mosjid
+svz,lsj,m,Al-Hera Mosque
+qoa,y9g,u,হযরত ইউসুফ আহমেদ শাহ (ক:) মাজার শরীফ
+qoo,ya3,u,
+r8s,yab,u,আলহাজ্ব দেলোয়ার হোসেন সও: জামে মসজিদ
+rr1,ov6,m,O R Nizam Road Mosque
+ypn,oia,u,
+z0u,ogv,u,Akbariya Jame Mosjid
+zki,ofj,u,Uttor Fatehabad Islamia Jame Masjjid
+101a,of7,m,Fatepur Madrasha masjid, Hathazari, Chittagong - Rangamati-Khagrachhari Rd, Chat
+1064,oeg,m,Baitul Bari Jame Masjid, Hathazari, Chittagong - Rangamati-Khagrachhari Rd, Chat
+s58,or1,m,Baitul Falah Mosque
+rnu,q15,m,Oli Kha Mosque
+wgh,ooa,m,Aman Bazar Jame Mosque
+wra,onn,m,Laliarhat Jame Masjid, Chattogram Hathajari Highway, Chattogram
+rxf,pb7,u,Mokki Mosjid
+sts,ppw,u,Tayebia Jame Mosjid
+u0k,p1u,m,Fakirtila jame Mosque
+q8h,pac,m,Enayet Bazar Jame Mosque
+ptt,poz,m,Baitul Ikram Jame Masjid
+pct,pgh,u,Daroga Hat Jame Masjiid, Darogha Hat Road, Chattogram
+pe1,p7y,m,Maloom Masjid
+pb3,od9,m,Agrabad Jame Masjid, Agrabad, Chattogram
+pa8,nwz,m,Agrabad T&T Colony Jame Masjid
+q3y,o7r,m,Dewanhut Jame Masjid, Halishahar Rd, Chattogram
+qg2,oat,m,Mama Bhagina Jame Masjid
+rjq,o43,m,South Khulshi Jame Mosque
+sr4,obw,u,পূর্ব নাসিরাবাদ জামে মসজিদ||Purbo Nasirabad Jame Mosjid
+u6b,o0z,m,Daarul Huda Jame Masjid
+s18,q0n,m,Shayesta Khan Mosque
+pbb,nek,u,Bepari Para Jame Mosjid, Halishahar Rd, Chattogram
+qr5,pr9,m,PDB Colony Jame Masjid
+rw9,pz9,m,Moulvi Bashir Ullah Masjid
+s74,kp8,m,Bishwaspara Jaame Masjid
+rrz,qb8,m,Kapash Gola Jamtola Jame masjid
+rp0,q01,m,Baitul Baseth Masjid
+t1c,k3w,m,Kaderia Jame Masjid, Bohoddar Bari Rd, Salimpur, Salimpur Union, Chattogram
+w0r,jfb,m,Baitussaraf Jame Masjid
+rmh,qmw,m,Boro Mia Masjid
+rpf,qwo,m,Nur Begom Jame Masjid
+sew,qf3,m,Bahaddarhat Jame Masjid
+r4i,pxe,m,Miskin Shah Jame Masjid
+rjf,ont,m,Goribullah Shah Jame Masjid
+pen,ne9,u,Osman Ghani Jame Mosjid
+pc4,mrv,m,Dewan Ali Sowdagor Mosque
+s33,qep,u,Badurtala Jame Mosjid
+sss,q87,m,Khatiberhat Kaderia Tayabia Jame Masjid
+so9,pz3,u,Muhammadpur Afzal Mosjid
+sme,pbd,u,Forest Research Jame Mosjid
+qzm,q3g,m,Chandanpura Mosjid||Masjid-e-Siraj ud-Daulah
+umn,oms,m,Zilla Parishad Jame Masjid, Chittagong - Rangamati Hwy, Chattogram
+10go,o96,m,Madanhat Jame Mosque, Bakar Ali Muazzins House, Dulair Para, Fatehpur, Chattogra
+10ci,mou,m,Baitur Mamur Jame Masjid
+rm7,q8y,m,Chawkbazar City Corporation Shahi Jame Masjid
+qos,lqr,m,Shapla Abashik Jame Mosque
+s3h,qdq,m,Badurtala Jame Masjid
+t8u,o0r,u,
+10b3,lv5,m,Science Faculty Mosque
+zkj,mtw,m,IFESCU Jame Masjid
+q6h,lre,m,New I and New A Block Jame Mosque
+ogz,r77,m,Al Faruqui Jame mosque
+obz,r7x,m,Hazrat Abdul Aziz Jame Mosque
+oi7,r18,m,Shah Mahmud bepani Jame mosque
+ohx,r15,m,old Shah Mahmud bepani Jame mosque
+ria,qur,m,Baitun Nur Jame Masjid
+stj,r3c,m,Bus Terminal Mosque
+rvt,ls6,m,Mahmud Khan Jame Masjid
+pdz,oi1,m,Mogoltuli Matabbor Bari Jame Masjid, Commerce College Road, Chattogram
+t2i,r0m,m,Sona Masjid
+t1t,r4n,m,Haji Abdul Latif Jame Masjid
+rkg,m3j,m,Kazi Mosque, Dhaka Trunk Rd, Chattogram
+rm2,m1h,m,Modina Market Jame Masjid, Dhaka Trunk Rd, Chattogram
+qdw,pce,m,||Love Lane Mosque
+pyx,qi4,m,Madrassah Mosque
+zpg,10b7,m,CUET Central Mosque
+q00,phy,m,Golam Rosul Market Mosque
+p88,pmg,m,Bandar Manoharkhali Residential Area Jame Masjid, Raaz Hotel Ln, Chattogram
+q2i,q1v,m,Laldighi Shahi Jame Masjid
+ps5,pzs,u,
+ql1,ltr,u,
+102u,mon,m,South Campus Mosque
+3i8,xzg,u,Kulin Para Uttur Jama Mosjid
+3ew,xta,m,Kulin Para Dakkhin Jame Masjid
+n0e,105f,u,তেঁতুল তলা মসজিদ
+j2s,lzn,m,চারপাড়া জামে মসজিদ||Charpara Jame Masjid
+pv7,pjm,m,BAtul Sarf Jame Masjid
+s6c,okh,m,Baitush Salam Jame Mosque
+jlz,npa,m,Maiz Para Jame Masjid, Unnamed Road, Chattogram
+jhx,n0o,u,CHOWDHURYPARA BAITUR RAHAMOT JAME MOSHJID
+k0o,o8h,m,B.A.F. Central Mosque
+kor,n43,u,মসজিদ
+juj,pek,u,লালদিয়া জামে মসজিদ
+lp0,lr6,m,||Hazrat Ali Shah (R.) Khamarbai Jame Masjid
+lk1,lzs,m,||Cement Crossing Mosque
+11s8,gtv,m,Munshi Sadeq Ali Chowdhury Jame Masjid,Munshi Sadeq Ali Chowdhury Jame Masjid, C
+za0,o91,m,Hajipara Jame Masjid
+z7b,owd,m,Waheed Ali Chowdhury Jami Mosque
+zhk,oer,u,SREE SREE MA MOGDESSHORI MONDIR
+10o5,olv,m,Rahmania Jame masjid
+zwh,hhv,m,Shitalpur Mohsen Ali Jame Masjid শীতলপুর মোহসেন আলী জামে মসজিদ
+zo9,hlf,m,Ahmed Mia Jame Masjid আহমদ মিয়া জামে মসজিদ
+11ip,nre,m,Baitussalat Mosque
+11jm,nwc,u,
+10p5,nno,m,Jolapara Mosque
+110c,nks,m,Gaushia Aziza Shahi Jami Mosque
+117u,o3o,m,Alaul Jame Mosque, Hathazari, Chittagong - Rangamati-Khagrachhari Rd, Chattogram
+12ek,r1v,u,বাইতুর রহমান জা‌মে মস‌জিদ
+12jw,qxi,u,Mekhal Hamor Ali Masque
+12i8,qrw,u,East Mekhal Hazi Bari Jame Masque
+10um,ncj,m,Miar Baper Jame Masjid
+126k,r1r,u,বাঈতুন নাঈম জামে মসজিদ
+zk4,nhe,m,Baytul Hamid Shahi Jame Masjid
+11ii,r61,m,mohoter masjid
+11cq,r8r,m,Akbar Masjid
+11r7,qzn,u,আনন্দ বাজার জামে মসজিদ
+yvx,nq4,m,West Charakul Akbaria Jame Masjid
+yaq,ros,m,Akbar shah (R) Jame Masjid
+vsi,t3u,m,Raja Khan Jame Mosque
+vyy,srw,m,Shah Mohammad Chowdhury Mosque
+w6e,shp,u,Middle Burischar Jame Moshjid
+wlr,sxg,m,Subedar Masjid
+umt,tsz,m,কালুরঘাট জামে মসজিদ||Kalurghat Jame Masjid
+jdz,p6s,m,Baitul Aman Jami Mosque
+ird,oqc,m,Baitun Noor Mosque
+vb5,tva,m,Purbo Mohra Jame Masjid
+q1e,lsh,m,Baitul Akbar Jame Masjid, Golondaz Rd, Chattogram
+nvd,mlx,m,Port Officers Colony Masjid, Port Link Rd, Chattogram
+ntz,mfp,u,Hajrat Korban Ali Shah Mazar
+v0j,sd8,m,West Mohora Jame Masjid
+ocu,mly,m,Adrshapara Baitun Nur Jame Masjid
+ovz,mtu,m,Port East Colony Mosque, Port Connecting Rd, Chattogram
+pbp,msl,m,Chotopole Masjid
+ph5,mvx,m,Police Line Masjid, District Police lines, Chattogram
+pde,n4l,m,Masjid E Amir Mosque, Agrabad access Rd, Chattogram
+p2e,mz0,u,Burir Mazar
+p1i,ngp,m,CDA Central Jame Mosque
+p5u,nk4,m,Nalapara Mosque
+pqd,o1h,u,Baitul Haque Jame Moshjid, 1st Floor, Kornofuli Market, Chowmuhony, Sheikh Mujib
+pla,ntf,m,Al-Masjidul Monir
+phr,nq9,m,Hazi Para Sunnia Jameh Mosque, HAZI PARA, Halishahar Rd, Chattogram
+pp1,nqn,m,Panwala Para Boro Masjid, Panwala Para, Chattogram
+uyx,olt,m,Bayojid Mosque, Bayezid Link Road, Chittagong - Rangamati Hwy, Chattogram
+12hq,ghu,m,Joramtol Jame Mosque
+sm5,qia,m,New Chandgoan R/A Jame Mosque
+w3r,oed,m,BCSIR Laboratory Jame Masjid, Imdadul Haque Rd, Chittagong
+zbi,ydx,u,মোলানা হাছান আলী আল্ আশরাফী (রা)এর মাঝার শরীফ||Maolanah Hassan Ali Al Ashrafi (R) Er Bari
+nqc,p1s,m,Baitul Mamur Jame Mosque
+oaj,pl5,m,Ichanagar Jame Masjid
+olq,q74,m,Noya Hat Jame Masjid
+opd,qv5,m,Shah Chomia Jame Masjid
+os7,r7j,m,Haji Abdus Sukkur Chowdhury Jame Masjid
+u2s,p56,m,Hazi Abdul Karim Prayer Mosque
+sme,pyj,u,Mohammadpur Chowdhury Mosjid
+sn8,q5m,m,Minjir Baag Gayebi Masjid
+oz4,ohu,u,খাজা গরীবে নেওয়াজ জামে মসজিদ
+sek,rc2,m,Tayyabiya Sattar Mosque
+shd,qqe,m,Bahaddarbari Jame Mosque
+shj,qqb,m,Bahaddarbari Mosque
+10fi,mkw,m,Shah Jalal Hall Mosque
+zpn,mc5,m,Mosque
+1051,m7b,m,Colony Mosque
+10le,m9i,u,3 No. Godown Colony Mosjid
+rni,r89,m,Bakalia Government College Jame Mosque
+rkh,rq1,m,Iqra Jame Mosque
+rxf,ne2,u,
+ql1,ljd,m,Hazrat Osman Jame Masjid
+u0e,nw0,m,Mosque of Emperor Aurangzeb
+q7k,m11,u,Madrasha
+n41,lm4,m,Baitul Hamid Jame Masjid, Maiz Vandar Sharif, Chattogram
+qm1,l4a,m,Altaful Munir Jame Masjid, Madani Nagar Road, Chipapara,Chattogram
+rqo,rt4,u,
+d85,ruo,u,
+rkh,rpz,m,Iqra Jame Mosque
+rmg,qmx,m,Boro Mia Jame Mosque
+u9w,k56,m,Zamir Bari Jame Masjid, Salimpur, Chattogram
+t6s,jwo,m,Chowdhury Mosque, Chadu Ullah Munshi Road, Salimpur, Chattogram
+tjz,ka0,m,MP Bari Jame Masjid, Salimpur Union, Chattogram
+tbs,k0j,m,Abu Bakar (RA) Jame Masjid, Salimpur, Chattogram
+vxd,ki4,m,CDA Salimpur Residential Area Jame Masjid, Solimpur CDA R/A, Chattogram
+vx1,kic,m,Silimpur CDA R/A Jame Mosque, Bhatiary, Dhaka - Chittagong Hwy, Chattogram
+ugm,jwh,m,
+usv,ju2,m,Puraton Daiya Bari Jame Masjid, Salimpur, Salimpur Union, Chattogram
+10zh,e2,m,Abdul Aziz Jame Mosque
+1242,a1,m,Baitul Aman Jame Mosque
+1278,ny,u,
+12f4,fsy,m,Sikder Jame Mosjid, Kumira, Chattogram
+11rl,gkb,m,Baitul Mamur Jame Masjid, Ambia Bari Rd, Kumira, Chattogram
+10rx,hf5,m,Old Colony Jame Masjid, Hafiz Jute Mills Rd, Sonaichhari, Chittagong
+111m,hso,m,South Sonaichhari Tripura Para Primary School, Sonaichhari, Chittagong
+1066,i8e,m,AKSML Internal Masjid, Sonaichhari, Chattogram
+102r,hd1,m,Mowlana jame Masjid, Sonaichhari, Chattogram
+vdd,j2z,m,Baitul Aman Jame Masjid, Salimpur, Chattogram
+zpq,10bh,m,Central Mosque
+sg3,leq,m,Colonel Hat Jaame Masjid
+ow1,m83,m,
+n0f,lr3,m,
+qfc,nef,m,Wapda Colony Jame Masjid, Eidgah, D T Road, Monsurabad, Chattogram
+1107,o1f,m,
+n36,tel,m,
+v03,k4v,m,FCC Mosque
+j04,sfp,u,
+hiv,qko,m,
+uwh,o0l,m,Hamid Line Central Mosque
+sxm,net,u,বাইতুল জান্নাহ জামে মসজিদ
+t8f,qqz,m,CDA Boro Mosjid
+pwr,kbt,u,
+q9q,ljz,u,
+h5w,q0m,u,
+g58,r5u,u,
+lw9,lsg,u,
+q9x,lwf,u,
+wtq,1084,u,
+w5s,o81,u,
+qx3,y23,m,Borhan Uddin Jam-E Masjid
+r55,y1m,m,Horarbag Masjid
+qwn,y29,m,
+r5f,y79,m,হযরত এজহার শাহ রহ: জামে মসজিদ
+h2s,qkw,u,
+fr0,ora,u,
+116g,n9w,u,Bacha miyar moore MOSJID
+u1k,nvt,m,Bayazid Bostami Mosque
+1299,h1p,m,IIUC Central Mosque
+r0j,ovr,m,Jamiatul Falahia Mosque
+s8l,oy2,m,East Nasirabad Mosque
+rjc,p1z,m,Mehedibag CDA Colony Mosque
+qzx,ozw,u,Jamiatul Falah Eidgah
+10qe,mle,m,Chittagong University Central Mosque
+pyo,of2,m,Baitush Sharah Mosque
+q6i,lrc,u,
+os5,r7l,m,হাজী আব্দুস সুক্কুর চৌধুরী জামে মসজিদ||Haji Abdus Sukkur Chowdhury Jame Masjid
+qfr,r85,m,Masjida Umar Ibn Abdul Aziz(R:)
+sez,r2x,m,Korom Para Jame Mosque
+nwl,old,u,Sharalimunshe
+rck,qsr,m,বাইতুল মামুর জামে মসজিদ||Baitul Mamur Jame Masjid
+rtd,r55,u,Rahattarpul Jame Maszid
+s8o,pia,m,Shugandha R/A City Corporation Jame Masjid
+se6,ph6,m,Muradpur Jame Masjid
+s3q,lwm,u,ফিরোজশাহ ঈদগা মাঠ
+s5r,lv5,u,ফিরোজশাহ মসজিদ
+sm0,qi6,m,New Chandgoan R/A Jame Mosque
+qc2,l4j,m,Baitul Moajjam Jame Mosque
+s94,p9x,m,Nasirabad Mosque
+qrb,q6r,m,Roomghata Mosque
+rzv,k5n,m,Kutub Bari Jame Masjid, Kutub Badi Road, Chattogram
+rbf,kl6,m,South Kattoli Jame Masjid, Samudra saikata, Chattogram
+oub,mhj,u,
+pr9,quy,m,Asadganja Jama Masjid
+pjj,qow,m,
+pwk,qum,m,Chaktai Boro Masjid
+pl9,qcb,m,Iqbal Rd Jame Masjid
+ryd,orb,m,Nasirabad Govt. High School Mosque
+ru8,ooj,m,Shantidhara R/A Jame Masjid
+tgr,l80,m,
+p65,nre,m,Agrabad Govt. CGS Colony Jame Masjid
+p35,o54,u,Debar Par Railway Colony Jame Mosjid
+pa5,nx7,u,
+tim,ku4,m,Somodorpara Jame Masjid, Somodorpara Rd, Salimpur, Chattogram
+psd,mbg,u,
+psl,m91,m,AC Mosque
+q57,lfk,u,
+q63,lck,u,
+pyz,m36,m,H-Block Jame Masjid
+q59,low,m,Halisohor housing central Jame Masjid, Halishahar, Chattogram
+q1y,lsl,m,Baitul Akbar Madrasha
+q1g,lsn,m,Baitul Akbaar Jame Masjid
+qcp,leb,u,
+po0,oa1,m,
+pvq,lsl,u,
+q38,m3a,u,
+pt6,noi,m,Panwala Para Choto Masjid, Unnamed Road, Chattogram
+ss1,l4w,m,Nurani Jaame Masjid, Salimpur, Chattogram
+skx,l5k,m,Inar Gazi Jame Masjid, Ishan Mohajon Rd, Salimpur, Chattogram
+s72,kpa,m,Bishwaspara Jame Masjid, Chattogram
+she,lif,m,Proshanti Jame Masjid প্রশান্তি জামে মসজিদ
+qdr,l5v,m,Hazrat Faruq e Azam (Ra) Jame Masjid
+q9l,lks,m,Halishahar Housing Estate Central Mosque, Halishahar, Chittagong
+qjm,lbv,u,
+q6u,l1g,m,Shah Afjal Fakir Mosque, Golichipa Para Rd, Chattogram
+slv,lc1,m,Masjid E Gausul Azam
+ph2,mvq,u,
+qt9,kmj,m,Hazrat Abu Hurairah (RA) Jame Masjid, Unnamed Road, Chattogram
+sa1,ktb,m,Tamanna Begom Furqania Madrasa and Mosque, Bishwaspara Rd, Chattogram
+sb1,kr2,m,
+sf8,ks1,m,Chowdhury Bari Jame Masjid, Chattogram
+lq0,ma6,m,Issa Khan Mosque
+lri,lnn,m,Sailors' Colony-2 Mosque Navy Colony 2 Mosque
+s1a,m0w,m,Khwaja Chishtia Jame Masjid, Kaivalyadham Malipara Road, Chattogram
+s51,llb,m,Moinuddin Shah Jame Mosjid, Dhaka - Chittagong Hwy, Chattogram
+p5t,nk5,m,Gawsia Jame Masjid, CDA Road No. 29, Nalapara, Chattogram
+p2f,myg,u,
+rfl,lq7,m,Islami Somaj Kollan Parishad Jame Mosque, Lane No. 12, Chattogram
+roe,lol,m,Alankar Mosquem, Alangkar bus station, Chattogram
+rrk,loc,m,
+p5v,l3c,u,Asgar Ali Chowdhury Jame Moshjid, Chowdhury Para Road, Chattogram
+uyt,olj,m,Battali Shahi Jame Masjid বটতলী শাহী জামে মসজিদ
+s1g,l4x,m,Darus Salam Jame Masjid, Chattogram
+s60,kx7,m,Baitul Moqaddas Jame Masjid, Colonel Jones Road, Chattogram
+qji,maa,u,
+qcw,m5f,m,Baitul Mamur Jame Mosque, Unnamed Road, Chattogram
+qbf,m2b,u,
+qc1,m24,u,
+v9h,on4,m,আল্ হাসান বেকারী এন্ড সুইটস্
+qds,mil,m,Nachu Fakir Jame Mosque, Nachu Fakir Jame Mosque, Chattogram
+shd,koz,m,Hamida-Sultan Furqania Madrasa and Mosque, Salimpur, Chattogram
+rvt,ls6,m,
+p4q,ly2,m,Baitur Rahamat Jame Masjid, Halishahar Rd, Chattogram
+ql4,mwq,u,
+qgv,n11,u,
+p5o,lhy,m,
+l2f,lz2,m,Alhaj Jakir Hosaain Contractor Jame Masjid আলহাজ্ব জাকির হোসেন কনট্রাকটর জামে মস
+qe7,opz,m,
+q8r,o7g,u,
+r7w,lu5,m,Kazir Dighi Masjid,Loharpool Road, masjid er pashe, Chattogram
+rib,qus,m,
+p1j,ngo,u,Bangladesh Bank Colony Jame Mosjid
+lbn,m1l,m,Sultan Ahmed Jame Masjid
+qej,kx9,m,Garib Ullah Khandokar Jame Masjid, Unnamed Road, Chattogram
+omd,lh2,m,Budha Gazi Jame Mosque, Unnamed Road, Chattogram
+tb2,r7u,m,Jalal Khan Chowdhury Jame Mosque
+s40,ps7,m,Katalgonj Jame Mosque
+ozj,n7h,m,CDA Central Mosque
+opz,n0s,m,Bolir Para Gaousia Jame Masjid, Port Connecting Rd, Chattogram||Bolir Para Gaousia Jame Masjid
+p11,mlh,m,CPA Graveyard Mosque
+l99,ls0,m,Wadudiya Jame Mosque
+q4i,q8x,m,Badarpati Jame Masjid
+sxr,ne9,m,Baitul Jannah Jame Masjid
+rnw,q0z,m,Oli Kha Mosque
+qq2,oxj,u,
+qqi,oxk,u,
+ury,skx,m,মনহুর আলি চৌধুরি জামে মসজিদ
+qod,myg,m,Fozu Mia Contractor Jame Masjid, Bow Bazar, Chattogram
+qsw,p8d,m,Kazi Bari Mosque
+ohi,lx2,m,Vuiya Gazi Jame Masjid, Port Link Rd, Chattogram
+olz,mdo,m,Port 12no. Masjid
+voo,iyh,m,Mirzanagar Fakira Jame Masjid, Salimpur, Bhatiari, Chattogram
+nvd,mlx,u,
+w93,iv2,u,
+o8x,n0b,m,
+n1y,lzi,m,Masjid E Rahmania, Mailer matha, M. A Aziz Rd, Chattogram
+ux5,ji9,m,Peer Bari Jaame Mosjid, Salimpur, Salimpur Union, Chattogram
+uid,jn7,m,Wireless Colony Jame Masjid, Salimpur, Salimpur Union, Chattogram
+ttp,p4v,m,Muradnagar Azizia Jame Masjid মুরাদনগর আজিজিয়া জামে মসজিদ
+tgc,pcr,u,ছৌদীয়া জামে মসজিদ পিয়াজুর রুট
+te1,pe5,m,Taherabad Masjid তাহেরাবাদ মসজিদ
+tg2,nzd,u,
+ngv,m0p,m,
+ngo,lsa,m,
+nbx,lpu,m,Madina Jame Masjid, Gul Mohammad Showdagar Road, S.M Halishahar, Ali Mazir Para,
+uc0,ow7,m,Oxygen Jame Masjid অক্সিজেন জামে মসজিদ
+u0n,jz2,m,Kalu Shah Masjid
+mpt,ljz,m,Hazrat Abu Bakr Siddique (RA) Jame Masjid, CEPZ Exit Rd, Chattogram
+tt0,k64,m,Mohsen Fakir Jame Masjid
+vlw,jmu,u,Badsha Jame Mosjid, Tulatoli Rd, Chattogram
+11v9,tjv,u,Jannatul Mawa Jame Mosjid, Kagatia
+tta,kc3,m,Dewan Bodiuzzaman Jame Mosque, Salimpur, Salimpur Union, Chattogram
+tzo,kau,m,
+va5,jmo,m,Baitul Mamur Jame Masjid, Salimpur North, Salimpur Union, Chattogram
+vgh,jo0,m,
+u6s,koe,m,Sat Auliya (RA) Jame Masjid, Bayezid Link Rd, Salimpur, Chattogram
+v1t,jpu,m,
+weq,s9k,u,Masijada Market মসিজদ মার্কেট
+xbe,ott,m,
+xi2,ooq,m,Nasrat Shah Mosque নসরত শাহ্‌ মসজিদ
+v3q,jrq,m,Faujdarhat Jame Mosque, Dhaka - Chittagong Hwy, Chattogram
+v43,jrq,m,Faujdarhat Jame Mosque ফৌজদার হাট জামে মসজিদ
+ujs,oql,u,
+vsq,op2,m,Hazarat Abu Bakar Siddique (R:) Jame Mosque হযরত আবু বকর সিদ্দিক (র:) জামে মসজিদ
+wht,ooc,m,Baitul Aman Jame Masjid বায়তুল আমান জামে মসজিদ
+xgt,soj,m,Modunaghat Jame Masjid মদুনাঘাট জামে মসজিদ
+11k6,gh3,m,Ambia Masjid, Ambia Bari Rd, Sonaichhari, Chattogram
+vze,om5,m,Baro Aulia Mukarram Jame Masjid বার আউলিয়া মোকাররম জামে মসজিদ
+ute,oow,u,বায়তুন্ নুর জামে মসজিদ
+wts,okf,m,Taiyabiya neighborhood mosque তৈয়বীয়া পাড়া মসজিদ
+x2b,omi,m,Majhir Para Baitun Nur Jame Masjid মাঝির পাড়া বাইতুন নুর জামে মসজিদ
+12hs,nza,m,Kazi Para Mosque কাজী পাড়া মসজিদ
+x8i,iks,m,Quaderia Taheria Sunniya Jame Masjid কাদেরীয়া তাহেরীয়া সুন্নিয়া জামে মসজিদ
+x0x,ie8,m,Mirbug fakir meaje jame mosjid., H.akber ali ship yeard Road, Bhatiari, Sitakund
+unp,p1a,m,Imam Bukhari Jame Mosque
+129v,nqp,m,শেরে বাংলা মাজার- Mosque
+12i2,noh,m,Bus Stand Jame Masjid বাসস্ট্যান্ড জামে মসজিদ
+12cd,not,m,
+zd2,ofm,u,Jamee Mosjid
+zpv,hjr,m,
+101r,hd1,m,
+10bs,hez,u,South Sonaichari Jame Moscow, Dhaka - Chittagong, Sonaichari, Chattogram
+11zo,gp3,m,Doulla Fokir Jame Masjid, Dhaka - Chittagong Hwy, Sonaichhari, Chattogram
+wnq,iwp,m,Bhatiari Mir Jame Mosque, Bhatiari, Chattogram
+10s9,hf0,m,
+x1v,isc,m,Hazrat Neyamat Ali Shah (R) Jame Masjid হজরত নেয়ামত আলী শাহ (রঃ)জামে মসজিদ
+xut,ibk,m,Shahjani Shah Moulani Jame Masjid শাহজানীশাহ মউলানী জামে মসজিদ
+xc2,ibt,m,
+z9t,i0o,m,Ali nogor Abdul Jalil jame mosque, Bhatiari, Chattogram
+zl0,i5a,m,Kashem Ali Ma Jame Mosque
+yx0,hvk,m,Bashir Mohammad Subedar Jam E Mosque বশির মোহাম্মদ সুবেদার জ্যাম ই মসজিদ
+z7k,hkd,m,Ship Yard Local Masjid, Bhatiari, Chattogram
+xv4,idw,u,Shahjahan Shah Eiddgah
+111e,hc6,m,Ghazi Jame Masjid, Unnamed Road, Sonaichhari, Chattogram
+zi1,hlx,m,Delepara Wajuddin Sarang Jame Masjid, near mukbul, Ali Azam Rd, Sonaichhari, Cha
+xj8,ijb,u,
+y7k,ot5,u,Monir Rowshon Jame Moshjid
+y2v,os1,u,Rangamati Baitush Sharaf Jabbaria Adarsa Dakhil Madrasah
+xbf,iyo,m,Haji Saheb Mia Jame Masjid, Bhatiari, Bhatiari Union, Chattogram
+y7i,okt,u,Sana Gazi Bari Moszid
+yqw,oij,m,Hazrat Inayat Ullah Sah (R) Jamee Mosque
+y2h,oog,m,Chowdhuryhat Mosque
+11c1,nuw,m,
+1186,o3p,u,আলাওল জামে মসজিদ
+11jm,nwc,u,
+yg4,hu6,m,Kazem Ali Jame Masjid, Bhatiari, Chattogram
+11kp,nvf,m,Baitul Jannat Jame Masjid, Chittagong - Rangamati-Khagrachhari Rd, Hathazari, Ch
+110f,gpu,m,Baitul Islam Masjid, Sonaichhari, Chattogram
+10mv,gzn,m,Baitul Aman Jame Mosque, Sonaichhari, Chattogram
+10vy,h23,m,Hazrat Peer Baroawlia (R) Jame Mosque, Sonaichhari, Chattogram
+10o5,olw,u,Rahamania Jame Moshjid রহমানিয়া জামে মসজিদ
+w0o,jfm,m,Baitush Sharaf Jame Masjid, Haji Faiz Road, Sitakund, Chattogram
+vvn,jdo,m,Kaderi Mosjid, Hazi Fayez Ahmed Rd, Salimpur, Chattogram
+wu5,j4c,m,Moqbul Ali Chowdhury Jame Masjid,, Bhatiary, Bhatiari - Hathazari Link Rd, Chatt
+wr1,jbs,m,Bhatiari Shaheed Minar Hussain Sa Jame Masjid, Bhatiari, Chattogram
+10aw,lur,m,Science Faculty Mosque
+wjo,jdd,m,Shamni Para Jame Masjid সামনীপাড়া জামে মসজিদ
+11e0,mll,m,Sluice Gate Mosque
+wns,jqh,m,BMA Mosque 1, Bhatiari, Bhatiari Union, Chattogram
+12hv,ghn,m,Joramatal Jame Masjid, Sonaichhari, Chattogram
+12cu,gbb,m,Qazi Jame Masjid, Joromtol Rd, Kumira, Chattogram
+126f,grb,m,Peer Ponthi Shah (R) Jame Mosque, Sonaichhari, Chittagong
+115r,gvi,m,Sheikh Fazil (RA) Jame Masjid, Sonaichhari, Chattogram
+10yy,h3s,m,Khalil Ahmed Dealer Jame Masjid খলিল আহমেদ ডিলার জামে মসজিদ
+z87,ht9,u,
+wbt,j7c,m,Nasir Mohammad Chowdhury Bari Jaame Masjid
+vwy,jjr,m,Banur Bazar Jame Masjid, Dhaka - Chittagong Hwy, Salimpur, Chattogram
+vqm,ji4,u,Manullah Showdagar Bari jame Moshjid
+vln,jpu,m,Faujdarhat Station Fakira Jame Masjid ফৌজদারহাট স্টেশন ফকিরা জামে মসজিদ
+taa,kkt,m,Modni Mosque মদনি মসজিদ
+sz6,kvf,m,Makki Jame Masjid মক্কী জামে মসজিদ
+r9g,lxs,m,Akbar munshi Mosque
+mjt,sja,m,Markajul Ulum Al Islamia Jame Masjid মারকাযুল উলুম আল ইসলামিয়া জামে মসজিদ
+luo,s6b,m,Fakinnir haat
+lq5,s5r,u,
+i3e,sp6,u,Chatori Bazzar Jame Mosjid
+7mu,x6r,m,Mokhamipada Zama mosque.
+7nm,x64,u,মোকামী পাড়া জামে মসজিদ
+5hi,xpb,u,Nachir Mohammad para Jame Moshjid
+3ej,y0o,m,Banskhali Kendrio Khanaka-e Hamedia Masjid বাঁশখালী কেন্দ্রীয় খানকায়ে হামেদিয়া ম
+mhq,11ay,m,Patiya Mohokuma Jame Masjid
+mmz,115z,m,Patiya Government College Jame Mosque পটিয়া সরকারি কলেজ জামে মসজিদ
+mrg,1133,m,Thanar More Jame Masjid
+n0c,10k5,u,শুকর আলী মুন্সেফ জামে মসজিদ
+n39,10ep,u,মসজিদ
+n5h,104y,u,মসজিদে বায়তুশ শরফ কমপ্লেক্স
+n9m,zzk,m,Indrapula Jama Masjid ইন্দ্রপুল জামে মসজিদ
+na4,zkb,u,
+ng9,yod,u,আমজুর হাট মসজিদ
+o3o,wip,m,Mughal Para Jame Mosque মুগল পাড়া জামে মসজিদ
+o1w,w47,m,East Monsha Juma Mosque পূর্ব মনসা জুমা মসজিদ
+omd,wcu,m,Manshar Tek Baiul Atik Jame Mosque মনসার টেক বায়তুল আতিক জামে মসজিদ
+ovj,w8t,m,Baitun Noor Jame Mosque
+p8e,vxt,m,Pachariya Bazar Jame Mosque
+pf3,uec,u,
+ktd,lkp,m,Drydock Jame Masjid ড্রাইডক জামে মসজিদ
+ky9,lu4,m,HCBL Colony Masjid
+ktj,mco,m,হোসেন আহমেদ পাড়া জামে মসজিদ||Hosen Ahmed Para Jame Masjid
+u42,ozs,m,Gausia Toyabiya Jame Masjid
+vpb,ol4,m,Baitun Noor Jamee Mosque
+pv7,www,u,
+zgq,10gx,m,Imam Gazzali College Mosque ইমাম গাজ্জালী কলেজ মসজিদ
+zf6,zv7,u,পাহাড়তলী চৌমুহনী জামে মসজিদ
+zej,ztb,m,Pahartali Chowmuhani Jame Masjid পাহারতলি চৌমুহনী জামে মসজিদ Chittagong - Rangun
+ytd,yfn,m,Hachi Fakir Jame Mosque হাঁচি ফকির জামে মসজিদ চট্টগ্রাম-কাপ্তাই রোড
+y4g,xof,u,মতি ফকির জামে মসজিদ
+y0h,woa,u,Brammon hat jame mosjid
+xwd,tq2,m,Modunar Dighi Jame Mosque
+xld,t9a,m,Eunusia Mosque
+xk4,ta9,u,Enusia Madrahsa
+wq8,sco,u,Al Falah Jame Mashjid আল ফালাহ জামে মসজিদ
+vkr,rxo,m,Quaish Burischar Jame Masjid কোয়াইশ বুড়িশ্চর জামে মসজিদ
+ptw,uqa,u,
+hus,sp3,m,
+rib,xs2,m,Bengura Senior Madrasah Mosque
+r6j,qay,m,Mia'r Baaper Mosque
+uhv,obk,m,DOHS Central Mosque
+zjc,10ez,m,Shaheed Muhammad Shah Hall Extension Mosque
+105n,10bm,m,Dormatory Mosque
+psg,m1l,m,Kazi Office and G-Block Shahi Jame Mosque
+ozc,ohq,u,খাজা গরীবে নেওয়াজ জামে মসজিদ
+oy6,o93,u,Abdul Khalek Chowdhury Jame Mosjid
+zf3,10wx,u,
+lri,lnw,u,

@@ -1,0 +1,40 @@
+tmp,zed,m,Mosquee
+vya,60i,m,Mohammadi Mosque
+677,4bc,m,Mosquée Al-Hassan|مسجد الحسن
+69i,3x5,m,Mosquée Imam Ach-Châtibî|مسجد الإمام الشاطبي
+5t7,2vu,u,
+5ld,37o,u,
+5m7,2pc,u,
+wmi,glq,u,
+wgg,7zo,m,MOSQUE
+v8b,5fq,u,
+mtb,xbh,u,
+mwl,wbe,u,
+mr4,vzb,u,
+myy,wtk,u,
+n0l,w44,u,
+n0f,wak,u,Lalla Hiba لالة هبة|لالة هبة
+mpx,wqa,u,Moulay Abdellah Cherif مولاي عبد الله الشريف|مولاي عبد الله الشريف
+n4p,wiu,u,Moulay Touhami|مولاي التهامي
+myk,vlb,u,
+12fr,84h,m,Masjid Al Houda مسجد الهدى|مسجد الهدى
+12h2,7cs,m,Masjid Said
+12gl,7fn,m,Masjid Zawia Mjouelia
+128a,7lx,m,Masjid Arajae Fi Lah
+11xs,73v,m,Masjid La Grande
+12c8,6tu,m,Masjid Zaytuna مسجد الزيتونة|مسجد الزيتونة
+12g9,8pe,u,
+12c1,8zl,u,
+127c,8oe,u,
+129c,8k8,u,
+12de,8g1,u,
+12dt,8as,u,
+125f,7u1,u,
+12bg,7d8,m,
+12dd,7dx,m,Masjid al-Jaziri
+121l,6os,u,
+11oa,7hf,u,
+12ax,7y9,u,
+11ub,76u,u,
+w2p,h78,u,
+wka,clb,u,

@@ -1,0 +1,38 @@
+181,hsv,m,Masjidul Huda
+1cv,huq,m,Masjidul Ameen
+y9,hks,u,TNTJ - Towheed Markas APM 2
+1hx,hqp,u,TNTJ - Towheed Markas APM 1
+uik,120e,m,Mohideen Masjid
+uid,126p,u,JAMIA MASJID
+ud6,1226,m,KUTTIYAR JUMMA MASJID
+qrb,tfy,m,Masjid Noor
+pvg,t5v,m,TNTJ Mosque
+py0,t0d,u,
+pxf,t6j,m,Salahiyah Mosque
+q7n,suj,m,Abubacker Siddiq (RA) Mosque
+qd7,svi,m,Al-Bakiyathus Salihat Masjid
+psu,tnf,m,Beach Street Mosque
+qks,tmp,m,Maqdoom Mosque
+q0m,tpr,m,Mohaideen Jumma Mosque
+q4u,tgq,m,Miskkin Mosque
+q7f,toy,m,Al Ameen Mosque
+qb7,tkr,m,New Mosque
+qec,tf0,m,Rahmania Mosque
+qeb,t7k,m,Masjid Aqsa
+qkl,t0i,m,Sithick Mosque
+qlj,tec,m,Muhaideen Jumma Mosque
+qjo,tac,m,Chekkadi Mosque
+pw8,t58,m,MKN Arabic College
+px2,tfa,m,Kadir Mohideen Mosque
+q94,tbt,m,Thaqwa Mosque
+qor,t5j,m,Haneef Mosque
+q90,t31,m,Big Jumma Mosque
+qo8,svu,m,ALM Mosque
+qsp,t9c,m,Ijabha Mosque
+q6b,t39,m,Kattuppalli Dhargah
+q7h,tos,u,
+w4n,ot1,m,ASM Mosque
+q9k,ssw,m,Masjid Al Hidaya
+q9c,t2p,m,Big Jumma Mosque
+qbd,tl3,m,New Mosque
+q97,tcr,m,Thaqwa Mosque

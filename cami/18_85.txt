@@ -1,0 +1,9 @@
+sj6,kf7,u,
+rqv,lxy,m,masjid ihsan
+qxn,nn6,m,Masjid Salaam / ሰላም መስጊድ||Salaam Mosque
+qma,o4t,u,
+ihy,7l2,m,Masjidka Ar-Raxma / አር-ረህማ መስጊድ|مسجد الرحمة|Ar-Rahma Mosque
+r15,nqa,m,Masjid Haashim / አል-ሀሺም መስጊድ||Al-Hashim Mosque
+r1n,na0,m,Masjid Jaamac / ጃማ መስጊድ||Jama Mosque
+qr9,n5n,m,Masjid Sheekh Cabdisalaam / ሼክ አብዱሰላም መስጊድ||Sheikh Abdusalam Mosque
+qip,mzr,m,Masjid Xaaji Cali / ሐጂ አሊ መስጊድ||Haji Ali Mosque

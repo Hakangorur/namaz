@@ -1,0 +1,10 @@
+h5,iu9,u,Islampur Jame Mosjid
+29x,t0y,u,মুসলিম পাড়া ফরেস্ট জামে মসজিদ
+8gs,10sa,m,Shanti Nagar Mosque শান্তি নগর মসজিদ
+8uu,10vy,m,Khejur Bagan Jame Masjid
+gnp,w5i,u,Bhaibonchara Jame Mosjid
+ml0,ur0,u,Panchori Bazar Mosqse
+sg7,ug2,m,Logang Bazar Mosque
+7lr,119f,m,Khagrachhari Gauchiya Mosque
+8xo,11fg,m,Khagrachhari Cantonment Jame Masjid খাগড়াছড়ি ক্যান্টনমেন্ট জামে মসজিদ
+9bz,127b,m,Police Line Jam-e Mosque পুলিশ লাইন জামে মসজিদ

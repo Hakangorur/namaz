@@ -1,0 +1,30 @@
+nbw,a6,m,Mosquée||Mosque
+ceb,af,m,جامع أولاد أحمد||Mosque
+t2g,2bd,u,
+u98,3jz,m,جامع سلقطة
+iv6,703,u,
+104y,3bl,m,Mosquée EL Hideya||Mosque
+wy3,33d,m,جامع الشاطئ بالدويرة||Mosque
+w51,2zc,m,جامع المناقع||Mosque
+27p,8c,m,جامع صاحب الطابع||Mosque
+pwd,2k9,m,جامع العالية||Mosque
+bf4,1ub,u,
+i9m,7lt,m,جامع ابراهيم الخليل||Mosque
+a1i,17h,m,جامع أولاد مبروك||Mosque
+cs8,2t9,m,جامع الهداية بملولش||Mosque
+hy0,8qk,m,جامع الوهاب||Mosque
+i4c,biz,m,جامع النور||Mosque
+j31,9qo,u,
+l68,4hl,u,
+krg,30p,m,Mosquée Essaafet||Mosque
+n2p,3gr,m,Mosquée Khmara||Mosque
+12av,3pr,m,Ezzahra Mosquée
+zy5,320,m,Al Rahma Mosque
+idv,8sq,m,Mosquée Ali Nouri
+j48,9sk,u,
+26s,5b,m,جامع الغفران||Mosque
+ikf,95k,u,
+ijx,95h,u,
+iam,8q5,m,الجامع الكبير بالشابة||Great Mosque
+5oq,1d9,m,جامع بطرية||Mosque
+me4,1tu,m,Mosquée Jenan Jelassi||Mosque

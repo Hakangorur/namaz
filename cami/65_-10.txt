@@ -1,0 +1,24 @@
+dzn,ko4,u,
+dj0,k11,m,Mosquée
+dgx,k3a,u,
+d5r,3t3,u,
+mcn,2nv,m,Mosque Ait Ouloussane
+e8b,jra,u,
+eix,jdx,m,Mosquée Nor مسجد النور|مسجد النور
+am6,12c,u,
+el2,kn1,m,Mosquée An-nour مسجد النور|مسجد النور
+e2q,jw8,m,Mosquée Saoudia
+kk2,skq,u,
+ofi,w3i,u,
+o5t,w5h,u,
+p8k,wze,u,
+ept,k5v,m,Masjid Ait Mansour مسجد آيت منصور|مسجد آيت منصور
+eh7,k28,m,Masjid Omar bin Abdul Aziz مسجد عمر بن عبد العزيز|مسجد عمر بن عبد العزيز
+e8z,jyl,m,Masjid Badr
+f22,jiu,u,
+dl3,kx4,m,Masjid Riyadh مسجد الرياض|مسجد الرياض
+emp,jw3,u,
+eqw,jyr,m,Masjid Ait Bertat مسجد ايت برتات|مسجد ايت برتات
+dxt,j98,u,
+odz,39y,u,
+o1y,3fh,u,

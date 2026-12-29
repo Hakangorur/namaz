@@ -1,0 +1,36 @@
+cml,s16,u,
+v3f,f9x,u,
+zrp,d3d,u,
+9bm,280,u,
+2xf,xe0,u,
+1i3,t8l,u,
+3mh,10q3,u,
+g62,sn2,m,
+2wu,7rd,m,جامع سالم
+iie,uxt,m,مسجد الحريفيات
+u0c,1ga,u,
+8pe,rzx,u,
+p9m,8rj,m,|جامع الحشية
+wr6,4s,u,
+rx8,i7,u,
+k9y,w22,m,مسجد السلطان قابوس بقريات
+ie0,vnp,u,
+jld,vqv,u,مُصلَّـى العيـد
+ioa,uzl,m,مسجد البوصافيين
+kkw,wpu,u,
+koz,wnl,u,مسجـد
+krf,wkw,s,مصلى العيـد
+fx4,wab,u,
+94y,5g,m,
+54w,6ga,m,
+2y0,eqe,m,
+14q,in9,m,
+5gg,11oy,u,
+j7w,kih,u,
+dwq,unp,m,Hayl alghaf mosque
+cmp,s1r,u,
+dbv,wq0,m,Qatif Mosque
+gi6,uen,u,
+12dp,9h,m,Al Mojeeb Mosque|جامع المجيب
+k9x,w23,u,
+kcv,w3x,u,

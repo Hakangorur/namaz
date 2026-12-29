@@ -1,0 +1,24 @@
+5wd,114t,u,
+5n3,103v,u,
+2bj,s49,u,
+5y2,ubb,m,Masjid
+upy,lqv,m,Masjid Sharief
+ukc,lit,m,Jama Masjid SalmanAbad
+z30,yal,m,Masjid Shareef Margi
+z9w,yos,m,Masjid Shareef (Chopan Mohalla)
+yad,yq6,m,Masjid Shareef,Wani Mohalla
+fjp,s6c,m,مسجد شریف
+mgh,zer,m,Masjid Zakariya
+zyk,8td,m,Jamia masjid tarathpora||Jamia Masjid Tarathpora
+yru,6bd,m,Jamia Masjid Hafthrada
+lut,10bx,m,Markazi Jamia Masjid Sopore
+z7a,qp5,m,Masjid Shareef Kandi
+ng5,ym9,u,Bait ul Muazam
+nkv,ynz,m,Masjid Qadriya
+nje,ydc,u,Bait ul Muqarram
+nn2,ybe,m,Masjid Usman
+nc5,yf4,m,Masjid Owaisia
+nq9,yty,m,Masjid Umar
+48x,uv6,u,
+4h7,wo9,m,Mosque
+utq,lsk,m,Handwara Central Mosque

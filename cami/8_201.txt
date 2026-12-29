@@ -1,0 +1,104 @@
+cjj,hb9,m,Masjid Ar-Raudhah
+swb,ydm,s,surau An Nur
+szf,10uy,s,Surau Lestari IUS
+u0r,utj,u,Madrasah Al-Falahiah
+l3n,uf4,u,
+a29,j65,s,Surau Aziziah, Lekir.
+12if,tpe,u,
+oq2,tb7,u,
+ojt,tez,u,
+s0n,ubm,u,
+p4w,vh6,u,
+mzd,v6l,u,
+l2q,vai,u,
+req,sqi,m,Masjid Iskandar Shah
+qra,tmo,m,Masjid Lama Bota Kanan
+cew,ayr,s,Surau
+v5e,11wc,s,Surau Bali Emas (Al Hidayah)
+gtf,8ll,m,Masjid An-Nur
+tra,10k2,m,
+rho,z2x,m,Pusat Islam UiTM Seri Iskandar
+10oj,vij,m,Masjid Radhiatul Mardhiah
+11yr,wea,m,Masjid Kampung Raja
+11nh,p7i,m,Masjid At-Taufiqiah
+1291,mek,m,Masjid Al-Qadim
+rxe,qcl,s,Surau Al-Furqan
+rtn,rpf,m,Masjid Al-Ghufraniah
+r3n,tgy,m,Masjid Jamek Bota Kanan
+skh,tv4,m,Masjid Al-Fata
+s39,yvq,m,Masjid Sultan Yussuf Izzuddin Shah
+x0d,10vd,s,Surau Al-Muttaqin
+wnv,11yg,m,Masjid Ar-Rahmaniah||Ar-Rahmaniah Mosque
+zzf,126g,m,Masjid Siputeh
+zlg,12he,s,Surau Al-Muwafiqin
+rsa,znp,s,Surau Iskandar Bestari
+r8e,zws,m,Masjid As-Siddiq
+oxy,ymw,u,
+hw7,etn,s,Surau Al-Azim
+gj8,f19,m,Masjid An-Nasriyah
+g2b,b4f,m,Masjid Jamek Al-Ikhwan
+fac,cnk,m,Masjid Nurul Hidayah
+e1j,bsg,m,Masjid Sultan Alang Iskandar Shah
+ejq,c3e,s,Surau Al-Qassam
+fvd,ahm,s,Surau Bukit Permata
+gad,8nm,u,
+i0i,ae2,m,Masjid Al-Adly
+elq,cri,s,Surau Ar-Rahman
+dwf,cg8,s,Surau Nahdatul Syiffa
+flf,dei,s,Surau Madah
+fcg,ed7,s,Surau Al-Jamiah
+fbl,dhp,s,Surau An-Nur
+d29,ehg,m,Masjid Al-Wataniah
+eo3,jwl,m,Masjid Al-Muttaqin
+f40,fwz,s,Surau Nurul Hasanah
+e58,g0d,s,Surau Nurul Iman
+dbf,gbc,s,Surau Al-Ittihad
+c5o,gue,s,Surau Al-Muafiqiyyah
+lk8,9rm,m,Masjid Al-Arfiah
+ipl,ew2,m,Masjid Al-Khairiah
+mpg,d66,m,Masjid Nurul Takzim
+k3c,hik,m,Masjid Ar-Rahmaniah
+kq1,h4s,s,Surau Al-Ekhsaniah
+9r2,kcm,s,Surau Nur Al-Hidayah
+3jx,mws,m,Masjid Ikramiah
+fr0,zoh,u,
+f7g,zfw,m,Masjid Al-Munzirin
+dkj,yuk,m,Masjid Tok Jabor
+ebt,xlm,m,Masjid Sultan Azlan Shah
+e4p,xhy,m,Masjid Jamek Lama Kampong Gajah
+db4,ykr,m,Masjid Ar-Rahmaniah
+ar9,u9n,s,Surau Al-Aziziah
+b1w,uvo,m,Masjid Jamek Al-Ansar
+fpa,c3y,m,
+96w,zdz,m,Masjid Al-Muzakirin
+38f,v5c,m,Masjid Nur Sa'adah
+g9d,5qo,m,Masjid Teluk Raja Bayang
+fya,5xu,s,Surau Al-Amir
+fh8,5w1,s,Surau Al-Majid
+f2y,64l,m,Masjid Al-Badr 1000 Selawat||Al-Badr 1000 Selawat Mosque
+hxs,3jc,s,Surau Teluk Nipah
+j7j,42y,s,Surau Kampung Teluk Dalam
+hgs,5rl,m,Masjid Al-Khairiah
+1li,w9s,m,Masjid Taqiuddin
+ag8,vk7,s,Surau Ibadur Rahman
+tvq,zwr,s,Surau V3
+12ji,b0q,s,Surau Islamiah
+111z,akh,m,Masjid An-Nawawi|مسجد النواوي
+3f4,od1,s,Surau Ihsaniah
+8hl,m97,u,
+b4e,h73,u,
+b4q,h4c,u,
+rhv,9rx,m,Masjid Khairul Jariah
+zad,9zq,m,Masjid Al Aliah Pekan Pantai Remis
+qhp,t6b,m,
+req,sqo,m,
+rxi,11hl,s,Surau Al-Ikhlas
+os9,l0s,u,
+spb,mo9,u,
+u37,m53,u,
+vx0,lcg,u,
+10qd,ls1,u,
+9xm,jum,m,Masjid Batu 10 Lekir
+yah,van,m,Masjid As-Salam
+63l,10p1,m,Masjid Kampung Sungai Buaya
+4p4,x1d,u,

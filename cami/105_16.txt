@@ -1,0 +1,5 @@
+h1v,lzu,m,Sultanahmet Merkez Moschee
+gmx,m9z,m,Fatih Sultan Camii
+16e,5cn,u,
+jes,lf2,m,Baitul Qadir Moschee||Baitul Qadir Mosque
+thk,vtn,m,Imam Al Harariye Moschee

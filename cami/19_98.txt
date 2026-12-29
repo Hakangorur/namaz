@@ -1,0 +1,32 @@
+2a,3qg,u,
+pgu,sqm,u,
+l0,7c6,m,Said mosque
+9z,6l0,m,مسجد عمر بن الخطاب||Masjid Umar bin Al Khattab
+17z,6wl,u,
+5g,67f,u,
+zm,6t5,m,Masjid Abu Huraira
+w6,6ss,u,
+l7,6ja,m,Sunna Mosque
+gg,6ir,m,مسجد فرح||Masjid Farah
+cy,5yd,u,
+c5,623,u,Majid Ridwan
+3y,5zf,u,
+l6,6tn,m,Majidu Al Huda مسجد الهدى|مسجد الهدى|Majidu Al Huda
+la,6wm,u,
+17g,7a9,u,
+176,75j,u,
+4x,6fw,m,Khalid Bin Walid Mosque
+3z,6ll,m,Haji Adam Mosque
+cd,68v,m,OsmanBin Afan Mosque
+pl,6op,m,Jama Mosque
+14e,6jj,u,
+y5,6ge,m,Abubakar Mosque
+179,6z6,u,
+17,68q,u,
+17r,6r2,u,
+d9,6n3,m,مسجد النور||Masjid An Nur
+k3,6ep,u,
+6d,6bt,u,
+ce,6gx,m,مسجد
+u8,6rb,u,
+10h,6zf,m,Masjid Rahma

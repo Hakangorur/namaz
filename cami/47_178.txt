@@ -1,0 +1,84 @@
+m37,w6i,m,Pangsha Rail Station Jame Mosque
+mbc,wjc,m,Pangsha Upazilla Model Mosque
+mgo,xfd,u,বকুলতলামোড় জামে মসজিদ ,পাংশা
+mk1,x0u,m,Sattajitpur Uttarpara Jame Mosque
+v6a,a21,u,
+m5m,wd5,m,Sub Registry Office Jame Mosque
+vq9,9x4,m,Thanapara Mosque
+52u,dvw,m,Cadet College Mosque
+l7s,498,m,Jhaudia Shahi Masjid
+vvb,8o1,u,Baitul Aman Jam-E Mosjid, Mongolbaria Bazar, Kushtia
+wci,81i,m,Jugia Palpara Jame Mosque And Lal Mohammad Hafijia Madrasa
+txl,8gh,m,Chourhash Graveyard Mosque
+3ig,ce1,u,পানি উন্নয়ন বোর্ড জামে মসজিদ
+2jn,d57,m,Hamdah Jame Masjid
+az1,10pt,u,Narua Kendriyo Jame Mosjid
+b0a,10io,u,Bakshadangi Bazar Mosjid
+127g,lye,m,Chalkdublia West Jame Mosque
+4kc,ncu,m,Badantola Bazar Mosque
+b77,nei,u,শিতালী পুরাতন জামে মসজিদ
+52p,dvz,m,JCC Mosque
+b09,nby,u,দলিলপুর পশ্চিমপাড়া জামে মসজিদ
+h6n,bis,m,Central Mosque
+gy6,bpu,m,Jia Hall Mosque
+bw4,11oz,m,শোলাবাড়ীয়া দেলুয়া জামে মসজিদ
+101y,opa,m,ASEAB Mosque
+vbe,xqi,u,Kuripara Jame Mosjid
+zqc,1274,m,Chinakhora Madrasah Jame Mosque
+12ax,10ip,m,Bonogram Bazar Kalachad Jame Mosque
+1030,2p3,m,Bahalbaria Bazar Mosque
+yl9,5qi,m,Talbaria Police Mosque
+xb3,6vt,m,Trimohoni Mosque ত্রিমোহনী মসজিদ
+w6u,8a0,m,Baradi Jame Mosque
+vfx,9dv,m,Mazampur Gate Mosque মজমপুর গেট জামে মসজিদ
+ux2,9ap,m,DC Court Masjid
+uwt,90h,m,Advocate Para Mosquea
+umg,8x4,m,Custom More Mosque Ashraf Rafiq
+u5b,8ke,m,Chourhash Mosque
+tk6,7p3,u,
+t9a,72o,u,বটতৈল মোড় জামে মসজিদ
+svr,73v,u,বায়তুশ শরফ জামে মসজিদ
+s6t,7cn,m,Batataila natunapara Jama Masjid বটতৈল নতুনপাড়া জামে মসজিদ
+qnm,7ju,m,Vadalia Bazar Jame Mosque
+oya,83i,m,Alampur Mosque
+ml2,8jo,m,Bittipara Bazar Jame Mosque
+mjf,8jg,u,অগ্রণী ব্যাংক লিমিটেড||Agrani Bank Limited
+kq3,91s,m,11 Mile Jame Mosque
+jis,9l5,m,Laxmipur Mohammadia Jame Mosque
+icq,ae5,m,Modhupur Bazar Mosque মধুপুর বাজার মসজিদ
+gv5,bz0,m,heikhpara Jame Mosque শেখপাড়া জামে মসজিদ
+gkr,c0g,m,Village Mosque গ্রাম মসজিদ
+fpw,ca2,u,
+bm1,fcx,m,Dangipara Jame Mosque
+6m0,dnj,m,Mokimpur Jame Masjid
+614,dof,m,Charmuraridah Jame Masjid
+4ws,dcp,m,Baitul Aman Jame Mosque বায়তুল আমান জামে মসজিদ
+448,daz,u,আরাপপুর জমে মসজিদ
+3x6,d3d,u,মাষ্টার পাড়া জামে মসজিদ Jhenaidah - Chuadanga Rd
+3gj,cqu,u,Shaheed Minar Jame Mosjid
+3hl,ct0,m,Chuadanga Bus Stand Mosque চুয়াডাঙ্গা বাস স্ট্যান্ড মসজিদ
+3cc,e7g,m,Modern Para Mosque
+414,dki,u,নিকেরী পাড়া জামে মসজিদ
+42z,dqq,u,পবহাটি জামে মসজিদ
+3wy,e6z,m,Markaj Mosque Jhenaidah
+3r2,eeo,m,Kolar hat mosque কলার হাট মসজিদ
+1tq,d2a,m,Al Hera Mosque আল হেরা মসজিদ
+3bo,ekg,m,Al-Faruq Academy Mosque
+3cp,dv5,m,Kanchannagar Jame Mosque কাঞ্চননগর জামে মসজিদ
+3ec,daf,m,Bongobazar Jame Mosque
+38r,dgr,u,নতুন হাটখোলা মসজিদ
+35q,dav,m,Roads & Highway Department Masjid
+2zq,d5v,m,Alia Madrasa Mosque আলিয়া মাদ্রাসা মসজিদ
+2qp,d62,m,Primary Training Institute Masjid প্রাইমারী ট্রেনিং ইন্সটিটিউট মসজিদ
+3ef,cpe,m,CMB Mosque
+2vb,cy3,m,Truck Stand mosque ট্রাক স্ট্যান্ড মসজিদ
+2bc,dae,m,Jhenaidah Sadar Hospital Masjid ঝিনাইদহ সদর হাসপাতাল মসজিদ
+27g,dao,m,Santinager Para Baitul Aman Jame Masjid
+23g,d6b,m,Jhenaidah Police Lines Masjid ঝিনাইদহ পুলিশ লাইনস মসজিদ
+1yo,11sd,m,Kasundi Bazar Jame Masjid
+26v,121j,m,Kasundi Puraton Jame Masjid
+rbo,jui,u,
+mai,w5f,m,Pangsha Central Jame Mosque
+o1k,end,u,নাতুড়িয়া পশ্চিমপাড়া জামে মসজিদ
+m1t,xi0,m,সত্যজিৎপুর মধ্যপাড়া জামে মসজিদ
+lvi,w0q,m,Ahlehadeeth Jame Masjid Moysha, Pangsha, Rajbarila|أهلهادث جم مسجد ميشل

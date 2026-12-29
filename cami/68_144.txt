@@ -1,0 +1,33 @@
+3p8,w6l,u,
+on,2rw,u,MASJID
+f6b,37k,m,Cricket Ground Masjid
+eyz,26a,m,Nehar masjid / نہر مسجد
+f1x,50n,m,Madrassa Khair ul Madris
+fbs,4tc,m,Meenar Masjid
+fd7,36i,u,
+y2e,5kk,m,Feroz Shah Masjid Alamgunj
+vr8,105q,m,مسجد بلال||Bilal Masjid
+el2,2nl,m,مسجد بلال||Bilal Masjid
+swu,364,m,Hazrat Ali Masjid
+rso,vep,u,
+11pr,8w4,m,Madni Jamia Masjid
+70s,5bp,m,
+w9l,51u,u,Jenazgah Charchur جنازگاہ
+v1w,4xe,m,Masjid Muhammadi
+vhq,4u3,m,Masjid Abuhurira Likpani Chawk
+we6,4yv,m,مسجد کوز پلو||Masjid Kuz Palau
+wdi,4xg,m,مسجد پختونوں پلو||Masjid Pukhtano Palau
+wt5,58n,m,Masjid Balasoor
+wd5,55g,m,Masjid Baghwanabad
+vti,4u4,m,مسجد||Masjid
+wgx,504,m,مسجد ابوذرغفاری||Masjid Abuzar Ghafari
+rl0,64n,u,Janazgah Katlang Khwar
+bjv,1mm,u,
+qpd,ln7,m,Bara Cham Mosque
+qms,lpk,m,CHA CHA MOSQUE
+352,rue,u,Lahor Madrassa
+12dl,ujr,m,Allah o Akbar Masjid
+12ew,unt,m,Masjid Ar Rahman
+12fn,uvx,m,gulshan Masjid
+12i1,u9i,u,Janazgah Angapur
+rk,2db,m,Hakeemabad Mosque

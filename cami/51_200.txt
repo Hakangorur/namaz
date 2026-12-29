@@ -1,0 +1,20 @@
+ex2,c9k,m,大理南门清真寺||Nanmen Mosque
+e8g,erj,m,下兑村清真寺||Xiadui Village Mosque
+799,ifw,m,大理经济开发区清真寺||Dali Economic Development Zone Mosque
+tvr,7yp,m,上兴庄清真寺||Shangxingzhuang Mosque
+et2,ezh,u,
+f1u,c54,u,
+ewv,c8q,m,南门清真寺||South Gate Mosque
+ddc,cy6,m,南五里桥清真寺||Nanwuliqiao Mosque
+sy5,8u2,m,永兴清真寺||Yongxing Mosque
+t3j,8qn,m,美坝清真寺||Meiba Mosque
+ywd,a48,u,大营清真寺
+rka,9yo,m,喜洲清真寺||Xizhou Mosque
+5b5,oep,m,芝华清真寺||Zhihua Mosque
+eck,fc5,m,丰呈庄清真寺||Fengchengzhuang Mosque
+994,h8y,m,小关邑清真寺||Xiaoguanyi Mosque
+6ac,o5u,m,凤仪清真寺||Fengyi Mosque
+f1r,c50,m,大理西门清真寺||Ximen Mosque
+f1o,c4t,m,礼拜堂
+q20,9yg,m,珂里庄清真寺||Kelizhuang Mosque
+6ut,gbw,m,下关清真寺||Xiaguan Mosque

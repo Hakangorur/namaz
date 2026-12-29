@@ -1,0 +1,28 @@
+1xf,127,m,مسجد عمرو بن العاص
+43y,3cj,m,مسجد قتيبة بن مسلم الباهلي
+5et,wk5,u,
+3ja,2ik,m,مسجد فريدة الشاوي
+4q4,1uy,u,
+4xw,mg,u,
+4v7,8r,u,
+4jz,9s,u,
+4jm,h,u,
+492,a,u,
+3rb,i,u,
+30g,tu,m,مسجد
+2h5,f0,m,مسجد أبو داود
+1f5,y0,m,Sheik Zayed Mosque
+482,10n,u,Al Kaloty Mousq
+2nn,5d,m,Abdullah Ibn Sa'ad Mosque
+3mg,4u,m,مسجد عمر بن الخطاب
+40x,a9,m,مسجد الشويخ
+3bc,sw,u,Amer Abo Obeida
+4m1,zv,m,Al Reyatie Mosque
+3r0,2tn,m,Al-Ehsan Mosque
+3is,14l,u,Sa'ad Ben Mouath Mousq
+43b,1j5,u,
+2h3,f2,u,
+1y9,m1,m,
+3ri,p,m,
+5r3,wge,u,
+24v,6j,m,مسجد الحسين بن علي||Al-Hussein Bin Ali Mosque

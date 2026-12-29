@@ -1,0 +1,5 @@
+30i,50t,m,Diwan Masjid
+31j,53y,m,Masjid Pachhayyan
+32b,56d,m,Mullano Wali Masjid
+2rc,53o,m,Khanqah Masjid
+2xq,51n,m,Masjid Qureshiyan

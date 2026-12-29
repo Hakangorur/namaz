@@ -1,0 +1,12 @@
+wk8,gou,m,مسجد حاج حیدر||Haj-Heydar mosque
+tjv,ieu,u,نمازخانه
+vq8,gsg,m,مسجد امام زین العابدین
+w25,gju,m,مسجد امام حسن مجتبی
+g4s,sdd,m,مسجد جامع نوروزآباد
+vbl,htl,m,مسجد ولیعصر
+xdr,iai,m,مسجد امام علی
+x6d,fm9,m,مسجد حضرت فاطمةالزهرا (س)
+wtf,gfi,m,مسجد حضرت ابوالفضل (ع)||The Mosque of Hazrat Abolfazl
+x05,gb2,m,مسجد چراغ||The Mosque of Cheragh
+wet,glj,m,مسجد بازار||The Mosque of Bazar
+yyv,erp,m,مسجد پارک جنگلی

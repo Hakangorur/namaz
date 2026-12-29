@@ -1,0 +1,25 @@
+102l,11by,m,Grande Mosquée|المسجد الكبير
+1095,121i,m,Mosquée Sardouna
+10em,1234,m,Mosquée Abawaje
+yov,10ib,m,Mosquée Gadhafi
+z6v,1084,m,Grande Mosquée de vendredi|مسجد الجمعة العظيمة
+zd0,1067,u,
+zoa,10se,u,
+zpu,108h,u,
+zsj,10uu,u,
+10ct,11tz,u,
+10z1,126u,m,Mosquée de Kanzou|مسجد كانزو
+10wg,122x,u,
+115h,12f7,m,Mosquée de prière du vendredi
+10ar,118k,m,Mosquée de Kouba’a|مسجد القبة
+10zl,11f4,u,
+10ir,11kq,m,Mosquée de Gaoe
+1006,11ku,m,Masdjid Oumar ibn Alkhattab|مسجد عمر بن الخطاب
+td4,pbn,u,
+102k,11bv,u,
+1095,121k,m,Mosquée SARDAWNA
+10l3,11oj,m,Grande Mosquée d'Agadez الجامع الكبير أغاديس|الجامع الكبير أغاديس|Agadez Mosque
+10ct,11tz,m,
+115h,12f8,m,
+10ir,11kq,m,
+1006,11km,m,

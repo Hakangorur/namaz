@@ -1,0 +1,3 @@
+je4,10tp,m,مسجد خالد بن الوليد||Mosque
+jrx,zry,m,مسجد عمرو بن العاص||Mosque
+i2a,11fl,m,مسجد اليرموك||Mosque

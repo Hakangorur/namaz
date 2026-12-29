@@ -1,0 +1,175 @@
+3hb,yi6,s,AHL Park Mescidi
+314,wu8,m,Abdülhamit Han Camii
+54y,11a2,m,
+1s6,y3v,m,
+204,z11,m,
+cu1,wwm,m,
+65r,zr3,m,Yavuz Sultan Selim Camii
+713,zfl,m,
+4cf,yuj,m,
+3u1,yw7,m,Hamit Camii
+95h,zzb,m,
+4ax,z9i,m,İmam Hatip Lisesi Tatbikat Camii
+4r2,zi3,m,
+48c,zfu,m,Emre Camii
+3yd,yx9,m,Çorum Ulu Cami
+3nx,zud,m,Esnafevleri Camii
+4mr,ypp,m,
+2b3,pba,m,
+3am,uex,m,
+t8v,xgf,m,
+kyw,b1r,m,
+p21,cjh,m,
+t8c,r9b,m,
+rkj,oew,m,
+rek,nwb,m,
+rup,mnv,m,
+sew,n25,m,
+sf9,k74,m,
+2h3,zdb,m,
+2al,z8u,m,
+m9p,90m,m,
+4kn,z8u,m,
+yjz,f2q,m,
+sob,a0x,m,
+5dr,mhy,m,
+6u9,jzp,m,
+82f,u0k,m,
+9om,top,m,
+d33,rby,m,
+dng,rj5,m,
+dy1,t9d,m,
+efz,prh,m,
+o6t,e1x,m,
+n3a,dk2,m,
+jsd,8bc,m,
+jrs,815,m,
+k8l,585,m,
+gmk,43p,m,
+gkl,t15,m,
+ddx,8yt,m,
+h14,776,m,
+lam,6qv,m,
+j14,12h9,m,
+knu,123x,m,
+jt5,115t,m,
+jv4,10p0,m,
+12hu,zh9,m,
+10z8,vp7,m,
+113h,x0o,m,
+10gj,n0i,m,Beylerçelebi Camii
+m23,wwb,m,
+th0,vmq,m,
+phb,ppb,m,
+pek,xsa,m,
+10ob,nna,m,
+10mc,oia,m,
+10ka,n97,m,Akşemsettin Camii
+440,yq1,m,
+117b,nxw,m,
+fwg,se5,m,
+fyj,r7v,m,
+3g6,yzt,m,
+36o,zad,m,
+3z7,10k8,m,
+3as,10vi,m,
+2sf,z6u,m,
+284,zp6,m,
+2kl,zlt,m,Kafkas Evleri Camii
+5md,y40,m,Kevser Camii
+655,xm0,m,
+561,xvj,m,Güldane Hatun Camii
+4yz,yxz,m,İlim Yayma Camii
+57g,z7q,m,Ceritoğlu Camii
+5lp,zcf,m,Buhara Camii
+5zd,10i5,m,
+314,109x,m,
+4lm,zy3,m,Hz.Ömer Camii
+40u,z4d,m,
+42h,ykc,m,
+4tl,z6f,m,
+5pb,z2m,m,Tevhid Camii
+50v,xim,m,Gülabid Camii
+5ll,xiw,m,Pelit Camii
+4vv,yj8,m,Uhud Camii
+4wk,zrk,m,
+zty,mpd,m,
+105u,moz,m,
+10oo,mvv,m,
+10st,mmv,m,
+10zj,nqg,m,
+1118,om3,m,
+10id,ow5,m,
+10cp,oeq,m,
+10ff,nmc,m,İmaret Camii
+1173,ncc,m,
+11f9,nmo,m,
+11ee,n3k,m,
+106k,n6v,m,
+vmt,qu4,m,
+wht,rnv,m,
+10wa,yjc,m,
+1055,12hu,m,
+l8m,tsj,m,
+kvb,uvf,m,
+l7n,ys3,m,
+477,10jt,m,
+4cq,10co,m,
+444,zzu,m,
+7lx,107k,m,
+4gz,yhe,m,
+34c,ypt,m,
+2ne,yz7,m,
+2zd,yxx,m,
+2gs,yk1,m,Mimar Sinan Cami
+25e,ypr,m,
+1s5,zxk,m,
+5rs,zux,m,Valide Sultan Camii
+26a,u7s,m,
+2dh,ukp,m,
+5h4,yfa,m,Hz. İbrahim Camii
+m7n,q3b,m,
+58x,y77,m,Köroğlu Camii
+6b0,10pv,m,
+2w9,x1a,m,
+xa,x07,m,
+3m6,10a2,m,
+nqz,hle,m,
+vfy,xsq,m,
+10o8,o0n,m,
+11bb,m6u,m,
+12hv,kum,m,
+10tf,n9b,m,
+z26,qxy,m,
+zzi,sdi,m,Damatoğlu Kümeevleri Cami
+103k,sve,m,Hasandeğin Cami
+108f,sux,m,Yeşil Cami
+zsb,rk5,m,
+10ir,mwh,m,
+58i,zl8,m,Garantievler Camii
+1r8,uwi,m,
+3o4,y5k,m,
+pcf,xg,m,
+qgv,170,m,
+l5m,thx,m,
+l6j,t0a,m,
+jhq,fv9,m,
+jjp,fnl,m,
+jyb,fp0,m,
+4i3,107z,m,
+5aq,zvt,m,
+3cu,100h,m,Ehlibeyt Cami
+4lu,y8e,m,
+4s8,yuq,m,
+4d7,zpn,m,Mehmet Zahit Kotku Camii
+3qx,yz4,m,Kubbeli Camii
+3pw,yuk,m,Çakır Camii
+3v5,yfi,m,Akşemseddin Camii
+52l,xfa,m,
+h6v,uu7,m,
+nz3,rk4,m,
+3b5,iac,m,
+3bp,igx,m,
+69j,tc2,m,
+1x3,zcj,m,
+5hx,yxo,m,Murat Hüdavendigar Camii

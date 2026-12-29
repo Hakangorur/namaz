@@ -1,0 +1,83 @@
+26a,yx2,m,المسجد الكبير||The Great Mosque
+1v6,yqm,m,مسجد الخير||Mosque of Goodness
+24f,zl4,m,مسجد||Mosque
+2a4,z8l,m,جامع النور||Mosque of Light
+2fh,zp5,m,مسجد سوق الهال||Mosque of Souk Al Hall
+2n2,zvf,m,مسجد الصحابة||Mosque of the Sahaba
+bht,qyl,m,مسجد عرب حسن كبير
+p0y,5pz,m,Kayacık Mahallesi Camii
+q09,6qx,m,Karadibek Mahallesi Camii
+r64,qqy,m,Yeşerti Mahallesi Camii
+mes,6cw,m,Çaybeyi Mahallesi Camii
+q0r,2ub,m,
+t38,x,m,
+thn,ac9,m,İrhan Mehmet Camii
+ueh,bzm,m,Dokuzyol Mahallesi Camii
+trv,ree,m,
+sk0,y5s,m,Yaşar Mahallesi Camii
+t95,x42,m,
+u33,u3q,m,Zöhrecik Mahallesi Camii
+sk2,v95,m,Karacurun Mahallesi Camii
+yrn,11uk,m,Kumla Mahallesi Camii
+11lm,zdo,m,Yukarı Bayındır Mahallesi Camii
+hih,6zk,m,Dereküçük Karacaviran Mahallesi Camii
+wwd,546,m,
+1299,tj5,m,Bağlıca Mahallesi Camii
+10xu,dag,m,Hacı Hayri Kanpolat Camii
+lt6,fm5,m,Çatalcam Mahallesi Camii
+pmq,12iy,m,Hacı Beşir Hasan İnal Merkez Çarşı Camii
+lkb,r0o,m,Öncüler Mahallesi Camii
+10vj,d3q,m,Sekilli Mahallesi Yeni Camii
+of4,bad,m,Dibecik Mahallesi Camii
+t8y,3mh,m,
+gcb,41w,m,Çankallı Mahallesi Camii
+10k1,129z,m,
+1059,l7,m,Hasan Öğücü Camii
+mmq,png,m,Alagöz Mahallesi Camii
+w5d,wrx,m,Eceler Mahallesi Camii
+v39,2t2,m,
+12bj,z2q,m,Kemaliye Camii
+sy2,ce3,m,Ekinveren Mahallesi Camii
+tbp,foj,m,Gökçeli Mahallesi Camii
+uq8,jbj,m,Akkuyu Mahallesi Camii
+2n0,zvd,m,
+qdj,93s,m,İsmail Çoban Camii
+xeu,lf7,m,Çakmaktepe Mahallesi Camii
+xn5,glb,m,Yarımtepe Mahallesi Camii
+pz4,vj4,m,
+amc,51,u,
+129x,ltg,m,Sanayi Camii
+140,w4p,u,
+1tq,xml,m,جامع الفتح||Mosque of the Conquest
+18x,z2i,u,
+pmb,i0g,m,Düzbayır Mahallesi Camii
+pmk,kyw,m,Alaçalı Mahallesi Camii
+pig,sht,m,Akçaköy Maahllesi Camii
+rv9,t0f,m,Subağı Mahallesi Camii
+vui,qhx,m,Gevence Mahallesi Camii
+xhe,sa4,m,Mihrap Mahallesi Camii
+v98,106n,m,Tosunlu Mahallesi Camii
+wan,j9a,m,Yağmuralan Mahallesi Camii
+z67,10u,m,Hacı Firdevs Konukoğlu Camii
+zzi,18e,m,Hürriyet Mahallesi Yeni Camii
+104q,sl,m,Öksüz Camii
+ueh,8ml,m,
+nqs,9f4,m,Kılavuz Mahallesi Camii
+12at,msf,m,
+512,1ll,u,
+w0j,11r0,m,Kelekli Mahallesi Camii
+1cm,zcn,m,
+119c,ba,m,Gürsü Mahallesi Büyük Camii
+zk2,ws,m,Kurtuluş Camii
+v1q,2r0,m,
+eyx,1rs,m,Aşağı Beylerbeyi Mahallesi Camii
+12gb,myi,m,
+obi,118h,u,
+zmt,1qb,m,Yunus Emre Camii
+1180,11b1,m,
+123d,nem,m,
+tsx,6kl,m,
+zy5,vm,m,Çarşı Camii
+zs7,12v,m,Fatih Camii
+ryl,l4f,m,İkizce Mahallesi Camii
+121d,8eb,m,Keçikuyusu Mahallesi Camii

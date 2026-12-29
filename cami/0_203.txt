@@ -1,0 +1,51 @@
+11rf,pb,m,Masjid Al-Hijrah
+12c8,wp,u,
+11cu,qb,m,Mesjid Ar- Rahman
+11pq,1a0,u,Mushalla As Sakinah
+tnl,qcj,m,Masjid Raya Kerinci
+u0q,r8b,m,Masjid Nur Jannah
+tlc,phj,u,MASJID ULUL AZMI PEMDA PELALAWAN
+rsi,vr6,u,
+10ky,bl,m,Masjid Al-Ikhlas||Al-Ikhlas Mosque
+10ii,5z,u,Mushalla Istiqomah
+10rh,5p,m,Masjid Nurul Iman
+10e7,g4,m,Mushalla Baiturrahman
+wrx,tbx,m,Masjid At-Taqwa
+xpi,qvh,u,
+103k,ep,u,
+1090,rl,m,Masjid Nurul Jannah
+10kt,s,u,
+10nt,lo,m,Masjid Al-Ittihad
+10q7,g2,u,Mushalla Babul Jannah
+10vc,u9,m,Masjid Al-Muttaqin
+10vu,72,u,Mushalla Fisabilillah
+108g,11f,m,Masjid Al-Ikhwan
+10dj,158,m,Masjid Nurul Hafsah
+10gx,oe,m,Masjid Baiturrahim
+10sb,lm,s,Surau Mutiara
+110d,5q,m,Masjid Darul Jannah
+10f5,vc,u,Mushalla At-Taqwa
+zk1,l,u,Mushalla Al-Muhtadin
+zw8,9j,u,Mushalla Al-Islah
+zvg,7u,m,Masjid Husnul Khatimah
+zuz,bz,u,Mushalla Arrafah
+zw5,fd,u,Mushalla Ahlul Jannah
+10n0,zi,m,Masjid Al-Hidayah
+10sn,124,m,Masjid Al-Husni
+10wx,17l,s,Musala Jannatun Na'im
+11vy,8i,m,Masjid Ubudiyah
+1166,dm,s,Mushola Al-Mujahiddin
+11ay,ax,m,Masjid Jami'atun Najah
+zfq,ml,s,Mushola Al-Hanif
+zt6,rx,m,Masjid Mahabbah
+11sx,2s8,s,Mushola Nur Rahman
+w6v,rus,m,
+tqd,otv,m,
+110n,26w,m,Masjid Al-Bachtiar
+10tp,20v,u,Mushala Jabal Nur
+zx3,1hg,m,Masjid Nurul Ikhlas
+tle,phj,u,
+wsp,pyy,u,
+uhn,qit,u,
+jgw,gq5,u,
+v00,rk1,m,Masjid Besar At-Muttaqin

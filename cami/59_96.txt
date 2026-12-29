@@ -1,0 +1,8 @@
+zsl,10sm,m,جامع الحسن البصري||Al-Hasan Al-Basri Mosque
+104u,11td,m,جامع الامام علي||Imam Ali Mosque
+4gr,coj,u,
+4k8,cry,u,
+c4p,9y0,m,الصبية
+106h,11hf,m,جامع الرسول الاعظم||Grand Mosque of the Prophet
+103h,111b,m,جامع الامام علي عليه السلام||Imam Ali Mosque
+f3d,4fw,m,مسجد فتوح||Fatooh Mosque

@@ -1,0 +1,39 @@
+kjm,hu0,m,مسجد جامع که مالا
+107v,fdn,u,
+s1,toi,m,مسجد امام محمد غزالی
+n96,2wr,m,مزگەوتی مەلا عبدللە ی گوڵپی||Mala Abdullah Mosque
+n4d,323,m,مزگەوتی بەرقەڵا||Barqalla mosque
+jiz,kcj,m,مسجد هورامان
+n4k,50b,m,مزگەوتی ئەحمەداوا||Ahmadawa Mosque
+o6k,6ex,m,||Zalm Mosque
+foy,e3z,m,||Great Mala Nazir Mosque
+fgk,ece,m,مزگەوتی گەورەی تەوێلە||Tawela Great Mosque
+h5s,92r,m,مزگةوتى بيارة|مسجد بیارە|Byara Mosque
+3nw,se8,m,مسجد جامع پاوه
+hrj,9cg,m,مزگەوت ومەدرەسەوخانەقای بیارەی شەریفە|مسجد مدرسة خانقا بيارة المقدسة|Byara sharefa Xanaqa Mosque
+f6g,e9n,m,مزگەوت ومەدرەسە و خانەقای تەوێڵە||Tawela Xanaqa Mosque
+hzg,62d,m,مزگەوتی علی تۆفیق هەورامی||Ali Twafiq Hawrami Mosque
+hlb,96g,m,||Nami Mosque
+44r,qw3,m,مسجد خالدبن ولید
+3lg,r6b,m,مسجدقبا
+14s,tla,m,مسجد جامع چورژی
+2bi,rar,m,مسجدالنبی خانقاه
+5o,uk0,m,مسجد محمدرسول الله
+3c1,p2z,m,مسجد جامع حضرت عبدالله گلال
+fge,ecm,m,مزگەوتی گەورەی تەوێڵە
+eu9,ku,u,
+n7s,246,u,مزگەوتی سەعەدی کوڕی وەقاس
+mud,4we,u,
+n0f,2ph,u,مزگەوتی ئیمام موسلیم
+mz7,2bo,u,مزگەوتی نەورەس
+mv3,2v1,u,مزگەوتی ئیمام موسلیم
+mcw,3a2,u,
+mpu,2sn,u,مزگەوتی عەبدرەحمانی کوڕی عەوف
+nej,2z8,m,مزگەوتی گەورەی خورماڵ||great mosque of khwrmal
+mss,3pn,m,مزگەوتی محەمەد ڕەسوولەڵا|مسجد محمد رسول الله
+t47,n2v,m,مسجد عبدالقادر گیلانی
+m5l,x99,u,
+eub,6a,m,مزگەوتی مامۆستا مەلا عەبدلکەریمی مودەرس
+dl7,bq,u,مزگەوتی بەختیاری
+ejn,29,m,مزگەوتی رەیان||Rayan Mosque
+mil,2w8,u,مزگەوتی عوسمانی کوڕی عەفان

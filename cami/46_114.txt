@@ -1,0 +1,138 @@
+6fx,mf7,u,
+6kj,mik,u,
+6fg,loi,u,
+5re,l5x,u,
+62e,pww,u,
+4gr,xyv,m,
+40w,100c,m,مسجد الشريحة
+42h,zq6,u,
+jkq,cya,u,
+gt0,fjf,u,
+hdm,2yq,u,
+gkr,1ey,u,
+gk8,16g,u,
+8qf,lwl,m,مسجد الولجه
+a0z,jh5,u,
+bd1,fvi,u,
+8xy,ls5,m,مسجد رحى الحاء
+8zg,lwp,u,
+e8v,awy,u,
+bvt,dyk,u,
+8sr,mov,u,
+8j5,mie,u,مسطجد الخريص
+8ey,m1w,u,
+96d,mk1,u,
+9a9,m0p,m,مسجد الغوج
+90f,lnp,u,
+88b,lyd,u,
+8o2,llo,u,
+7iz,no7,u,
+7w9,nbi,m,مسجد حمد المعام
+7kx,nf6,u,
+8ck,msz,u,
+grw,jg,u,
+dnn,vmh,u,
+hh3,tqg,u,
+7wk,s4z,u,
+l63,z5i,u,
+kyb,yg6,u,
+ls2,zwa,u,
+psr,12br,u,
+odg,117n,u,
+nhy,1122,u,
+69r,pes,u,
+5aa,sh3,m,
+4dg,vat,m,
+3z6,xbn,m,
+99c,r08,m,مسجد دعنت||Masjid Daant
+trc,f1t,u,
+uw3,way,m,جامع المحكمة
+vtv,wg8,m,مسجد الخليو
+5q2,9o1,u,
+y24,96v,u,
+uci,vqg,u,
+u3j,wug,u,
+wtt,mcp,u,
+rix,11m8,m,مسجد حي الأمجاد
+s9q,1000,s,مصلى العيد
+qw3,125c,m,جامع الرحمن حي الأمجاد
+tmz,xsq,m,مسجد العرقوب
+bqn,ek6,u,
+eu1,aku,u,
+a0w,v4f,u,
+2lj,11uk,m,
+2bv,vsg,m,
+xoo,ua4,u,
+u1n,flw,u,
+xm7,wge,u,
+x7z,xiy,u,
+w9o,x76,u,
+x14,wev,u,
+xzy,vvm,u,
+wj4,x68,u,
+xx6,w71,u,
+v3y,wxb,u,
+wwj,xxo,m,جامع وبل
+w8d,x17,u,
+vtm,x1t,u,
+wa5,xgh,u,
+vz1,xkh,u,
+z2t,x0k,u,
+z90,xan,u,
+yl4,xj7,u,
+y79,x8z,u,
+tpv,wii,u,
+upv,voh,m,مسجد الصحابي الجليل سعد بن معاذ رضي الله عنه
+tvn,war,u,
+u0r,w1t,u,
+tsd,w80,u,
+ux5,uv1,m,مسجد الهدى
+ti7,x2e,u,
+ztw,nti,u,
+ttx,eko,u,
+wds,a0n,u,
+12fk,2pc,u,
+tkn,h2p,u,
+vsj,hr4,u,
+7s7,lbv,m,مسجد الإخلاص
+851,l4r,m,مسجد الإستقامه
+7lt,ip5,u,
+8iv,k3x,u,
+syh,yx5,m,مسجد حي الشرف
+zgs,2mt,u,
+qvy,125l,u,
+rj4,11m6,u,
+s9n,zzv,s,مصلى العيد
+vts,wga,m,مسجد الخليو
+x1o,wt4,s,مصلى العيد بالرستاق
+xu7,wn4,m,مسجد السيده فاطمه الزهراء رضي الله عنها
+xsx,wvc,u,
+x4b,xff,u,
+xlf,ohc,u,
+11y3,u0,u,
+syo,yx8,m,مسجد حي الشرف
+tmt,xsp,u,
+nqy,p1m,m,
+nvd,p0e,m,
+o1q,otb,m,
+m5o,pmx,m,
+jir,qb8,m,
+f06,u7s,m,
+ens,txr,m,
+ean,vp0,m,
+a23,v4w,m,
+6tj,nu4,m,
+etn,tys,m,
+6xx,p0y,m,مسجد الرحمة
+hg9,49a,u,
+cri,5hu,m,
+gpv,v6c,m,
+hcd,vun,u,
+xep,ww9,u,
+1xa,qcu,m,جامع الإمام الخليلي
+xef,ww0,m,جامع السلطان قابوس الرستاق||Sultan Qaboos Mosque
+yek,x80,m,مسجد الشعبية
+d8w,bs9,m,
+um1,v2u,m,جامع الرضوان
+u0a,ws0,m,
+hhr,3re,u,

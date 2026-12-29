@@ -1,0 +1,5 @@
+83f,wva,m,潜经清真寺||Qianjing Mosque
+833,wuf,u,白氏宗祠||Bai's Ancestral Hall
+l1a,npl,m,清真寺||mosque
+l4o,lls,u,桂林市清真寺
+l7w,lt9,m,崇善路清真寺||Chongshan Street Mosque

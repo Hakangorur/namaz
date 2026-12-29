@@ -1,0 +1,59 @@
+3ef,wks,s,Musholla Bandara Sam Ratulangi
+3ez,wm8,s,Prayer Room
+46,qwk,m,
+17k,rz3,m,Masjid Nurul Alam Sumompo
+1ow,qxq,u,
+2qv,r7s,m,
+63v,shu,m,Masjid Al Ikhlas Kompi Kavaleri Panser Pandu|مسجد الإخلاص
+sa,s5l,s,Musholla Al-Akbar
+22j,wxl,s,Musholla Baiturrahman Mapanget
+3pm,r8d,m,Masjid
+3p5,r3g,s,Mushola
+2v9,pv4,m,Masjid
+22k,rff,m,Masjid
+2f8,r59,m,Masjid
+2qy,r7o,m,Masjid
+2xn,qyt,m,Masjid
+32r,r2c,m,Masjid
+227,qp8,m,Masjid
+28v,qpx,m,Masjid
+1rr,qo6,m,Masjid
+1v1,rez,m,Masjid
+xd,r2a,m,Masjid
+1p0,qxn,m,Masjid
+i7,qod,m,Masjid
+i9,qio,s,Musholla
+i9,qu7,m,Masjid
+7n3,l9l,m,
+7k7,rpc,u,http://gis.wwf.or.id/arcgis/rest/services
+1wd,qtc,u,
+59g,o6i,u,
+4oe,wd0,m,Masjid Al Amanah Koka
+ls,sel,m,Masjid Al Kafhi
+w9,rk6,m,Masjid Baitul Istighfar
+189,r01,s,Musholla
+2qu,w3t,m,Masjid Jabal Nur
+2vo,wk9,m,Masjid Al-Azhiim
+27,vf2,m,Masjid Raudhatul Jannah Asrama Polda
+40l,wle,s,Musholla Al Ichlas
+2ks,qwq,m,Masjid
+3xu,pf4,m,Masjid
+184,qrr,s,Musholla
+2md,qw3,s,Mushola
+4ut,sw7,m,Masjid Nurul Iman Pandu
+10j,rm8,s,Musollah Darul Marwah
+1xc,r27,m,Masjid Darussalam
+1sd,r5d,m,Masjid
+1v6,ra3,m,Masjid
+8nc,sij,m,Masjid Hikmah Akbar
+8tw,sno,m,Masjid Al Hilal Talawaan Bajo|مسجد الهلال
+lvk,mb4,u,Masjit
+5,qdk,m,Masjid
+av,qpw,s,Musholla
+1uj,xvy,m,Masjid Al Ikhlas
+93b,wwi,m,Masjid Nurul Mubiin
+exb,10u4,m,Masjid Al-Manar
+3nx,12fm,m,Masjid Nurul Huda Wasian
+74k,q1z,m,Masjid Al-Badar Termegah Wori
+1d9,11n2,m,Masjid Al Mujahidin|مسجد المجاهدين
+34r,x2p,m,

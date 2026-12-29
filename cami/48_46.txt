@@ -1,0 +1,42 @@
+fht,mhc,u,
+fl1,nxe,m,مسجد عمر بن الخطاب
+h9u,n8a,m,مسجد السيد المهدي محمد بن علي السنوسي
+fyd,m64,m,مسجد القدس
+fvb,mry,u,
+fqn,mq0,u,
+fr6,mz6,u,
+ffz,nls,u,
+emo,mf6,u,
+fbh,mdx,u,
+fs2,mjd,m,مسجد احد||Mosque
+ffy,pl0,m,مسجد التوحيد||Mosque
+e7l,l7t,u,
+fs3,mel,m,مسجد علي بن أبي طالب
+289,9si,m,مسجد||Mosque
+fwl,lld,m,مسجد سلمان الفارسي||Mosque
+qfq,i32,u,
+f6r,ihv,u,
+efx,jez,u,
+eww,j1p,u,
+eny,kel,u,
+ezw,mpt,u,
+ey1,ma6,u,
+ems,jdo,u,
+dvq,jex,u,
+djp,juz,u,
+ewx,kuo,u,
+dp6,kxk,u,
+d6y,kh3,u,
+ouw,bzg,u,
+f1i,mff,u,
+qfr,i30,u,
+p6j,cbf,u,
+f17,mfe,m,مسجد الشورى||Shura Mosque
+oit,c2z,u,
+f1i,mff,u,
+f7x,nm6,u,
+gfm,pk4,u,
+p19,cnh,u,
+f9h,msx,m,مسجد مصعب بن عُمير
+flc,ng8,m,مسجد حي السنوسي
+f7h,m4i,u,

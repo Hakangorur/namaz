@@ -1,0 +1,63 @@
+dic,xvd,m,مسجد عبيد حسن كرار م29 الامتداد
+doy,xg3,m,مسجد عكرمة
+5is,czj,u,
+cw1,ied,u,
+e10,y59,m,مسجد القرعان
+ejs,wzm,m,
+dt5,wzd,m,
+e7h,yep,m,مسجد ذوالنورين
+e8h,xit,m,
+edh,y40,m,
+eh9,yrq,m,
+ehg,yi6,m,
+ek1,yb6,m,
+eq0,y2r,m,
+f1a,yjy,m,
+fc7,xvt,m,
+e5e,ws5,m,مسجد طيبة
+e7n,wjj,m,
+ehk,wnh,m,
+e9w,xot,m,
+eav,xzu,m,
+eso,xm8,m,
+ess,yzc,m,
+evp,yqu,m,
+ezu,x52,m,
+f18,xrf,m,
+fut,zmv,m,
+fvi,z74,m,
+ghm,z3g,m,
+gos,zlv,m,
+gxi,z80,m,
+cjf,sdd,m,مسجدالرشايده الكبير|مسجد الرشايدة الكبير|The Grand Mosque of Rashaida
+gji,sjl,u,
+g97,q4e,u,
+g44,qs5,u,
+gdq,rmx,u,
+g74,rvd,u,
+fzv,rlj,u,
+g0s,raw,u,
+g75,rli,u,
+j5f,wq5,u,
+ivt,wsz,u,
+eee,ziw,m,
+cjb,zy3,u,
+gyl,10w0,m,
+h98,11cp,m,
+e7w,y8v,m,مسجد الطرنس
+e0a,ybs,m,مسجد عبيد كرار حسن
+dv0,wm9,m,
+dip,y1f,m,مسجد الغفران
+dqw,y3g,m,مسجد امتداد ٢٤
+evf,zo5,m,
+ei0,z8p,m,
+etv,zbv,m,
+f73,100a,m,
+ec0,z19,m,
+dsb,zdl,m,
+e4y,zea,m,
+e28,z0m,m,
+exl,x7y,m,مسجد قسم الشرطة
+k8y,10mu,m,
+jn6,ytr,m,
+kec,11wk,m,

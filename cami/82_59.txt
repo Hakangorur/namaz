@@ -1,0 +1,60 @@
+c0u,2zt,m,Kızılca Mahallesi Camii
+6ly,tbe,m,Hacıköy Camii
+cwb,5v1,m,Hacı Harun Ekşi Camii
+dox,8vm,m,Hacı Osman Ağa Camii
+6ps,17v,m,Ulupelit Mahallesi Camii
+7jj,nhl,m,Gökmaslı Mahallesi Camii
+3h5,ks5,m,Hacıllı Köyü Camii
+d1h,9p6,m,Hasan Özyenice Camii
+b99,ifq,m,
+b99,ig4,m,
+1f1,i9e,m,
+ao0,rji,m,Ağva Çelebi Ahmet Camii
+ag2,rhj,m,Yeni Camii
+ctn,7cw,m,Şirin Pehlivan Çeşme Camii
+iz,10oi,m,
+1zx,10mq,m,
+do0,8ki,m,Günani Camii
+dio,8h7,m,Çavuş Ahmet Camii
+dfk,8fp,m,Hüseyin Keçici Şile Merkez Camii
+6qb,qm8,m,Kalem Mahallesi Yeni Camii
+5r5,12ho,m,Beylerbeyi Güney Mahallesi Camii
+63b,12dn,m,Beylerbeyi Kuzey Mahallesi Camii
+8i5,v98,m,Kadıköy Camii
+8x7,qw2,m,Yeniköy Mahalle Camii
+7at,snx,m,Hatipler Nur Camii
+946,wvn,m,
+3zp,1038,m,
+1w2,u4d,m,
+1o6,uj4,m,
+15z,vqm,m,Teksen Düzköy Cami
+58q,xfb,m,
+2w4,yti,m,
+128,ymb,m,Selametli Camii
+5bd,cox,m,Teke Mahallesi Camii
+5ap,e8c,m,Yazımanayır Camii
+62x,l9j,m,Göksu Mahallesi Camii
+5s0,n2c,m,Çataklı Köyü Camii
+89o,p1c,m,İsaköy Camii
+d49,8ii,m,BİM
+9i5,bkn,m,Yeniköy Camii
+bjt,bgb,m,Çayırbaşı Camii
+b23,ejn,m,Kabakoz Mahallesi Camii
+5y3,tch,m,Yumuşak Köy Cami
+a4v,qev,m,Yakuplu Mahallesi Camii
+93y,u5m,m,Büyük Bucaklı Köyü Camii
+8tw,tdy,m,Büyükbucaklı Dikbucaklı Camii
+95q,su1,m,Büyükbucaklı Mahallesi Camii
+abi,p56,m,Kurfallı Camii
+7c0,v9e,m,Çelebi Köyü Camii
+9sk,sfb,m,Dikbucak Camii
+64b,sc8,m,Sungurlu Camii
+6lk,p2e,m,Edeyli Camii
+72o,mah,m,Göksu Denizli Mahallesi Camii
+awf,mkp,m,Şuayipli Camii
+3hv,kt2,m,Eski Camii
+3c0,5t4,m,Darlık Köyü Camii
+74x,d9m,m,Yaylalı Camii
+4il,bpp,m,Hacı Nail Özcan Camii
+aae,n7y,m,Şuayipli Camii
+74t,g79,m,Sevişil Camii

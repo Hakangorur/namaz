@@ -1,0 +1,90 @@
+rpc,10o4,m,جامع السعيد
+lym,12jv,m,الجامع الكبير في القلوعة||The Great Mosque of Al-Qalou'a
+rld,11pj,m,جامع الرضاء
+118r,10ii,m,مسجد بلك 11
+11by,10ne,u,
+11fe,10sk,m,مسجد الفتح
+115z,1143,m,مسجد الجوهرة
+11j6,11fn,m,مسجد علي بن أبي طالب
+11ro,11le,m,مسجد عمر بن الخطاب
+121c,11ly,m,مسجد علي بن أبي طالب
+qi6,vuu,m,مسجد مدينة عدن الجديده||New Aden City Mosque
+sp4,11wm,m,مسجد العيدروس
+s4f,12gg,m,مسجد زايد بن سلطان||Zayed Bin Sultan Mosque
+s5i,1240,m,مسجد الانصار||Ansar Mosque
+sgo,124a,m,مسجد
+sxb,11ih,m,مسجد جامع عمر المختار
+t8l,10yh,u,المهاجرين
+ui5,11kx,m,مسجد المهاجرين||Al-Muhajireen Mosque
+sn0,10xn,m,مسجد سلمان الفارسي
+s79,109i,m,جامع الإمام الشافعي
+ryr,10na,m,مسجد المهاجرين
+s5r,11kt,m,مسجد الرحمن
+rte,111s,m,مسجد الهدى
+ruv,10qg,m,مسجد الرحمة
+pz7,zqa,m,مسجد العادل
+q5y,zud,m,جامع الخلفاء الراشدين
+q7z,zgy,m,مسجد سعد بن أبي وقاص
+q02,zbi,m,مسجد أبي بن كعب
+py7,zfo,m,مسجد الإمام النووي
+k3e,tbh,m,جامع ابن القيم||Ibn al-Qayyim Mosque
+jqc,uax,m,مسجد الكسارة||Al-Kasara Mosque
+jf2,uv6,m,مسجد كود النمر
+pv5,x5v,m,الجامع الكبير||The Great Mosque
+tgg,12cn,m,مسجد
+t6w,11tk,m,مسجد معاذ بن جبل||Moaath mosque
+jps,tyr,m,مسجد الرحمة||Al-Rahma Mosque
+mao,11az,m,مسجد كهبوب||Kahboob Mosque
+ryi,127f,m,مسجد الصحابة|مسجد الصحابه
+u46,10w3,m,مسجد الحق|مسجد|Mosque
+mcl,11in,m,مسجد بركات||Baraqat Mosque
+sqi,10gf,m,مسجد
+si8,10lz,m,مسجد الإمام مالك
+mo6,12gb,m,مسجد الهدى||Al-Huda Mosque
+rw1,11py,m,مسجد عمر بن الخطاب
+sri,125t,m,جامع زكو- العبادي
+t0e,10hv,m,مسجد أويس القرني
+y1u,hht,u,
+sy1,11ay,m,مسجد الفاروق
+10qj,typ,m,مسجد أبو بكر الصديق
+t9r,10ie,m,مسجد العيسائي
+t0q,10y7,m,مسجد الأيمان
+spw,11n2,m,مسجد كود بيحان
+srn,11p8,m,مسجد دغبوس (النور)
+sei,11t6,m,مسجد السلام
+q7u,x95,m,مسجد القدس||Jerusalem Mosque
+py7,wr5,m,مسجد السنة||Sunnah Mosque
+lv4,10qj,u,
+sd9,vnq,u,
+s2i,11jt,m,مسجد عثمان بن عفان
+mho,124v,m,مسجد الشادي||Al-Shadi Mosque
+tys,11fk,m,مسجد شيخان||Sheikhan Mosque
+jb8,rup,u,
+jjd,rjm,u,
+sfk,11h6,m,جامع القاهرة
+m82,10jf,u,
+kvt,qpu,m,مسجد صلاح الدين||Salah al-Din Mosque
+trm,11gu,m,مسجد التوبة
+11vt,10hh,m,مسجد الألباني بلك2
+11j7,10p0,m,مسجد الهدى
+11ro,114v,m,مسجد أبي بكر الصديق
+s93,10l1,m,مسجد الهجرة
+sqm,1147,m,مسجد الفردوس
+sl3,1239,m,مسجد النور||Masjid an Nur
+srv,12ef,m,مسجد السنة||Sunnah Mosque
+k9c,to0,m,مسجد البريقة الكبير||Al-Buraiga Grand Mosque
+sc2,1146,m,مسجد سعد بن معاذ||Saad bin Muadh Mosque
+rlr,1247,m,مسجد أبو بكر الصديق
+kke,tk7,m,مسجد الرسالة
+114p,11ct,m,مسجد الرحمن
+11ue,wy4,m,National Mosque
+11mi,104i,m,مسجد البر بلوك 22
+11ch,10y2,m,مسجد بلك 12
+11b5,zwm,m,
+11jg,10j7,m,مسجد بلك 7
+112x,zs9,m,مسجد أبي هريرة
+10kh,txf,m,
+11xk,10a1,m,مسجد بلك البيضاني
+11o2,10c3,m,مسجد بلوك 3
+11s0,10s6,m,دار الحديث بالفيوش||Dar AlHadeeth AlFyoush
+121c,10y6,m,مسجد بلك 1

@@ -1,0 +1,15 @@
+bnw,p75,m,Masjid Khaerun Sa'adah
+982,r0s,m,Masjid Desa Kembar Maminasa
+dnj,us7,m,Masjid Baitul Izzah
+hi7,3tw,m,Masjid Raya Bombana
+3hi,vhc,m,Masjid Darussalam
+3dy,wva,m,Masjid al-Amin
+3av,vcr,s,Mushollah al-Amin
+38a,va6,s,Mushollah Katamba
+3nh,vcx,s,Mushollah Cumi-cumi
+3gy,vn0,s,Mushollah al-Islah
+3jc,vsh,s,Mushollah al-Mujahidin
+3fc,vz2,s,Mushollah Yai Agus
+3cl,wh1,s,Mushollah Anggrek
+35s,wrp,s,Mushollah .....
+3ht,ws2,s,Mushollah Teratai

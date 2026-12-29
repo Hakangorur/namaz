@@ -1,0 +1,118 @@
+ks5,jhi,m,Masjid Felda Seberang Tayor
+gka,x1w,s,Surau
+1fp,o7c,s,Surau
+pzz,113z,m,Masjid Jamek Kijal
+3g8,tqh,s,Surau Pok Long Sohor
+hsb,vz7,s,Surau Haji Embong
+edu,vuu,s,Surau Taman Banggol Indah
+1b4,v6a,s,Surau Ar-Raudhah
+p9m,yg9,m,Masjid Kg Bukit Anak Dara
+wra,yu0,s,Surau Kampung Feri
+10fz,v82,m,Masjid Chabang
+11dd,xxi,s,Surau Biru
+j74,wwj,s,Surau Bakau Tinggi
+wiq,y35,u,
+wr3,y17,u,
+9ro,u8j,s,Musalla Kampung Budaya Cherating
+hwx,wo7,s,Surau Casa Limbung
+id7,wnr,m,Masjid Kampung Tuan||Kampung Tuan Mosque
+iso,wbj,s,Surau Putih Gong Limau
+jvw,x3r,s,Surau Kampung Pengkalan Cicar
+jhd,vwb,s,Surau Kampung Air
+hh3,ryy,m,Masjid Lama Kampung Pengakaln Binjai
+h4p,xpn,s,Surau Haji Muda
+jfv,z4w,s,Surau KSB Fasa 2
+hs4,x1a,m,Masjid Jamek Chukai
+j7y,wf3,m,
+3ef,udy,m,
+k44,zzu,s,Surau As-Salam
+30o,ugg,s,Surau At-Taufiq
+mko,10cl,s,Surau
+tc9,uzg,m,Masjid Kampung Payoh
+bgg,uvs,s,Surau Al-Hikmah
+9e9,td6,m,
+9e8,td5,s,Surau Al-Hidayah Cherating
+8nc,tbx,m,
+8mw,tcc,m,Masjid Khariah||Khariah Mosque
+cft,uw7,s,Surau Al-Hidayah
+e3r,xg8,s,Surau Al-Mukmin
+dbk,v20,s,Surau Kampung Chendor Baru
+91t,rqs,m,
+91v,rqq,s,Surau Al-Amin
+fei,w84,m,Masjid Kampung Mak Lagam
+fe0,w82,u,
+7yv,tdj,u,سوراو الرحمن
+7yu,tdi,m,
+41l,ufe,s,Surau Kampung Seberang Sungai Ular
+41j,ufd,m,
+yp,vdc,s,Surau Kampung Gebeng
+1by,v4n,s,Surau Nor Hasmah Al-Firdaus
+128t,xun,m,Masjid Lama Kampung Baru
+128q,xuk,m,
+qyb,10fb,m,Masjid Kampung Titian Berayun
+qy9,10eo,m,Masjid Titian Berayun
+10x2,xi7,s,Surau Hijau
+whx,yw9,m,Masjid Jamek Kemasek
+zya,xvq,u,
+ww8,yxx,m,Masjid Lama||Old Mosque
+sw7,z8e,m,Masjid Kampung Meraga Beris||Kampung Meraga Beris Mosque
+sw6,z7z,m,
+vlx,vvi,u,
+td1,p8u,u,
+vmk,vuo,m,Masjid Kampung Semayor||Kampung Semayor Mosque
+kfq,kvf,m,
+lio,kl1,m,Masjid Kampung Batu 14
+lj2,hiq,m,Masjid Kampung Dadong
+axk,ieq,s,Surau
+li1,kkn,m,
+lj1,hic,m,
+24m,sry,u,
+wxs,ycy,s,Surau
+q1n,114n,u,
+naj,10bu,s,Surau
+q1t,1146,m,
+ott,s6s,m,Masjid Kg Ibok
+ott,s73,m,
+lz7,10gg,m,Masjid Kampung Telok Kalong
+iga,why,m,
+ihn,wi5,m,Masjid Sultan Ahmad||Sultan Ahmad Mosque
+hsb,x17,m,
+ftj,xmc,m,Masjid Geliga||Geliga Mosque
+fuc,xmz,m,
+ij6,v2h,s,Surau
+kgu,xex,u,
+jz7,xpm,s,Surau Hijau Bukit Kuang
+jy8,zu1,s,Surau KSB Fasa 1
+kgm,xed,m,
+lmb,uh8,m,
+igc,uh0,m,
+glj,v2c,m,Masjid Kampung Bukit Mentok
+g2q,uje,s,Surau
+h0f,sb0,m,
+h8k,rtq,m,Masjid INSPI
+gxb,rol,u,
+gxg,rod,m,
+hgt,tin,m,
+hv5,sf3,m,Masjid Mukim Binjai
+hup,sf3,m,Masjid Binjai
+ita,mu2,m,Masjid Pasir Gajah
+it1,mu9,u,
+v55,yk1,m,
+v4x,yl6,m,Masjid Bukit Kukuran
+de0,vm6,m,
+dec,vmg,m,Masjid Kampung Chendor||Kampung Chendor Mosque
+3e9,ue9,m,Masjid Baru Sungai Ular
+eb6,wb8,m,Masjid Kampung Paya Berenjut
+eb7,wbu,u,
+ez8,xo6,s,Surau
+ffc,xpw,s,Surau Baiduri
+ekd,xgd,s,Surau Al-Hadeed Taman Perwaja
+3g7,tqe,m,
+i8o,t3y,s,Surau Taman Seroja 2
+had,w6y,m,Masjid Pengkalan Pandan
+iqj,umw,m,Masjid Batu 2 1/2||2 1/2 Miles Mosque
+hpa,y16,m,Masjid Kuala Kemaman
+g7a,wuk,s,Surau Taman Dato Ibrahim Fikri
+iqe,ume,m,
+isf,wnw,s,Surau Kampung Besut
+113w,vip,s,Surau

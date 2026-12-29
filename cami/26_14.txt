@@ -1,0 +1,57 @@
+111m,8uc,m,Mosquée Sahaba
+128r,8ya,u,
+12e7,8dd,u,
+12hh,8dt,u,
+12i6,8dm,u,
+12em,8ux,u,
+115j,9pt,u,
+11rv,a0x,m,Mosquée
+xl8,yi4,u,
+11wz,aar,u,
+11hg,9zi,u,
+11nq,8dq,u,
+126l,8jy,u,
+127f,8h0,u,
+11by,8op,u,
+11x7,9t0,m,Grande Mosquée de Vendredi
+11ld,a3a,u,
+11qj,aa0,u,
+11sc,9l8,u,
+11y4,95v,m,Mosquée Décanat
+11xm,8wo,m,Mosquée Salissou Watsi
+11g2,8vm,u,
+1119,8yj,m,Mosquée Malam Hamissou
+115r,8p3,m,Mosquée de Douane
+10tj,83c,m,Mosquée de la DRESS
+126d,7e0,u,
+129e,7dd,u,
+12fk,7bz,u,
+12i2,7be,u,
+11s2,77l,u,
+11u1,79l,u,
+11uy,7g9,u,
+11sn,72v,u,
+11rl,740,u,
+11m7,7xy,m,Mosquée Chéhou Malam Tanko
+129c,7jb,m,La mosquée Ansar
+11co,9m7,m,Mosquée grande priere
+10hj,8gd,m,Mosquée de vendredi de Gao
+11s1,6za,u,
+11sl,7u2,u,
+11vo,7p8,u,
+10hd,988,u,Dan Issa Road Mosk
+12gd,8rz,u,
+129e,9sn,m,Mosquée et école coranique
+12g4,vm9,u,
+nfe,cb4,u,
+11qj,aa0,m,
+11ld,a3a,m,
+11sb,9l8,m,
+126n,8jw,m,
+127f,8h2,m,
+1207,7bp,m,Mosquée du Sultanat
+12i2,7bd,m,
+11u1,79m,u,
+11cl,9m7,m,
+129i,7da,m,
+11s1,77l,u,

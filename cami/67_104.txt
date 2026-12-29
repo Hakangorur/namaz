@@ -1,0 +1,11 @@
+54w,eng,m,مسجد ابوالفضل (ع)
+20p,h5u,m,مسجد سنچولی||Sanchuli Mosque
+2cd,hln,u,حسینیه مهاباد||Hosseinie Mahabad
+elz,ia,m,مسجد امام حسین||Imam Hossein Mosque
+emp,l0,m,حسینیه اعظم بادرود||Hoseynie - Mosque
+e8u,z7,u,
+etz,12u,u,
+21o,gx3,m,مسجد سرپل
+27t,hlq,m,مسجد جامع مهاباد||Masjed Jame'e Mahabad
+240,ho6,m,مسجد محله بیخ کوچه||Bist (Bikh) kucheh Mosque
+2ep,hj8,u,حسینیه شهید سجاد||Hosseinie Shahid Sajjad

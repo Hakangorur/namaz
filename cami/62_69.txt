@@ -1,0 +1,71 @@
+wf7,10x8,m,'aisha Mosque|مسجد عائشة
+veo,10qo,m,مسجد علي بن ابي طالب||Ali Bin Abi Talib Mosque
+104j,12ew,m,Al Farook Mosque|مسجد الفاروق
+w2v,105j,m,Islamic Mosque|المسجد الاسلامي
+vje,10cf,m,مسجد البلدة القديمة||Old City Masdjid
+vp8,11e0,m,Mosque|مسجد
+vwc,10yp,m,Altaqwa Mosque|مسجد التقوى
+w1e,10vw,m,مسجد فاطة الزهراء||Fatah Al-Zahra Mosque
+vzj,1133,m,مسجد التقوى||Al-Taqwa Mosque
+vln,10na,m,مسجد الظاهرية الكبير
+vum,10p8,m,مسجد التقوى||Al-Taqwa Mosque
+w7d,11cq,m,مسجد مخلص
+uti,j2u,m,مسجد الراشدين
+fb9,pwi,u,
+mqk,xv4,u,
+p8a,s5n,u,
+oxd,ry2,u,
+ola,rnx,u,
+qnl,iaw,u,
+t8i,kuf,u,
+utc,jl2,u,
+jjb,rkx,m,مسجد النور||A-Nur Mosque
+t2r,jzq,u,
+tca,i8s,u,
+udm,idi,m,
+uup,j36,u,
+td0,vp0,u,
+vdo,wce,u,
+vx9,wef,u,
+zyj,xp8,u,
+xk8,wgz,u,
+zoo,xwa,u,
+yrq,wxh,u,
+veo,10qp,u,
+vje,10cf,u,
+vup,10pa,u,
+vks,10n8,u,
+tsp,j4f,u,
+n6i,x8g,u,
+n9n,we6,u,
+mja,y8m,u,
+fjp,qcd,u,
+fob,q0w,u,
+ep5,psr,u,
+pb2,sp1,u,
+p6y,t3t,u,
+oqu,tht,u,
+l0r,tez,u,
+lpi,sud,u,
+6iy,114q,u,
+u6i,k2y,u,
+v0z,ki2,u,
+u4o,kng,m,مسجد الاخاء
+w2o,105u,u,
+uos,x2d,u,
+cmg,2ib,m,
+in5,m8x,m,המסגד הגדול|المسجد الكبير|The Large Mosque
+udg,kaw,m,مسجد الإحسان||Al-Ihsan Mosque
+uv4,kbh,m,مسجد هلال
+u7g,j4e,m,مسجد التقوى||Al-Taqwa Mosque
+umy,kui,m,مسجد||Mosque
+twa,k0m,m,مسجد الرحمة||Al-Rahma Mosque
+txt,ije,m,مسجد السلام||Al-Salam Mosque
+umt,kdh,m,مسجد بلال بن رباح||Bilal Bin Rabah Mosque
+u5s,ked,m,مسجد الأنصار
+itw,s6j,u,
+jts,s0l,u,
+j2d,ru9,m,مسجد الهجرة||Al-Hijra Mosque
+iyz,qxf,u,
+jr6,sdy,u,
+ito,rbp,m,مسجد الرسالة||A-Rasalah Mosque

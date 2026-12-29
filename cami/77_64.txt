@@ -1,0 +1,39 @@
+myu,9ha,m,Saray Mahallesi Kelabdullah Camii
+16l,kv5,s,Kolukısa Mahallesi Mescidi
+e46,1jm,m,Kuyubaşı Mahallesi Pınar Camii
+122u,pm5,m,Hacı Ömeroğlu Mahallesi Camii
+y54,11iq,m,Tüfekçipınar Mahallesi Camii
+2jo,2x9,m,Büyükoba Mahallesi Cami
+ro0,8jr,m,Altınözü Mahallesi Camii
+10y8,gw3,m,Sevinç Mahallesi Camii
+10um,gf5,m,Sevinç Mahallesi Yeni Camii
+105a,irf,m,Sinanlı Mahallesi Şişesemti Camii
+zzv,io4,m,Sinanlı Mahallesi Şişesemti Yukarı Camii
+ysz,zcs,m,Kandil Mahallesi Hatip Camii
+zgf,pwz,m,Ortakışla Mahallesi Camii
+yfd,jgr,m,Sinanlı Mahallesi Kışla Camii
+xth,fr4,m,Özyayla Mahallesi Alabaylar Camii
+wr4,g67,m,Özyayla Mahallesi Camii
+umb,kk3,m,Beşışıklı Mahallesi Camii
+tn3,qab,m,Sülüklü Mahallesi Merkez Camii
+x8y,qaj,m,Hatırlı Mahallesi Camii
+m7x,ild,m,Sarıkaya Mahallesi Hasan Ağa Camii
+kho,l5e,m,Örnekköy Mahallesi Yeni Camii
+k1u,lln,s,Örnekköy Mahallesi Mescidi
+crd,iq1,s,Başkuyu Mahallesi Mescidi
+hf6,s00,m,Karabıyık Mahallesi Camii
+itm,11s7,m,Kadıoğlu Mahallesi Camii
+1gr,ko5,m,Kolukısa Mahallesi Merkez Camii
+kjr,spy,m,Boyalı Mahallesi Doğu Camii
+krg,s59,m,Boyalı Mahallesi Batı Camii
+70k,al9,m,Saçıkara Mahallesi Camii
+sc1,vdl,m,Zaferiye Mahallesi Camii
+tq9,q7p,m,Sülüklü Mahallesi Kışla Camii
+sfx,ifk,m,Çayırbaşı Mahallesi Camii
+gux,drp,m,Altınova D.Ü.Ç. Camii
+cww,ihw,m,Başkuyu Mahallesi Yeni Camii
+1ai,kim,m,Kolukısa Mahallesi Meydan Camii
+r72,yra,m,Beyliova Mahallesi Camii
+mcl,iqn,m,Sarıkaya Mahallesi Büyük Camii
+bz3,zoe,m,Kayıören Mahallesi Cami
+bzh,znw,m,

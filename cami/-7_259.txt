@@ -1,0 +1,26 @@
+b22,24q,m,Masjid Al falah
+bg5,1pb,m,Masid Baburrahman
+d45,an,m,Masjid baburahman
+6ku,4vo,m,Masjid Kampung Sakanusa
+fj8,2b4,s,Musholla
+eg6,9jw,s,Musholla Dusun Latan
+9fg,3f0,m,Masjid Raya Tehoru
+ei1,9gj,m,Masjid Al-Muhajirin
+2wm,46d,m,Masjid Al Muhaijirin Perteli
+2sf,3z8,m,Masjid Raya Ukhuwah
+32v,48b,m,Masjid Al Fajar
+2vk,3zz,s,Musollah Akbar
+2se,3xj,s,Musholla Nur Sholeh
+2pp,3nr,m,Masjid Kampung Baru
+2r4,3ts,s,Musholla Nur Sholah
+e3p,btv,m,Masjid Al-kafa
+el7,a8w,m,Masjid Al-Kafa
+8g6,42h,m,Masjid Nurul Amin
+7zj,4f8,m,Masjid Dusun Waya
+fjw,1k1,s,Musholla Yaputih
+emj,7sg,m,Masjid Nurul Huda
+fmb,1zc,m,Masjid Yaputih
+f9d,120,m,Masjid Al-Falah
+9mt,2yq,s,MUSHOLLA AL-KAHFI
+9f3,371,s,Musholla PLT
+915,3sn,s,Mushollah Batako

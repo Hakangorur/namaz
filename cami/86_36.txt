@@ -1,0 +1,18 @@
+y1e,bqj,m,Džamija
+ipa,sf,m,Džamija
+q04,cfb,m,Čelebić Mosque
+hci,ebu,u,
+4cs,kk2,m,Mosque of Telarević's
+3sj,34e,m,
+y1e,bqj,m,
+q04,cfb,m,Čelebić Mosque
+ipa,sf,m,
+pxq,6wa,u,
+oj9,10pr,m,Džamija Borač
+rb,th,m,Džamija Dlanac
+jvm,8pu,m,Hadži Velijuddina Bakrača džamija
+12dz,pto,m,Džamija Hotovlje
+77t,11sl,m,Ključ mosque
+p2n,x0t,u,
+w38,nwh,m,Džamija Mehmed-bega Šestokrilovića||Mosque of Mehmed-bey Šestokrilović
+js5,8hc,m,Careva džamija

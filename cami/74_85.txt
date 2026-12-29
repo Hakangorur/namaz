@@ -1,0 +1,117 @@
+bfy,ent,m,جامع گراج
+guw,10b8,u,
+be1,j1w,m,مسجد خرابابك
+3oe,ndu,m,مسجد ارمشت
+asc,hg1,m,مسجد سرهلدان
+b8i,hgo,m,جامع محمدئ حجي خانئ
+lg9,lvu,m,مزگەفتا پەرەخێ||Parakh Mosque
+cp8,epg,m,جامعة الخلافة الراشدة
+bqx,evb,m,مزگەفتا حجی سلێمان|مسجد حجي سليمان|Haji Sleman Mosque
+apf,7f0,m,مزگەفتا باکرما||Bakrma Mosque
+b63,ca2,m,مزگەفتا ئادەم||Adam Mosque
+c0t,d4b,m,جامع حجي بشير
+e47,wcj,u,
+7l9,cn5,m,جامع نوروز||nawroz mosque
+bdx,d90,m,mizgefta emîn|مسجد الامين|Amin Mosque
+b05,ems,m,Mizgefta Heji Sabri|مسجد الحاج صبري|Haji Sabri Mosque
+dtz,10yo,u,mizgefta sirkutk
+b0f,d9l,m,Salahaddin Mosque|مسجد صلاح الدين
+cyz,ezl,u,
+asf,cvb,u,
+da7,f0q,m,جامع القدوس||Alqudos Mosque
+cd9,d7r,m,جامع الكلية العسكرية
+ccb,eea,m,مسجد المتين||Matin Mosque
+bma,ec7,m,جامع الريان|جامع سيمالكا|rayan Mosque
+ag6,d6d,m,جامع سيد ابراهيم خليل||Sayed Abrahem Khalil Mosque
+bhh,bhc,m,جامع خديجة الكبرى||Khadija big Masjid
+bnf,erl,m,جامع ادار||Adar mosque
+d3s,dld,m,مسحد اخلاص|جامع إخلاص
+eep,o1g,m,جامع حجي احمد
+cl7,gd1,u,مزگەفتا حجی فتاح گوی
+lg7,lvt,u,
+y9n,rmq,m,
+aw4,e1r,m,مزگەوتی گەورەی زاخۆ|مسجد زاخو الكبير|zakho great mosque
+gux,10b9,m,
+bhg,bi1,m,
+edy,ybp,m,مسجد ملا عرب||mala arab mosque
+ee1,ybm,u,
+bmz,ecf,u,
+b0d,d9p,m,
+cle,gde,m,
+cmj,gdh,m,
+cqm,f6i,m,
+bmd,fne,m,
+blk,fnn,m,
+cd8,d7s,m,
+cdi,d82,m,
+as8,cvl,m,Mizgefta Xifran||Khufran Mosque
+bfz,env,m,
+csp,h3q,u,
+csh,h3p,m,
+be7,j1z,u,
+bdv,j1q,m,
+b2e,f5g,m,جامع شهيد صالح||Shahid Salih Mosque
+b8u,hgq,u,
+3od,ne9,m,مسجد ارمشت
+d9w,f0r,m,
+db4,ezz,m,
+b2v,gw7,u,
+asd,hg8,u,
+bha,bgy,m,
+bhp,bh3,m,
+bi2,bgo,m,
+bh6,biw,m,
+api,hv8,u,
+a00,gq3,m,masjid cham sirmo
+aon,dzf,m,جامع شيخ عبدالرحمن
+cox,epb,m,
+cpk,epx,m,
+c81,dns,m,
+c0w,d4e,m,
+fu9,x4,m,
+11ao,3ps,m,
+zji,g6h,m,
+yfy,r7l,m,
+bap,ebo,u,
+ih1,k5,m,
+axp,ea2,m,مزگه‌فتا حاجى ئيبراهيم|مسجد حاجي ابراهيم|Haji ibrahim Mosque
+axj,ea1,m,
+axj,ea1,m,
+ax5,ea7,m,
+ax5,ea7,m,
+7l8,cn5,m,
+bme,fyo,m,
+b6n,ejf,u,
+ynr,pzl,m,
+zi4,gqf,m,
+zq5,h6x,m,
+11yx,1cp,m,
+bgt,f23,u,
+d4n,e8r,u,
+an0,5ja,m,Ibrahim Khalil Mosque
+b6t,g34,u,
+b0j,fit,m,
+9fd,ej8,m,مزگەفتا حاجی سۆدە||Haji Soda Mosque
+gos,5r,m,
+cpk,e33,m,جامع الفتاح
+ant,f7g,u,
+cyy,ezj,m,مسجد معهد
+bdv,d96,m,جامع الامين
+mwt,awu,m,
+ff9,1id,m,
+fgr,2au,m,
+g7h,po,m,Hicret Camii
+fp7,2zk,m,
+iz1,1h8,m,
+psr,5cg,m,
+q8h,5cj,m,
+fj8,1r6,m,
+er2,2g5,m,
+mmk,b04,m,
+mr3,aty,m,
+i8x,260,m,
+96r,zj7,m,Karpt Masjid
+ag3,d6b,m,
+ygf,qsd,m,Halid Bin Velid Camii
+wk8,oij,m,
+snl,106r,m,

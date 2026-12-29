@@ -1,0 +1,5 @@
+10lg,6p0,m,Kamgbunli Community 1 Mosque
+10r0,6jo,m,Kamgbunli mosque
+10r2,6jn,m,Kamgbunli Central Mosque
+vco,y80,m,Old Mosque
+vwb,yar,m,New Mosque

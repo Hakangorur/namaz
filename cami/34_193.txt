@@ -1,0 +1,4 @@
+10x7,1rz,m,ဘူတာဂျာမေဗလီ||Butar Jamay Masjid
+10ru,23q,m,မင်းလမ်းဂျာမေဗလီ||Minlan Jamay Masjid
+10rx,23u,m,မင်းလမ်းဂျာမေဗလီ||Minlan Jamay Masjid
+10xc,1s6,m,ဘူတာလမ်းဂျာမေဗလီ||Butar Jamay Masjid

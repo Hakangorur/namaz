@@ -1,0 +1,43 @@
+i9u,bdm,u,Ibn-abd-al-barr
+7x1,umq,m,Mosquée Abou Bakr
+asl,4cx,m,Mosquée El Moustafa
+9ox,ae2,m,Mosquée
+qsn,mz0,u,Bader
+u1z,rpr,u,Assounah
+u3a,wdz,m,Islamitische Geloofsgemeenschap El Azhar|مسجد الأزهر
+fba,geg,m,Mosquée Omar Ibn al-Kattab|مسجد عمر بن الخطاب
+ctt,6iq,m,Mosquée de Marcq-en-Barœul
+fin,ds5,m,Mosquée Eyüp Sultan|مسجد أيوب سلطان
+6v3,3zs,m,Mosquée Al Amal
+979,4yc,m,Mosquée Badr|مسجد بدر
+bdo,6x,m,Mosquée Ennour|مسجد النور
+8r5,4qc,m,Mosquée Al Imane|مسجد الإيمان
+3qq,1x8,m,Salle Mossa
+lzb,95e,m,Mosquée Tawhid|مسجد التوحيد
+fg4,dbl,m,Mosquée Es-Sunna|مسجد السنة
+hj7,dbf,m,Mosquée Es-Salam
+9yd,1z9,m,Mosquée Omar ibn Al Khattab|مسجد عمر بن الخطاب
+7uh,3y4,m,Mosquée El-Houda|مسجد الهدى
+fai,d7g,m,Mosquée Da'wa|مسجد الدعوة
+cvs,f1n,m,Mosquée al-Fateh|مسجد الفتج
+aen,8ax,m,Mosquée Al Wifaq
+9ox,aj2,m,Centre Islamique de Villeneuve d'Ascq
+9pm,akb,m,
+9av,5qv,m,Mosquée Es-Salam|مسجد السلام
+hj6,ced,m,Mosquée Salman Al Farissi|مسجد سلمان الفارسي
+iej,dyk,u,
+i86,e6e,m,Mosquée Othman Ibn 'Afane|مسجد عثمان بن عفان
+h7p,axd,m,Mosquée Ibn Taymiyya|مسجد ابن تيمية
+enk,eoo,m,Mosquée Abou Bakr Essedik|مسجد أبو بكر الصديق
+eec,c97,m,Mosquée Bilal|مسجد بلال
+e3w,ee5,u,Association cultuelle musulmane de la Potennerie
+el6,fno,m,Mosquée Arrahma|مسجد الرحمة
+8fy,1ee,m,Mosquée de Loos
+9ht,4fn,u,
+99f,3rx,m,Mosquée Assounna|مسجد السنة
+ay5,721,m,Mosquée de Lille el Forkane|مسجد الفرقان
+k7v,oe,m,Mosquée Er-Rahma|مسجد الرحمة
+a3z,7nw,m,Association Culturelle Des Travailleurs Turcs
+a5s,76r,m,Mosquée Fraternité
+fys,eov,m,Mosquée Eyüp Sultan Roubaix
+ijw,gqt,m,Mosquée Arrahmane

@@ -1,0 +1,6 @@
+sid,c6c,u,
+sgp,9a2,u,Дин мухаммад
+s2n,a6s,m,мечеть Нур||Zhabaev street
+sfm,9vq,u,Жаңа
+kx3,7ri,u,Каусар
+vnf,b15,u,Қызылжар қалалық Мешіті

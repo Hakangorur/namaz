@@ -1,0 +1,160 @@
+by2,3ll,m,مسجد الرحمة
+ear,vxk,u,
+fll,tm0,m,Mosquée de Hamma
+tj9,1st,u,
+oi,kfa,u,El Bachir El Ibrahimi
+t0s,7um,u,
+yj9,2p6,m,Mosquée Ibn Badis
+y1z,2lw,m,مسجد الفتح
+ybm,2dd,m,Mosquée El Atik|مسجد العتيق
+xmp,2o5,m,مسجد علي بن أبي طالب
+xi6,265,u,
+wtd,m73,u,
+6nz,h6r,u,
+2hc,75m,u,
+uam,d40,u,Zaouia Ahmed Ben Slimane|زاوية
+u0i,d2u,u,
+sv2,e79,m,JAMAA SI TOUHAMI|جامع سي التوهامي
+wfn,mqk,m,مسجد صالح زورة
+wcn,nd5,u,
+vsr,nfc,u,
+vnv,my1,u,
+ruu,6l0,u,
+mhi,kb2,u,
+ns9,k8x,m,مسجد الفتح
+zz4,1077,m,Mosquée Laghraba
+10be,12iu,u,
+11qo,zst,u,
+1180,wpo,u,
+10sl,m8f,m,مسجد محمد البشير الإبراهيمي
+105s,kko,m,Mosquée Abi Obaida Amer bin Al-Jarrah مسجد أبي عبيدة عامر بن الجراح|مسجد أبي عبيدة عامر بن الجراح
+10g0,mm4,u,
+10la,ly6,u,
+wdh,2yh,u,
+z1q,nar,m,|مسجد الهدى
+z2v,la5,m,مسجد عقبة بن نافع
+tq4,12kn,m,مسجد ام القرى .اولاد ارشيد.
+vxs,mgm,m,
+dpp,srb,m,المسجد العتيق عداوة
+djw,tfe,m,مسجد لحسانة
+d21,sln,m,مسجد لعرابة
+d1w,s0u,m,مسجد بلال بن رباح
+sof,62q,m,|مسجد الشيخ البشير الإبراهيمي
+qzb,mnp,m,مسجد عبد الرحمان شيبان
+rlf,s4n,u,
+x6x,r80,u,
+um8,mq3,u,
+x5g,1h3,u,
+fl5,thd,u,
+h8v,sfm,u,
+g2b,z3v,u,
+fkj,xp5,u,
+z8q,301,u,
+x3f,2hi,u,
+syn,4nj,u,
+12al,d2l,u,
+yag,b9k,u,
+on3,r6f,u,
+gmm,12bh,u,
+d4j,ied,u,
+7vf,hda,u,
+7l9,1fl,u,Sidi Ben Yahia
+7a3,6kx,u,Sidi Ahmed
+z9a,mw0,m,|مسجد أبو أمامة الباهلي
+wk7,jbs,u,
+mkd,ssu,u,
+k63,g2s,u,
+a3m,mrw,u,
+10cz,yp8,u,
+12hw,zit,u,
+ycv,y7u,u,
+zwe,uv9,u,
+p61,12bh,u,
+dqw,gr,u,
+c4i,27y,m,مسجد عقبة بن نافع
+ccw,2ee,m,مسجد التوبة
+bid,29c,u,
+bj9,20,m,مسجد أبي ذر الغفاري
+oa1,cz,u,
+nhk,d5,u,
+lk8,o8,u,
+r11,mbe,m,مسجد البشير الإبراهيمي صالح باي
+rrt,mj8,m,مسجد عبد الرحمن بن عوف||Masdjid Abd al-Rahman ibn Aouf
+23k,byr,u,
+lld,35,u,
+hxp,vq,m,Abd Elhamid Ben Badis Mosque
+jx9,1o3,u,
+d0k,23z,u,
+c0e,1m0,m,مسجد حي المجاهد مشري الصالح
+bdy,2yl,m,مسجد الإسراء
+nwa,87i,u,Amr ibn al-As
+9sk,71m,m,مسجد مالك بن أنس
+7qf,5r6,u,
+8z3,7ed,m,المسجد المقري
+x1n,msc,m,مسجد البدر
+wqc,n8i,m,مسجد أبو بكر الصديق
+r8y,10g6,u,
+a7e,12ht,u,
+bcw,zky,m,مسجد القصبات Mosque|مسجد القصبات
+cgf,yno,u,
+ep2,y3b,u,
+g7u,1031,u,
+ra2,m3x,m,مسجد بلال بن رباح||Masdjid Bilal ibn Rabah
+344,1dq,m,
+ycz,y7z,u,
+zoa,x6r,m,Mosquée Oussama ibn Zeid
+10cy,yp9,u,
+zmp,y8e,u,
+10h5,vsp,u,
+yz0,vqp,u,
+b9a,2dr,u,abo bakr elssedik
+kyb,2u,m,مسجد علي بن ابي طالب
+bgm,d6a,m,
+bmz,1qc,m,مسجد حمزة بن عبد المطلب
+o4r,7x4,m,المسجد المركزي اولادتبان مركز
+e76,36,m,
+fzy,we,m,
+m4w,9fz,m,
+drm,e9q,m,
+8kx,6mn,m,مسجد خليل المالكي
+atq,7ig,m,مسجد أسامة بن زيد
+c92,8yy,m,مسجد أبو بكر الصديق
+dg9,obb,m,مسجد العتيق عبد الحميد إبن باديس
+d55,ov0,m,
+d6q,orb,m,
+ckg,oxp,m,مسجد مالك إبن أنس
+cfq,o96,m,مسجد بوغرم
+bzl,2tu,m,مسجد السلام
+5qf,gv,m,مسجد الشيخ الدراجي محمد ميهوبي
+7z7,4oi,m,
+342,bv9,m,Mosquee El Hassan oua El Houssein
+176,gv2,m,
+90,jkz,m,مسجد الامام مالك
+5gu,mc1,m,
+5s1,m7y,m,
+ajc,qiz,m,
+40b,ftg,m,
+3ce,gmh,m,
+dwk,s6c,m,مسجد عمر بن الخطاب
+e3n,swt,m,مسجد علي بن أبي طالب
+rlo,s4k,u,
+x45,p60,m,
+vup,m1n,m,مسجد عبد الرحمان بن عوف
+xkp,1vj,u,
+x5g,1gz,m,
+ujk,mam,u,
+t4v,lch,u,
+trq,n62,u,
+vf7,7zf,u,
+sua,2q2,u,
+11wg,b1b,u,
+11gp,e29,m,
+11gt,e2e,u,
+111a,g2s,u,
+118g,iy7,u,
+wr3,afm,u,
+99f,cr4,u,
+f9a,g8,u,
+7yt,87b,m,
+aqk,9w7,u,سيدي عبد القادر||Sayyidi Abd al-Qadir
+nz9,oyi,m,

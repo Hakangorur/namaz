@@ -1,0 +1,161 @@
+fny,smh,u,
+foo,srv,m,জামে কশাই মসজিদ||Jame Koshai Mosque
+80y,5z3,u,মাস্টার বাড়ি জামে মসজিদ
+7t7,5yw,u,কাঠালিয়া স্কুল মসজিদ
+83p,5yu,u,কাঠালিয়া বাস স্টান্ড জামে মসজিদ
+9u3,4dr,u,
+9qb,4g3,m,থানা মসজিদ||Thana Masjid
+9nn,4hq,m,উপজেলা মসজিদ||Upazila Masjid
+a5u,4la,u,
+a8z,53x,m,
+9wh,4g6,u,
+aod,5oy,m,Mostofa Hayder Academy Masjid
+aat,4sn,u,
+a7t,4o9,u,
+a8x,6up,m,
+5wg,46t,u,
+9d3,cmp,m,
+amb,dbf,m,
+81p,7am,m,
+fs6,sm8,u,
+ftv,suc,m,জামে এবাদুল্লাহ মসজিদ||Jame Ebadullah Mosque
+ezi,s30,m,Baitul Mamun Jame Masjid
+c3l,7as,m,জুলুহার জামে মসজিদ||Juluhar Jame Masjid
+5gs,as0,m,
+5h6,ayi,u,
+bnj,fbr,m,
+ggi,ryo,u,বাইতুল মতিন আহলে হাদিস উপাসনালয়||Baitul Matin Ahle Hadis Temple
+g25,s49,u,
+f9n,ssk,m,
+fii,sr8,m,
+glx,r83,m,
+ut7,nf3,m,Agarpur Bazar Jame Masjid
+uq6,ngn,m,Agarpur Enayet Jame Masjid
+enz,sei,m,Chandmari Jame Masjid
+fjn,s55,m,Bot Tola Jame Masjid
+2bx,xfq,m,West Khodaboxkati Howladarbari Jam-e-masjid
+has,man,m,Mia Bari Mosque
+11qo,h18,m,Kasba Allah's Mosque
+lub,if6,m,Baitul Aman Jame Masjid Complex
+425,xxw,m,Nasrat Gazi Mosque
+12d6,h39,u,হযরত মল্লিক দুত কুমার পীর সাহেবের মাজার
+10h8,hg2,m,Baitul Aksa Jame Masjid
+ua5,jyx,u,বাটাজোর কেন্দ্রীয় জামে মসজিদ
+t4v,kao,u,Kholna Central Jame Mosjid
+r1b,jgb,m,Munsi Bari Jame Mosque
+r0h,jf1,u,Jame Mosjid
+ph6,jl8,m,Chairman Bari Jame Masjid
+ope,iz8,m,Bali Bari Jame Mosque
+oin,l0i,u,Rakudia Jame Mosjid
+e5l,rdf,u,সাগরদী বাজার জামে মসজিদ
+2y3,qoo,u,বাকেরগঞ্জ উপজেলা জামে মসজিদ
+349,q3w,m,Rahamgonj Shahi Mosque
+1w3,odi,u,
+1ui,od5,u,কালিগঞ্জ মসজিদ
+g0k,rmm,u,
+gep,s40,m,কাউনিয়া শাহী জামে মসজিদ||Kaunia Shahi Jame Masjid
+fcp,s55,m,Technical Masjid
+f45,rrf,m,Hazrat Kalu Shah Road Jame Masjid
+f38,sa8,u,Police line Mosjid
+fjx,rv0,m,Baitul mamur jame Masjid
+hfp,xti,m,Chormonai Dorbar Sharif Jame Masjid
+atk,t4h,u,Purbo para Mosjid
+nuv,nb1,u,
+op4,p3k,u,
+i70,84m,u,মৌলভীবাড়ি বাইতুল মামুর জামে মসজিদ
+c5d,f4g,m,Nesarabad Complex Mosque Jhalokathi
+eh1,rxo,m,এসবিএমসি কেন্দ্রীয় মসজিদ||SBMC Central Mosque
+dw9,rfx,m,দারোগা বাড়ি জামে মসজিদ||Daroga Bari Jame Mosque
+gen,rbz,m,বিএম কলেজ কেন্দ্রীয় জামে মসজিদ||BM College Central Jame Mosque
+dw4,rfq,m,বাইতুন নূর জামে মসজিদ||Baitun Noor Jame Mosque
+en1,rhe,u,
+59i,b63,m,Rajapur Model Mosjid
+5yl,8go,m,নারিকেল বাড়িয়া জামে মসজিদ
+pf5,1fx,m,ত্রিগ্রাম বাইতুন নূর জামে মসজিদ
+j2e,7jd,m,
+10at,hir,m,Gournadi Upazila Mosque (উপজেলা মসজিদ)
+znd,hcv,m,Ashokati Mosque (আশোকাঠী মসজিদ)
+10o4,hrq,m,Gournadi Sub Register Mosque (গৌরনদী সাব রেজিস্টার মসজিদ)
+10jj,hw3,m,Gournadi Thana Mosque (গৌরনদী থানা মসজিদ)
+he8,rsm,u,
+fex,s0l,m,Amir Kutir Jame Masjid
+fre,r8e,m,TTC Jame Masjid
+gmr,qhz,u,হেলালিয়া জামে মসজিদ
+gx9,qgj,u,বায়তুল্লাহ জামে মসজিদ
+9a9,83s,m,College Jame Masjid
+azm,fhp,u,
+ata,fre,u,
+11qn,h12,m,Kasba Mosque
+lv0,ifi,m,Baitul Aman Jame Masjid Complex
+424,xxv,m,Nasrat Gazi Mosque
+10iy,h33,m,Gournadi Government College Mosque
+yjz,hrp,m,Kasemabad Bazar Mosque
+yki,hv6,m,Kashemabad Jame Masjid
+u28,jva,u,বামরাইল বন্দর জামে মসজিদ
+r0h,jf2,u,Munsi Bari Jame Mosjid
+opg,iza,m,Bali Bari Jame Mosque
+omm,ima,u,থানা জামে মসজিদ
+nhr,mng,m,Barapir Ab. Kader Jilani Jame Mosque
+npd,nd7,m,Babuganj Upazila Mosque
+lhg,njl,m,College Mosque
+jaq,ooj,m,GariarPar Central Jame masjid
+jay,pcf,m,Jamatala Mosque
+i4w,p1n,m,West Gonopara Jame Mosque
+mmo,m28,u,রামপট্টি বায়তুন নূর জামে মসজিদ
+hd9,q9h,u,বায়তুন নূর জামে মসজিদ
+gxy,qjo,u,মসজিদ
+gu9,qtf,u,Abdullah Darus Salam
+gni,qze,u,সিদ্দিকী জামে মসজিদ
+gjm,qth,m,নথুল্লাবাদ কেন্দ্রীয় বাস টার্মিনাল জামে মসজিদ||Nathullahbad Central Bus Terminal Jame Masjid
+g5t,r24,m,West Bogra Jame Masjid
+fkc,rce,u,সৈয়দ হাতেম আলী কলেজ জামে মসজিদ
+fhn,r91,u,মার্কাজ মসজিদ
+faj,r8v,u,বি এ ডি সি জামে মসজিদ
+eq5,rgp,m,Sarkari Basvobonsto Jame Masjid (সরকারী বাসভবনস্থ জামে মসজিদ)
+eix,rga,m,C & B Office Jame Masjid (সি অ্যান্ড বি অফিস জামে মসজিদ)
+e7s,rac,u,ওয়াহেদুজ্জামান জামে মসজিদ
+dut,qv7,u,আসলাত খান জামে মসজিদ
+ddf,qpo,m,Baytul Aman Jamme Mosque
+cqw,r3m,u,হাওলাদার বাড়ি জামে মসজিদ
+cn3,r3l,u,জান্নাতুল ফেরদৌস জামে মসজিদ
+b5i,rx7,u,দারুল হাবিব খানকা শরীফ, দপদপিয়া,
+asf,r6p,u,পশ্চিম দপদপিয়া বায়তুল জামে মসজিদ
+8ks,pq9,u,শিমুলতলা বাজার জামে মসজিদ
+34z,poa,u,বাকেরগঞ্জ বাস টার্মিনাল মসজিদ
+38y,qdb,u,বাকেরগঞ্জ কেন্দ্রীয় ঈদগাহ
+fj5,4gu,u,Toyhabari Dorga Jame Moshjid
+ett,s0q,m,Barobaro Mosque
+ezg,s2u,u,Baitul Mamun Jam-e-Mosjid
+f34,saa,u,Police line Mosjid
+cdd,s0y,m,পুরাতন কেন্দ্রীয় মসজিদ||Old Central Mosque
+fjr,s54,m,Bot Tola Jame Masjid
+f9b,shn,m,বরিশাল জিলা স্কুল জামে মসজিদ||Barishal Zilla School Jame Mosque
+do2,qxm,m,Rupatali Housing Estate Jame Masjid
+ggh,ryp,u,
+fny,smg,u,
+e20,rjh,m,BRRI Mosque
+esp,rdd,m,সিএন্ডবি পুল জামে মসজিদ||C & B Pool Jame Masjid
+hk6,t8x,m,Mohabaj Jame Masjid
+9ja,4g3,m,দক্ষিণ বাজার জামে মসজিদ||Dakshin Bazaar Jamia Masjid
+960,4vz,m,
+996,4sj,m,
+9dh,4na,m,
+970,511,m,
+9ch,4xx,u,
+9vz,4ps,u,
+9u8,59f,m,
+a0d,4ie,m,বাইতুন্নুর জামে মসজিদ||Baitunnur Jamia Masjid
+9tn,4vd,m,
+9td,4xu,m,
+9a4,4hv,m,
+8eu,4hp,m,
+oic,o6c,u,
+op3,p3l,m,
+oq9,p1x,u,Babuganj Thana Eid Gah
+anu,f7o,m,ঈদ্গাহ জামে মসজিদ||Eid Gah Jame Masjid
+ari,fi2,u,
+b35,f33,m,
+fut,ro4,u,
+kul,klj,m,CHANDROPARA MOSQUE
+c57,rxj,m,বরিশাল বিশ্ববিদ্যালয় কেন্দ্রীয় জামে মসজিদ||University of Barishal Central Mosque
+b20,gg8,u,

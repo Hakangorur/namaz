@@ -1,0 +1,9 @@
+lex,njv,m,Dagyan Masjid د ډاګیانو جومات
+lsm,nzt,u,د کوز کلی جومات
+lps,nr0,m,shahi kala Masjid د شاهی کلا جومات
+m8r,nv1,m,shabak Masjid د شبک جومات
+mz1,nq2,u,hesarak jami jomat
+lwn,ncg,m,Shabak Masjid شبک مسجد
+ygv,ulv,u,
+10sg,yf4,u,
+kft,ucr,u,

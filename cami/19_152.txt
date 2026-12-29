@@ -1,0 +1,142 @@
+12gn,m09,m,Masjid Fathimathu Zuharah
+ym9,juc,m,Valiyullahi Masthan Jumua Masjid
+egf,qgq,u,
+ztz,olh,u,
+yct,r4x,m,Thripunnithura Jumua Masjid
+10v8,m8l,m,Juma Masjid
+12jk,lll,m,Al Hilal Jumua Masjid
+12c9,m8d,m,Thottakattupady Mosque
+wl1,o11,m,Nettoor Jumá Masjid
+wcd,o8o,m,Arafa Masjid
+hmr,n25,u,
+zyo,n4e,m,Kadavanthra Salafi Masjid
+10wm,lv1,u,
+10fw,tgh,m,Refinery Masjid
+r7a,v34,m,Kanjiramattam Salafi Masjid
+ras,uzg,m,Millingal Masjid
+qy3,vcc,m,Kanjiramattom Masjid م
+n1v,xk2,m,Muhiyidheen Juma Masjid, Karippadom
+maz,z16,m,Ummamkunnu Mosque
+m3z,y90,u,MUHIYUDDEEN JUMA MASJID
+m75,y9n,m,Salafi Masjid
+11o8,la6,m,Salafi Jumua Masjid
+1t7,pr0,m,Sullamul Athfal Masjid (Madirasa)
+5fa,qun,u,jumma masjth
+5k9,qc9,m,Irhadul Jumma Masjid
+ok5,yhm,u,Velloor Muslim Jamath
+nup,yg7,u,Vadakara Muslim Jamath
+n,oqo,m,VCNB Masjid
+r9s,w02,m,Masjid Uthowhead
+rll,w37,m,Edavattom Mosque
+qdi,w3b,m,Masjidul Ejaba Juma Masjid
+qdb,w27,m,Nusrathul Islam Madrasa and Mosque
+11v4,ol2,u,Pallipady Sunni Jamath
+11yd,ov3,u,Ihsan thabliq jamaath
+m5a,y52,u,MADEENA CENTRE
+qs5,vsc,u,MASJID
+zsa,j6u,m,Ahmadiyya Muslim Jama-Ath Masjid
+pf4,nx3,u,
+8c,pce,m,Alappuzha Town Juma Masjid
+11pp,lcq,m,Muhiyudeen Juma Masjid
+yqv,ppb,u,
+ry8,pr1,m,Hidayath mosque
+11te,m14,m,Jumua Masjid
+pam,qsr,m,Manappuram Juma Masjid
+p6o,qib,u,Qadiriyya majilis
+zpb,m7a,m,Salafi Jumua Masjid
+qmc,tuf,m,Poothotta Masjid
+126b,rcn,u,
+11wu,nue,m,Ponnuruni Juma Masjid
+11qv,hn3,m,
+zqx,js1,m,Puthiya Palli Masjid
+11hs,o14,u,
+11gt,p0z,u,
+11wt,ntz,m,
+yc8,mov,m,Thevara Juma Masjid
+10v6,m8p,m,
+100d,mf8,m,Badaria Juma Masjid
+619,102v,u,
+bte,s6n,m,Muttathiparambu Mosque
+6gv,r6k,m,
+10uf,lge,m,Broadway Masjid
+11uo,m8w,m,Mosque
+113d,lf7,m,Central Juma Masjid
+6zh,11vw,m,Illikkal Juma Masjid
+1247,i7u,m,Thekan Maliapuram Jama Masjid
+zr0,jrw,m,
+zlv,ili,m,Pattalam Juma Masjid
+rfz,q63,m,Vaduthala Jetty Masjid
+qd0,p3z,m,Naduvath nagar salafi juma masjid
+evc,q07,m,Juma Masjid
+pv6,p5a,m,Siraj Masjid
+5ku,qxy,m,Manancherry Mosque
+hj1,qbt,m,Vayalar Juma Masjid
+h50,q0q,u,
+5jf,pcy,m,Kalavoor Town Juma Masjid
+r0c,pa0,m,Central Juma Masjid
+mfl,ofu,m,
+5xx,qju,m,Kunnappally Mosque
+j39,omg,u,
+avj,svu,m,Varanam Juma Masjid
+put,q5s,m,Furqan Juma Masjid
+qm9,tuc,m,
+qo3,p0b,u,
+oa8,uhf,m,Chempu Juma Masjid
+p6u,ua3,m,Kattikkunnu Jumma Masjid
+ry2,prc,m,Hidayathul Islam Madrasa&Juma Masjid
+kuo,v6j,m,Nakkamthuruth Juma Masjid Main Building
+6gx,r6b,m,Noorul Islam
+pto,rk0,m,Perumbalam Juma Masjid
+w7m,oak,m,Al Madhrasthool Mosque Masjid
+ef1,pih,m,highway juma masjid
+rgl,oua,m,Kottur Masjid
+gzw,q1j,m,
+105a,j7z,m,
+1054,j7z,m,Calvathy Juma Masjid
+1005,jd8,u,
+zs0,jgt,u,
+zpz,jiv,m,Mahalara Masjid
+yb1,jvm,m,bilal masjid
+yn1,k0s,m,
+ymp,k12,m,Chembittapally Juma Mosque
+ztz,j3o,u,
+103p,je9,u,
+11ol,hhj,u,
+vxu,kpo,m,Rahmania Juma Masjid
+w1l,ko8,m,Masjidul Thouheed
+7b,ppq,u,Muhiyidheen Mazjid - MMA
+nfp,z0y,m,Midayikunnam Juma Masjid
+11e0,m6g,m,Pullepady Salafi Masjid
+pms,wpj,m,Arayankavu Town Juma-Masjid
+121a,mcw,m,Highway Juma Masjid
+mff,ogj,m,Kuthiathodu Juma masjid
+zyn,n4g,m,
+11a8,mys,m,Kathrikadav Salafi Masjid
+wte,ojy,m,Al-Hidaya Juma Masjid
+11wy,luk,m,Masjid Umar
+per,nx1,m,Eramalloor Rifae Masjid
+s0n,pcx,m,Masjidul Ihsan
+rsc,pt8,m,Srambikkal Masjid
+rcb,q2o,m,
+rc1,q1v,m,Masjidul Huda jumua masjid
+r10,q6l,m,Kaattupuram Juma Masjid
+wq,q3n,m,Vadakke Mahal Juma Masjid
+wnk,ogz,m,himayathul islam juma masjid
+r8n,vtg,m,Palliyamthadam Juma Masjid
+6ka,12gy,m,Manikunnam Mosque
+zua,olk,m,Vytilla Salafi Juma Masjid
+ok7,yhj,u,
+nky,yxb,u,
+nup,yg9,u,
+x,onj,m,Kanjiramchira juma masjid
+1218,p91,u,Vennala Muslim Jama-ath th Vadakkaneth Palli
+wrq,ong,m,Masjid-Ul-Noor
+wqr,omu,m,Masjid-Ul-Fatah
+kuz,v6y,m,Nakkamthuruth Juma Masjid Building
+xjc,o7b,m,Khadeejathul Kubra Islamic Complex
+xgl,o4h,m,Sirajul Huda Mosque Thattekkatu
+q5n,u1q,m,Masjid Abdul Aziz Al Mandoos, Kattikkunnu
+5d8,11o2,m,Kaniram Juma Masjid
+6xg,12gj,m,Muyidheen mosque
+l6t,10b2,u,Muslim Church Appanchira
+l73,10bj,m,Mosque Bulding Appanchira

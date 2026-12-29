@@ -1,0 +1,47 @@
+b7i,4uu,u,El-Mouslimoune
+a0f,g98,m,Mevlana Cami – Mosquée de Retinne
+b2j,7m1,u,Assabil
+a04,3hn,u,Fatih
+b4z,2uc,u,Centre Culturel Bilal de Liège
+bs8,837,m,Centre Culturel Pakistanais – Masjid Ya Rasool Allah
+aws,7eh,m,Mosquée du Tabligh
+b1d,5xq,m,Merkez Camii – Centre Culturel Turc de Liège
+783,rbs,u,Bilal
+73g,r8f,u,Sultan Ahmet
+839,2zb,u,El-Hijra
+8o2,xx,m,Masjid Badr
+825,17l,u,As-Sabr
+7bi,r2m,m,Mosquée Orhan Gazi Camii
+7bl,ria,m,Mosquée Süleymaniye Camii
+7kp,sz4,u,Mosjid Assalam Prés-Javais
+7hp,rdh,m,Mosquée kobaa Verviers
+ebq,d97,m,BIF Ayasofya Cheratte Camii Mosquée
+ei2,dmo,m,Masjid Attakwa|مسجد التقوى
+ua1,10s3,m,Moskee Nour
+dbe,9o4,m,Mosquée Ertugrul Gazi Camii – Centre culturel turc d'Herstal
+b08,7an,u,El Itissam
+9yl,6s7,m,Mosquée Attakwa
+ayw,6i3,u,Al Iman
+azo,65y,u,Assalam
+dc3,ham,m,Mosquée Aksemsettin Camii
+dlg,ai7,m,Mosquée Al ihsan
+7ob,i0,m,Mosquée Halil Urrahman
+yz1,gh,m,Diyanet Yildirim Beyazit Moskee
+rdg,cu0,m,Tevhid moskee
+rcy,cvp,m,Moskee El Fath
+z50,10jq,u,
+9ny,c86,u,Centre islamique et culturel de Beyne-Heusay
+aqb,67p,m,Mosquée Almowahidine
+6zh,qpb,m,Mosquée Errhama
+xek,25p,m,Diyanet Yunus Emre Moskee
+cz4,28a,m,CICA Mosquée Assounna
+12er,ehz,m,Diyanet Tevhid Moskee
+119f,egb,m,El Islaam Moskee
+118i,epv,m,Mohammedi Moskee
+e4d,d4b,m,Mimar Sinan Camii
+ax0,2tz,m,Mosquée Kanuni Sultan Süleyman
+x2g,2f0,m,Moskee Al Farah-Atouba|مسجد الفرح التوبة
+b4v,2ug,m,
+sso,13s,m,Moskee Al Mouhsinine
+srx,nw,m,Diyanet Bilal Habesi Moskee
+bn6,6kt,m,Mosquée Al-Mouhçinine

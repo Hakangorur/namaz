@@ -1,0 +1,117 @@
+4ix,uhr,m,Doyumalan Mahalle Hacı Nigar Ana Camii
+su,12a8,m,Kilimli Mahalle Hacı Necmettin Naime Adıyaman Camii
+ao8,xrp,m,Sanayi Camii
+bk4,wa8,m,Hacı Behlül Camii
+9tu,udv,m,Selahaddin Eyyubi Camii
+ahg,u0m,m,Yeşil Camii
+a5b,u7z,s,Hz. Ebubekir Mescidi
+asx,usu,m,Valide Gülüzar Koran Camii
+5tw,y4t,m,Koçovası Mahalle 2. Camii
+3i3,vf6,m,İncealan Mahalle 2. Camii
+gz,122i,m,Kilimli Mahalle 2. Camii
+ey8,vsh,m,Kılavuz Mahalle Camii
+2zw,w39,m,Aşağı Çanak Mahalle Camii
+88x,v49,m,Sellik Mahalle Camii
+3fo,v9y,m,İncealan Mahalle Camii
+9a,vuo,m,Sarıharman Mahalle Hacı Ömer Camii
+53n,vek,m,Kurtoğlan Mahalle Suveren Camii
+gz,wad,m,Sarıharman Mahalle Camii
+5v,10vm,m,Buğulukaynak Mahalle Camii
+ea7,yh1,m,Yukarı Mutlu Mahalle Camii
+hdy,qxy,m,Yukarı Yanıktaş Mahalle Camii
+hue,t4j,m,Yukarı Yanıktaş Mahalle Göl Camii
+hmt,r4t,m,Yukarı Yanıktaş Mahalle Yaşkütük Camii
+hsq,t3g,m,Yukarı Yanıktaş Mahalle Yatırlı Camii
+8y2,zrj,m,Yassitepe Mahalle Camii
+8ht,11zq,u,Yağbasan Mahallecamii
+29x,wt9,m,Yukarı Çanak Mahalle Camii
+5q2,ykz,u,Koçovası Mahallecamii
+2bc,n0c,m,Y.Argıt Mahalle Camii
+2v2,lf6,m,Y.Argıt Mahalle Demirtepe Camii
+4up,hf3,m,Görecek Mahalle Saraç Camii
+b5y,hi0,m,Devetaş Mahalle Mağara Camii
+2bh,mzq,m,Y.Argıt Mahalle Dinçbaş Camii
+6w5,pvg,m,Gümüştepe Mahalle Camii
+bpy,dxy,m,Güllüçimen Mahalle Camii
+4v8,ocf,m,Yukarı Argıt Mahalle Demirtepe Aşağı Camii
+5o9,ka6,m,Y.Argıt Mahalle Yeniköy Camii
+2ot,il9,m,Kemerköprü Mahalle Camii
+ael,f8g,m,Karavil Mahalle Camii
+6re,m2n,m,Tansu Mahalle Camii
+6tw,ou4,m,Gönderme Mahalle Değirmen Camii
+6yk,mlw,m,Gönderme Mahalle Köprüüstü Camii
+6zp,o0x,m,Gönderme Mahalle Yeni Camii
+e8v,gpw,m,Çiçekli Mahalle Camii
+6dt,ivf,m,Görecek Mahalle Camii
+9et,ihn,m,Devetaş Mahalle Camii
+9c2,h00,m,Devetaş Mahalle Çotuklu Camii
+b8p,is3,m,Devetaş Mahalle Mikail Camii
+bqo,gvf,m,Devetaş Mahalle Sabunsatan Camii
+7wi,kse,m,Babacan Mahalle Camii
+730,o7e,m,Gönderme Mahalle Camii
+2sj,lf9,m,A.Argıt Mahalle Camii
+23a,jck,m,Kandahar Mahalle Vadi Camii
+5z,joy,m,M.Kandahar Mahalle Camii
+dn,zgr,u,Salahane Mahallecamii
+a0j,xwy,m,Kalkandelen Mahalle Camii
+5d1,tzb,m,Kurtoğlan Mahalle Camii
+em2,vt7,m,Serpmetaş Mahalle Camii
+fki,t0x,m,Kuskunkıran Mahalle Seyitova Camii
+f08,thw,u,Kuskunkıran Mahallecamii
+djo,zdc,m,Aşağı Mutlu Mahalle Camii
+d9e,tr6,m,Erginler Mahalle Camii
+a1,x4o,m,Evciler Mahalle Camii
+a4w,11va,m,Han Mahalle Camii
+aup,z00,m,Kalkandelen Mahalle Oruçlu Camii
+i1u,uh2,m,Aşağı Yanıktaş Mahalle Camii
+5t0,vx7,m,Avcıbaşı Mahalle Camii
+c0a,vn8,m,Nur Muhammed Camii
+ath,uvg,m,Fatih Camii
+ar6,v5l,m,Hacı Celil Camii
+a1a,w8p,m,Hacı Veli Camii
+aup,uw6,m,Mezarlık Camii
+81c,fk,m,Pay Mahalle Tırmıklı Camii
+83j,lq,m,Pay Mahalle Camii
+3wv,2bl,m,Topraklı Mahalle Tezgelen Camii
+186,5f0,m,Yukarı Kozluca Mahalle Yeni Camii
+84s,vk,m,Pay Mahalle Afetleri Camii
+9y3,3ja,m,Kızılören Mahalle Camii
+ahq,40p,m,Yankıtepe Mahalle İmamabdal Camii
+2c5,3ol,m,Toprak Mahalle Deredam Camii
+e9k,899,m,Yankıtepe Mahalle Morgedik Camii
+4a7,3mq,m,Topraklı Mahalle Bakırtaş Camii
+3m7,248,m,Topraklı Mahalle Camii
+1by,yi,m,Topraklı Mahalle Mazman Camii
+d3j,5vc,m,Yankıtepe Mahalle Camii
+2d7,454,m,Topraklı Mahalle Yeşilkanat Camii
+5io,1fr,m,A.Göze Mahalle Y.Göze Camii
+u8w,3ss,m,
+80a,usq,m,
+3hu,v5m,m,
+4k5,u3d,m,
+5k,zj4,m,
+10vk,sdx,m,
+w7m,6ky,m,
+wqz,8db,m,
+xwc,a3b,m,
+1041,9o1,m,
+1095,8k3,m,
+503,120y,m,Altıyol Mahalle Camii
+8m8,11ub,m,
+9yu,11il,m,
+yfu,d1z,m,
+157,5dq,m,
+6qx,otj,m,
+4i6,jk7,m,Görecek Mahalle Değerbilir Camii
+aiu,v1k,m,Caldiran Merkez Camii
+chp,tgb,m,
+kp,wgw,m,
+awh,vsv,m,Eski Merkez Camii
+fga,sy4,m,
+f5,jd6,m,Lalegül Camii
+xfj,10wf,m,
+8vu,rqa,m,Ayrancılar Mahalle Camii
+adh,uic,m,
+uol,128z,m,
+a6a,uy4,m,Hacı Haydar Yıldırım Camii
+b8i,uz6,m,

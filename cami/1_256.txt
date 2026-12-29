@@ -1,0 +1,24 @@
+a33,xnq,m,Masjid Baitussalam Desa Loleolamo
+a68,wry,m,mesjid desa gotowasi
+7l4,10sc,u,Majidil Nurul Jihad
+7e6,10u1,m,Masjid Orcelee
+7j3,10rx,u,Mushallah
+9yz,wtb,m,Masjid Baru Desa Gotowasi
+7kz,10sb,m,Masjid Nurul Jihad
+7e4,10u1,m,Masjid Orcelee
+7j0,10rw,m,Mushallla
+7mv,10h2,m,Masjid Peteley
+7hm,10dn,u,Mushallah SMP
+fmt,mbf,m,Masjid maba sangaji
+eze,mqy,m,Mesjid Al-Ikhlas
+f4p,mms,s,Musholah
+a38,xna,m,Masjid Baitussalam Desa Loleolamo
+a5x,wrx,m,mesjid desa gotowasi
+p6j,imd,m,Mesjid
+oye,inm,m,Mesjid
+ey0,lfb,s,Musallah
+w6d,sn1,u,
+110c,10lj,u,
+107t,zlz,u,
+t2v,m98,u,
+ei1,m82,u,

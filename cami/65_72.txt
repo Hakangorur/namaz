@@ -1,0 +1,45 @@
+aj1,88p,m,مسجد الصحابي الجليل موسى ابن نصير
+8o2,7sd,m,الجامع العمري||Al-Omari Mosque
+k1r,9yx,u,
+jfl,9sn,u,
+p48,bfx,u,
+p6a,cgb,u,
+1d8,11h8,m,جامع أبو الفدى||Masjed AbU Al Feda
+dhu,jkf,m,مسجد جنوبي البلد
+qsu,qey,u,
+qgr,qds,m,جامع الخضر||Al Khider Masjed
+5hw,vd6,m,مسجد درعا خربا
+6pr,yhv,m,مسجد درعا خربا|مسجد ابو بكر الصديق
+6jd,y2q,m,مسجد درعا خربا
+6mg,yc3,m,مسجد بصرى الشام درعا خربا|مسجد السيدة عائشة
+c7w,y0o,u,
+a30,byk,u,
+9pl,8n2,u,
+csw,4nd,u,
+aws,61r,m,جامع الضاحية
+1np,119l,m,مسجد عمر||Mosque of Omar
+1lz,11dp,m,مسجد فاطمة||Mosque of Fatima
+4l6,sh,u,
+4zu,1ba,u,
+481,1p3,u,القدس
+4l7,s0,m,مسجد العمري
+5kh,13m,m,مسجد سليمان الفارسي
+5qy,u3,m,مسجد ابو ايوب الانصاري
+5hz,1na,u,
+530,17a,m,مسجد التقوى
+5ia,ofn,u,
+2w0,fgy,u,
+6oy,yhl,m,مسجد ابو بكر الصديق
+6iv,y3b,m,مسجد درعا خربا
+i2q,5ql,u,
+8oe,7sf,u,
+huz,fs7,u,
+ds5,jyn,u,
+4r3,13d,u,احباب الله
+9xi,7rh,u,Khalid ibn al-Walid
+abt,7g8,u,
+9ev,853,m,مسجد الشيخ عبد العزيز با زيد||Sheikh Abdul Aziz Ba Zaid Mosque
+13m,10vm,u,
+pg7,bmz,u,
+121e,4zo,m,مسجد الأنصار||Al Ansar masjed
+11z6,4l9,m,جامع خالد إبن الوليد||Khaled Ibn Al Walid Masjed

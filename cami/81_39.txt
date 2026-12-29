@@ -1,0 +1,49 @@
+p87,q16,u,
+2w9,2le,m,||Mosque
+tma,3m8,u,
+7yu,if5,u,Teqeja e Abaz Çerrila
+f68,10xd,m,
+11bo,uhb,u,
+ymi,csk,u,
+125j,d6a,u,
+ng3,vvn,m,Xhamia Kuçovë
+m78,vqz,u,
+hrp,ht,u,
+p8j,86f,u,
+wsb,12h1,u,
+110q,fjn,u,
+10ft,diu,u,
+zsw,ouh,u,
+yso,6kp,u,
+wqv,327,u,
+128p,xz2,u,
+zqq,y03,u,
+zyv,10e9,u,
+vxs,tw9,u,
+web,ysw,u,
+jz1,gr,u,
+qaq,fwu,u,
+s9m,kaz,u,
+slk,lqf,u,
+5mt,6qy,u,Teqeja e Baba Selimit
+lw3,g51,u,
+vi6,124w,u,
+txp,10t1,u,
+jug,ye5,u,
+8tz,46j,u,
+7uc,92y,u,
+ld,mpc,u,Teqeja Drizar
+65q,y8,u,
+fsq,yq2,m,Xhamia e Beqarëve||Bachelors' Mosque
+fwv,xz5,m,Xhamia e Sahatit
+fvc,yvo,m,Xhamia Mbret||King’s Mosque
+fwa,ywq,m,Teqeja e Helvetive
+fz9,yei,m,Xhamia e Kuqe||Red Mosque
+fs9,z53,m,Xhamia e Plumbit||Lead Mosque
+hga,4er,m,Xhamia e Fierit
+10v7,u0r,u,
+y58,g1o,m,
+dy4,9ph,u,
+i8g,fro,m,Xhamia
+nlr,51q,m,Xhamia Rreth Libofshë
+g2z,ycb,m,Xhamia e Bardhë||White mosque

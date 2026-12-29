@@ -1,0 +1,6 @@
+2sg,nfe,m,جامع
+uju,bf1,m,مسجد
+tz7,mhl,m,جامع القرارة
+th7,mla,m,
+2d0,ojj,u,
+ocr,a15,m,مسجد

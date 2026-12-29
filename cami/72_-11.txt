@@ -1,0 +1,7 @@
+cag,bnq,m,Mezquita Badr
+cmc,bdi,m,Mezquita Al-Takwa
+908,40n,u,
+9un,44e,u,
+999,3qc,u,
+8n3,bwv,m,Ibrahim-Al-Ibrahim Mosque|مسجد إبراهيم الإبراهيم
+ama,b7b,m,Tarik ibn Ziyad Mosque

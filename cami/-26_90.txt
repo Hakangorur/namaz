@@ -1,0 +1,207 @@
+clp,d9t,m,Mosquée
+ck5,dhd,m,Mosquée du Vendredi
+lgc,9ba,m,Mosquée de Dzoumogné
+ip8,6pm,m,Mosquée de Lavigie
+jkz,h2s,m,Grande mosquée Bandrajou
+fe2,g7j,m,Mosquée Tanamalaza
+gte,i03,m,Mosquée Nguizi
+fge,gjh,m,Mosquée
+kbf,at9,m,Mosquée
+bzi,923,m,Mosquée de vendredi
+bhs,7ix,m,
+c0z,8zi,m,Mosquée de Mangajou
+ev4,fuf,m,Mosquée de vendredi
+ga8,arp,m,
+blt,ane,m,Mosquée de vendredi
+c0b,es5,m,Mosquée Vendredi de Iloni
+gan,9v5,m,
+gxl,h78,u,Madrasse Imam Chafioun
+e6c,fdj,u,
+7pw,7jm,m,Mosquée Jourdani
+li0,d0i,m,
+i5f,6ms,m,
+oo4,7o2,u,
+1k3,9k0,u,
+fop,gms,m,Mosquée
+c8p,9gp,m,
+37o,7z7,m,Mosquée des Jeunes
+g04,95o,m,Mosquée
+ga4,ahq,m,Minaret
+g9s,ahb,m,
+g9s,am4,m,Minaret
+bmi,7o3,m,
+bmr,7nw,m,
+gad,art,m,Minaret
+bpd,7q3,m,
+c8j,9gl,m,
+bzj,925,m,
+ge3,dnf,m,
+bn3,8ec,m,Mosquée
+bfx,7t8,m,Mosquée Camicaz
+drv,8cb,m,
+bds,7mf,m,Mosquée Mhajoujou
+lj6,48a,m,Mosquée
+i9z,5q0,m,Minaret
+i90,6ed,m,
+ila,6kr,m,Mosquée
+irx,6j8,m,Mosquée
+ceh,9yy,m,Mosquée
+buz,ekj,m,Mosquée Décazé Iloni
+dil,9zt,m,Mosquée de Vendredi
+dof,9xa,m,
+joy,gvl,m,Mosquée de vendredi
+klu,chp,m,Mosquée de Longoni
+bh0,apl,m,Mosquée Mangabé
+bh8,apr,m,Minaret
+bec,b1z,m,Mosquée
+d6o,8hl,m,Mosquée de Vendredi
+csz,9k0,m,Mosquée
+dlp,82k,m,Minaret
+e9n,f42,u,
+7po,788,m,Mosquée du Lotissement
+gap,kso,u,
+clc,8vi,u,
+cnt,8o7,m,Mosquée
+cmn,8gq,m,Mosquée
+dgg,8mf,m,Mosquée
+cxj,97m,m,Mosquée
+cvk,8rz,m,Mosquée de Vendredi
+d45,9nm,m,Mosquée
+c2s,98c,m,Mosquée
+cvw,8s2,m,Minaret
+7ah,5zy,m,Mosquée de Vendredi
+cfg,982,m,Mosquée
+cln,96n,m,Mosquée
+d6y,8u8,m,Mosquée Quartier Pauvre
+hg4,llq,m,Mosquée-Ziara de Polé
+io2,9ns,m,Mosquée de Hawala
+h0t,hol,m,Mosquée
+gwy,h7d,m,Mosquée du Vendredi
+a5h,f1b,u,
+a5y,f8p,u,
+87j,fnl,m,Mosquée de Vendredi
+g3w,gym,m,Mosquée du Vendredi
+hdr,h4f,m,Mosquée Lazérévouni
+4o0,amj,m,Mosquée
+dl5,a83,m,Mosquée de Vendredi
+cg0,a90,m,
+ckq,a1g,m,Mosquée de vendredi
+brl,an4,m,Mosquée
+clv,a1x,m,
+cpi,a87,m,Mosquée de Hapandzo
+lgx,8zs,m,Mosquée
+gdc,h00,m,Mosquée de Maévantana
+ge3,gs7,u,
+gad,gun,u,
+gfm,h4g,u,
+gf3,h8c,u,
+gao,h6y,u,
+g9h,h4q,u,
+ada,8te,m,Mosquée de M'Tsagnougni
+ibv,h9v,m,
+cfw,a3a,m,Mosquée de la Convalescence
+bj7,ax2,m,Mosquée
+fnt,ldx,u,
+fjd,l74,m,Mosquée de Sandravoingue
+fgw,ld4,u,
+fgc,l6v,m,
+fe2,le8,m,Grande Mosquée de Pamandzi
+gcv,lp7,m,Mosquée de La Vigie
+gfg,ler,m,Mosquée de Mouzdalifa
+gak,l5g,m,mosquée
+ggi,l5c,m,
+gh9,l0g,u,
+ga3,kyy,m,
+gdi,kyx,m,grande mosquée du vendredi de l'Abattoir
+gci,kwv,u,
+ggg,kus,u,
+5j7,7y9,m,
+5o3,8av,m,Mosquée de Majiméouni
+4ap,7u0,m,Mosquée de M'Bouanatsa
+7ah,7rl,m,Mosquée du Golf
+7qj,7dp,m,Mosquée du vendredi
+5uy,6xk,m,Mosquée de vendredi
+6tz,6aa,u,
+7a4,608,m,Mosquée de Vendredi
+hir,h2x,u,
+i6o,hdf,u,
+g9i,gxm,u,
+g5n,dso,m,Mosquée
+f9v,gf5,m,Mosquée de vendredi
+be2,7et,m,
+cry,d7i,u,
+c2e,e9s,m,Mosquée de Dembéni
+c0r,ecm,m,Mosquée du vendredi
+cjr,c9i,m,
+c36,enp,m,Mosquée Magnassini
+j2w,hta,m,
+kgo,cko,m,
+kmd,cgt,u,
+op2,6gf,m,Mosquée
+nak,59b,m,Mosquée de Vendredi
+i9d,6es,m,Mosquée de Ambato
+ihe,6k7,m,Maison de la paix
+idn,6qg,m,Mosquée
+i9q,6nt,m,Mosquée de vendredi
+if0,65q,m,Mosquée
+i9n,5q6,m,Mosquée Masdjidil Razzak
+iel,5z9,m,Mosquée
+j8o,496,m,Mosqué Digo
+i65,5z6,m,
+dl7,82i,m,Mosquée de Vendredi
+dox,86i,m,
+cmp,8r3,m,Mosquée
+cpc,8iv,m,Mosquée
+idq,hls,u,
+qw,akk,m,
+13b,9ry,m,Mosquée de Passi-Kéli
+1ml,9jn,u,
+255,cgv,m,Mosquée Centrale de Lapani
+53u,bnc,m,Ancienne Mosquée de Vendredi|مسجد الجمعة القديم
+4ly,aoq,m,Mosqué de vendredi, Tsimkoura
+4zi,bl0,m,Mosquée de Vendredi de Chirongui|مسجد الجمعة شيرنغي
+bkq,7lr,m,
+btp,7yf,m,
+bu8,832,m,Mosquée de Banfrani domoeli
+c0m,8fr,m,Mosquée
+g2j,abr,m,Mosquée de Décasé
+g8t,ati,m,
+gbm,av7,m,
+g9n,alz,m,
+g9p,ahx,m,Mosquée du vendredi
+g28,9lu,m,
+g7s,885,m,Mosquée de Tsingoni
+g7v,80z,m,
+g7x,87p,m,Mosquée de Tsingoni
+ggx,ajw,m,
+89c,b3b,m,Mosquée
+88o,axr,m,Mosquée
+5gl,btb,m,
+662,ca2,m,Mosquée de Malamani
+l8q,4ig,m,Mosquée de Vendredi
+l33,4ho,m,Ancienne Mosquée de vendredi
+ldy,4gz,m,Mosquée
+l4c,4jw,m,Mosquée Zaouiani
+lau,4qc,m,Mosquée de Tchansira
+g8c,881,m,Mosquée de Tsingoni
+mdl,3we,m,Mosquée
+83k,axy,m,
+5jm,bsk,m,Mosquée de vendredi
+ojc,7qh,u,
+nwv,8jr,m,Mosquée de M'Tsangamboua
+mqe,9ep,m,Mosqué de vendredi
+mvz,9i5,m,Mosquée de Kadjiftchéni Bandraboua
+msx,9gv,m,Mosqué de Cavani Bandraboua
+mee,9ik,m,Mosqué de Niambo
+low,8we,m,
+lo8,94v,m,Mosquée
+kis,aph,m,Mosquée
+kbe,at9,m,
+k5v,avh,u,
+2uw,dim,m,Mosquée
+2tz,dli,m,Mosquée de Vendredi
+6ze,ezc,m,Mosquée du Vendredi
+3d1,85j,m,Mosquée du Vendredi|مسجد الجمعة
+3hq,8c1,m,Mosquée Cavani
+2qq,8l4,u,
+2ub,9ty,m,Mosque de Choungui

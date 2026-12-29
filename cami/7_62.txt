@@ -1,0 +1,45 @@
+2d6,rbo,u,
+229,poy,u,
+254,bgz,m,Akia Mosque
+o0,8t6,m,Adruariku Mosque
+58x,ac6,m,Jama Mosque
+9xd,itt,m,Arafa Bugo Mosque
+1z9,f6n,m,Tawheed Tuliki Mosque
+6te,9v7,u,Hijira Adu
+143,ax6,u,Still Joke
+c3r,ko5,u,
+19l,k7u,u,Malik Kobo
+1px,jbj,m,Al Kawf Mosque
+ei,jde,m,Noor Olugofe Mosque
+op,icm,m,Fataha Mosque
+a1,htb,m,Arafa Mosque
+br,mfd,m,Sabirina Ogujebe Mosque
+bpo,rlv,m,Muhajirina Kendra Mosque
+b6r,j06,m,Infaq Oluga Mosque
+66r,ffu,m,Fauzu Gumbiri Mosque
+8io,i0s,m,Midigo Mosque
+bjb,nb1,m,Idaya Adibu Mosque
+64p,kyl,m,Aliji Jihad Mosque
+56z,gmb,m,Muzidalfa Ebu Mosque
+daj,fjk,m,Nasira Ajubele Mosque
+6se,j5o,m,Guba Hilali Mosque
+5an,ing,m,Ali-fatha Mosque Achilaka
+8qz,fjb,m,Nuru Olobio Mosque
+2w0,jpt,m,Jazia Mosque
+a23,l6t,u,Akswa Dera
+a3a,p0g,m,Adubu Mosque
+8cz,p5c,u,Swabirina Kela
+80d,hzf,m,Huda Midigo Mosque
+ivk,dag,m,Kimu Mosque
+fo3,dg0,m,Kadio Mosque
+1bo,mw5,m,Uche Mosque
+gq,nax,m,Manibe Elhad Mosque
+5uk,10sz,m,Kegburu Mosque
+34p,112x,m,Hidaya Mosque
+4s1,y9u,m,Kochi Mosque
+3sz,q97,m,Salam Mosque
+3dg,ww2,m,Takwa Akande Mosque
+4d2,rqw,m,Karim Koka Mosque
+f44,v5r,m,Komorofe Mosque
+cof,121h,m,Alema Mosque
+apa,yrg,m,Usisa Goboro Mosque

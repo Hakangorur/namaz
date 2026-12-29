@@ -1,0 +1,47 @@
+boc,zng,m,
+gib,10sj,m,جامع حلة النهضة
+g3h,11l5,m,مسجد الشعبية
+h4u,zmi,m,مسجد الأخضر||Al Akhdar mosque
+hyf,wum,u,
+fza,1082,u,
+fvw,1122,u,
+fjs,zzn,u,
+gl4,11n7,u,
+bh0,yzd,u,
+h1c,11vv,u,
+he5,11te,m,مسجد الصفا
+gyj,10gc,u,
+gvi,1141,u,
+h0a,yxz,u,
+hen,126p,u,
+gva,11t6,u,
+he8,10f7,m,جامع هجار
+gob,10n9,m,
+h0t,yok,u,
+g0z,11sg,u,
+dxg,1268,u,
+dtt,11t5,u,
+e1n,112o,u,
+dc2,108s,u,
+dxz,10c0,u,
+f4r,110d,u,
+gmy,11zn,u,
+gsr,12k3,m,
+g4f,12h5,u,
+fpq,12d2,m,مسجد الجليل
+f8j,11oe,u,
+hwz,xaq,u,
+i4m,121v,u,
+ijc,12dg,u,
+id4,12i9,u,
+gyo,12io,u,
+gsx,1236,u,
+gzd,12bv,u,
+hyw,12bn,u,
+hit,12h3,u,
+jjc,11qc,u,
+k4e,11zq,m,
+ljw,t99,u,
+g3h,11lh,m,مسجد الشعبية
+h4a,z40,m,Girls' Mosque
+gy5,z1n,m,College Mosque

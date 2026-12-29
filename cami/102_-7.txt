@@ -1,0 +1,17 @@
+11mo,p25,u,Al-Manar Centre
+1046,phi,u,South Wales Islamic Centre
+10hd,p7j,m,Noor El Islam Mosque
+9sp,12au,u,Bridgwater Islamic Centre
+11nq,qn1,u,Al-Ikhlas Centre
+10zr,m3b,m,Baitur Raheem Mosque
+1200,q3f,m,Masjid Umar
+11ry,p1y,u,Dar Ul-Isra
+10ad,o9s,m,Masjid At-Tawheed
+1056,ojr,m,Masjid Abubakr
+129p,p0r,m,Madina Mosque
+121s,p6j,m,Shah Jalal Mosque
+zx3,pos,u,Imam Ali Centre
+11bm,n4k,m,Bilal Mosque
+129c,pbu,m,Madni Mosque
+14w,ube,u,Taunton and Somerset Islamic Centre
+10mu,o5r,u,Rabbaniah Islamic Cultural Centre

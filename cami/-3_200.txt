@@ -1,0 +1,25 @@
+vt6,11sj,m,Masjid Darul Jadid
+tmy,trs,s,Musholla Nurul Ikhlas
+12g3,ty0,m,Masjid Al Kahar
+10ku,ukn,m,Masjid Nurul Ijtihad
+10gr,uvw,m,Masjid Nurul Hidayah
+10d0,vwi,s,Mushola Abdul Muhsin
+10u7,w6a,m,Masjid Raya Bungus
+10w6,wf8,m,Masjid Nurul Istiqomah
+10yi,wj2,u,
+11bb,w5q,m,Masjid Nurul Qalbi
+11h4,w3x,s,Mushola Nurul Yaqin
+10le,vwv,m,Masjid Nurul Amal
+113k,vyk,s,Mushola Jabal Nur
+115v,vr3,s,Mushola Al Mukmin
+10ij,ugx,s,Mushola Nurul Ikhlas
+11vs,udm,m,Masjid Jabal Firdaus
+106o,tsc,s,Mushola Al Munnawaroh
+10ks,vnh,s,Mushola Shiratul Mutaqien
+10ao,vuc,s,Mushola Al Muhsinin
+zyx,u5z,s,Mushola Muhajirin
+10ew,unt,m,Masjid Baitul Mutaqien
+10jl,vt0,s,Mushola Nurul Mutaqien
+vkn,1091,u,
+iry,105w,u,
+iy6,101h,u,

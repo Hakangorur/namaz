@@ -1,0 +1,9 @@
+1i6,ssl,u,
+1hy,ssx,u,
+1st,ck0,m,Мечеть села Мойнак
+62,ri3,m,Мечеть||Mosque
+1a,u9d,u,
+24f,wgn,m,Еркин
+5yo,5uo,u,
+1hu,srn,u,
+356,xer,m,Мечеть

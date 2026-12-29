@@ -1,0 +1,35 @@
+4lq,5ke,u,Mesquita Kuwatul Islam
+2d2,52n,u,Mesquita
+3lp,6e0,m,Masjid Fuyudhul Islam
+2fa,6fj,m,Masjid Taqwa
+3ym,542,m,Masjid Anuaril Islam
+2jw,6ma,m,Masjid Muhammad SAW
+2qw,608,u,
+5um,agc,u,Mesquita Triunfo
+dgt,dbu,u,Mesquita
+8kj,c2y,u,Mesquita Mapulene
+51s,5h4,u,Mesquita do Aeroporto
+3tg,5jd,u,MASSGD CADRAI SADAT
+3me,59t,m,Masjid Chadulia
+3mk,5gi,u,Mesquita Baraza
+3ji,5f8,u,Mesquita Ittifaq
+3c4,55y,m,Masjid Bilal||Masdjid Bilal
+79b,5cn,u,Mesquita
+m3,4ea,u,
+m3,4lu,u,
+8xy,56k,m,
+8yg,56w,m,
+8xs,566,m,
+8yc,56k,m,
+8k3,c2w,m,Masjid Siratul Mustakeen, Mapulane
+2fb,6fg,m,Masjid Taqwa
+26d,58r,u,Mesquita da Baixa
+3lp,6e1,u,
+3xs,594,m,Mesquita Dulah
+2mv,58x,m,Mesquita
+6ux,2n3,m,Mesquita
+3tc,5jk,m,
+40o,5ll,m,
+3z3,5oh,m,Mesquita Zawia Cadria
+a4z,9jh,m,Mesquita das Mahotas
+m3,4e9,m,

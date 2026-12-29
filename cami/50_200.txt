@@ -1,0 +1,24 @@
+109v,c8y,u,新村清真寺
+y69,eiw,u,营尾村清真寺
+xw2,gl2,u,晏旗厂清真寺
+zo7,h8f,u,大五茂林清真寺
+x8b,hr1,u,马米厂米姓清真寺
+xe4,gzx,u,三家村清真寺
+tns,10uv,u,祁家营清真寺
+x1j,ecz,u,上西莲花清真寺
+yco,cuv,u,箸门口清真寺
+yw8,co9,u,西树龙村清真寺
+ywt,cho,u,陈姓清真寺
+zaz,h4s,u,小五茂林清真寺
+10i7,h0o,u,白沙村清真寺
+wy6,gpw,u,河底街清真寺
+tgq,ia3,m,甸中清真寺||Dianzhong Mosque
+wks,h9o,u,深河清真寺
+xbu,hkw,u,马米厂马姓清真寺
+y77,gh8,m,小围埂清真寺||Xiaoweigeng Mosque
+x0v,fhc,m,东莲花清真寺||Donglianhua Mosque
+xpf,gvg,u,大围埂清真寺
+icm,nnq,u,巍山城清真寺
+yi7,dld,u,回辉登清真寺
+wu1,e9f,u,下西莲花清真寺
+wtv,e8t,m,

@@ -1,0 +1,7 @@
+10sc,p07,m,7 Roads circle Masjid
+10md,obl,u,
+11hi,p5z,u,
+1177,opo,m,Bahadur khan masjid
+114g,oqj,u,
+10sc,p06,m,
+10mc,obo,u,

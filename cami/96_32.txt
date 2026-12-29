@@ -1,0 +1,81 @@
+g2q,pup,u,Bish
+h0a,qt1,s,AKH Islamischer Gebetsraum
+h6y,qq7,u,Al-Usrah Al-Dandarauieah Haus
+dwz,phb,m,Kardeşlik-Mescidi||Kardeşlik-Mosque
+e9h,rg5,m,Aisha As Siddiqa Moschee
+ewj,qjd,m,Masjid As-Sunnah
+ghk,pec,m,AL-Fajr|مسجد الفجر
+fv9,paa,u,Tevbe
+b57,rqf,m,Rejjan Moschee
+b7c,rp1,u,Islamisches Kulturzentrum in Kolbegasse
+dmh,s78,u,Islamisches Kulturzentrum in Neilreichgasse
+e7a,rd0,m,Al Mohajerin Moschee
+dp6,qil,u,Albanischer Hilfs- und Kulturverein El Buhari
+gid,ocp,m,Islamisches Kulturzentrum in Ottakring
+fiv,nw6,u,Al Resalah
+fe7,p24,m,Beytu-Salama Moschee
+ehr,pld,u,Madani Quran Schule
+ht7,sqj,u,Al-Asr Islamisches Kulturzentrum|مركز الثقافي الإسلامي العصر
+dlh,py0,u,Verein Tewhid
+dm0,t76,u,At-Taysir
+dfv,tua,m,Süleymaniya Camii
+cvd,qym,m,Rewda MOSCHEE||Rewda MOSQUE
+fkq,oeq,u,Ibn Taymiyya
+i57,sr3,u,Baitul Aman
+e7d,p9u,m,Idara tul Mustafa Moschee
+ela,pwi,m,Türkische Moschee
+ge9,q97,m,En- Nasiha Moschee
+kuf,xcc,u,Islamisches Zentrum Imam Ali (a.s.) Wien|مركز الإسلامي الإمام علي فيينا
+h0w,ph1,m,Ahl-al Bayt Moschee|مسجد أهل البيت
+g8a,ua9,m,Tuna-Moschee
+gge,qes,u,Islamisches Bildungs- und Kulturzentrum Österreich|مركز الإسلامي للتربية والثقافة النمسا
+fct,p21,m,Aziziye-Moschee
+g07,pxj,u,Džemat BOSNA
+dfr,tke,u,Dzemat Ebu hanife
+e9o,q7v,u,Džemat Gazi Husrev-beg
+hjw,txz,u,Ahmet Yesevi
+h0w,uk8,m,Schura Moschee|مسجد الشورى
+h11,tun,m,İmam-ı Azam Camii
+gwy,vgs,m,Kuba-Moschee
+f7c,upo,m,Haci Bayram Camii
+ed2,q7i,u,Qendra Kulturore Shqiptare
+eby,q1k,u,BIZ Bildungs- & Integrations Zentrum
+i3o,svo,m,Atib-Moschee
+h16,syj,u,El-Iman - Freunde des Sandschak
+gnp,tv2,u,Al Hidaya
+gr3,qk9,m,Dar Al-Arkam Moschee
+mx,mio,u,Kulturverein GORA
+h6v,qp4,u,Noor Islamic Center Vienna
+hcl,q0m,m,Yeni Camii
+fc9,pwh,u,UIKZ
+f93,pii,u,Mazedonisch-islamischer Kultur- und Sozialverein - Al Nur
+f8r,pce,u,Bangladesh Islamic Center Baitul Mukarram - Bangladesch Islamischer Kulturverein
+fbe,p5s,m,Al-Fath Moschee
+f5k,ohv,u,MJÖ Muslimische Jugend in Österreich
+f2c,o9e,u,Offene Türe - International Islamischer Kulturverein
+f9f,o2s,m,Bayezid Camii Moschee
+fad,ntk,u,Kultur- und Solidaritätsverein türkischer Arbeiter in Österreich
+eg7,pse,m,Pakistanischer Islamischer Kulturverin Masjid-E-Bilal
+l58,xrk,u,Kulturverein der Aleviten von Wien|جمعية العلاهيون الثقافية فيينا
+hl2,sbs,m,Gebetshaus österreichischer Muslime Ägyptische Moschee
+d3j,sxt,m,Hamidiye-Moschee
+d7l,vsh,m,Eyüp-Sultan-Moschee
+e6f,veq,s,En-Nuur Mescid
+dp5,thd,m,Anadolu Camii Moschee
+i94,tce,m,Rıdvan-Moschee
+ga2,p65,m,Hicret Camii Moschee
+jbv,xtl,m,Selam-Moschee
+gkd,q4v,m,Sultanahmet-Moschee
+duo,srf,u,Hubyar Avrupa Birligi|هوبيار الإتحاد الأوربي
+igp,tpg,m,Veysel Karani Camii
+dsu,sp1,u,Baitul Muhtadin
+d4n,t5y,m,Vakıf Camii
+hs4,t2i,m,Masjid As-Salam Wapena
+dl7,py4,m,
+b6i,s7e,u,Zeremonienhalle
+1j7,12hn,m,Valide Sultan Cami
+m9p,ykt,u,Ahmadiyya Muslim Jamaat Österreich
+iwz,uov,u,Islamisches Zentrum Wien
+10z,m28,m,Selimiye Moschee
+pb8,5qn,m,KEVSER Moschee
+ame,o5c,s,Mescid-i Aksa

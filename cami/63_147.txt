@@ -1,0 +1,47 @@
+rzl,a8,m,Masjid Sukheke Railway Station
+fht,63t,u,
+hhf,2mg,u,
+hak,2j6,u,
+bif,27d,u,
+qxn,8na,u,
+5ai,nx3,u,
+gdl,126c,m,جامع مسجد|مسجد جامع|Jamia Masjid
+g98,126t,m,Habib Colony Masjid
+ga7,11fx,m,Gala Mandi Masjid
+ga8,11bj,m,Ahlahadess Masjid and madrassa
+gc9,1197,m,Ahlasunnat Masjid
+gai,10zj,m,مسجد فیضان المدینہ|مسجد فيضان المدينة|Masjid Faizan-e-Madina
+gfl,1072,m,مسجد
+gsv,yzv,m,Jama Masjid Raza
+gyg,yor,u,
+gi7,12b8,m,Norani Lasani Masjid
+gge,120s,u,
+g6n,12ko,u,Dar-ul-Uloom Zia-ul-Quran
+150,j1f,m,دولت پور جامع مسجد
+1nr,gv9,u,
+p5,ec0,u,
+9l,4os,u,
+106,5y7,u,
+1mu,e,u,
+2py,6ly,u,Shardi
+4zt,5s8,u,
+4su,5k1,u,
+4xy,ere,u,
+8dy,6nt,u,
+oid,w4t,m,Masjid Waris Shah
+6l1,pqa,m,Masjid Tiba Wali
+6hr,plz,m,Masjid Ibrahimya
+rzl,a9,m,
+vdu,5c5,m,مسجد سُکھیکی موٹروے سروس ایریا ساؤتھ||Masjid Sukheki Motorway Service Area South
+ol2,w0q,m,
+ol2,w0w,m,Sher Khan Masjid
+vmq,59t,m,مسجد سُکھیکی موٹروے سروس ایریا نارتھ||Masjid Sukheki Motorway Service Area North
+6y1,3xk,m,Shams Masjid
+6hi,2pk,m,
+6rs,3fv,m,Suraj Masjid
+6gt,1hf,m,
+5ai,nx2,u,
+759,nc2,m,
+7ku,r3c,m,
+783,qkl,m,
+6q5,lb1,m,

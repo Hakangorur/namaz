@@ -1,0 +1,7 @@
+118k,jot,m,Aqsa Masjid
+11gd,jwe,m,Takiya Masjid
+11dv,jmh,m,Khaja Garib Nawaz Masjid
+11qn,jtr,m,Markaz Masjid
+118i,jos,m,Aqsa Masjid
+10gg,kmm,m,Kulsum Masjid
+11g7,jw6,m,Takiya Masjid

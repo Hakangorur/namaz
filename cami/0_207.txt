@@ -1,0 +1,12 @@
+n1h,8kx,m,Masjid Besar Al-Falah
+mva,8gq,m,Masjid Al-Muhajirin
+mn4,90m,s,Mushollah Almuttaqin
+mv6,8zo,u,MASJID NURUL JANNAH
+mlg,8l1,u,MASJID AL-IKHLAS
+mo6,97q,s,Surau AR RAHMAN
+ndf,9mo,m,Masjid Nurul Hikmah
+mdc,8qe,s,Surau Baituddin
+m90,8r1,u,Majlis Ta'lim
+mmd,8ta,m,Masjid Darusallam
+n1i,8l0,m,
+ndf,9mp,m,

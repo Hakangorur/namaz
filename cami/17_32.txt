@@ -1,0 +1,3 @@
+6go,6cv,m,Masdjid مسجد|مسجد
+5if,65p,m,Mosquée مسجد|مسجد
+57e,6i7,m,Mosquée Al-Dawa مسجد الدعوة|مسجد الدعوة

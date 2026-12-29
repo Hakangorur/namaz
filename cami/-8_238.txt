@@ -1,0 +1,24 @@
+1234,1qf,m,Mesjid AL-Hurriyah, Kelurahan Tinambung
+122c,6mo,m,
+11hv,26u,m,Mesjid Kerajaan Balanipa mandar
+11ri,1qo,m,Mesjid Pa'giling
+12gj,628,m,Masjid K.H Muh. Saleh
+12en,666,m,Masjid Ammana Sikki
+12ge,68b,m,Masjid As Salilihi
+12ag,6er,m,Masjid Ar Raihan
+1261,6fk,m,Masjid Bustanul Arifin
+10f2,1x,u,
+pn0,114p,u,
+irw,11d1,m,
+kj7,12jc,u,
+inq,11py,m,
+j5f,11ue,m,
+m8p,10we,m,
+ma8,10xq,m,
+kv4,117z,u,
+129r,63n,m,Masjid At-Taqwa Pambusuang
+11zs,969,u,
+125v,11a4,u,
+11z9,11jj,u,
+126b,11il,u,
+11gm,1sg,m,Mesjid Nurul Iman Ga'de, Tangnga-Tangnga

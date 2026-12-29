@@ -1,0 +1,5 @@
+bsz,128,u,
+6mx,26p,u,
+s9,p6l,m,Gradska džamija
+4cf,10u2,u,
+4pm,107o,m,Sultan Azizova

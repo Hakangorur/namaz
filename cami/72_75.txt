@@ -1,0 +1,53 @@
+pyx,1x8,u,
+8ly,91x,u,
+utu,gsv,u,
+qtk,2hw,m,المسجد الكبير
+rbb,1u7,m,مسجد سوق الهال
+qqt,2cs,m,مسجد الانصاري
+r4l,2c3,m,مسجد عمر بن الخطاب
+r56,1ig,m,مسجد الرحمن
+qjr,2ex,m,مسجد ابو بكر الصديق
+xab,52a,u,
+xgp,4td,u,
+xev,5fo,u,
+xto,56v,u,
+105v,a7x,u,
+zxe,62h,u,
+qse,2gw,u,
+qfr,2hh,m,مسجد الجنيد
+qso,2ok,m,مسجد اسامة بن زيد
+qy3,28d,m,مسجد الشيخ براهيم||Sheikh Ibrahim Mosque
+quv,a63,u,
+s32,1sc,m,Osama bin Zaid Mosque
+slp,8v9,u,
+vr2,686,u,
+t9s,4tv,u,
+mwe,3b6,u,
+tb8,vg,m,الحبيب الفهري
+bzb,g3v,u,
+1a2,11xe,u,
+kd6,ruf,u,
+cge,g9b,u,
+10l1,111d,u,
+7gc,dwn,u,
+8qb,bdt,u,
+8xi,7di,u,
+d8y,358,u,
+naj,eyl,u,
+7k6,qpu,u,
+sur,1g2,u,
+slc,1b0,m,Bab The Great Mosque|المسجد الكبير
+t6j,9w,m,Fatimah Mosque
+t7c,ol,u,
+t5z,135,m,Bilal ibn Rabah Mosque
+t4d,18i,u,
+tcd,17e,u,
+tbk,1mx,u,الانوار
+rxp,d5,m,Abu Dhar al-Ghafari Mosque
+rxq,r2,m,Zamzam Mosque
+s79,ym,u,
+s95,1c5,u,
+sl4,1cz,m,الجامع الصغير
+svo,c8,m,جامع فاطمة الزهراء
+srn,137,m,جامع أبو بكر الصديق
+tau,22i,m,جامع التوحيد

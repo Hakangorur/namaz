@@ -1,0 +1,41 @@
+rt1,9pj,u,
+opl,121r,u,حسینیه امام علی
+l2g,12i1,u,حلیمه و رمیمه خاتون||Halime khatun
+kum,12gt,m,آقا سید علی||Agha seyed Ali Mosque
+l7a,12gs,m,مسجد شیشه گر||Shishegar Mosque
+kxv,12d4,u,حاج موسی||Haj Mousa
+o2q,x1k,m,نمازخانه||Mosque
+lbv,12j7,m,مسجد حاج کاظم||Haj Kazem Mosque
+kt2,11m8,m,مسجد امام حسین||Imam Hossein Mosque
+kb9,127n,m,مسجد سبز||Sabz Mosque
+lgw,12ek,u,Station ۴
+jth,114a,u,Station ۲
+lxf,123b,u,Station ۴ @
+kle,12g1,u,Station ۲
+1yv,bgy,m,مسجد پیامبر اعظم
+i8p,x4y,m,مسجد توحید||Tohid Mosque
+i44,wr7,m,مسجد حضرت امیرالمومنین
+le9,12e3,m,مسجد احمد بیک||Ahmad Beik Mosque
+n4o,11xx,m,مسجد فاطمه زهرا||Fateme Zahra Mosque
+k23,12bw,m,مسجد لعل||Laal Mosque
+l0m,12gy,m,مسچد امام حسن||Imam Hassan Mosque
+m89,12ht,m,مسجد چهارده معصوم||14th Masoom Mosque
+m9d,12i7,m,پیروان قائم آل محمد||Ghaem Al Mohammah Followers Mosque
+ink,65n,m,مسجد موسی بن جعفر
+9o1,pvh,u,
+lu7,xqv,u,نمازخانه صفا
+m97,xz2,m,مسجد امام حسین
+58p,eue,u,
+km8,129c,m,درب آشپزخانه مسجد صالحيه
+kcl,12e4,m,مسجد میمنت (امام صادق(ع)
+dz0,10je,m,مسجد امام حسین||Imam Hossein mosque
+dyx,10hw,u,حسینیه اعظم قدیم آباد||Qadim Abad major Hosseiniyah
+4vc,g2e,u,
+kp9,12i6,m,مسجدالنبی||Nabi Mosque
+kb7,11y5,m,مسجد احمدیه||Ahmadiye Mosque
+xcs,1090,u,
+knt,12hr,m,
+lor,11uu,u,
+kqs,12ik,m,
+o0c,11s0,m,مسجد جامع المهدی مینودر||Al Mahdi Mosque
+m94,xz7,m,مسجد امام حسین

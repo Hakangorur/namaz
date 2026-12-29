@@ -1,0 +1,153 @@
+s9a,he5,m,مسجد القائم||Masjid Al Qaim
+uml,hzd,m,مسجد الإمام علي عليه السلام
+up4,hu0,m,مسجد الإمام الصادق عليه السلام
+uhl,hrf,m,المسجد الرسول الأعظم صلى الله عليه وآله - الجامع
+udi,hmh,m,مسجد
+s5c,7i8,u,
+sov,7ax,u,
+slp,891,u,
+sk1,7qb,u,
+k4s,sxl,m,
+r0y,64i,m,
+r37,66l,m,
+r0k,68b,m,
+q0f,6q5,m,
+pnd,6yb,m,
+qc4,6lr,m,
+rb6,7w4,m,
+qll,8ws,m,
+qpj,8dz,m,
+m70,2e6,u,
+mj3,2xx,u,
+sdr,58b,u,
+s9u,4nu,u,
+sb7,4ui,u,
+s2z,4ih,u,
+s21,4e6,u,
+rs1,4fy,u,
+ryw,3sc,u,
+s0t,3j2,u,
+sb3,3hu,u,
+t67,4vh,u,
+slr,3zb,u,
+t1a,4gj,u,
+t15,4mp,u,
+vcw,45t,m,جامع هيا بنت عبد الرحمن الراشد العمران
+r32,8oh,u,
+rre,840,u,
+qhb,6al,u,
+qc4,69k,u,
+pgh,71t,u,
+qu7,85q,m,
+vsa,633,u,
+t6b,h4a,u,
+t2g,hi9,u,
+xjo,5wn,u,
+xs7,69n,u,
+y7c,67k,u,
+yxp,7va,m,||مسجد الزهراء
+zb3,7q1,u,
+yxi,6jv,u,
+swc,6xf,m,مسجد الشيخ محمّد الكبير آل أبي خمسين
+vvg,5ha,u,
+vqa,587,u,
+rjq,aio,u,
+r30,ali,u,
+qxq,60l,u,
+qry,6vx,u,
+tgg,77z,u,
+y7t,bwg,u,
+ssg,4xv,m,مسجد أبي أيوب الأنصاري
+ukj,4mm,m,جامع الشيخ عبدالله بن محمد النعيم||Abdullah Naeem Mosque
+sbd,5f9,m,مسجد الشعيبي
+spz,6wm,m,مسجد المويلحية
+rzx,4uf,m,مسجد عمار بن ياسر رضي الله عنه||Ammar bin Yasser mosque may Allah be pleased with him
+sjq,4ak,m,مسجد الإسراء
+skp,58z,u,
+qxp,42e,m,جامع الخضري
+uvs,8a2,m,جامع الإمام الحسن (ع)
+yku,7m8,m,مسجد السيدة زينب||Sayyidah Zaynab Mosque
+vch,ghm,m,مسجد الرسول الأعظم
+vcg,7ob,m,مسجد الرسول الأعظم (ص)
+w2t,52u,m,مسجد البراء بن معرور
+rzf,hut,m,مسجد خالد بن الوليد
+t2z,cw4,u,
+t5b,4gy,m,مسجد منار الإسلام
+xjk,6ho,u,
+y3z,6gl,u,
+y9t,6ou,u,
+ya8,6fu,u,
+ygl,5kf,u,
+xrg,5pv,u,
+xgg,5tq,u,
+xn7,5ll,u,
+t7d,6o3,u,
+tdb,d1l,m,جامع الامام الرضا
+tng,dej,m,جامع الامام الجواد
+tjr,dgu,m,جامع الامام الصادق
+tqz,df5,m,مسجد الامام المنتظر الشمالي
+vfp,bbn,m,مسجد سلطانة
+qta,3js,u,
+r1h,5nl,m,
+q3m,8eg,u,
+pwd,8ci,u,
+p7r,812,u,
+p88,7qh,u,
+o5i,6hd,u,
+obu,701,u,
+qmt,53a,u,
+qsx,5pa,u,
+p5u,8jy,u,
+pg0,8hd,u,
+np3,109,u,
+vsv,ev2,m,مسجد الأشج بن عبد القيس
+rsc,3f0,m,
+o3h,5b0,m,مسجد فاطمة حمد الجعفري
+pv1,70u,u,
+vdy,chn,m,مسجد الإمام علي (ع)
+vhv,c7w,m,جامع الإمام الهادي (ع)
+qr9,7wk,m,
+1091,drr,m,مسجد جواثا||Jawatha mosque
+tsc,jms,m,
+10e2,9e2,m,
+uun,4hm,m,
+lvy,4gk,m,
+mmh,2fn,m,
+neg,36p,m,
+px1,2b3,m,
+vi8,cav,u,
+vkl,cj2,u,
+vft,cgs,u,
+vet,bwj,u,
+vfe,cfb,u,
+y9i,c44,m,مسجد الامام علي بن ابي طالب
+wlw,iam,m,
+ynq,1f1,m,
+yoe,28m,m,
+vic,3d7,m,
+v67,3ik,m,
+vaa,36y,m,
+q9q,7go,m,
+qpm,7ai,u,
+w44,8ls,m,
+s4v,5d4,m,مسجد الخلف
+s8b,59g,m,مسجد الحواس
+wax,3rb,m,
+q49,6gs,u,
+shj,3x2,m,جامع السلمانية||Al Salmaniyah Congregational Mosque
+sl4,3qa,m,مسجد علي بن أبي طالب||Masjid Ali Bin Abi Taleb
+t84,3pf,m,
+qno,3k0,u,
+r1q,2zv,u,
+pqo,3zd,u,
+py0,3wy,u,
+q6c,4zw,u,
+q9e,56m,u,
+osd,5vp,u,
+rs2,3ea,m,
+rz6,4yj,m,جامع خادم الحرمين الشريفين||Mosque of the Custodian of the Two Holy Mosques.
+vvt,hd8,m,
+plh,vp,m,
+q93,63d,m,
+zse,2cr,m,
+stg,40z,u,

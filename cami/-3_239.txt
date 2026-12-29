@@ -1,0 +1,62 @@
+dsb,z8h,m,
+d5p,zdx,m,Masjid Al Hidayah
+bxb,zrj,m,Masjid Al Hidayah
+5a8,11ek,m,
+5xf,119c,m,Masjid Al-Hikmah Baya
+6bt,1149,u,Mushalla Al-Ikhlas
+3zy,11cf,m,Mushalla Al-Ikhlas
+4ju,11h7,m,Masjid Raya Kulawi
+1274,t4s,m,Masjid Miftahul Jannah
+121h,vph,m,Masjid Al Huda
+123r,uh1,m,Masjid Al Inaayah
+12ch,tqe,u,
+zd1,shk,u,
+t2l,vs8,m,Masjid Raadatul Jannah
+th3,vmt,m,Masjid Rahmatullah
+sb9,w4v,m,Masjid Al Istighfar
+s8y,w4r,m,Masjid SMP Negeri 8 Sibowi
+rtp,wcd,u,
+yt8,y51,m,Masjid Nurul Iman
+xkm,uuh,m,Masjid At Taqwa
+t7v,wj9,m,Masjid Al Hasannah
+v9j,vfm,m,Masjid As Syuhada
+ulv,ve0,m,Masjid Annury
+f6e,yoi,u,
+efi,z2w,m,Masjid Al Ikhlas
+fc5,yjj,m,Masjid Al Haq
+kim,y9n,m,Masjid Istiqamah
+qzo,wmc,u,
+rhq,wk9,u,
+tbn,t0l,m,Masjid Al Khairat
+t0l,t36,m,Masjid Nurul Khairat
+xzj,smk,m,Masjid Al Rahman
+wrp,soi,m,Masjid Al Ikhlas
+w7o,snz,m,Masjid Nurul Falah
+vaa,sp8,m,Masjid Al Ikhlas
+t98,t9l,s,Mushola
+vtr,snk,m,Masjid Nurul Jihad
+or3,tuu,m,Masjid Al Munawwarah
+peb,ttu,u,
+q3p,tqq,u,
+qy4,tl5,m,Masjid Al Furqan
+kwj,w7n,u,
+li6,vvq,u,
+mze,v0u,m,Masjid Nurul Hasanah
+116a,tdi,m,Masjid Darul
+11od,t9x,u,
+12fv,wtq,m,Masjid Arrahman
+1218,wns,m,Masjid Al Istihsan
+120f,w92,m,Masjid Nurul Islam
+ow9,v2a,u,
+r1r,v7j,u,
+x91,xdg,u,
+ww7,xfb,u,
+vix,x22,u,
+11pu,x9c,m,Masjid Assyuhada
+11jy,wib,s,Mushola
+12f4,y0k,m,Masjid Baiturrahman
+12gj,ycy,s,Mushola Arrahman
+tlh,sz0,u,Mushaola Darussalam
+sco,wjr,u,
+srt,wmn,m,Masjid Al Ikhlas
+tbz,ugs,m,Masjid Al Hidayah

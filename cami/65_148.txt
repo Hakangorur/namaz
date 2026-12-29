@@ -1,0 +1,128 @@
+8f4,6ha,m,مسجید حکیماں||Hakeeman Mosque
+a9b,em,m,Masjid Station
+4sh,50b,m,Gujrat Station Masjid
+4tw,6ps,m,masjid aik minar wali
+4sq,6es,m,jamia masjid muhammadi
+52k,6lc,m,jamia masjid khayat ul nabi
+55g,6dj,m,jamia masjid safina ghosia
+5ec,6ln,m,masjid
+5f2,6i7,m,jamia masjid begum aurangzeb alamgir
+5cz,6i7,m,masjid jumlay shah
+57o,63v,m,jamia masjid gulzar e madina
+52x,5xq,m,jamia masjid aminia
+5dz,68s,m,jamia masjid ya rasool allah
+5hv,6nr,m,jamia masjid haji sahab
+5i6,6mk,m,jamia masjid haji din muhammad
+fbj,bn4,m,Mahmood Masjid
+21e,10ds,u,
+anl,en,u,
+1cg,12aj,m,Muhammadi Masjid
+4x6,57q,m,masjid bahare madina
+5i5,6mk,m,Jamia Masjid Haji Din Muhammad
+8lf,ii3,m,Jamia Masjid Thatha Musa
+5t7,6fw,m,Jamia Masjid Siddique Akbar
+5ij,6ik,m,Masjid Shahdoula Darbar
+5o5,6ta,m,Masjid Bilal
+63k,72i,u,Feezan e Madina
+5mb,6ps,m,Masjid Chah Kalkati Wali
+5mo,6mt,m,Masjid Bahar e Madina
+5p3,6yj,m,Masjid Manchrian
+4tt,6pr,m,Masjid Aik Minar Wali
+5vv,6vp,m,Masjid Gulzar e Gosia
+5yh,6x9,m,Masjid Anwar e Muhammadi
+4jr,7jt,m,Jamia Masjid Banth
+5hc,675,m,Jamia Masjid Bari Wali
+5du,68s,m,Jamia Masjid Ya Rasool-Allah
+58f,6dw,m,Jamia Masjid Kumhran
+55d,6dj,m,Jamia Masjid Safina Ghosia
+5cw,6i7,m,Masjid Jumlay Shah
+5f0,6i7,m,Jamia Masjid Begum Aurangzeb Alamgir
+5wa,69o,m,Jamia Masjid Chowk Pakistan
+5vk,6an,m,Masjid Moti Bazra
+52k,6lb,m,Jamia Masjid Khayat ul Nabi
+5mh,6gp,m,Jamia Masjid Sadiqia
+5q5,6gv,u,Al Jamia tul Ashrafia
+5om,6if,u,
+5t2,6qn,u,
+52t,5xq,m,Jamia Masjid Aminia
+57l,63v,m,Jamia Masjid Gulzar-e-Madina
+5e8,6ln,u,
+4sn,6es,m,Jamia Masjid Muhammadi
+6kq,63b,u,
+6e4,5hg,m,Jamia Masjid Jora
+5wx,5ra,m,Masjid Peer Walayat Sah
+4a3,5nk,m,مسجد بلال||Bilal Masjid
+4iq,5oq,m,Makki Masjid (Tableegi Markaz)
+34m,77w,m,Lateef Masjid
+3ic,72v,m,Jamia Masjid Munaza
+3g4,6z4,m,Jamia Masjid Jannat-ul-Firdos Kalra Khasa
+43h,6rq,m,Jamia Masjid Pak Fan
+3vh,6iw,m,مسجد بلال||Bilal Masjid
+3zi,6d5,m,Jamia Masjid Safina Ghosia
+48o,5w1,m,Masjid Green Town
+5c7,7is,m,Jamia Masjid Hassan Mujtaba
+5f4,74n,m,Noor Masjid
+5jr,6cy,m,امامیہ مسجد||Imamia Masjid
+5o3,6cx,m,Rounti Wali Masjid
+5wx,6hs,m,Jami Masjid Usman-e-Ghani
+64t,6xo,m,Jami Masjid Al Karam
+69s,6z1,m,Al Nabi Masjid
+6cu,6r2,m,Jamia Masjid Al-Karim
+6ay,6k4,m,Masjid Bait Al Salam
+68p,6d1,m,Masjid Noor e Madina
+703,6we,u,Markaz e Tableeghe Islami
+6qi,6uz,m,Masjid Deen e Muhammadi
+6jv,6ql,m,Jamia Masjid Taqwa
+6p0,74x,m,Shamim Rashid Masjid
+6dr,75f,m,Masjid Malik Chragh Din
+6ae,76c,m,Masjid Rizwan
+zix,k3e,m,Jamia Masjid Amgha
+qvt,5i6,m,Masjid Khaatam un Nabiyyeen
+r1p,5av,m,Jamia Masjid Khilaafat e Rashida
+qr0,5k1,m,Adnan Masjid Kotla Arab Ali Khan
+81q,bng,m,Masjid Fizan mandin
+4vg,66p,u,rimsharoad
+b1r,n1s,m,Jamia Masjid Marri Warraichan
+8h8,bg9,m,jamia masjid
+8fj,bh9,m,hajis masjid
+8f3,6hb,m,مسجید حکیماں||Hakeeman Mosque
+8na,5yd,u,
+88o,6ui,m,قصر ابو طالب||Qasr-e-Abu Talib
+a9b,el,m,
+4sg,50b,m,
+s7i,osy,m,Jamia Masjid Gulzar-e-Madina Potoyian
+alw,ceh,m,UOG Mosque
+5kp,59d,u,Eid gah
+6wr,3wp,u,
+hqi,k78,u,Darbar jindar sharif
+b50,3id,u,
+4u5,476,u,
+6j0,7fi,u,
+jn,122r,m,Masjid Al Furqan
+864,hui,m,Masjid Anwar-e-Madinah
+882,htj,m,Gharbi muhala Masjid
+871,i1n,m,New Masjid
+7rd,hq6,u,Madrisa
+8ha,hy1,u,Jinaz-e-gah
+8ff,hqh,u,Jinaz-e-Gah
+lj5,mdt,u,
+j6t,llz,m,Bazar wali masjid
+j8s,lpz,m,Mahajran wali masjid
+j4q,lgo,m,Adey wali masjid
+jhb,lke,m,jamia masjid Ghosia
+ju8,lpe,u,Darbar Shah Behram
+jdl,m1u,u,Darbar
+kof,mgt,u,Darbar Pir Kikri
+jdy,lno,m,bilal masjid
+j17,myf,u,
+iyb,m5i,u,
+5g0,6cd,m,Jamia Masjid Mistrian
+d2i,7v0,u,
+b3e,3jm,u,
+4vp,4jd,m,Madina Mosque
+5i0,6ny,m,Janaza Gah, Masjid Haji Sahib
+5j8,6j1,u,Shahdoula Darbar
+7b2,7ia,u,Quraan Kareem Mahal
+2ch,se1,m,Airport Masjid
+ck1,trq,m,
+al8,ey6,u,Eidgah

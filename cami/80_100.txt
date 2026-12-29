@@ -1,0 +1,48 @@
+11ns,fs9,u,Mir Mövsüm Ağa Ziyarətgahı
+xxn,crw,u,Qala Məscidi İcması
+xr9,d20,u,Kəmbərə Məscidi
+xv3,d3v,u,Balaverdi Məscidi
+xuw,cw4,u,Qala Cümə Məscidi
+ru2,5nc,u,Mir Mövsüm Ağa Gənclər Mərkəzi
+swn,6j3,u,Sahib-əz-Zaman Məscidi
+y2o,cm6,u,Tərəkəmə Məscidi
+rgh,imu,u,Əlibaba Piri
+z8i,5q1,u,Məşdi Kazım Məscidi
+102o,12v,u,Həzrəti Zeynəb Məscidi
+11rh,d9u,u,Cümə Məscidi \ Şüvələn
+11yc,av0,u,Tuba Şah Məscidi
+1244,bvv,u,Pir Həsən Məscidi
+11mk,fqd,u,Mir Mövsüm Ağa Məscidi
+11wc,ay1,u,Heydər Məscidi
+t2v,ml2,u,Zirə Məscidi
+s3y,mw0,u,Zirə Cümə Məscidi
+y1e,cnz,u,Məhəllə Məscidi
+wov,7xl,u,İmam Həsən məscidi
+w57,9am,u,Əbülfəz Abbas Məscidi
+zfg,451,u,Məscid / Aeroport
+zdp,ppe,u,Pirallahı Məscidi
+rlm,gg2,u,Məscid
+s8b,gbb,u,İmam Hüseyn Məscidi
+t1d,6mz,u,Məscid Qədim Qəbirstanlıq
+to9,1qd,u,Məscid
+xae,2jn,u,Heydər Məscidi
+yq0,7k5,u,İmam Rza məscidi
+z2v,5vj,u,Hacı Səlim Məscidi
+12ep,962,u,Qərib Pir Şağan
+si5,6vc,u,Qərib Ağa Ziyarətgahı
+srw,bjs,u,Türkan Bağlar Məscidi
+t1k,6na,u,
+s8a,gbm,u,
+rf4,ff4,u,Aləmşah Məscidi
+y14,coe,u,
+xv2,d3s,u,
+y8q,euw,u,Adil İbrahimli Məscidi
+11rf,da1,u,
+11w8,ay3,u,Heydər Məscidi
+wha,iim,u,İrfan Məscidi \ Zirə Südçülük
+wwm,k82,u,Məscid
+t1z,mko,u,
+11yc,av0,m,||Tuba-Shakha mosque
+1225,bw3,u,Pir Həsən
+rqe,5mb,u,Məscid
+zfq,452,m,

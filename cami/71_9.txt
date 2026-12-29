@@ -1,0 +1,185 @@
+h79,n6s,u,
+q38,qm5,u,
+i5n,36j,m,Mosquée Moussa Ibn Nousaïr;موسى بن نصير|موسى بن نصير
+uxt,unw,m,Mosquée Omar Ibn Abdelaziz
+ufv,uhx,m,Mosquée Abou Bakr Seddik
+11dk,syq,m,مسجد بلال ابن رباح
+11ct,tdn,m,مسجد عبد الحميد ابن باديس
+110a,t1e,m,مسجد النور
+sjg,v0d,u,
+sql,vkp,m,مسجد عبد الحميد بن باديس
+srl,vwc,u,
+nu0,pxt,u,
+10gp,e6c,u,
+10fe,cij,u,
+yy9,e33,u,
+zvs,aqf,u,
+108q,foc,u,
+yxc,fkt,u,
+122i,8qm,u,
+fox,3hz,m,مسجد ساحة الشهداء
+egx,l4k,m,مسجد طلحة بن عبيد الله
+d6z,t0g,m,مسجد الإمام مالك بن أنس
+un0,yl4,u,
+ub8,y37,u,
+u59,tok,u,
+wjs,uig,u,
+3gq,1114,u,
+fnk,252,m,الإمام البخاري
+bjv,20c,u,
+gc9,14n,u,
+hra,37a,m,مسجد النور
+fje,93x,u,
+ifk,22f,m,مسجد التوحيا
+g3d,1dw,m,
+e0x,3vg,m,
+hn4,1l0,m,
+hv5,20p,m,مسجد الشيخ الطاهر سرايش
+h7i,232,m,مسجد الإمام ورش
+i69,11l,m,
+gzj,20y,m,
+i7h,2ki,m,مسجد الزبير ابن العوام
+hsa,173,m,حسان بن النعمان
+q06,zka,u,
+o7q,mrm,u,
+g5t,123l,u,
+sjl,v0c,m,مسجد أبي بكر الصديق - الطبطابة
+sqr,vkk,u,
+thc,ugx,m,مسجد عقبة بن نافع
+v7p,vi8,m,مسجد مالك بن انس حي الصفية
+vfl,wi0,m,المسجد العتيق
+vvu,x9g,m,مسجد بلال بن رباح الشواثرة
+uqp,t3d,m,المسجد العتيق الشوادي
+umx,tb0,m,مسجد الدريمعات
+ue8,v1f,m,مسجد القرية
+vep,uei,m,
+v07,t5j,m,مسجد صهيب الرومي
+upn,tr3,m,Mosquée Ali Ibn Abi Taleb مسجد علي بن ابي طالب"
+uu0,u5n,m,Mohamed El Bachir El Ibrahimi Mosque
+vhe,utj,u,
+zdg,vut,u,
+zd9,vjf,u,
+116c,tl4,u,
+11e5,syr,u,
+eoi,kpg,m,مسجد الشهيد محمد العدوي
+es7,l3m,u,
+gk7,2zz,m,مسجد النصر
+fpv,3ac,m,مسجد مالك بن أنس||Mosque Malik ibn Anas
+g7k,3bh,m,مسجد أسامة
+i5n,36k,m,
+h6e,1rs,m,Mosquée Moussaâb Ibn Omaïr;مسجد مصعب بن عمير|مسجد مصعب بن عمير
+fty,2o6,m,مسجد أبو عبيدة بن الجراح الجزائر|مسجد أبو عبيدة بن الجراح
+g0v,291,m,Al-Hassan al-Basrî|الحسن البصري
+fct,4g1,m,Mosquée El Houda;مسجد الهدى|مسجد الهدى
+f46,3x4,m,مسجد السيدة خديجة بنت خويلد|السيدة خديجة بنت خويلد
+fm4,33k,m,مسجد الأنصار
+fge,3do,m,مسجد عثمان بن عفان
+ff9,3lb,u,
+ffk,3kv,m,مسجد عمر بن عبد العزيز
+gf1,24z,m,|مسجد خباب ابن الارت|Khabbab ibn al-Aratt
+fel,2rt,m,
+feo,2rb,u,المهاجرين
+12k0,6lh,u,
+10wr,t9r,u,
+bxf,fuq,m,سعد بن أبي وقاص
+ff0,44w,m,عمر بن الخطاب
+3z2,11fl,m,مسجد أبو بكر الصديق
+hfx,178,m,Mosquée Abou Hamed El Ghazali;مسجد أبو حامد الغزالي|مسجد أبو حامد الغزالي
+ijl,2me,m,Mosquée Malek Ben Nabi
+hju,dp,m,Mosquée Cheikh Ahmed Hamani; مسجد الشيخ أحمد حماني
+yyb,e34,m,
+zvp,aq5,m,
+y5z,g45,m,
+11v6,7na,m,
+fka,3xu,m,مسجد بلال بن رباح
+hvq,3pl,m,مسجد البشير الإبراهيمي
+hr0,37c,m,
+hlr,2vk,m,
+gmc,3kl,m,مسجد البدر
+fb0,4bl,m,بوهالي
+gyp,3ho,m,Mosquée Omar Ibn El Ass;مسجد عمر بن عاص|مسجد عمر بن عاص
+flk,3ve,m,Mosquée Sidi Boudjemline ; مسجد بوجملين|مسجد بوجملين
+hjq,3hl,u,
+lrb,3wr,u,
+n4d,3tt,u,
+iss,4nr,u,
+gty,1ia,m,
+ojs,m2m,m,
+gv0,3zy,u,Ibn Taymiyya;ابن تيمية|ابن تيمية
+fd9,3he,m,مسجد أبو بكر الصديق
+bjl,1zm,m,
+bk1,208,m,
+gc9,14w,m,مسجد صهيب الرومي
+f3k,576,m,Mosquée Sahnoun;مسجد سحنون|مسجد سحنون المالكي
+h9i,2mk,m,مسجد علي بن أبي طالب||Alī ibn Abī Ṭālib Mosque
+dce,fsk,m,
+bcq,9sv,m,
+agi,9h7,m,
+fji,93y,m,
+gfm,59r,m,
+ltw,ety,m,
+1nr,wmr,m,
+ftn,1qg,m,
+frf,639,m,
+l0l,jdr,m,
+ko0,kd1,m,
+7od,byi,m,مسجد عقبة بن نافع
+3mb,ggp,m,مسجد احديدان
+xjf,j3h,m,
+vr4,n0a,m,
+xj2,i96,m,مسجد عمر بن الخطاب
+xvs,mld,m,
+yym,msr,m,
+zvq,j3l,m,
+xo2,kgr,m,
+wup,kn1,m,مسجد عمر بن عبد العزيز
+wu6,j72,m,
+lvp,vzn,m,
+dhn,a8t,m,
+9qs,gwh,m,مسجد عمرو بن العاص
+c26,1122,m,
+b6v,12hc,m,مسجد عثمان بن عفان
+9wc,gxq,m,
+jo,11qp,m,
+h9o,366,m,
+ffq,4u1,m,Mosquée Essahaba;مسجد الصحابة|مسجد الصحابة
+eg4,ltw,m,
+iev,j5j,m,
+bma,h7z,m,أبو بكر الصديق
+gfb,2je,m,
+d8l,t3j,m,
+dkd,rrk,m,مسجد ابي بكر الصديق
+du4,t12,m,مسجد الانصار
+dej,smv,m,مسجد الإمام القرطبي
+da9,tmx,m,مسجد عبد الحميد بن باديس
+9gr,pjg,m,
+a2k,oeg,m,
+11e7,gkx,m,
+sxe,494,m,
+fyk,3u9,m,Mosquée Othman Ibn Affan;مسجد عثمان بن عفان|مسجد عثمان بن عفان
+fuj,3r0,m,Mosquée Hamza; مسجد حمزة|مسجد حمزة بن عبد المطلب
+wj9,aht,m,
+tcv,8w0,m,
+egq,o5o,m,
+c90,w3g,m,مسجد الرحمة
+4zx,118j,m,
+36v,10jd,m,مسجد الشيخ مبارك الميلي
+6yr,daz,m,
+6im,hak,m,
+kzb,wt7,m,
+h07,vbu,m,
+8za,v9,m,
+11v7,5i7,m,
+f7r,4uh,m,Mosquée El Qods;مسجد القدس|مسجد القدس
+e86,6ew,m,
+ek5,in5,m,مسجد البشير الإبراهيمي
+eeo,mfq,m,مسجد الإمام مالك بن أنس
+g7l,3ke,m,مسجد حفصة ام المؤمنين
+dw6,pgp,m,مسجد الشهداء
+wfs,jqg,m,
+wo5,j74,m,
+yed,jws,m,
+g4i,1o9,m,
+ckn,vzm,m,
+yuu,b18,m,
+z7l,4wz,m,

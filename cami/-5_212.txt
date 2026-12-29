@@ -1,0 +1,85 @@
+uhn,8m6,m,Masjid Gabek
+vfh,7zc,m,Masjid At-Tauhid
+doa,fhg,m,Masjid Belilik
+5om,1m2,m,Masjid Desa Munggu
+8t1,3gy,m,Masjid Istiqomah Lampur
+95c,3n4,m,Masjid Desa Lampur
+pez,6nf,m,Masjid Pedindang
+os8,62f,m,Masjid Terak
+ubs,9ao,m,Masjid Al Husna Pasir Garam
+qnc,6yk,m,Masjid Nur Kartini
+t4j,7ig,m,
+tj3,86y,m,Masjid Bukit Lama
+w2r,8h6,m,Masjid Ar-Roudhoh Graha Loka
+t95,8ty,m,Masjid Agung Qubah Timah
+s3j,9md,m,Masjid Al Khosyiun
+un5,6og,m,Masjid Al-Mizan
+suv,7x6,s,Mushola Baitul Marhamah
+r69,98p,m,Masjid Al Hikmah
+pqd,eaj,m,Masjid Al Muhajirin Desa Batu Belubang
+u0y,9bd,u,Masjdi Baitul Ghofur
+rh,vkn,m,Masjid Jamik Koba
+sw,vru,m,
+13i,u9q,m,
+1ry,tiw,m,Masjid Arung Dalam
+16t,v4i,m,Masjid Berok
+rmh,ah9,m,Masjid Bukit Intan Asri
+us8,9vu,m,Masjid Pangkal Balam
+tu0,8r2,m,Masjid Al-Yusro
+pqf,ajc,m,Masjid Soeprapti Soeprapto
+pq4,aj6,u,
+rgo,8z4,u,
+sl1,8mu,m,Masjid Jamik Pangkalpinang
+t18,87n,s,Musholla
+tiw,771,m,Masjid Bukit Merapin
+tbk,7g9,u,
+tbg,7gc,u,
+u3s,6zb,m,
+s73,69q,u,
+s4s,546,u,
+udj,55h,u,
+uaf,5jg,m,Masjid Raya Pangkalpinang
+tx6,63d,u,
+u3j,5qv,u,
+s8g,973,u,
+qn7,6ys,u,
+sxe,8se,u,
+scq,8i3,s,Mushola SMP Negeri 1 Pangkalpinang
+s7r,892,m,Masjid Permuthi
+suh,8de,m,Masjid H. Bakri
+vxh,8mk,u,
+w2r,8h6,m,Masjid Ar-Roudhoh Graha Loka
+2hy,re6,m,Mesjid Nurul Huda
+3aa,q3n,m,Mesjid At-Taqwa
+sxg,7ns,m,Masjid Arrahman
+s63,77b,m,Masjid Bumi Syahadah
+s53,70h,m,Masjid MAN 1 Pangkalpinang
+sbt,7m9,s,Musholla Al-Rahmatullah
+s6b,7dt,s,Mushola SMP Negeri 5 Pangkalpinang
+rzq,77h,m,Masjid Al-Karomah
+s45,6x4,m,Masjid Al-Aamin
+rpp,7kx,m,Masjid Al-Hasanah
+rpt,7ul,m,Masjid Baitul Ma'ruf
+sf0,83g,m,Masjid Al Munawarah
+sf3,86f,m,Masjid Baitul Haqq
+siz,8au,m,Masjid Al-Aziz
+rtq,8eb,m,Masjid Baiturrahmah
+sbv,8dg,m,Masjid Al-Badar
+rui,7xx,m,Masjid Arsani
+s12,85i,m,Masjid Al-Huda
+rgo,8hn,m,Masjid Al-Ikhlas
+r8k,7cj,m,Masjid Salsabila
+rng,855,s,Musholla Al-Amanah
+rrg,76e,s,Mushola SMA Negeri 3 Pangkalpinang
+ryf,7lf,m,Masjid Al-Mustaqim
+rbc,7gm,m,Masjid Attaqwa
+r65,817,m,Masjid Al-Qalam
+rcm,755,u,
+sh5,8ey,m,Masjid penang
+s2s,8yx,m,Masjid Assa'adah
+sb9,7zu,m,Masjid Al Qomarul Anwar
+s8k,7b2,m,Masjid Silaturahmi
+t3q,8cr,u,
+qsb,9am,s,Musholla An-Nur
+tpl,6p2,m,Masjid AL Hidayah
+tvv,7ym,m,

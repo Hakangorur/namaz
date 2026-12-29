@@ -1,0 +1,25 @@
+dcm,ws5,u,
+ixo,6zr,m,Masjid Ar Rahman
+d0s,w7t,u,
+mgs,12c8,m,Masjid Ubudiyah
+nf6,10w7,m,Masjid Uswatun Hasanah
+11uh,9ov,u,
+11c2,an8,m,Masjid At-Taqwa Sei Rampah
+1136,ase,u,
+t1h,cu8,m,Masjid Al Ihsan Wannajah
+rbn,ctd,m,Masjid Raya Kota Tebingtinggi
+bro,7k8,m,
+pet,ktd,m,
+pi8,kv7,m,
+g3e,tki,m,
+fr9,tqj,m,
+ocx,cf9,m,Masjid Al-Haq
+pez,cc5,m,Masjid Raya Nur Addin
+647,qdp,m,
+nf3,10w3,u,
+mgs,12c7,u,
+m2o,sg0,u,
+oi6,l2u,m,
+mkw,s8f,u,
+d0v,w7s,m,Masjid raya Lima Puluh
+dck,ws5,m,Masjid Al-Ikhlas

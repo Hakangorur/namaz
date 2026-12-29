@@ -1,0 +1,25 @@
+nq4,kgy,m,Al-Madina Masjid
+oaq,k3g,m,Masjid Al-Karam
+7xz,1d0,m,Bait-ur-Rahman Mosque
+i9i,8wu,u,
+mme,kuh,m,Faizan E Madinah Baltimore
+2ic,3vh,u,First Hijrah Foundation
+nez,jft,u,Islamic Society of Baltimore
+nad,r4x,m,Masjid Ad Da'wah Ilat Tawheed
+yvp,qn9,m,Islamic Society of Northern Baltimore
+u42,z9m,u,Imam Mahdi Islamic Education Center of Baltimore
+o0b,10bz,m,Masjid Bait-us-Samad
+qoo,h29,u,Randallstown Islamic Center
+m20,iw1,m,Masjid Fatima
+qod,xlo,u,Dahira Touba-Baltimore
+qmm,u3p,u,Jamaat al-Muslimeen
+i92,u2p,m,Masjid Bilal
+ml2,tbn,m,Masjid Us Salaam
+nja,sb3,m,Masjid Ul-Haqq
+nx3,rtz,m,Masjid as-Saffat
+m0l,rs3,m,Masjid Bait Allah
+p20,pa9,u,Hasbuna Allahu Islamic Center
+psv,nn0,m,Gwynn Oak Islamic Community
+p83,ogz,m,Muhammad Mosque Number Six
+67u,999,u,Islamic Community Center of Laurel
+8dt,4a9,m,Idara Jaferia Islamic Center

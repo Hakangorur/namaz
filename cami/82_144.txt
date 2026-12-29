@@ -1,0 +1,42 @@
+77b,x3,u,
+qx,4dt,m,Qirgʻizboy oʻgʻli Egamberdi jome' masjidi
+9w8,9a4,m,Xoʻja Said jome' masjidi
+4jp,1w9,m,Sottiboy xalfa jome' masjidi
+3zz,1jg,m,Nurmuxammad buva jome' masjidi
+4wz,29b,m,Qayqi qishlog'i yangi masjidi
+1qb,87y,m,Muxammad Zarif jome' masjidi
+1vr,93t,u,
+1wh,73x,m,Abdulxamid xoji Abduraxmon oʻgʻli jome' masjidi
+2g2,11g0,u,Медресе
+dv4,dqr,u,
+3pz,o3m,u,
+1106,n29,u,
+10v1,mvz,u,Намазкана
+a0a,74w,m,Buzrukxoʻja eshon jome' masjidi
+36a,qza,m,Otaqoʻzi ota jome' masjidi
+3cf,qgi,m,Immatali xoji jome' masjidi
+f8o,dmy,u,
+2ea,11dn,u,
+3ud,11iw,m,Ас-Салям
+ewy,dvq,u,
+f8o,dmy,m,Центральный мечеть
+6dt,7n,u,
+fbn,da5,m,Микрорайон мечеть
+fqg,dvn,m,Поселка мечеть
+e5h,e0e,m,мечеть
+es7,dca,u,Ыхлас мечит
+cr2,dxb,u,
+d79,ehv,u,
+1uo,10ol,u,
+287,10eb,u,
+283,10fd,u,
+26t,10ly,u,
+2mw,1040,u,
+2uo,11p8,m,мечеть ломоносова
+2i3,128i,u,
+3fk,10mz,u,
+307,y8s,u,
+jdo,zhc,m,
+dv7,dqw,u,
+2r6,109n,m,Абдыраим Ажы
+93h,5ol,m,Saidxon eshon jome' masjidi

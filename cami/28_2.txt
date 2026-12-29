@@ -1,0 +1,24 @@
+g6g,z1j,m,Grand Mosquée de Bagdad
+for,zn3,m,Grande Mosquée Tillabéri Quartier Madina
+eml,11r7,m,Grande Mosquée Tadresse
+g7h,zha,m,Mosquee HILAL AL KHAIR
+dzx,11lb,m,Mosquée de Daïkaïna Bella
+fp9,ysd,m,Mosquée Agence Zam-Zam
+gjb,zel,m,Mosquée Kabia
+fn0,z2g,m,Mosquée de Ahlu Sunna Wal Djama
+fyu,z51,m,Mosquée de Bagadad
+gah,z7x,m,Mosquée de Kabia
+ey0,109o,u,
+fee,10bc,u,
+fk3,101a,u,
+fkq,z0g,u,
+fnf,z03,u,
+fok,yzc,u,
+g4g,zbd,u,
+g7t,zaq,u,
+gjq,z6x,u,
+gwm,ymv,u,
+gcn,ynu,u,
+gwl,ymw,m,
+fk4,101b,m,
+fos,zn4,m,

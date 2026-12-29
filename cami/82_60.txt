@@ -1,0 +1,102 @@
+72d,y7w,m,
+70m,yyl,m,
+63q,z9e,m,
+4nf,y6k,m,
+3bk,ibw,m,Kanatlar Camii
+1xz,9im,m,Yusufça Cami
+484,7eb,m,
+7hq,6jb,m,Omurcalı Cami
+v9,dxf,m,Döngelli Karaaliler Camii
+e7n,m5v,m,Hamidiye Camii
+30g,nfz,m,
+26m,c0o,m,
+5ha,c29,m,Yeni Cami
+760,eu9,m,
+6l9,6gv,m,Safalı Köyü Cami
+8ex,7v0,m,
+32y,59v,m,
+3b1,4dx,m,
+3ko,dbq,m,
+3d6,d39,m,
+3ec,f6h,m,Lokmanlı Köyü Camii
+5ne,dd1,m,
+136,l3o,m,
+19b,k0n,m,
+1w7,hkc,m,
+4za,nxs,m,
+3uq,p32,m,
+2ma,iw2,m,
+ema,pfe,m,Dikili Camii
+a86,1ld,s,Mescit
+dz8,r0p,m,Babalı Köyü Merkez Camii
+dga,o68,m,Ketenönü Cami
+d0u,mwu,m,Fettah Kışla Camii
+cd1,i7d,m,
+l7,f7q,m,Mancarlar Cami
+1gq,wia,m,
+263,y31,m,
+54o,bf9,m,Kandıra Sanayi Camii
+581,a35,m,
+1hp,a79,u,
+5i1,bog,m,Şefik Cami
+5fz,be8,m,
+52f,caq,m,Kandıra Yeşil Cami
+5q3,bg0,m,Zafer Cami
+4ja,uh,m,
+2od,niy,m,
+2fx,npy,m,
+7q2,xj5,m,
+83w,ucj,m,
+8bz,v7o,m,
+a4k,ssd,m,
+1pa,5th,m,Sarnıçlar Cami
+5c3,zhw,m,
+5ep,bl1,m,Çarşı Cami
+5wt,aa6,m,
+l2,w02,m,
+9pa,rn,m,Bağırganlı Camii
+7md,3uv,m,Hacımazlı Cami
+5k4,1oa,m,
+6c5,11u,m,
+5jz,2lr,m,Merkez Erikli Cami
+8i4,4vw,m,
+aif,7go,m,
+2hy,bfh,m,
+8k5,gnh,m,
+cpd,jfd,m,Kefken Yaylapınarı Cami
+ck0,lqn,m,Akçabeyli Potlar Cami
+2tl,wdy,m,
+4a0,v5y,m,
+51s,vw9,m,
+362,ztp,m,
+3v2,zmd,m,
+3pb,y8q,m,
+3rm,wws,m,
+4g5,smu,m,
+4jj,11pd,m,
+np,8ap,m,
+ka,gx5,m,
+vq,ot2,m,
+21c,nu3,m,
+2at,o4q,m,
+5qg,t1o,m,
+8b4,10r6,m,
+9r8,hx9,m,Kurtyeri Camii
+9qz,ihs,m,Duraklı Kurtyeri Camii
+2uk,n22,m,
+2gb,n5m,m,
+22i,nj7,m,
+2m0,p2t,m,
+353,rlj,m,
+3dv,sdg,m,
+3yv,rxw,m,
+6mp,va6,m,
+9zm,10uq,m,
+8ua,r4s,m,
+9c0,sl3,m,
+8eg,olc,m,
+5lh,mgg,m,Şeyh Muslihiddin Camii
+5ge,kto,m,
+5u6,jqm,m,
+79h,i8z,m,
+d1u,hiz,m,Kefken Camii

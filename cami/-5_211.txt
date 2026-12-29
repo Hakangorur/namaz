@@ -1,0 +1,11 @@
+z0c,mar,m,Masjid Desa Saing
+xk2,jz3,m,Masjid Kotawaringin
+v5w,iay,m,Masjid Sungai 2
+udp,fub,m,Masjid Desa Dam 3
+v09,cxz,m,Masjid Al Anshar Tempilang
+9xy,o4e,m,Masjid Tj. Tedung
+75k,ygu,s,Surau Pangkal Raya
+7ci,y47,m,Masjid Dusun Pangkal Raya
+vro,cwc,u,Al-Hidayah
+u3t,cmr,m,Masjid Jami' Tempilang
+txy,12ek,m,Masjid Mendo Barat

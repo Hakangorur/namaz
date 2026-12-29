@@ -1,0 +1,106 @@
+nzr,ape,m,ጃሚእ መስጊድ አሱሱም በሪ / مسجد الجامع باب الفتح / Jami Mosque Assum Bari|مسجد الجامع باب الفتح|Jami Mosque Assum Bari
+o0t,at5,m,Amir Abdullahi Mesgid / አሚር አብዱላሂ መስጊድ|مسجد الأمير عبد الله|Amir Abdullahi Mosque
+nql,azw,u,
+nqt,ayl,u,
+ogw,ag3,m,Abdi Abas Mosque
+nvb,b4j,m,Aw Gojam Mosque
+nwt,b0g,m,Aw Abdal Mosque
+o3f,aqd,m,Abida Mosque
+nrv,a5y,m,Aw Meshed Mosque
+nwo,a85,m,Ali Arab Mosque
+o12,at7,m,Amer Uga Mosque
+o02,abu,m,Aomer Mosque
+o37,8a4,m,Masjiida Haajii Tuuree / ሐጂ ቱሬ መስጂድ||Haji Ture Mosque
+o0n,ajj,m,Au Faris Mosque
+nm2,aqv,m,Auabedesh Mosque
+nqs,agn,m,Auachal Mosque
+o1t,adx,m,Aubaker Mosque
+nxd,a9z,m,Aucharif Heiderus Mosque
+nqz,aku,m,Augidal Mosque
+nqs,anj,m,Ausud Mosque
+nz8,avc,m,Auwaliwosa Mosque
+o0d,aa5,m,Auyusuf Mosque
+nv9,a9i,m,Babali Mosque
+nz8,au6,m,Dini Gobena Mosque
+nsq,amw,m,Eqyptian Mosque|المسجد المصري
+o2c,aih,m,Ibrahim Bini Adam Mosque
+nvr,ao1,m,Italian Mosque|المسجد الإيطالي
+nts,aum,m,Jebertie Ismael Mosque
+nzk,af9,m,Khazir Abogn Mosque
+ny5,a24,m,Qurabe-Limay Mosque
+o0t,ado,m,Merkas Mosque
+ntz,aqn,m,Mufaridge ibrahim Mosque
+o2g,aun,m,Shaish Toa Mosque (check)
+o2t,as6,m,Shaish Toa Mosque
+nqa,avq,m,Sufi Mosque|مسجد الصوفية
+o23,b0k,m,Tokoar Mosque
+nuy,adu,u,
+o24,abv,u,
+o31,aos,u,
+nwj,al3,m,Yonit Faradin Mosque
+nsk,ajc,u,
+nv5,aun,m,Awunguday Mosque
+nw2,af4,m,ሰላም ቤላ መስጊድ አስዲን በሪ / مسجد سلام بيلا باب النصر|مسجد سلام بيلا باب النصر|Salam Bela Mosque Asdin Gate
+nl8,ann,u,
+nml,ao5,u,
+nne,aqz,u,
+nnq,am8,u,
+nnz,aul,u,
+nou,al4,u,
+npf,ark,u,
+npp,ap5,u,
+npw,asv,u,
+npx,ajx,u,
+nr8,aqm,u,
+nrl,ar4,u,
+nro,ayr,u,
+nru,alo,u,
+nrx,ase,u,
+ns4,ax0,u,
+ns9,aum,u,
+nsh,avy,u,
+nsq,asd,u,
+nsr,aoq,m,Sheikh Mohammed Yonis Mosque
+nt6,aip,u,
+nts,aki,u,
+nu2,asb,m,ከቢር ሚንሀጅ ( ሼኽ አባስ ) መስጊድ አርጎበ በሪ|مسجد كبير منهاج (شيخ عباس) باب الرحمة|Kebir Minhaj (Sheikh Abbas) Mosque Argobba Gate
+nu7,azf,u,
+nuj,awe,m,Sheikh Ahmed Wazir Mosque
+nv1,aqu,u,
+nvh,ati,u,
+nvj,ai5,u,
+nvn,asg,u,
+nvv,apc,u,
+nw0,ayp,u,
+nwn,acs,u,
+nwu,avx,u,
+nwu,abs,u,
+nwv,asc,m,Aw Faris Mosque
+nxj,aww,u,
+nxo,ad5,u,
+nyi,abv,u,
+nyo,aa9,u,
+nyt,a8e,u,
+nz6,a7a,u,
+o0j,alw,m,Emir Nur Mosque
+o0q,a8k,u,
+o20,ap0,u,
+o21,a9h,u,
+o2e,a7c,u,
+o2p,al1,u,
+o2r,anj,u,
+o3u,a8c,u,
+o3y,asd,u,
+rct,4il,u,
+ro2,3y5,u,
+s6f,31n,u,
+rps,ubq,u,masgid Awou
+rxl,u5o,m,shekh mussa mosque
+roe,ueg,m,Noor Mosque
+qna,v9n,m,Aqsa MOSQUE
+rui,u8p,u,masgida awo
+lzc,xvi,m,harla mosque
+muw,xtr,m,owdal mosque
+r3z,vir,m,Abdumalik mosque
+rfz,u8a,u,masgida
+hdh,psr,u,

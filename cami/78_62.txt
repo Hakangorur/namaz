@@ -1,0 +1,69 @@
+1nh,fah,m,Ağılcık Köy Camii
+5l9,gpc,m,Türkmenakören Köy Camii
+6cq,b49,m,Yarımca Köy Camii
+jbe,utv,m,
+tep,2bu,m,
+t4a,2xh,m,
+t6e,3km,m,
+t9c,3fa,m,
+hhb,eve,m,
+tet,126e,m,
+57,gat,m,Yavuz Köy Camii
+9ob,44e,m,
+9ag,45g,m,
+b52,48a,m,
+d0v,5gy,m,
+8rl,8sp,m,
+dgc,5e0,m,
+f8f,9v3,m,
+npf,651,m,
+tox,f5e,m,
+mp0,crt,m,
+lta,gt6,m,
+jo0,i0d,m,
+jnh,jtr,m,
+jes,kcd,m,
+f4w,n7j,m,
+cbr,pka,m,
+ag4,vaa,m,
+bad,10qg,m,
+ftq,y5w,m,
+f6z,uhv,m,
+fpi,q5n,m,
+bgi,exk,m,
+7b9,czy,m,
+341,44q,m,
+1v3,25k,m,
+269,fp,m,
+2qy,cev,m,Bilali Habeşi Camii
+4bx,6ch,m,Yeni Cami
+1bb,ba4,m,Eski Kaçerli Camii
+1bf,bpi,m,Yenidoğan Camii
+11f,c3z,m,Emirbaba Cami
+pu,bjc,m,İmam Hatip Cami
+1dr,aw5,m,Azizye Cami
+30y,bmz,m,Toki Cami
+1yi,bob,m,İncilik Melek Cami
+1l5,bm8,m,İncili Cami
+1ev,bi7,m,Çarşı Cami
+14k,a15,m,Aydın Camii
+2ak,cjt,m,Sanayi Cami
+1yd,c5l,m,Yıldıztepe Cami
+1fv,csr,m,Fatih Cami
+1yo,crn,m,Ak Camii
+1iq,bac,m,Cumhuriyet Mahallesi Camii
+1kz,c5h,m,Yeni Mah. Cami
+ssu,2sl,m,
+ss5,3f8,m,
+4n4,66s,m,Eski Camii
+tpl,3ee,m,
+tv4,2ic,m,
+5zx,4oe,m,
+3pe,7kf,m,
+2d6,al3,m,
+790,11v,m,
+7z4,zs,m,
+54p,c8x,m,Karaağaç Köy Camii
+gm4,lnt,m,
+1ut,d6f,m,Akşemsettin Camii
+11sb,8z8,m,

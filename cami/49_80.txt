@@ -1,0 +1,4 @@
+jsr,luf,m,Mosque
+jkt,l7c,m,Mosque
+ikl,dna,m,Mosque
+fbn,7i8,m,Mosque

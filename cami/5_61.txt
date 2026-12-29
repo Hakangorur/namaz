@@ -1,0 +1,21 @@
+ytm,xat,m,Arafat Etoleni Mosque
+ytm,xat,u,
+fem,rdj,m,Adraka Mosque
+msb,tqh,m,Pelele Mosque
+3e7,t05,m,Nuru Mosque Pakia
+7qk,twr,m,Warr Mosque 2
+7pr,tpr,u,Hajji Hamis
+7pc,u25,m,Masjid Fauz
+7ko,tsa,m,Zaharaa Mosque
+7kx,u0o,u,Sena Foundation
+1x1,zow,m,Takes Mosque
+1it,vkl,m,Cana Mosque
+bb4,q26,m,Aligu Mosque
+5jp,xbi,m,Anyola Mosque
+9er,wpd,m,Ukuru Munawara Mosque
+ddd,wrk,m,Masjid Sultan's
+2qz,oyl,m,Menses Mosque
+673,oiv,m,Masjid Fazal Dad Khan
+4zl,12il,m,Yil Mosque
+22r,qtr,u,Kigezi
+11z8,x0t,m,

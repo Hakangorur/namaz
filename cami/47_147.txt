@@ -1,0 +1,3 @@
+cpx,1221,m,Jumma Masjid
+4wd,ili,u,Gafur Basti, Simalwara
+cpz,1225,u,

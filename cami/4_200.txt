@@ -1,0 +1,12 @@
+5nl,5iw,m,Masjid Nurul Ikhsan
+5wi,5tm,m,Masjid
+5tf,54l,m,Masjid
+6dd,5of,m,Masjid
+6lm,6ef,m,Masjid
+50e,6q6,m,Masjid
+6g8,759,m,Masjid
+66o,7mf,m,Masjid
+5ye,5iv,m,Masjid Jami' Nurul Iman Lohsari
+4ac,au3,m,Masjid Agung
+1000,q43,s,Surau Taqwa
+107b,px8,m,Masjid An-Nur

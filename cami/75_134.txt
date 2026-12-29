@@ -1,0 +1,21 @@
+dj2,66j,m,ISO AT-TERMIZIY jom`e masjidi|مسجد كاتدرائية إيسو الترمذي|Cathedral Mosque ISO AT-TIRMIZI
+czp,1xs,m,SHEROBOD jom`e masjidi|مسجد الكاتدرائية سايراب|Cathedral Mosque SHERABAD
+o7,1t0,m,NAZARIY jom`e masjidi||Cathedral Mosque NAZARI
+1dz,w92,m,ISLOMOBOD jom`e masjidi||Cathedral mosque ISLAMABAD
+gqf,12jo,m,QULXO'JA AXMAD YASSAVIY jom`e masjidi||Cathedral mosque KULKHOZHA AHMAD YASSAVY
+2ra,10gb,m,TO'RAXON O'G'LI AXMADJON jom`e masjidi||Cathedral mosque TURAKHON UGLI AKHMADJON
+77t,zkg,m,OQ QO'RG'ON jom`e masjidi||Cathedral mosque OK KURGAN
+5mk,yo2,m,HAYITOBOD jom`e masjidi||Cathedral mosque KHAYITABAD
+5d,wti,m,XO'JA ABDUL VARROQ AT-TERMIZIY jom`e masjidi||Cathedral mosque KHODJA ABDUL VARROKH AT-TERMIZIY
+czy,ian,m,CHILGIZ OTA jom`e masjidi||Cathedral Mosque CHILGIZ ATA
+rbu,t3b,m,SAID MUXAMMAD jom`e masjidi||Cathedral Mosque SAID MUHAMMAD
+ire,kg9,m,ESHMAMAT O'G'LI QUVOQDIQ jom`e masjidi||Cathedral Mosque EASHMAT UGLI KUVONDIK
+i0w,om0,m,ESHONU FAYZULLOXON jom`e masjidi||Cathedral Mosque ESHONU FAYZULLAHON
+i13,ts5,m,MULLA OSTONAQUL jom`e masjidi||Cathedral Mosque MULLA OSTONAKUL
+6hj,ec7,m,TAKIYA OTA jom`e masjidi||Cathedral Mosque TAKIYA ATA
+2n3,jny,m,XOMKON jom`e masjidi||Cathedral Mosque KHOMKON
+7k7,kzw,m,SAI`D IBN ABU BAQQOS jom`e masjidi||Cathedral Mosque SAID IBN ABU VAKKAS
+dm1,67i,m,jom'e masjid
+cej,5ge,m,ABDUVAID XOJI jom`e masjidi||Cathedral Mosque ABDUVAID KHOZHI
+1ee,w91,m,
+dwa,isp,u,Chizgal ota ziyoratgohi

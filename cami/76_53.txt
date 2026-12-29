@@ -1,0 +1,74 @@
+sm9,r9a,m,Çamlıçay Cami
+p2s,a16,s,Mimarlık mescidi
+oz1,aaz,m,Biyoloji Fakültesi Mescidi||Biology Faculty Mosque
+obv,amf,s,İnovasyon Mescidi
+of1,ala,s,Hazırlık Mescidi
+oj8,amh,s,Kimya Mescidi
+ol0,b1f,s,Rektörlük Mescidi
+ofw,aru,s,Makina Mescidi
+ot6,kqu,m,Hacı Turhan Kapan Cami
+gj5,nq4,u,
+gcw,nm7,u,
+ryf,sv2,m,Atiye-Ali Çiçek Cami
+rnc,u57,m,Aşağı Çarşı Camii
+j15,qci,m,Ulamış Camii
+fbf,q6s,m,Güdük Minare Cami
+fff,qhg,m,Turabiye Camii
+g5h,pjh,m,
+qcf,ss8,m,Yelki Aşağı Cami
+jy9,nmy,m,
+kwi,v92,m,
+rjr,txn,m,Yukarı Çarşı Merkez Cami
+fd5,107z,m,Eski Orhanlı Camii
+o6o,rvm,m,Kadri Kalkan Cami
+tig,wa8,m,Güler Cami
+pis,uk0,m,Küçükkaya Camii
+t4p,u89,m,Yalı Cami
+q9t,swp,m,Yelki Yukarı Cami
+pej,j80,m,Emine-İsmail Mümin Cami
+t3m,tjt,m,Murat Eroğlu Camii
+ujr,12kh,m,Şehitlik Cami
+p2a,jiy,m,
+oqs,km8,m,
+ot7,k4v,m,Hamidiye Üzümcü Cami
+ov9,kzd,m,
+oqh,atp,s,Kütüphane Mescidi
+ovb,kl0,m,Tatar Cami
+ovk,kot,m,
+ez1,pz9,m,
+f5w,q1e,m,Seferihisar Ulu Cami
+ktg,w8w,m,
+eyl,m0c,m,Sığacık Camii
+jti,i0j,m,
+1259,yvn,m,Cami
+s5z,fz1,m,Cami
+rba,n4p,m,Yüce Sahil Camii
+svy,sux,m,Hacı Yeniler Cami
+ofd,wrn,m,Payamlı Mahallesi Camii
+scy,q42,m,
+sf0,pro,m,
+udr,j46,m,Cami
+pkw,k7f,m,Rüstem Paşa Camii
+ozf,66e,m,
+p04,g5w,m,Torasan Mahallesi Camii
+lgc,inl,m,
+5um,11i2,m,Hacı Sadık Camii
+63f,zcn,m,Cami
+5tx,x7w,m,Cami
+4wf,uhh,m,Soner Camii
+mw3,qny,m,
+lwt,y8e,m,
+lnh,103k,m,
+t9d,9v0,m,Gülbahçe karapınar camii
+npk,eq4,m,
+o43,fwi,m,
+11w4,v0s,m,
+l9t,ntc,m,
+6nr,se3,m,Doğanbey Cami
+nxj,zct,m,
+dzn,pwv,m,
+ih5,bc,m,
+qft,43a,m,
+cj4,p75,m,
+wze,6fp,m,Balıkova Camii
+pnq,b67,m,Gülbahçe Camii

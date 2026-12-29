@@ -1,0 +1,30 @@
+10n1,zzc,u,
+r5d,1042,m,მეჩეთი (Mosque)||Mosque
+uym,2hx,m,მეჩეთი||Mosque
+n4w,lut,u,
+tp2,zg2,u,
+ujf,v2y,u,
+lpu,mu7,u,
+i9d,l0v,u,
+10ms,fee,u,მეჩეთი
+p5y,n1z,u,
+sij,qpk,u,
+wec,nx7,u,
+svp,qam,m,Mosque
+sgu,woh,u,
+rbp,rxv,u,
+uxj,p14,u,
+zdi,r0b,m,მეჩეთი||Mosque
+ydf,uix,u,
+pg1,v56,u,
+xos,krs,u,
+10q2,i7w,u,
+12eb,8qi,m,მეჩეთი||Mosque
+iwo,ltd,m,ჰაჯი ველის მეჩეთი||Haji Veli Mosque
+iq1,mzj,m,მუჰამედ მუსტაფას მეჩეთი||Muhammad Mustafa Mosque
+uxk,p15,m,
+11ag,l20,m,იმამ ჰასანის მეჩეთი||Imam Hassan Mosque
+zsl,okb,m,იმამ-ალის მეჩეთი||Imam Ali Mosque
+ztk,p2g,m,იმამ ჰუსეინის მეჩეთი||Imam Hussein Mosque
+zkj,oem,m,||Mosque of the Sayyids
+qit,pen,m,

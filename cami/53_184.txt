@@ -1,0 +1,3 @@
+449,fcn,m,Sahinagar Mosque
+40w,fd1,m,Sahinagar Jaame Masjid
+41q,fdg,m,Bulbulnagar mosque

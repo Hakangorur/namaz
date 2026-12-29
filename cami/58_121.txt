@@ -1,0 +1,139 @@
+75a,n7v,u,
+60h,mky,u,
+7u8,r6g,u,
+i8q,idb,m,مسجد بین راهی
+ibd,hhj,u,
+pxz,l4k,u,
+px9,lkt,u,
+qky,dsc,u,
+y29,1b5,u,
+sx2,33f,u,
+vkw,303,u,
+srw,sb,u,
+x4l,1cd,u,
+z9k,2hr,u,
+xa1,4jt,u,
+wiq,6w0,u,
+ynn,h0n,u,
+y0t,mjt,u,
+k4m,lx2,u,
+fhr,g1y,u,
+i62,hii,u,
+njy,10l2,u,
+i62,115i,u,
+imk,11ek,u,
+hhs,1261,u,
+gn6,11lm,u,
+73t,124a,u,
+hdq,mcp,m,مسجد النبی روستای سم سام
+n3r,iuf,u,
+qls,hj9,u,
+nv2,nrn,m,مسجد خالد ابن ولید
+hzs,ko1,u,
+ii0,ilz,m,مسجد بین راهی
+11pa,sit,u,
+10kz,qbf,m,المهدی||Almahdi mosque
+z01,ubm,m,مسجد ابوذرغفاری
+128t,shf,u,حسینیه بیرجندی ها
+113n,rln,m,مسجد طالقانی||Taleghani Mosque
+zpo,sou,m,مسجد امام حسین||Imam Hosein Mosque
+ys9,u9a,u,شهدای گمنام
+1062,pbi,m,مسجد ولیعصر||Vali-asr Mosque
+10hd,qfe,m,مسجد مالک الملک||malek almolk mosque
+10do,ppj,m,مسجد امام محمد شیبانی||mosque
+10bg,pnm,m,مسجد امام حسن عسکری||Imam Hassan Askari mosque
+11yc,qyb,u,
+umg,3md,u,
+iae,b8f,u,
+taa,t61,u,
+to9,sl7,u,
+pct,qok,u,
+mtq,r2w,u,
+la1,qa4,m,مسجد خلفای راشدین
+m2f,p4s,u,
+map,poc,u,
+mnd,oy6,u,
+nez,p9g,u,
+m8d,n7c,u,
+jo9,oez,m,مسجد حضرت حمزه
+gsr,nrr,u,
+dqq,ps9,u,
+i38,wml,u,
+q9m,u0a,u,
+prq,toi,u,
+ud2,vbg,u,
+moa,sts,u,
+lxc,nfi,u,
+uwd,erf,u,
+12gd,lpz,u,
+sga,6k6,u,
+r0j,68t,u,
+lku,2lr,u,
+12k1,lsu,u,
+z6s,s76,m,مسجد حضرت صهیب رومی (رض)
+pf8,m3g,u,
+ptv,o3l,u,
+11ze,s0m,m,مسجد حسینی
+btr,ihc,u,
+11qe,uh6,u,
+qez,gpj,u,
+ps1,j1g,u,
+pco,ixi,u,
+oua,jlh,u,
+o4w,jjv,u,
+o2g,kvz,u,
+12ku,q4d,u,
+11fj,jt4,u,
+ixt,hq5,u,
+i2w,ero,u,
+2wb,b40,u,
+14y,hoe,u,
+c3,l8b,u,
+1231,tug,u,
+2br,54j,u,
+bw4,ems,u,
+559,ip3,u,
+11w3,tmr,u,
+11et,u2c,u,
+11aw,to8,u,
+py1,l4p,m,
+128n,sh6,u,حسینیه بیرجندی
+yib,r3t,m,
+11lr,pj7,m,مسجد ثارالله||Sarallah Mosque
+11lr,pj6,m,
+11xb,t8v,m,مسجد فاروق (رض)
+123x,pds,u,
+12cy,sni,m,مسجد جامع زاهدان
+10yy,p7j,m,مسجد امام حسین||Imam Hossein mosque
+1204,pz7,m,مسجد الغدیر
+12gp,qzb,m,مسجد حضرت ابوالفضل
+11qe,p7v,m,مسجد حرمین شریفین
+11q8,rch,m,مسجد جامع مکی
+11et,njq,u,عیدگاه اهل تسنن
+114o,tqx,m,مسجد بعثت
+1273,r6u,u,نماز جمعه اهل سنت||Sunni Friday Prayers
+11zq,s33,m,مسجد حسینی||Hosseini Mosque
+u2p,o4d,m,مسجد
+11x3,qja,m,مسجد یاسر
+z21,rc4,m,مسجد النبی||Alnabi Mosque
+yom,ubb,m,مسجد مالک اشتر
+12j1,qki,u,حسینیه شهدا
+1241,ru4,u,
+z0j,uc5,m,
+112j,trv,m,مسجد نهج البلاغه
+10qg,ts0,m,مسجد
+10q7,tuw,u,حسینیه امام رضا
+1076,rh5,m,مسجد قائم دانشگاه
+128n,sax,m,مسجد علی ابن ابی طالب||Ali Ibn Abi Taleb mosque
+11ik,sgp,m,مسجد
+113i,rm8,m,مسجد طالقانی
+12kv,srz,m,مسجد عزیزی
+zy7,qlg,m,مسجد
+104h,qyb,u,آل رسول
+10bd,s3j,u,مسحد پیامبر اعظم
+11z3,p0r,m,مسجد آل علی
+10nt,rfy,u,
+zu0,r3s,m,مسجد حضرت زینب||Hazrat Zeynab Mosque
+10sj,r12,u,
+11em,rph,u,
+11eu,u2c,m,

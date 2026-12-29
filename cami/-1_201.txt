@@ -1,0 +1,119 @@
+i4r,5fj,s,Mushola Muslimin
+gtx,c4t,m,Masjid Abrar Sikabu-kabu
+hbb,brx,m,Masjid Baitul Huda Bukik Kanduang
+gtw,cke,s,Mushola Pejuang 45 Talang
+1pg,8do,m,Masjid Darussalam
+2tv,7ny,m,Masjid Hurriyah
+3mb,7n4,m,Masjid Muhammadiyah Tanah Datar
+qvi,44v,m,Masjid Baburrahmah Tiaka
+q6z,4ul,u,Mushalla Ar-Rahmah Tiakar
+r1m,4a3,u,Kubu
+qnn,4at,u,Mushalla Al-Wathan Tiakar
+831,8p2,u,Mushalla ....
+82z,8ix,m,masjid raya tanjung
+1mu,c0v,m,Masjid Nurul Iklhas Koto Tangah
+1az,c1b,u,Mushallah Nurul Falah Koto Tangah
+449,74f,m,Masjid Nurul Hudha Simpuruik
+4vh,3z2,m,Masjid Baiturrahman
+5uj,3em,m,Masjid Thauhid
+69g,3b1,m,Masjid Akbar Padang Laweh
+3q7,5yr,m,Masjid Baiturrahim Baringin
+5z0,2h9,m,Masjid Nurul A'la Talang Tangah
+2u3,4hb,s,Surau Kariang Lima Kaum
+35u,4fq,m,Masjid Lasykar Koto Gadih
+2u8,5qk,m,Masjid Mustaqim Kubu Rajo V Kaum
+m9c,7v7,u,
+n25,90y,u,
+neh,8fi,u,
+m2m,9hl,m,mesjid napar
+mam,9yp,u,
+cl8,ivi,m,Mesjid Muwahiddin Atas
+l16,9eb,m,masjid almukarammah
+hhy,c29,m,Masjid Al-Khalis Lakuak Dama
+h37,178,u,
+l0m,9oe,m,Masjid Tafakut.
+kzv,a01,u,Mushala Nurul ikhlas.
+kvy,9xe,u,Mushala Nurul Iman.
+l2k,a2x,u,mushala nurul iman
+i46,4f9,s,Musholla Muslimin
+lfk,aqz,u,
+3oh,73y,m,Masjid Taqwa Parak Jua
+l3l,a6h,m,Masjid Mukhlisin
+kwz,b88,m,Masjid Amaliyah
+icu,5j3,m,Masjid Raya Piladang
+i7y,5sk,m,Masjid Al-Furqan
+1xe,8nc,m,Mushalla Raudhatul Muslimin
+1wp,8tm,u,
+i4q,5fi,u,
+25k,9ea,u,
+6wf,7b4,m,Al-Huda
+ker,9gu,u,
+kco,8sl,u,
+k45,8qw,u,
+k8b,9ke,m,Masjid Nurul Ikhlas
+kcn,94v,m,Masjid al-Ihsan
+l6x,a00,m,Masjid Jami' Parak Batuang
+l6l,9uc,m,
+ktg,9qr,u,
+lbz,a1f,u,
+i9i,928,u,
+ij6,95v,m,
+j7e,8t7,m,
+j9r,8iy,m,Masjid Nurul Falah
+jpa,8mc,m,
+jqd,8nc,u,
+icr,8oh,m,
+jtr,8k2,u,
+ign,8h7,u,
+ilx,8ky,u,
+jj3,8f2,m,
+l4s,9nr,u,
+l3i,9xn,u,
+l1d,9wh,u,
+l6o,9wq,u,
+kwx,9l2,u,
+kuz,9h0,u,
+ku8,96i,u,
+kya,93n,m,
+l42,9gc,u,
+kst,9dl,u,
+ko2,979,u,
+klb,9gd,u,
+kjz,95u,u,
+keo,99p,u,
+jwq,8zf,m,
+jx1,8wi,u,
+jgl,8oq,u,
+iql,9ex,m,
+m3b,9hj,m,
+mc0,8xq,m,
+mgv,982,m,
+siz,f45,u,
+w9z,69m,m,Masjid Mujahiddin Sungai Antuan
+ix8,8k7,u,
+icp,8oj,u,
+jcs,6b5,u,
+ia9,6tw,u,
+ix3,5e7,u,
+ikg,4jl,u,
+i45,4f8,u,
+i7l,4y1,u,
+hic,5om,u,
+g0d,4qc,u,
+flw,4xn,u,
+frs,4s5,u,
+gpb,582,u,
+gh0,5nd,u,
+fxg,5qn,u,
+ets,6dt,u,
+f2o,734,u,
+g4y,988,u,
+fxi,8zd,u,
+fmd,7pa,u,
+moy,84p,m,Mesjid Al-muttahidin
+mjx,8yv,m,Mesjid Nurul Iklas
+lby,aa5,m,Masjid Ansharullah Muhammadiyah
+9qw,492,m,Masjid Raya Rao-Rao
+l2n,9n8,s,Musholla Muslimat
+4vc,3yn,u,
+i73,1s6,u,

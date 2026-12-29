@@ -1,0 +1,53 @@
+12go,ctp,m,Masjid Ghousia
+12bh,cs8,m,Masjid Ali
+fd8,lg3,m,Jamia Masjid
+oe5,zc7,m,مسجد فیضان عشق رسول ﷺ اینڈ مدرستہ المدینہ دعوت اسلامی بھگوال||Masjid Faizane Ishqe Rasool S.A.W
+op5,z47,m,مسجد محمدیہ غوثیہ دکھن والی
+oje,z7e,m,مکی مسجد
+oqu,zep,m,جامع مسجد سیدنا حضرت بلال رضی اللہ تعالٰی عنہ||Jamia Masjid Hazrat Bilal
+ou2,z1j,m,مدنی مسجد مغربی||Madni Masjid Western
+ork,z55,m,جامع مسجد گلزار مدینہ||Jamia Masjid Gulzar-e Madina
+fdq,yq1,m,Lala Musa Station Masjid
+ohv,ygg,m,Jamia Masjid Ghousia
+py4,yh5,m,مسجد ابو خادم گولڑہ ہاشم||Mosque Abu Khadim
+p7x,zjc,m,نور مسجد||Noor Mosque
+z5y,gub,u,
+z5d,gvb,u,
+100b,5dw,m,Badshahi Masjid
+zz6,60c,u,
+1050,62q,u,
+104d,5v7,u,
+zwu,5ul,u,
+uhl,ken,m,Mosque Abu Talib
+ubr,kjv,m,Peer Multani Mosque
+r0f,v3d,u,
+yeg,ivv,u,
+xz7,i2x,m,bilal masjid
+y4y,gxn,m,Jamia Masjid Ghousia, Near Govt School
+k0b,113w,m,Muhammadi Masjid||محمدی مسجد ہنج
+kdy,10w1,m,مسجد ابراہیم بٹوڑ
+svk,lap,u,
+t8k,l5d,u,Jamia Masji-e-Bilal
+xef,ho4,m,Muslim mosque
+svg,lb0,u,
+11ig,dr5,m,Masjid Nasar
+11yd,dej,m,Ghosiya Mosque
+8md,11ez,m,Jamia Masjid Kalasa
+129l,bte,m,Masjid Al-Falah
+11zm,ciu,m,Rafie Mosque
+p2b,z1h,m,مسجد عباس رضی اللہ تعالٰی عنہ||Mosque Abbas
+oyt,zgs,m,مسجد نمرہ بھگوال||Masjid Nimra Bhagwal
+q4a,z3v,m,مسجد سیدنا حضرت علی المرتضٰی گولڑہ ہاشم
+fdq,yq1,m,
+nge,uoq,m,مسجد نور
+mms,tll,u,
+p1v,unr,u,
+mwp,umg,u,
+xrk,haz,m,Masjid QAIMDIN
+p6u,xb5,m,
+zzz,62g,u,
+zs1,5tv,u,
+zmk,5s7,u,Eid Gah
+xwk,i5n,u,
+fvt,zae,m,عید گاہ مسجد||Eidgah Mosque
+fq8,z64,u,

@@ -1,0 +1,136 @@
+itf,pkh,u,
+9j9,9w0,u,
+a9c,9al,u,
+2c1,pap,m,Mosquée de Darou Nguer
+1xt,htg,u,M9squée
+9bv,pm7,m,Mosquée de Sine KANE
+6vu,qjj,u,
+adr,sjy,u,
+el2,w46,u,
+lpt,12go,u,
+a1e,9um,m,Mosquée Darou Salam
+31u,9cs,u,
+96f,oao,u,Daara Tafsir Demba Ndoye
+6yc,zyw,m,Grande Mosquée de Ngadiaga
+6yc,zxz,m,Mosquée de Ngadiaga
+32f,1134,m,
+2bf,11bu,m,
+6lx,zv2,m,Mosquée de Ndourène Batal
+1js,11wy,m,Mosquée Keur Mor Fary
+433,11fo,m,Mosquée de Ndourène Thiounène
+eu,10ts,m,Mosquée Darou Kane
+e5n,wu0,m,Mosquée Ndiawène
+e0r,wh2,m,Mosquée Ndiobène
+dz5,wlj,m,Mosquée Cissène
+dfx,12g7,m,Mosquée de Louckouk
+c5e,10mt,m,Mosquée de Ndiaka
+gqk,12c8,m,Mosquée Loyenne Mbar
+fef,11qv,m,Mosquée Loyenne Ndiock
+dqb,11ma,m,Mosquée Keur Thiar
+b75,zws,m,Mosqueé Mbamba Tall
+84k,z9y,m,Mosquée de Teugue Ndiass
+85g,zf4,m,Mosquée de Dawakh Ba
+7zw,ypb,m,Grande Mosquée de Merina Dakhar
+3l0,12ii,m,Mosquée de Ndiayène Daly
+cbk,125g,m,Mosquée de Keur Dao Gaye
+car,115s,m,Mosquée de Teugue Dioumney
+8ri,xy4,m,Mosquée de Ndawéne
+apn,z3y,m,Mosquée de Ngéoul louto
+cb3,xu4,m,Mosquée de Thiénéne
+eyi,xd0,m,Mosquée de Beude Dieng
+kad,11q3,m,Mosquée de Loyenne Yirou
+euy,yg5,u,
+5rv,z7z,m,Mosquée de Battal1
+6sl,yq7,m,Mosquée de Ndiandiar Makha
+hku,yjg,m,Mosquée Keur Gallo
+3zj,zop,m,Mosquée de Keur Diadié
+2ei,z1g,m,Mosquée de Kébé
+crx,upc,u,
+4co,t9j,u,
+9cx,9kv,m,Mosquée de Keur Magor
+8wd,s9q,m,Mosquée des HLM de Meckhe
+8pd,sid,m,Grande Mosquée de Mékhé
+8pa,si1,u,
+9aa,s4a,u,
+65g,pd4,u,
+5fp,pih,u,
+38f,naa,u,
+62f,iet,u,
+adr,9oc,m,
+aga,9l9,m,
+35,chq,u,
+p1,dsv,u,
+1oc,bvl,u,
+1um,9ix,u,
+29u,7mf,u,
+2vq,59c,u,
+agt,9dk,m,Mosquée Diameugeune
+asr,8wx,m,Mosquée HLM
+ay1,8ms,u,
+a72,8d9,u,
+khf,bnt,u,
+e5u,wnj,m,Grand Mosquée
+avt,o71,u,
+bp0,p8b,u,
+76t,gzy,u,
+y3x,kwx,u,
+83k,up6,m,
+82g,v0j,m,
+a3e,wmb,m,
+7zr,v07,m,
+6nt,wpc,m,
+7yj,udp,u,
+72f,s63,u,
+3ya,oky,m,
+33a,vvn,m,
+1g9,nnm,m,
+174,on5,m,
+we,kgv,u,
+mu,jvi,m,Mosquée de l'Institut
+12t,jy7,m,
+13e,kpz,m,
+1iv,kl2,m,
+1aa,kb2,m,
+174,k2k,m,
+7xk,wt2,m,Grande mosquée de Gatty
+88d,ytr,m,Ndoyène Ndiasse
+1so,10q9,m,Mosquéé de Kahone
+dfx,12g8,u,
+gqj,12c7,u,
+fef,11qx,u,
+dqb,11ma,u,
+b75,zws,u,
+84l,z9y,u,
+85g,zf3,u,
+9r1,zr0,m,Mosquée de Gade Ndiass
+cbk,125h,u,
+car,115r,u,
+8rj,xy4,u,
+apm,z3y,u,
+cb1,xu3,u,
+eyi,xcx,u,
+kac,11q3,u,
+euy,yg5,u,
+5rx,z81,u,
+6sk,yq7,u,
+3zj,zoo,u,
+2ej,z1g,u,
+alx,87t,m,
+a4u,ara,m,
+agq,b5q,m,
+4qw,a5d,m,
+6lu,a8r,m,
+8yp,a73,m,
+8p4,a7p,m,
+9j8,9vz,m,
+4mc,evi,m,
+4vw,jqi,m,
+kbw,bpl,m,
+g9e,d4s,m,
+lm8,10w6,m,Grande mosquée de Ndande
+lte,1117,m,Mosquée Darou DIENE
+adr,sjz,m,
+ask,8wx,m,mosquée des hlm
+yd,10mc,m,Grande Mosquée Sine Leye Kane
+hwk,wa6,m,Mosque de Ndiongue Fall
+kb7,zde,m,

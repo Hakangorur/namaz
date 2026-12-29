@@ -1,0 +1,50 @@
+6ym,c52,m,Muslim Mosque
+4lg,9k6,m,Nepali Masjid
+4ld,9ok,m,Jama Masjid
+4pc,96u,m,Kadre Masjid
+4qi,97m,u,Eidgha
+4aq,d6l,u,Jamiya
+1b1,912,u,Madarsa Jamia Chiratia Rahamtul Ulum
+1kc,92u,m,Madaria Masjid
+4zb,bx0,u,Jinnat Baba
+1d6,7yd,m,Nuri Masjid
+4ta,ca4,m,Mosque
+4on,bff,m,Masjid
+4t4,blz,m,Masjid
+2pu,8gu,m,Chaulika Kebas Masjid
+3rd,99t,m,Minara Masjid
+4dt,9e4,u,ICC Complex Cultural Centre
+4ah,9lb,m,Mosque
+5fb,b3k,m,Mosque
+4t6,bmm,m,Raza Masjid
+46s,82k,m,Mosque
+2mc,7o0,u,Jaispur idgah
+1g4,a83,m,Dyara Habib Mosque
+2tn,9ju,m,Kadari Masjid
+30j,9pi,u,Mashjid
+3tt,9z6,u,Madarasha
+1i2,axu,m,Masjid
+5fg,fux,u,Kamarsa Baba (Muslim)
+26d,fez,m,Aaisha masjid
+2ps,f7p,m,Masjid
+1wz,f2f,u,Idghaah choti halbaldoli
+2fs,fiy,m,Masjid
+4p1,f62,u,Malansa Baba
+4k8,f49,u,Idgaha
+4vm,fn7,m,Masjid
+3hu,gtn,m,Masjid
+4zq,f73,u,Majid
+4ml,9wq,m,Gausiya Masjid
+2wa,evq,m,ईदगाह
+2ai,806,m,Raza Nai Musjid
+2a3,85n,m,Jama Masjid Marg
+57j,9rq,m,Dhamboji Masjid '24'
+4x2,a3u,m,Madina Masjid
+4ah,9y0,m,Ek Minara Masjid
+4jf,9m0,m,Choti masjid
+4jm,9s1,m,Fulbari Masjid
+89d,bq3,m,Idgaha Karbala
+1px,erk,m,
+809,bi0,u,Jinnath Baba Majar
+91j,apt,m,Nuri Masjid
+4zj,f6v,m,

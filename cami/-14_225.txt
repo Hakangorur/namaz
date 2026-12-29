@@ -1,0 +1,65 @@
+6if,4jj,s,Mushollah Balaidesa
+rt,4yk,u,Majid Besar Kanjeng Sepuh
+oi,4xi,m,Masjid Hayya' Alashsholah
+5z5,4d9,m,Masjid Baiturrahman
+5wg,4jz,s,Musholla Al Muasim
+6ro,589,m,Masjid Taqwal Qulub
+5qq,4ct,s,Musholla Fatahilla
+5zw,4hs,s,Musholla Daruttaqwa
+604,4wi,s,Musholla Nurul Huda
+6a4,3p3,s,Mushollah Darus Sa'adah
+651,3im,m,Masjid Al Ikhlas
+5jn,38l,s,Mushollah Damarwulan
+68n,3w0,s,Mushollah Annur
+6gu,49e,s,Mushollah Al Mubaroq
+6jh,4gc,s,Mushollah Al Muttahidah
+6eg,3t6,s,Musholla Ar Risalah
+60d,4mp,s,Musholla Mbah Darno
+6dn,5cm,s,Mushollah AlHidayah Sarimulyorejo
+6l5,xe1,m,
+5pg,xaa,m,
+7ln,z3z,m,
+35k,y9p,m,
+33v,vq5,m,
+1yp,xu0,m,
+7bi,vhh,m,
+5dh,y0h,m,
+6t4,vyn,m,
+7kc,yje,m,
+x4,x0t,m,
+6b0,wih,m,
+1kp,w2p,m,
+5o9,q2w,m,
+6ec,rn4,m,
+3ww,r6e,m,
+3l9,ryq,m,
+7vt,tgw,m,
+7uk,u3g,m,
+6c6,qwf,m,
+2kc,s9t,m,
+4ox,s5n,m,
+68j,u8c,m,
+6td,t9l,m,
+70x,rba,m,
+3r9,qtq,m,
+1g5,up3,m,
+uq,m7n,m,
+720,rq,u,
+739,6x,u,
+6hz,4f0,s,Musholla Nyai Aleyah
+6jl,4kz,s,Mushola Ittihadul Mudawamah
+6ip,4bx,m,Masjid Jami' Ainul Yaqin
+6kh,4ek,s,Mushollah An Nuriyah
+6l3,4v7,s,Musholla Al Hidayah
+68w,3ra,s,Musholla Darussalam
+6fi,58b,m,Masjid Al Ihsan
+3pz,47u,m,
+5dl,wb1,u,
+43t,vl8,u,
+4vh,v12,u,
+7gu,v2z,u,
+83r,vzt,u,
+72l,10y5,u,
+8jj,zvn,u,
+6cz,3xs,s,Musholla As Salam
+6e5,4ho,m,Masjid Sabilillah

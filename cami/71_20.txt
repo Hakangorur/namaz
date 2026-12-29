@@ -1,0 +1,61 @@
+2f0,4fb,m,Mosquée Zaafrana
+dl0,7rz,m,جامع الولب||El Lawlib Mosque
+e0u,80f,m,جامع عقبة بن نافع||Great Mosque of Kairouan
+c54,6yd,m,Mosquée de Sabra||Mosque
+do8,7bv,u,Sidi amor Abada
+dol,7xf,m,مسجد الثلاثة أبواب||Three Doors Mosque
+dll,7qy,m,مسجد الباي
+dm9,7p6,m,مسجد الملك||Mosque al Malik (King mosque)
+hux,fgf,m,جامع النور||Mosque
+a32,gei,u,
+9b0,5lo,m,جامع الحمد رقادة||Mosque
+111b,vn0,u,
+x9k,iet,m,مسجد البلالمة
+wjr,re9,m,جامع التقوى اولاد عبيد||Mosque
+x7y,s7o,u,
+wuy,tm6,u,
+yle,u9d,m,جامع كنانة||Mosque
+112,l76,u,
+zk1,y3f,m,Mosquée Essed Nord||Mosque
+xfa,n0v,m,مسجد كندار
+umq,6ge,m,Mosquée Eddaloussi||Mosque
+cms,76z,m,جامع البامري||Mosque
+1218,xvs,u,
+72n,tf,m,جامع عبيدة العكارمية||Mosque
+wqh,z6v,m,Mosquée Ouiriemma||Mosque
+xif,ybq,m,جامع أولاد علي||Mosque
+108r,up5,m,جامع الشويشة||Mosque
+wqy,scf,m,Mosquée Ettawba||Mosque
+e0g,80r,m,جامع القيروان الكبير||Great Mosque of Kairouan
+e1x,6yx,u,مقام أبي زمعة البلوي
+by8,7l7,u,
+q84,dtf,m,Mosquée Bechechma
+z68,10b9,m,جامع سيدي بو علي الكبير||Mosque
+di6,6dg,u,
+k7z,nip,u,
+exs,uzt,m,مسجد الغفران
+dl4,7gy,m,جامع الزيتونة||Mosque
+g7i,prm,m,
+bxd,6mv,m,مسجد سبحان الله||Mosque
+cmz,76t,m,Mosquée Bémri|جامع البامري المنصورة|Mosque
+dyi,6d7,m,
+e7v,63v,m,
+e3j,69b,m,
+e4h,6tk,m,
+e48,6tw,m,
+e45,6ud,m,
+e3p,6uh,m,
+e3u,6ts,m,
+e3k,6t0,m,
+e3e,6ty,m,
+e3j,6te,m,
+e59,6hl,m,
+e6f,6gb,m,
+e5z,6gu,m,
+ed3,6f5,m,
+ee0,6w7,m,
+eip,6kj,m,
+eiq,6la,m,
+eju,6ku,m,
+emd,6p6,m,
+10k8,7jj,m,Mosquée Al-Amal||Mosque

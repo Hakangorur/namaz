@@ -1,0 +1,17 @@
+nbt,a29,u,
+mxt,a3h,m,مسجد موسى بن نصير
+ncg,9c0,m,مسجد الرحمة
+w06,8bb,u,الزاوية الدينية سيدي يحي بن صفية
+vq5,8uc,m,مسجد خالد بن الوليد
+sbr,1mj,m,Mosquée de Abu Bakr Sedik مسجد أبوبكر الصديق
+yjv,cu5,u,
+vtq,82b,m,Omar Ibn Abdelaziz mosque|مسجد عمر بن عبد العزيز
+u0g,iob,m,مسجد الامام البخاري
+v4u,i90,m,مصلى - Mosque
+uuv,nlq,m,مسجد عبد الحميد بن باديس
+urt,naw,m,مسجد سعد بن أبي وقاص
+uf1,ivx,m,مسجد/مدرسة قرآنية - وقف الحاج عيسى بن الشيخ|مدرسة قرآنية
+uea,iv6,u,Abi Dhar Ghifari
+ulf,ioo,u,Abdellah Ibn Messaoud
+um7,idu,m,مسجد أبي بكر الصديق
+uu4,i2r,m,Aicha Mosque|مسجد السيدة عائشة

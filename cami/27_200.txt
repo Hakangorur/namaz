@@ -1,0 +1,17 @@
+oz7,5wj,u,มัสยิดปากีสถานนครปฐม
+hs1,11vz,m,มัสยิดนูรุ้ลมู่บีน||Nurunmubin Mosque
+iit,11pd,m,มัสยิดต้นสน||Ton son Mosque
+fc0,12i9,u,
+ija,11oy,m,มัสยิดต้นสน||Ton Son Mosque
+iio,11pg,u,
+ic0,11kj,u,มัสยิดผดุงธรรมอิสลาม
+ic3,11ki,u,
+iao,11gt,m,มัสยิดดิลฟัลลาห์||Dilfulla Mosque
+ida,11rd,m,มัสยิดบางหลวง||Bang Luang Mosque
+bx1,1288,u,มัสยิดดาริสสลาม
+faa,12gv,m,มัสยิดฮัสสละฟียฮ์
+x3e,x7h,u,
+uwc,10p4,u,
+wd8,wgn,m,
+k7c,12c5,m,มัสยิดจักรพงษ์||Chakrapong Mosque
+k7d,11gh,u,มัสยิดหลวงอันซอริซซุนนะห์

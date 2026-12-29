@@ -1,0 +1,21 @@
+1188,c5t,m,مسجد زاوية جنزور||Mosque
+r7c,m7k,m,مسجد
+t4e,hbh,m,مسجد البراق
+m79,zot,m,مسجد
+mv7,xmy,m,مسجد
+tmg,edm,m,مسجد
+s5h,jk5,m,مسجد||Mosque
+trs,c4p,u,
+u58,c6b,u,
+xpd,10zw,m,مسجد رأس عزاز||Mosque
+10bi,j4c,m,مسجد زاوية جنزور الشرقية||Mosque
+11gp,6os,m,مسجد جعفر بن ابي طالب||Mosque
+10uw,lyu,m,مسجد العباس||Mosque
+x4l,wal,m,مسجد ام سلمي||Mosque
+zh6,tds,m,مسجد الشويمرة||Mosque
+pz8,10zk,m,مسجد عبدالرحمن الغافقي||Mosque
+s5i,jk4,u,
+t4f,hbh,u,
+11gs,jca,u,
+lxx,12h4,u,
+pbk,ptk,m,جامع بوشويشينة

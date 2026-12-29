@@ -1,0 +1,5 @@
+t0e,b5,u,
+t01,cb,u,
+mci,ofo,m,Mosque
+t02,cb,u,
+t0f,b5,u,

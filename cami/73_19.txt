@@ -1,0 +1,27 @@
+2h5,kd4,m,Mosquée Dour Ismail||Mosque
+2sd,fos,m,Mosquée Ogla||Mosque
+bby,c34,m,Mosquée Iden||Mosque
+pyy,pyg,m,جامع الغفران||Mosque
+e4r,59n,m,مسجد سيدي نصر
+o49,y4j,m,mosquée el habibia
+b6q,9in,m,جامع التوبة||Mosque
+179,zb5,m,جامع بئر مشارقة||Mosque
+gbs,34m,u,
+101c,wdd,m,مسجد سيدي عثمان
+hgl,cq7,u,
+og3,114s,u,
+10p7,z96,m,Mosquée Mabtouh||Mosque
+elm,yos,m,Mosquée El Fejja||Mosque
+1m1,8om,m,Mosquée Grem||Mosque
+ggr,tjq,m,الجامع الكبير||Great Mosque
+rt2,g3r,m,جامع الرحمة بالدخيلة||Mosque
+uda,y2h,m,Mosquée Al Haq||Mosque
+vu7,h5v,u,
+ptc,11kg,m,Omar bin Al-Khattab Mosque
+1bx,yyr,m,جامع الحبيب(جامع الهمامي)
+lxa,yh5,u,
+bil,8eo,m,جامع المدينة الكبير||Mosque
+bk0,8ma,m,|مسجد
+3ak,cle,m,|مسجد
+jop,gww,m,Mosquée Errahma||Mosque
+790,1gh,m,Mosquée Slouguia||Mosque

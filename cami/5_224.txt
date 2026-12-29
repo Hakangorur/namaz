@@ -1,0 +1,5 @@
+uf4,7kx,m,Masjid Jamek Kampung Penakub Hilir Mukah
+utj,7wb,s,Surau Darul Nadwah, Kampung Tutus Hilir
+u8q,71p,m,Masjid Mukah Setia Raja||Mukah Setia Raja Mosque
+bfm,pfo,s,Surau Darul Iman Selangau Mukah
+ruw,2at,s,Surau Ibn Khaldun

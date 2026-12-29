@@ -1,0 +1,165 @@
+v3z,3kj,m,Masjid Bilal
+tny,555,m,Madinah Masjid
+t28,63q,u,Luton Turkish Community Centre
+27j,yus,m,Globe Town Mosque
+189,y6k,u,
+5zt,k4r,m,Hendon Mosque & Islamic Centre
+sb,10e0,u,Limehouse Bangladeshi Cultural Centre
+s2,10ep,u,
+12z,jay,u,Ezzeitouna
+30u,j88,u,Iqraa Ethiopian Muslim Centre
+4gn,jiz,u,Indonesian Islamic Centre
+449,yhy,m,Masjid Daar Al-Hadeeth
+29k,yze,m,Baitul Mamur Masjid
+tzh,2js,u,Suffa-tul-islam
+c2d,n20,u,High Barnet Islamic Centre
+vz,11tn,m,Poplar Central Mosque
+tul,5zx,m,Masjid e Noor
+u5s,56x,m,Masjid Al Huda
+1f8,pqj,m,Edgware Road Mosque|مسجد إدجوير رود
+5ks,11wu,u,Noor Ul Islam
+6t8,j6b,u,London Fatwa Council
+10x,s77,u,Islamic Centre
+bru,wde,u,Enfield Town Islamic Centre
+s7,10ec,m,Limehouse Mosque
+jgr,dsm,m,Jamie Mosque and Bangladesh Islamic Centre
+3w2,d17,m,Bilal Masjid Trust (Greenford)
+vm,z7k,u,
+23u,rz3,m,Shahjalal Jame Masjid Euston Mosque
+1rj,11g6,m,Coventry Cross Mosque
+2ip,tcr,m,Al-Nehar Mosque & Education Centre
+9b8,xrs,u,Mevlana Rumi
+26c,t86,m,King's Cross Mosque and Islamic Centre
+1i2,s3d,u,Muslim World League - London Office|رابطة العالم الإسلامي - مكتب لندن
+3f3,yyk,m,Hackney Central Masjid
+29y,w4g,u,Hoxton Islah
+4lh,j93,u,Islamic Cultural Centre Neasden
+uj8,585,m,Al-Jalal Masjid
+ugy,4r1,u,Baitul Abraar Jami Masjir
+3p9,z62,u,Al-Hudaa Islamic Prayer Group
+294,11gk,m,Bow Central Mosque
+xn,kh1,s,White City Musalla
+ic,kj6,m,Masjid Almukhbiteen
+1cp,zjt,u,As Sabr
+2a8,shv,u,Somers Town Islamic Cultural and Education Centre
+83z,ye9,m,Said Nursi Camii
+wi,xm5,m,Markazi Mosque
+12p,1014,m,Locksley Estate Mosque
+if,hq0,m,Acton Mosque
+1sx,2m7,m,Baitul Aman Mosque
+1f8,pqj,u,Former St Mark's School,
+8wa,uhy,m,Palmers Green Mosque
+44r,lu1,u,Dar al-Islam Foundation
+qe,1z8,m,Jamia Masjid
+zd,1w9,u,Al Falah Islamic Education Centre
+2xa,18o,u,Uxbridge Muslim Community Centre
+3oz,1in,m,Uxbridge Eyup Sultan Masjid
+aze,696,u,Bait-ul-Hadi
+30i,ft0,u,Markaz Us-Sunnah
+tot,5pc,m,Bury Park Masjid
+tu5,5il,m,Masjid Al-Ghurabaa
+1i1,x0r,m,Brick Lane Jamme Masjid
+9zp,st3,m,Southgate Mosque and Community Centre
+1jg,zfm,m,Stepney Shahjalal Mosque & Cultural Centre
+w3g,oka,m,Stevenage Muslim Community Centre and Mosque
+h7,y7t,m,Wapping Noorani Masjid & Cultural Centre
+4x2,uav,u,Muslim Welfare House
+xk,8yp,m,Abu Bakr Masjid
+u0g,4b3,m,Masjid As-Sunnah
+tz5,2ka,m,Bradley Rd Masjid
+v3x,3me,m,Masjid Bilal ... (Sunni)
+6oz,ast,u,
+sn5,5hc,m,Farley Hill Jame Masjid
+nb0,nsr,u,Welwyn Islamic Society
+ts2,5mc,u,Kokni Community Luton
+z5k,ho3,m,Hitchin Mosque
+e33,7kt,m,North Jamia Watford Mosque
+uvx,4zz,m,Saints Area Mosque
+15k,10c3,m,Masjid Al-Fath
+iz,6cz,u,Hayes Muslim Centre
+ji9,e59,u,St Albans Islamic Centre
+50a,x9x,m,North London Mosque
+ify,cv2,m,Masjid Ar Rahman SCT
+602,swv,u,MTO Shahmaghsoudi
+6vg,cy4,m,Harrow Central Mosque
+1a3,yua,m,Redcoat Community Centre and Mosque
+6gp,11gh,u,Dar al Aloom Qadmia Jilamia
+6js,10gj,m,Masjid Abu Bakr
+6ei,11kg,u,Sakina Trust Centre
+8c0,hgh,u,Islamic Centre of Edgware
+8lk,ozn,m,North Finchley Mosque
+6qp,10i2,u,Baitul Ahad
+6y9,12aq,u,Faizan-e-Islam Centre
+1w8,wt5,m,Shoreditch Masjid Trust
+4en,dxd,m,Masjid Imam Ali
+4fv,tav,m,Al-Risaalah Mosque & Islington Islamic Centre
+rx,9si,m,Darus Salaam Mosque
+4su,g7e,m,Faiza-e-Madinah Wembley
+b9f,yxz,m,Jalalia Jamme Masjeed
+1ca,xja,m,East London Mosque
+19b,pcf,m,Masjid Salahuddin
+2jy,ye1,u,Bishops Way Community Centre
+3xl,u3s,m,Holloway Mosque
+42g,vwb,u,London Islamic Turkish Association
+3uo,wv8,u,Markazul Uloom
+2q2,wok,m,Suleymaniye Mosque
+22q,bfc,m,West London Islamic Centre & Greenford Mosque
+sz,del,m,Jamia Masjid UKIM
+533,t9k,m,Masjid e Yusuf
+6sh,tih,m,Londra Diyanet Camii||London Diyanet Mosque
+2qf,nzx,u,Islamic Centre of England
+qc,118l,m,Poplar Shahjalal Mosque
+uj,11tt,m,Poplar Mosque & Community Centre
+3ai,ahv,m,Husseini mosque
+659,1277,u,Faizan-e-Islam Centre
+49t,wsc,m,Aziziye Mosque and Community Centre
+yh,y39,m,Darul Ummah Mosque
+ixc,3by,m,Quwwatul Islam Markazi Jamia Mosque Mehria Ghousia
+1xl,yit,m,Baitul Aman Mosque & Cultural Centre
+u2m,m2,m,Dunstable Masjid
+uxh,ho,m,Zakariya Masjid
+ubq,3xa,m,Masjid-E-Ali (Shia)
+ujm,47n,m,Jamia Al-Alkbaria
+tw7,58z,m,Luton Central Mosque
+tw3,5ep,m,Jalalabad Jame Masjid
+1bh,10j7,m,Burdett Estate Mosque
+1ho,tzd,u,Holborn Muslim Community & Welfare Association
+4wm,ufc,m,Finsbury Park Mosque
+43l,1281,m,Masjid Tawhid
+4hq,ycy,m,Madina Masjid
+28j,pud,m,London Central Mosque
+4an,lvk,m,Mosque and Islamic Centre of Brent
+2j3,n1x,u,UK Albanian Muslim Community & Cultural Centre
+b4c,aq2,m,Jesus Son of Mary Community Centre|مسجد عيسى ابن مريم
+ey,r31,u,Mayfair Islamic Centre
+16c,116f,m,Lansbury Mosque
+2vt,ngo,u,The Lebanese Welfare Community
+8kg,117w,u,Chingford Islamic and Cultural Centre
+5jo,10x4,m,Lea Bridge Road Mosque
+5kt,11wc,m,
+4vw,119l,m,Al-Birr
+4pw,11tz,m,Leyton Jamia Masjid
+53o,11td,m,Menzil Trust Masjid
+o6,5yd,m,Quba Masjid & Islamic Centre
+1rt,nlx,m,Masjid Khalil
+31h,mdy,u,Imam Khoei Islamic Centre
+3uk,lb5,m,Central Mosque of Brent
+vaw,3d3,m,Al Furqan Mosque
+276,mql,m,Harrow Road Jamme Mosque
+oz,m8a,u,Islamic Universal Association
+7j9,6vn,m,Northwood Hills Masjid and Commnity Centre
+1a8,1058,m,Turners Road Masjid
+3vw,flf,m,Central Mosque Wembley
+6rs,wiw,m,Masjid Ayesha
+6qi,u5f,u,London Islamic Cultural Society
+4f7,w40,m,Valide Sultan Mosque
+3xo,wv9,m,Shacklewell Lane Mosque
+3v,4l2,m,Hayes Welfare Association & Abdulla Masjid
+u9k,3wd,m,Masjid Al-Hira (Sunni)
+ib,kq8,m,Shepherds Bush Mosque and Muslim Cultural Centre
+bri,83c,m,Watford Jamia Masjid
+61x,10s8,m,Masjid-e-Umer
+uz3,2j7,m,Faizan-e-Mushkil Kusha
+vbw,2el,m,Hockwell Ring Masjid
+1mn,ymi,m,Al Huda - Cultural Centre and Mosque
+3v4,qyt,m,Kentish Town Baitul Aman Masjid

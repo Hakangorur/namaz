@@ -1,0 +1,29 @@
+ipc,o6a,m,Farm Masjid
+tbv,e1d,m,Mosque
+s6q,h6a,u,
+mwm,pmn,m,New Mosque
+gjb,ntx,m,Diamond Masjid
+rkz,5no,m,Parika Masjid
+fyc,nyx,m,Grove Masjid
+ogv,rru,m,Kitty Masjid
+o2v,sjr,m,East Georgetown Sunnatul Jamma Masjid
+o1a,vrp,m,Vryheid's Lust Masjid
+qtz,kcp,m,Windsor Forest Masjid
+qmy,kjd,m,Ruimzigt Masjid
+t9v,dbs,m,Meten Meer Zorg Masjid
+sra,gbs,m,Lenora Masjid
+ojk,qrk,m,Woolford Avenue Mosque
+fp4,pl0,u,
+kho,owu,m,Peters Hall Masjid
+npk,xj3,m,LBI Masjid
+npn,xij,u,L.B.I. Islamic Accademy
+o6s,qgf,u,Dar Ulum
+ms8,oa0,m,Malgre Tout Mosque
+oe9,wy5,m,Success Masjid
+n8i,th3,u,Turkeyen Muslim Association
+oin,qsw,u,
+mff,rj6,u,
+nxk,qx5,m,Queenstown Mosque
+nnk,oie,m,Vreed-en-hoop Masjid
+nmb,qio,m,Ahmaddiya Anjuman Masjid
+w2a,7ua,m,

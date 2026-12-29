@@ -1,0 +1,4 @@
+cek,rcx,m,Τζαμί Καλούτσιανης
+d64,s0w,m,Φετιχιέ τζαμί||Fethiye Mosque
+de7,rsu,m,Τζαμί Ασλάν Πασά
+cpi,rep,m,

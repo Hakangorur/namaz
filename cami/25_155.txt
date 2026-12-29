@@ -1,0 +1,161 @@
+tng,lb0,u,Mazar E Hazart Mohammed
+yzf,39y,m,||Roshan Mosque
+zxu,84x,m,Richmond Town Mosque
+lal,lf7,m,Khabrastan Masjid
+pjw,byb,m,Masjid-E-Abubakr
+mbh,ijt,m,Masjid -E- Umar
+10vz,a49,m,Masjid-E-Mohammadi
+t0i,d5v,m,Masjid-e-Alhadi
+10rf,5ut,u,Hazrat Sued Adam Shah Qadri
+v1v,5ba,m,Masjid e Faiz
+v4r,57v,m,Masjid e Abu Bakr
+v7s,5cv,m,Masjid e Umar
+v40,5do,m,Masjid e Usman
+wq5,81u,m,Masjid e Munawara
+zq2,800,m,Masjid E Rasheediya
+11b5,5qz,u,
+y41,iu4,u,Eidgah
+y5v,jpi,u,Darul Uloom Sabeelul Ansar
+11q1,886,u,
+12iu,dki,u,
+zwx,6ll,u,
+12g1,kfw,m,Masjid Noorun Ala Noor
+xfm,71c,m,Masjid Umar Farooq (Byrasandra)
+ycc,6z1,m,Masjid e Inayat
+xlf,6dz,u,
+vch,8gy,m,Madinanagar Mosque
+1287,gmr,m,Masjid-e-Madina
+yss,966,u,
+zz9,5e9,u,
+vag,9tr,m,Bommanahalli Mosque
+woh,bjs,m,Masjid-E-Noorani
+vt7,78i,u,
+vij,5bc,u,
+z6s,8mw,u,
+wpl,boh,u,
+svb,7bl,m,Islamia Institue Masjid
+u3e,7r1,m,Jamia Masjid
+whh,7u1,m,Masjid Salafia
+11b8,87m,m,Masjid-e-Beoparian
+zjs,3l4,m,
+zn0,3xl,m,Masjid e Mecca
+zqh,3u6,m,Masjid e Rahmaniya
+zpp,3ww,m,Masjid e Riyazul Jinna
+zki,3ut,m,Masjid e Alquba
+zjh,4d2,m,Masjid e Khabristan
+zjp,3ig,m,Masjid e Amiri Kalimi
+zrk,4hb,m,Masjid e Jamia
+zao,38b,m,Masjid e Hira
+zp3,3qu,m,Masjid e Towheed
+zo5,45b,m,
+zhx,45s,m,
+zlh,6bu,u,
+zoo,62h,m,
+11e5,8o7,m,Sabari Ayappan Bhajana Sabha
+yb3,7al,m,Masjid-e-ateeq
+11th,ckw,u,
+zqh,79l,m,Masjid-e-Rahimia
+11y4,gpd,m,Hoodi Mosque
+z22,5tu,m,Masjid E A'ala
+120d,8fs,m,Masjid-ur-Rahmah
+11hg,859,u,
+yp7,8pj,u,
+vc5,8l5,m,Kerala Mosque
+w6k,85p,m,Kerala Mosque
+y6f,75l,m,Masjid Abu Bakr (RAA)
+vhf,8rg,m,Masjid Quba
+119m,89p,m,Masjid E Lababeen
+105n,5rz,m,Masjid Sir Khazi Saheb
+1078,j94,m,Jamma Masjid
+z43,8u2,u,
+11aq,7se,m,
+11as,7sf,m,Masjid-E-Ahle Hadees Choti Charminar
+z9h,8nt,u,Akbari Eidgah
+wh2,7ov,u,
+zfn,7u3,m,Masjid-e-Bilal
+ztc,85m,u,
+11pv,7zu,u,
+11lk,7uu,u,
+11gs,7lu,m,Abdul Gafoor Masjid
+11gs,7lq,m,
+sxw,4pn,m,Avalahalli Masjid
+vbe,5dd,m,Noorani Masjid
+vkb,5hv,m,Jamia Masjid
+12ar,kdr,m,Haji Sir Ismail Sait Masjid
+yze,6p4,m,Al-Ameen Mosque
+z2r,6d2,m,Masjid-e-Abul Qasim
+zsy,629,m,Jamia Masjid
+x3a,7de,u,
+x0f,78l,u,
+wfq,795,u,
+119e,7vg,m,Sultan Shah Masjid
+qvu,d9v,u,
+vlm,fut,m,Masjid e Aftab
+wsc,euc,m,Masjid i Amina
+118p,863,m,Jumma Masjid
+rdg,711,m,Burhani Masjid
+zn2,d45,u,
+xza,63l,u,
+y2k,j1f,m,Jamia Masjid
+zgy,48o,u,Mysore Road Eidgha
+xm3,8xl,m,Masjid-e-Mamoor
+x9d,dr1,m,Masjid E Bilal
+xbl,7mo,u,
+vug,52v,m,Mosque
+rne,2d9,m,Masjid-e-Kauser
+z21,1z9,u,
+xfa,64r,m,Masjid-e-Ammar
+yr1,767,m,Ahmadiyya Masjid
+w6l,87b,m,
+sjq,52u,u,
+ssa,54d,m,Tipu Sultan Masjid
+zvz,bhy,m,Masjid-E-Farooqi
+11vu,852,m,Madina Masjid
+y2c,j1d,m,
+zig,ck4,m,Shahi Masjid
+zev,c07,m,Murugeshpalya Jama Masjid
+11ou,4h5,u,Masoodhi
+11he,857,u,
+1129,a2e,m,Masjid e Anwar-ul-Islam
+112c,a24,m,
+wfs,99p,m,Jamia Masjid
+wg2,99p,m,Jamia Masjid
+101f,6lt,u,
+115j,axm,m,Masjid-e Ummul Hasnin
+yi1,7vu,m,Masjid-e-Aala
+wse,94s,m,Masjid-e-Noor
+zwr,5hx,m,
+10cg,acd,m,Madina Masjid
+125r,7w8,u,
+10yr,8y6,m,Masjid Al Noor
+120j,75l,m,Al Quba Masjid
+z2a,9jn,m,Masjid E Mairaj
+zuh,5yd,u,Dargha Hazrath Mir Bahadur Sha Al Maroof Syed Pacha Shaheed
+z26,1u1,m,Masjid A Qamar
+zmn,68z,m,
+x38,7hu,m,Masjid-e-Husna
+zx6,484,m,Masjid e Umre Faroq
+zvd,3vy,m,Masjid e Mamooriya
+vsm,62z,m,Masjid-e-Mohammadia
+10h6,3oj,m,Masjid E Jamia
+wfw,8e1,m,Madeena Masjid
+yiu,72c,m,
+zqv,8nt,m,Masjid e Munnawara
+wh2,7n2,m,Masjid-e-eidgah Bilal
+11ft,7y0,m,Hari Masjid
+zk8,e27,m,
+zxj,3z6,m,Masjid e Nooraniya
+115m,axo,m,Masjid-e Ummul Hasnin
+10nf,9ke,m,Halasur Jamia Masjid
+11iy,85s,u,
+x08,6ie,m,Idgah Masjid
+126f,7w8,m,Masjid-E-Khadria
+z8j,7ro,m,Masjid-e-Khizar
+zeu,c05,m,
+119f,7vi,m,
+wh2,7op,m,Masjid-e-Eidgah-e-Bilal
+zrx,87r,m,
+zry,87r,m,Masjid i Askari
+6qk,bxj,u,
+118q,aca,m,Masjid e Muntazima
+vpl,5j2,m,Masjid At-Tawheed Ahle Hadees

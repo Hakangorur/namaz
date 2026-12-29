@@ -1,0 +1,54 @@
+4wt,4tx,u,
+4qm,9ay,u,
+dzn,nu0,u,Aw Barkhadle||Mausoleum of Saint Aw Barkhadle
+dzl,nud,u,Aw Burkhadle
+37x,41z,u,Sheikh Muse Duca الشيخ موسى دعاء
+1u7,4xm,m,مسجد عبد الله
+370,4kl,m,Masjidka Abdur Al Qafaar
+4n9,540,m,Masjid مسجد|مسجد|Masjid
+4nb,5dt,m,Masjid مسجد|مسجد|Masjid
+4q3,4d0,m,مسجد||Masjid
+4qa,4wm,m,Masjid
+4mj,8y6,m,Masaajid
+4bi,7pe,u,Qudbiga Sh.Nuur
+1m3,54i,u,
+3cc,4ck,m,Masjid Arashiid
+3cp,4mq,m,Masjidka Abdulrahman ibnu cawf
+30t,4e5,u,Masaajidka Badhka
+3jj,4d2,u,
+5as,2zx,u,
+1kl,18k,u,Qabriga Sheekh Cumar Yuusuf
+4za,33a,m,Masjad Adan Suna
+53k,2xb,m,مسجد التوحيد
+3fo,5zi,u,Masjad
+3si,5rm,u,Majad_AlHuda
+463,50g,u,
+2jn,5oa,u,
+5rh,595,m,Kuwaiti Mosque of Hargeisa
+5pv,4cj,u,
+33g,5t4,u,
+374,5q0,u,
+2pr,5i4,u,
+30r,4e2,u,
+2zf,45i,u,
+5bs,3du,u,
+520,3e5,u,
+4n7,543,m,
+4n4,5dy,m,
+4xz,5m4,m,
+4sa,4l4,m,
+4sn,766,u,Masaajidka Tabliiqa
+5sq,307,u,
+60q,2y0,u,
+4pz,6eh,u,
+5db,afa,m,masaajid
+30t,8r0,u,
+4y6,7rz,u,
+4b0,7ph,u,
+4q7,4wm,m,
+42s,73e,m,Mosque
+4wu,4u2,m,
+4rp,59n,m,Masjidka Cali Mataan
+4pq,5hv,m,
+358,7bk,m,
+1dr,4gx,m,

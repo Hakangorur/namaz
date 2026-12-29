@@ -1,0 +1,26 @@
+coe,q5s,m,Masjid At-Taqwa
+cn0,qye,m,Masjid Baitul Mujahidin
+bzt,9nh,m,Masjid Ittihadul Muslimin
+agl,bff,m,
+5e5,8vx,s,Surau
+8f0,bam,u,
+b4l,fij,s,Surau
+b42,g7o,s,Surau
+i0,ia,m,Masjid Al-Amin
+iw,15w,u,Jami'Atus Salam
+l7,xk,u,Al Manar
+ws,14a,m,Masjid Az-Zahidin
+wv,1t5,u,
+d61,8j6,m,Mesjid Ikpp
+121,2q1,m,Masjid Agung Al-Firdaus
+5gp,317,m,Masjid Raya Paripurna Al-Ihsan
+b6n,9ap,m,Masjid Jami' Darussalam
+bmp,98z,s,Mushola Hidayah
+bhp,9ho,m,Masjid Safinatul Hidayah
+c33,9qn,u,Mushala Al-Ikhlas
+byo,96z,u,
+d60,8jf,m,
+bp4,123a,m,
+be6,123w,m,
+btc,12ep,m,
+iwe,oh7,m,Assa Adah

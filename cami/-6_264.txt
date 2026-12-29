@@ -1,0 +1,59 @@
+n5e,f6i,u,MASJID
+6df,kfp,m,Masjid Nurul Hidayah
+5jo,m0r,m,Masjid Tanama
+5rf,kfj,m,Masjid Mukmin Al-Muqharomah
+5em,lbj,m,Masjid Al-Muhajirin
+3dw,qsx,u,
+3mg,ql2,u,
+4rq,otd,m,Masjid Ar-Rahim
+4jk,p7w,m,Masjid Ar-Rahman Nemewikarya
+4y3,osp,m,Masjid Al-Munawarah
+kqh,3vs,u,MASJID RUMBATI
+jwa,qu9,u,
+5ro,fwc,m,Masjid Nabawia Werba
+5om,fi8,u,
+5sk,exq,u,Masji Nurul Hidayah
+5k9,eaa,u,
+5go,dtf,u,
+5y6,ery,u,
+nez,d9n,u,
+n3e,xty,u,
+n0h,y37,u,
+m30,6zm,u,
+5sx,k9p,m,Masjid Nurul Iman
+5rz,nhd,m,Masjid Almunawarah
+5al,nn3,m,Masjid Jami Fakfak
+5ku,mbd,m,Masjid Agung (Raya)
+5nh,kkt,m,Masjid PPI
+59c,mxl,m,Masjid Artabiyah
+5a6,n4r,m,Masjid Al-Hilal
+5n5,n02,m,
+5cf,nfz,m,Masjid Polres
+61p,n7g,u,Majid Al-Hidayah
+51y,o5y,m,Masjid Al Akbar
+509,odz,m,
+4uk,okc,m,Masjid An-Nur Merapi
+59b,mn6,m,Masjid Al-Ikhlas
+5ge,mdo,m,Masjid Nurul Taqwa
+53x,n3u,u,
+5cq,nsu,s,Mushola
+56f,muo,u,Masjd Ar-Rahman
+5r5,n7n,s,Mushola PUPR
+5m7,mbv,u,
+5kr,nad,u,
+5l1,nlu,s,Mushola
+68u,n7d,m,Masjid Jabal Rahmah
+5h1,mvv,s,Mushola
+5dp,n9a,u,
+6bi,mz5,m,Masjid Jabal-NUr
+5qr,n8a,m,Masjid PUPR
+1p8,kzc,m,
+5kf,kud,m,Masjid Dulan Pok Pok
+5kv,kur,s,Mushola Dulan Pok Pok
+5eo,lbl,m,
+5vx,jm1,u,
+5a2,oja,m,Masjid Baitul Rahman
+54l,og8,m,Masjid Al-Kautsar
+54l,oy3,m,Masjid Quba
+4k1,pmh,m,Masjid Miftahul Jannah
+61h,ic4,u,

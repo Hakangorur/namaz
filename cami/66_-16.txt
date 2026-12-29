@@ -1,0 +1,83 @@
+kaf,uhj,m,مسجد ISTA BERRECHID
+kd0,uoh,m,مسجد الرشد
+10ea,3b0,m,Ben Saadoun Mosque
+10ij,3ov,m,Kawtar Mosque
+4dr,e2u,m,Mosquée ouled slimane 1
+9fd,sy5,u,
+84,to3,m,Mosquée Al Andalous
+r,t6w,m,مسجد العدولات||Mosquée Al Adoulat
+3r9,7xa,u,
+roi,zda,m,Mosque jnane deroua
+10xk,itj,u,
+zty,gob,u,
+umk,y53,u,
+11tu,uau,u,
+jyj,xh5,m,Mosquée Abou Bakr Siddiq مسجد أبو بكر الصديق|مسجد أبو بكر الصديق
+l8s,wzz,m,Anas Ibn Malik Mosque
+l3o,w7i,u,
+kvu,wmc,m,Mosquée Omar Ibn Abdoulaziz مسجد عمر بن عبد العزيز|مسجد عمر بن عبد العزيز
+jye,wms,m,Mosquée Al-Mustafa مسجد المصطفى|مسجد المصطفى
+kkn,vhy,m,
+lns,vj3,m,Mosquée Benrbiaa مسجد بن الربيع|مسجد بن الربيع
+ks8,wwi,m,Ancienne mosquée de Bloc مسجد البلوك القديم
+k0x,wxp,m,Mosquée Al-Baydi مسجد البيضي|مسجد البيضي
+ll5,x2g,m,Mosquée Umm Al-Eid مسجد أم العيد|مسجد أم العيد
+l4s,xd7,u,
+11nj,829,m,Mosquée Khalid Ibno Lwalid|مسجد خالد بن الوليد|Khalid Ibno Lwalid Mosque
+l50,v83,m,
+kko,xg3,m,Mosquée Al-Qods مسجد القدس|مسجد القدس
+ktd,wwz,m,Mosquée Al-Hay Al-Hasani مسجد الحي الحسني|مسجد الحي الحسني
+kvv,vxp,m,Mosquée Uhud مسجد أحد|مسجد أحد
+jxz,vmz,m,Mosquée Arrahman مسجد الرحمان|مسجد الرحمان
+lmd,xef,m,
+wh5,p73,m,Mosquée Al Wafae
+whd,oev,m,
+whb,oeq,u,
+kam,wcs,m,Mosquée Azzahra مسجد الزهراء|مسجد الزهراء
+kjp,vy5,m,La Grande Mosquée المسجد الأعظم|المسجد الأعظم
+l86,vpx,m,Mosquée Arafat مسجد عرفة|مسجد عرفة
+dlj,r8i,m,مسجد يزيد بن الحارث
+1o8,cp4,u,
+10e9,3aw,m,
+10e9,3az,u,
+10nl,6ar,m,مسجد شمس
+le9,9of,m,Mosquée Sidi Kacem مسجد سيدي قاسم|مسجد سيدي قاسم
+wn4,ar7,u,Fajr ennasr
+wmd,b72,m,Mosqué 30
+wbp,ah1,u,
+xhc,asv,u,
+wx5,b6o,u,
+vv0,a1u,u,
+wvp,bhi,u,
+xgh,c9l,u,
+x7c,ch9,u,
+sin,l,m,Mosquée Gaith
+sxv,bw,u,
+yzt,qyh,m,Mosqué al saoud 1
+103u,qi1,u,
+t9x,tej,m,مسجد النواصر
+mnu,4gc,u,Sidi Ali Moul Lahbaria
+k9k,3zm,u,Cimetière
+b6,tb9,m,Mosquée Sidi Loghlimi
+i2,tjn,m,Mosquée Al Massira
+lq,tqz,m,Mosquée Al Hamd
+8e,tyj,u,
+9i,t8t,m,Mosquée El Mellah
+5g,t06,m,
+7s,sjq,u,
+3k,rwx,u,
+ff,sdc,m,Mosquée Hay El Kassam
+b9,ry4,m,Mosquée Hay El Kamal
+ed,sw2,u,
+pz,sek,m,Mosquée Badr
+m3,sok,m,Mosquée Lirak
+f6,spx,m,Mosquée Al Azhar
+50,s9f,m,Quba Mosquée
+u7,ul5,m,Mosquée Alouane
+2b1,t1y,m,
+up6,7iz,u,
+tu3,o9k,m,Mosquée Oulad Salh
+12j8,a67,u,
+mt,rz9,u,
+10k2,u4p,u,
+wep,b62,u,

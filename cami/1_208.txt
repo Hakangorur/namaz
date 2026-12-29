@@ -1,0 +1,43 @@
+uab,10k2,m,Kamariah Mosque
+w13,11qe,u,Nur Al-Weini
+vfz,123f,s,Surau Nur Rayyan
+yf5,yib,s,Mushola Nurul Iman Kampung Talok
+yax,yfc,m,Masjid Khadijah Zainal Nurul Haq
+xyq,yh8,m,Masjid Al-Mujahidin Kampung Bugis
+ye4,xxc,m,Masjid Besar Al-Huda Senggarang
+wus,w9h,u,
+w0c,11u7,m,Masjid Sal Sabila
+w13,z6h,s,Surau Al Miraj
+wl8,12eh,m,Masjid Al Hussein
+wsm,xz0,m,Masjid Al Irsyad
+x30,10hh,m,Masjid Al Khaerat Kampung Bulang
+vp3,9cx,m,Mushallah
+qce,gcf,m,Masjid Al Ikhlas
+nil,gl8,m,Masjid Al Ihsan Tg.Banun
+tuu,10yc,u,SYAHADATAIN
+vwu,zsl,m,Masjid Al-Istiqomah
+w3v,118y,m,Masjid Al MUQODIMMAH
+wm4,zbg,m,Masjid Ukhuwah Islamiyah
+on9,mtg,m,Masjid Al-Mutanafisun Pulau Mubut
+wyd,ynr,m,Masjid Al Muhajirin
+vdb,za5,m,Mesjid Al Murshid
+x51,wfm,m,Masjid Raya Sultan Riau||Grand Mosque of the Sultan of Riau
+tvp,11j3,m,Masjid
+tuo,10yb,m,Masjid
+uoo,10ul,u,
+umq,zs6,u,
+umc,100w,u,
+uzb,10cv,u,
+v87,10ub,u,
+s5k,114l,m,Masjid
+txt,125j,s,Mushola
+t0x,11ye,m,Masjid
+tum,129k,m,Masjid
+sp2,11d4,m,Masjid
+352,i60,u,
+tnw,z0p,m,Masjid Raya Nur Ilahi
+103e,1zf,u,
+qfn,jx4,u,
+x0o,y64,m,Al-Hikmah Mosque
+str,xxp,s,Surau Nurul 'Ulum
+sbb,zzy,u,

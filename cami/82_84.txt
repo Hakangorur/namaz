@@ -1,0 +1,36 @@
+8us,5az,m,Mahmut Sami Ramazanoğlu Camii
+8w8,6x6,m,Harmanlı Köyü Camii
+nkb,9fm,m,Yanıklı eski camii (ruined)
+p7w,lqt,m,
+nqr,9a5,m,
+vp2,j79,m,
+p5i,ib4,m,
+rgu,y3w,m,
+o76,104x,m,
+b48,u76,m,
+dy9,mvi,m,
+fol,pt9,m,
+fry,pz2,m,
+inw,s6y,m,
+jlk,ppw,m,
+opp,90m,m,
+h8h,2rv,m,
+jh3,kte,m,
+f20,gk5,m,
+dz4,duz,m,
+eti,847,m,
+ghl,dki,m,
+gpf,c90,m,
+71u,a5i,m,
+6ph,2e4,m,
+ax4,148,m,
+fgd,6dc,m,
+n8z,ohd,u,
+h66,jix,m,
+hvi,jsf,m,
+hns,i0p,m,
+jim,rh5,m,Merkez Camii
+jgq,rsj,m,Kemal Paşa Camii
+jso,q5z,m,Söğütlü Mahallesi Cami
+9v6,4h5,m,İskenderpaşa Camii
+9en,548,m,Merkez Camii

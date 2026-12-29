@@ -1,0 +1,6 @@
+qdp,pd2,m,مسجد وادي بي||Masque
+7ug,wv0,m,مسجد بونجيم||Mosque
+765,uyy,m,مسجد عبدالسلام خميس||Mosque
+69e,umm,m,مسجد بن ابي كعب||Mosque
+tj2,pd9,u,
+tj4,pd3,u,

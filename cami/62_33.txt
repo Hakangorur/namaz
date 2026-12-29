@@ -1,0 +1,65 @@
+fzy,i9x,m,جامع أبو زاهية
+1gt,wgt,u,
+47k,fn0,m,مسجد أبو عبيدة بن الجراح
+g27,6m4,m,جامع القدس
+fof,7pu,m,مسجد قرطبة||Cordoba Mosque
+flc,67y,m,مسجد الرباط الامامي||Ribat amame Mosque
+fpf,3xs,m,مسجد بن همال||Bin Hammal Mosque
+5k7,dcj,m,مسجد حمزة -رضي الله عنه-||Hamza Mosque
+dhy,7vu,m,مسجد الجامعة||Mosque
+ff9,2u7,m,مسجد بن همال||Bin Hamal
+fky,959,u,
+g15,5xl,u,
+fm2,5ew,u,
+ck9,8wf,u,
+fgw,4oe,m,مسجد جبل عرفات||Mosque
+dds,528,m,||Mosque
+fdd,hg,u,
+ccy,1ev,u,
+58z,as8,u,
+dq2,26,u,
+cvn,23x,u,
+blw,yqa,u,
+dvf,2vb,u,
+f7k,6ql,u,
+1iy,db5,u,
+f4h,679,u,مسحد الفرقان
+fo2,5uw,u,
+c6s,8qw,u,
+5h1,11qd,u,
+6wi,efq,u,
+fef,gly,u,
+ade,977,u,
+8o7,sxj,m,
+elk,3nn,u,
+g0s,eew,u,
+c6h,8ac,u,
+dms,7kc,u,
+f5z,5n3,u,
+8w1,bpq,u,
+ewv,jwq,m,مسجد
+av3,2s4,u,
+e3e,oqn,u,
+fqb,c3c,u,
+ccz,1ex,u,
+9cv,fpx,u,
+6m0,ay1,u,
+5ka,dcn,u,
+cs8,4p7,u,
+dq1,2a,u,
+dqd,1gp,u,
+dvk,2v6,u,
+fyy,ak5,u,
+fxt,ia7,u,
+fgt,4oe,u,
+b06,6jy,u,
+49e,6l0,u,
+47q,fn9,u,
+ewm,7sg,u,
+f4h,678,u,
+doj,4ko,u,
+g18,6ui,m,المسجد العتيق
+g4t,5r8,u,
+fxu,7oj,m,المسجد الكبير
+dhw,7w8,u,
+40v,cuj,u,

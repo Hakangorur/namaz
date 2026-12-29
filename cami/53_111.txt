@@ -1,0 +1,30 @@
+kpf,sdq,m,مسجد پیامبر اعظم
+kvz,s75,u,
+klv,s1s,u,
+mc0,q3v,u,
+mo5,q36,u,
+mtl,pn7,u,
+lfy,oec,u,
+uyp,jon,u,
+elu,fli,u,
+ys3,5xp,u,
+ylk,67u,u,
+yrj,6fz,u,
+yvh,6b8,u,
+eid,ful,m,Mosque
+i00,8p0,m,مسجد
+efv,x5o,m,مسجد کمال||Masjid al-Kamal
+et5,x8s,m,مسجد جامع محمد رسول الله||Mosque of the Prophet Mohammad
+xwk,6w9,m,مسجد امام حسین (ع)
+tn1,x31,u,
+uy0,k19,u,
+ifb,12kn,u,
+jxy,h9r,m,مسجد اصلاح
+y9t,6ic,m,
+klx,s1t,m,
+lfz,oed,m,
+e21,uds,m,مسجد امام رضا (ع)||Imam Reza Mosque
+zc0,7gl,m,مسجد علی مرتض
+y9i,6iy,m,مسجد جامع خمیر
+ue0,k64,m,مسجد حضرت رسول||Rasool Mosque
+jt2,uea,u,

@@ -1,0 +1,267 @@
+8b9,mbu,m,Ali Maçiçek Camii
+gi,ucb,m,
+a4k,j4d,m,
+ciq,nee,m,
+coh,sd1,m,
+e0p,w8t,m,
+6ef,r3t,u,
+e8,12il,m,
+65h,rb9,m,
+oo,xzz,m,
+5fx,sxd,m,
+7hx,km1,u,
+i0,10db,m,
+ye,11a9,m,
+1h5,x7b,m,
+v8t,9cc,m,
+9ai,10b2,m,
+v65,yx2,m,
+t7q,y3e,m,
+7x9,hv0,m,
+6cv,x5c,m,
+7ke,tz1,m,Vehbi Aslantürk Camii
+6w6,yec,m,
+6gr,y7g,m,Haznedarlı Cami
+21j,kax,m,
+77n,vn5,m,
+4qi,f6u,m,
+3q6,f81,m,
+3i9,f2w,m,
+7wc,11lm,m,
+4kt,xob,m,
+6j2,vrg,m,
+3xz,l00,m,
+42x,lbw,m,
+63u,v42,m,
+4qd,av9,m,
+468,ibk,m,
+59r,eib,m,
+289,d51,m,
+n4e,mc8,m,
+8ei,hmq,m,
+24m,fe7,m,
+a2i,h9z,m,
+37y,ipm,m,
+4ey,wnj,m,Fuar Camii
+2ay,jb4,m,
+2oq,jri,m,
+aln,ibp,m,
+4r9,mli,m,
+3q5,j06,m,
+75n,vgj,m,
+61t,mrb,m,
+tv,p57,m,
+3b3,m5g,m,
+1tu,mfw,m,
+2gy,j1r,m,
+2t4,jix,m,
+60x,yzf,m,
+9n6,hi8,m,
+5jc,udu,m,
+36p,may,m,
+5ui,cxw,m,
+q64,2ru,m,
+94,swd,m,
+1al,2y8,m,
+34p,29m,m,
+4de,16n,m,
+2t2,a2a,m,
+3yf,gx3,m,
+3us,gox,m,
+ah,o7f,m,
+44l,wgw,m,
+6hb,wfs,m,
+yww,z8y,m,
+rmd,caj,m,
+qex,ede,m,
+1f4,ufg,m,
+6bm,xxr,m,
+7rg,tt3,m,Bölükemini Hacı Hanifi Camii
+8b9,mbv,u,
+62i,xlz,m,
+69f,vlh,m,Addulhamit Han Camii
+76c,s23,m,
+7d4,s8y,m,
+4tx,zdt,m,
+4s8,vyu,m,Üdürgücü Cami
+5av,z06,m,
+13a,wzx,m,
+5m,ytw,m,
+1wy,n27,m,
+6bx,yk1,m,
+6qc,wnb,m,
+6wf,vo7,m,
+6od,u6w,m,Mahmut Esad Coşan Camii
+6is,wy9,m,Ulu Camii
+715,so5,m,Hacı Hasan Gezginç
+7rw,scm,m,
+7ru,srd,m,
+71q,trt,m,Hz. Hamza Camii
+6w1,uar,m,
+6rk,ute,m,
+6l6,uup,m,Yunus Emre Camii
+6a0,zo0,m,
+6ie,1167,m,Doğukent Cami
+69t,10i1,m,
+5v2,zns,m,Şehy Edepali Cami
+5qs,zhj,m,
+5gd,ymq,m,Rızvan Hoca Cami
+5kg,ym8,m,
+5s8,ygo,m,
+5ym,yer,m,
+66p,z0a,m,
+624,w16,m,
+5ix,wuz,m,Fatma Gölcü Cami
+5lz,x9b,m,Şıh Mat Yusuf Cami
+5ne,xqh,m,Yavuz Selim Cami
+6ag,xb3,m,
+76l,xwz,m,
+6o7,y2n,m,
+5uo,z9c,m,
+535,to0,m,
+5j5,utn,m,
+5xi,v53,m,Nahcivan Cami
+679,waw,m,
+6vd,w0j,m,
+74d,w03,m,
+799,w3x,m,
+7dv,wap,m,Hz.Ebubekir Camii
+7bu,wkj,m,
+7bs,rr7,m,
+7lw,ow2,m,
+94u,np1,m,
+9eh,h8e,m,
+7cd,rc8,m,
+6du,11kc,m,Mehmed Zahid Kotku Cami
+5r5,xix,m,Veysel Karani Camii
+683,wqx,m,Şazibey Camii
+672,wl8,m,
+5xp,wlp,m,Mehmet Kirişçi Cami
+5zu,w6e,m,
+5va,vfh,m,
+5sj,utd,m,Molla Gürani Cami
+59f,vk3,m,Rahmet Cami
+5fs,vox,m,Kayberli Cami
+4y0,wf0,m,Hz. Ömer Camii
+4n6,wc4,m,Eyüp Sultan Camii
+6ty,rd1,m,
+quc,stp,m,Şifa Cami
+2eo,123y,m,Ebubekir Sıddık Cami
+3dx,1064,m,
+1ud,12fi,m,
+4ug,y0s,m,
+5in,u21,m,
+5vl,u7w,m,
+v45,8o1,m,
+tl2,9kk,m,
+oh0,cpc,m,Çataloluk Camii
+8ov,miz,m,
+7fk,pjd,m,
+7de,pzg,m,
+6oq,sx2,m,Ravza Camii
+6pp,vde,m,
+5d7,wqj,m,Hz. Osman Camii
+65e,xvy,m,
+6j2,yl2,m,
+5jd,zr8,m,
+5m0,z25,m,
+5sp,yy5,m,
+5zf,yrf,m,
+6t2,xat,m,
+6y2,wsz,m,Beyazıtlı Cami
+72o,v5z,m,
+7ay,uk1,m,E.Mustafa Sabancı
+7dy,v5p,m,
+7h4,vs0,m,
+7h7,xkq,m,
+6tf,yka,m,
+7ce,zkz,m,
+5a6,xrc,m,
+68a,xf7,m,
+25b,11o4,m,
+5jy,ivr,u,
+3ni,gsq,m,
+njd,pc1,m,
+pgj,lw9,m,
+7jt,ur9,m,Harun Ceyhan Cami
+7ab,uxn,m,Erkan Malkan Camii
+17a,102m,m,
+75h,wzz,m,
+6lc,xdr,m,Divanlı Cami
+1ng,we2,m,
+6w9,thm,m,
+7a4,vte,m,
+6o4,t98,m,İshakoğlu Camii
+6f6,sf5,m,
+5rd,rlo,m,Bağziçi Cami
+6ae,vys,m,
+rdk,aok,m,
+6sq,pgq,m,Ali Özge Camii
+75s,u7n,m,
+sb4,11aa,m,
+6b9,wwg,m,Arasa Cami
+6bf,urp,m,
+5zt,ul1,m,
+5lc,vie,m,Güllü Hoca Cami
+16z,v23,m,
+367,wpp,m,
+3l4,xi8,m,
+3tp,xwr,m,
+6ow,o6l,m,KSÜ Merkez Camii
+6ef,zau,u,
+5hh,x65,m,Uncular Cami
+4yn,w5f,m,
+5pn,v83,m,Halil Çavuş Cami
+6tj,wec,m,
+70i,wb8,m,Mağralı Cami
+i1m,32p,m,Akğümüş Mahallesi Camii
+6ao,svd,m,Rahman Camii
+h7l,elp,m,
+8xu,de2,m,
+7js,tjl,m,Müzdelife
+633,wu9,m,
+6rx,rmt,m,
+6vr,qdx,m,Bekir Sıttık Dokumacı Camii
+6i7,rtr,m,
+7ee,ssw,m,
+7wb,rcr,m,
+6r6,s5i,m,
+5sh,vkp,m,
+5sn,wz3,m,
+73i,z9h,m,
+6oo,xko,m,
+71z,umy,m,
+6fs,wyn,m,Saraçhane Cami
+6kc,x9d,m,Şeyh Cami
+6g5,x28,m,Hatuniye Cami
+6jz,x3y,m,Nakıp Cami
+6ho,xfx,m,Kazancı Cami
+6qm,x8r,m,Çukuroba Cami
+6w5,xdl,m,Çiçekli Cami
+6ts,x5e,m,Keşif Efendi (Çerkez Hoca) Cami
+6yc,wzu,m,Restebaiye Camii
+6ne,wyk,m,Boğazkesen Cami
+6hf,xcu,m,Nuh Cami
+6io,xqi,m,Duraklı Cami
+6fo,x8s,m,Şekerli Cami
+70l,wvz,m,Hacı Veli Bey Cami
+6jy,x0h,m,Büyüksu Cami
+6bw,taf,m,
+5lo,v2d,m,
+rg0,t88,m,
+qu5,t4i,m,Fatih Cami
+2gm,zm0,m,Hacı Murat Demir Camii
+t1s,pla,m,
+loc,evb,m,
+k5t,fbl,m,Cami
+u9l,9b5,m,
+7nq,qnj,m,
+9z6,whn,m,
+agq,knk,m,
+8cl,ema,m,
+942,ezn,m,
+tfr,97y,m,
+tz0,9rw,m,
+zew,60d,m,
+45f,10bf,m,
+6kt,skj,m,

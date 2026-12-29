@@ -1,0 +1,43 @@
+b48,bxp,u,
+a0p,cvt,m,جامع الايمان
+axb,d87,m,جامع المصطفى
+bh6,cdc,m,جامع اللطیف
+cn8,bx6,m,جامع المغيث
+dbz,c5b,m,جامع العزيز
+9qo,djb,m,مسجد الصالحين
+9mi,dq5,m,جامع الروضة المحمدية
+go3,gj5,m,مسجد الصمد
+8a7,dtb,m,جامع الشهداء
+6fy,dzo,m,مسجد السراج المنير
+74o,dr9,m,جامع الهدى
+7sx,dzq,m,مسجد الصمد
+aka,ck6,m,جامع الرحيم
+b16,cql,m,جامع الفردوس
+bxg,buw,m,جامع ابو بكر||Abu Bakir Al sdeq
+7gm,d6k,m,جامع الفاروق
+6oz,d5e,m,جامع الشهيد صباح غانم
+byz,cbj,m,جامع السلام||Al Salam
+xba,1e,m,جامع عباد الرحمن
+d30,bg7,m,جامع حي الكفاءات
+cnq,bnf,m,مسجد إقرأ
+cxm,bzg,m,جامع السلام
+a58,d7t,m,جامع الغفران||The mosque
+gwt,gk8,m,Al Alam Grand Mosque|جامع العلم الكبير
+8mb,dfg,m,جامع النصر
+89w,dbc,u,
+c9n,b9s,u,
+bh4,cda,m,
+a67,e1s,u,
+bm9,cki,u,
+bm9,ck6,u,
+5m1,et4,u,العوجة الجديدة
+7h9,f3p,u,
+7jo,e65,u,
+7mt,ee0,u,
+7sy,dzq,u,
+7mo,dlc,u,
+7mh,dlg,u,
+7n4,dkv,u,
+7my,dk7,u,
+7m3,dl0,u,
+7mx,dfz,m,جامع تكريت الكبير||The Big Tikrit Mosque

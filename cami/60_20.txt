@@ -1,0 +1,11 @@
+g4j,100n,m,Mosquée de Tifalfalt
+d58,zc7,m,مسجد
+co3,zc2,m,مسجد الرحمة||Rahma Mosque
+f07,snf,u,
+etk,s5t,u,
+cou,z69,u,
+cbo,zmm,u,
+de8,z7d,u,
+cm2,zr6,u,
+e00,yr0,u,
+d58,zcd,u,

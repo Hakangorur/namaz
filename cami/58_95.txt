@@ -1,0 +1,907 @@
+js9,v30,u,
+qm5,y9y,m,شركة الاتصالات المتنقلة
+on7,xh3,m,جاسم بن علي بورسلي وابنه ماجد
+mel,xoa,m,مسجد سعد الظبيان
+ssj,125g,m,Mosque
+juy,urn,u,
+kly,126l,m,مسجد نورية المدرس||Nouria Almderis Mosque
+s04,10iu,m,مسجد وزارة الاعلام||Ministry of Information Mosque
+s8z,10j7,m,مسجد قصر نايف||Naif palace mosque
+se2,105k,m,الملا صالح الملا
+or5,wfd,m,العديله مسجد الراشد
+klw,126l,m,|مسجد نورية المدرس|Nouria Almderis Mosque
+s8z,10j7,m,قصر نايف||Naif palace mosque
+s02,10is,m,مسجد وزارة الاعلام||Ministry of Information Mosque
+olo,rpv,m,مقهى عبدالرحمن المزروعي الشعبي
+oa9,c6l,m,
+o9u,c7g,m,
+o8g,cpn,m,عبدالوهاب صالح النمش
+oev,c97,m,مسجد الصناعية الحرفية
+o51,cgh,m,مسجد محمد معيتش العضيلة||Muhammad Al-'Adhaila Mosque
+q9d,yzf,m,سعد بن أبي وقاص||Saad Bin Abi Waqas
+nry,r6l,m,مسجد علي الغانم وحرمه فائزة الخرافي||Ali Al-Ghanim Mosque and his wife, Faiza Al-Kharafi
+p2m,n9z,m,مسجد مرزوق الشريان||Marzoug Al-Shrayyan Mosque
+k9g,xz4,m,مسجد عبدالرحمن بن عوف|مسجد عبد الرحمن بن عوف
+nek,gb6,m,عثمان بن عفان رضي الله عنه
+kys,prz,m,مسجد أبو جندل||Abu Jundul Mosque
+l5n,pnu,m,مسجد سهل بن الحارث|سهل بن الحارث
+qwo,zx3,m,مسجد الإمام ابن تيمية||Ibn Taymiyya Mosque
+pkm,ecs,m,التابعين
+pj6,12es,m,مسجد مدرسة عبد الله الجابر
+oxc,dka,m,محمد بن سلمة|محمد بن مسلمة
+ov9,cr9,m,الأسود بن يزيد
+qat,bsq,m,عطاء بن أبي رباح
+q65,c24,m,البراء بن معرور
+q5v,cea,m,حكيم بن حزام
+qf8,cpi,m,فواز بن حزام المطيري
+qpd,cbk,m,نافع مولى ابن عمر
+qvk,caa,m,مبارك الوتيد
+pcp,dfe,m,حاطب بن عمرو
+pei,d43,m,مجلس الوزراء ق8
+pc3,cw6,m,واقد بن عبدالله التميمي
+p3y,cv7,m,سعود العبدالرزاق
+oci,cjz,m,
+q9k,cok,m,زيد بن أرقم
+ok8,eca,m,الإمام أبو منصور الأزهري
+oe2,e9y,m,الإمام محمد بن وضاح القرطبي
+og8,dyo,m,الإمام بقي بن مخلد الأندلسي
+osj,e2c,m,الإمام نصر بن إبراهيم المقدسي
+phr,cql,m,الصحابي الجليل عبدالله بن مالك الأسدي
+ppv,dql,m,عمير بن وهب الجمحي
+p6v,dkm,m,بشر بن البراء
+pf4,ei4,m,الظفيري
+oxd,enk,m,محمد صالح الخنة
+p89,eq7,m,محمد بن أبي بكر
+p7q,dzk,m,عبدالله إبراهيم عبدالرحمن التويجري
+p9f,dsj,m,مجلس الوزراء ق7
+p1e,e6p,m,معاذ بن الحارث الأنصاري
+osu,ef3,m,مريم حمد راشد الملا
+nkz,ehx,m,عمر بن أبي سلمة رضي الله عنه
+nil,f05,m,عتبة بن الندر السلمي
+np2,erg,m,الإمام ابن حجر
+nul,fhk,m,الإمام ابن رجب
+nqc,f00,m,عمر بن الخطاب رضي الله عنه
+nzu,f1h,m,عمرو بن سهيل بن الحارث رضي الله عنه
+orc,eql,m,حسين الجار الله الحسيني
+ozi,f3y,m,عثمان بن عفان ذو النورين رضي الله عنه
+pco,etu,m,العرباض بن سارية
+p2v,ek4,m,الإمام أبو داود
+o8w,i0w,m,جزا مناحي مناور العتيبي
+onp,ipc,m,عادل مطر الواوان الشمري
+oxj,il6,m,الإمام الصنعاني
+pa7,iid,m,راشد العكشان
+pcf,iad,m,سعود رحيم الصالح السعيد
+ows,i9z,m,الإمام إبراهيم بن خالد بن أبي اليمان الكلبي
+oje,hzc,m,الشيخ عبدالعزيز بن أحمد الرشيد البداح
+ow7,h8j,m,مرزوق معتاد المطيري ووالديه
+ocs,ga3,m,صويان سعيد الهاجري
+ofc,gil,m,أم المؤمنين حفصة بنت عمر بن الخطاب
+odb,hdy,m,علي فلاح العجمي
+o89,hpc,m,الإمام إسحاق بن راهويه
+nre,hpz,m,الإمام ابن أبي الدنيا
+nln,hqe,m,الشيخ عبدالله النوري
+ngy,hyc,m,الحميدي عبيد المطيري
+n2n,hct,m,سعود شقير بن أدلم الديحاني
+na1,h9t,m,جابر علي حسن الدواس المطيري
+nfc,gob,m,الإمام الزيلعي
+ni1,ffz,m,حسان بن ثابت رضي الله عنه
+nxk,g1u,m,الإمام الحافظ المزي
+o04,g81,m,زيد بن الدثنة
+r3g,dt3,m,مسجد عبدالمحسن محمد البسام||Abdulmihsin Al-Bassam Mosque
+qjp,duv,m,سعود مجبل الخياط العازمي
+qm4,e0l,m,أبو سلمه عبدالله بن عبدالأسد
+qpc,e8a,m,المعتصم
+qx0,een,m,صالح سليمان السعيد
+qqu,er3,m,محمد الحمد السعيد العيار
+qhi,er4,m,مبارك سعد القبة
+pt6,fev,m,محمد السبيعي
+pva,fry,m,عبدالله بن حذافة السهمي رضي الله عنه
+q3j,fn9,m,سيد هاشم
+q9a,g0y,m,خالد بن بكير
+pua,dgk,m,ناصر عبدالله السبيعي وزوجته شيخة محمد الناجم
+qfd,d7m,m,فلاح مبارك الحجرف
+nyd,jto,m,علي محمد زيد الصقعبي
+odb,jge,m,عثمان بن عفان رضي الله عنه
+oex,j40,m,عبداللطيف محمد عبدالله العبيد
+on3,je5,m,مصعب بن عمير رضي الله عنه
+n18,hsn,m,ناصر عبدالمحسن بن فندي الهاملي وحرمه
+q1i,gqi,m,حبيب السعيدي
+qrk,far,m,عبدالله فهد المطيري ومنيرة فراج المطيري
+qz1,eqg,m,عايد الرثعان
+pke,f8z,m,كعب بن مالك
+pl1,fu2,m,حميد زويد العنزي وزوجته
+pkf,fnd,m,صحن مرزوق العبلان الهاجري
+paq,fdc,m,الإمام أحمد بن حنبل
+pb0,fnm,m,الشيخ محمد بن صالح العثيمين
+pnw,f5j,m,ضاحية النعيم
+mhz,hyc,m,بزيع بن ياسين القناعي
+nlu,jec,m,الصحابي الجليل زيد بن خارجة الأنصاري
+pxl,dx6,m,منيره مبارك الشهري
+rtj,cr1,m,مسجد مقهى الجهراء الشعبي
+uug,atm,m,أسعد عبدالعزيز السند
+om9,67n,m,سالم العكشان
+p3j,67l,m,ناصر البدين
+lrv,ke2,m,سلوى الصباح
+mzt,j5z,m,مسجد فهد سليمان الفهد||Fahad Al-Fahad Mosque
+a1c,h4u,m,علي حباب جبر الرشيدي
+de9,m52,m,عبدالله يوسف بودي
+fl0,mzv,m,حمود أحمد الحمود الجابر الصباح
+hg7,ljh,m,سليمان عبدالله المحري
+ib8,ona,m,محمد باتل الرجمه
+j8n,p5c,m,متعب بنية متعب الخرينج
+kmb,owc,m,نهار عوده الظفيري
+ln3,nfx,m,نادي الرماية
+knu,mqp,m,الشيخة مريم السعد العبدالله الصباح
+kv1,n8a,m,العتيقي
+7k5,lea,m,عيده مجول داله العنزي
+8b6,k0y,m,محمد حمدان العواجي الديحاني
+7h8,k4b,m,الصحابة
+6mi,jyv,m,مطر الواوان الشمري
+7w9,jel,m,مليح مهل هادي النصافي
+7m7,iqa,m,حمدان الرويشد
+77b,j9u,m,عبدالله عايض عواد بن زهيه العازمي
+6sd,ipm,m,نجم عبد الله الحميدان
+6e0,hv0,m,علي سالم أبو حديدة
+6oq,h78,m,عمهوج حمدان النصافي
+6uo,gmi,m,ضحوي محمد الجسار
+7j8,h9k,m,علي بن أبي طالب
+7oe,gnd,m,خالد العراده
+8da,h3g,m,الشيخين عبدالعزيز بن باز ومحمد بن عثيمين
+976,gmj,m,أحد
+ulx,glo,m,عبدالله العبيد وزوجته سارة الفوزان
+ndb,n1s,m,أبو واقد الليثي
+nvy,mp9,m,لافي عيد الهرير العازمي
+nij,moq,m,الإمام ابن حبان
+npy,ma7,m,نوير عويض شويط الديحاني
+n2w,mps,m,مسجد البصمان
+m78,p2u,m,جامع عمر بن عبد العزيز
+mi0,pc0,m,حجي سعد
+mno,p55,m,عباد بن بشر
+mjj,ow6,m,قبيل الرشيدي
+mns,olk,m,مسجد قيس بن سعد||Qays ibn Sa'id Mosque
+mpy,obm,m,وندي علي
+mo4,o2r,m,مسجد موسى بن نصير||Musa ibn Nusayr Mosque
+mp1,nsr,m,مسجد الإمام محمد بن إدريس الشافعي
+mjw,nwu,m,مسجد شيخ الإسلام ابن تيمية
+men,obw,m,مسجد البخاري
+mbk,ost,m,مسجد أويس القرني
+m01,okb,m,مسجد عاصم بن عمر بن الخطاب
+lnr,oxc,m,مسجد أبو الهيثم بن التيهان|أبو الهيثم بن التيهان
+lmd,p5x,m,مسجد طامي
+lh8,p21,m,الرسول الأكرم
+lbx,pab,m,عبدالله بن سهيل بن عمرو
+lhd,pmj,m,أبو مسلم الخولاني
+lh9,q1r,m,زيد بن الخطاب
+lb0,q57,m,زيد بن أسلم
+lsh,qgz,m,عايد الرثعان
+l30,rya,m,يزيد بن أبي سفيان
+r5a,e4j,m,عبدالله فارس الوقيان
+pib,e59,m,عدي بن حاتم
+pt9,evv,m,عبادة بن الصامت
+pym,eiv,m,حاطب بن أبي بلتعه
+pqm,ejx,m,مجبل المسيلم
+lut,plg,m,مسجد عبدالله بن جحش||Abdullah Ibn Jahsh Mosque
+lw5,pd7,m,مسجد علقمة بن قيس||ʿAlqama ibn Qays Mosque
+qnw,lfb,m,الإمام النووي
+rhn,l9q,m,مالك بن عمرو العدوي
+r0g,l9t,m,محرز بن نضلة
+qwg,kv0,m,يزيد بن المنذر
+qt3,kg4,m,الإمام أبو بكر الخلال
+qpu,jc9,m,عبد الله بن مظعون
+qls,ixt,m,عبدالله بن مخرمة
+r1h,im9,m,الحباب بن قيظي الأنصاري
+q41,jnx,m,عبدالله بن الأرقم رضي الله عنه
+q0v,m23,m,الملا سيد عبد الوهاب الحنيان
+piv,lg1,m,الشيخ عبد الله النوري
+p34,lcb,m,الإمام ابن المنذر
+pei,kyg,m,الإمام ابن أبي الدنيا
+rib,kgz,m,مسعود بن ربيعة
+pr9,k4s,m,الإمام عبدالغني المقدسي
+pyn,kjt,m,الإمام البغوي
+qd0,jgq,m,المغيرة بن شعبة رضي الله عنه
+rm3,l0t,m,سويبط بن حرملة
+r0w,j4m,m,وهب بن سعد بن أبي سرح
+rbl,j2j,m,ظهير بن رافع الأنصاري
+sfs,kim,m,ناصر الفريج
+oyf,o0a,m,مسجد خلاد بن سويد||Khulad ibn Suwaid Mosque
+p2q,nk4,m,مسجد شجاع بن وهب الأسدي||Shujaʿ ibn Wahab Al-Asadi Mosque
+sy8,oeo,m,مال الله أحمد مال الله
+tce,n36,m,النعمان بن بشير
+q42,j1x,m,أم المؤمنين أم حبيبة رملة بنت أبي سفيان رضي الله عنها
+r1q,lng,m,مركز شباب مدينة جابر الأحمد
+obq,ox8,m,مسجد الحسن بن علي بن أبي طالب||Al Hassan Bin Ali Bin Abi Taleb Mosque
+obn,o5t,m,أبو طلحة الأنصاري||Abo Talha Al Ansari
+obw,ntl,m,عاصم بن ثابت||Asem Bin Thabit
+onb,o1i,m,صالح محمد الخدير||Saleh Mohammad Al Khdir
+on9,oik,m,مسجد الشيخ أحمد عبدالعزيز القطان||Al-Shaikh Ahmad Al-Qattan Mosque
+oqb,pc1,m,مسجد نادي الصليبيخات||Sulaibikhat Sports Club mosque
+p7i,ocn,m,مسجد الحافظ أبو بكر الإسماعيلي||Al-Hafidh Abu Bakr Al-Ismaʿili Mosque
+otl,ob5,m,مسجد محمد غانم الجمران||Mhammad Al-Jimran Mosque
+off,q9w,m,مسجد طلحة بن عبيدالله||Talha ibn Ubayd Allah Mosque
+nka,103e,m,شاهه عبداللطيف الدهيم||Shaha Abdulatif Al Duhaim
+oqt,znv,m,معاذ بن جبل||mua'az Bin Jabal Mosque
+pgj,zv7,m,علي محمد الحشاش
+ovd,102y,m,عبد الله بن علوان||Abdullah Bin Alwan Mosque
+s86,128n,m,راشد محمد الرشدان||Al- Rashdan Mosque
+r3s,10ow,m,السهول
+qxf,10tl,m,المطير
+qyu,10ej,m,أبو بكر الصديق
+r5d,zi5,m,قباء
+s2w,z9k,m,مسجد حامد عبد السلام شعيب (الصيادين)||Hamid Abdissalam Shu'aib Mosque
+r07,yzs,m,مسجد الحاج جاسم شاهين الغانم||Jassim Al-Ghanim Mosque
+olv,12bs,m,عبدالرحمن يوسف عبدالعزيز الزبن
+snz,11px,m,المغيسل||Al Mughisel
+o7o,127o,m,محمد صالح العجيري
+of4,11n8,m,محمد سعود الفليج
+nyx,11hs,m,مسجد مركز شباب إحياء التراث الإسلامي
+si0,11st,m,الصحابة||Al Sahaba
+qea,zxu,m,مسجد خالد صبيح براك الصبيح||Khalid Sbaih Al-Sbaih Mosque
+qo8,z01,m,مسجد عبد العزيز السند||Abdilaziz Al-Sanad Mosque
+qiy,yxs,m,مسجد محمد بن عبد الله المبارك الصباح||Muhammad Al-Mubarak Mosque
+qo2,zd9,m,مسجد صبيح براك الصبيح||Sbaih Al-Sbaih Mosque
+q8o,10do,m,مسجد راشد العلبان||Rashid Al-ʿLayyan Mosque
+pwf,z5m,m,عمير بن الحمام
+qbf,10u5,m,علي عبدالوهاب المطوع||Ali Abdulwahab Al Mutawa
+qkb,11a4,m,المحارب||Al Muharib
+qcg,10l8,m,أحمد العبيد||Ahmed Alobaid
+q80,118s,m,مسجد الإمام أحمد بن حنبل||Imam Ahmad ibn Hanbal Mosque
+q1t,110c,m,زوجة سليمان صقر الغنيمان||Suleiman Saqr Aghnnaman Mosque wife
+ppw,10w0,m,العبد الجليل||Al Abduljaleel
+ps8,10mx,m,عبدالله عبدالعزيز السدحان||Abdullah Abdulaziz Al Sadhan
+pzu,11cs,m,المخيزيم||Mukhaizim
+o9t,10bz,m,سليمان خليفة شاهين الغانم||Suliman Khalifuh Alshaahin al ghanim
+o7l,zwj,m,سليمان علي العمير||Suliman Ali AlOmayr
+nq5,10mb,m,موضي مبارك الصباح||Moodi Mubarakh Al Sabah
+oyq,vj4,m,يوسف المرزوق ولولوة النصار (الطب الإسلامي)|يوسف المرزوق ولولوة النصار (الطب الاسلامي)|Yusef AlMarzouq & lulwa Al Nassar (Islamic Medicine Center)
+p7o,uuf,m,مسجد صالح العنيزي (مستشفى الصباح)||Saleh Al Enazi (Al Sabah Hospital)
+phd,uoo,m,عبد اللطيف عبد الله المحري (المستشفى الصدري)||Abdultif Abdulah AlMahri (Chest Diseases Hospital)
+pa4,ufw,m,عبدالله عبدالعزيز الشلفان (مستشفى الولادة)||Abdullah Abdulaziz Al Shalfan (Maternity Hospital)
+ozn,uhg,m,مسجد مستشفى الرازي||Al Razi Hospital mosque
+ook,u4v,m,مسجد مستشفى الطب النفسي||Psychiatric Hospital Mosque
+ozz,txr,m,نواف شبيب العدواني (مركز الراشد للحساسية)||Nawaf Shabib ( Al Rashed Allergy Hospital )
+p08,tqj,m,مسجد مركز علاج الادمان||Addiction Treatement Center mosque
+oce,trh,m,شمس الدين محمد صالح التركيت||Shams Al Din Mohammad Salah Al Turkit
+oip,tr3,m,مسجد رعاية الاحداث||Juvenile Care mosque
+mwy,11lt,m,مسجد عبدالرحمن عبدالمحسن مرزوق المطيري||Abdulrahman Abdulmihsin Al-Mutairi Mosque
+od0,s9s,m,مسجد نادي الصم||Deaf Club mosque
+o58,sar,m,مسجد فاطمة بو قمبر||Fatma Bu Qambar Mosque
+nzj,srm,m,ناصر يوسف البدر||Naser Yusef Al Bader
+o29,t83,m,مسجد خالد بن سعيد||Khalid ibn Sa'id Mosque
+og6,ogb,m,بطي بن سعود||Butayi Bin Saud
+q9m,w2v,m,مسجد جامعة الشويخ||Shuwaikh University Mosque
+q42,vj8,m,مسجد عبد المحسن أحمد العصفور||Abdulmihsin Ahmad Al-Asfour Mosque
+on2,xh4,m,جاسم بن علي بورسلي وابنه ماجد
+oy0,x8j,m,جليبيب
+p5p,x5z,m,حمد الأنبعي
+p4l,wkt,m,إبراهيم علي الحوال
+phb,w99,m,ديوان عام الهيئة
+pup,wiy,m,سهل بن حنيف
+qjh,xfs,m,وزارة المواصلات
+px7,yhu,m,محمد ثنيان الغانم
+oel,ye5,m,عبدالله ومهنا أبناء عبدالرحمن المهنا
+opp,y32,m,رشيد السنان العدواني
+otq,ydx,m,لطيفة صالح المزيرعي
+p2b,yj6,m,سعاد محمد ثنيان الغانم
+p9a,ybn,m,مسجد حمود سلطان بن عريج المطيري||Hmood Al-Mutairi Mosque
+pe8,yke,m,عبدالله طه الياقوت
+phh,ysx,m,ورقة بن نوفل
+o3o,pf2,m,ظافر فهد الهاجري
+o2z,pse,m,الإمام محمد بن عبدالوهاب
+o3a,qji,m,مسجد خالد سعود العويهان||Khalid Al-Uwaihan Mosque
+oc7,r2z,m,مسجد سبيكة عبدالمحسن الفارس|سبيكة عبدالمحسن الفارس|Sibicha Al-Faris Mosque
+o41,r4p,m,مسجد الصليبيخات القديم|الصليبيخات القديم|Old Sulaibikhat Mosque
+o30,rev,m,أبو الدحداح
+o8n,rv9,m,جعفر بن أبي طالب (جعفري)
+obg,rrt,m,الإمام الأوزاعي
+ppn,123y,m,مسجد ملا مرشد السليمان||Mula Marshad Al-Sulaiman Mosque
+pll,11ro,m,مسجد إبراهيم غلوم ومحمد صالح العنيزي||Ibrahim Ghlum & Muhammad Salih Al-Enaizi Mosque
+p1c,127k,m,مسجد عبدالعزيز حماده||Abdulaziz Hmada Mosque
+qa5,12id,m,مسجد مريم أحمد الغيث||Maryam Al-Ghaith Mosque
+swn,10g5,m,محمد عبدالرحمن بن بحر (البحر)
+si4,105e,m,ابن شرف
+se2,101q,m,علي بن حمد
+s7g,ztn,m,مرزوق البدر
+s01,zrh,m,يوسف خالد سليمان العدساني
+s8z,10j7,m,قصر نايف||Naif palace mosque
+slh,10qk,m,الفضالة
+srd,10rw,m,العتيقي (المطران)
+su5,10u1,m,هلال
+sws,10ow,m,النبهان
+u2j,11gw,m,مسجد مقهى سليمان الشميمري||Traditional Cafe Shemaimry mosque
+tyy,12gr,m,مسجد دسمان الكبير||Dasmam AlKabeer mosque
+ts9,117n,m,المناعي||Al Manaei
+t3d,11mz,m,مسجد عبدالرحمن عبدالمغني محمد العبدالمغني||Abd El-Rahman Abd Al-Mughni Muhammad Al-Abd Al-Mughni Mosque
+t0l,1176,m,السائب بن عثمان||Al Saeb Bin Othman
+thl,118a,m,مسجد شملان بن علي بن سيف الرومي||Shmlan Bin Ali Bin Saif Al Rumi Mosque
+tk8,10v6,m,ابن قطامي||Ibn Qatami
+thd,10qk,m,بن خميس||Bin Khamis
+t9u,10z6,m,عبدالله عبدالإله القناعي||Abdullah abdulelah Al Qenaei
+t9l,10w0,m,النومان||Al Numan
+t7j,10r4,m,محمد بن حمدان القناعي||Muhammad Bin Hamdan Al Qinai
+syf,10y9,m,بن هيله||Bin Hilla
+sx2,111k,m,الامام الصادق||Imam Sadiq
+r1j,vs3,m,محمد ناصر الساير وأولاده
+qz2,xbn,m,مسجد ميناء الشويخ الرئيسي||Shuwaikh Port Main Mosque
+obb,uuq,m,أحمد صالح الناجم (المرور)
+k62,100z,m,مسجد عبدالعزيز عبدالمحسن الراشد||Abdulazeez Abdulmuhsen Al-Rashed Mosqu
+kck,z4h,m,مسجد نورة سحاب المويزري||Nora Sahab Al Muwaizri
+lbm,zn0,m,مسجد الدويلة
+lla,zzj,m,مسجد سالم عبدالله العصفور الهاجري
+ljs,zso,m,مسجد العزيز والنامي
+lak,zaz,m,مسجد طفلة سعد الزعبي
+ma9,yxu,m,مسجد منيرة حمود العازمي
+m76,zru,m,مسجد نادي التضامن||Tadhamun Club Mosque
+nbr,phq,m,مسجد المقبرة الجعفرية||Al Jaafari cemetery mosque
+nqj,rkc,m,مسجد الشيخ أحمد عطيه الأثري||Sheikh Ahmed Attia Al Athari
+n26,rut,m,مسجد بشير بن سعد رضي الله عنه||Bashir bin Saad Mosque
+muc,vq6,m,مسجد براك مرشد العواجي الشلاحي||Brak Murshid Al-Awaji Al-Shalahi
+i19,out,m,مسجد عبدالرحمن عامر سالم البيدان
+eb5,oi2,m,مسجد نادي فروسية الفروانية
+dx8,o06,m,مسجد الصحابي الجليل عبدالله بن الزبير رضي الله عنهما
+b9k,nnh,m,مسجد النور
+apm,n73,m,مسجد خليل إبراهيم التوم
+mtg,xx0,m,مسجد شمه عواد مفلح الركبتين
+ki7,xa7,m,مسجد محمد بن غتر المطيري
+k21,xqs,m,مسجد ضاحية جليب الشيوخ||Jileeb Al-Shuyoukh Suburb Mosque
+jhd,y78,m,مسجد فهد الفليج وإخوانه
+j8r,xbd,m,مسجد ثنيان الغانم||Thanayyan Al-Ghanim Mosque
+jh2,xiw,m,مسجد فلاح بن بصمان
+j9m,xka,m,مسجد منيع عامش المطيري
+k6h,w06,m,مسجد عمشة عبدالله النصافي
+k9e,wi6,m,مسجد سعود غازي
+k22,wc4,m,مسجد متعب الشلاحي
+kdy,wh7,m,مسجد أهل الخير
+is3,xwl,m,مسجد مسلخ الفروانية
+iwn,xzg,m,مسجد عبدالله بن طارق
+l0t,s7t,m,مسجد فضيل ضيف الله أبو رمية
+kt8,sar,m,مسجد مالك بن عمرو
+l39,skn,m,مسجد موضي مضحي
+km1,snv,m,مسجد السلام
+l5h,sv4,m,مسجد جديان ثعيان البغيلي الرشيدي
+krm,sv8,m,مسجد شبيب العجمي
+kxe,t0z,m,مسجد سالم صباح الناصر الصباح ق1
+kp9,t5x,m,مسجد محمد ناصر المطيري
+l4q,tgz,m,مسجد براك العواجي
+kuu,tja,m,مسجد سبيكة البلوشي
+l0v,ttq,m,Mohammad Sinan Al-Odwani Mosque|مسجد محمد سنان العدواني
+kq4,tyq,m,مسجد خلف محمد حميد المطيري
+l42,u72,m,مسجد محمد ناصر الدين الألباني
+kwi,u93,m,مسجد الإمام البخاري
+l1m,ue9,m,مسجد محمد المرجاح المطيري||Muhammad Al-Mirjah Al-Mutairi Mosqe
+l7y,up0,m,مسجد الشيخ سالم صباح الناصر الصباح ق٧
+kvp,uro,m,مسجد عوض بن سلطان المطيري
+ktp,uzs,m,مسجد فيصل بندر الدويش
+les,uzg,m,مسجد ضيدان عامر المطيرات
+kva,vdb,m,مسجد فهاد حجاج حزام المطيري||Fahhad Al-Mutairi Mosque
+jf6,t3d,m,مسجد أبو عبيدة عامر بن الجراح
+jen,ter,m,مسجد سحاب وصل الله المطيري
+j86,ttr,m,مسجد عبدالهادي الزعبي
+j3w,tk7,m,مسجد سليمان علي بن دايس الرشيدي
+iwb,tx8,m,مسجد عمير بن معبد
+ir9,uc0,m,مسجد زبن يوسف عبدالعزيز الزبن
+ibm,u6h,m,مسجد محمد فرز ظمن الديحاني
+idr,uf9,m,مسجد عبدالله بن صنيدح المويزري
+hvd,ulg,m,مسجد فاطمة الزهراء
+ihd,upt,m,مسجد جلوي عربيد العربيد
+iul,ums,m,مسجد ناصر فلحان العتيبي
+ivf,uyp,m,مسجد الطفيل بن الحارث رضي الله عنه
+ida,uzh,m,مسجد يوسف أحمد الجسار
+i2d,uz3,m,مسجد زيد بن خالد الجهني
+hzv,v5n,m,مسجد شرعة حمود محمد الرشيدي
+i2j,vgh,m,مسجد حبوب سعد جفيدان
+if7,vdx,m,مسجد محمد خالد المخلد
+is0,vg1,m,مسجد شجاع بن وهب
+ixg,vup,m,مسجد غزاي بن شوق الرشيدي
+iog,vxm,m,مسجد الشيخ جزاع الناصر الصباح
+id2,vze,m,مسجد منيف بن جدعان العجمي
+iti,w9m,m,مسجد عبدالرحمن فارس المطيري
+ikk,wbp,m,مسجد غزيل البخيت
+iqz,wlt,m,مسجد عايض بن سلطان المطيري
+iut,wy7,m,مسجد محمد عبدالله الرويح وطيبة عبدالرحمن الرويح
+j3k,wkp,m,مسجد دبيان عوض المطيري
+j3o,vov,m,مسجد سعيد إبراهيم الرشيدي
+j3k,ut8,m,مسجد عبدالله حمود المطيري
+j3h,uca,m,مسجد صيته عبيد الميموني
+jlr,tjy,m,مسجد فلاح سيف المويزري وأبناءه
+n2x,yqc,m,مسجد عبدالله راشد الزير||Abdallah Al-Zeer Mosque
+mv4,yme,m,مسجد موهج حامد حمدي الشلاحي
+mln,yur,m,مسجد معاوية بن أبي سفيان
+mob,z5m,m,مسجد نابي زايد الدويلة
+n54,z5q,m,مسجد حبيب بن عدي||Habib ibn Uday Mosque
+n5z,zbs,m,جامع الإمام علي بن أبي طالب||Imam Ali Mosque
+mte,zdr,m,مسجد ضيف الله نهار العتيبي
+mjd,zfo,m,مسجد حنظلة بن أبي عامر
+mkg,zse,m,مسجد ناصر الحمضان
+njs,vek,m,مسجد الهيئة العامة للشباب والرياضة
+n7q,vhc,m,مسجد ناصر بدر العصيمي
+n8g,vq7,m,مسجد حصة اسحق الهاجري
+njs,vt3,m,مسجد المغيرة بن شعبة
+nvg,w6t,m,مسجد فلاح بن جدعان العجمي
+nmf,w91,m,مسجد مجبل صعفك فهد المطيري
+naa,w94,m,مسجد المهدي
+n7a,was,m,مسجد سهو حمدان المطيري
+o1s,wtg,m,مسجد يعقوب سيد يوسف الرفاعي
+irm,10dw,m,مسجد دلال سليمان العربيد
+im1,104l,m,مسجد المطار الدولي الجديد
+o22,zb3,m,مسجد عبدالله صالح المنفوحي
+o9e,z1z,m,مسجد وضحة ثامر الدغيلبي
+nw3,z37,m,مسجد شركة المواشي
+o1d,ylg,m,مسجد علي صالح اللهيب
+nt9,xym,m,مسجد طيبة عبدالوهاب عبدالعزيز العثمان
+nms,x8l,m,مسجد الكندري||Al-Kandari Mosque
+9ld,mbb,m,مسجد النوري
+lh7,118k,m,مسجد جلوي ضاوي العتيبي
+kzj,10g9,m,مسجد المقداد بن عمرو
+kqt,10fr,m,مسجد حمود زامل الفجي
+krb,10si,m,مسجد ناصر الجبري
+kvi,10vn,m,مسجد عيسى العجيل
+koq,116e,m,مسجد مصطفى ثنيان الغانم
+kpz,11ck,m,مسجد فهد الجبري
+l2k,11cf,m,مسجد محمد عبدالعزيز البراك
+l8t,118k,m,مسجد محمد الحبيب
+lj0,111v,m,مسجد سريع عبدالرحمن السريع
+lpm,110b,m,مسجد عبدالعزيز محمد النصر الله
+l9z,10ck,m,مسجد عبدالرزاق عبدالحميد الصانع
+lex,10tm,m,مسجد أسعد عبدالعزيز السند
+lsk,10o1,m,مسجد فاطمة عبدالله العوضي
+llv,10cc,m,مسجد مالك بن دينار
+mi5,10aa,m,مسجد يوسف عبدالهادي الميلم
+mg2,10jl,m,مسجد محمد هجاج العتيبي
+m5z,10cj,m,مسجد عبدالله عبداللطيف العثمان
+lys,10k4,m,مسجد مزيد مطلق شيتان الرشيدي
+lvd,10dd,m,مسجد الحاجة بدرية عبدالله الماجد البطي بو طيبان
+lur,107k,m,مسجد نورة ابداح بوردن
+m67,115u,m,مسجد حذيفة بن اليمان
+lwy,10wn,m,مسجد عيسى عبدالله عبدالعزيز العثمان
+mdd,10p5,m,مسجد نقا دليمان العدواني
+mkt,111w,m,مسجد عبدالله وغازي الجويزي
+myg,10wp,m,مسجد عبدالله أحمد الشويب
+mpn,10qv,m,مسجد عبدالله بن أبي أوفى
+mq4,108w,m,مسجد فهد سند العبدالهادي العجمي
+mu0,1035,m,مسجد حمود عويد الحميداني
+n51,103w,m,مسجد الحاج جمعه الفهد وسالم عبدالحميد عبدالقادر
+n3y,10kc,m,مسجد سعد بن عبادة
+n96,10u2,m,مسجد دلال صالح النجدي
+m6c,y8n,m,مسجد عائشة حسين الردعان
+lze,ye2,m,مسجد عقيل بن أبي طالب
+lsc,yg0,m,مسجد عبدالله بن جعفر
+lr8,y21,m,مسجد سهل بن سعد
+lzh,xz5,m,مسجد مجاهد بن جبر||Mujahid ibn Jabr Mosque
+m8i,xv7,m,مسجد غاليه فارس البصمان
+m24,xn2,m,مسجد الوطري
+ls0,xkx,m,مسجد عبدالهادي فالح كدم
+m4f,x5u,m,مسجد أبوهلال الراسبي
+lz9,x7x,m,مسجد حمده الحاج
+lqg,x7a,m,مسجد زايد نابي الدويلة
+mob,s9m,m,مسجد براك بن حباب بن عامر
+i2y,pfe,m,مسجد صفوان بن عسال المرادي
+ift,plf,m,مسجد الحكم بن كيسان المخزومي
+irs,pqg,m,مسجد عاصم بن عدي البلوي
+i2w,pvu,m,مسجد الضحاك بن سفيان العامري
+iix,q2k,m,مسجد عبدالله بن أبي أمية المخزومي
+hru,qd1,m,مسجد عروة بن مضرس الطائي
+l8w,trs,m,مسجد مزيد الديحاني
+lf9,tr7,m,مسجد شريفة ضيف الله ردن
+lje,tiy,m,مسجد محمد عباد العدواني
+l97,th3,m,مسجد عايض حمود الحميداني
+l90,t7m,m,مسجد حامد ذياب غانم البريعصي
+lip,t5v,m,مسجد أبو أمامة الباهلي
+lop,sx7,m,مسجد راشد العبدلي
+ler,swk,m,مسجد أرشيد القفيدي الرشيدي
+lit,sl5,m,مسجد نعيم بن عبدالله
+l8o,sj5,m,مسجد فهد منصور الحتيته
+ld4,s6s,m,مسجد أحمد راشد حمود الرشيد
+ln2,se3,m,مسجد شداد بن أوس
+lvq,se0,m,مسجد نابي سعد الوطري
+lx8,s7f,m,مسجد عبدالله الدريبي
+m5i,sg2,m,مسجد سلمة بن الأكوع
+m3i,spo,m,مسجد مبارك سعد الزعبي
+lux,stw,m,مسجد العلاء بن عقبة
+ltz,tav,m,مسجد خزيمة بن ثابت
+lpm,trt,m,مسجد عبدالله دخين العدواني
+lxq,tnr,m,مسجد جزاع مجري رباح الخميلي الرشيدي
+m38,tg9,m,مسجد عباس حبيب مناور
+m11,t72,m,مسجد سعد بن دبيس السويجي المطيري وابنه أحمد
+lyl,sx4,m,مسجد فالح حوفان الرشيدي
+m9k,t2c,m,مسجد ثوبان بن يجدد
+mc0,t9f,m,مسجد معتق حمود الضعينه
+mna,t77,m,مسجد فضة بطيان الرشيدي
+mjb,t2m,m,مسجد طلال خالد المطيري
+mic,swc,m,مسجد عكرمة بن أبي جهل
+mre,str,m,مسجد فلاح الحجرف
+mls,so0,m,مسجد المرشاد
+mdz,sp9,m,مسجد خميس تركي السبع
+mhf,seg,m,مسجد عيد الجراش
+hod,qvt,m,مسجد عبدالله ذو البجادين المزني
+i04,qvs,m,مسجد عبيدالله بن العباس بن عبدالمطلب
+ief,qpi,m,مسجد عامر بن أمية الأنصاري
+ioq,qkv,m,مسجد عباس بن عباده الأنصاري
+ho4,rfj,m,مسجد ناجية بن جندب الأسلمي
+i2o,rcn,m,مسجد النعمان بن عبد عمرو الأنصاري
+ih8,rba,m,مسجد الحارث بن حاطب الجمحي
+it5,r8f,m,مسجد أبو هاشم بن عتبة
+iyx,r56,m,مسجد حجي مجبل بن ملهاب الرشيدي
+hqr,s1c,m,مسجد عقبة بن الحارث النوفلي
+i6x,rzh,m,مسجد عقبة بن عثمان الزرقي الأنصاري
+ime,rsi,m,مسجد يعلى بن مرة الثقفي
+iuc,rqb,m,مسجد أبو قيس بن الحارث السهمي
+j8c,rr7,m,مسجد رفاعة بن عمرو الأنصاري
+im9,s4i,m,مسجد أبو خزيمة بن أوس الأنصاري
+iyt,s7e,m,مسجد خلاد بن رافع الأنصاري
+l5f,xgm,m,مسجد حمود محمد الضعينه
+le5,x0l,m,مسجد صلبي بن درعان المطيري
+l3k,wyj,m,مسجد مرضي أبو كريشه الراجحي
+kz8,x38,m,مسجد حمد سعد الحتيته
+kpu,wxf,m,مسجد فهد محمد المجاوب
+kpp,xhw,m,مسجد سعد تيعان البغيلي||Brak Murshid Al-Awaji Al-Shalahi
+kyr,xcp,m,مسجد الفرحان
+lex,x9l,m,مسجد حسن مبارك رجا المعصب
+kp3,xzo,m,مسجد الفرماوي
+kr2,y47,m,مسجد وضحة مطلق بن رشدان العدواني
+ky9,xpz,m,مسجد سليمان محمد الحريص المطيري
+kzv,y2t,m,مسجد محمد ناصر الدين الألباني
+l75,xuj,m,مسجد ناصر عبيد الجيعان||Nasir Al-Jai'an Mosque
+lc7,y06,m,مسجد ساري مناور الثويمر الرشيدي
+lev,xmq,m,مسجد عبدالله ارشيد القفيدي
+kno,yec,m,مسجد تراحيب المطيري
+ky1,yg7,m,مسجد براك مرشد العواجي الشلاحي
+l7i,ylf,m,مسجد حمود فالح مبارك الحتيته المطيري
+lel,ydd,m,مسجد فهد عبدالله العناز
+les,ynb,m,مسجد عساف مطلق عبدالله العتيبي
+mxy,s6v,m,مسجد سعاد ولولوة صالح السريع
+n5u,sbg,m,مسجد الحاج مبارك عبدالعزيز الحساوي
+nhj,saa,m,مسجد علي بن أبي طالب رضي الله عنه
+nth,sdl,m,مسجد سعيد سعود المطيري
+n0o,sjk,m,مسجد عبدالله غازي الهجاري
+nhb,snq,m,مسجد موضي العثمان زوجة عبدالوهاب العثمان
+n0m,svu,m,مسجد أحمد العميري
+n7w,su7,m,مسجد عبدالوهاب الحسينان
+npw,sx8,m,مسجد مريم حسن الغريب
+nt9,t47,m,مسجد آمنه علي صالح وزينب عبدالله العلي
+nmh,t6q,m,مسجد جاسم محمد الشمروخ
+ncm,t6g,m,مسجد مريم محمد عبدالله العتيقي
+n4e,tji,m,مسجد بتله البصمان
+n8z,tjv,m,مسجد مريم السداني
+nf5,tnm,m,مسجد عايش صالح المطيري وأولاده
+nqi,tsf,m,مسجد الرحمة
+n73,u24,m,مسجد أحمد عبدالله الأيوب
+njl,u89,m,مسجد جمعه فهد الحسينان وزوجته هيا صالح الشايع
+n6m,ujn,m,مسجد عبدالله صقر ثنيان الغانم
+nhy,ukk,m,مسجد عبدالله محمد الياقوت
+nah,usn,m,مسجد نوال وتهاني عبدالهادي دليبح الشلاحي الرشيدي
+n52,uxc,m,مسجد دويبي فراج حجي المطيري
+n8m,v51,m,مسجد شفاقه مجول داله العنزي
+nic,v4v,m,مسجد حديقة الأندلس
+ler,u0w,m,مسجد بتلة الخرينج
+lqg,tyc,m,مسجد علي راشد نابي الدويلة
+m1k,trc,m,مسجد عائشة النجراني
+mmk,tc2,m,مسجد مخلد سلطان عريج||Mikhlid ʿRaij Mosque
+mma,tlq,m,مسجد ابداح عبدالرحمن المطيري
+mj5,two,m,مسجد الوهيب||Al-Whaib Mosque
+m3s,u2p,m,مسجد أبان بن سعيد
+lt1,u6d,m,مسجد العلاء بن الحضرمي
+lhe,u9l,m,مسجد أبو سبرة بن أبي رهم
+lja,upj,m,مسجد مبارك فريح ناصر الحريتي
+lsu,ul6,m,مسجد أبو بكرة الثقفي
+lxh,ufc,m,مسجد السبيل
+m41,ugt,m,مسجد سلمة بن هشام
+mdg,uk3,m,مسجد ضاحية العارضية
+mmb,udk,m,مسجد عبد الله مناور هدهود الرشيدي
+m1s,uuw,m,مسجد معن بن عدي
+lnk,uze,m,مسجد معاذ بن عمرو بن الجموح
+m7p,v10,m,مسجد وقله حجيلان شباب المطيري
+mhe,ux1,m,مسجد صباح السالم
+moj,uqj,m,مسجد بدر ناصر المطيرات
+mug,uix,m,مسجد كليب مضحي مسعود
+mqw,v26,m,مسجد سالم الذياب
+mhb,v9e,m,مسجد عبدالله عيد المخيال
+m26,vb6,m,مسجد السلام
+lsf,vl2,m,مسجد المقهى الشعبي
+lzd,vp0,m,مسجد شيمة علي الجبر الرشيدي
+lq2,w3z,m,مسجد حسنه حسين الصهد
+kxo,wpx,m,|مسجد نادي النصر الرياضي|Al-Nasr Sports Club Mosque
+mnr,wbw,m,مسجد العبدالكريم
+mqg,wti,m,مسجد الخضيري
+k6n,11xc,m,ديوانية شعراء النبط
+kxq,124m,m,فهد عبدالمحسن الطريجي
+lqn,11vd,m,حمد سليمان العاصم
+lf7,11v8,m,عبدالرحمن محمد الرويح
+l4x,12im,m,يوسف حمد بودي
+lgq,12jg,m,عبدالله عبدالعزيز المزيني
+m8z,12jw,m,أحمد راشد عبدالعزيز العقيلي
+m70,11qu,m,مسجد خالد أحمد خالد الياقوت||Khalid Al-Yaqout Mosque
+mxs,120f,m,مسجد محمد أحمد حمود المنصور|محمد أحمد حمود المنصور|Muhammad Al-Mansour Mosque
+mno,125v,m,مسجد موضي||Moudhi Mosque
+mjr,11ir,m,مسجد غنيمة الوقيان وسعد العدساني||Ghanima Al-Wugyan & Sa'ad Al-Adsani Mosque
+m95,129i,m,حصة بنت يوسف السنان
+88y,p52,m,مسجد فراج الوطيب
+owh,112d,m,مسجد عبد الله بن مسعود||Abdullah ibn Mas'ud Mosque
+pqw,11ga,m,مسجد يوسف بن صالح الفضالة||Yousef bin Saleh Al-Fadhala Mosque
+l6h,wno,m,مسجد علي محماس العدواني وابنه حسين||Ali Mahmas Al-Adwani Mosque
+nf4,w9i,m,Mosque
+n65,zbq,u,
+p78,n8z,m,مسجد أم المؤمنين خديجة بنت خويلد (شمال غرب الصليبخات)||Khadija Bint Khuwaylid Mosque
+ot1,nfb,u,
+n64,mbv,u,
+otp,opm,u,
+p0d,10jw,u,
+owm,11l7,u,
+ptd,oby,m,
+p2h,njy,u,
+m7c,p2y,u,
+s02,10is,m,مسجد وزارة الاعلام||Ministry of Information Mosque
+mfj,11z7,m,مسجد سارة بداح عقاب المطيرات||Mosque of Sarah Bdah U'qab Al-M'tērāt
+t9q,10nk,m,
+ta9,10nx,m,المسجد الكبير||Grand Mosque
+t32,10kj,m,السوق الكبير
+sq1,104g,m,الساير الشرقي
+t33,10ff,m,ياسين القناعي
+t5k,10su,m,المزيدي||Al Mazidi
+t1w,10t1,m,العبدالرزاق||Al Abdulrazaq
+src,zvo,m,عبدالعزيز العثمان
+tnf,10pz,m,اتحاد الصيادين||Fishermen Union mosque
+tbt,10y8,m,السيد عبدالله العالم||Al Sayid Abdullah Al Aealam
+te1,10mo,m,الخليفة||Al Khalifah
+t47,10r6,m,الصحاف||Al Sahaf
+t03,10hg,m,الفهد
+t73,10ug,m,المطوع||Al Mutawaa
+sg0,zkn,m,المقهى الشعبي (قرية يوم البحار)
+px2,yus,m,السيد يعقوب السيد يوسف الرفاعي
+klw,126l,m,نورية عبدالله المديرس
+r6m,cwp,m,الصحابة
+ehe,t6y,u,
+kgr,y7v,m,مسجد بلقيس محمود إبراهيم الزهير||Balqees Al-Zuhair Mosque
+q8x,93z,m,عبدالله هلال زيد الحميدي
+tm2,11j7,m,مسجد شعبان||Shaaban Mosque
+jl7,qiw,m,جاسم محمد البحر
+ow1,hfm,m,عمر بن علي بن أبي طالب
+omp,hd4,m,عائشة أم المؤمنين رضي الله عنها
+opq,gyl,m,ضمام بن ثعلبة
+p30,gx8,m,زين العابدين علي بن الحسين
+ocu,gwv,m,الحافظ أبو زرعة الرازي
+sb2,10zr,m,الوزان||Al Wazzan Mosque
+siq,10z0,m,شملان بن علي آل سيف الشملان||Al-Shamlan Mosque
+q1t,10im,u,
+hiu,12k6,m,الدعوة
+pq0,yzq,m,عيسى عبد الله عبدالعزيز العثمان
+oy7,xqe,m,مسجد زيد بن ثابت||Zayd ibn Thabit Mosque
+mb9,x3t,m,مسجد عيد محمد الخرينج
+msc,x2i,m,مسجد سعد بن صليب المطيري
+mpc,yby,m,مسجد الهيئة العامة للزراعة والثروة السمكية
+t8a,12ga,m,مسجد فارس عبد الرحمن الوقيان||Faris Abdelrahman Alwagayan Mosque
+twx,11dt,m,بورسلي||Boresli
+sye,10nk,m,محمد بن عبدالله بن محمد الفارس
+pro,lkg,m,الإمام الخطابي||Al Imam Al Khattabi
+rro,100w,m,بدر الميلم||Bader Al Mailam
+tck,11xr,m,مسجد شيرين||Sheereen Mosque
+tvz,11q1,m,مسجد نايف الجليل||Naif Al-Jaleel Mosque
+myg,ta8,m,مسجد عبدالله صنهات الدماسي العارضي
+tfo,129w,m,مسجد أبو هريرة||Abu huraira Mosque
+svk,11cr,m,مسجد راشد ابراهيم اسماعيل||Rashed Ibrahim Ismail Mosque
+tip,11np,m,مسجد عبدالله محمد هادي العوضي||Abdullah Mohamed Hadi Al-Awadhi Mosque
+slp,10m2,m,عبد العزيز محمد العتيبي
+shh,10q6,m,الشايع
+tf4,11bu,m,مسجد بشر الرومي||Bisher Al Roumi Mosque
+sed,10f8,m,مسجد الغربللي
+syf,10ba,m,المديرس
+sz7,104l,m,يعقوب يوسف آل غانم (الخالد)
+t5n,10l6,m,الحداد
+st5,1085,m,سعيد
+s21,10t2,m,علي عبدالوهاب المطوع||Ali Abdulwahab Al Mutawa
+se6,106d,u,
+s6b,1165,m,الحمد||AlHamad
+szg,11ys,m,مراد بهبهاني||Murad Behbahani
+svl,1059,m,الشرهان
+se0,zt7,m,الساير القبلي
+t8u,11qt,m,مسجد فاطمة الزهراء||Fatima Al Zahraa Mosque
+toa,11ee,m,مسجد ناهض||Nahedh Mosque
+nf7,12h7,m,بلال بن رباح
+n5i,mhd,m,
+n32,nyw,m,موفق الدين ابن قدامة
+n8n,no0,m,صقر عبدالهادي الصقران
+njd,mb4,m,حاطب بن الحارث
+rrl,dcp,m,عثمان المزعل السعيد
+pc2,nxs,m,مسجد الطفيل بن الحارث||Al-Tufail ibn Al-Harith Mosque
+rf4,doc,m,عبدالله الخلف السعيد
+qi5,ftp,m,مهدي سليمان الشمري
+pnu,o2o,m,مسجد عويم بن ساعدة||'Uwaym ibn Sa'ida Mosque
+pot,nep,m,مسجد أبو مرثد الغنوي||Abu Murthad al-Ghanoy Mosque
+qqa,dej,m,الشايع
+qxb,d2l,m,ضاحية الجهراء
+rsc,khs,u,
+qks,fiv,m,العيار
+q1h,fgg,m,محمد الدغيمان السعيدي
+r2t,k9z,m,الإمام سفيان بن سعيد الثوري
+r8s,ksm,m,مسجد أم المؤمنين خديجة بنت خويلد (جابر الأحمد)
+pgs,c6k,m,مالك بن عوف
+oms,d35,m,دغيم علي الصويحه الشمري
+qy1,iv8,m,عياض بن غنم
+rk2,jgp,m,عائذ بن عمرو المزني
+rdo,k6m,m,عبدالله بن أبي ربيعة المخزومي
+rqk,k2o,m,عبدالله بن زيد بن عاصم الأنصاري
+r5q,jtf,m,جابر بن عتيك الأنصاري
+qsd,jr1,m,جابر بن سمرة
+pzd,cq4,m,عامر فهد ضاحي العازمي
+qxu,c19,m,قصاب عبيد العنزي
+qh9,c8r,u,الفتح
+pyk,c6u,m,عوده عوض ماجد العنزي
+pfj,bej,m,سعود فريح الحربي
+nbk,end,m,رقية عبدالعزيز المزيني
+pg3,dz1,m,التابعي عامر بن شرحبيل الشعبي
+pk2,dao,m,شريح القاضي
+pp9,csh,m,سلمة بن سلامة
+q1f,d9o,m,مسجد عقلا شارع العجيان الظفيري
+qgy,cwr,m,محمد علي محمد الرطام
+qlq,bwz,m,رافع بن مالك||Rafie Bin Malek Mosque
+pnt,bdn,m,غربي خالد العرافة
+nxz,hyo,m,الملا سعود راشد الصقر
+ph4,bu2,m,أحمد بن نصر الخزاعي
+p5q,bxp,m,الإمام الطبراني
+ppo,e1g,m,إبراهيم مطير فالح
+o3j,hi9,m,سعد حزام بن خضير المطيري
+n3r,gr9,m,علي بن أبي طالب رضي الله عنه
+p10,d61,m,واثلة بن الأسقع رضي الله عنه
+pog,cgl,m,عبدالله بن الأرقم
+p8e,cag,m,حنظلة بن الربيع
+owc,c3q,m,الإمام البيهقي
+oyr,br6,m,مبشر بن عبدالمنذر
+pss,bpb,m,عجيل وسعد ماضي المطوطح
+osj,dn3,m,عبدالله غازي الصليلي
+p4r,c5b,m,لبيد بن ربيعه
+p6v,bn8,m,الأقرع بن حابس
+q94,eo0,m,عبدالله عبدالمحسن سالم العظيمان
+nrf,ika,m,مسجد يوسف عبدالرحمن الرومي||Yousef Al-Roumi Mosque
+obt,qoo,m,مسجد الصليبيخات||Sulaibikhat Mosque
+otu,opm,m,مسجد عامر بن أبي وقاص||Saʿad ibn Abi Waqqas Mosque
+o7a,11dr,m,مسجد علي إبراهيم الكليب||Ali Al-Klaib Mosque
+nt4,11ou,m,حصة محمد إبراهيم الغانم||Hesa Mosque
+plu,113d,m,مسجد عبدالله دخيل الشايع||Abdallah Al-Shayi' Mosque
+p7h,118q,m,مسجد سعود عبد العزيز الراشد||Saud Al-Rashid Mosque
+p0g,10jw,m,مسجد الميلم||Al-Mailam Mosque
+skr,12hv,m,مسجد عمار بن ياسر|مسجدةعمار بن ياسر|Ammar ibn Yasir Mosque
+p92,zpt,m,مسجد محمد صالح التركيت||Muhammad Al-Tarkit Mosque
+nys,107q,m,عبدالعزيز المشاري||Abdulaziz Mashari
+omt,109l,m,العثمان (الجامعة)
+rdd,zzz,m,مسجد سيد يعقوب السيد الطبطبائي||Sayed Yaqoub Al-Ansari Mosque
+rev,10da,m,حمد عبدالمحسن العتيقي
+qlo,1019,m,أحمد عبدالله الصقر
+pw5,zld,m,سعيد بن جبير
+q64,zsv,m,مسجد عبد الوهاب عبد الرحمن الفارس||Abdilwahhab Al-Faris Mosque
+qaf,zln,m,مسجد قائم
+qec,zkz,m,عثمان بن عفان
+qx0,119g,m,عبداللطيف سليمان العثمان
+rj9,115v,m,عبد الله بن أبي بكر
+r9n,11dv,m,مسجد فاطمة||Fatimah Mosque
+qjz,11j7,m,أسامة بن زيد
+qg1,12kn,m,مسجد محمد عبدالله الغملاس||Muhammad Al-Ghimlas Mosque
+rs2,129r,m,مسجد الملا عثمان عبداللطيف العثمان||Mulla Othman Al-Othman Mosque
+rtp,11x9,m,مسجد خالد بن الوليد
+r54,12kh,m,مسجد مصعب بن عمير||Mus'ab ibn 'Umayr Mosque
+ren,zc4,m,مريم عبدالعزيز القطامي
+l8c,wy3,m,مسجد عثمان بن عفان
+m98,ynk,m,مسجد مناور حبيب المناور
+l3c,yuo,m,مسجد غثيث بن سيف بن ضمنه المطيري
+kdv,yrd,m,مسجد أبو رافع||Abo Rafi' Mosque
+jlk,wp4,m,مسجد مناحي علي الدواس المطيري||Mnahi Ali Al-Mutairi Mosque
+k2a,y3j,m,مسجد رشيد حمود العدواني||Rasheed Homod Sinan Al-Odwani Mosque
+jxf,y92,m,مسجد حمود ذعار المطيري||Hmood Al-Mutairi Mosqe
+jmd,ye7,m,مسجد سمير صالح الشلاحي||Sameer Al-Shallahi Mosque
+kcn,vlk,m,مسجد منيرة ناصر المطيرات
+me9,xyb,m,مسجد خلف فالح عمار أبا العريف
+l62,zot,m,مسجد محمد ناصر الشهري||Al-Dwaila Mosque
+l6q,z3f,m,مسجد عطارد بن حاجب||Otarid Bin Hajib Mosque
+lss,yvf,m,مسجد عربيد جلوي العربيد||Arbeed Jlewi Al-Arbeed Mosque
+lkg,zao,m,مسجد الإمام النووي||Al-Emam Al-Nawawi Mosque
+m2s,z2r,m,مسجد الخرينج|مسجد بنية متعب الخرينج|Bonya Mtaib Al-Khrenij Mosque
+61k,ioz,u,ميثه سعود النمران
+oa5,1134,m,عبدالمحسن عبدالعزيز البابطين||Abdulmohsen Abdulaziz Al-Babten Mosque
+puw,12h3,m,مسجد سبيكة فهد سعود عبد الرحمن الزبن||Sabika Abdulrahman Mosque
+nqc,1147,m,بدرية الوقيان||Badria Mohammad Al-Wagayan Mosque
+o8d,11zg,m,عبدالعزيز السند||Abdulaziz Mosque
+nxg,11zl,m,عيسى عبدالله عبدالعزيز العثمان||Aisa Abdullah Abdulaziz Al-Otham Mosque
+owk,11lb,m,مسجد حمد الصقر||Hamad Al-Saqer Mosque
+pcm,10nf,m,مسجد أحمد محمد الفارسي||Ahmad Muhammad Al-Farsi Mosque
+qou,122l,m,الربيعان||Rubaiaan Mosque
+q6g,120i,m,طيبة خالد زيد الخالد|مسجد طيبة خالد زيد الخالد|Taiba Khaled Zaid Al-khaled Mosque
+qee,11w8,m,مسجد يوسف بن عيسى القناعي||Yusif Al-Jna'i Mosque
+rc6,126g,m,|الزبير بن العوام|Al-Zubair Bin Alawwam Mosque
+qtp,zfv,m,عثمان بن مظعون||Othman Bin Mazon Mosque
+pgm,zei,m,مسجد صلاح الدين||Salah Al-Den Al-Ayoobi Mosque
+q9p,f6q,m,هيف حسن الحجرف وأولاده||Haif Sons
+qar,fcs,m,أبو قتادة الحارث بن ربعي||Abu Qutada Al-Hareth Bin Rabeai Mosque
+qkq,cjw,m,سمرة بن جندب||Samera Bin Jundub Mosque
+qs5,cmb,m,عائشة عبد الرحمن المنيفي||Aisha Mosque
+qtx,cu0,m,الصحابي الجليل رافع بن المعلى بن لوذان||Rafie Mosque
+r0r,cox,m,سعود شلاش الحجرف||Saud Shalsh Mosque
+qfd,dij,m,حمد عيد المخيال||Hamad Mosque
+kw8,zwt,m,مسجد محمد الصباح|مسجد محمد صباح سلمان الصباح|Mohammad Sabah Salman Al-Sabah Mosque
+kov,zao,m,مسجد سعد سعود العدواني||Saad Suad Al Adwani Mosque
+kt8,z3o,m,مسجد أحمد الرويشد||Ahmed Al-Rowaished Mosque
+kof,103h,m,مسجد مطيره محمد المجاوب|مسجد مطيرة مجاوب الرشيدي|Matera Mujaweb Al Rasheedi Mosque
+mf4,10ab,m,Yousef Abdulhadi Al-Mailam Mosque|مسجد يوسف عبد الهادي الميلم
+m1l,zd6,m,مسجد محمد سعد سالم البيدان||Mohammad Saad Salem Al-bedan Mosque
+lwe,zgd,m,مسجد موضي ادحيم أبو صفرة|مسجد مضحي دهايم أبو صفرة|Mudhi idhayem Abu Safrah Mosque
+lxc,ys2,m,مسجد علي حباب جبر الرشيدي|مسجد علي حباب جابر الرشيدي|Ali Habbab Jaber Al-Rashedi Mosque
+lov,yrn,m,مسجد عمشة حبيب مناور||Amsha Habeb Mnawer Mosque
+lnp,yzf,m,مسجد محمد إبراهيم المزين|مسجد محمد ابراهيم المزين|Mohammad Ibrahim Al-Mezin Mosque
+lpk,zkf,m,مسجد الميلم||Al-Mailam Mosque
+lfw,yt8,m,مسجد نواف محمد سعد سالم البيدان||Nawaf Mohammad Al-Baidan Mosque
+l7z,zh9,m,مسجد ابن شيتان||Ebn Shetan Mosque
+l1b,z2n,m,مسجد عمر بن الخطاب رضي الله عنه||Nwayer Dowayyan Al-Rashid Mosque
+l8z,zwc,m,مسجد ساري مناور الثويمر الرشيدي|مسجد سارة مناور مسعود الرشيدي|Sara Mnawer Masuad Al-Rashedy Mosque
+kxq,zhi,m,مسجد نوير ضويان الرشيدي||Nwayer Dwayyan Al-Rashidi Mosque
+kpb,zra,m,مسجد أبو الأسود الدؤلي||Abo Al-Aswad Al-Doali Mosque
+ktf,zq1,m,مسجد دار القرآن الكريم||Al-Farwaniya Dar Al-Quran Mosque
+l4i,ze6,m,مسجد نزال|مسجد النزال|Al-Nazal Mosque
+myv,xgq,m,مسجد عبدالمحسن محمد الناصر الحمد|مسجد عبد المحسن محمد الناصر الحمد|Abdulmohsen Mohammad Al-Naser Al-Hamad Mosque
+mmu,xq7,m,مسجد جبير بن مطعم رضي الله عنه||Juber Bin Mataam Mosque
+mnq,xfs,m,مسجد الرابية||Al-Rabia Mosque
+mm0,x81,m,مسجد جاسم محمد الزريج||Jassem Mohammad Al-Zrij Mudhor Mosque
+mea,xb7,m,مسجد شيخة ناصر النجدي||Shaikah Naser Ibraheem Al-Najdi Mosque
+meu,xoa,m,مسجد سعد الظبيان||Saad Abdulaziz Al-Dabyan Mosque
+kvr,uru,m,مسجد عوض سلطان المطيري||Awad Sultan Al-Mutairi Mosque
+ney,rjp,m,مسجد أبو عمر يوسف بن عبد البر القرطبي||Abo Omar Yousof Bin Abdulber AlQurtobi Mosque
+n4j,re7,m,مسجد أبو يعلى بن الفراء الحنبلي||Abo Yaala Bin AlFaraa AlHanbali Mosque
+kax,xnu,m,مسجد علي حسين الأنبعي||Ali Hussain Al-Anba'i Mosque
+k8f,x8u,m,مسجد عبدالله المحيجين الراشد||Abdullah Al-Mehejeen Al-Rashed Mosque
+k53,wy9,m,مسجد الحاج مبارك عبدالعزيز الحساوي||Mubarak Al-Hasawi Mosque
+k7d,wou,m,مسجد محمد ناصر الحمد||Mohammad Naser Al-Hamad Mosque
+ju9,wnp,m,مسجد الحاج دغيمان محمد عوض المطيري||Dgheeman Awadh Al-Mutairi Mosque
+jm8,wz5,m,مسجد مسير نايف الديحاني||Mesyar Naif Al-Dihani Mosque
+jrw,x9z,m,مسجد خارجة بن زيد||Khareja Bin Zaid Mosque
+jn8,xfa,m,مسجد عبدالله فهد العمهوج||ABdullah Al-Fahed Al-Amhoj Mosque
+jgx,xiv,m,Falah Bin Basman Mosque|مسجد فلاح بن بصمان
+jax,xvp,m,مسجد الإمام القرطبي||Al-Imam Al-Qurtobi Mosque
+ji6,xv4,m,مسجد حبيب مناور||Habeeb Mnawer Mosque
+jfk,y79,m,Fahed Abdulazeez Al-Fleej Mosque|مسجد فهد عبد العزيز الفليج
+jsj,y5p,m,مسجد عبيدة بن الحارث||Obaida Bin Al-Hareth Mosque
+jt3,xpv,m,مسجد عكاشة بن محصن|مسجد عكاشة بن مفحص|Okasha Bin Mefhis Mosque
+jyn,xhw,m,مسجد عويض المطيري||Owaiyed Ayez Al-Mutairi Mosque
+kg3,vye,m,مسجد عمرو بن العاص رضي الله عنه||Amr Bin Saeed Bin Al-Aas Mosque
+kdm,w8j,m,مسجد خالد المهنا||Khaled Al-Mhana Mosque
+is7,10im,m,Airport Mosque|مسجد المطار
+oml,dhj,m,وائل بن حجر
+ryz,1001,m,مسجد الصالحية||Al-Salhiya Mosque
+prl,103l,m,مسجد العدساني||Al-Adsani Mosque
+q1y,10ir,m,مسجد عبد الله خلف الدحيان||Abdullah Khalaf Al-Dhayyan
+okj,ppk,m,سلمه سعود المحجان
+oc1,pak,m,سعد بن معاذ||Saed Bin Moaz
+obt,pme,m,عبدالله بن رواحة
+nfp,fyh,m,الحسن البصري
+ozx,wb4,u,
+od0,vq6,u,
+oea,v7b,m,قيس بن عبد الله الأسدي (كلية الشرطة)
+oky,vha,m,أسعد عبدالعزيز السند
+nah,n9d,m,مسجد الشيخ مبارك الحمد المبارك الصباح
+n6q,hn8,m,الملا سيد عبدالوهاب الحنيان
+nex,hdw,m,الشيخ أحمد الخميس
+npg,gdr,m,أبو بكر الصديق رضي الله عنه
+nea,gwq,m,كعب بن زيد الأنصاري
+nwp,h0h,m,زيد بن حارثة رضي الله عنه
+o05,goz,m,الإمام ابن دقيق العيد
+oag,ibi,m,الشيخ عيد ابداح المطيري
+lv1,zoy,m,مسجد دلوم محمد الدلوم
+qo6,cqw,m,البراك
+q75,f4f,m,دار القرآن الكريم
+r6n,112s,m,مسجد عثمان عبدالرحمن عبدالوهاب الفارس||Uthman Al-Faris Mosque
+tmf,112u,m,أحمد عبدالله||Ahmed Abdullah
+tls,1118,m,مسجد البحارنة القديم||Al Baharna Old mosque
+tnd,10yz,m,النصف||Al Nusif
+q4r,kgm,m,الإمام ابن الصلاح
+q53,l1l,m,الإمام شمس الدين بن قدامة
+r81,11mk,m,العباس بن عبدالمطلب
+kz0,qd7,m,مبارك فالح النوت
+n66,mbu,m,مسجد الإمامين الكاظم والهادي||Imams Kadhim & Hadi Mosque
+c4w,12f4,u,
+r8g,ciy,m,الشيخ مبارك عبدالله المبارك الصباح
+ri2,db1,m,عبدالرحمن بن عوف
+r8d,ddd,m,عبدالرحمن الكمالي
+r7w,d71,m,عبدالله بن عمر
+q8p,dm2,m,الشيخ سالم العلي الصباح
+nrw,mwd,m,مسجد عقبة بن نافع||Uqba ibn Nafi' Mosque
+s1y,11lq,u,
+qi9,jrr,m,القاسم بن محمد بن أبي بكر الصديق
+l0k,q0f,m,مسجد ضاحي||Dhahi Mosque
+qmf,iim,m,أبو سبرة بن أبي رهم
+8al,m1a,m,الفاروق عمر بن الخطاب رضي الله عنه
+tlj,q1j,m,منيرة عثمان حمد السعيد

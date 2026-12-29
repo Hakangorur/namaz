@@ -1,0 +1,33 @@
+z1s,3i2,m,Şahinkale Cami
+1b9,7kw,m,
+wky,1fv,m,
+v2p,va,m,
+l5e,tlr,m,
+lxm,u4g,m,
+m6b,t3d,m,
+ltr,t0k,m,
+ho7,um1,m,
+hs4,vdh,m,
+i58,ytl,m,
+k8m,e5z,m,
+hyp,8vt,m,
+bk0,coe,m,
+fkk,m9b,m,
+fm1,o9d,m,
+f6z,101r,m,
+l6,5fe,m,
+2wq,14w,m,
+3i9,t6,m,
+xyr,44b,m,Eskiköy Merkez Cami
+5e,an5,m,
+oob,x1p,m,
+ohi,xrr,m,
+oe9,xb2,m,Merkez Cami
+obi,xjz,m,
+tre,d91,m,Kuluncak Hüdaverdi Cami
+ond,xgc,m,Paşa Cami
+o0o,xu7,m,Hafız Cami
+omv,wsw,m,
+o2y,x5z,m,İstasyon Cami
+yc7,49x,m,Gökburun Cami
+onr,t96,m,

@@ -1,0 +1,3 @@
+p2f,126o,m,Masjid e Ali
+128x,mgi,m,Jamia Masjid Seerani
+1286,mpr,u,Seerani Imam Bargah

@@ -1,0 +1,22 @@
+s3f,dpp,m,مسجد امیرالمؤمنین
+r0l,eab,m,مسجد جامع
+qkp,euk,u,Fateme Zahra
+tjb,fk7,m,مسجد صاحب‌الزمان (عج) شهرک آیت‌ا.. مدنی بیلند||Sahebzaman Mosque
+10bb,vo1,m,مسجد جامع
+pt7,fgb,m,مسجد جامع قدیم||Old Jameh Mosque
+cg8,61m,u,
+cfe,63g,u,
+cbz,635,u,
+ss3,d69,u,
+qzt,eb9,u,مصلی امام خمینی
+qnm,evn,m,مسجد ابوالفضل صددستگاه||Masjed
+qkv,kav,m,مسجد جامع بیدخت
+sez,hco,m,مسجد جامع دلوئی
+sbq,hff,m,مسجد صاحب‌الزمان دلویی
+sir,h82,u,قدمگاه امام علی||Imam Ali
+sfc,hbc,u,
+bhl,auw,u,
+gqi,n66,m,مسجد صاحب الزمان
+co1,6cj,u,امام زاده احمد
+q82,hrx,u,
+rze,dds,m,مسجدالنبی||Masjed-ol-Nabi mosque

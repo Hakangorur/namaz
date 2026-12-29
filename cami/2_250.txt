@@ -1,0 +1,42 @@
+vja,233,m,
+xz3,anr,m,Masjid Al-Falah Secata Rindam XIII/Merdeka
+xfv,a1k,m,Masjid Al Khairaat Girian Bawah
+xjj,a0g,m,Masjid Jami An Annur
+y56,a4i,m,Masjid Al Muhajirin
+w35,dxc,m,Masjid Al Hidayah Paunden|مسجد الهداية
+y6a,evp,m,Masjid Ribaathul Quluub
+yki,evg,m,Masjid Agung Nurul Huda
+ym8,f7l,m,Masjid Baitul Makmur
+ybm,fae,m,Masjid At Taqwa Pateten II|مسجد التقوى
+yht,f8g,m,Masjid Al Gufron
+ye3,f3z,u,
+y6i,etj,m,Masjid Alhuda
+11ae,5y0,m,Masjid Fastabiqul Khairaat Kumersot|مسجد فاستبقوا الخيرات
+zpr,hcs,m,Masjid At Taqwa Polair Tandurusa|مسجد التقوى
+yvj,b49,s,Musholla Mardatilla
+xyv,8hq,m,Masjid Jami' Nurul Hidayah
+y0g,7om,u,
+uvj,14p,m,Masjid Al-Ikhlas
+zlf,fi6,m,Masjid Al-Fathir Winenet Satu
+1283,kex,m,Masjid Ar Rahman Kareko
+129l,50z,m,Masjid Besar At Taqwa Karondoran
+12fu,4re,m,Masjid Al Ihsan|مسجد الإحسان
+z89,fe1,m,Masjid Nurul Iman|مسجد نور الإيمان
+ysn,fcv,m,Masjid Al-Manshurin Tinumbala
+yue,f8h,m,Masjid Jami Al Ihsan Tinombala
+yrs,f2o,m,Masjid Al Azhar Jalan Unyil|مسجد الأزهر
+ysn,eyo,m,Masjid Alfalah Empang|مسجد الفلاح
+z52,f12,m,Masjid Jami Al Muhajirin Kakenturan 2
+z1v,ey9,u,Musolah Darul Arqam
+z8z,ewo,u,Musolah Jabal Nur
+yix,e61,m,Masjid Al-Ikhlas Kusu-Kusu|مسجد الإخلاص
+yls,drc,m,Masjid Miftahul Jannah|مسجد مفتاح الجنة
+yf3,d0i,s,Mushollah Rohis
+yp1,dbx,m,Masjid Syuhada Pakadoodan
+yht,cnd,m,Masjid Darussalam Madidir Unet|مسجد دار السلام
+z3j,eev,m,Masjid Al Hikmah|مسجد الحكمة
+x86,fbv,m,Masjid An Nashr Batulubang|مسجد النشر
+xbd,fra,m,Masjid Al Hijrah Papusungan Batulubang|مسجد الهجرة
+ytz,a73,u,Musolah Raudhatul Jannah
+xje,9a8,m,Masjid Baitil Ala
+zgg,gv4,m,Masjid Al Fajar Tandurusa|مسجد الفجر

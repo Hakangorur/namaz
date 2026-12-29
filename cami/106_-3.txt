@@ -1,0 +1,51 @@
+tvs,5zc,m,Jamia Mosque Gulzar-e-Habib
+vgm,54s,m,Masjid Al Khair
+v7g,3cr,m,Masjid Umar
+u2g,5lk,m,Noor Al Hadi Mosque
+ihx,5iz,u,Chesterfield Muslim Association
+rkm,1dd,m,Jamia Masjid & Usmania Education Centre
+u7d,572,m,Aaliyah Mosque
+uf4,5ce,m,Jamia Mosque
+syw,1ag,u,Al-Huda Islamic Centre
+tyn,5po,u,Al-Huda Academy
+u1j,5ve,m,Elahi Jame Mosque
+u3c,6h6,u,Markazi Jamia
+tww,3s8,m,Baitul Afiyat Mosque
+vhs,3w2,m,Jamia Masjid Ghausia
+seg,1sb,u,Anjuma E Haideria
+vy1,7vh,u,Madani Education Centre
+w4t,7us,m,Hanfia Masjid
+v7r,4sf,u,Yorkshire Muslim Academy
+vpl,80l,m,Masjid Abu Bakr
+upc,3i8,u,Grimesthorpe Academy
+u7l,30r,u,Fatima Community Centre
+udy,34c,u,Dar Ul Aloom Saddiqia
+uc8,394,m,Al-Rahman Mosque
+u65,389,m,Masjid Mohammed
+vcn,3mp,m,Jamia Dar Ul Uloom Qadiria Jillania Centre
+11ey,o15,u,Baitul Baseer
+wbc,46r,m,Firth Park Mosque
+xsf,bvs,m,Masjid Uthman
+xy0,c5u,m,Masjid Al-Salam
+x0u,9hv,u,Ferham Islamic Cultural Centre
+ty9,681,u,Al-Shafeey Centre
+vfe,4xr,m,Madni Jamia Masjid
+ua7,3gw,m,Masjid Sunnah
+v5h,30f,m,Masjid Noor
+uak,30v,u,At-Taqwa Centre
+u1g,1f2,m,Masjid Risalah
+x9f,agu,m,Jemia Mosque
+ww4,b2n,u,Faizan E Madinah
+xa6,a5e,m,Jamia Masjid
+x5l,8zd,m,Jamia Masjid Noor-Ul-Huda
+wu5,bik,m,Jamia Masjid
+xhq,by8,u,Markazul Uloom Al Islamiyya
+xrl,blr,m,Jamia Masjid Abu Bakr Mosque
+v7x,4k0,m,Sheffield Grand Mosque
+s7g,21s,m,Baitul Mukarram Jame Masjid
+s3j,21z,m,Medina Mosque
+w1o,dix,m,Raza-E-Mustafa Mosque
+b4p,nzi,m,Mansfield Jamee Masjid
+ta0,9p,u,Muslim Welfare House
+tk9,438,u,Wybourn Islamic Centre
+rob,22o,m,Makki Jamia Mosque

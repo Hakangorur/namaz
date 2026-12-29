@@ -1,0 +1,13 @@
+11vc,fjy,m,Masjid Al Riaz
+pvf,9kl,u,Maddersa Molvi Muhammad Hassan Langah
+q6n,9it,m,Piran Ji Masjid
+qbt,9dx,m,Jamia Masjid Qadriya Sikandariya
+qen,9g7,m,Masjid e Quba
+ql1,9e2,m,Madinah Masjid Saleem Pur
+qk1,9fe,m,Jama Nooria Masjid
+qon,9om,u,Fizan e Madinah
+qqd,9ox,m,Jama Muhammadi Mosque
+vi3,evc,m,Memon Masjid
+vk7,euu,m,Makki Masjid
+219,ibu,m,Rahmania Masjid Kathri
+t2p,suo,u,Qadariya Sikandariya

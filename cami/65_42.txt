@@ -1,0 +1,34 @@
+bxp,3gy,m,مسجد
+4ee,6ch,m,|مسجد|Mosque
+717,qmy,m,|مسجد|Mosque
+46o,303,m,|مسجد
+9ut,x4h,m,|مسجد|Mosque
+cps,utp,m,مسجد زاوية القصرين||Mosque
+byb,2cj,m,مسجد ابي ذر الغفاري||Mosque
+4k9,j5x,m,مسجد ذات النطاقت|مسجد ذات النطاقين|Mosque
+6e2,2z2,u,
+das,472,m,مسجد عتبة بن غزوان||Mosque
+7to,5th,m,مسجد الصفاء والمروة||Mosque
+8bj,2a3,m,مسجد موسي بن نصير||Mosque
+d0l,m2s,u,
+313,hzu,u,
+9z0,nrh,u,
+c1g,d36,u,
+e4f,f4h,u,
+5d7,de0,u,
+das,477,u,
+5d5,de3,u,
+14n,de0,u,
+eg6,kum,u,
+c8s,vqv,u,
+1mu,10ul,u,
+ggf,7x9,u,
+8bh,29z,u,
+6e2,2z2,u,
+6e6,2yh,u,
+9td,10gi,m,|مسجد
+8wm,v00,m,مسجد عقبة بن نافع
+4kh,j5r,m,
+ezq,z8y,u,
+4s9,jea,m,مسجد البياضة
+c6n,8ir,m,|مسجد

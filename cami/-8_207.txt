@@ -1,0 +1,26 @@
+eld,2ox,m,Masjid Jami' Al-Kautsar
+iy4,mgg,m,Masjid Jamik
+hoc,nip,m,Masjid Jami Al-hikmah
+jce,nqa,m,Masjid Nurul Khasanah
+j8e,n9q,m,Masjid Pasar Baru
+jcu,n0w,m,Masjid Al Ikhsan
+j6q,n4l,m,Masjid Assaadah
+j6a,n1w,m,Masjid
+j5m,mxk,m,Masjid Istiqomah
+qq0,kww,m,Masjid AL Hijriah
+qpk,krq,m,Masjid Jami Nur Arafah
+qf2,lct,m,Masjid Al Ittihadiyah
+pei,l65,m,Masjid Fastabiqul Khoirut
+qdr,kla,m,Masjid AL Akbar
+ows,mpt,m,Masjid
+qea,l8l,s,Mushola
+pyg,lc8,m,Masjid At Taqarub
+qav,la2,m,Masjid Al Hikmah Baru
+iej,pex,m,Masjid
+jcb,ov1,m,
+1x7,naw,u,
+g6m,2nk,u,
+j4s,o19,m,Masjid Alkurnia
+jea,nay,u,
+ke0,mfx,m,
+wn,nlr,m,Masjid Al-Furqon

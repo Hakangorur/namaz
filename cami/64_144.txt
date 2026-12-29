@@ -1,0 +1,30 @@
+56j,wpl,u,Muhajreen
+525,wmy,u,Haider-e-Karar
+55t,wgl,u,Madni
+58w,wm8,u,Jafria
+5d0,wlb,u,Sidiq-e-Akbar
+5e1,wru,u,فیضان عباس
+5c5,wqt,m,مرکزی بڑی جامع
+5e4,wxh,u,محمدی
+5xq,znv,u,Hazrat Pir Khadam Hussain Darbar
+lzu,lgr,m,Jamia Masjid Block-1
+ln8,krl,m,Abu-Hureira Masjid
+uqd,2cq,m,Mian Yar Muhammad Masjid
+pb9,jcj,m,Masjid Abdul Aziz Bola
+us7,2cl,u,Darbar Shareef
+pg8,j9z,u,Eid Gah/ Janaza Gah
+mo0,lry,m,Masjid E Madina
+myt,lx2,u,Maajid Riaz Ul Jannah
+n30,lyq,m,Masjid Anwar E Madina
+l3i,k7r,m,جامع مسجد|مسجد جامع|Jamia Masjid
+mzx,ri0,m,Haigian Wali Masjid
+ud7,jim,m,جامع مسجد|مسجد جامع|Jamia Masjid
+vxy,frz,m,Jamia Masjid Kund
+v49,kbo,m,جامع مسجد|مسجد جامع|Jamia Masjid
+1032,fht,m,Dada Golra Masjid
+11pn,cbf,m,جامع مسجد|مسجد جامع|Jamia Masjid
+11ns,c5a,u,
+11sa,e0p,u,
+11q7,cdz,u,
+mvn,qo7,u,
+mn8,p04,m,

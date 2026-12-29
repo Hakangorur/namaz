@@ -1,0 +1,13 @@
+au8,8f1,u,Islamska zajednica Hrvatske - Mešihat
+vqz,np,m,Mujo Kotezlija Mosque
+vr1,nu,m,Mujo Kotezlija mosque
+vr1,nv,m,Mujo Kotezlija mosque
+djr,pus,m,Dživar džamija Donje Čičevo
+g9a,qqf,m,Osman Pašina Džamija||Osman Pasha Mosque
+g91,qu0,m,Sultan Ahmedova džamija
+djf,pv2,m,
+gf1,pnt,u,
+tb3,x7r,m,Careva džamija
+f9n,pig,m,Džamija Pridvorci
+yy8,6do,m,Džamija
+g8l,oi2,u,

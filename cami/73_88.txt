@@ -1,0 +1,145 @@
+gnn,128d,u,مزگەوتی گوندی کونەمار
+4tt,q8q,m,مزگەوتی حاجی نامیق الاطرقچی||Haji Namiq Atraqchi Mosque
+7na,mh5,m,مزگەوتی ئافریان||Afryan Mosque
+ry2,4zz,m,مزگەوتی گەورەی بلێ||Ble Great Mosque
+7qv,upv,m,Bawyan Mosque
+bfr,pk7,m,Senawa Mosque
+e12,qq7,m,
+bv1,rhs,m,
+8v6,ow4,m,Omar Agha Mosque
+9bj,q6y,m,Kalakin Mosque
+8nz,qx7,m,Parkin Mosque
+7h7,ukm,m,Rasti Mosque
+8cu,v7q,m,مزگەوتی خێرخوازان||Kherkhwazan Mosque
+9xl,ovy,m,مزگەوتی بەنۆکە|مسجد بنوكة|Banoka Mosque
+921,vsv,m,Zargli Khalifan mosque|جامع زارگلي خليفان
+wwl,3hi,u,
+44l,rbh,m,Great Mosque of Harir|جامع کبیر فی الحریر
+3w6,rjz,m,Salim Harir's Mosque
+3kv,rur,m,Omer ibn Khatab Mosque
+4gb,qlj,m,مزگەوتی حاجی مستەفا||Haji Mustafa Mosque
+3vz,rb7,m,مزگەوتی التوحید|جامع التوحید|Tawhid Mousque
+3px,qu0,m,مزگەوتی قەڵاتە سۆر|مزگەوتی قەڵاتە سور|Qalata Sor Mosque
+3x5,qmc,m,مزگەوتی سەلاحەدینی ئەیوبی|مزگەوتی سەلاحەدین ئەیوبی|Salahaddin Ayubi Mosque
+8qf,qdp,m,مزگەوتی رسول اللە|جامع رسول الله|Rasulullah Mosque
+7wi,o9n,m,مزگەوتی گولەک||Gulak Mosque
+8pl,q7m,m,مزگەوتی احمد ئاغا|جامع احمد اغا|Ahmad Agha Mosque
+4gm,qy5,m,مزگەوتی ئەبو بەکری سدیق|مزگەوتی ئەبوبەکری سەدیق|Abu bakr Sdiq Mosque
+8ny,12ax,m,مزگەوتی بێخاڵ||Bekhal Mosque
+43s,qqj,m,Shahedaby 1 of Shubat Mosque
+4tz,pe2,m,مزگەوتی پیرباڵ||Pirbal Mosque
+55a,pfv,m,مزگەوتی بەهەشت||Bahasht Mosque
+4o0,pqu,m,مزگەوتی کۆنی باتاس||Old batas mosque
+el,qpq,m,المسجد العظيم بصرما||Great Mosque of Basrma
+16y,tn3,m,مزگەوتی باویان||Bawyan Mosque
+2be,s2h,m,مزگەوتی خرواتان||Khrwatan Mosque
+3in,r7x,m,مزگەوتی دوو برا|جامع دوو برا|Two Brothers Mosque
+3z8,r3a,m,مزگەوتی دایک||Dayk Mosque
+4o3,qkn,m,مزگەوتی (معمل تعلیب) شادی||Shadi (canned factory) Mosque
+529,pzq,m,مزگەوتی مام سعید باتاس||Mam Saed Mosque
+4i1,q93,m,مزگەوتی تەبایی||Tabaiy Mosque
+4nm,qgi,m,حاجی کاکەی جامچی||Haji kaky jamchy Mosque
+84,r06,m,Shekh Mala Khdr Mosque|مسجد شيخ ملا خذر|Masjd shex mala xdr
+4bh,q71,m,مزگەوتی بڕاواداران||Brwadaran Mosque
+h54,1087,m,مزگەوتی حاجی سیامەند||Haji Syamand Mosque
+fyr,10xh,m,مزگەوتی ئاشتی||Ashti Mosque
+n9a,ixy,m,||Great Mosque of Shanadar
+g9v,plq,u,
+eqn,qk1,m,Hanara Mosque
+e90,qvd,m,مزگەوتی أحمد ئەرگوشی||Shahid Ahmad Taha Argoshy Mosque
+oli,qed,m,|جامعة ئازادی|azadi mosque
+ik2,ns2,u,
+52l,q9s,m,مزگەوتی عثمان بن عفان||Othman Ibn Afan Mosque
+6d7,o3e,m,مزگەوتی دەربەندۆک||Darbandok Mosque
+hpx,1db,m,مزگەوتی گەورەی بجیل||Bjeel Great Mosque
+gky,88h,m,||Rulky Upper Mosque
+h1x,125,u,مزگەفتا نەبی یونس
+exu,ak3,m,مزگەوتی روناهی||Runahi Mosque
+736,tse,m,Chwar Bra Mosque
+6u7,u93,m,Lower Jolamerg Mosque
+hgm,20g,m,مزگەفتا بانیێ||Banî Mosque
+hjj,129,u,محمد ابو سهيل سورجي
+hkw,181,m,مزكفتى سةلةفي بجيل|جامع سرهلدان|Serhaldan mosque
+ac0,j0l,m,||Kani Chrgan Mosque
+7sh,vr7,m,مزگەوتی رسول الله||Rasullulah Mosque
+8dt,vuc,m,مزگەوتی شاری مەدینە||Shari Madina Mosque
+frm,bv3,u,مزگەفتا خەلا
+5au,q77,m,||Mala Sharif Mosque
+815,ve2,u,مزگەوتی سەید عەبدوڵڵا
+8fr,v5k,m,مزگەوتی شێخ پیرۆت||Shekh Pirot Mosque
+8l9,vdc,m,||Shekh Ahmadi Kolaki Mosque
+8fs,ls7,m,||Flun Mosque
+thx,tzz,m,||Maran Mosque
+w20,u9n,u,
+u5a,sxa,m,||Masan Mosque
+vzp,y6o,u,مزگةوتی كۆلكا
+24i,ykp,m,Salahaddin Ayubi Mosque
+6n4,unp,u,مزگەوتی
+453,xaf,m,مزگەوتی بەهەشت||Bahasht Mosque
+v5s,qy7,u,مزگةوت
+vau,rbo,u,مزگةوت
+z59,own,u,مزگەفتی خێرەزوک
+xz2,p82,m,مەمۆلان||Mamola Mosque
+4ru,h9x,m,||Kbor Mosque
+3po,i83,m,||Jamasor Mosque
+33e,mqo,m,||Bardagawr Mosque
+5cc,pz1,m,مزگەوتی حاجی جلال هەمزە مامسال||Haji Jalal Hamza Mosque
+9if,leo,m,مزگەوتی ئامۆکان||Amokan Mosque
+4x1,pn3,m,مزگەوتی دار السلام||Dar Assalam Mosque
+hf7,6gp,m,||Old Kalat Mosque
+fef,bsi,m,مزگەفتا خەلا||New Khala Mosque
+atn,f75,m,مزگەوتی تۆبەکاران||Tawbakaran Mosque
+4x2,lp3,m,مزگەوتی بەرازان||Barazan Mosque
+4w,qd5,m,مزگەوتی برایەتی||Brayaty Mosque
+1or,k9q,m,Marzan Mosque
+80k,uu2,m,مزگەوتی أبوبكر الصديق||Abubakr Assdiq Mosque
+yrg,j5d,m,Kani Lanj Mosque
+6dn,j51,m,||Armandan Mosque
+hqi,ohz,u,ماولیانی خواروو
+8s8,hwh,m,مزگەوتی ناوشیوانی خواروو||Nawshiwan lower Mosque
+8gi,r9c,u,
+599,pqx,m,At-Taqwa Mosque
+24,rh5,m,مزگەوتی جۆلەمێرگ||Jolamerg Mosque
+47,qtb,m,مزگەوتی خرواتانیان||Khrwatanian Mosque
+1fl,o1b,m,مزگەوتی باشوورەی خواروو||Bashuray Khwaru Mosque
+1zf,1223,u,
+1uw,12en,u,
+8nw,vcj,m,مزگەوتی عەلیاوە||Aliawa Mosque
+9go,vgl,m,مزگەوتی فاطمە||Fatima Mosque
+8g0,vf7,m,مزگەوتی مەلا خدر||Mala Khdr Mosque
+75d,u9h,m,مزگەوتی ىیلالی عەبەشی||Bilal Abashi Mosque
+jcu,ycu,m,مزگەوتی هەرماوە||Harmawa Mosque
+pf3,pg3,m,مزگه‌وت||Mosque
+xpt,3z,u,مزگه‌وت||Mzgawt
+axe,vo3,u,
+b1t,vh6,m,مزگەوتی گەورەی سرێشمە||Sreshma Big Mosque
+7od,h9,m,
+gnj,128e,u,
+34o,6hb,u,
+9xo,ovr,m,Banoka Mosque|مسجد بنوكة
+f0r,ncs,m,Bekhma Mosque
+3w8,rb5,m,
+3ir,r7n,u,
+9vm,xhg,u,
+3p1,qtg,u,
+3pd,qtn,u,
+gkn,88e,m,
+4ga,qlk,u,
+3ks,ruh,u,
+4ng,qge,u,
+4nt,qkn,u,
+8aj,v4g,m,
+7h2,ukj,u,
+8pa,q7j,u,
+km9,wym,u,مزگه‌وتی ئەشکەوتوان
+5as,q6x,u,
+731,tsj,u,
+43p,qqd,u,
+8x4,kgm,u,
+8xc,kgr,m,مزگەوتی بڕوا||Brwa Mosque
+7wp,o9n,u,
+eq,qpl,u,
+fec,bsl,u,
+b9o,qn0,u,
+8as,v42,m,مزگەوتی سەلاحەدین|مسجد صلاح الدين|Salahaddin Mosque
+1fl,o1e,u,

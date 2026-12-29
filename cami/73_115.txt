@@ -1,0 +1,4 @@
+vbf,xui,m,مسجد جامع
+uze,xmi,m,مسجد امام حسین
+bz7,4yi,m,مسجد جامع خرم آباد
+d16,29r,u,Abolfazl Al Abbas

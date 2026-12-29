@@ -1,0 +1,44 @@
+326,srp,m,Mosquée Oum Ali||Mosque
+40j,xut,m,Mosquée Sidi Abelkader||Mosque
+5ec,10i2,m,Mosquée Snek||Mosque
+9x4,zmq,m,مسجد الرحمة بدرناية
+124p,10iv,m,جامع الهداية||Mosque
+w30,8fz,u,
+wzz,4uo,m,مسجد الرحمن
+11gq,pio,u,
+1275,one,u,
+11ou,62g,u,
+11x2,5ua,u,
+mmi,lgf,m,مسجد عثمان بن عفان||Mosquée othman ben affan
+vhg,9ox,u,
+vaw,7xs,m,
+vfv,a9s,u,
+vqr,abp,m,
+wcw,9ak,m,مسجد عثمان بن عفان
+v01,9qr,m,Masdjid al-Hidjra;مسجد الهجرة|مسجد الهجرة|Masjid al-Hijra
+v5m,9yi,m,Masdjid Al-Husain;مسجد الحسين|مسجد الحسين|Masdjid Al-Husain
+w1d,8qp,u,Centre Islamique;المركز الإسلامي|المركز الإسلامي
+w2y,8rg,m,Mosquée Hamza Ben Abdelmottalib;مسجد حمزة بن عبد المطلب|مسجد حمزة بن عبد المطلب
+upx,8nr,m,مسجد عمر بن عبد العزيز||Masjid Umar bin Abd al-Aziz
+unc,84b,u,
+fs6,d4r,m,Mosquée Hamza Ben Matlab
+g8x,d9p,m,مسجد بلال
+uvz,9bd,m,
+v6f,8p5,m,مسجد أنس بن مالك
+uaj,7e7,m,
+u0j,94h,m,مسجد الصحابة
+uhe,9ao,m,مسجد سعدي الصديق
+v6h,9h0,m,Mosquée El Atik;المسجد العتيق|المسجد العتيق
+wkw,5iv,m,
+wgq,8dl,m,Mosquée Hudhayfah Ibn Al-Yamân;مسجد حذيفة بن اليمان|مسجد حذيفة بن اليمان
+gme,czb,m,
+sa1,ied,m,مسجد الصحابة
+sy4,iij,m,مسجد الهجرة
+tpj,85i,m,مسجد ياسر
+tz9,7yr,m,مسجد خديجة أم المؤمنين
+vgy,7at,m,
+uof,6yl,u,
+wtq,8rf,u,
+vb7,7xf,m,Grande Mosquée Cheikh Larbi Tébessi;الجامع الكبير العربي التبسي|الجامع الكبير العربي التبسي
+ru,n8j,m,مسجد النور
+vvq,9ca,m,

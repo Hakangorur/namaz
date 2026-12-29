@@ -1,0 +1,198 @@
+qa9,jbp,u,
+4ok,zsh,m,مسجد الشيخ عبدالله بن أحمد
+85m,wbp,u,
+aew,tv8,u,
+hnb,qqj,m,جامع مجز الصغرى
+fep,sjx,u,
+ji5,nxd,u,
+j5r,pn7,u,
+40a,10dv,u,
+soq,gan,m,جامع الشيخ خليفة||Sheikh Khalifa Mosque
+sub,g0o,m,|مسجد
+zar,284,u,
+jmq,e53,u,
+uz3,h5h,u,
+ruc,ja4,u,
+pbo,jpm,m,جامع غيل الشبول||Ghail Shaboul Mosque
+tpl,huz,u,
+zm8,bi4,u,
+6c1,n1r,u,
+5rl,lr4,m,جامع الفليج
+bmw,stc,u,
+bhq,szl,u,
+pai,dcv,m,مسجد الفاروق
+qo4,hje,u,
+qq8,hy3,m,مسجد مركز صحار الصحي
+qfw,ig3,u,
+pzu,jyz,u,
+pao,kl8,m,جامع عبدالله بن عباس رضي الله عنهما
+4z6,gbw,u,
+5an,gn0,u,
+2d3,8s5,u,
+jr,bse,s,مصلى للنساء
+nqc,koq,u,
+tbh,fjy,u,
+fmn,rbu,m,جامع الغبري
+fma,rh3,u,
+fx8,quw,u,الوهيبي
+flr,rss,m,جامع العبر
+38v,11m4,u,
+3hf,11ok,s,مصلى للنساء
+3i5,10gw,u,
+2ln,10qz,u,
+30y,10ky,u,
+3fi,10qa,u,
+49h,127v,u,
+3qv,115l,u,
+hu2,ph6,m,جامع الشافعي
+in8,pud,u,
+mmo,kce,u,
+pqs,hha,u,
+pc6,hch,u,
+wsq,8cn,u,
+wyq,8vw,u,
+mi2,fek,u,
+rbg,gji,u,
+rle,gfl,u,
+rnk,jjn,u,
+rhd,jnz,u,
+ajt,rsj,u,
+ey7,rmv,m,جامع المصطفى
+fea,rnv,u,
+g50,r3p,u,
+gd5,rmp,u,
+gmr,qby,m,جامع مجز الصغرى
+bwj,sjh,u,
+ajw,sji,u,
+yxd,ca2,u,
+yy8,c44,u,
+z2u,c5t,u,
+ysc,cfd,u,
+wnc,8kp,u,
+qa9,i3a,u,
+qpp,i7l,u,
+u9w,fdl,u,
+uyp,f1o,u,
+unf,f01,m,جامع الغشبه
+qny,ire,u,
+qpl,ifn,u,
+qn2,j65,m,مسجد الهمبار
+r6o,i8y,u,
+mzd,mw1,u,
+dwj,on5,u,
+czw,twz,m,جامع سور البلوش
+d8p,u5v,u,
+cs3,u47,u,
+c9b,syc,u,
+d1v,u94,u,
+cty,u0f,u,
+cbv,uhu,m,جامع رويلة البدو الغربي
+cjl,uai,u,
+cmk,ui5,m,مسجد حارة البلوش
+co1,u1g,u,
+clc,u5w,u,
+bvg,v0q,m,جامع خور الحمام الغربي
+ccq,upq,m,جامع رويلة البدو الشرقي
+a5e,w64,u,
+7gw,zcs,m,جامع الرده الشرقي
+6eg,106r,u,
+6i0,10lf,u,
+6my,xoa,m,جامع الرده
+5zk,y8k,u,
+67l,y4k,m,مسجد التوحيد
+526,yhs,u,
+56s,zaq,u,
+5d3,z6t,m,مسجد الهدى
+5j3,z8w,u,
+5x3,z3v,m,جامع الإمام جابر بن زيد
+5uo,yuv,m,مسجد المغفور له سالم العياشي
+63k,z99,u,
+4oh,106i,u,
+4i6,zgv,u,
+b70,ubl,u,
+8ev,ycw,u,
+8n1,y4w,u,
+8ot,xys,u,
+kul,n61,u,
+kia,nsd,u,
+klu,mxr,m,مسجد الشبلي
+kq6,njo,m,جامع العوينات
+llz,mop,u,
+qr4,g5s,u,
+qqa,fw3,u,
+x88,e1l,u,
+sde,iyq,u,
+xni,dlo,u,
+xvm,dfy,u,
+zec,bnd,u,
+za4,bwp,u,
+zfl,br6,u,
+zbe,bot,u,
+xen,crv,u,
+wme,con,u,
+wuf,e2a,u,
+wbe,bx5,u,
+a3p,q79,m,مسجد أنس بن مالك
+b7c,rbw,m,مسجد عبدالله خويطر
+ahj,rbp,m,جامع الحوسني
+br4,qpk,m,مسجد ذي النورين
+a5e,qit,m,مسجد علي الزعابي
+bea,qzz,u,
+axx,r4g,m,مسجد حذيفه بن اليمان
+5xs,lfh,u,
+ejo,t7k,m,مسجد الإمام جعفر الصادق
+f4w,sxt,u,
+ehg,tag,u,
+e9k,tg0,m,مسجد النور
+ebz,tep,u,
+ew5,t1m,u,
+e1p,sz8,u,
+gb4,rxp,u,
+g70,rvu,u,
+paq,kfg,u,
+pcg,jlc,u,
+ofo,jmh,u,
+p15,jxd,u,
+p4e,kia,u,
+p9,10uu,u,
+4bo,ztn,m,جامع ديل آل بريك
+37u,zym,u,
+52v,10n8,m,مسجد العدل
+5cv,122x,u,
+5g6,11qc,u,
+62v,111z,u,
+wg7,8i8,u,
+o4m,jto,m,Sultan Qaboos Grand Mosque Sohar
+qin,i6f,u,
+uki,dxf,u,
+qc4,iu3,u,
+r7j,i1r,m,جامع الوقيبه
+db4,u3b,m,جامع سوق صحم
+61d,xzf,m,
+4x6,ysb,m,جامع الشيخ سيف بن محمد الحوسني
+4s4,zxk,m,جامع الشافعي
+6r4,zlw,m,جامع الرده الساحلي
+b8j,s4j,m,مسجد الأعلى
+f2f,rsp,m,مسجد الرحمن
+owu,jqm,m,مسجد المكرمه
+noq,7mc,m,
+jk5,2uq,m,
+rw9,iww,m,
+pci,dpn,u,
+pbz,dpn,m,مسجد مستشفى صحار
+r2z,hrv,m,مسجد الشعيلي
+mlz,m1m,u,
+lva,mwz,u,
+l52,mzf,u,
+as,10qc,m,مسجد الهجاري
+vff,gvb,u,
+s6l,j3w,u,
+nxj,l1q,u,
+3id,11om,m,جامع مصبح بن علي المعمري
+cik,s75,u,
+sa0,gpg,m,مسجد
+us6,daz,u,
+wdl,d4o,u,
+z57,c2t,m,جامع
+v60,cw4,u,
+yeg,cw5,u,

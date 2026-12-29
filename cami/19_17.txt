@@ -1,0 +1,133 @@
+vg1,uck,m,Mosque
+w0f,uh8,m,mosque
+vo0,ulp,u,masalacin baban dua
+vnf,ulp,u,Ibinnin mansur
+vl7,uhy,m,Mosque
+vhn,ugw,m,Mosque
+u9x,tyg,u,Jan block
+w5f,uvq,u,masallacin tudun o.c
+vw2,ugc,u,Alh. Dan Asabe mai katako
+vwt,v4x,u,Masallacin Salas Hanyan Yan Ganda
+vpz,vic,u,Al-Iklas
+von,udj,m,Masjidu sahaba
+w0m,v5a,u,masallacin rikkos community
+w4c,v8d,u,masallacin Mallam nasir
+vxx,v7n,m,Al huda mosque
+wlc,tvu,m,Central Mosque
+y7v,t1c,u,
+10bi,ufq,u,
+zi3,u0t,m,Muslim Mosque
+z50,u5p,u,
+zxt,qxf,m,Central Mosque Na kwanan Soja
+z26,utt,u,Masallanci Abdullahi Onye
+z1a,uji,u,Masallaci
+z0h,uuh,m,Masjid Ashaba
+yst,usv,m,Fillin sukuwa mosque
+z01,ul5,u,Masallacin Falala
+yv0,uw3,u,Mahajjatul Baidha'a,a
+yyb,un2,m,Masjid Nazifi
+yyf,uev,m,Dynamic mosque
+yvf,us6,m,Masjidul Kitab Wassunnah Mosque
+yrx,um4,m,Mosque
+yps,uvt,u,(K) fillin sukuwa center
+yrf,uox,m,Masjid Nabawi
+yt5,uvt,m,Mallam Jamilu mosque filling sukuwa
+114g,qyp,m,JIBWIS Mosque Jos headquarters Zaria Road Jos
+yyf,usr,u,Masallacin Malam Harisu
+x49,v21,u,Massallaci mai Allo
+wug,ux7,m,Nuruddeen mosque Nassarawa jos
+x2u,uzb,m,Sheikh Dahiru Usman Bauchi Mosque
+wn6,uoo,u,Massallaci kufar gidan Alhaji yahaya deen
+wpm,upx,u,Massallaci Mallam Uba Ahmad
+wqi,uq2,u,Massallaci Mallam Ali
+wl7,uje,u,Massallaci Yan Gwan gwan
+wcy,uje,u,Massallaci Alhaji ibrahim mai safa
+whk,uiu,u,Akhbar Ud -deen society of Nigeria
+wa0,uoz,u,Massallaci Mallam Babba
+w77,up3,u,Massallaci Mallam Hudu
+w34,ut5,u,Massallacin Yan kefi Rikkos
+w80,v25,u,Massallacin Alhaji Usha layin MUHEDA Rikkos
+wbu,uvm,u,Massallacin Jumma'a corner yan shanu rikkos
+wc1,v06,u,Massallacin Adamu Gabo yan shanu rikkos
+wds,uxn,u,Bakan gada massallacin gadan Alhaji Silli Rikkos
+w7q,v34,u,Massallacin pear Layin MUHEDA Rikkos
+w6u,v6g,u,Massallacin Isiaku Garga
+w4k,v3v,m,Zawuyar sardauna mosque
+vtr,v2a,u,Massallacin Mallam fari
+w4i,v59,u,Massallacin dayyabu Garga
+w4a,v8a,u,Massallacin gidan Alhaji Auwalu
+w12,v3t,u,Massallacin kofar gida mallam Adamu
+w0n,v0p,m,Imamu Malik mosque
+vza,v2s,u,Massallacin Jan block
+vvk,uxx,u,Massallacin Center Jos
+vox,v1b,u,Massallacin Mallam Ali
+vll,ux1,m,mallam sa'eedu mosque
+viy,uw4,m,Al hilal mosque
+vj0,usm,u,Massallaci kofan yahuza
+vif,unz,u,Zawiyya Shehu Ahmadu Tijjani
+vks,uhq,m,Mallam Aliyu mosque Gangare
+vpg,ufp,m,Fomwan Mosque Gangare
+vv9,ugs,m,Al-furqan mosque
+vxf,ugk,u,Massallacin Center Gangare
+vyn,uez,u,Massallacin Sale Hassan
+vzu,udj,u,Massallacin Mallam Dayyabu Gangare
+w16,ud4,m,Kanuri mosque Gangare
+w3v,ue9,m,Masjid Railway Quarters
+w4o,uj3,u,Massallacin Yan kashi Gangare
+w41,ui5,u,Massallacin Sarki fulani Gangare
+w83,uj0,u,Massallaci Gindin Dirimi Gangare
+wbo,uh0,u,Massallacin juma,a yan doya
+wcy,ufd,u,Massallacin yan doya
+wun,v2w,m,Ibadullahi Salihina mosque
+wxc,v2g,m,Yuruba mosque
+wrf,v1d,u,Massallacin Gidan Gali
+yqu,u6r,m,Main campus mosque
+wo3,v6c,u,Massallacin Mallam Ibrahim
+won,v3d,m,Zawiyyan Mosque
+wlk,v5q,u,Massallacin Sule Fanta
+wf1,vdj,m,Malja'ul Sunnah Mosque
+wfb,vay,m,Masjid Hijaya
+w8z,v8k,m,Zawiyya mosque Dutse uku
+wba,vbn,u,Massallacin Baba Gana
+w8n,va9,m,Walin kantana mosque
+wc7,v1s,u,Massallacin pear
+wao,v8m,u,Massallacin Kwano
+yht,swr,m,Jibwis mosque
+yjh,svr,u,Massallacin Darika
+ylh,stz,u,Farin massallaci
+yvg,t5e,u,Massallacin Kan Gada
+yos,t0a,m,Jibwis Mosque Shagari corner
+ys7,t3z,u,Massallacin kasan gada
+yua,t6n,u,Massallacin katako bridge
+z08,t7e,u,Massallacin kayarda motors
+z64,t37,u,Massallacin Alhaji Nazeero
+z5b,t2e,u,Massallacin Mallam Umar
+z95,t4k,u,Massallacin Mallam Sagir
+z6e,t3r,u,Massallacin Prof. Umar
+z7w,t1c,u,Massallacin Sani Hadith
+zb4,t5o,u,Massallacin Alhaji Bala
+zbu,t7w,u,Massallacin Alhaji Usman
+yf4,tyg,u,Massallacin Sha Biyu Angwan rogo
+y68,tws,u,Massallacin Mallam Jafar
+ybz,tv3,u,Massallacin yan kwaba
+y31,u4j,u,Massallacin Center
+yae,txp,u,Massallacin bayan jiji
+y6m,tys,u,Massallacin Kan dutse
+y5o,ty7,u,Massallacin Layin na dogowa
+y45,u1r,m,Asheik Ahmadu Ali Abulfathi mosque
+y2d,u51,u,Massallacin Alhaji Yusuf mai Azara
+xzt,u7n,u,Massallacin Alhaji Misiya
+xuk,ucd,u,Massallacin kosai uku
+xxg,uae,u,Massallacin Da'ira Rafin yan kuza
+ybz,tzz,u,Massallacin Timber
+yc4,u3f,u,Massallacin A.S
+ybb,u2c,u,Massallacin Baban Lagos
+yjb,tvx,u,Almuhajiruna wal ansar
+ylb,tux,m,Imam Zubairu Mosque
+yth,tr5,u,Massallacin Karshen Kwalta
+yj1,tvw,m,Al-Jazeera mosque
+yz8,to9,u,Massallacin Karshen Kwalta
+x5a,ty4,m,Ali Kazaure Mosque
+vz7,uij,u,Massallacin Pareti Gangare
+w72,uhp,u,Massallacin Matasa layin Qashi
+yqx,u76,m,

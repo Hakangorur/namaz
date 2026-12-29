@@ -1,0 +1,81 @@
+nqr,168,m,مسجد فاطمه الزهراء
+en8,50u,u,
+ecs,48k,u,
+ykp,10tp,u,
+hgt,dwb,u,آموزشگاه کامپیوتر پیواس
+kxu,5s,u,حسینیه آیت الله سامت (ره)
+r4s,dlp,u,امام حسن مجتبی (ع)
+jr0,tq,m,سجادیه||Sajadiye Mosque
+11w6,q73,u,
+p9s,4xt,u,شهدای گمنام||Shohadaye Gomnam
+l0j,3m,m,مسجد حضرت فاطمه زهرا||Masjed Hazrate Fateme Zahra
+kyb,6i,u,ملاباشی||Molabashi
+l4o,1,u,حسینیه رضوی||Hoseynie Razavi
+l3t,aa,m,سوخته چنار||Soukhte chenar Mosque
+l4v,90,m,مسجد ستوده||Sotudeh Mosque
+11t0,x6n,u,حرم حضرت علی اصغر (ع)
+nzq,2fa,m,مسجد فاطمه الزهرای پونک||Fatemeh AlZahra Mosque
+hhf,fcu,u,
+h0g,e7o,m,مسجد جامع و کتابخانه در بخش زیر زمین مسجد
+nut,99,m,مسجد امام حسن عسگری (ع)||Imamا Hasan Asgari Mosque
+kdj,ax,m,مسجد شیخ الاسلام||Sheykhol Eslam Mosque
+lmm,77,m,مسجد ثاراالله||Sar Allah Masque
+kbo,go,m,مسجد محمدیه||Mohammadie Mosque
+nyh,zx,m,مسجد امام جعفر صادق||Imam Jafar Sadegh Mosque
+gz8,d81,m,مسجد حضرت فاطمه زهرا (س)
+ec5,4eg,m,مسجد امام رضا
+nev,255,m,مسجد جواد الائمه||Javad Aemmeh Mosque
+koy,ya,m,مسجد امام حسین||Imam Hossein Mosque
+l0i,1rb,m,مسجد ابوالفضل||Abolfazl Mosque
+kje,1ee,m,مسجد ولیعصر||Valiasr Mosque
+kz1,n0,m,مسجد المهدی||Almahdi Mosque
+dy0,4g7,m,مسجد ولیعصر
+dwx,4cj,m,مسجد المهدی||Al Mahdi Mosque
+e5j,4vy,m,مسجد امام سجاد||Imam Sajjad Mosque
+edo,4pu,m,مسجد سید الشهدا||Seyed AlShohada Mosque
+ec3,4iz,m,مسجد بقیه الله العظم||Baghiatollah Azam Mosque
+e9j,4ja,m,مسجد قمر بنی هاشم||Ghamar e Bani Hashem Mosque
+e22,4go,m,مسجد امام علی
+jzo,rd,m,مسجد راه چمان||Rah Chaman Mosque
+kg9,l,m,مسجد هفت درب||Haft Dar Mosque
+l5a,1dm,m,مسجد توحید||Tohid Mosque
+hc3,fb3,m,مسجد المهدی
+ori,qi,m,مسجد پیامبر اعظم||Great Prophet mosque
+iws,e3h,m,مسجد رسول اکرم
+jvi,e56,m,مسجد موسی بن جعفر
+jgk,d6h,m,مسجد امیر المومنین
+gf7,bqd,m,مسجد امام خمینی
+gdp,c01,m,مسجد حضرت رقیه (س)
+mlq,1qn,m,مسجد صاحب‌الزمان عج.
+z9h,ls4,u,
+nt7,1ve,m,Abul Fazl (AS) Mosque
+11ox,x9p,u,حرم بی بی خدیجه خاتون (س)
+klo,k,u,حسینیه مرحوم سید باقر محمدی نسب
+nu5,a9,m,مسجد امام حسن عسگری (ع)
+k57,63,m,مسجد جامع عتیق||Jameh Mosque of Qazvin
+ke8,c5,m,مسجد شیخ الاسلام||Sheykhol Eslam Mosque
+ecv,48k,m,
+kbk,gn,m,مسجد محمدیه
+kbk,gb,m,
+m5w,185,m,
+r4s,dlw,m,مسجد امام حسن مجتبی (ع)
+r2g,dqq,u,امام زاده محمد (ع)
+n2z,1fz,m,مسجد غدیر||Qadir mosque
+mtl,1m0,m,مسجد امام رضا (علیه‌السلام)||Imam Reza Mosque
+m7m,w5,m,مسجد ولایت||Velayat
+llx,12f,m,مسجد محمد رسول الله||Mohammad Rasolallah Mosque
+77b,y2k,m,مسجد امام حسین علیه الاسلام
+our,2ma,m,مسجد امام رضا||Imam Reza Mosque of Azad University
+f7m,gyg,u,
+j0m,doa,m,
+jom,ls,m,مسجد سنجیده||Sanjideh Mosque
+kkr,6i,m,مسجد پنجه علی||Panje Ali Mosque
+n5w,ta,u,حسینیه حضرت ابوالفضل||Hazrat Abolfazl
+f84,4io,u,حسینیه جواد الائمه
+kpn,86,u,آرامگاه چهار انبیاء||Tomb of The Four Prophets
+mwp,3u,m,مسجد امام خمینی||Emam Khomeini Mosque
+e5b,4k6,m,مسجد ابوالفضل||Abolfazl Mosque
+dxw,4kz,m,مسجد زین العابدین
+nyf,zv,m,مسجد امام جعفر صادق(ع)
+os0,qu,m,مسجد پیامبر اعظم (ص)
+jr2,u4,u,

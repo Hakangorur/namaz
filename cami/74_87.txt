@@ -1,0 +1,29 @@
+2ms,kha,m,Mizgefta Çeya|مسجد جیایي
+2bk,mua,m,Haji Ayub Mosque
+1c9,paq,u,Mizgefta Sîryê
+2dj,mfr,u,
+2eg,lcb,m,Mizgefta Ertisiya||Artis Mosque
+2yx,iw3,m,مزگەفتا گوڵان||Gulan Mosque
+1gj,nbe,u,مزگەفتا بیریا
+183,on2,u,Mizgefta Mezin Sîryê
+30k,ku0,u,مزگەفتا زیوەسەری
+1l5,nys,u,مزگەفتا گوندێ کریادێرێ
+2bj,muc,m,Haji Ayub Mosque
+j0n,8no,m,Emir Şaban Camii
+jdg,933,m,
+2pn,jfk,m,
+2w2,k01,m,Tirejan Cami
+2eh,lc8,m,Mizgefta Ertîsya
+2mr,kha,m,Mizgefta Cheya
+2p1,l3l,u,Mizgefta Çemtya
+2w8,la7,u,Mizgefta Bîrya
+29h,mcs,u,Mizgefta Mezin Şêladizê
+2yy,iw0,u,Mizgefta Kola
+2dl,mfn,u,
+1cb,par,m,
+j36,8o9,m,Dutluca Mahallesi Camii
+4cv,bmd,u,Mizgeft
+1mo,pxu,u,مزگەفت
+2nq,khf,m,
+188,on8,m,مسجد کبیر سیری
+1bl,omh,m,

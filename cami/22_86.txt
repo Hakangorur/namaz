@@ -1,0 +1,6 @@
+rez,10ie,m,مسجد زيلع
+rb0,10ke,m,مسجد القبلاين
+rfb,10ih,m,Zeila Central Mosque مسجد زيلع المركزي|مسجد زيلع المركزي|Zeila Central Mosque
+zni,jet,m,Mosquée Loyada مسجد لويعدا الجيبوتي|مسجد لويعدا الجيبوتي
+zeb,k0k,m,مسجد لويعدا الصومالي
+11uo,eme,m,Mosquée de Damêrdjôg

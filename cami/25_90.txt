@@ -1,0 +1,53 @@
+ssb,6q,m,مسجد مكة||Mecca Mosque
+qyn,3yq,m,مسجد لقمان||Luqman Mosque
+lgr,2sd,m,مسجد الحامد
+mez,12g,m,مسجد الصومال||Somalia Mosque
+mmo,1q1,m,مسجد مصعب بن عمير||Musab Ibn Umair Mosque
+qph,3e1,m,مسجد الرساله
+odi,2jd,m,مسجد ابو هريرة
+o3w,29l,m,مسجد آل البيت||Al al-Bayt Mosque
+n1d,2xu,m,مسجد باجنيد
+l8l,2zo,m,مسجد أبو الليل
+mkb,1jb,m,مسجد خالد ابن الوليد||Khalid Ibn Al-Walid Mosque
+mbh,13t,m,مسجد الثوار||Revolutionaries Mosque
+mev,wc,m,مسجد هائل (أهل السنة والجماعة)||Hail Mosque (Sunni and Jama'ah)
+lyv,37,m,مسجد الخير||Al-Khair Mosque
+l73,386,m,مسجد العلوي
+rqh,37,m,مسجد نور الايمان
+lj4,2pn,m,مسجد (علي بهاي) سوق الحراج||Ali Bhai Mosque, Souq Al-Haraj
+lds,2vw,m,مسجد الشيخ عبدالله
+lik,33z,m,مسجد الرحاب
+lc4,31p,m,مسجد العسقلاني(البيحاني)
+lcs,3if,m,مسجد صيرة||Sira Mosque
+lmo,37d,m,مسجد عبداللطيف العراقي
+ljd,2l2,m,مسجد حسين بن صديق الأهدل||Hussein bin Siddiq Al-Ahdal Mosque
+lef,2jj,m,مسجد الشيخ صالح العراقي||Sheikh Saleh Al-Iraqi Mosque
+lhf,2fd,m,مسجد الهدى
+lkx,2ke,m,مسجد الشنقيطي||Al-Shanqiti Mosque
+lly,2lh,m,مسجد الخواص||Al-Khawas Mosque
+m1j,2ds,m,مسجد أبي عبيدة
+ltz,2lq,m,مسجد السكنية
+nkb,2rp,m,جامع القدس||Al-Quds Mosque
+m21,27e,m,مسجد الشيخ عبدالله العراقي
+o6w,37g,m,مسجد عبدالله بن عمر - الشقاع||Abdullah Bin Omar Mosque - Al-Shaqaa
+l45,2kn,m,مسجد سلمان الفارسي رضي الله عنه
+kxp,2o8,m,مسجد الضياء
+mcu,42,m,مسجد علي بن أبي طالب - حافون||Ali Ibn Abi Talib Mosque - Haffoun
+pvc,2ii,u,
+lbi,2qg,m,مسجد عباد الله
+ldq,2uf,m,مسجد باكثير
+mkh,lo,m,مسجد عمر بن الخطاب||Omar ibn Al-Khatab Mosque
+10og,9h5,u,
+mlq,cm,m,مسجد الكبسة||Kabsa Mosque
+mav,m0,m,مسجد الخير||Al-Khair Mosque
+mfi,10c,m,مسجد الغفار||Al-Ghaffar Mosque
+mdd,7k,m,مسجد الثواب||Al Thawab Mosque
+lps,2rc,m,مسجد أبان||Aban Mosque
+tf1,kd,m,
+sgr,uu,m,
+nza,2tz,m,مسجد أبي ذر الغفاري||Abu Dharr al-Ghifari Mosque
+kuq,3er,m,
+nck,331,m,جامع الخير
+kzw,2tb,m,مسجد العيدروس||Masjid al `Aydarus
+10oj,9h5,u,
+m0r,3b3,m,

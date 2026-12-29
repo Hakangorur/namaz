@@ -1,0 +1,22 @@
+lyk,8hi,u,Hacı Xədicə xanım Məscidi
+jfj,b8l,u,Məscid \ Abbaslı
+jwx,bcr,u,Abbaslı kənd Məscidi
+kiy,96y,u,Aşağı Seyfəli Məscidi
+pcc,6bm,u,Əliyaqublu Məscidi
+pee,1t9,u,İmam Əli Məscidi
+3gx,10ro,u,Məscid \ Birgəz qəsəbəsi
+1r4,69k,u,Cümə Məscidi
+6ap,om3,u,Heydər Məscidi
+4mb,len,u,Məscid
+1um,ghc,u,Məscid
+dza,riy,u,Hüseyniyyə məscidi
+lgq,id3,u,Məscid
+fnt,vlg,u,Comərd Qəssab türbəsi
+k5d,vt6,u,Ağ Məscid Samux
+jxx,vnm,u,Cümə Məscidi Samux
+ruj,ajl,u,Məscid Keçili
+e1a,qum,u,Şahsevənlər məscidi
+d3q,ptj,m,Qazaxlar məscidi
+dp4,rov,m,Şah Abbas Məscidi
+cj8,peu,u,Bağbanlar məsçidi
+che,qbf,u,Qazaxlar məsçidi

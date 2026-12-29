@@ -1,0 +1,11 @@
+1ha,xeh,m,Mosque
+y8f,9ut,m,Ayesha Masjid
+y3p,bgq,m,Madina Masjid
+xlx,b1v,m,Makkah Masjid
+x9v,9nf,m,Noorani Masjid
+x2b,aty,m,Madina Masjid
+tyk,goz,m,Jamiya Masjid
+mx5,l0p,m,Jumma Masjid
+ll1,1of,m,Jamiya Masjid
+kl6,1ps,u,Hazrat Dawal Malik Dargh Sharif
+fpr,tk7,m,Jamiya Masjid

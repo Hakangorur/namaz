@@ -1,0 +1,10 @@
+7xc,jzw,m,Shonahat mosque
+bk1,mx6,m,masjid
+2vp,dzy,m,Raiganj Market Jama Masjid রায়গঞ্জ বাজার জামে মসজিদ
+470,egx,m,Andharijhara Market Jama Masjid আন্ধারীঝাড় বাজার জামে মসজিদ
+851,d7s,u,কলেজ পাড়া মসজিদ
+8ek,dev,u,বাস স্ট্যান্ড মসজিদ
+8iq,d2x,m,Shibir Mosque শিবির মসজিদ
+8lj,cw1,u,কেন্দ্রীয় জামে মসজিদ
+8tp,cwt,u,তাবলিক মসজিদ
+8xp,czn,u,পাইলট স্কুল জামে মসজিদ

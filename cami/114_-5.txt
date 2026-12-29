@@ -1,0 +1,4 @@
+blr,vim,m,Aberdeen Mosque & Islamic Centre
+bwo,sfw,m,Foresterhill Mosque
+b1u,usi,m,Syed Shah Mustafa Jame Masjid
+bw2,v2c,m,Masjid Alhikmah & Community Centre

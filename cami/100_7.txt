@@ -1,0 +1,19 @@
+vjj,rk4,m,Mosquée Emir Abdelkader
+j0k,vdm,m,Mosquée Sunna|مسجد السنة
+x8y,610,m,Mosquée Abou Bakr|مسجد أبي بكر
+kjz,xph,m,Mosquée El-Imane
+t4f,3o,s,Salle de prière
+v7u,124,m,Mosquée Assalam|مسجد السلام
+10bh,8nv,m,Mosquée Rahma|مسجد الرحمة
+108b,8gp,m,Mosquée Souna|مسجد السنة
+vo0,4g5,m,Mosquée d'Escautpont
+u23,k1,m,Mosquée Nour||Noor Mosque
+ubw,d2x,m,Mosquée de Quièvrechain An'Nour|مسجد النور
+uc3,d8c,m,Mosquée El Fath|مسجد الفتح
+r3n,131,m,Mosquée de Valenciennes
+ksp,z2x,m,Mosquée El Feth|مسجد الفتح
+u41,qf,m,Mosquée Assalam|مسجد السلام
+lwx,ypo,m,Mosquée El-Mominine|مسجد المؤمنين
+x5b,ek8,m,Mosquée Al Mouhagirine|مسجد الهاجرين
+xfo,e78,m,Mosquée Ömer
+117c,cxn,m,Mosquée Tarik Ibnou Ziad|مسجد طارق ابن زياد

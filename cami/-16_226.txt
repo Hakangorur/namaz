@@ -1,0 +1,60 @@
+fzn,fx7,u,MASJID SIROJUL MUBTADIIN
+ihn,xuk,u,Jami' Al-Azhar
+g4t,e9y,u,TPQ NURUL QUR AN
+d89,hfk,s,Musholla Fanani
+g5y,ons,u,MASJID RANDUPITU
+g16,wzp,m,Masjid
+gai,wv5,m,Masjid
+jrb,gkf,m,Masjid Agung Raudlatul Jannah
+g2l,lyg,m,Masjid Nurul Iman
+iyj,fvh,m,Masjid Taman Bahagia
+h2j,uwv,u,
+la6,11p3,u,
+423,k5s,m,Masjid Al Huda
+9w,hbs,m,Masjid At Taqwa
+6oh,ixd,u,
+6mh,hx5,m,Masjid Wates Kulon
+697,gvs,m,
+443,lob,m,Masjid Ranuyoso
+8kt,3o5,u,
+bn3,hq4,m,Masjid Ar-Rahma
+lzk,4db,s,Musholla
+jff,gcq,u,
+9um,t3o,m,
+b4n,o0f,m,
+c5z,o1q,m,
+dtu,sp0,m,
+cef,nd6,m,
+dl5,gj6,m,
+dqu,ilx,m,
+cm7,hkh,m,
+d5e,gpm,m,
+c5m,hmt,m,
+cvs,jmn,m,
+cny,h2t,m,
+bzk,gkc,m,
+d8z,di7,m,
+adx,dct,m,
+b1c,dxz,m,
+dej,fk3,m,
+coi,b9x,m,
+dmt,45j,m,
+d9i,4w9,m,Masjid Besar Baitul Muttaqin Lumbang
+m0j,2ac,m,Masjid Al Amin Sumberanyar
+m0q,1ly,m,Masjid MAKOLATMAR Sumberanyar
+91a,3xf,m,Masjid Al Kafirun
+2ug,5dv,u,
+g5y,ons,m,masjid randupitu
+ea0,on1,m,Masjid
+gtu,e4m,m,
+i2w,eqn,m,
+j0w,fbq,m,
+iod,ey8,m,
+in8,fiz,m,
+gnp,cu0,m,
+gl1,cuu,m,
+gcw,eky,m,
+h8o,des,m,
+hab,dck,m,
+hfy,eoa,m,
+h8f,emp,m,

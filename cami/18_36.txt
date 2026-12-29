@@ -1,0 +1,3 @@
+ac5,tov,m,Mosquée مسجد|مسجد
+aqw,tel,m,Mosquée Centrale المسجد المركزي|المسجد المركزي
+a0i,tic,m,Mosquée مسجد|مسجد

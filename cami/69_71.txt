@@ -1,0 +1,34 @@
+uop,t46,m,Mansour Mosque جامع المنصور
+uby,t1k,m,المسجد العمري
+ufd,t0x,m,مسجد أبو بكر الصديق
+u82,t2h,m,جامع السلام
+v3x,tlk,m,جامع السيدة خديجة
+ujh,szz,u,الشيخ ابراهيم الطرطوسي
+tr7,tdm,m,جامع الإمام علي بن أبي طالب
+ukp,uw7,m,جامع المصطفى
+v1k,upp,m,مسجد المنى
+ubl,tl9,m,جامع النجاح
+t9l,u5y,m,مسجد الإمام الحسين عليه السلام
+k99,xq0,m,مسجد الاية البحرية||Alaya Albahriya Mosque
+uji,tpe,m,مسجد المنيرة
+s4r,uf2,m,جامع أرواد||Arwad's Mosque
+vmi,v3t,u,
+ov9,105j,m,جامع الزرقات
+115x,v9a,u,
+10zy,vaf,u,
+17t,11uy,m,
+19,124t,m,
+ee,10fq,m,
+rhb,rmk,m,Sea Mosque
+v44,tlg,m,جامع السيدة خديجة||Khdija Masjed
+rds,rpf,m,
+rg3,rwj,m,
+gfq,ydv,u,
+fo1,yqh,m,مسجد عرب الجحيش
+fhq,yt3,u,
+tr5,tdm,m,مسجد الإمام علي كرم الله وجهه
+ubk,tl8,u,
+uko,uw4,u,
+88e,11r3,m,
+19y,10u3,m,
+1co,11hz,m,

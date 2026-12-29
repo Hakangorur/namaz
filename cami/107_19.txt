@@ -1,0 +1,26 @@
+fh,11fj,m,Ayasofya Moschee
+19k,11rp,m,Vahder-Moschee
+e3e,di4,m,Türkisch Islamische Union Grüne Moschee e.V.
+20j,n6n,m,Küçük İstanbul Camii
+wtn,s6,m,Ulu Camii
+ppf,yso,m,Veysel Karani Camii
+i7g,10wg,m,Darul-Erkam-Moschee
+113,11q3,m,Muradiye Camii
+4e1,zwe,m,Mevlana Moschee
+dtd,r2g,m,Kham-i-Sadat e.V.|مسجد سادات علي خان ١
+605,hwq,m,Al-Iman Moschee Wedel
+eor,1145,m,Norderstedt Camii
+csw,11tx,m,Eyüp-Sultan-Moschee
+jq7,bu0,m,türkisch islamischer Kulturverein e.V. Elmshorn
+jps,bua,m,
+3x4,yyl,m,Yeni-Beyazit-Moschee
+5fn,h6q,s,Hanimlar Mescidi
+wtk,s8,m,
+6g2,y7i,m,Fazle-Omar Moschee||Fazl-e-Omar Mosque
+jr0,bxy,u,Islamisches Bildungs- und Integrationszentrum e.V.
+2fk,tfh,m,Türkisch Islamische Gemeinde zu Hamburg-Finkenwerder
+871,us5,m,Islamische Gemeinde Schnelsen-Eidelstedt e.V.
+3xs,x82,m,Ulu Camii
+ad0,v8t,m,Bait-ur-Rasheed Moschee||Baitur Rasheed Mosque
+12q,11yb,m,Fatih Camii
+113,11q5,m,

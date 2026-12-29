@@ -1,0 +1,61 @@
+5tl,zth,m,Masdjid tmadat مسجد اتماضت|مسجد اتماضت
+mab,4b1,m,Mezquita del Buen Acuerdo
+cby,4t,u,
+bqn,6ae,m,La Grande Mosquée|الجامع الكبير
+1cg,fz,m,Mosquée Mohammed VI
+cdr,2i1,m,Mosquée Bouchamir
+c48,4sv,u,
+5oa,4kc,u,
+kn7,2t9,m,Mosquée Iqodhadhen
+ko3,369,m,Mosquée Izmanin
+biz,4rn,m,Mosquée Tarik Ibn Ziad
+kma,38g,u,ضريح سيدي محمد
+62y,52t,u,
+88r,ljn,u,
+n1n,1mw,u,
+8nv,1le,u,
+8yb,16k,u,
+9lx,kd,u,
+5in,5le,u,
+5fk,rt,u,
+cix,fl,u,
+ck3,1vv,u,
+btz,2hu,u,
+6tk,6vl,u,
+4yb,vla,u,
+5om,126z,u,
+5bp,qkj,u,
+797,ft1,u,
+7nw,bku,u,
+5mb,eb6,u,
+2qs,bha,u,
+3gt,59q,u,
+duz,39f,m,
+5g7,608,u,
+dmc,5r6,u,
+mtn,48j,m,Mezquita Central
+ks5,5gf,m,
+kjk,5q7,m,
+kjv,5q6,m,
+cg8,5fa,m,Masdjid Ataqwa|مسجد التقوى
+l0o,41d,m,Mezquita Al-Mohsinin
+m07,2nq,m,Mezquita Sidi Guariach
+mmw,2ho,u,Zawiya Alawiya
+m62,2ii,u,ضريح سيدي ورياش
+n7m,1zx,m,
+5kh,4y1,u,
+5go,4j1,u,
+mvb,3bu,m,Mezquita Carretera Hidúm
+cxb,6ig,m,Mosquée El Fetouaki|مسجد الفطواكي
+cx4,5fp,m,مسجد أولاد إبراهيم
+e3b,5ml,u,
+m1k,1yb,u,
+jax,ju,u,
+m41,1iv,u,
+dar,5dp,u,
+d5t,67y,m,مسجد عبد الكريم الخطابي
+cnf,5u1,u,
+538,5hn,u,
+5tg,zte,m,Masdjid مسجد|مسجد
+r58,d3,m,مسجد ثاوريرث
+uby,1ra,m,مسجد أجلمام

@@ -1,0 +1,24 @@
+ayn,kgu,m,جامع علي بن أبي طالب
+anb,kku,m,مسجد ذو النورين
+a6u,l94,m,مسجد تميم الداري
+bbz,l30,m,مسجد بايزيز
+blr,lld,m,الجامع الكبير
+bs4,ltd,m,مسجد البركاتي
+bmq,l3w,m,مسجد التوبة||Al-Tawbah Mosque
+bgz,kwq,m,مسجد الملك عبدالعزيز||King Abdulaziz Mosque
+b9b,krb,m,مسجد بامحرم
+3s8,11ha,u,
+m91,8z0,u,
+b8c,ky2,m,مسجد الملك فهد||King Fahd Mosque
+b98,kr9,m,مسجد بامحرم
+bgu,kwt,u,
+ba9,kl4,m,مسجد سلمان بن عبد العزيز||Salman bin Abdulaziz Mosque
+azh,kx1,m,مسجد ابو بكر الصديق||Abu Bakr Al-Siddiq Mosque
+b9c,lee,m,
+bf7,lsa,m,جامع المناديل
+bmt,l3u,u,
+brn,kqg,s,مصلى العيد
+bkb,knj,m,مسجد العصيمي
+bc0,l32,u,
+blo,lle,u,
+cay,lsx,u,

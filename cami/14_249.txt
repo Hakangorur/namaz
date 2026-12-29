@@ -1,0 +1,36 @@
+p7,fuu,m,Masjid Rajamuda
+1h4,g04,u,Guiamaan
+3l,gte,u,Guiamaan
+31,gsm,u,Guiamaan
+a,gto,u,
+1n,gst,u,Guiamaan
+6n,ghw,u,Guiamaan
+ql,fzh,u,Guiamaan
+jx,fom,u,Guiamaan
+8p,fl4,u,Guimaan
+bo,g0e,u,Guiamaan
+ol,fuj,u,
+13g,fu0,m,Gamaan Masjid/Sitio Duruyudan
+1dg,ggb,u,
+dq,fol,u,Guiamaan
+wl,fv4,u,
+ly,fw4,u,Guiamaan
+8mo,nwh,u,
+5zx,di4,m,Masjid A'leya
+5ob,d3f,m,CFCST Batulawan Masjid
+4ar,dsw,u,
+n72,ntg,m,
+n4c,no3,m,
+na6,o3m,m,
+n6g,o1d,m,
+9dt,h2c,m,
+a8u,fxl,m,
+hbz,dqm,u,
+8mo,nwe,m,
+46p,ewa,u,
+8q8,7v9,u,
+460,e7p,m,Mosque
+5t4,yo2,m,
+5zn,j7i,m,
+e3w,28q,m,Pob. 7 Mosque
+djp,eo6,u,

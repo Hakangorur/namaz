@@ -1,0 +1,37 @@
+jms,er7,u,Jumma
+m13,out,m,Eersterust Mosque
+c88,95x,m,Masjid Ali
+b3w,8ec,u,Raslouw Jamaat Khana
+bqz,b3s,u,Madressah Owaisa Jamaat Khana
+e7k,768,u,Darul Uloom Erasmia - Madrasah Ibaadur Rahmaan
+gbf,87y,m,PMT Jummah Masjid
+hlt,6c5,m,Atteridgeville Mosque
+jg8,chw,m,
+hzd,jgs,m,
+hqt,jlz,u,Monade Plane
+fps,7fs,m,Masjidus Salam
+gkp,756,m,Laudium Janaza Facility
+goc,6fw,m,Himalaya Street Mosque
+h04,8h3,m,Masjid Darul Uloom Pretoria
+h04,8j1,m,As Siddique Block
+gyy,8h6,m,
+gjl,8hk,m,Masjid Al Haqq
+g9x,7qh,m,Masjid-al-Noor
+frl,8rr,m,Masjid Al-Asr
+gs8,8c5,u,
+j9e,6yw,m,Lotus Gardens Masjid
+mfh,swt,u,Mamelodi Musjid
+euy,6wp,m,Masjid Abubakr Siddique
+jrs,f9u,u,
+m0w,ov1,m,
+j4e,fql,m,Masjid Rahmaani Sunnyside
+jg8,chv,m,Masjid Uthman
+gsb,8cl,m,Ghousia Mosque
+e41,77o,m,Masjid-e-Hasnain
+eu4,7g2,m,Masjid Hamza
+k2r,djr,u,
+eek,73i,m,Masjid Bilaal
+999,8ve,u,Heuweloord Muslim Community Centre
+bdi,9tx,m,Rasooli Mosque
+bxa,b3u,m,Masjid Faizane Jeelan Eldoraigne
+cyd,8jb,m,Mahad An Nur Masjid

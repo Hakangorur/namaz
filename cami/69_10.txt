@@ -1,0 +1,56 @@
+fdz,rpd,m,مسجد الهجرة
+h84,x4x,u,
+hfy,xr3,u,
+h1q,wnk,m,مسجد سيدي سعادة
+ib4,xmh,s,مصلى
+hhu,td8,m,mosque Hadoud
+hwb,sx4,m,مسجد التقوى
+i79,tao,m,مسجد عمر بن الخطاب
+gcb,tfe,u,
+g96,t9g,u,زاوية سيدي علي بن عمر الرحمانية العثمانية
+7b8,7pc,m,
+7f6,89g,m,مسجد بلال ابن رباح
+7mr,7vv,u,
+fww,lva,m,مسجد عمر بن عبد العزيز
+dsa,mtj,m,مسجد عبد الله بن محمد
+fcr,lt4,u,
+gte,lv6,u,
+htr,n88,m,Mosquée Cheikh Idris Laadjel|مسجد الشيخ ادريس لعجال
+fx8,mgd,m,مسجد إبراهيم الخليل
+fiu,n5r,m,مسجد أبي بكر الصديق
+fu1,ldi,m,مسجد عقبة بن نافع الفهري
+hld,utt,s,مصلى بلال بن رباح
+i3c,u60,m,مسجد علي بن أبي طالب
+hv6,pk4,u,
+9p1,96p,u,
+8i7,9il,u,
+8tr,8tt,u,
+jwm,7x9,u,
+dsd,mtk,m,مسجد عبد الله بن محمد
+7d2,7xs,u,Zaouia;زاوية قرآنية|زاوية قرآنية
+hce,lz2,u,
+4h5,ooj,u,
+so,kue,m,
+4hb,oop,m,
+869,86v,m,Mosquée El Atik;المسجد العتيق|المسجد العتيق
+asv,8bk,u,
+hbt,un9,u,
+hda,tsl,u,
+hqx,ugm,m,مسجد أبو بكر الصديق
+ajn,uc8,m,
+8et,7vi,u,
+gng,104s,m,
+ig1,11hc,m,
+7zp,7ec,m,مسجد سيدي عطية
+hhs,sye,m,مسجد الرحمة
+hov,q6h,m,
+b0f,vxk,m,
+fpy,l5u,m,
+jjq,87n,m,
+i4q,too,m,
+htf,wje,m,
+ig1,11hc,m,مسجد النور
+br1,10f8,m,مسجد قاسم بورمانة
+bqd,10fg,m,مسجد أبي بكر الصديق
+bpy,10be,m,جامع الشرفة
+8vh,a2y,m,مسجد عثمان بن عفان

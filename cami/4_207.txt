@@ -1,0 +1,34 @@
+osz,qrz,s,Surau Al-Itqan
+qpc,q9s,s,Surau Kg Wak Salam
+uf3,dh4,m,Masjid Jamek Felda Nitar 2
+sh4,pq3,s,Surau Kampung Gajah Mati
+fxs,28a,m,Masjid Kg Contoh
+1293,n6f,u,
+qq4,vtd,m,Masjid Kem Iskandar
+xwd,pt8,s,Surau Jalan Abdullah
+xou,q3q,s,Surau Tuan Haji Uda
+zhi,ofd,s,Surau An-Nur
+wdf,ps8,u,
+x9z,p1f,s,Surau Kg. Bahagia
+xy1,pf4,s,Surau Kg. Air Merah
+xql,p4f,u,
+52q,204,s,Surau perempuan
+525,20p,s,Surau lelaki
+uwp,s9l,s,Surau Kampung Teluk Iskandar
+we0,rgj,m,Masjid Kampung Air Puteri
+w76,q5f,s,Surau Taman Wawasan
+w7k,q5o,m,
+w0w,qju,u,
+u89,rme,m,Masjid Jamek Dato Ghulam
+t4x,kog,m,Masjid At-Taqwa
+tqc,g2j,m,Masjid Jamek Felda Nitar 01
+11mr,ofb,m,
+zga,p2k,s,Surau Kampung Makam
+x7p,phy,m,Masjid Taman Sri Bayu
+y7y,plw,m,Masjid Kampung Seri Lalang
+x2z,qd0,m,Masjid Jamek Mersing
+6yj,11ri,u,
+12ju,og9,s,Surau
+109t,obl,m,Masjid Jamek Kampung Sawah Datok
+10tf,odt,u,
+10g8,ozm,s,Surau Kampung Tanjung Genting

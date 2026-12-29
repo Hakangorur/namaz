@@ -1,0 +1,33 @@
+clu,2mh,m,جامع الايمان||Mosque
+o1s,33l,m,جامع زاوية المولدي||Mosque
+m7n,96s,m,جامع الغفران||Mosque
+llh,8rq,m,مسجد الرحمة بأولاد سالم
+m3f,7i2,m,مسجد اولاد عمر
+nox,ahf,m,جامع القدس||Mosque
+zbb,hg5,m,جامع الرحمة بئر شعبان||Mosque
+dnq,rlx,u,el forkan
+cd2,r0u,u,
+c6n,qoq,m,mosquée
+cdw,pkm,m,جامع الحاج علالة||Mosque
+d7b,nvg,m,جامع الفلاح||Mosque
+d6s,pop,m,جامع عمار بن الطاهر||Mosque
+g9i,uoh,m,Mosquée Bouzgueme||Mosque
+gar,sd3,m,Mosquée Ettawba||Mosque
+h4q,ufj,m,مسجد و زاوية الشيخ بوهريرة الجامعي||Mosque
+cnk,p6u,m,مسجدعين القايد
+chx,pqu,u,كتاب لتعليم القران
+cu8,m5y,m,Mosquée Meriem
+cen,pb3,m,جامع الغضابنية||Mosque
+ckf,q2y,m,جامع أنس||Mosque
+cnt,p6s,m,مسجدعين القايد
+c2r,q3c,m,مسجد اولاد بوعلاق
+cmf,ohk,m,جامع عبد الرحمان بن عوف||Mosque
+cdu,pkh,m,جامع الحاج علالة||Mosque
+ecs,s3i,m,
+ihg,jly,u,
+ckn,r8s,m,مسجد الرحمة
+va4,p6o,u,
+chp,pqk,m,جامع حي الزهور||Mosque
+cw5,pgy,m,المسجد الجامع||Mosque
+cwc,q3l,u,
+c6o,qoo,u,

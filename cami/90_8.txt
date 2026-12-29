@@ -1,0 +1,10 @@
+wys,tlm,m,Mosquée Bilal
+xyo,t42,u,
+xka,ti1,u,
+wsp,tk4,u,
+y37,ujd,u,Association Culturelle l'Ouverture
+10ai,12ji,m,Grande mosquée de Saint-Chamond
+10dn,v4c,m,Mosquée de Montreynaud
+xki,sz5,m,Mosquée El-Fattah
+yrr,ush,m,Grande Mosquée Mohammed VI de Saint-Étienne
+tzf,oir,u,Lieu de culte

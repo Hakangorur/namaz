@@ -1,0 +1,149 @@
+mhl,ux1,m,White Mosque Domiz
+s7b,pfw,m,مزگەفتا حجي علي حجي محمد|مسجد حجي علي حجي محمد|Haji Ali Haji Mohammed Mosque
+p3,d15,m,جامع تل الريم الكبير
+tyu,whr,u,Omar Younis Baberi
+kb9,7x5,m,مسجد الصمود
+rx9,12do,m,Big Mosque
+swf,z59,m,جامع ملحم||Molhim mosque
+c1j,7w8,u,
+qw8,rom,m,Haji Aidy Mosque
+rkz,k35,m,جامع البركة
+rwb,kba,m,جامع گرێ گەورى
+ro0,q9h,m,جامع او قاع الفاتيحة
+rfl,qd4,m,Qazi Muhammed Mosque|مسجد قازي محمد
+rd7,r5j,m,Norsi Mosque
+6jp,bg0,m,مسجد شكاك
+s99,z2a,m,مزگةفت حجي صديق يونس تيلى|مسجد حجي صديق يونس تيلي|Haj Saddiq Teli Mosque
+3wm,o7,m,جامع
+ryy,nou,m,مزگەفتا راستى|مسجد راستي|Rasti Mosque
+rmz,ri2,m,Shahidan Mosque|جامع شەهیدان
+7x9,b4p,m,مسجد عمر بن الخطاب (عين جحيشية)
+rry,o13,m,مسجد لزكا||Lazaka mosque
+rkn,ux6,m,مزگەوتی تەناهی|مسجد تناهي|Tenahi Mosque
+st3,11lz,m,مزگەوتی موختاری|جامع موختاري|Mukhtary Mosque
+rl7,uyr,m,Muminin Mosque|جامع المؤمنين|Moaminin Mosque
+qdl,xji,m,مزگەوتی قەساوی||Qasawy Mosque
+qrq,xxh,m,مزگەوتی گەڤەرکێ||Gavarke Mosque
+tbl,wx7,m,جامع خدیجة الکبری||Khadija Al-Kubra Mosque
+sye,10zz,m,مزگەوتی فەرحان سەفەر||Shakhke Mosque
+shd,1185,m,مزگەوتی ئەمین||Amin Mosque
+s2y,11y6,m,مزگەوتی محمد||Muhammad Mosque
+ruc,12ec,m,مزگەوتی رێکانی||Rekanya Mosque
+ri3,121i,m,مزگەوتی شیفا||Shifa Mosque
+r7e,zob,m,مزگه فتا حجي يوسف||Haji Yusuf Mosque
+qn9,107n,m,||Safar Mosque
+qtr,104w,m,||Alman Agha Mosque
+rvp,12i1,m,||Mufti Mosque
+s5m,y0r,m,جامع النور||Mizgefta NOOR
+qsq,10w9,m,مسجد رزا||Raza Mosque
+r71,y2p,m,مسجد ورميل||Warmel Mosque
+rsg,n64,m,جامع
+t9r,yf8,m,Muhammad Ali Mosque
+mh3,wbl,m,مزگەفتا دۆمیز|جامع دوميز|Domiz Mosque
+rx2,v2b,m,جامع اتريشي||Atrishi Mosque
+qxw,11pf,m,مزگەوتی روناهی||Runahi Mosque
+rpk,scf,m,masjid
+qpi,12b1,m,Shahidan mosque
+rny,yks,m,جامع جميل بوتي||Jamel Bouti Mosque
+s22,108a,m,مزگەفتا حەجی ئەحمەد|مسجد حجي احمد|Haji Ahmad Mosque
+119i,91w,u,مزگەفتا باوەردێ
+rr0,mxg,m,جامع كولان||golan mosque
+qwc,yy2,m,مزگەوتی غوفران||Ghufran Mosque
+uca,my3,m,مزگەفت|جامع|Mosque
+rnk,128e,m,Shele Mosque|جامع شيلي
+s87,11wz,m,Gre Base Mosque
+lpe,tml,m,مزگه فت||Mosque
+ry7,or6,u,
+s8k,nd2,m,مسجد حجية دارجين||Darcheen Mosque
+rb0,yon,m,Haji Husen Maroncy Mosque
+rqf,xy7,m,Malta Mosque
+rqf,n2z,m,Haji Yusuf Mosque
+s4i,zqx,m,Al-Furqan Mosque
+t1y,ws5,m,جامع السلام||Al-Salam Mosque
+s06,ptl,m,مزگەفتا ملا طيب|مسجد ملا طيب|Mala Tayb Mosque
+smj,y8p,m,saido mosque
+r6h,10gy,u,Haji Abdullah Chrani
+ry6,ore,m,
+s7j,pg6,u,
+qvr,qs2,m,Makkah al Mukarramah Mosque
+rd4,r56,m,Norsi Mosque
+mhj,uxe,m,
+mz,dfg,m,مسجد التوبة
+3ma,c5l,m,جامع تل خضر
+oi2,w0d,m,مزگەفتا حجي يوسف|جامع بازلان|Bazalan Mosque
+oj2,w0p,u,
+oio,w2d,u,
+oje,vyl,u,
+ojk,vy3,u,
+oi3,w0f,u,
+4mk,5r4,m,
+4fk,4pm,m,
+8lc,2sa,m,
+i9s,2pr,m,جامع أم القرى
+rbf,vmp,m,Avrocity Mosque|مسجد افروستي
+rlx,12ix,m,مزگەفتا دهوک||Duhok Mosque
+s5s,uo3,m,مزگەفتا حاجی جعفر سلیڤانەیی||Haji Jaafar Slivaney Mosque
+t20,wsa,m,
+smc,y86,m,Mizgeft Saido
+s63,v8b,u,Mizgefta Tenahî
+2gl,k01,u,
+2hr,jq1,u,
+8rj,qgx,u,
+sl9,101n,m,مزگەفتا جودی|جامع جودى|Judy mosque
+si8,127r,m,Shahid Mula Anwar Baye Mosque
+srq,10tk,m,جامع حجي سليم
+s1x,1087,u,
+r6q,rwq,m,Haji Azer Mosque|مسجد حجي عزێر
+r14,11dk,m,جامع قازي محمد||Qazi Muhammad Mosque
+qjf,11df,u,مزگەفتا برا
+rn0,rhk,m,جامع شهيدان
+rng,qlv,m,مزگەفتا سێمێلێ يا مەزن|جامع سيمل كبير
+rkx,q0b,m,
+s4f,zql,u,
+saf,11oz,m,Azadi Mosque
+sef,yl1,m,مزگه‌فتا حجی ابراهیم ماسیکی|جامع أبراهيم|Haji Ibrahim Masiky mosque
+rny,yku,u,
+n17,w6c,u,
+ei9,7ch,m,جامع التوبة (كرفر)
+8ve,5bj,m,جامع مفري الكبير
+gek,8qe,m,جامع المصطفى (دوميز)
+gd9,8yo,m,جامع الصالحين (دوميز)
+8ke,5rq,m,مسجد مفري
+geb,8qa,m,جامع المصطفى
+s9a,z2d,u,
+rb1,yoq,m,
+tbq,wwz,m,
+t3p,zgb,m,ALNoor Al-Mobin Mosque
+spf,yse,m,جامع طه ملا||Taha Mala Mosque
+88f,pks,u,
+r7k,zo1,m,مزگەفتا حجي يوسف||Haji Yusuf Mosque
+qwv,yy1,u,مزگه فت
+ucm,myp,m,مزگه فت||Mosque
+tjs,oph,u,
+r3d,xd6,u,
+swn,z5a,m,جامع ملحم
+lpe,tml,m,Mosque - مزگه فت
+r5f,wxe,m,
+r5j,wxl,m,
+s09,ptg,m,Mala Tayb Mosque|مسجد ملا طيب
+rny,q9f,m,
+qwj,rox,m,Haji Aidy Mosque
+rmt,qrx,m,جامع قديم سيمل
+scg,o78,m,
+qg4,10pl,m,
+s06,ptl,m,
+rxy,oe2,m,مسجد ملا معاذ
+r73,y2t,m,
+r6z,y2q,m,
+r6v,y2f,m,
+r6u,y2e,m,
+rkq,q07,m,
+sef,yl1,m,
+sm4,y81,m,
+tc4,xi6,m,Al-Walidayn Mosque
+ras,yon,m,
+s7c,pfw,m,
+s7b,pfv,m,
+ta3,yfd,m,
+sy3,tsf,m,
+sxz,tsf,m,

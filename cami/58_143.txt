@@ -1,0 +1,30 @@
+t8u,fkx,m,Masjid al-Rahman
+t39,fe0,m,Jama Masjid Aisha
+ubu,gc3,m,Alkausar Mosque
+u60,gfb,m,Jamia Masjid Satellitetown
+ult,fi0,m,Jamia Mosque Sadiq
+v9l,fg9,m,Mosque Dar us Salam
+v6d,clz,m,تبلیغی مرکز||Tablighi Markaz Madina Masjid
+9s2,jdi,u,
+wga,cu6,m,Madni Masjid
+w9x,d17,u,Madrasah Imam
+vnx,dgd,m,Jamia Masjid Al-Qaasim
+vka,dgk,m,Jamia Masjid Ehsan Ullah
+vb4,d02,m,Jamia Masjid Abubakr
+v6w,cqe,m,Jamia masjid Hafiz Abdullah|aimaJ
+v5r,ctp,m,Masjid Farooq
+v0l,cuc,m,Khezra masjid
+us6,cpz,m,Haji Ashraf Masjid
+ujf,cqo,m,Masjid Al-Farooqia
+u4m,dn1,m,Mosque Shuda e Punjnud
+ulv,d0b,m,Sirani Mosque
+uay,dzk,m,Masjid Molvi Akhtar Ali
+v5f,cy4,m,Karbala Masjid
+v5r,cyi,u,Karbala
+sr7,cj0,u,Tablighi Markaz Bahawalpur
+sth,946,m,جامع مسجد سبحان اللہ||Jama Masjid Subhan Allah
+vmh,h9d,m,Jama Masjid
+ue2,cx2,u,Eid Gah
+uj2,dg4,m,Jamia Mosque Sadiq
+t4q,jpj,m,Central Masjid
+uls,fhz,u,Sadiq

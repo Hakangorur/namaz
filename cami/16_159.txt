@@ -1,0 +1,10 @@
+g8n,ihp,m,Grand Mosque Kurinchipity
+gfr,gqk,m,Kandakuliya Grand Jummah Masjidh
+2g9,p9t,m,Mohideen Jumma Masjid
+ibo,ki1,u,
+b7y,i2c,u,
+2sn,qe3,u,MASJIDHUL_FALAH
+2sp,q24,u,NOORMASJIDH_MOSQUE
+3nj,pdb,m,Paariyappa Mosque
+mn,q26,m,Muhaiyadeen Jumma Masjid
+9zo,fuz,m,Jammiuth Thaqwa Jumma Masjid

@@ -1,0 +1,13 @@
+ma3,1z2,m,Eid Gah Masjid
+nja,tb,m,Jamai Masjid Bilal
+klc,3w3,m,Jama Masjid Faizan e Ali
+imu,6hb,m,Jama Masjid Al Rehman
+hpi,8tp,u,
+j3m,ugd,m,مسجد سول ہسپتال||Masjid Civil Hospital
+jfv,uwx,u,مکلی مندر||Makli Temple
+jgg,uw9,m,Bhittai Masjid
+jqf,x34,m,مسجد||Masjid
+ifv,7e8,m,Masjid Al Akbar
+ih0,8s7,m,Pvc gol masjid
+j1y,x0m,m,مسجد شاه جهان||Masjid Shah Jahan
+jgk,1p8,m,Grand Masjid

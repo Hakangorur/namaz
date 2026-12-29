@@ -1,0 +1,122 @@
+cwi,szx,m,Masjid Baitul Akram
+d4e,t9p,u,MEUNASAH DESA ALUE BUYA
+aee,vde,u,SPM WUSTHA BABUL HUDA
+a07,yg8,m,Masjid Baitul Qaramah
+2ku,lhv,u,Dayah Babussalam Alhanafiyyah
+ebs,bgx,m,Mesjid Syuhada Kampung Jawa lama,Kota lhokseumawe
+8yj,zaa,m,mesjid raya pase panton labu
+8w0,zjo,m,Masjid Tuha
+cbw,aj5,m,
+1ud,l0e,m,Masjid Cubrek Pirak
+2f2,kqa,m,Masjid Baitul Ma'arif
+2lf,lew,m,Mesjid AL-Khalifah IBRAHIM
+1sm,nw4,m,Mesjid Baitul Ibad
+35w,o0o,m,Masjid Al-Mukarramah
+28x,moa,m,Mesjid Baitul Jami'
+400,oaz,m,Masjid Baitul 'Atiiq
+avm,h3g,u,Meunasah Gampong Kuta Geulumpang
+ao7,gdt,m,Masjid Jami' Malikussaleh
+aij,je3,u,MTI DAYAH BAITUL MUTTAQIN CANGGUEK
+am4,k0m,m,Mesjid Cut Nyak Asiah
+a15,j1d,m,Mesjid Al Huda tanah pasir
+3j2,pfj,m,Masjid Al-Ihsan Matang Ubi
+4i7,nrr,m,Masjid LPTQ
+5f8,nqa,m,Mesjid Alue Mudem
+6ot,nlj,m,Masjid Tanah Luas
+6on,qmz,m,Mesjid NAMIRAH
+71m,n1w,m,Mesjid Baitut Taqwa Desa Pulo U
+7ow,n0z,u,MESJID BAITUL MANNAN
+65o,m2t,u,Madrasah
+3nv,kpz,m,Masjid Tanah Laut
+2u6,kko,m,Masjid Baitul Muttaqin
+4k,hmk,u,Meunasah Desa Leuhong
+9yn,k0z,u,Meunasah Prie
+54x,kch,u,MASJID BESAR AN-NUR
+79a,kkd,m,Masjid Baitul Aman
+6kh,k7d,m,Masjid BAITUL ARIFIN
+86i,l03,m,Masjid Baiturrahman
+7ns,l8s,u,Meunasah Manyang Baroh
+5uj,jud,m,Masjid Nurul Iman
+t4,hd6,m,Mesjid sirajulmuklisin
+1qv,j9r,m,Mesjid Baitul Muhabbah
+2y6,ig5,m,Masjid Baitul Aman
+54z,jdm,m,Masjid Baitul Karim
+88q,m59,m,Masjid Darul Huda
+8ax,m49,u,Bustanul Arifin
+cnt,mwp,m,Masjid Lapang
+cwg,szx,u,
+edr,sfl,m,Masjid Baitul 'Ula Blang Geulumpang
+a0v,uhj,m,Masjid Baitul Maghfirah Matang Kumbang
+a4s,var,m,Masjid Besar Baiturrahman Baktiya
+agk,w2e,m,Masjid Raudhatul Munawwarah
+fxv,tm1,u,MASJID
+a8d,vbr,u,Meunasah Alue Ie Puteh
+6um,xt5,m,Masjid Baitul Munawarah
+982,s44,u,MASJID BAITUL MUKHLISIN
+9tr,y73,m,
+a4c,xmo,m,
+9aq,yhb,m,
+8wk,ftc,m,
+8xx,eh0,m,
+961,enh,m,
+8zt,gfv,m,
+9gu,g16,m,
+ax8,wte,m,
+7mx,11bi,u,
+dw1,ayo,u,Islamic Centre Lhokseumawe
+grs,404,m,Masjid Istiqamah
+gue,4bk,m,Masjid Batuphat
+g7x,6hz,m,Masjid Attaqwa
+f3m,8ny,u,
+exa,8xp,m,Masjid Babul Huda
+elo,95e,u,Meunasah Manyang
+eey,965,s,Mushola Panggoi Bawah
+dp3,9mj,m,Masjid Al-Mabrur
+dv4,beo,m,Masjid Jamek Lhokseumawe
+dxx,b6v,m,Masjid Baiturrahim
+duc,bhf,u,
+do5,bqw,u,
+dcm,a0v,u,
+fbt,6i3,u,
+ffb,6kc,u,
+g1k,3ee,u,
+h9h,2gp,m,Masjid al-Muntaha
+cqz,9xk,u,
+9bs,8xt,u,
+hnq,1u9,u,
+37v,owf,u,MASJID RAYA BAITURRAHHIM
+2dr,oyg,u,
+8yj,zac,u,
+8oh,huo,u,
+akq,hbl,u,
+gf5,494,m,
+e4x,6gi,u,
+8nd,60v,u,
+7ag,6gr,u,
+dp1,aqc,m,Mesjid Syuhada Mongeudong
+iq0,49,u,
+hvv,137,u,
+dvl,9dj,u,
+g41,5xi,u,
+ii6,38y,u,
+d1f,a1h,u,
+iju,1ti,m,Masjid Besar Bujang Salim
+fhx,70q,m,
+c6b,1fc,u,
+d3f,1fr,u,
+e64,afp,m,Masjid Baitul Huda
+fjt,am7,m,
+f20,b6p,m,
+djm,b1d,m,
+e5f,5pk,m,mesjid cot trieng
+90p,brd,u,
+azn,ckg,m,
+8wf,e7c,m,Masjid Syuhada
+8w4,cye,m,Masjid Ubudiah Punteuet
+a27,bqc,m,
+bbw,as2,u,
+bbv,axz,u,
+c0q,ald,m,Masjid Syura Kandang
+d5q,8qv,m,
+euk,2qo,u,
+ieq,10g,u,Maunasah Paloh Lada

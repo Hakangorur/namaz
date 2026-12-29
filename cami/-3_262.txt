@@ -1,0 +1,13 @@
+rou,za7,m,Masjid
+qol,yx9,m,
+g19,v0w,m,
+g3k,vgp,m,
+drf,1l5,m,Masjid An-Najah
+f60,1ql,m,Masjid Miftahul Jannah
+h7b,itc,m,Masjid Baiturrahim
+h11,m3z,m,Masjid Al-Falah
+noq,j18,m,Masjid K.H. Ahmad Dahlan
+ny5,j41,m,Masjid Al Furqon
+q6a,jgk,m,Masjid Darul Abror.
+qcn,jo7,m,Masjid Attaqwa Majener
+11ty,okn,u,

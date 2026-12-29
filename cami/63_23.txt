@@ -1,0 +1,42 @@
+120b,dho,u,
+s1j,6a3,u,
+t8o,5ae,m,مسجد عمر بن الخطاب
+soi,ud0,m,مسجد ميتيون
+tf8,mnv,m,مسجد
+r2g,kmq,m,مسجد
+r1q,lcs,m,مسجد عمروس
+sct,u6y,m,مسجد القطع
+rrf,she,m,مسجد الباشنة
+xqx,123d,m,مسجد الجماري
+106o,b6j,m,مسجد البدارنة||Al Badarna Mosque
+1015,10bs,m,مسجد أبو زيد المزغورتى
+uu8,11e2,m,مسجد حبلى
+thi,ufh,m,جامع الخربة
+twm,5oh,m,جامع تينزغت
+wj4,bux,u,
+t9u,815,u,
+w48,vd2,u,
+t26,66l,u,
+uiq,ti0,u,
+sp8,m36,u,
+ttv,uv6,u,
+u34,4p0,u,
+s2l,tvu,m,مسجد الكرومة||Mosque
+s4q,u7j,m,مسجد مرساون||Mosque
+vhy,ctb,u,
+wi9,zcv,u,
+w9p,yjb,u,
+wcc,y0i,u,
+vv1,v0a,u,
+xqe,zc6,u,
+l1l,4sp,u,
+r2n,6e1,u,
+125l,cd6,u,
+zte,10c1,u,
+qat,pi8,u,
+r3e,kus,u,
+t19,lov,u,
+qoj,6iz,u,
+sud,tz1,u,
+rn4,slh,m,مسجد ونزيرف||Winzeref Mosque
+cmc,3zh,u,

@@ -1,0 +1,76 @@
+axv,trl,u,Ermenek Akmescid
+eja,8g4,m,Turcalar mahallesi Fatih camii
+ask,u5c,m,
+9k7,wai,m,
+9sc,9sx,m,Gülpazar Camii
+9j1,mna,m,
+rii,2pq,m,Metin Şar Camii
+sh,rc1,m,Bucak Cami
+dtl,9gg,m,Adiller Aşağı Camii
+dy3,9pd,m,Hacı İsmail Ağa Camii
+cys,gzg,m,Yolbaşı Camii
+g8k,n51,m,Hafız Efendi Camii
+iyg,j3n,m,Katranlı Mahallesi Camii
+gmo,gvj,m,Söğütlü Mahallesi Camii
+10m,z2z,m,
+8w,rsj,m,
+2uu,rko,m,
+reh,xnm,m,
+awt,u41,m,Ermenek Ulu Cami||Grand Mosque
+at3,tz8,m,Sipas Cami
+att,tpf,m,Meydan Rüstempaşa Camii
+ato,uhw,m,Ak Cami
+snt,8yi,m,Bolay Mahallesi Merkez Camii
+123q,is7,m,Umurlar Mahallesi Camii
+115y,ohb,m,
+12gh,l7o,m,Göynükkışla Mahallesi Ömer Faruk Camii
+ubw,e8w,m,Balcılar Mahallesi Menderes Camii
+3f5,qkl,m,
+56f,q69,m,
+lj8,tuy,m,
+ub3,dw9,m,Balcılar Mahallesi Araplar Camii
+ucb,dyg,m,Balcılar Mahallesi İmamiye Camii
+uaz,e0d,m,Balcılar Mahallesi Veliler Camii
+ud0,e3k,m,Balcılar Mahallesi Kunduzlar Camii
+ubp,e6c,m,Balcılar Mahallesi Eminler Cami
+u6x,ebw,s,Balcılar Mahallesi Baharlar Mescidi
+u9d,eew,m,Balcılar Mahallesi Sazak Camii
+u9b,e6d,m,Balcılar Mahallesi Belen Camii
+uaa,e3p,m,Balcılar Mahallesi Büyük Camii
+u24,egc,m,Balcılar Mahallesi Karşıyaka Camii
+u00,dwx,m,Bilali Habeşi Camii
+wwo,3nj,m,Ilıcapınar Mahallesi Boğaziçi Cami
+x9i,3pc,m,Ilıcapınar Mahallesi Mevlana Cami
+xqq,32m,m,Ilıcapınar Mahallesi Fatih Camii
+y3n,2gp,m,Ilıcapınar Mahallesi Ali Kalfa Camii
+ymb,2ii,m,Sazak Mahallesi Camii
+yha,7ky,m,Kecimen Mahallesi Camii
+zcv,5e0,m,Oduncu Mahallesi Camii
+10c6,31k,m,Sarnıç Mahallesi Aşağı Camii
+10ec,332,m,Sarnıç Mahallesi Büyük Camii
+10ml,en,m,Gülpınar Mahallesi Cami
+11fp,r1,m,Aşağı Kızılkaya Mahallesi Camii
+zw1,nix,m,Selahattin Mahallesi Camii
+11at,lx5,m,Yenikonak Mahallesi Camii
+127g,l78,m,Göynükkışla Mahallesi Büyük Cami
+129b,l43,m,Göynükkışla Mahallesi Yukarı Camii
+u9y,e9v,m,Balcılar Mahallesi Yeni Camii
+t53,9i8,m,Çetmi Mahallesi Yeni Camii
+t7q,9cf,m,Çetmi Mahallesi Büyük Camii
+vvq,4kd,m,Avşar Mahallesi Büyük Camii
+xgu,3h8,m,Ilıcapınar Mahallesi Miraç Camii
+jji,ds3,m,Başköy Merkez Camii
+a2i,vbk,m,
+7of,xrm,m,
+a3l,9n7,m,Göktepe Merkez Camii
+cpb,n3c,m,Kışlacık Mahallesi Camii
+d70,o04,m,Aralık Mahallesi Camii
+dv8,nro,m,
+e02,nq1,m,
+44g,48n,m,Dumlugöze Mahallesi Camii
+dfa,obh,m,Hamidiye Camii
+vv6,4hf,m,Avşar Mahallesi Yeni Cami
+spy,3dz,m,
+ss5,4rs,m,
+y9a,11ws,m,
+ba5,rih,m,

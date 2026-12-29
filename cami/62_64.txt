@@ -1,0 +1,28 @@
+dgn,nm,m,مسجد الشعراوى||El-Shaarawy Mosque
+d5k,1cp,m,مسجد الرحمة||Al-Rahma Mosque
+d7y,vl,m,المسجد الكبير بالعصافرة||The Great Mosque of Al-Asafra
+kzw,ogx,m,مسجد السلام||Al Salam Mosque
+3l6,wy9,u,
+2s2,1117,u,
+3iq,svs,u,
+ko1,krs,m,Alsideek mosque portsaid - مسجد الصديق بورسعيد
+epq,koe,u,
+i9j,okm,u,
+k1p,l57,u,
+kgj,lbq,u,
+ix9,lgw,u,
+jrv,lur,u,
+h0r,o16,m,
+d5l,1co,m,مسجد الرحمة||Al-Rahma Mosque
+d7z,vn,m,المسجد الكبير بالعصافرة||The Great Mosque of Al-Asafra
+dgm,nm,m,مسجد الشعراوى||El-Shaarawy Mosque
+kfw,m96,u,
+kha,mj3,u,
+k9z,mcc,m,مسجد المهاجرين و الأنصار
+ias,m8v,m,مسجد عيسى ابن مريم
+id8,mcr,m,مسجد عبدالرحمن ابن عوف
+k87,m78,u,
+ln3,iy7,u,
+kog,nxg,u,لطفي شبارة||Lotfy Shabara
+jil,obh,m,Islamic Complex|المجمع الاسلامي
+jie,ob4,u,

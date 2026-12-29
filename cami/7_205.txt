@@ -1,0 +1,49 @@
+l6r,3fp,s,Surau Asrama SMK Jengka Pusat
+5ay,o9,m,
+kul,4nx,m,Masjid Bandar Jengka (Al-Sultan Abdullah Ri'ayatuddin Al-Mustafa Billah Shah)
+ev5,x8z,m,Masjid Kampung Paya Bungor
+vb1,lte,s,Surau Al-Hidayah
+voc,mgs,m,Masjid Al-Huda
+gkh,vif,m,Masjid Al-Jannah
+8az,p2y,u,
+928,psb,u,
+he,5ef,s,Surau An Nur
+f9l,10v3,m,Masjid Al-Hilal Kg. Gelugor
+vwp,ewp,u,
+mfm,23c,u,
+jpu,4wl,u,
+kj0,3gy,m,Masjid Sultan Ahmad Shah Bandar Jengka
+ef2,cf1,m,Masjid Jamek Kampung Jara
+c5n,eqm,m,Masjid As-Sa'adah Kuala Sentul
+h80,wjp,m,
+h83,wj9,m,
+hcj,1n3,m,Masjid Al-Amin
+hct,1n4,m,
+ade,48e,m,Masjid Ar-Rahmaniah
+1aw,5we,m,
+1ar,5wv,m,Masjid Kariah
+ti7,1my,u,
+tpa,2a6,m,
+phm,3nd,u,
+5u,38m,m,Masjid Kampung Awah
+5u,38l,m,
+56a,h99,m,Masjid Al Ehsan||Al Ehsan Mosque
+4ju,el3,m,
+ev3,x8y,m,
+hda,wmg,u,
+hdb,wly,u,
+vb2,ltf,m,
+vof,mgy,m,
+d4w,vpc,m,
+fuo,xxi,m,
+f9n,10v3,m,
+f9d,10vi,m,
+f93,10v8,m,
+f9n,10vp,m,
+gka,vii,m,
+2cn,wc9,u,
+b88,r55,m,Masjid Jamek Felda Kg New Zealand
+6hn,lo6,m,
+6gh,loy,m,Masjid
+jt9,3kr,m,
+jtc,3kn,u,

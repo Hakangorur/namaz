@@ -1,0 +1,33 @@
+vy0,12a4,m,Hasanbey Mahalle İskender Ertuş Camii
+zml,ww2,m,Kırbalı Mahalle Camii
+wmx,wry,m,Özlü Mahalle Camii
+ypp,ytr,m,Örenkale Mahalle Camii
+pxh,uos,m,Yukarı Dallı Mahalle Camii
+10e8,10by,m,Hasanabat Mahalle Camii
+pco,wtf,m,Kesendere Mahalle Camii
+rsw,y7j,m,İl Mahalle Camii
+xgx,vlk,m,Köprüağzı Mahalle Camii
+zl3,zx2,m,Erkonağı Mahalle Camii
+12et,10ma,m,Germen Mahalle Camii
+ss7,nqy,m,Çatakkaya Mahalle Camii
+s8t,txh,m,Çakırdoğan Mahalle Camii
+12ey,10m8,m,Barış Mahalle Yavrucak Camii
+so1,o0q,m,Aydemir Mahalle Camii
+yhb,9qp,m,Topçudeğirmeni Mahalle Camii
+s4y,28u,m,Yalınca Mahalle Camii
+up0,2o7,m,Yukarı Eyerli Mahalle Camii
+qhx,3hh,m,Sıcaksu Mahalle Camii
+tm8,2t8,m,Koşunlu Mahalle Camii
+xlg,aku,m,Bükülmez Mahalle Camii
+4mv,jh7,m,
+53u,h8v,m,
+5e9,fsd,m,
+3o2,h5b,m,
+4kh,hhw,m,
+67b,ig4,m,
+qw9,103j,m,Dereiçi Mahalle Camii
+g3o,11ql,m,
+5ys,i0a,m,
+5kr,iqg,m,
+5s5,iax,m,Ulu Camii
+5uf,jag,m,

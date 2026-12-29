@@ -1,0 +1,39 @@
+mp8,rw,u,
+m6c,c2e,m,مسجد الهداية
+mdt,cek,m,مسجد عين لوح
+xhm,lk5,u,
+xfb,msr,s,salle de prière
+z04,pmq,m,مسجد آيت الطالب سعيد
+yua,phg,u,
+zhw,ozm,u,
+w2,h5l,u,
+cl,jy5,u,
+9,l1s,u,
+292,cu9,u,
+rca,5no,u,
+cqu,xcn,u,
+dft,2d4,u,
+ydr,lbw,m,Masjid
+ywx,lfo,m,مسجد عمر بن الخطاب
+xjd,kow,m,مسجد الأزهر
+xbl,kle,m,مسجد الرحمة
+x87,l7b,m,مسجد الصالحين
+y6j,nj6,m,Masjid Khadija
+yy7,o7g,m,Masjid
+yp8,ldp,m,مسجد السنة
+yij,ko2,m,Mosquée Adam
+114m,kll,u,
+125s,z6z,u,
+f3a,68f,u,
+xfm,lrh,m,Masjid Assabab
+xhd,lf2,m,Masjid Si Mohamed
+xla,lhb,m,Masjid Moulay al-Hassan
+xs7,l10,m,Masjid Assaâda مسجد السعادة|مسجد السعادة
+y2r,l6p,m,Masjid Ahadaf مسجد أحداف|مسجد أحداف
+y8c,l8i,m,Masjid Jadid
+yho,l4b,m,Masjid Al Ikhlass مسجد الاخلاص|مسجد الاخلاص
+yuu,kuy,m,Masjid al-Falah مسجد الفلاح|مسجد الفلاح
+yf4,lqq,m,Masjid Arraha
+y4f,kse,m,Masjid al-Ihsan مسجد الإحسان|مسجد الإحسان
+ytg,klo,m,Mosquée Tarik
+xog,lgq,m,Grande Mosquée Ennour المسجد الكبير النور|المسجد الكبير النور

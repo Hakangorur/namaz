@@ -1,0 +1,5 @@
+ph,v51,u,
+358,7eb,u,Association des Musulmans de la Porte de Normandie
+li4,ll0,m,Mosquée de Gisors|مسجد جيزور|Mosque of Gisors
+7x,f0c,m,Mosquée des Garennes
+aa,e11,m,Mosquée Othmane Ibn Affane

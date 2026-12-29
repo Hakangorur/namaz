@@ -1,0 +1,52 @@
+56w,2xt,m,Eyyub El-Ensari Moskee
+gv2,8r0,m,Muradiye Camii
+2b7,10ao,m,Mechelse Moskee
+gwi,xzo,m,Masjid El-Fath
+52h,rmi,m,Moskee Yunus Emre
+9p1,q7s,u,Tawfieq
+6j3,h1x,m,Diyanet Mevlana Moskee
+eae,sw9,u,El Fath En Nassr
+hh8,wuq,m,Romani džamija "Es-Sabur"
+hdl,zjf,u,Al Amal – ECC De Hoop
+ew8,te2,m,Hoboken Eyüp Sultan Camii
+gee,y2s,u,Dar Al Hadith
+hjx,ykc,u,Ikc Gazi Husrev-beg Antwerpen
+hkc,wyo,m,Imami-Buhari Camii
+frb,ucl,m,Mehmet Akif Camii
+9yl,gyi,u,Arrahim
+fwd,ur2,u,
+h7t,x9t,u,El Mouslimine
+g46,u57,m,Moskee Taoubat
+e8x,t0t,u,Jisr Al Amana Instituut
+g9a,xex,m,Moskee Masjid Assalam
+df5,r54,m,Moskee El Ouahda
+ggb,wo7,m,Moskee Al Iman
+g8b,x27,m,Moskee Hamza
+giu,x5f,m,Moskee En Nassr
+gb3,wt5,m,El Nour
+d80,q22,m,Moskee van Hoboken
+hhe,wri,u,Islamitisch Cultuur Centrum van Republiek Bosnië Herzegovina
+gjs,yal,m,De-Koepel moskee
+hjj,wmk,u,Khatim-Ul-Anbia
+hie,wx6,m,Omar Masjid
+hdj,wts,u,El Gazali
+4at,ftz,m,Osmangazi Diyanet Camii
+5a8,ror,m,Al-Khair Moskee
+ilp,xup,u,Dar-ul-Tablige Aziz||Darul Tableeg Aziz
+dgn,abw,m,El Houda
+12kq,n4t,u,El Feth
+w1q,dvq,m,Moskee Suleymaniye
+4lc,rae,m,Moskee Al-Islami
+2pk,116w,m,Al Buraq
+igh,yci,m,Moskee Essalam
+g3x,102l,m,Inaba
+hjr,yk2,m,
+hvc,yco,m,Moskee Attaqwa
+hfu,ztz,m,Al-Ridaa
+fob,u4c,m,Huzur
+hh0,wwe,m,Noor-Ul-Haram moskee
+gip,y0w,m,Bangladesh Moskee
+gj2,xw8,m,Moskee Alkafaalah
+7ph,b31,m,Yunus Emre moskee Hamme
+11is,nj8,m,ULU
+5z,ajn,m,Moskee Al Hoedah

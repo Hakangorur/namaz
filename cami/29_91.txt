@@ -1,0 +1,76 @@
+xns,gp,m,مسجد الأمير
+x81,aj,m,مسجد اباقيس
+x7y,w,m,مسجد طاهر
+x8a,ej,m,مسجد الداخلية
+wsn,cb,m,مسجد العطفى
+tqs,zfh,u,
+11ff,nku,u,
+nym,h0j,m,دار الحديث السلفية
+7az,c34,m,
+5sr,nlp,m,
+429,7s7,m,
+c9r,efj,m,
+d48,fsc,m,
+ajo,di8,m,
+avp,ea0,m,
+9ux,d2c,m,
+997,cx9,m,
+88d,cho,m,
+71n,bpu,m,
+7dz,6nl,m,
+772,606,m,
+5aj,vsi,m,
+myv,gyj,m,
+nas,h32,m,
+n2k,h1z,m,
+lac,h38,m,
+lix,h24,m,
+nry,gyr,m,
+qnr,gp0,m,
+qtn,hv1,m,
+ru5,i58,m,
+sls,iac,m,
+v52,jwr,m,
+y4v,jne,m,
+yav,k9s,m,
+dez,8a7,m,
+e0o,8cx,m,
+66a,2dm,m,
+hot,b80,m,
+dbx,7vf,m,
+d1a,7pa,m,
+emi,8ez,m,
+lb8,dks,m,
+lmb,d3k,m,
+lfu,d5q,m,
+lhs,cxo,m,
+lho,dbs,m,
+l35,czy,m,
+jyp,cqu,m,
+nkc,gtv,m,
+me1,h1k,m,
+miw,g47,m,
+nat,gi1,m,
+n3g,g7k,m,
+mlv,gav,m,
+pxg,guf,m,
+11bf,m62,m,
+10z3,m3n,m,
+116k,mi0,m,
+10wm,lmk,m,
+zv6,nvh,m,
+w1u,le8,m,
+we3,kjo,m,
+x71,1i4,m,
+wio,19a,m,
+xd9,9b,m,مسجد الخراز
+xhx,7p,m,مسجد النور
+zy4,2sr,m,
+10yq,1xi,m,
+10x2,27m,m,
+xin,ep,m,مسجد ال مهدي
+xf6,v,m,مسجد العمري
+xc4,e9,m,مسجد مصيقر||Musaiker Mosque
+xa8,5r,m,مسجد أحمد قاسم
+x52,67,m,مسجد داوود||David's Mosque
+x5b,ab,m,الجامع الكبير||The Great Mosque

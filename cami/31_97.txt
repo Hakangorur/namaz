@@ -1,0 +1,124 @@
+yl7,nil,m,جامع محمد بن عمر (مسجد القرن)|مسجد محمد بن عمر|Masjid Muhammad Bin `Umar
+xki,msu,m,مسجد الريان||Masjid ar Rayyan
+ydy,n7w,m,مسجد الروش
+xpc,mrd,m,مسجد الشافعي||Masjid ash Shafi`i
+yyl,nxs,m,Bhah Seiyun Mosque
+y6c,n0n,m,مسجد مبارك أحمد
+xam,mrg,m,مسجد
+ydm,lx6,m,مسجد
+yj5,m3t,m,مسجد جوهر الشرقي||Masjid Jawhar ash Sharqi
+zho,p7k,m,Mosque|مسجد خضراء
+11j3,yhx,m,مسجد السقاف
+12a3,wfo,m,مسجد
+yes,n06,m,مسجد عمر حيمد
+yfe,lxa,m,مسجد جامع سيئون|جامع سيئون|Jami` Say'un
+ykq,lbd,m,مسجد السيد أحمد الجفري||Masjid as Sayyid Ahmad al Jafari
+yh4,len,m,مسجد باعلوي|مسجد با علوي|Masjid Ba `Alawi
+ytw,lyz,m,مسجد
+y8r,m4x,m,جامع الرياض||Jami` ar Riyad
+yf8,mld,m,مسجد السقاف بالنخل|مسجد السقاف|Masjid as Saqaf
+yjt,mfh,m,مسجد الخير||Masjid al Khayr
+y4l,m6q,m,مسجد طه|مسجد الحبيب طه بن عمر الصافي السقاف|Masjid al Habib Taha Bin `Umar as Safi as Saqaf
+xrt,m8a,m,مسجد جبران
+xqr,n0l,m,مسجد الصفا||Masjid as Safa
+xt9,mb9,m,مسجد علي بن منصور||Ali bin Mansour Mosque
+ypo,mzl,m,مسجد المهاجر||Masjid al Muhajir
+yz1,n5i,m,مسجد جعفر الطيار
+yvs,nh1,m,مسجد باسالم
+yxr,nsz,m,مسجد بن عبودان
+11ra,xwo,m,مسجد علوي
+11gj,xof,m,مسجد الجامع
+1155,x6t,m,مسجد إبراهيم
+117b,yye,m,مسجد علوي
+10jr,11qm,m,مسجد الرضوان
+10e1,121l,m,مسجد سلطانة بنت علي
+10iz,124m,m,مسجد صالح بن علي
+10ss,11t3,m,مسجد ابن تيمية
+74b,r4n,m,مسجد الصديق
+68z,r5n,m,جامع الصيقه
+5qm,r9b,m,مسجد الزهراء
+64j,qzh,m,مسجد الإخلاص
+yke,lp3,m,مسجد بدر
+yi4,lmg,m,مسجد السلطان
+yk4,lj8,m,مسجد العمودية
+yfl,ltc,m,مسجد السقاف||Al-Saqqaf Mosque
+yeg,lu6,m,مسجد عبدالله||Abdullah Mosque
+ye3,lsr,m,مسجد عبدالصمد||Abdul Samad Mosque
+ygl,lak,m,مسجد سميح||Masjid Samih
+ygq,l7v,m,مسجد الحداد||Masjid al Haddad
+y5f,l65,m,مسجد بلال|مسجد بلال بن رباح|Masjid Bilal Bin Rabah
+ydd,kyd,m,مسجد جوهر القبلي||Masjid Jawhar al Qibli
+ydj,m84,m,مسجد حسن||Hassan Mosque
+yh4,lrb,m,مسجد رصاصة||Masjid Rasasah
+xru,12dl,u,
+xqo,1253,u,
+12g1,vyt,u,
+106s,xb4,u,
+10my,vqa,u,
+10mv,vha,u,
+10t4,wmh,u,
+103f,oge,u,
+xs5,krl,m,مسجد الشيخ صالح بفلح||Masjid ash Shaykh Salih Baflah
+y5j,lw8,m,مسجد النور||Masjid an Nur
+ya8,lzf,m,مسجد السعيد||Masjid as Sa`id
+y1q,ly4,m,مسجد الزاوية||Masjid az Zawiyah
+y1p,nvr,m,مسجد البر||Masjid al Birr
+y97,noq,m,مسجد إبن تيمية||Masjid Ibn Taymiyah
+yba,nxd,m,مسجد النور||Masjid an Nur
+ypq,mp4,m,مسجد الجابرية||Masjid al Jabiriyah
+x4v,l03,m,مسجد أبو بكر||Masjid Abu Bakr
+zl4,m3h,m,مسجد المطار||Masjid al Matar
+y3i,m2e,m,مسجد الحومرة||Masjid al Humrah
+xub,ly0,m,مسجد بن موسى||Masjid Bin Musa
+xlz,m29,m,مسجد العيدروس||Masjid al `Aydarus
+wxq,l4b,m,مسجد التوبة||Masjid at Tawbah
+wdi,lmb,m,مسجد إبن عباس||Masjid Ibn `Abbas
+wq5,l96,m,مسجد النور||Masjid an Nur
+y2p,m13,m,مسجد حسن بن سقاف||Masjid Hasan Bin Saqaf
+xyr,m1s,m,مسجد الحبيب علي بن عبد الله السقاف||Masjid al Habib `Ali Bin `Abd Allah as Saqaf
+xtf,m53,m,مسجد الشيخ بكران الصبان||Masjid ash Shaykh Bakran as Saban
+xwg,mjw,m,مسجد الرحمة||Masjid ar Rahmah
+xk7,m6o,m,مسجد الإحسان||Masjid al Ihsan
+wh9,n20,m,مسجد عثمان||Masjid `Uthman
+wu6,mvp,m,مسجد أبو بكر الصديق||Masjid Abu Bakr as Siddiq
+rul,b29,u,
+s0a,ai9,u,
+wws,9ov,m,
+wyc,9td,m,
+wzz,9ot,m,
+wei,grg,u,
+wpg,haf,u,
+wme,hl2,u,
+w0l,gpf,u,
+w3r,geu,u,
+w3z,g6k,u,
+w5x,fyf,u,
+wbh,fgs,u,
+vvh,edc,u,
+vbm,e42,u,
+v7s,en5,u,
+v0k,cn3,u,
+vkn,bkv,u,
+vor,aya,u,
+vwq,av6,u,
+w0e,arv,u,
+w9w,aav,u,
+wde,ao7,u,
+wij,9wr,u,
+wm4,a2l,u,
+we3,956,u,
+vjq,7j2,u,
+vh9,6uy,u,
+vix,6kq,u,
+ufe,49n,u,
+uiz,4l3,u,
+wl9,1bz,u,
+wyz,9q8,m,
+wzz,9ms,m,
+wii,mjm,u,
+wm0,mmo,u,
+wwb,me4,m,مسجد الرحمن||Masjid ar Rahman
+x1r,m2l,u,
+x82,mas,m,مسجد الخليفة عمر بن الخطاب||Masjid al Khalifah `Umar Bin al Khattab
+wvl,9m2,m,
+wwl,9tg,m,

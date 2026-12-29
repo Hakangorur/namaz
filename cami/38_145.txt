@@ -1,0 +1,126 @@
+lwj,m3u,u,UTTAN SUNNAT JAMAT MASJID
+lrr,lzm,u,kabarsatan and dargha (Fusion)
+493,vy5,m,hari masjid
+g68,tbw,m,babri masjid
+5ej,wgc,u,Rafiq Nagar Shia Imambada
+b06,pxj,m,Badar Masjid
+9pi,q3j,u,
+9pr,wbi,u,
+m4o,sfg,m,Masjid-e-Masood
+16a,qif,u,
+56w,tj8,u,fhatak majid
+2y5,wh4,m,Anushaktinagar Mosque
+7im,12gu,m,Masjid
+319,ymi,m,Kerala Masjid
+51x,uqq,m,Noori Masjid
+34f,yng,m,Meraj Masjid
+564,wma,u,Shaikh Saba Class
+2rp,ys2,m,gulshane madina masjid
+5fr,wix,u,Gazi Masgid
+4we,wkb,u,kokan mazjid
+58w,wi8,u,noorya bakaiya madarsa
+5bd,wg2,m,Faiz-ul-Rasool Masjid
+5dk,wgr,m,Bismillah Masjid
+5i9,whg,m,Bab-e-Rahmat Masjid
+58u,wmc,m,chishtiya masjid
+52j,wnn,u,Ummul Qura
+2vv,ys8,m,sunni islamiya masjid
+4po,v6h,u,shahid siddque
+4ta,v7a,m,Nurani Masjid
+4lg,ws7,m,Raza Masjid
+4z5,uuw,u,Gulshan Baug
+83k,ud2,m,Shia Masjid
+51y,wl1,u,HARI MASJID
+4uf,va6,m,Masjid|مسجد
+636,tjy,m,Rehmaniya Masjid
+61y,tgn,u,
+5x0,t4j,u,
+5nj,sv1,u,
+5m7,stk,u,
+5r6,sq4,u,
+5uk,smg,m,Umar Masjid
+60h,ta8,u,
+5z3,s6r,u,
+5ft,tc1,m,markaz masjid
+4sw,t2c,u,QURESHI MASJID
+4uu,wkt,u,madina
+9p1,ovv,m,Masjid Talimul Quran
+fb4,10ae,u,Nuri Baba Darga
+mng,u4e,u,Khoja Jamat Khana
+72e,vhc,m,||Tahera Masjid
+cj1,xlc,m,||Ahle e Hadis Masjid
+38w,ry6,m,Sunni masjid
+1az,om7,u,
+967,q3b,u,
+bum,125l,m,Jama Masjid
+9wt,pd2,m,Andheri Muslim Qabrastan Masjid
+b4t,py1,m,Noor Masjid
+h7s,10xu,m,Dawoodi Bohra Masjid
+409,pyf,m,
+9rh,ps9,m,Eidgah Masjid
+brc,p9y,u,
+2zy,rjg,m,
+ar0,v8r,m,Chand Shah Wali Masjid
+45q,pm4,m,
+b7k,qmw,m,Taiba Mosque
+70d,vss,m,
+gcf,r4w,m,Madina Masjid
+635,tk3,m,Rehmaniya Masjid
+5s1,t74,m,Masjid & Madarsa Arfat Ul Uloom
+4jv,ow5,u,
+4dh,pjz,u,
+6jv,psq,m,
+kw5,ruh,m,Sana Masjid
+d2b,xbr,m,Raza Masjid
+cvw,x1o,m,
+45k,pcg,u,
+1hp,qao,m,Pir Baghdadi Masjid
+1xd,s6a,u,Haji Ismail Haji Allana Sanatorium
+alg,nse,u,
+eem,olh,m,Jama Masjid
+b5n,pvg,u,
+brj,p9g,m,
+3zu,q4j,m,Jama Masjid
+bis,pu4,m,Sunni Madina Masjid
+aei,lrc,m,Hazrat Nizamuddin Hussain Shah Bagdadi Rahmatullah Alaih Mosque
+41y,owr,u,Shia Imami Ismaili Jamatkhana
+48n,prn,u,
+4t3,p03,m,Sunni Noori Masjid
+3sp,xe7,u,
+34j,ynr,m,Meraaj Masjid
+4om,w5p,m,Gausiya Masjid
+4ps,w46,m,masjid e quba
+2rl,yrw,m,gulshane madina masjid
+535,wlh,m,Hari Masjid Road no3
+2vs,ys1,m,sunni islakiya masjid
+5py,snx,u,
+lxm,rk5,m,Jama Masjid Al Shams
+fr4,qbf,m,Mosque
+e0z,qpq,u,
+5yr,tdg,m,Suleman Masjid
+5vo,tb9,m,Darul Uloom Mehboob-E-subhani
+87d,vx0,m,aqsa masjid
+57l,tk0,m,Sunni Raza Masjid
+4u9,x43,m,Anjuman Tamir-E-Millat Masjid
+ciy,xlc,m,||Ahle e Hadis Masjid
+clj,xfq,m,||Sunni Jama Masjid and Madrassa
+cjk,xr6,m,||Jama Masjid
+5mm,ssl,u,
+4h7,q69,m,Navpada Jama Masjid
+8sz,t08,m,Saifee Masjid
+3fl,qqd,m,Moiniya Jama Masjid
+9y1,prv,u,
+43q,pna,u,
+h7i,10xl,m,
+473,q8f,m,Sunni Jama Masjid
+7i8,12gj,m,Koparkhairane Jama Masjid
+84h,t5t,u,
+dyp,zde,u,
+buk,125o,u,
+5th,11za,m,Noor Masjid
+cvb,x1h,m,||Shah Gaiban Jama Masjid
+cu4,x31,u,||Syed Sultan Shah Qadri Arabi Madrassa
+539,wpr,m,Ajmare Masjid
+9vo,wea,m,
+3dh,qrs,u,Ahl e Hadid
+l36,1079,m,

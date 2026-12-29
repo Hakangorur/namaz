@@ -1,0 +1,40 @@
+atu,106q,m,Masjid Al Huda
+akd,11le,m,Masjid Al Ikhlas
+aqf,115j,m,Masjid Sabilul Muttaqin
+atf,xro,m,Masjid Al Ikhlas
+aru,101o,u,
+ao9,11au,u,
+iik,qu8,m,Masjid Baitul Makmur
+d89,vf2,m,Masjid Baitul Hamid
+d0j,vl7,m,Masjid Muhajirin
+dkl,vaj,m,Masjid Quba
+k7y,qrf,m,Masjid At-Thaubah
+kra,r11,m,Masjid Al-Huda
+j16,on5,m,Masjid Jamik Al-Muttaqin
+i35,oy3,m,Masjid Nurul Ikhsan
+zwl,rph,m,Masjid Darussalam
+lup,mfp,m,Masjid Nurul Iman
+lj1,mib,m,Masjid At-Taqwa
+lqu,mho,m,Masjid Al-Fatah
+mxa,lod,m,Masjid Al-Muttaqin
+m91,mig,m,Masjid Jamik
+p5r,j30,m,Masjid Abdul Malik
+qa0,ik0,m,Masjid Thoriqul Jannah
+qj2,ibm,m,Masjid Al-Muttaqin
+qwo,i2m,m,Masjid At-Taqwa
+r7y,hvd,m,Al-Falah
+rp4,hgg,m,Masjid Al Muttaqin
+ows,j9a,m,Masjid Al Muhajirin
+10mh,h0u,m,Masjid Nurul Hudha
+z9u,gue,m,Masjid Al Fajar
+wku,a79,m,Masjid Al-Ma'nur
+umc,d4b,m,Masjid Nurul Yaqin
+yum,52x,m,Masjid Al-Ikhlas
+110q,1j2,m,Masjid Muhajirin
+fs1,r0w,m,Masjid Jamik
+jzi,nlu,m,Masjid Al-Falaah
+anu,xns,m,Masjid Nurul Iman
+gk8,obq,m,Masjid Al Muhajirin
+ceu,w0d,m,Masjid Al-Barokah
+auv,y6l,m,Masjid Nurul Hudha
+cnt,vxi,m,Masjid Muttaqin

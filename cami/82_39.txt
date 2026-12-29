@@ -1,0 +1,175 @@
+ogj,o9q,m,Xhamia e Tiranës së Re
+pn1,s73,m,Xhamia e Mahallës Shkozë
+r6x,qmv,u,
+asr,a8p,u,
+prv,oka,u,Teqeja Dervish Hatixhese
+10di,gze,m,Xhamia e Re Fushe Kruje
+svl,9of,m,Xhamia e Marikajt
+dof,3ty,u,
+jki,cfh,m,Xhamia e kalasë së Varoshit
+jhg,cf5,u,Teqe
+jhm,cft,u,Teqe
+wfx,imx,m,Xhami
+1z6,di1,m,Mosque
+11vs,ktp,m,||Mosque
+swz,iyo,m,Xhamia Laknas
+p59,p02,m,
+89h,1kk,u,
+78c,2bt,u,
+4a6,324,u,
+ru9,juw,m,Xhamia H. Ismael Ndroqi
+szx,hi3,u,
+p6g,qi4,m,Xhamia e Lagjes Ali Demi
+r1b,shs,u,
+rde,t1s,u,
+xha,e27,u,
+nx8,qrw,m,Xhamia e Abazëve
+l4b,omb,u,
+odt,ldq,m,
+p9p,kze,u,
+rf0,le4,u,
+kmb,sz3,u,Haxhi Jonuz Kastrati
+jn6,rm1,m,||Mosque
+t8f,na9,m,
+t94,nah,m,
+qi8,qge,m,Xhamia Xhura
+m9m,wr2,u,
+n72,qt5,u,
+w3y,x9l,u,
+n43,puo,u,
+m6m,iw3,u,
+n8g,ivq,u,
+it4,z1f,u,
+j4t,2j3,m,Xhamia Golem
+r70,dvx,u,
+o8p,tb2,m,Xhamia Farkë e Madhe
+t8n,f62,m,Xhamia Berxullit
+sbd,ra2,u,
+s7t,kei,u,
+5v6,crs,u,
+24o,11pf,u,
+ntc,jr1,u,
+duu,50v,u,Teqe Halveti
+p4r,p0v,m,
+rjp,m0k,m,Xhamia Paskuqan 2
+nw4,sho,u,
+ue0,iau,m,Xhamia Valias||Valias Mosque
+k4f,ems,u,
+nmk,620,u,
+osx,iht,u,
+roi,fyq,m,Xhamia Kashar
+r5a,fhb,u,
+svt,3da,u,
+t1h,2uj,u,
+x2h,12dz,u,
+xqe,zw2,u,
+zyh,10bw,u,
+w4t,voa,u,
+vya,rcw,u,
+uiq,sck,u,
+sjm,soe,u,
+qlh,uem,u,
+okc,whu,u,
+jsf,vc0,u,
+j13,uzx,u,
+jaa,xhc,u,
+i7z,xg2,u,
+ic0,wxv,u,
+lm0,u3t,u,
+mm9,zvk,u,
+mfb,115t,u,
+iu1,11ir,u,
+107x,c7m,u,
+y1t,6jq,u,
+x1n,4ro,u,
+yr1,d5a,u,
+vit,f0g,u,
+svx,d9f,u,
+y9l,in3,u,
+y76,lxv,u,
+pni,8uu,u,
+sr6,e30,u,
+pm6,ej4,u,
+op0,ftl,u,
+gbn,1zw,u,
+f8n,477,u,
+egk,6js,u,
+dns,7e7,u,
+cc7,2f,u,
+anx,156,u,
+9uw,5r4,u,
+8s1,3ke,u,
+byk,8e8,u,
+9n0,bhg,u,
+6wu,9i4,u,
+641,d74,u,
+4fx,7mj,u,
+41w,ani,u,
+6py,aiy,u,
+4w9,gl1,u,
+2gt,g7k,u,
+57d,pmg,u,
+1tv,i5w,u,
+5n,k4r,u,
+4om,wi0,u,
+3lh,yq3,u,
+27t,11bl,u,
+1g1,wdi,u,
+67k,j8z,u,
+dy3,qo0,u,
+wl2,1b0,u,
+v0x,1cw,u,
+y83,31t,u,
+tob,gwu,u,
+11ln,hoh,u,Teqeja e Shemimi Baba
+tpp,k4d,m,Xhamia Kamëz||Kamëz Mosque
+qns,4pq,m,Xhamia e Shijakut
+umh,2ew,u,Teqeja e Madhe e Halvetie - Sukth
+pak,on1,m,Xhamia e Et'hem Beut|مسجد أدهم باي|Et'hem Bey Mosque
+pco,o3b,m,Xhamia Dine Hoxha
+pgx,p2m,m,Xhamia e Kokonozit
+e6r,4t0,m,Xhamia Kubelie
+3jg,jbs,m,Xhamia me Sahat||Clock Mosque
+nqf,np8,m,Xhami
+q0y,l5p,u,
+u8v,c7q,m,Xhamia e Vorës
+v9d,brv,m,Xhamia Marqinert
+t8r,na9,u,Shejh Bin Baz
+fb4,oyn,m,Xhamia Mustafakoç
+ofe,mh6,m,Xhami
+nxz,kry,m,Xhamia Çullhaj
+p4q,p0k,m,Xhamia e Namazgjasë|مسجد نامازجه|Great Mosque of Tirana
+pf2,ors,u,Teqeja Helvetie
+qfi,nkw,u,Agimi Islam
+pke,r0l,m,Kryegjyshata Botërore e Bektashinjve: Qendra Culturore Fetare||The World Headquarters of the Bektashi Order: Religious Cultural Center
+or9,rcp,m,Xhamia Mahmut Vrapi
+twv,fax,u,
+wmj,fws,m,Xhamia e Rinasit
+v52,kkq,u,
+dzj,4cz,u,
+e77,3pg,u,
+x4v,xih,u,
+xzd,wfj,u,
+gn6,yuz,m,Xhamia e Profetit||The Prophet's Mosque
+po4,omw,u,Teqja e Sheh Dyrrit
+xa0,dbm,u,
+pgd,m4j,u,
+qgv,rsv,m,Xhamia e Artë||Golden Mosque
+n15,srp,m,
+o48,4mt,u,
+nqb,ll6,m,
+rd9,paj,u,
+qyc,irn,m,
+12iv,3cm,u,
+qls,ke4,m,Xhamia Bejtul-Evel||Baitul Awwal Mosque
+10cf,h01,m,
+nfy,cb,m,
+o7r,43,m,
+11mi,hhc,u,
+ske,mp5,u,
+sff,lj8,m,Xhamia e lagjes Bathore
+uc2,jpb,u,Teqja Kamëz||Kamëz Tekke
+te7,l94,m,Xhamia Shejh Albani
+x6o,249,u,
+qx1,gry,u,
+p7q,pb5,m,Xhamia e Tabakëve

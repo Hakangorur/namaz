@@ -1,0 +1,14 @@
+cvv,zlh,u,Məscid
+ep4,x2d,u,Umbakı Əzimkənd Məscidi
+dld,zxw,u,Səngəçal Məscidi
+hbo,wl1,u,Hacı Abbas Baba Ziyarətgahı \ Sənqəçal
+568,vu4,u,Şıxlar Məscidi
+1bg,xay,u,Təzə Piri Məscidi
+2zt,wwt,u,Bayram Hoca Məscidi
+h99,wgd,u,Sufi Həmid Piri
+1273,12f2,u,Məscid
+345,7o6,m,
+bu7,ne,u,Pirsaat xanəgahı (XII-XIV əs.)||Pirsaat hanegahy (XII-XIV cc.)
+9x7,4bz,u,Narıncı Məscid
+3s4,3ko,u,Məscid
+193,auw,u,Məscid Nəvahi

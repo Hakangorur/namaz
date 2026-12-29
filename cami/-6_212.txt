@@ -1,0 +1,17 @@
+dgk,f21,m,Masjid Baitul Ilmi (LDII)
+db7,f6q,u,
+2b6,10ha,s,Musholla RSUD
+2kn,ro3,s,Surau Batu Ampar
+25l,10na,m,Masjid Nurul Iman
+1pe,10oe,m,Masjid Al-Muttaqin
+1s,10m8,m,Masjid Perumnas
+ej,z9m,m,Masjid Teladan AMD
+58w,waj,m,Masjid SPC
+46c,x0y,m,Masjid Trans SPA
+5ia,10dg,m,Masjid Bikang
+1188,tne,m,Mesjid Nurul Falah
+166,10wn,m,Mesjid Nur Jannah
+oo,zmk,m,Masjid Al-Fitrah
+2ft,10ft,s,Mushola Polres Bangka Selatan
+hr,10u1,s,Musholla
+rp,10ly,m,Masjid Istiqomah

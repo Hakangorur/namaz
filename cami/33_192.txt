@@ -1,0 +1,45 @@
+tpd,7ja,u,
+jf7,cbu,m,Mosque
+kuu,ir3,m,ဒါရာဂါဗလီ - Darga Masjid
+kwq,is4,u,မြန်မာမူစလင်ဗလီ - Myanma Moslem
+ko4,jw3,u,ကုန်တန်ဗလီ||Konetan
+l4p,j0r,u,ပေါက်တော်မူဗလီ - Pauktawmu
+lhh,j5b,m,Seinkone Mosque
+lui,iz0,m,ကမ်းနားဗလီ - Kan Nar Masjid
+s7v,ayi,m,Eight Mile Masjid
+q07,90p,m,Surti Sunni Jurmah Mosque
+ljy,c2h,u,
+lx9,a6k,m,Ahlone Eidak Mosque
+lad,cnc,u,
+me1,e5w,m,Myanmar Mosque
+l0u,cm1,u,||White Unicorn Co.,Ltd
+mo3,dd6,u,The Islamic Center - Myanmar 1964
+l33,bzu,m,Headquarter
+kfg,apg,m,Mosque
+k8d,btl,m,Mosque
+uxf,1rd,u,
+olk,c28,m,||M. E. Jeewa WNQF Alal Aulad Sunni Jameh Mosque (Kokkine)
+kuz,cti,m,Mingalarbar||Mingalar Warr Mosque
+l7q,c89,m,||Bengali Sunni Jamme Mosque
+ljo,aln,u,
+ozm,f8h,m,Hninzegone Sunni Mosque
+mzt,eva,m,
+l5a,c2v,m,
+nav,dea,m,E. A. Mumsar Mosque
+nwz,d5z,m,Muhammad Jann Mosque
+lz6,chj,m,တခြမ်းပဲ့ ဗလီ||Ta Chan Ped Mosque
+ma4,cjk,m,ရွာဟောင်းရခိုင်ဗလီ||Ywar Haung Rakhine Mosque
+m95,d11,m,Raunaq Mosque
+mcm,bkn,u,Emperor Zafar Shah of Hindustan (Memorial)
+kye,da7,m,52nd Street Masjid
+lb3,de6,m,Sunni Mosque of Eastern Yangon
+l6u,c5j,m,Masjid Benggali
+lpw,cy5,u,
+l5h,c08,m,Surti Sunni Jamae Mosque
+l5e,c2z,m,Mogul Shia Mosque
+l5t,c2z,m,
+lbl,c0k,m,Narsapuri Moja Sunni Jamae Mosque
+rzc,9dc,m,Thamine Junction Mosque
+rap,8v4,m,Okkyin Mosque
+m74,d1a,m,Arakan Mosque
+uxe,1rd,m,Htein Pin Mosque

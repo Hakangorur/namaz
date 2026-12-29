@@ -1,0 +1,31 @@
+fa3,tn3,u,Araz Zahid Məscidi
+eh6,rak,u,
+azj,11cy,u,Nurqədəm Məscidi \ Beretbinə
+bkl,uak,u,İstiqlaliyyət Məscidi
+bur,w88,u,Müstəqillik Məscidi
+a15,y02,u,Nurgün Məscidi
+co0,ykh,u,Məhərrəmlik Məscidi
+b8q,zey,u,Salavat Məscidi \ Mollaçıbinə
+au0,xoj,u,Qaravəllilər Məscidi
+ajp,vzr,u,İmarət Məscidi \ Püştətala
+9hh,ty9,u,Zühur Məscidi
+ac0,sdv,u,Məhəbbət Məscidi
+fqt,kdx,u,Cümə Məscidi
+fgj,lm1,u,İrfan Məscid
+gpq,mnc,u,Çayqırağı Məscid
+itu,kp5,u,Qurani-Şərif Məscidi
+hp7,mds,u,Firuzə Məscidi \ Göyrüclük
+e86,ibb,u,Qabaqçöl Sərhədabad Məscidi
+11o,wug,u,Ağbaba Məscidi \ Uzunqazmalar
+3cm,qy4,u,Zeynəbxanım Məscidi
+6ad,yk9,u,Əkinçilər Məscidi
+3la,vz3,u,Böyük Məscid \ Danaçı
+nhn,qdg,u,Dağ Məscidi \ Məzimçay
+hl9,yyk,u,Milliyyət Məscidi \ Salban
+4u9,1169,u,İslamiyyət Məscidi \ Yolayrıc
+gsm,vt5,u,Məscid
+hbw,vb3,u,Balakən Cümə məscidi
+ekc,s8t,u,
+q7l,9me,u,
+pmt,aei,u,
+rd7,a8y,u,

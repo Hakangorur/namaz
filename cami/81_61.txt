@@ -1,0 +1,276 @@
+9mn,c1s,u,
+99s,6e9,m,
+efg,2ym,m,Çıldırlar Aşağı Cami
+i1z,yvp,m,
+l8d,1204,m,
+msi,128o,m,Yazıpınar Camii
+rpx,z72,m,
+nqy,wbq,m,Dereköy Camii
+p1r,x2k,m,Yongalık Köyü Cami
+o9r,z31,m,Yıldıztepe Köyü Cami
+o2u,yny,m,Yıldıztepe Köyü Yeni Cami
+qux,11is,m,
+vrh,zjg,m,Subaşı Köyü Camisi
+x12,zwd,m,
+vj7,yrk,m,Merkez Camii
+xix,yr5,m,
+rci,zpl,m,Selamlar Camii
+s9b,va0,m,Kıyıköy Camii
+sod,w8l,m,Ören Köyü Yeni Camii
+x94,11zg,m,Mısırlık Cami
+r1b,rpb,m,
+py1,pd,m,
+sdc,51v,m,
+vbx,8el,m,
+tle,9co,m,
+hw1,p8r,m,
+j4k,oem,m,
+jzr,lps,m,
+qix,xmg,m,Yeni Cami
+1244,xg4,m,
+11rh,vzd,m,
+zjq,xq0,m,Büyükmelen Köyü Cami
+8mx,84l,m,
+80q,9n4,m,
+826,a8p,m,
+7f3,cwp,m,
+6qc,ejq,m,
+763,fx2,m,
+8nv,9er,m,
+8wf,an1,m,Kuzuluk Hicret Camii||Kuzuluk Hicret Mosque
+elp,ppd,m,
+l3d,jrq,m,
+aey,789,m,Küçücek Fatih Camii
+myc,1150,m,Kuyudüzü Cami
+lmw,10vg,m,
+5yd,oy4,m,
+42i,mlr,m,
+xvf,1fz,m,
+h4r,2g,m,
+h3x,690,m,
+hxg,6h0,m,
+hq7,9nx,m,
+k6m,i3j,m,
+klt,d3k,m,
+eoz,os9,m,
+f7p,pk6,m,
+gm6,rti,m,
+i63,sb2,m,
+jel,uxp,m,
+ks8,x4t,m,
+lgp,y8y,m,
+i9q,jgd,m,
+6dv,vfs,m,
+6yo,yhv,m,
+7tl,10oi,m,
+fd4,uvh,m,
+fme,vxe,m,
+ju6,ue6,m,
+4pv,jsd,m,
+3qf,ld7,m,
+6nm,cka,m,
+6ou,bvz,m,
+deq,9fb,m,
+fwn,9bb,m,
+12gl,bdn,m,
+12kh,etf,m,
+11ej,if7,m,
+10zh,iux,m,
+1104,lbn,m,
+10td,n7l,m,
+10ep,ok1,m,
+11zs,q8i,m,
+129z,rl1,m,
+10zg,u1g,m,
+10ek,10os,m,
+zse,10ju,m,Davutağa Camisi
+xx0,12e0,m,
+wnh,10b6,m,Yenitepe Köyü Camisi
+wb9,76w,m,
+wj6,5kx,m,
+10to,2l5,m,Sinanoğlu Kösekapı Camii
+9e3,aqz,m,Kuzuluk Mahallesi Topçusırtı Yeni Camii
+9yg,an3,m,
+9zn,c5o,m,
+994,dfq,m,
+9vi,cot,m,
+83o,eij,m,
+fwp,5br,m,
+b5r,4na,m,
+ag2,6d0,m,
+9fn,9pd,m,
+ctx,99t,m,
+mmp,s1p,m,
+ny7,xzl,m,
+mba,11c5,m,
+11yz,o7u,m,
+yn1,stt,m,
+yfd,tpm,m,
+yb4,wum,m,Esentepe Köyü Cami
+x10,10nx,m,
+r8a,xb7,m,Kışla Mahallesi Camii
+tva,rdv,m,
+ukq,qoh,m,
+wg2,rrn,m,
+11gk,m6q,m,
+zw2,u02,m,
+xeo,vvj,m,
+uy4,tcq,m,
+uar,sek,m,
+pgl,112d,m,Elmacık Köyü Camii
+tvp,xdh,m,Sırtpınar Köyü Cami
+upp,unx,m,Üvezbeli Cami
+ell,ewf,m,
+e5m,ear,m,
+10ig,fse,m,
+n5z,i0f,m,
+a9x,as7,m,mescidi aksa cami
+cw7,7ij,m,
+c4g,9p1,m,
+e5e,a8s,m,Akminare Camii
+cgf,a0a,m,
+9z5,6y3,m,
+alt,5zt,m,
+c4k,5as,m,
+b2w,3dl,m,
+kgm,4s,m,
+1238,11e1,m,Esmahanım Cami
+nrz,wy4,m,Dereköy Cami
+smh,xy9,m,Cumayeri Orta Mahalle Cami
+scr,ypl,m,Aziz Öahmud Hüdai Cami
+tof,yni,m,Yaka Mahallesi Yeni Cami
+x32,yqg,m,Hamascık Köyü Cami
+u37,xld,m,Sırtpınar Köyü Arıcılık Mahallesi Cami
+vw8,res,m,Kızılüzüm Köyü Cami
+116i,z2v,m,Beyler Köyü Cami
+mt0,11hp,m,Kuyudüzü Camisi
+10hj,dz3,m,
+zxp,9ig,m,
+rvp,v8r,m,Kıyıköy Aşağı Mahalle Cami
+pxj,tqt,m,Halilbey Köyü Camii
+r2m,tiu,m,Soğuksu Köyü Cami
+rcq,txr,m,Soğuksu Köyü Türbe Cami
+zru,wec,m,Görele Camii
+mzg,j5g,m,Yeni Camii
+5s3,se4,m,
+xve,rty,m,
+m65,ij9,m,Selimiye Camii
+nbw,jih,m,
+my4,j30,m,Orta Camii
+m2f,f2e,m,
+mr1,ima,m,Rasimpaşa Camii
+10dk,3k8,m,SİNANOĞLU MERKEZ CAMİSİ
+10do,4ft,m,
+10k2,5ae,m,
+vdo,30c,m,
+mfg,i0t,m,Yeni Mahalle Ercan Camii
+nye,kd4,m,
+n5g,iku,m,
+zob,ra6,m,
+12bt,39,m,
+11p4,6d2,m,
+yrd,9fd,m,
+wpo,bk4,m,
+pa1,s7y,m,Yeni Cami
+lyy,5dt,m,
+nem,f9y,m,
+nx1,gae,m,
+nxs,kw5,m,
+obk,mc7,m,
+r9n,z1c,m,Fatih Mahalle Cami
+sb0,z5x,m,On Kasım Çınar Cami
+sug,ys5,m,Merkez Cami
+t1z,ypj,m,Yeni Cami
+tg4,yqr,m,Fabrikayanı Cami
+dyx,9nu,m,Gazi Süleymanpaşa Camii
+e2v,9k5,m,
+crg,bv2,m,
+ch0,bpn,m,
+dtk,dd9,m,
+ef8,ebj,m,
+exw,gfi,m,
+116o,4ob,m,
+aw3,300,m,
+os2,12e8,m,Sarıdere
+mh4,in3,m,
+ei8,gy,m,
+e9a,1er,m,
+dg4,1zu,m,
+e31,22s,m,
+fan,4tk,m,
+fvs,4mu,m,
+gak,57x,m,
+htp,4q4,m,
+lq9,5e5,m,
+kvx,7hy,m,
+pj9,tvm,m,
+u19,zw5,m,
+tv1,1130,m,Avlayan Köyü Cami
+t8m,12bh,m,
+mvu,iy0,m,Büyük Cami
+kr7,jm9,m,İkbaliye Camii
+wo1,u9i,m,Çelikdere Köyü Camisi
+xxr,43n,m,
+xeh,1kc,m,
+ul2,a6,m,
+ndw,10c,m,
+3vl,chm,m,
+7ax,oge,m,
+5fu,o8d,m,
+4va,pjn,m,
+jm8,g9,m,
+siz,1rf,m,
+rcs,33e,m,
+efw,9oo,m,Yeni Camii
+c2i,90p,m,
+dsh,7ar,m,
+erq,9go,m,
+ag1,9tg,m,
+9lf,brc,m,
+d8m,9r3,m,
+zoi,byy,m,
+10p1,hk8,m,
+enw,a5z,m,
+ep4,fpt,m,
+ad,3u3,m,
+6b,5ii,m,Eski Karagöl Yayla Camii
+l7y,12e5,m,Gölyaka Sanayi Camii
+kit,11yq,m,
+ltt,126h,m,
+bc2,2qd,m,
+cal,1xa,m,
+dqj,42i,m,
+fqy,8xx,m,
+hmi,7wg,m,
+ikx,7ot,m,
+izr,8kf,m,
+jel,6qe,m,
+kuf,6ff,m,
+lc2,8fs,m,
+k8b,bd1,m,
+ly8,fs7,m,
+lwq,hhk,m,
+mog,hmm,m,
+p20,nj7,m,
+j97,2is,m,
+hvz,dw1,m,
+i37,eff,m,
+hvi,fjo,m,
+ggc,hcv,m,
+fq1,i10,m,
+fx8,jj0,m,
+fce,mem,m,
+gua,8g6,m,
+ns1,izr,m,
+rrm,1104,m,
+rv7,11rz,m,Adaköy Cami
+597,nhd,m,
+dff,4vl,m,Meşepınarı Camii
+dwe,8es,m,
+eik,93h,m,
+dok,aiw,m,
+e5k,bdp,m,
+hef,az8,m,
+izp,fkx,m,
+k25,jzk,m,
+mom,jem,m,

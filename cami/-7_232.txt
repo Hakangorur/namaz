@@ -1,0 +1,43 @@
+k77,hn7,u,Islamic Center Kotabaru
+6md,88,m,Masjid Darul Azhar
+5wv,eo,m,Mesjid Baiturrahim
+4h2,6gw,s,Langgar Al-Hidayah
+j9k,gl8,m,Masjid At-Taubah
+irw,fsz,s,Langgar Al-Kautsar
+g86,fm7,m,Masjid Addinul Qoyyimah
+fj8,cys,m,Masjid Al-Anshar
+j3y,kra,s,Langgar Al-Ijtihad
+jyo,hoe,s,Langgar Al-Mujahidin
+jrd,hft,s,Langgar An-Najah
+eak,kdv,s,Langgar Nurul Falah
+gvp,ksa,s,Langgar Nurul Islam
+k3o,ht7,m,Masjid Jami Baitul Abrar
+f7n,kj1,m,Masjid Sirajul Munir
+7ae,hc1,s,Langgar Nurul Hidayah
+6rp,hcr,m,Masjid Fathurrahman
+hxt,f7d,m,Masjid Baiturrahman
+71c,xs,m,Masjid Kocedo
+66d,ka,s,Musholla At-Taqwa
+7rs,ub,m,
+6wm,ip,m,
+6xd,gq,m,
+i6w,fdk,m,Masjid Addinul Qoyyimah
+isn,gjb,m,
+ix0,gbd,m,
+irn,gkc,u,
+j9f,gj1,u,
+gtz,fom,m,
+i10,gb9,m,masjid jabal rahmah.madin
+fjc,cyg,m,Masjid Al-Anshar
+gh1,ds0,m,Masjid Al-Musyahadah
+k9b,hiw,m,Masjid Al-Istiqomah
+jxl,hgz,m,Masjid Agung Husnul Khatimah
+jku,krv,m,Masjid Jami Nurul Iman
+95w,idg,u,
+vn0,3ju,m,
+5bi,h1a,m,Masjid Al-Mujahidin
+cqc,k4e,m,Masjid Nurul Huda
+5cr,igj,m,Masjid Nurul Huda
+4co,ggr,m,Masjid Al-Hidayah
+7ym,270,u,
+3w3,55,u,

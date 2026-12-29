@@ -1,0 +1,53 @@
+n00,12kh,u,
+rc,11b9,u,
+pgo,1207,u,
+fzp,wb0,u,
+f1y,we4,u,
+hno,ocj,u,
+4fc,v21,m,Džamija Poriče
+52e,zqu,u,
+8f4,wf8,u,
+3ji,xyk,u,
+3qp,xkd,u,
+qnf,jub,u,
+nqi,6wo,u,
+kff,12fq,u,
+md5,9t1,m,Džamija
+9oh,wzd,u,
+9bs,109k,u,
+j8e,36t,u,
+29z,zf9,m,Džamija Vrbanja
+5gl,xjw,m,
+q8h,kre,m,Dizdareva ili Ženska džamija||Dizdar or Women’s Mosque
+4b9,yqk,m,Sultan Ahmedova džamija
+2jy,wnv,u,
+b2w,up1,m,Mehmed Čelebi Duzića džamija
+q9x,kuh,m,Okića džamija
+q7v,kxc,m,Džamija Esme Sultanije||Esme Sultana Mosque
+qap,l16,m,Hadadan džamija
+q48,kjh,m,Ramadan begova džamija
+q8n,l27,m,Šamića džamija
+3yu,yby,m,Džamija princeze Dževhere
+b8a,ubi,m,Baš-džamija
+m8i,7jp,u,
+b8c,uww,m,
+ro7,sdw,m,Džamija Lendići
+qci,sss,u,
+xdg,gwf,m,
+q7h,rgh,u,
+r81,p46,m,
+pj2,pf1,u,
+11mh,tc6,m,Džamija Skender Vakuf
+11lc,te6,m,Stara džamija Skender Vakuf
+aqy,vap,u,
+l1b,zt3,u,
+7fw,sus,m,Handan-begova džamija
+7al,ta3,m,Malkoč Alaj Begova Džamija
+7ne,thb,m,Džamija Hasana Kafije Prusćaka
+weo,6fd,m,Džamija Hamdija
+3xl,wta,m,Džamija Ćipuljić
+qzz,d80,m,
+w50,6jz,m,Kizlaragina džamija||Kizlaraga Mosque
+10dl,eqr,u,
+s76,p6y,u,
+ktd,lph,u,

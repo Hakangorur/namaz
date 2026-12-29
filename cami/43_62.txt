@@ -1,0 +1,6 @@
+o0m,snd,m,
+n4x,sep,m,
+nnl,re8,m,
+n7f,r8h,m,
+mic,td0,m,
+mcs,u15,m,

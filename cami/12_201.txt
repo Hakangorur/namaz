@@ -1,0 +1,54 @@
+jw7,8lz,m,Masjid Mu'adzam Shah
+ji1,7yl,s,Surau Fathurrahman
+izf,7xg,u,
+j2k,7ip,u,
+jgl,7eg,s,Surau PPR Taman Meranti
+k9t,8ug,u,
+k9p,8os,u,
+hb,gsp,u,
+av3,7tf,m,Masjid Kampung Bukit
+77r,5ej,m,Masjid Tok Moreh
+gr2,5lb,u,
+91v,13l,m,Masjid Jame' Al-Islah
+a3y,8ni,m,
+1i5,6kt,s,Surau Al-Ikhlas
+8hp,3ed,s,Surau Al-Islah
+7kl,pum,m,Masjid Al-Syahidin
+j7o,7ei,s,Surau Taman Belimbing Indah
+hjx,ggc,u,
+hw6,d93,u,
+cjv,8c,s,Surau
+jqj,8h2,u,
+ic5,77p,m,Masjid Tengku Sharafuddin Badlishah
+1277,em4,u,มัสยิดบ้านประกอบตก
+e2u,2dj,s,Surau Al-Fatanah
+o5m,25j,m,
+ctc,q2,m,Masjid Bandar Baru Pokok Sena
+2qf,16c,m,Masjid Kariah Guar Kepayang
+2y0,2zb,m,
+db1,1v3,m,Masjid Sungai Durian
+eux,3km,m,Masjid Al Ihsan
+g98,2uy,m,
+cli,23v,m,Masjid Al Huda
+bnj,4d6,m,Masjid Al Kauthar
+6m2,42w,m,Masjid Jamek Sultan Abdul Halim
+63q,28f,m,Masjid Kampung Kubang Pisang
+7dq,70e,m,Masjid Badiee
+8q2,7ld,m,Masjid Al-Abror
+g5y,ow,m,Masjid Kampung Panchor
+52y,2y7,m,Masjid Ubudiyah
+ipi,3en,m,
+lzx,b2k,m,Masjid Kampung Tanjung Kiri
+awf,czt,m,Masjid Al Hidayah
+h1v,5ws,m,Masjid Al Ikram
+eof,ebj,m,Masjid Kampung Datuk
+fvg,bid,m,Masjid Kampung Lubuk Perong
+iiq,9qf,m,Masjid Salamah Kampung Barohkas
+21u,8h,s,Surau Kampung Kedah
+1ps,g1,m,
+3er,4u,m,Masjid Kampung Jelutong
+boo,3ey,m,
+2fu,8pd,m,Masjid Khalid Al-Walid
+al4,8p6,s,Surau Baitul Hidayah
+3u4,lad,m,Masjid Ah-madiah
+ih0,7ob,s,Surau

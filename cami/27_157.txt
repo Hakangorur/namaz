@@ -1,0 +1,8 @@
+bpf,y9m,m,Masjid-e-Fathima
+brn,xzn,m,Masjid-e-Bilal
+bru,xsj,m,Madina Masjid
+bue,xnj,m,Masjid-e-Rahmania
+byd,xuf,m,Jamia Masjid
+bwt,ygc,m,Masjid-e-Kousar
+cje,y6w,m,Masjid-e-Elahi
+c4s,y38,m,Masjid-e-Aqsa

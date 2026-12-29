@@ -1,0 +1,3 @@
+my5,ufs,m,Madena Masjid
+mqr,uuw,m,Jamia Masjid
+mpi,utq,m,Juma Masjid

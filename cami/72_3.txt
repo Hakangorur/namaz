@@ -1,0 +1,63 @@
+zr3,2a,m,mosque bissa مسجد بيسة
+ipg,ord,u,
+fql,76n,u,
+cg7,tl2,u,
+gzu,tof,u,
+78i,19c,u,Sidi Mehdi
+85k,3vt,m,Masjid Abu Bakr|مسجد أبو بكر الصديق
+etk,wir,m,مسجد معاذ ابن جبل
+ptw,l7r,u,
+qyk,aq1,m,Mosquée de Tacheta Zougagha
+jwm,105i,u,
+11hq,5n9,m,مسجد بلال بن رباح
+8mr,d4,m,مسجد حرشون
+1155,6wj,m,
+ewo,ioh,u,
+k20,105e,u,مركز اسلامي
+jwc,yoj,m,|مسجد شوال
+jcg,yui,m,|مسجد ابوبكر الصديق
+glr,d0n,m,Mosquée Cheikh El Hayaoui|مسجد الشيخ الحياوي|مسجد الشيخ الحياوي
+76u,1cq,u,Messaadia
+irz,7uu,u,
+hwr,bqq,m,مسجد الرحمان بلعباس||mousquée arrahmene belabbes
+hd8,bhb,u,
+hnr,njk,u,
+fj4,vwy,u,
+mc4,mkx,u,
+mbc,kk4,u,
+ks8,eej,u,
+k9q,hkf,u,
+mkc,nn4,u,
+kgg,10ah,m,Masjid El khadhra'
+ngw,zi5,u,
+cao,ny9,u,
+g92,n8z,u,
+dyj,z95,u,
+giv,dv6,m,مسجد الرحمان
+h5i,d1b,m,Mosquée Essalem
+l1p,ec0,m,Mosquée Errahmane
+npv,qon,m,Mosquée Al Attik|مسجد العتيق
+nol,qzw,m,Mosquée Omar Ibn Khattab|مسجد عمر بن الخطاب
+8sh,3zm,m,Mosquée Emir Abdelkader
+8i5,4qb,u,
+dwl,23r,m,Mosquée Aboubakr Essediq
+e50,2bg,m,Mosquée des Martyrs
+ecb,2qr,m,مسجد عبد الله بن مسعود||Masdjid Abdallah ibn Mas'ud
+e9m,1w0,u,Abou Dhar El Ghaffari|ابا ذر الغفاري
+hi5,d90,m,Mosquée المسجد العتيق
+hix,dkd,u,
+kkg,10do,m,Vieille Mosquée|المسجد العتيق
+iun,nkk,m,la vielle mosquée|المسجد العتيق
+irt,wqg,m,|مسجد النور
+i17,wky,u,
+d2p,x8x,u,
+knc,dtm,u,
+j8q,y7j,u,
+k1f,zll,m,Masjid El Taqoua|مسجد التقوى
+kg1,10am,m,Masjid El Khadhra|مسجد الخضراء
+jm3,z9g,m,Masjid El Sounna|مسجد السنة
+kip,10w0,m,Mosquée Salam Miloudi|مسجد السلام دوار ميلودي
+kv9,10e3,m,Mosquée Er Rahma|مسجد الرحمة
+jwg,yom,m,Mosquée Malik Ibn Anas|مسجد مالك ابن آنس
+98e,lrk,u,
+981,lra,u,

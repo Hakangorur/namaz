@@ -1,0 +1,9 @@
+xzc,ti4,m,Mosquée Dar Al-Salam|مسجد الكصعة
+1qu,u85,u,
+brv,12aj,m,Mosquée El-Tawhid|مسجد امبلل
+i6c,wcc,m,Mosquée El-Islah|مسجد بافريشية
+rjz,v8s,m,Mosquée de Hamadan مسجد همدان|مسجد همدان
+s8q,v1u,m,Mosquée Tigomatin مسجد تكماطين|مسجد تكماطين
+yld,txe,m,Mosquée As Salam|مسجد بتيدومة
+45z,kfu,m,Mosquée de Keur Macène مسجد كرمسين|مسجد كرمسين
+45x,kfd,m,

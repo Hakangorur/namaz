@@ -1,0 +1,142 @@
+6tz,74v,m,Masjid Jamek An-Nur Rembau
+nxp,udo,u,
+o1c,v1n,m,Masjid Al-Rahman (Masjid India Muslim)
+njr,uv8,m,Masjid Jamek Pekan Bahau
+na3,t8l,s,Surau Al-Mukmin
+n16,t0j,s,Surau Kampung Jambu Lapan
+4i9,jo3,s,Surau Rumah Rakyat Air Mawang
+4ci,jr8,s,Surau Haji Sinin Haji Ahmad
+ijf,h57,u,
+zmm,4az,u,
+zjj,10w3,u,
+plc,vfn,u,
+nim,sqx,u,
+q4,tmm,m,Masjid Kampung Sri Asahan
+6qv,3o1,u,
+s1s,pal,s,Surau Al-Wadiah Kg Jawa
+tu8,oru,u,
+3v9,a4h,m,Masjid Jamek Taman Datar
+50v,9hi,u,
+6jx,8y4,u,
+7c7,5t4,m,Masjid Kariah Batu 17 Chembong
+9ht,4dy,m,Masjid Kariah Pekan Pedas
+fja,kc,u,
+i8s,k4r,s,Surau Al Adzim
+iaq,fut,m,Madrasah Dato
+j47,ht8,m,
+id2,g4c,s,Surau Mungkal
+i1v,hq4,m,
+i1u,hqq,m,Masjid Al-Firdaus
+itz,jwn,s,Surau Kg. Dioh Tengah
+ie0,88d,m,
+idu,88l,m,Masjid Kariah Ulu Bendul
+xaf,go7,u,
+7l1,kb1,m,Masjid Jamek Pekan Johol
+3an,vus,m,Masjid Kg. Tengah
+1u2,uiz,u,
+3eo,8h6,m,Masjid Kariah Kg Pulau Mampat
+666,6la,m,
+4pf,7cl,m,
+4pb,7ci,m,Masjid Kariah Kg Mampong
+2w8,2q2,s,Surau Tok Kampar
+gg8,l1,m,
+ieg,9jt,s,Surau Kampung Gedang
+is6,af0,m,Masjid Kariah Kampung Pauh
+itu,bow,s,Surau Tok Subuh
+xcr,664,m,Masjid Kampung Dulang
+xrz,5lw,m,Masjid Lama Kuala Klawang
+11am,40x,m,Masjid Kariah Kampung Seperi
+10bd,4lo,s,Surau Al-Hikmah Taman Sri Cempedak
+10wi,4yi,u,
+118m,4zk,m,Surau Ar-Raudah Taman Bukit Kempas||Ar-Raudah Mosque Taman Bukit Kempas
+118k,4zn,u,
+11d6,59q,s,Surau Al Azim
+102t,4ow,u,
+120z,5lv,s,Surau Taman Desa Permai
+11u0,4gh,m,Masjid Dato' Undang Musa Al-Haj
+1037,4ke,m,Masjid Dato Undang Luak Jelebu||Dato Undang Luak Jelebu Mosque
+vo0,24o,s,Surau Kampung Renal
+wcl,6a7,u,Surai Kampung Ulu Jelebu
+y5u,5rh,s,Surau Kampung Larong Hilir
+yom,4zy,s,Surau Kampung Pianggu
+zvf,9av,m,Masjid Kampung Sungai Relai
+zn2,8g6,m,Masjid Kariah Kampai
+zu5,ard,m,Masjid Qaryah Sungai Pah
+ub3,1tk,s,Surau Kampung Rambai Baris
+udy,252,m,Masjid Qariah Amar Penghulu
+t4u,1ip,s,Surau Ittifaq Batu 17
+xrc,59r,m,
+d0a,b76,m,Masjid Karyah Kampung Mertang/Galau
+d0e,b6y,m,
+cqy,buj,m,Masjid Qaryah Gunung Pasir
+cuz,cbt,s,Surau Kampung Tanjung Limau
+e13,be7,m,Masjid Kariah Sri Merual
+e16,bec,m,
+fes,cov,m,Masjid Lama Tanjung Beringin
+fep,cor,m,
+fyi,dkn,s,Surau Kampung Juar
+fn8,cpg,u,Surai Tunuk Pengiran Ibni Yamtuan Radin Kampung Tanjung Bachhang
+u4y,mrm,m,
+ufj,m4i,m,
+3b3,bzs,s,Surau Ahmadiah
+1iq,cup,m,Masjid Kariah Gadong
+1u2,cwr,s,Surau Kampung Tanjung Gadong
+1zz,d1f,m,Masjid Qariah Seberang Paya
+1zt,d1h,m,
+o1d,v0y,m,
+yq1,4a6,u,
+1y4,4qp,m,Masjid Lama Kampung Pilin
+lo,4ig,u,
+1ew,4lv,m,Masjid Kariah Kampung Pilin
+2yz,6hn,m,Masjid Kariah Kampung Durian Daun
+9hx,4s4,s,Surau Pedas Gaing
+a41,6qa,m,Masjid Kariah Tanjung Berangan
+aqr,6r2,m,Masjid Dato' Lela Maharaja Dato' Haji Muhamad Sharip
+9ux,6f3,s,Surau Kampung Tanjung Terap / Kampung Baru Tanjung Terap
+4if,jww,s,Surau Kampung Air Mawang
+jr1,alj,m,Masjid Kariah Kampas
+hqv,bhb,m,Masjid Kariah Kampung Parit Istana
+j5e,dvo,m,Masjid Tuan Tulis Ismail
+l71,cl4,m,Masjid Kariah Ar Rahmah Bukit Melintang
+9hu,4e6,m,Masjid Kariah Pekan Pedas
+ipc,j77,m,Masjid Jamek Yamtuan Raden
+mhg,n3c,m,Masjid Juasseh
+bmz,1232,m,Masjid Felda Jelai 3
+hs2,60c,u,
+f8d,cdr,m,Masjid DiRaja Tuanku Munawir
+n9y,knl,m,
+xr7,59p,u,
+tj,4z5,m,Pusat Islam
+mzz,vwk,s,Surau Al-Azim
+mka,w92,u,
+mk4,wti,u,
+mcp,wse,s,Surau Ar-Raudhah
+nq1,srs,s,Surau & Perpustakaan Desa Taman Tunku Puan Chik
+ue2,24x,m,
+wrl,ld7,m,Masjid Kariah Kg. Serting Ulu
+11ch,e05,m,Masjid Seri Purnama
+11b1,f4e,m,
+104m,a7h,s,Surau Haji Telaga Kampung Peradong
+wvs,4mb,m,
+wvm,4m6,m,Masjid Bunga Tanjung
+vm8,33t,m,Masjid Kariah Batu Serambai
+11un,4gg,m,
+ig8,esr,m,Masjid Seri Mungkal
+j3y,htg,m,Masjid Kariah Kg. Parit
+ocs,o53,m,
+ocw,o5r,m,Masjid Qariah Desa Anggerik
+kpz,kce,m,Masjid Kariah Pelangai
+itj,cl2,m,Masjid Kariah Kg Ibol
+hvg,1k,m,Masjid
+e0l,lgb,u,
+su,4h,u,
+idm,eil,s,Surau
+pb7,vm1,u,
+1lh,c44,s,Surau
+u46,vks,m,Masjid Tuanku Muhriz
+iel,j0t,m,Masjid India Muslim Kuala Pilah
+ip3,j78,m,
+rx2,hf3,m,
+fja,kh,m,
+fj1,l1,m,
+ym8,12ko,u,

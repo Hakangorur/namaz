@@ -1,0 +1,302 @@
+wqd,kl0,m,Eshon xo‘ja ota jome’ masjidi
+4,wi5,m,Umar ibn Xattob jome’ masjidi
+q7r,i79,m,Ismatullo hoji masjidi||Ismatullo khoji mosque
+pn4,i3w,m,Hofiz Kuhaki masjid||Hofiz Kuhaki mosque
+pzc,90e,m,Abu Bakr Siddiq jom'e masjidi
+gcs,ifz,m,Куддус Шариф мечеть
+no0,dzj,u,
+red,m0o,u,Muhammad Nosir Hoji||Muhammad Nasyr Haji
+f74,c6o,u,Zangiota||Zangiata
+gxc,dgu,m,Sadr Ota jome’ masjidi||Sadr Ata
+j81,lna,u,Qo'shqo'rg'on||Kuchkurgan
+jqp,nbe,u,Valixoʻja oʻgʻli Norxoʻja||Valikhuzha coals Norkhuzha
+s5g,wct,m,Do'rmon jome' masjidi||Durmen
+m4l,ckc,m,Xazrati Bilol jome' masjidi||Hazrati Bilol
+103x,geq,u,
+g6t,122p,u,
+j9d,h4c,m,No'g'oy qo'rg'on jom`e masjidi
+rl1,mgy,m,Юнусабадский Мечеть||Yunusabad mosque
+pgr,hjf,u,
+mca,r2t,m,Al Hudaybiya masjid
+zy0,cir,u,
+10ba,a9l,u,
+10j3,awf,u,
+cb2,8o2,u,
+ijt,pe5,u,
+o73,qj1,m,Avayxon Jom`e masjidi
+11uh,lsg,m,Курбанкожа мечеть
+npz,fsb,u,“Фотимаи Заҳро”||Fotimai Zahro
+jwy,p9h,m,IMOM A'ZAM jom`e masjidi||Cathedral Mosque IMOM AZAM
+sqv,t8h,m,Ar - Rahmon jome' masjidi
+plc,dk4,m,Abdulloh ibn Huzofa jom`e masjidi
+tbr,af3,m,Ramadon jome’ masjidi
+kfc,df0,m,TINCHLIK jome masjidi
+ko7,aot,m,Umir jome’ masjidi
+ojt,gjy,m,OQILON jom`e masjidi
+ql0,jfw,m,Mevazor jome masjidi||Mevazar
+ode,i88,m,Baland jome masjidi
+q1t,fig,m,OQ-TUNUKA jom`e masjidi||Ak-Tunuka
+o6y,hf5,m,ZANGI - OTA jome masjidi
+pmn,nac,m,Oqqurg'on masjidi
+kry,mj2,m,Ал-Бадр жомеъ масжиди
+ns1,ct8,m,Beshqayragoch jome' masjidi||Beshqayragach
+jek,q1r,u,
+ucm,83i,u,Навобод
+v6k,ad8,u,
+vkw,c5b,u,
+v8b,aus,u,
+ui3,8qo,u,
+uto,8ud,u,
+oy9,clh,m,Abdulhamid hoji ota
+hwh,cnm,m,Beshqo‘rg‘on jome’ masjidi||Beshkurgan
+ncf,a8q,m,Ammor ibn Yosir jome’ masjidi
+nhl,bh3,m,Vaqqos ota jom`e masjidi
+obt,d26,u,Burhoniddin Marg‘iloniy
+v5v,ltl,m,Rahbar ota Akbar o‘g‘li jome’ masjidi
+k08,edw,m,Shayh Muhammad Sodiq Muhammad Yusuf jom`e masjidi|مسجد الكاتدرائية الشيخ محمد صادق محمد يوسف|Sheikh Muhammad Sadyk Muhammad Yusuf
+mu4,fob,m,Hasan qori jom`e masjidi||Cathedral Mosque Hassan Corey
+me8,e6o,m,jom'e masjid||Cathedral Mosque
+itp,rqo,m,jom'e masjid
+drn,j92,m,jom'e masjid
+qu2,rqj,m,Shayx Ziyovuddin jom'e masjidi
+o5g,qj8,m,jom'e masjid
+pmp,na4,m,jom'e masjid
+pa5,r3z,m,jom'e masjid
+q9j,h0w,m,Imomi Buxoriy jom`e masjidi||Cathedral Mosque Imami Bukhari
+q1r,jg9,m,AT-TERMIZIY jom`e masjidi
+rc2,erw,m,jom'e masjid
+r1d,cwb,m,"Chimir ota" jom'e masjid
+r1i,ehx,m,TO'LQIN AKROM O'G'LI jom`e masjidi||Cathedral Mosque TULKIN ACROM UGLI
+si3,iqr,m,jom'e masjid
+rzm,hcw,m,jom'e masjid
+prr,hi7,m,SAFABOY OTA jom`e masjidi||Cathedral Mosque SAFABAY ATA
+rsv,f02,m,AHMADJON QORI jom`e masjidi||Cathedral Mosque AHMAJON KORI
+sk4,h37,m,Jom'e Masjid
+pju,inv,m,jom'e masjid
+isd,fgq,m,jom'e masjid
+o3y,drf,m,jom'e masjid
+ojq,dh7,m,jom'e masjid
+opd,dwb,m,jom'e masjid
+m3y,awe,m,jom'e masjid
+n05,cqi,m,jom'e masjid
+nfl,d5o,m,jom'e masjid
+msa,c68,m,jom'e masjid
+oym,cll,m,jom'e masjid
+oyc,diw,m,jom'e masjid
+omj,cqw,m,jom'e masjid
+jue,fh6,m,NOSIRXON jom`e masjidi||Nasyrkhan
+k92,g56,m,Do‘mbirobod masjidi||Dombrabad
+kfj,der,m,jom'e masjid
+mg6,f83,m,jom'e masjid
+km2,f3g,m,Qatortol ​Masjid||Qatortol ​mosque
+qkg,f86,m,ESHON-BOBOXON jom`e masjidi||Cathedral Mosque ESHON-BABAKHAN
+pmu,gbk,m,jom'e masjid
+qun,e89,m,DORUSSALOM jom`e masjidi||Cathedral Mosque DORUSSALAM
+oj4,hb6,m,Suzuk Ota jom`e masjidi||Suzuk Ata
+q5y,f4s,m,jom'e masjid
+q30,d05,m,jom'e masjid
+p3h,h0q,m,jom'e masjid
+oq4,hym,m,jom'e masjid
+nxc,ffe,m,jom'e masjid
+od6,hd3,m,Obidxon Mahdum masjidi||Abidkhan Makhdum
+r2m,mk0,m,jom'e masjid
+rkz,mh2,m,jom'e masjid
+r0j,krf,u,Umar ibn Xattob||Umar ibn al-Khattab
+s2n,oht,m,Oqtepa Jome Masjidi
+tcv,mii,m,jom'e masjid
+udj,k44,m,Hasanboy jome masjidi||Khasanbay
+mc3,r36,m,jom'e masjid
+ksb,rfc,m,HOLID IBN VALID jom`e masjidi||Cathedral Mosque Khalid ibn Walid
+me8,pwf,u,Pul Emas ota||Pul Emas ata
+lxy,p9n,m,jom'e masjid
+pjr,bll,m,Abdulloh ibn Ravoha jome’ masjidi
+q06,a3f,m,Amir Hamza ibn Abdumuttolib jome’ masjidi
+ler,2n1,m,Anas ibn Malik jome’ masjidi
+h8z,aoz,m,Mir Abdullo eshon jome’ masjidi||Mir Abdulla Eshan
+o59,azb,m,Fath jome’ masjidi
+ua1,qe4,m,O‘nqo‘rg‘on jome’ masjidi
+w4v,x19,m,Masharip ota jome' masjidi
+y64,y26,m,Xo‘jaqo‘rg‘on jome' masjidi
+tll,107s,m,Darvish buva jome’ masjidi
+wq7,qz3,m,Dada Muxammad xoji Firdavs jome' masjidi
+rr8,rf8,m,Yalang'och ota jome' masjidi
+1d2,9ir,m,Amir Xamza Asadulloh jome’ masjidi
+2wo,9y8,m,Yilqichi jome’ masjidi
+1b,s8f,m,jom'e masjid
+4yl,y7z,m,Imomi Husain ibn Ali jome’ masjidi
+ri8,a9s,m,Abdulloh ibn Abbos jome’ masjidi
+xsv,qnw,m,Ayri ota jome’ masjidi
+zst,rpz,m,G‘isht ko‘prik jome’ masjidi
+vki,dyk,m,Zunnurayn jome’ masjidi
+u2y,orz,m,Raxim ota jome’ masjidi||Rakhim Ata
+vkf,gdo,m,jom'e masjid
+viz,k9v,m,Xasan ibn Sobit jome’ masjidi
+xap,pan,m,Hoji ota jome’ masjidi
+wrj,o06,m,Xolmuhammad ota jome' masjidi
+ymf,iql,m,Chuvalachi jome’ masjidi
+re2,7i3,m,jom'e masjid
+3,ngn,m,Tuyabo‘g‘iz jome’ masjidi||Tuyabuguz
+gpk,pr5,m,Bektemir jome’ masjidi
+ag1,vcn,m,Boboxon ota jome’ masjidi
+5kq,nk6,m,Sayd Muhammad vali jome’ masjidi
+6hd,pax,m,Hazrat Umar jome’ masjidi||Hazrat Umar
+dc4,n6q,m,Xo‘ja korsoz jome’ masjidi
+jik,vpy,m,Bordonko‘l jome’ masjidi||Bardankul
+962,31d,m,Oltinobod jome' masjidi
+6xq,2hx,m,Eskiqovunchi jome’ masjidi
+c30,8y1,m,Badr xoji jome’ masjidi
+dar,hma,m,jom'e masjid
+eih,99z,m,Ikrom xoji jome’ masjidi
+6ym,4ob,m,Qirsadaq jom`e masjidi
+9qb,3qj,m,Pusur oqsoqol jome’ masjidi
+7uj,6k1,m,Sayid ibn Zayd jome’ masjidi
+as6,b70,m,Sayid ota jome’ masjidi||Sayid ata
+b22,d14,m,Sultonxon o‘g‘li Murodxon jome’ masjidi
+d5y,11c,m,Usmoni Zunnurayn jome’ masjidi
+c7i,1fd,m,Xalqobod jome’ masjidi
+89u,6io,m,Zayd ibn Sobit jome’ masjidi
+q00,ifq,m,Baroqxon madrasasi||Barakhan Madrasah
+i4y,hkf,u,
+q1f,im6,m,Hazrati Imom masjidi||Hazrat Imam Mosque
+pfg,i0u,u,Toʻxtaboy||Tukhtabay
+oyd,i8b,m,Koʻkaldosh madrasasi||Kukeldash Madrasah
+pvx,l8k,m,Минор||Minor
+o7a,i5q,m,Xo'ja Ahmatboy masjidi
+ldq,nv6,m,Islom-ota jome masjidi||Islam-ata
+rc4,erk,u,
+rck,erp,u,
+lk3,taz,m,Dorul Islom jome' masjidi||Darul Islam
+ler,glr,u,Qozirobod||Kazirabad
+pep,x15,u,
+10rz,en0,u,
+ds0,j8h,u,Қора Соқол ота жоме масжиди
+cux,9lb,m,Abdujalilbob jome’ masjidi
+fsa,6ho,m,Dorus salom jome’ masjidi
+qy1,rfn,u,
+kcv,eha,m,Bo'rijar jom`e masjidi|مسجد الكاتدرائية برججار|Burijar
+pmz,i48,m,
+mgi,f8c,u,Ko`zi Ojizlar
+jgd,fdb,m,Muxsimxon-to'ra jom'e masjidi||Mukhsimhan Tora Eshan
+qgv,pww,m,Tepamasjid jome masjidi
+w2d,8zj,u,
+e3,imu,m,Usmon ota jome’ masjidi
+5hg,2a9,m,Gulbaxor jome' masjidi
+gkr,cd7,u,
+pfe,gve,u,Фирдавс
+q0a,ijk,u,Mo’yi Muborak madrasasi||Muyi Mubarak Madrasah
+pzf,iie,m,Tilla Shayx
+q3e,idc,u,Kaffol Shoshiy maqbarasi
+py3,jyt,m,Kox Ota jome' masjidi||Koh Аta
+oqa,hyb,m,Ukkosha jome' masjidi||Ukkosha mosque
+hmj,pul,m,jom'e masjid
+rgn,5zr,u,
+oxu,dic,m,
+iu0,rr1,u,Алибек жоме масжиди
+nl4,hr4,m,Kamolon||Kamalan
+103h,gey,u,
+sh8,iqx,u,
+qnq,jx7,u,Iskandarxo`ja masjd
+mwd,s34,u,Abu Ali ibn Tolib
+ok4,idy,u,Kok
+94k,48s,m,Yangiyo'l shahar jome’ masjidi
+in2,j8w,m,Nurul Islom jome’ masjidi
+h6b,kuz,u,
+q1d,s8t,m,Mulla Xolmirza Ota jom'e masjid||Mulla Kholmirza Ota Mosque
+ieg,mlk,m,Ittifoq jome’ masjidi
+iag,eir,m,Choshtepa jom`e masjidi||Chashtepa
+l7z,d1r,m,Abdulloh ibn Mas`ud jome` masjidi||Abd Allah ibn Mas'ud
+ohf,hxh,u,
+ijy,d8p,m,Bo'ta-buva jome masjidi||Buta-Buva
+o3n,hr5,m,Eshonguzar masjidi||Eshanguzar
+lxi,p9j,u,Ахмад Яссавий жоме масжиди
+nwz,ff0,m,Мечеть||islom nuri
+f3z,c6u,u,Мавзолей Анбар Биби
+t6v,ccx,m,Mirxalil hoji ota jome' masjidi
+t9k,gwr,u,Абу Бакр Каффол Шоший||Abu Bakr Kaffol Shoshiy
+pac,r4c,m,Олтин тепа Масжиди||Altyn tepa
+qzr,t16,u,To‘ra buva||Tura buva
+p9d,r5b,u,
+105g,sxd,m,
+wq8,qz4,u,
+1049,bi5,u,Кызыл ту
+ywl,dzu,m,
+z6q,c4p,u,
+psy,yrc,u,
+ylg,cl9,u,
+vlg,ns7,m,Sa’dulla ota jome’ masjidi
+njr,v44,m,Abdurahmon ibn Avf jome’ masjidi
+pkq,wbg,m,To‘qay tepa jome’ masjidi
+gfb,t7q,m,
+hbk,514,m,Botir jome’ masjidi
+lr6,s51,m,Go‘zal jome’ masjidi
+tcy,mib,m,Kulol qo'rg'on masjid
+pjq,iny,m,Eshonguzar Mosque
+rwj,tom,u,Cho'daraxt||Chuldaraht
+rkg,ufm,u,
+moh,hi7,u,Novza
+rwb,l69,m,Abdubakir Siddiq
+kk8,hmf,m,Yakkasaroy jom'e masjidi||Yakkasaray
+mi8,htm,m,Sobitxon Xoji jome masjidi||Sabitkhan Hoji
+r1g,cwb,m,мечеть Чимраата
+prr,bwc,u,
+o57,aze,u,
+nf3,d5m,u,
+omt,crn,m,Mahkamboy Hoji ota jome masjidi
+s5p,gsu,u,Said Ota||Said Ata
+jaz,c3d,m,Eshonguzar jome' masjidi||Eshanguzar
+u9k,g3b,m,Xasanboy ota jome’ masjidi
+rzd,hck,m,
+q7q,miv,m,jom'e masjid
+tge,odr,m,Masjidul Xayr||al-Khayr
+pjd,psy,m,Mulla Qosim domla masjidi||Mulla Kasym
+o6f,qjt,m,
+ozr,rmy,u,Олитин тепа
+107n,ic8,m,Сыргелі Орталық Мешыты
+s79,92q,m,Hamd jome’ masjidi
+w5f,fi9,m,Ko‘k terak jome’ masjidi
+qvc,hnf,m,Islomobod||Islamabad
+m3v,awg,m,Abu Hanifa jome masjidi
+ivs,fqh,m,Ma`ruf ota jom`e masjidi
+pyg,90h,m,Abu Bakr Siddiq jome’ masjidi
+yqc,bj3,m,
+uxh,cx2,u,
+mbs,r3b,m,Al Hudaybiya masjid
+nbu,8jq,m,Imom A’zam jome’ masjidi
+e8r,pij,m,Firdavs jome’ masjidi
+12,s8h,m,Мечеть Чигирик
+r2l,mjx,u,
+q7s,mjt,m,Mirzo Yusuf jom`e masjidi|مسجد الكاتدرائية ميرزا يوسف|Cathedral Mosque Mirza Yusuf
+raj,oou,m,Omina masjidi
+pe3,emg,u,
+sk1,h33,m,Jom'e Masjid
+g7q,9a0,m,Al-Iymon jome’ masjidi
+ojl,dh5,m,Мечеть
+3gv,quf,m,To‘ytepa jome’ masjidi
+jyj,og2,m,Oq uy jome masjid
+n00,cqr,u,Азиз Ота||Aziz Ota
+pmh,gbj,m,Munavvar qori masjidi
+llk,hzx,u,Мечет Рахимжан-ата
+tie,klh,u,
+op2,dw8,m,Масжид
+8pa,7nx,m,Gulbog‘ jome’ masjidi
+o3y,drv,u,Хазрати Умар
+oz8,ibr,m,||Juma mosque
+rr3,qog,m,Xoji Turob o‘g‘li Abdulloh jome’ masjidi
+oh7,jda,m,Orifjonboy Masjidi||Arifjanbay
+vod,v0i,m,O'tkir jome' masjidi
+j5j,crq,m,Abu Saxiy masjid||Abu Saxiy mosque
+tbr,af5,u,Рамадан жоме масжиди
+ifm,ou5,u,Qo‘yliq-ota
+pjt,hv2,u,
+vlo,zlc,m,Dorul omon jome' masjidi
+ozb,iaq,m,Ходжа Ахрор Вали||Khoja Ahror Valiy
+wq0,e05,m,Hazrati Bilol jome’ masjidi
+q5f,hk7,m,Ibroximboy va Orifjonboy||Ibroximboy va Orifjonboy mosque
+kgc,f3d,m,Oltinxontora Masjid
+if0,a9y,u,
+q7n,i7a,u,
+hov,f4q,m,Niyozmat ota jome’ masjidi
+nlk,7nc,m,Salmon Forsiy jome’ masjidi
+gy7,841,m,Imom al-Buxoriy jome’ masjidi
+mdj,iyr,m,Rakat jome masjidi||Rakat
+s28,ohv,m,Yunusobod-Oqtepa masjidi

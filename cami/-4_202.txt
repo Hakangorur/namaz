@@ -1,0 +1,117 @@
+12b2,3w3,m,Masjid Taqwa Sawah Siluak
+v2,rvl,m,
+113,slg,m,
+po,skt,m,
+104,s80,m,Raudhatul Jannah
+2k5,rc3,m,Almujahidin
+45c,ps6,m,Masjid Pahlawan
+2x1,r0x,m,Nurul Iman
+2p7,r7l,m,Baitul Muslihin
+54i,p2t,m,Masjid At-Taqwa
+4lc,pfr,m,Masjid Baitul Ikhlas
+83l,n4l,m,Baitul Ishlah
+7we,n5n,m,Mushalla Nurul Akbar
+apl,lam,m,Baitul Abrar
+hcp,lxz,m,Syuhada
+dkj,jtm,m,Nurul Falah
+djq,jxl,m,
+hcx,ljr,m,
+czn,leg,m,
+cs6,hro,m,
+cl1,i3u,m,
+h45,lp0,m,
+irv,nxj,m,
+iry,nxi,u,Baiturrahman
+nnr,qpc,m,
+lmw,qlf,m,Nurul Iman
+yop,jaa,m,Jabal Nur
+wqr,jvu,m,Nurul Yaqin
+vuw,k6d,m,Nurul Falah
+uxa,kl3,m,
+ve6,c5o,m,Baiturrahim
+vhv,d06,m,Mushalla Uswatun Hasanah
+sn,t1v,m,Nurul Falah
+qp,svv,m,
+13w,rf4,m,Baiturrahim
+aw,t5e,m,
+ju,swz,m,
+94,t6y,m,
+je,u2n,m,Baitul Ikhlas
+fm,umd,m,Nurul Hikmah
+t5,u5h,m,Al-Falah
+ut,rm5,m,
+glk,lno,m,Masjid Baitul Kirom
+1oc,r55,m,Nurul Huda Mosque
+74w,n22,m,
+1il,pcr,u,
+dde,ljk,m,masjid Al Haidar
+9q8,m85,m,Mushalla Nurul Ikhlas
+91j,g3x,m,
+m1u,qmc,m,Masjid Raya Pelompek
+j82,p5h,m,Masjid Raya Dusun Dua Sungai Sikai
+ycb,ikd,u,
+yjr,j18,m,
+y8y,jmb,u,
+ynh,jhn,u,
+y7b,kfp,m,
+zi2,jz4,u,
+ywd,jk3,m,
+z2u,khy,u,
+xck,h3h,m,Masjid Uhudiyah
+vl6,dxl,u,
+vc4,dd0,u,
+vqq,b7w,m,Masjid Raya Al Jihad Pekonina
+w4n,b2a,u,
+yb0,97e,u,
+10g4,7i0,u,
+116c,6mj,u,
+10zo,6iq,u,
+10gu,604,m,
+104h,5sw,u,
+11yo,62j,m,
+11ql,6io,u,
+12kv,5cg,m,Masjid Nurul Ikhlas
+11fd,5gc,m,
+12bu,4yf,u,
+12e0,426,u,
+11qx,4es,u,
+12ha,n0c,u,
+d0o,k0g,u,
+dol,juj,m,Fajar Islam
+ekv,ks0,m,Istiqomah
+hle,mlf,u,
+hr8,n7o,u,
+hnf,nvu,m,Baitussalam
+hal,ofs,u,
+i62,pcf,u,
+h7s,nk3,m,Al-Azhar
+g59,mvo,u,
+fsl,mvh,m,Masjid Sungai Tanduk
+g3w,kyb,m,Baitul Hikmah
+ege,lc1,u,
+k91,p8w,m,Nurul Iman
+yxu,8zb,m,At-Tin
+fky,igt,m,Masjid Nurussalam
+9j,syz,m,Al-Azhar
+b2,t0j,m,Baitul Ihsan
+lz,ss8,m,Masjid Istiqomah
+gn,srh,m,Masjid Baiturrahim
+ko,t17,m,Nurul Huda
+mh,sy7,m,Baitul Istiqamah
+r3,sto,m,Masjid Nurul Iman
+uq,sif,m,Masjid Syuhada
+14m,sg1,m,Masjid Nurul Iman
+vm,snw,m,Masjid Al-Ikhlas
+xt,stt,m,Masjid Taqwa
+vh,sv7,m,Baitul Amal
+of,szc,m,
+54p,ki2,m,Masjid At-Taqwa
+6ll,ib1,m,
+jjv,ojq,m,
+jvq,owq,m,Fajar Iman
+kq2,ppf,m,Baitul Mu'min
+sl,uc6,m,Baitul Ihsan
+5k0,osa,m,Al-Muttaqin
+5di,ovi,m,Nurul Ikhlas
+7cz,n4r,m,Mushalla Nurul Ihsan
+1ez,tfo,m,Masjid Al-Jihad

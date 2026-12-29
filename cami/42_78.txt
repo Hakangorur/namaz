@@ -1,0 +1,111 @@
+10ty,hue,m,مسجد الذاكرين
+11w8,guu,m,مسجد الرحمة
+n9q,jna,m,مسجد الفارس
+10l5,gk8,m,مسجد باسيف
+11r9,gw1,m,مسجد ام عبدالرحمن
+zer,iul,m,مسجد أسامة بن زيد||Masjid Usamah ibn zeyd
+1299,gzg,m,مسجد زيد بن ثابت
+12ge,fdk,m,مسجد السليمان
+11me,erd,m,مسجد الملك عبدالعزيز
+ysi,jm1,m,جامع التوفيق
+yz1,jqd,m,مسجد الشقيحي
+yt6,ixr,m,مسجد الأبرار
+yzo,iuy,s,مصلى محطة السهلي
+z9w,ipb,m,AlTa'awn mosque - مسجد التعاون
+z9t,j1l,m,جامع السرور
+zh8,j4u,m,مسجد عباد الرحمن
+zk4,j09,m,مسجد الطاهرين
+zub,isa,m,جامع طيبة
+11sr,hi8,u,
+121d,hk1,m,مسجد الفاروق
+127i,h6m,m,مسجد السيف
+x7e,kz6,m,مسجد سعيد القحطاني
+10p1,h5g,u,
+10db,hgd,u,
+107q,h7u,u,
+10ut,gky,u,
+10pj,h51,m,جامع الكوثر بجدة
+116z,g8v,u,
+12e9,egq,m,مسجد العزيزية||Azizeya Mosque
+12dm,d4j,m,Ruwais (red) Mosque
+nb2,iet,u,
+mx6,inm,u,
+12b8,e8j,m,
+11dg,eem,m,مسجد المعمار||Al Maamar Mosque
+116j,g3m,s,مصلى العيد||Eid Musalla
+120f,ebi,m,مسجد الجفالي||Jaffali Mosque
+zmd,fhv,m,مسجد الكلية
+v8p,kge,u,
+vef,jyw,u,
+xqs,ruj,m,
+wo6,s1j,m,
+wsx,rq0,m,
+x28,rwu,m,
+v0n,km2,m,
+o7k,jb8,m,
+o9p,jy3,m,
+omy,jqs,m,
+p1z,jis,m,
+nr3,jbh,m,
+nq9,jxx,m,
+ori,j62,m,
+orq,iuy,m,
+p1p,iip,u,
+np1,i4u,m,
+t7s,mop,m,
+10d9,fmg,m,
+yef,fym,m,
+11cq,dva,u,
+10vj,e6i,u,
+117o,ee5,u,Dahab
+126w,dwy,u,
+10s0,fmu,m,جامع الملك سعود بقصر خزام
+uzz,yk4,m,
+uzv,yen,u,
+v2n,yo2,m,مسجد جامع
+v5r,y19,s,مصلى عيد بحرة المجاهدين الشمالية
+u8u,xqw,s,مصلى العيد لبحرة المجاهدين الجنوبية
+u59,xr6,u,
+ufb,xpo,u,
+1227,ix9,m,Grand Mosque, King Abdulaziz University
+wmx,nhc,m,مسجد القرعاوي
+wps,n8z,m,مسجد الفتح
+10s7,ki5,m,
+wew,mae,u,
+wlb,mdw,u,
+ww7,m14,m,مسجد ابن باز
+wop,m5r,u,
+wht,m35,u,
+wkp,lvl,u,
+10j3,kdl,m,
+wne,loj,u,
+wue,lrh,u,
+wxc,lkh,u,
+wzz,lcp,u,
+x2u,l5m,u,
+11le,h0b,m,مسجد محمد الفاتح
+12dr,gkn,m,مسجد أبي ذر الغفاري
+zd8,ja3,m,
+zh7,j51,m,مسجد عباد الرحمن
+z8f,jhl,m,جامع الحسن بن علي
+125t,gpi,m,مسجد التعاون
+10vm,ebd,u,
+yse,jgq,m,جامع الفاروق
+ux2,l4r,m,
+11ks,hml,m,جامع الحمودي
+11hz,k10,m,مسجد بن لادن
+12j9,kxn,m,جامع التوفيق
+12fh,loh,m,جامع أم المؤمنين خديجة
+12cz,m7y,m,مسجد أهلي
+12a0,lrh,m,جامع الفاروق
+1258,m9z,m,جامع الصالحين
+10sm,ifi,m,مسجد بالطو
+10v2,ihz,m,مسجد السراج
+114h,i5r,m,مسجد الامير متعب
+10qb,i7p,u,
+11lh,g3f,m,مسجد القبة||Al-Quba Mosque
+12f7,jrh,u,
+12cd,jzd,u,
+121z,k8d,u,
+11r4,jnx,u,
+1194,khw,u,

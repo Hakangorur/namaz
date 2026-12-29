@@ -1,0 +1,14 @@
+yop,2kx,m,مسجد الحسن
+z86,2ij,m,مسجد الخلفاء الراشدين
+s6r,fci,m,مسجد الفاروق
+s2f,fii,m,مسجد سعد بن أبي وقاص
+sep,fe1,s,مصلى الزاوية
+sak,fjk,m,المسجد العتيق
+s23,fhr,m,|مسجد سعد بن أبي وقاص
+s6q,fcg,u,
+rik,uy2,m,|مسجد مسعودي عطية
+m54,11jy,m,Khalid ibn al-Walid Mosque|مسجد خالد بن الوليد
+n2g,ye8,u,
+zj7,26o,u,
+1050,mbo,m,مسجد عمر أبن الخطاب
+ype,26s,m,Mosquée El Atik Tahri Si ALI|المسجد العتيق طاهري سي علي

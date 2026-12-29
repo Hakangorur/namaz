@@ -1,0 +1,6 @@
+uav,2ee,m,Camii
+zoe,1p4,m,Beğendik Köyü Cami
+abc,7b8,m,Kıyıköy Camii
+3le,3ty,m,
+tny,3tz,m,Limanköy Camii
+8s6,1zr,m,Aksicim Camii

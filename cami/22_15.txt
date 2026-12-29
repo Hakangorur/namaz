@@ -1,0 +1,10 @@
+8f5,hy1,m,Masjid Ansarudeen Islamiyya|مسجد أنصار الدين الإسلامي
+bux,c3g,m,Central Mosque
+5b8,f19,u,
+cy6,zbf,u,
+4q5,fz6,u,
+bl1,bvr,m,Geography Department Mosque
+byf,bso,m,Suleiman Masjid
+cg7,bbi,m,Samaru Mosque
+kg4,bfp,u,
+kf0,bf8,u,

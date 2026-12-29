@@ -1,0 +1,15 @@
+kfr,s8b,u,
+41f,h6l,u,
+38w,gd0,m,مسجد عبد الله بن مسعود
+3o2,gfs,u,
+2w3,i0z,u,
+367,gv6,m,مسجد عقبة بن نافع||mosque
+2w0,hk3,u,
+3gh,hui,u,
+2xv,gc7,m,مسجد علي بن أبي طالب
+3g9,g3r,u,
+3q6,hcv,m,
+3hf,h3p,m,Elmasjid Elkebir|المسجد الكبير
+kbr,siv,u,
+35s,h92,m,Mosquée Ammar Ben Yasser|مسجد عمار بن ياسر
+2tg,hci,u,Ecole coranique Abou Moussa Elachaari|المدرسة القرآنية أبو موسى الأشعري

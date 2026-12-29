@@ -1,0 +1,5 @@
+mlc,bfu,u,Association des Musulmans de Fribourg
+na5,bdw,m,Mosquée albanaise de Fribourg
+mr1,c27,m,Mosquée de Fribourg - MOFRI
+oc2,ait,u,Džemat Fribourg
+y81,vbt,m,Muslimische Moschee

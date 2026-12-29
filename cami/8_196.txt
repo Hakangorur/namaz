@@ -1,0 +1,106 @@
+sox,7cg,u,
+t8q,a0d,m,Masjid Marlempang
+vv7,a65,m,Masjid Paya Rahat
+wq2,9qo,m,Masjid Kampung Besar
+y0w,aia,m,Masjid Baitul Izzah Telaga Meuku
+z28,abg,m,Masjid Alur Nunang
+m57,b4k,u,
+lzh,aar,u,
+nbj,az2,u,
+km7,bdz,u,
+kbx,b0l,u,
+ktg,apz,u,
+kg5,a9i,u,
+v3,mjp,u,
+tj,mbz,u,
+103,m3b,u,
+19i,mfj,u,
+184,mhs,u,
+mn,ml4,u,
+l6,mig,u,
+nh,m4x,u,
+uv,lyv,u,
+y9,mdf,u,
+121,mkg,u,
+1c2,mxv,u,
+13p,n6x,u,
+89,mo0,u,
+gr,mja,u,
+g2,mp1,u,
+31,mga,u,
+18f,ll0,u,
+13j,lul,u,
+oi,lm9,u,
+t7,ldd,u,
+myl,3nq,u,
+8zx,gjm,m,Masjid Raya Bitrul Tajriyan
+7wl,h53,m,Masjid Al-Muhajirin
+7vg,i04,m,Masjid Istiqomah
+8s6,h3m,m,Masjid Amanah
+10h,j81,u,
+2y9,xkj,m,Masjid Nurul Iman
+8r2,71k,u,
+2ry,dc0,m,Masjid Raya Besitang
+2sx,dve,u,
+2vf,dgb,m,Masjid al Jamiaturruhama
+hrj,4gp,m,Masjid al-Ikhsan
+lvi,4kb,u,
+m1f,4g6,m,Masjid Jami' al Chairitah
+m5d,4i0,u,
+mhj,4eu,u,
+m1z,4x7,u,
+loz,4l8,u,
+m08,44f,u,
+ltw,4rm,u,
+6th,944,m,Masjid Baitul Mu'minin
+727,8h3,m,
+7wn,7lf,m,
+5hx,99k,m,
+1p4,fgq,m,
+bxv,4mv,m,Masjid Nurul Huda
+e6n,3tn,m,
+q1v,5jq,m,Mesjid Nurut Taqwa Medang Ara
+8pa,6nk,m,
+hsv,4ou,m,
+hmo,4sy,m,
+jnu,4q2,m,
+a4w,5bx,m,
+o8k,4f1,m,
+nmb,3op,m,
+nf2,3b5,m,
+pdu,54q,m,Masjid Baburrahman
+2d7,eet,m,
+2um,emr,m,
+8k2,hc1,m,
+8b7,hlu,m,
+8px,gx4,m,
+pl,kut,m,
+1kp,lzv,m,
+ax,ktp,m,
+42,kyg,m,
+m7,k9u,m,
+xms,9zd,m,Masjid Hidayatullah
+xsv,8mi,m,Menasah alur itam
+1pg,lzh,m,
+1xk,m43,m,Masjid Raya Pangkalan Berandan
+1vc,maa,m,
+22u,mgi,m,
+k0,ne2,u,
+l9y,6k,m,Masjid Aras Sembilan
+qws,69p,m,
+1xc,m4o,m,
+78s,ifa,m,
+5u4,jyt,m,
+8ei,gy1,m,
+9gs,gfs,m,
+wq1,9qp,u,
+63h,isy,m,
+6rd,jfo,u,
+m3v,9d7,m,Mesjid An-Nur
+k4d,4og,u,
+lov,4dy,u,
+kmz,4m9,u,
+8pi,5ro,u,
+1bo,m3l,m,Masjid Ubudiyah
+41s,r7w,u,
+67t,mka,m,

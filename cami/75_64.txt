@@ -1,0 +1,644 @@
+xiy,xnu,m,Göztepe Konutlar Camii
+t80,122c,m,Yeraltı Menzil Camii
+rm3,zof,m,Bayrakcı Sanayi Camii
+ri0,zg0,m,Zeliha Kulluk Sanayi Cami
+k0c,w47,m,Gödene Kuba Camii
+sg8,12kk,m,Hacı Hanım Camii
+sim,122f,m,Ahmet Küçük Armağan Camii
+1qn,4ck,m,Ketenli Mahallesi Hasanlar Camii
+v5i,12gp,m,Karatay Sanayi Veysel Karani Camii
+w3b,10sr,m,Mahrukatçılar Cami
+uz1,1233,m,Halim Hocalar Camii
+uwk,122u,m,Motorlu Sanayi Kaya Camii
+v0a,12bl,m,Bezirci Hacı Veli Ağa Camii
+uo6,124y,m,Sanayi Tuncer 2 Cami
+v85,zyf,m,İhvan Siteleri Camii
+ucd,125e,m,Naim Gilisıralıoğlu Camii
+u7t,1273,m,Toptan Bakkallar Camii
+s3l,116z,m,Millet Bahçesi Camii
+rt0,w2p,m,Köyceğiz Yerleşkesi Camii
+tyt,ymh,m,
+ty6,z48,m,Bulduk Hoca Camii
+olu,1283,m,Yaylapınar Kaş Fatih Pınar Camii
+nz1,yl7,m,Karahüyük Kevser Camii
+wwb,w7l,m,Çay Camii
+yw9,z89,m,Hz Eyüp El Ensari Camii
+ers,6v,m,Saraycık Mahallesi Camii
+r3a,1107,m,Harun Reşit Camii
+r9r,vt3,m,Yeni Değirmenönü Camii
+sfp,xc5,m,Yaka Serami Camii
+lg2,10y7,m,
+nl2,116b,m,
+p1d,11m0,m,Hasanköy Mahallesi Camii
+phg,11ox,m,
+tdf,yuo,m,Mehmet Yalçın Camii
+z74,100p,m,
+qpn,103f,m,Küçük Kovanağzı Kömürcüler Camii
+pxd,129c,m,Tevhid Kaynarca Camii
+ske,1293,m,Şemseddin Erdem Şah (Kale-i Cerp) Camii
+xbv,zj1,m,
+1uj,19y,m,Çat Mahallesi Camii
+677,imr,u,
+6x1,gbm,m,İkipınar Mahallesi Camii
+ig3,v7y,m,
+yxb,sj1,m,
+ce8,2vn,m,Kozlu Mahallesi Camii
+wr1,vw8,m,Sille Subaşı Camii
+u3c,10hq,m,Büyükkapçı Camii
+67o,4v0,m,
+9,g8f,m,Yeşiltekke Mahallesi Camii
+bcl,tok,m,Sarıkız Mahallesi Camii
+eaa,w44,m,Bayat Mahallesi Küçük Bayat Camii
+m4s,vg4,m,Rabiatül Adeviyye Camii
+ysv,cte,m,Akpınar Mahallesi Camii
+wd1,10zq,m,Kurtuba Camii
+wtg,11zd,m,Buhara Gül Camii
+zp2,125w,m,Elmalı Hamdi Yazır Camii
+tij,1293,m,Musalla Halkabiköşk Camii
+ze9,11r6,m,İmam-ı Asım Camii
+11mt,11bs,m,Fazlı Yalçın Camii
+v21,120r,m,2. Mehmet Camii
+rk3,ztj,m,Ateş-i Bazı Veli Camii
+vt2,12io,m,Şehitler Cami
+st4,120q,m,Alaeddin Keykubad Camii
+tbo,z62,m,Ebubekir camii
+tjn,zbh,m,Çınar Camii
+l7u,v44,m,
+kzn,v26,m,
+s0g,11yv,s,Aksinne Mescidi
+reg,wh7,m,Şeyh Ebul Vefa Camii
+spe,zy5,s,Karatay Mescidi
+qpv,x6a,m,Fatih Camii
+p7v,xlv,m,Sarıgül Cami
+qyg,x16,m,Çaybaşı Camii
+r7d,y04,m,Selver Camii
+pib,xna,m,Lalebahçe Sarı Camii
+r7p,yxx,m,Selver Mehmet Akif Camii
+ra4,z3c,m,Toprak Sarnıç Camii
+rgd,zvh,m,Yeşilyurt Camii
+r72,108q,m,Beyazıt Karagözler Camii
+r17,zm9,m,Hasırcılar Camii
+qpg,zo7,m,Selmani Pak Camii
+obl,zqb,m,İbrahim Elmalı Camii
+q5t,zxq,m,
+qee,zmy,m,Ravzatunnur Camii
+qzv,zwz,m,Haydar Efendi Cami
+p8n,10b6,m,Cafer-i Tayyar Camii
+pe3,100d,m,Harmancık Selbasan Camii
+qdv,1068,m,Karalılar Camii
+qo1,zb8,m,İsmail Ketenci Cami
+ow6,11yl,m,Bosna Hersek Camii
+ovl,114u,m,
+pws,119w,m,Küçük Kovanağzı Dikerler Camii
+jef,6ro,s,Mescit
+ppv,128p,m,Safa Merve Camii
+s5k,11vh,m,Mühürcü Hacı Lütfi Ağa Camii
+v9d,yx6,m,Cihangir Camii
+x2l,w9m,m,Mezarkaya Cami
+t4f,11tn,m,Ferhuniye Hacıkaymak Camii
+sn8,128b,s,Kürkçü Mescidi
+slg,12b1,m,Kalecik Camii
+shv,1279,s,Hasbey Darülhuffazı Mescidi
+sg8,12dy,m,Sephavan Camii
+sxz,11wy,s,Sakahane (Hızır İlyas) Mescidi
+st4,11qm,s,Zevle Sultan Mescidi
+spg,1282,m,Veznedar Hacı Hüseyin Ağa Camii
+x6k,rwl,m,Sulutas Mahallesi Camii
+x1z,we8,m,Ak Cami
+vqd,ytd,m,Himmet Kayan Camii
+v50,ztt,m,Acartürk Camii
+ska,12g0,s,Şükran Mescidi
+svm,1271,s,Kınacı Mescidi
+sz9,12em,s,Sittei Banu Mescidi
+sqo,12kr,m,Şeref Şirin Camii
+sf1,128j,m,İhtiyarettin Camii
+s33,12aj,m,Hacı Fettah Camii
+s28,1254,m,Emir Halil Camii
+ryq,122i,s,Erbaş Mescidi
+s2k,11z8,m,Aksinne Vakıf Camii
+td9,121z,m,Odaci Camii
+rrx,12ie,m,Fahrunnisa Camii
+rp0,1043,m,Yeni Odunpazarı Camii
+stm,zp4,m,Alavardı Mimarsinan Camii
+spi,yjp,m,Alavardı Nurhak Camii
+pea,wgq,m,Aziz Mahmud Hüdai Camii
+k1z,v1h,m,Hatıp Seyrantepe Kurs Camii
+jg5,uzf,m,Gödene Mahallesi Aşağı Camii
+jnq,txj,m,Gödene Mahallesi Yamaçkuyu Cami
+jur,u6i,m,Gödene Mahallesi Yeni Camii
+k4o,t7t,m,Çayırbağı Mahallesi Aşağı Cami
+knb,ta8,m,Çayırbağı Mahallesi Kurs Camiİ
+kl4,sju,m,Çayırbağı Mahallesi Hasan Camiİ
+sbd,10xi,m,Tuncer Camii
+sa2,11zy,m,Furgan Dede Camii
+s7z,120b,m,Akbaş Camii
+s7t,12c1,m,Saatcı Camii
+s7m,12h4,m,Karakurt Camii
+s24,12hr,s,Tarhana Mescidi
+q7t,12iw,m,Büyük Aymanas Hayber Camii
+rap,112b,m,Aydoğdu Fatih Camii
+rlr,11d4,u,
+r4x,11up,m,Muradiye Yeşil Camii
+r2v,123t,m,Uzunharmanlar İslambey Camii
+rzb,12g3,m,Sinan Çelebi Camii
+s11,12er,m,Tahtatepen Ubeyid Camii
+nqk,bgu,m,Sefaköy Mahallesi Muhammediye Camii
+nq5,b7j,m,İğret Cami
+nle,b1d,m,Harmancık Cami
+o3x,bhe,m,Fatih Camii
+scm,8vn,m,Kızılören Mahallesi Sarıtaş Camii
+s3n,8vs,m,Kızılören Mahallesi Yukarı Camii
+s4z,8rm,m,Kızılören Mahallesi Büyük Camii
+s4w,8lv,m,Kızılören Mahallesi Aşağı Camii
+pp3,3qa,m,Sağlık Mahallesi Aşağı Camii
+ps9,3r0,m,Sağlık Mahallesi Aşağı Camii
+o51,21e,m,Sağlık Mahallesi Gölcük Camii
+mbk,2g3,m,Yatağan Mahallesi Camii
+i0x,2bk,m,Hasanşeyh Mahallesi Camii
+ynk,f5,m,Hacı Ahmet Mahallesi Aylıdere Camii
+yqy,e6b,m,Akpınar Korugüneyi Camii
+woc,j4q,m,Ulumuhsine Mahallesi Camii
+x49,lx9,m,Küçük Muhsine Mahallesi Aşağı Camii
+ucj,lm8,m,Sulutas Mahallesi Hz. Ali Camii
+sx0,nec,m,Dere Salarlı Camii
+ld1,iju,u,
+h7t,ewz,m,Kayalı Mahallesi Yeni Camii
+h0s,eip,m,Kayalı Mahallesi Camii
+gc0,5u8,m,İnlice Mahallesi Sabur Camii
+f02,490,m,Bükçe Mahallesi Camii
+1ox,49j,m,Ketenli Mahallesi Aşağı Köyiçi Camii
+1q4,47n,m,Ketenli Mahallesi Alaylar Cami
+1np,3yv,m,Ketenli Mahallesi Hüdaverdi Cami
+1sy,4bk,m,Ketenli Mahallesi Bakılar Camii
+1t8,4fp,m,Ketenli Mahallesi Hamamüstü Camii
+1xu,4d6,m,Ketenli Mahallesi Asar Camii
+1vq,4j3,m,Ketenli Mahallesi Yukarı Köyiçi Camii
+23k,4mu,m,Ketenli Mahallesi Topraklık Cami
+46k,7fk,m,Mesudiye Mahallesi Camii
+hgu,pm2,m,Karadiğin Kemal Tekin Camii
+hr2,qam,m,Karder Aksa Cami
+j49,sfn,m,Karadiğin Mahallesi Partdede Camii
+eoz,f4o,m,Kumralı Mahallesi Camii
+cq2,g38,m,Kilistra Mahallesi Gücümen Camii
+cr6,g54,m,Kilistra Mahallesi Çöğürcüler Camii
+cln,g84,m,Kilistra Mahallesi Orta Camii
+ckh,g5u,m,Kilistra Mahallesi Camii
+bwq,gyb,m,İlyasbaba Tekke Mahallesi Cami
+al2,dq5,m,Evliya Tekke Mahallesi Camii
+9hn,is3,m,Botsa Mahallesi Yukarı Camii
+9h1,iyv,m,Botsa Mahallesi Cuma Camii
+9h4,j5f,m,Botsa Mahallesi Aşağı Camii
+9b9,jrg,m,Botsa Mahallesi Aziziye Camii
+9mm,jxd,m,Botsa Mahallesi Hicret Camii
+67l,iri,m,Yeşildere Mahallesi Yukarı Camii
+6at,isp,m,Yeşildere Mahallesi Dayhane Camii
+23a,8qt,m,Yaylacık Mahallesi Yukarı Camii
+20e,8ts,m,Yaylacık Mahallesi Camii
+2r0,m5z,m,Çomaklar Mahallesi Camii
+5zd,mp1,m,Kayadibi Mahallesi Camii
+8on,pm4,m,Reyhani Cami
+dgs,vx2,m,Bayat Mahallesi Camii
+4je,yj2,m,Kavak Mahallesi Büyük Camii
+4k0,ynt,m,Kavak Mahallesi Yeşil Camii
+4fo,ylt,m,Kavak Mahallesi Sarı Camii
+4cd,yuy,m,Kavak Mahallesi Kuba Camii
+e2b,104l,m,Boyalı Mahallesi Camiİ
+wzh,w3v,m,Sille Orta Camii
+wqu,y1t,m,Gülşen Hatun Camii
+wdm,zag,m,Erenköy Nuhoğlu Camii
+vg5,110c,m,Valide Sultan Camii
+vuw,11nb,m,Selmani Farisi Camii
+uo3,113t,m,İmam-ı Gazali Camii
+rhx,twj,m,Ömerul Faruk Camii
+rfa,u3x,m,Emirler Camii
+rlm,ugo,m,Aşıklar Camii
+rek,ul6,m,Dipsokak Camii
+rqz,ulp,m,Tepebaşı Camii
+rnn,uoo,m,Körhayrat Camii
+rhe,v6j,m,Dere Dumanas Camii
+n5v,11lz,m,Ebuzeri Gıfari Camii
+p80,12fe,m,Yaylapınar Yunus Emre Camii
+ulk,10i8,m,Hicret Camii
+ubf,117u,m,Abdülhalik Camii
+poe,12ja,m,Ekmekkoçu Camii
+to8,xso,m,Hacılar Camii
+r5y,12kh,m,Siyami Efendi Camii
+ttw,yle,m,Hocacihan Aşağı Camii
+ru9,wpp,s,Şekerci Mescidi
+rha,vh6,m,Midilli Camii
+ri8,vnz,m,Esentepe Camii
+wq2,vx2,u,
+vud,11xh,m,Akabe Camii
+tha,11vq,m,Parsana Büyük Cami
+rfm,11a0,m,Akkabak Mehmet Aga Cami
+wbg,12d8,m,Süleymaniye Cami
+wqe,11h1,m,Buhara Nur Cami
+sgx,zqg,m,Kırkbirevler Hz.Osman Camii
+v5m,11o1,m,Selçuklu Cami
+uv4,11p8,m,Hamidullah Cami
+uyp,11ch,m,Fatih Cami
+ue8,10fm,m,Özalan Camii
+u12,109m,m,Elmas Camii
+v7a,110w,m,Hz. Yunus Camii
+t37,yvr,m,Süleyman Şah Camii
+s5o,yc6,m,Uhut Cami
+t44,101b,m,Şeker Fabrikası Camii
+uii,11fm,m,Özdilek Cami
+uxx,10ye,m,Kömürcüler Cami
+w2g,123q,m,Alemdaroğlu Camii
+zih,12i0,m,Hafız Halil Necati Coşan Camii
+v8b,11i0,m,Ziyaret Cami
+uyx,yr7,m,Arafat Cami
+u00,xnk,m,Hocacihan Seyfullah camii
+tjb,xki,m,Mehmet Çal Camii
+t5d,x86,m,Tıp Camii
+s10,ws8,m,Huzurevi Camii
+rnf,wpz,m,Arabi Bilal-i Habeşi Camii
+rk1,wj4,m,Köyceğiz Camii
+qle,yue,m,Hüzeyfe Cami
+pgk,yjs,m,Harmancık Kuba Cami
+mt7,wq7,m,Osmanlı Cami
+w4r,11m4,m,Hüsamettin Çelebi Cami
+u7h,zyc,m,Mehmet Dalan Cami
+1qj,4f9,m,Ketenli Mahallesi Büyük Camii
+sdr,yg6,m,Gaziler Cami
+s68,10a9,m,Havzan Yeşil Cami
+ywj,129g,m,Zeki Altındağ Cami
+yim,12ar,m,Selçuklu Merkez Camii
+xea,1282,m,Hicret Camii
+x36,128m,m,Kuba Cami
+yx9,10d0,m,Hz. Enes Camii
+xs6,101m,m,Şirinevler Camii
+wod,10dc,m,Mısırlıoğlu Cami
+vy9,10ir,m,Hizmet Camii
+vq8,z3j,m,Beşerler Cami
+q6g,wg3,m,Ahmed Yesevi Cami
+qxg,z9e,m,Arıoğlu Cami
+r96,zth,m,Küçükkeleş Camii
+xll,11td,m,Abdül Hamid Cami
+yb2,124s,m,Hz. İsmail Cami
+u32,10q5,m,Hacı Hüseyin Atılgan Cami
+ttl,10qx,m,Yüksek Işıklar Cami
+tp7,110t,m,Aliya İzzetbegoviç Cami
+t5d,113v,m,Hadiye Sürmegöz Camii
+vv3,10wg,m,Yeni Saadet Cami
+w1l,119i,m,Ebuzer Gifari Cami
+wj1,1251,m,Hacı Kadir Uz Camiİ
+vnm,11b3,m,Vehbi Efendi Camii
+tr3,zky,m,Molla Gürani Cami
+tjh,zql,m,Zembilli Ali Efendi Camii
+t5q,zjw,m,Hacı Rahim Camii
+twq,10xj,m,Azizzade Camii
+tyd,11fn,m,Fatma Tüz Zehra Cami
+wpm,12eb,m,Hatice Hanım Camii
+v95,10b4,m,Mina Cami
+un0,ysy,m,İmam-ı Azam Cami
+svs,xfl,m,Yunus Emre Beyaz Camii
+s4o,x91,m,Kümbetli Yaka Camii
+rs1,x0e,m,Çalıkuşu Camii
+ptv,xhn,m,Çalıklı Cami
+pmi,yuv,m,Sinan Cami
+ptb,z5h,m,Harmancik Veysel Karani Cami
+tnp,10gs,m,Hz. Ömer Camii
+uxd,z2q,m,Ulaşevler Camii
+vjr,zrb,m,Ramazanoğlu Cami
+sl9,z5p,m,Aksarnıç Cami
+tp5,11cy,m,Selçuk Cami
+tkb,11m6,m,Hadim Kaya Camii
+117i,127a,m,Yaren Camii
+whq,y7k,m,Sille Esentepe Camii
+vzx,zjw,m,Erenköy Cami
+wgh,11w4,m,Ahmed-i Serif Cami
+r3j,11ma,m,Uzunharmanlar Muradiye Camii
+qqo,10py,m,Yenice Kurtuluş İnayet Camii
+qq9,10fm,m,Ebu Eyyübel Ensari Camii
+red,yp1,m,Ebubekir Sıddık Camii
+s7k,xs3,m,Kevser Cami
+ots,xmw,m,Maruf Cami
+p3w,ydh,m,Medine Cami
+qft,10jx,m,Mehmet Nur Elberk Camii
+tbl,11pi,m,Haci Kemal Onsun Cami
+svu,11bx,m,İhsaniye Yeni Camii
+t3u,11gj,m,Belediye Sarayı Cami
+t92,11f7,m,Tevhide Anne Nişantaşı Yeşil Cami
+tec,11e8,m,Selçukoğlu Cami
+tbv,10f8,m,Selçuk Sarı Camii
+sy4,1162,m,Kurşuncular Cami
+svy,11ks,m,Devri Cedid Cami
+t1t,yeg,m,Sultan Veled Cami
+t49,10ty,m,Şeker Murat Cami
+tid,10l2,m,Kibrit Camii
+te7,zyp,m,Mehmet Akif Ersoy Cami
+snc,11ih,m,Bardakçı Camii
+sqh,12h0,m,Şerafeddin Camii
+sp3,12bv,m,İplikçi Cami
+smn,12fc,m,Hacı Hasan Cami
+sjg,12iw,m,Kapu Cami
+shk,118l,m,Şeyh Sadrettin Konevi Camii
+snv,10wa,m,Sayar Camii
+sfm,10h0,m,Sıdıka Hatun Camii
+rs7,10hr,m,Karaciğan Cami
+s6b,10ma,m,İstasyon Kurşuncular Camii
+som,11oy,s,Beyhekim mescidi
+ss6,113n,m,Büyük İhsaniye Camii
+s6q,10yl,m,Mamuriye Cami
+tkq,117u,m,Hatice Hatun Cami
+trg,126j,m,Mürşit Pınar Cami
+tmz,12gl,m,Kalenderhane Camii
+td6,12ef,m,Doğanlar Sultan Camii
+tyf,12ep,m,Haci Oglu Cami
+sov,zgs,m,Abidler Cami
+sv7,z3j,m,Alavardı Ömer-Ül Faruk Camii
+rjd,111q,m,Aydoğdu Geçit Camii
+qqn,1143,m,Kuba Cami
+s5s,zw3,m,Hocalar Cami
+q32,12du,m,Eskici H. Osman Ağa Cami
+qrd,1278,m,Aymanas Hacıkaymak Camii
+rbk,12cf,m,H. İshak Cami
+rsk,11zw,m,Ak Cami
+qil,11df,m,Uzunırmaklar Ulu Cami
+rwv,10x9,m,Öğretmenevleri Cami
+rfx,11t7,m,Dörtyol Cami
+pl7,1181,m,Rıfat Börekçi Cami
+ngh,wv8,m,Arafat Cami
+nmu,w54,m,Ali Ulvi Kurucu Camii
+zh2,10kw,m,Yelda Ak Cami
+rlx,12f5,m,Nurullahoğlu Cami
+u9w,11z0,m,Adnan Menderes Toptancı Hal Cami
+x0r,12if,m,Malazgirt Camii
+rtj,11o1,m,Hayrullah Hacı Osman Cami
+ozi,xoj,m,Lalebahçe Pirhasan Camii
+psa,x1z,m,Üçyol Cami
+rwp,xg8,m,Kürden İrşad Cami
+srj,xvd,m,Yunus Emre Fatih Camii
+ucn,zsw,m,Esenler Cami
+t6h,108o,m,Yunus Emre Camii
+t3o,10jq,m,Muhammediye Camii
+ti6,110b,m,Hacıkaymak Camii
+uv7,10cj,m,Akıncılar Camii
+tap,y5a,m,Faruk Camii
+t4y,xy4,m,Firdevs Camii
+uq5,101g,m,Sadıklı Cami
+tl1,107g,m,Mürsemen Camii
+sma,124k,m,Kadı Mürsel Cami
+sjl,11w3,m,Dursun Fakih Cami
+sjz,11t8,m,Nasuhbey Dar'ül Huffazı Cami
+skh,11rg,s,Abdül-Mümin Mescidi
+sdb,124v,m,Sahib-i Ata Cami
+sex,xwf,m,Lütüf Cami
+shr,11pc,m,Abdülaziz Camii
+t8h,zrm,m,Şükrü Ersoy Cami
+t07,zk8,m,Mescid-i Nur Cami
+sp9,zzy,m,Hoca Ahmet Fakih Camii
+s4l,zpb,m,Hazreti Halid Cami
+niv,wf3,m,Kozağaç Merkez Cami
+pg3,wte,m,Ahmet Hamdi Akseki Cami
+ttw,yd1,m,Hocacihan Büyük Cami
+reu,wpi,m,Cemel Ali Dede Cami
+r7d,wyv,m,Ayanbey Cami
+rkx,xss,m,Başmüvezzi Cami
+rpk,115d,m,Pirebi Mevlana Camii
+t2k,126q,m,Kadı İzzettin Cami
+rmz,125r,m,Musa Efendi Cami
+ra3,11i9,m,Selçuk Cami
+mwe,w52,m,Kozağaç Mahallesi Hz.Mevlana Camii
+ltr,vbz,m,Beybes Cami
+lul,w0e,m,Beybes Mahallesi 45 Evler Camii
+r4f,xi1,m,Mecidiye Cami
+rcd,xvj,m,Ferah Cami
+pw8,1090,m,Hüdaverdi Camii
+ufz,108m,m,Bayraktar Cami
+xxh,11ui,m,Bastonlu Cami
+z2s,z05,m,Hüseyin Özkoyuncu Cami
+q0l,11d1,m,Taşköprü Camii
+rgp,11iz,m,H. Adil'in Cami
+stz,12e2,m,Şems-i Tebrizi Camii
+svb,12ag,m,Hatuniye Cami
+t2l,12jg,m,Nuriye Cami
+ryl,11g3,m,Pirebi Cami
+skn,11i4,s,Hoca Hasan Mescidi
+sgv,120b,s,Şekerfuruş Mescidi
+scn,zec,m,Melikşah Cami
+sh8,10bf,m,Armağan Mahallesi Gül Camii
+qrf,yy6,m,Şems Camii
+r4q,yj9,m,Zümrüt Cami
+lga,vw7,m,Beybes Mahallesi Ebubekir Sıddık Cami
+kzy,vei,m,Hatıp Ömer El Faruk Camii
+khy,vcc,m,Hatip Cami
+kdn,tv1,m,Çayırbağı Mahallesi Savaş Camii
+kj3,vwj,m,Muhammed İkbal Cami
+sdr,11qb,m,Cedidiye Camii
+trz,100j,m,Özlem Cami
+wdy,ztl,m,Çınarlı Camii
+hzi,10f9,m,Yenibahçe Mahallesi Cami
+ki6,123p,m,Alakova Mahallesi Buyuk Cami
+ovi,zpy,m,Hibetullah Cami
+pip,10ei,m,Sönmez Cami
+pof,10pr,m,İbrahim Ethem Camii
+avy,yhu,m,Kayıhüyük Mahallesi Camiİ
+a3d,sm3,m,Eyyüp El Ensari Camii
+o9b,11rl,m,Halid İbrahim Kılınç Camii
+o2f,11eq,m,Abdulkadir Geylani Cami
+nqy,120z,m,Veysel Karani Camii
+ndn,11vn,m,Akçaköşk Şehitler Cami
+myx,12b5,m,Alantepe Dörtyol Cami
+mhj,123g,m,Yaylapınar Fatih Cami
+lkz,11p5,m,Ömer Nasuhi Bilimen Cami
+j55,125n,m,Kabalık Hasan Basri Cami
+iit,10hp,m,Yenibahçe Mahallesi Yeni Cami
+svs,12jt,s,İç Karaaslan Mescidi
+swr,12g3,m,Zemburi Camii
+szl,12i8,m,Tercüman Cami
+t1p,12ab,m,Meydan Ahmet Cami
+rw9,12eo,m,Yolcuoğlu Cami
+scr,12e9,m,Muhtar Cami
+s9d,12fa,m,Kızılay Nuzumlaer Cami
+s6a,12h7,s,Sungur Bey (Telli) Mescidi
+s45,12j3,m,Tahtalı Cami
+qej,wvz,m,Meram Yorgancı Cami
+qov,wr4,m,Dibekbaşı Cami
+qn1,wfr,m,Dörtokka Cami
+rp7,uw5,m,İmam Sekisi Cami
+ri8,uo8,m,Cami Kebir Cami
+snx,y9w,m,Beyazıd Cami
+ofb,yci,m,Goncaköy Cami
+ofe,x9h,m,Altunoluk Cami
+z3o,zl2,m,Bağlarbaşı Cami
+10a3,zwd,m,Gülistan Parselleri Camii
+32r,1qh,m,Dikilitaş Mahallesi Camii
+oye,x0v,m,Konya Ahmet Yesevi Camii
+pio,x9n,m,Pirihasan Cami
+q32,x1x,m,Durunday Mahallesi Cami
+r6s,wfc,m,Hatipoğlu Tavusbaba Camii
+rkq,x5y,m,Kasım Halife Cami
+rg2,xfs,m,99 Kubbeli Cami
+rrg,y7f,m,Muradiye Cami
+ryd,y6c,m,Aşgan Cami
+sjh,11ge,m,Tahir ile Zühre Camii
+s5i,123t,m,Taş Cami
+s93,128y,m,Gazezler Cami
+s9w,12cg,m,Kömürcüler Cami
+rzc,1278,m,Külahcı Camii
+j6l,s9t,m,Karadiğin Deresi Mahallesi Camii
+ih9,uyz,m,Toki Ensar Camii
+it1,v77,m,Toki Hicret Camii
+ji4,ug2,m,Gödene Mahallesi Camii
+qje,12fp,m,Büyük Aymanas Çamlıca Camii
+r1j,12b5,m,Gazanfer Mahallesi Bağışlayan Camii
+pno,11vr,m,Demirgeçit Cami
+trb,ztb,m,Alemdar Sultan Camii
+qyr,xsf,m,Avgın Cami
+qwh,xmb,m,Çandır Cami
+qe0,y1x,m,Ardıçlı Cami
+qre,ycm,m,Leman Hatun Camii
+qji,yif,m,Tevhid Cami
+q25,yct,m,Gülbahçe Lale Camii
+qab,yu7,m,Hatiboğlu Cami
+pat,yzt,m,Harmancık Mahallesi Orta Cami
+ptc,ymw,m,Aliye Hatun Cami
+pwo,y2f,m,Gülbahçe Cami
+s24,y0p,m,Büyük Cami
+prw,121w,m,Hadimi Cami
+qaq,11q5,m,Eminler Cami
+qjv,11lu,m,İğdeli Cami
+qr4,11l6,m,Vefa Cami
+qx4,113n,m,Osman-ı Zinnureyn Camii
+s1o,102n,m,Arafat Cami
+w6k,ygd,m,Tahir Tosun Camii
+x0v,zhg,m,Ova Camii
+g49,5sr,m,İnlice Mahallesi Büyük Camii
+j53,cci,s,Mescit
+jum,dp1,m,Erenkaya Mahallesi Camii
+kdj,swh,m,Çayırbağı Mahallesi Camii
+pja,y3e,m,Medresetül Asım Cami
+p8q,y16,m,Hz. Ebubekir Cami
+qp7,xtl,m,Saka Cami
+qjd,xla,m,Kazan Bendi Cami
+ue9,zay,m,Kudüs Cami
+tdw,zlw,m,Gökal Camii
+qbd,10oo,m,Dişçi Mehmet Efendi Cami
+si4,12cd,s,Mücellit Mescidi
+tvj,10ig,m,Veysel Karani Cami
+4cy,yzg,m,
+pc3,zpw,m,Fevzi Çakmak Camii
+pea,za8,m,Harmancık Abdülgani Camii
+rq7,xqx,m,Tutlu Cami
+rwg,zyv,m,Kayımkaya Cami
+qb9,ztl,m,Çakılharmanlar Camii
+pu2,10xn,m,Hz. Talha Bin Ubeydullah Cami
+qfd,110s,m,Bahçeli Cami
+ov7,12df,m,Yaylapınar Büyük Camii
+pbb,11c9,m,Hacı Ahmet Camii
+q4d,123f,m,Kalfalar Cami
+pjr,12eo,m,Derya Camii
+rbh,1224,m,Uzunharmanlar Kavşak Cami
+qh9,11zr,m,Kavaklı Cami
+oh2,12jn,m,Yaylapınar Kaş Cami
+too,ybc,m,Hocacihan Alaaddin Cami
+tog,y4g,m,Hamidullah Cami
+zap,shk,m,Kandil Camii
+z25,rqp,m,Tatköy Camii
+uqf,ups,m,Sarayköy Mahallesi Camii
+v14,uzd,m,Rahman Camii
+up8,va6,m,Sarayköy İmam-ı Azam Camii
+h1d,uzp,m,Pamukçu Mahallesi Cami
+utm,zf8,m,H. Birol Polat Cami
+v45,z7z,m,Farisi Bağdadi Cami
+t0q,11wb,m,Ferhuniye Beşarebey Cami
+hfc,q09,m,Karadiğin Camii
+h86,pwh,m,Fatih Camii
+sfx,122n,m,Şeyh Osman Rumi Cami
+otz,10mt,m,Mescid - İ Aksa Cami
+or1,104x,m,Şeyh Şamil Cami
+q8j,xr5,m,Kaynakçı Ömer Cami
+q6i,xj4,m,Lale Bahçe Çakılırmak Cami
+qej,x8t,m,Çakılırmak Cami
+wzl,vw8,m,Sille Mormi Camii
+x3m,w0t,m,Karataş Camii||Karataş mosque
+pqr,zzg,m,Bilali Habeşi Camii
+xan,lur,m,Küçük Muhsine Mahallesi Camii
+q8q,yc7,m,Gülbahçe Cuma Camii
+qay,118x,m,Ashab-ı Kiram Camii
+pxq,yt7,m,Hz. Nuh Camii
+tqj,yzr,m,Zülfikar Cami
+uac,yor,m,Hocacihan Tatbikat Camii
+wou,114u,m,Bahçeköy Veysel Karani Cami
+r52,118b,m,Kurtuluş Camii
+24v,t0b,m,Çatören Mahallesi Camii
+qwd,11g7,m,Tosunlar Cami
+t18,11os,m,Hacıveyiszade Cami
+svx,11wi,m,Şazibey Camii
+11d7,11y8,m,Selçuklu 2016 Toki Cami
+s2i,ys0,m,Yüksek İslam Enstitüsü Cami
+s7i,z65,m,Evliya Çelebi Cami
+saq,yqn,m,Necip Fazıl Mahallesi Cami
+nlx,x7u,m,Yeni Cami
+p64,vmf,m,Krom Magnezit Camii
+pqk,wmz,m,Anasultan Cami
+umt,y08,m,Hafize Leyla Camii
+vk6,z05,m,Mesrur Cami
+w30,ytl,m,Terzioğlu Cami
+whq,xt8,m,Esentepe 700.Yil Camii
+xx1,12aq,m,Hadimi Camii
+y46,12gg,m,Şeyh Şamil Cami
+rkl,yli,m,Bürümcekbaşı Cami
+se3,11fu,m,Amber Reis Cami
+z6q,11ft,m,Parsana Mustafa Koyuncu Camii
+ysf,11lz,m,Hz. Ali Cami
+uwn,12jo,m,Motorlu Vasıtalar Sanayi Camii
+vl3,121y,m,Mimar Sinan Cami
+vfn,10o7,m,Mevlana Celaleddin-i Rumi Cami
+uoh,zo5,m,Hamza Yılmaz Camii
+ukd,1147,m,Mahmut Sami Ramazanoğlu AİHL Tatbikat Cami
+tdp,ypr,m,Saraysultan Camii
+u69,y3d,m,Mescid-i Kuba Cami
+u01,zjv,m,Akşemsettin Cami
+va9,11v7,m,Uhud Cami
+sfl,wt9,m,Karşıyaka Camii
+vie,12g2,m,Karatay Sanayi Yeni Cami
+uks,12k9,m,Kunduracılar Sanayi Camii
+u28,115n,m,Kılıçaslan Camii
+u6w,11r5,m,Gülbey Cami
+vo8,11qm,m,Aydınlıkevler Cami
+ujt,11qm,m,Fatih Geçit Camii
+txo,11qv,m,Mehmet Katırcı Cami
+tht,11q4,m,Haytaoğlu Parsana Cami
+rih,10tl,m,Aydoğdu Büyük Camii
+rc2,10i0,m,Sakine Hatun Camii
+s7k,11mq,m,Hz. Selmani Cami
+u8k,12hk,m,Yeşil Cami
+ttp,11mf,m,Haci Ismail Caliskan Cami
+tqv,11v7,m,İmamoğlu Cami
+ty5,1223,m,Adnan Menderes Cami
+w69,10bc,m,Albaşoğlu Camii
+v05,zrn,m,100. Beş Evler Cami
+yz2,rzi,m,Tatköy Mahallesi Camii
+vqe,zzp,m,Erenköy Tahir Büyükkörükçü Camii
+t3j,x0b,m,Tıp Fakültesi Camii
+xfn,115f,m,Tevhid Camii
+urx,utv,s,Sarayköy Mescidi
+ivs,ahv,m,
+u4e,11kj,m,Işıklar Camii
+vba,yn0,m,Hanaybaşı Sadıklar Camii
+une,yjz,m,Alemdar Camii
+o8w,xk1,m,Hüseyin Günhan Camiİ
+10lg,10ha,m,Selahattin Eyyubi Camii
+r4j,zef,m,Toprak Sarnıç Dişi Kitli Camii
+h23,ve1,m,Çelikkayalar Camii
+ijt,vv4,m,Gödene Amine Hatun Camii
+ka0,veq,m,Ömer Kirazoğlu Camii
+x6k,105l,m,Şirinevler Camii
+prd,zlo,m,Şıh Ömer Veli Camii
+qn3,1149,m,Kurtuluş Mosque
+t1k,zdg,m,
+wz8,10uv,m,Mehmet Candan Camii
+pht,11cp,m,
+pdl,11tt,m,Kazım Karabekir Camii
+qtv,11we,m,Uzunharmanlar Yeni Camii
+pzq,11vn,m,Batı Hadimi Hz.Mevlana Camii
+q55,zh8,m,Selbasan Sürücü Ahmet Camii
+q40,10ha,m,Küçük Kovanağzı Dedebaşı Camii
+xzf,10vj,m,
+yxv,11bl,m,Ashab-ı Suffe Külliyesi Camii
+3ba,k68,m,Sadıklar Mahallesi Camii
+6ry,qqq,m,Hatunsaray Mahallesi Camii

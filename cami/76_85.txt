@@ -1,0 +1,121 @@
+6iz,ubu,m,Altındere Mahalle Abdulkadir Elbir Camii
+5cn,p4i,m,Cevizlibelen Mahalle Akıncılar Camii
+85u,h2h,m,Doğanyayla Mahalle Arvas Camii
+7a9,jbf,u,Elmayaka Mahalle Cumacamii
+950,nqr,m,Bahçesaray Selam Camii
+442,rww,m,Kaşıkçılar Mahalle Aras Camii
+4ea,lp2,m,Bağcılar Mahalle Evciler Camii
+5fr,vqa,m,Altındere Mahalle Dikmetaş Camii
+3r3,gz3,m,Altıntaş Mahalle Camii
+4wb,lcf,m,Paşaköy Mahalle Camii
+7md,rj9,m,Ünlüce Mahalle Taşköprü Camii
+7gc,mlr,m,Elmayaka Mahalle Veligöl Camii
+50h,mtz,m,Bağcılar Mahalle Akdere Camii
+6pg,n23,m,Bağcılar Mahalle Gaziler Camii
+3sd,lxj,m,Bağcılar Mahalle Camii
+5bz,p36,m,Cevizbilen Mahalle Rüzgarlı Camii
+5d0,p4r,m,Cevizlibelen Mahalle Keretas Camii
+5iy,osk,m,Cevizlibelen Mahalle Camii
+b3a,hny,m,Çatbayır Mahalle Keskin Camii
+bjt,htd,m,Çatbayır Mahalle Papatya Camii
+3sl,rbe,m,Kaşıkçılar Mahalle Lolis Camii
+2c6,jvi,m,Akyayla Mahalle Konuk Camii
+1kk,iu1,m,Akyayla Mahalle Camii
+6bh,tr4,m,Altındere Mahalle Kırıkhan Camii
+bcu,hi4,m,Çatbayır Mahalle Camii
+5kc,kc3,m,Çömlekçi Mahalle Mengen Camii
+7w6,gzo,m,Doğanyayla Mahalle Puğunik Camii
+5k1,iza,m,Çömlekçi Mahalle Oğuzeli Camii
+5mh,ixj,m,Çömlekçi Mahalle Camii
+7no,hmm,m,Doğanyayla Mahalle Trakya Camii
+4mh,gr8,m,Yaylakonak Mahalle Camii
+cia,hks,m,Düzbaşı Mahalle Camii
+7gg,mkq,m,Elmayaka Mahalle Akhisar Camii
+7pn,k85,m,Elmayaka Mahalle İri Camii
+7im,kai,m,Elmayaka Mahalle Püsküllü Camii
+275,lyd,m,Yaşlıkavak Mahalle Camii
+7jp,lq4,m,Elmayaka Mahalle Camii
+2io,nra,m,Güneyyamaç Mahalle İmamlı Camii
+17i,ql1,m,Güneyyamaç Mahalle Özbeyli Camii
+2jt,m3x,m,Güneyyamaç Mahalle Camii
+86n,etm,m,İlveli (Çiçekli) Mahalle Camii
+3nc,jua,m,Kartal Mahalle Camii
+3xv,qqt,m,Kaşıkçılar Mahalle Ünsal Camii
+3ou,rag,m,Kaşıkçılar Mahalle Camii
+7v6,jre,m,Şişli Mahalle Camii
+8e8,fxw,m,Ulubeyli Mahalle Yukarı Camii
+87h,g1u,m,Ulubeyli Mahalle Camii
+7pn,rnr,m,Ünlüce Mahalle Laleli Camii
+7xj,r83,m,Ünlüce Mahalle Camii
+1pa,l97,m,Yaşlıkavak Mahalle Atmaca Camii
+7qc,he4,m,Doğanyayla Mahalle Sakız Camii
+7bh,odh,m,Hakkıbey Camii
+9wj,nis,m,İslam Mahalle Yeni Camii
+70z,mtb,m,Kırmızı Köprü Mrk. Camii
+809,p57,m,Köşk Mahalle Camii
+bjl,otf,m,Liman Mahalle Camii
+9pm,ni0,m,Şehitler Camii
+afz,ld8,m,Balcılar Mahalle Camii
+a2x,krq,m,Sungurlu Mahalle Camii
+9s7,nqr,m,İslam Mahalle Mirhasan Camii
+9zb,n9x,m,Yukarı Mahalle Şeyhmend Camii
+p27,rsc,m,Değirmitaş Mahalle Dervişbey Camii
+myy,vfy,s,Bağlama Mahalle Seyyid Hüseyin Arvas Mescidi
+mhs,m77,m,Anaköy Mahalle Tatlıca Camii
+qej,ueu,m,Hasbey Mahalle Camii
+qmg,w3c,m,Göründü Mahalle Camii
+vdd,u88,m,Altınsaç Mahalle Camii
+lek,k32,m,Anaköy Mahalle Beşadım Camii
+nbm,ijm,m,Duruklu Mahalle Camii
+luc,k0f,m,Anaköy Mahalle Camii
+mxb,zif,m,Dilmetaş Mahalle Camii
+n4f,nnq,m,Anaköy Mahalle Çığır Camii
+rq1,qqh,m,Karşıgecit Mahalle Camii
+kke,vnp,m,Kocak Mahalle Camii
+ll9,xhf,m,Kurultu Mahalle Camii
+r31,q3c,m,Balaban Mahalle Camii
+qho,qzf,m,Değirmitaş Mahalle Camii
+r4t,oe9,m,Kuşluk Mahalle Camii
+tqh,ndl,m,Barışık Mahalle Camii
+r3d,po9,m,Kuşluk Mahalle Yenimahalle Camii
+m0c,p7v,m,Töreli Mahalle Camii
+pnj,106z,m,Uysal Mahalle Dereağzı Camii
+opj,z9k,m,Uysal Mahalle Işıklar Camii
+p4q,1112,m,Uysal Mahalle İskele Camii
+ovh,zy3,m,Uysal Mahalle Mevlana Camii
+jvx,uln,m,Yanıkçay Mahalle Camii
+nar,xrz,m,Yemişlik Mahalle Güneş Camii
+u64,new,m,Yoldöndü Mahalle Camii
+nyg,111g,m,Güzelkonak Mahalle Camii
+up8,pa5,m,Timar Mahalle Camii
+oh,xta,m,Korulu Mahalle Albucak Camii
+1o,y3b,m,Sığırcık Mahalle Camii
+1nu,zul,m,Çılga Mahalle Camii
+p6,10jg,m,Korulu Mahalle Yuvarlıçam Camii
+lgq,wfz,m,Kazanç Mahalle Camii
+jp1,10h2,m,Kayalar Mahalle Camii
+m0y,h9o,m,Daldere Mahalle Pullupınar Camii
+lvw,i5k,m,Daldere Mahalle Camii
+n4i,gom,m,Daldere Mahalle Kardeşler Camii
+li4,wen,m,
+ljv,xid,m,
+mwi,x1e,m,Yemişlik Mahalle Camii
+sqt,nce,m,
+luy,10wp,m,İkizler Mahalle Camii
+9lm,768,m,
+ys4,6hb,m,
+t7y,iq3,m,
+qko,w4a,m,
+11tn,2vm,m,
+btu,9nn,m,
+r3h,oef,m,Kuşluk Köyü Camii
+qfk,r5q,m,
+z2b,rdp,m,İn Mahalle Camii
+opi,vd1,m,Yuva Mahalle Camii
+mz8,vhj,m,Bağlama Mahalle Camii
+qcx,ubr,m,
+9j4,npk,m,
+wyr,65p,m,
+10no,7j1,m,
+9m0,nod,m,MERKEZ CAMİİ
+u94,qhh,m,Aydınocak Mahalle Camii

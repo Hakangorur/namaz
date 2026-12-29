@@ -1,0 +1,6 @@
+2i0,jgh,m,مسجد عكاشة
+511,tar,m,Mosquée Ismail|مسجد إسماعيل
+3sx,q87,m,Mosquée Bilel|مسجد بلال
+2h1,t8j,m,Mosquèe Al Anbia|مسجد الانبياء
+5a8,t1x,m,Mosquée d'Abi Ayoub Al-Ansari|مسجد أبي أيوب الأنصاري
+1wk,k9o,m,

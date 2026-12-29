@@ -1,0 +1,27 @@
+dcw,11te,u,
+drj,11ju,u,
+ds6,11on,u,
+fln,wme,m,Grande mosquée
+ds3,ugk,m,Grande mosquée
+hvb,zdx,m,Grande mosquée de Guidan Tawaye
+c5r,ejd,m,Grande Mosquée de Vendredi
+cff,f59,u,
+ci2,fb4,u,
+ccg,fob,u,
+wke,xe,m,Mosquée de Sayadi Dakare
+cqm,few,u,
+c9w,fnb,m,GRANDE MOSQUEE DU VENDREDI
+cci,fmz,m,Mosquée
+can,ffo,m,Mosquée Palais Royal
+ckh,fmv,u,
+c9x,fnb,m,
+ccb,fk8,m,Mosquée
+clg,fjp,m,mosquée
+ccg,fob,m,
+coc,fw1,u,Terrain de priere id
+cff,f58,m,mosquée du vendredi
+ci2,fb3,m,
+can,ffo,m,
+cql,fev,m,mosquee du vendredi
+c5r,ejc,m,
+cgw,f8d,m,mosquée

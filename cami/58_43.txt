@@ -1,0 +1,25 @@
+npv,b4l,u,
+20t,4sk,u,
+ner,b82,m,مسجد ألعتيق
+nph,cdz,m,مسجد بلال بن رباح
+3la,2ay,m,مسجد
+lpo,c7a,m,مسجد علي بن أبي طالب||Ali Ibn Abe Taleb Mosque
+3hg,1eb,m,مسجد
+2hu,3qw,u,
+2y3,313,u,
+2rk,3vi,m,مسجد السيدة حفصة
+2um,3mb,m,مسجد فنوش
+bk,zr,m,مسجد الرحمة
+iu,2vw,m,مسجد نور الاسلام
+15s,1qq,m,مسجد الكرامة
+npu,b4j,u,
+3hd,2uj,u,
+3l7,2ax,u,
+3z,3ed,u,
+otw,ajr,u,
+6gm,4tz,u,
+3bl,4uq,u,
+nfa,c1w,m,مسجد الرحمة
+ik6,4ck,m,مسجد حقل النافورة
+n8z,cil,m,مسجد
+ne4,bia,m,مسجد عرفة

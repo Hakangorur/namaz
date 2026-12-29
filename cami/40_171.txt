@@ -1,0 +1,4 @@
+ld2,ppl,m,مسجد حمد||Masjid Hamd
+zwc,rwy,u,Jama Majid
+zxf,szk,u,Nimasahi Masgid
+1019,slf,m,Quadam Rasul Masjid

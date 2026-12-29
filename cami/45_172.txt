@@ -1,0 +1,8 @@
+org,gkd,m,Munshi Mohalla Masjid - Sunni Hanafi
+mvs,dd9,m,Rani Kudar Masjid
+ncw,dy0,m,Dhatkidih Masjid
+l6u,fz5,m,MOSQUE
+nes,fjh,u,
+nep,fjm,m,Jamia Masjid
+qf3,fp6,m,Iqra Masjid
+pt1,g57,u,

@@ -1,0 +1,19 @@
+kqs,s7g,u,
+max,rt5,m,Furqaan Masjid /مسجد فرقان
+kng,rx4,u,Imam Bargah Central / مرکزی امام بارگاہ||Imam Bargah Central
+klk,rzb,m,Masjid Ahle sunat wal jamat
+ksy,rhr,m,Masjid Hanafia / جامع مسجد حنفیہ
+kze,r1x,m,masjid
+ktl,qp3,m,Makki Masjid / مکی مسجد
+kpb,r0q,m,Madina Masjid / مدینہ مسجد
+kmb,qwc,m,Sadiqiya Masjid / صدیقیہ مسجد
+11va,wxm,m,
+k4i,sg2,m,Noor e Mustafa Masjid
+sd0,xg9,m,
+q40,wnc,m,مسجد بلال||Bilal Masjid
+y8a,ws8,u,تقوى‎
+ydb,ws5,m,جامعہ مسجد دمن
+yht,wcf,u,مدینۃ العلوم
+kkk,rkk,m,Sheriah-Masjid / شریعہ مسجد
+wkr,rz1,m,Jamiah Masjid
+vcw,nj8,u,

@@ -1,0 +1,80 @@
+12a2,ues,u,มัสยิดยามีอุ้ลคอยรียะห์ (บ้านคลอง 13 สายกลาง)
+tml,nua,m,มัสยิด ดารุ้ลมุกร้อดรอบีน (ลำหิน)
+wic,ocf,m,มัสยิดอัตเตาฮีด
+g9f,cxy,m,
+mih,jkh,u,
+g7j,ws,m,มัสยิดดารุ้ลอาบิดีน||Masjid DarulArbideen
+get,5p0,m,มัสยิดนูรู้ลฮิดาย่าติ้ล||Nu Rul HI Da Yartil Mosque
+jar,26a,m,มัสยิดดารุลฟะละฮ์||Masjid Darul Falah
+kew,baz,m,||mosque
+i19,3sn,m,มัสยิดอินโดนีเซีย||Indonesia Mosque
+i8r,cst,u,
+lec,c9a,u,มัสยิดยันนะตุ้นฟิรเดา
+hqn,1fp,m,มัสยิด มิตรภาพ ไทย-ปากิสตาน||Thai-Pakistan Friendship Mosque
+hct,uc,m,มัสยิดสุวรรณภูมิ||Suwannaphum Mosque
+gnh,1pf,m,มัสยิดยะวา||Jawa Mosque
+i8q,6g,m,
+i8e,6a,m,
+i92,6h,m,
+i8s,6f,m,มัสยิดเซฟี||Seyfee Mosque
+hdq,1re,m,
+hef,149,m,มัสยิดฮารูณ||Haroon Mosque
+h04,145,m,มัสยิดบ้านอู่||Ban U Mosque
+f0e,226,u,มัสยิดอมันนฤมิต
+j8g,7xu,u,มัสยิดซีรอยุ้ลอิบาดะห์
+ioh,r8w,u,มัสยิดมานารุลฮูดา
+fd7,rje,m,มัสยิดนูรู้อิสลาม||Nu Run Itsalam mosque
+aba,3d,u,มัสยิดนูรุลฮิดายะห์
+mbg,10d,m,มัสยิดนูรุ้ลอิสลาม||Nuroolislam Mosque
+b6x,1d3,m,
+b6t,1dz,m,
+ke2,3sc,m,มัสยิดมูฮายีรีน||Muhajirin Mosque
+ke0,3sc,m,
+kdz,3t5,m,
+kdi,3sv,m,
+kdn,3se,m,
+rdn,pjk,u,มัสยิดดารุลคอยรอต
+jma,2c0,m,มัสยิดดารุ้ลอะมาน||Masjid Daarul Aman
+fi0,ecn,u,มัสยิดซะห์ร่อตุ้ลอิสลาม
+jxy,c16,m,มัสยิดดารุ้ลอิบาดะฮ์
+hah,9ty,u,ตัรบียะตุ้ลอิสลาม
+ht8,ar3,u,มัสยิดดารุ๊ลมุห์ซีนีน
+v4y,hlm,m,มัสยิดดารุ๊ลอีบาด๊ะห์||Masjid Darul-Ebadah
+kt4,5bi,m,มัสยิดดารุ้ลมู่ฮาญีรีน||Masjid Darulmuhajireen
+i9y,b2r,m,มัสยิดดาริสสลาม||Darisslam Mosque
+gmf,arb,m,
+opy,fza,u,มัสยิตนูรลอิสลาม (คูคต)||Nurulislam Morsque (Khukot)
+ri6,ppd,u,มัสยิดอัลฮุสนา
+qq1,mui,u,มัสยิดอัลเอียะห์ซาน (คู้ล่าง)
+k3o,i8m,u,มัสยิดอันนูร
+ksq,gj1,m,มัสยิดย่ามีลุ้ลอิบาดะห์|مسجد جامع العبادة|Masjid Yamilul Ibadah
+ij3,b8g,m,||Masjid Jamiul Idhard
+p6g,rcn,u,
+okh,r1y,u,มัสยิดคอยรุดดีน (ลำต้นกล้วย)
+kns,e5u,u,
+ksq,eyn,u,
+wo7,msr,m,
+wp7,mtx,u,ศูนย์บริหารกิจการศาสนาอิสลามแห่งชาติเฉลิมพระเกียรติ
+u3g,r16,m,มัสยิดอัลฮิดายะห์||Masjid Al-Hidayah
+pul,l0i,m,
+p16,jh3,m,
+hk4,7fd,u,
+gn7,7hg,u,
+i6m,6fm,u,
+ie1,mt,m,มัสยิดหลวงโกชาอิศหาก||Luang Kocha Itsahak Mosque
+k6j,99s,m,มัสยิดยามีอุลอิสลาม||Masjid Jamiulislam
+hjb,1i8,m,มัสยิดกรุงเทพฯ||Bangkok Mosque
+hdr,1re,m,มัสยิดมีราซุดดีน||Masjid Mirasuddeen Mosque
+r8h,noe,u,มัสยิดดารุ้ลมุตตะกีน
+ndf,170,u,มัสยิดดาอุ้ลอิหุซาน||Darul Ihsan
+huo,8jg,u,
+iso,810,u,มูลนิธิเพื่อศูนย์กลางอิสลามแห่งประเทศไทย||Islamic Center of Thailand
+isa,818,m,
+gmj,9w0,m,มัสยิดอั้ลกุ๊บรอ||Masjid Al Kubror
+j9s,bmd,m,Yameeulmultakeen Mosque
+jxf,v,m,มัสยิดบ้านตึกดิน||Bantukdin Mosque
+hku,8sh,m,Masjid Rawdhatil Jannah
+jar,26a,m,
+jcw,1vl,u,มัสยิดยามีอุลค็อยรียะห์
+jik,19x,u,มัสยิดมหานาค
+kcq,aeg,u,

@@ -1,0 +1,148 @@
+8cx,33o,u,
+b25,fh,u,
+cj7,16y,u,
+dh1,36l,u,
+m5f,1ob,s,Surau
+y1b,yn,m,Masjid Aceh Ara Kuda
+cwq,16s,s,Surau Al-Taufiqiah
+an8,v,s,Surau
+98e,1pd,m,Masjid Al-Aman
+3vx,13b,m,Masjid Jamek Sungai Bogak
+9w7,q2,s,Surau Al-Qamariah
+nin,2vk,s,Surau
+6mp,q94,m,Masjid As-Samaniah
+2ie,o3n,u,
+otc,jz7,m,Masjid Al Ansar
+p25,jz1,s,Surau Bukit Kabu
+5lr,ozs,m,Masjid Darul Falah
+4e,yio,u,
+ggz,8o4,m,Masjid Al-Irshad
+fk0,8du,s,Surau Raudatul Al-Syuhada
+hm4,87f,s,Surau Kampung Batu 16
+15p,d1,u,
+183,tj,u,
+e22,7rl,m,Masjid Ar-Rahman Kampung Air Putih
+s6m,6gd,u,
+s7q,48b,u,
+adx,jdv,u,
+cl1,k87,u,
+gj3,ain,u,
+jc4,k7r,u,
+lf8,h9j,u,
+or6,j24,u,
+223,hni,u,
+l8g,dvl,u,
+6s2,12gp,m,Masjid Rahmaniah
+uf9,5p6,u,
+xj9,35l,u,
+yb1,33d,u,
+vyf,56f,u,
+tgb,636,u,
+fbj,8gb,u,
+gag,8b0,m,Masjid Al Fateh
+8oj,10f8,m,Masjid Jamek Lenggong
+5o3,zpb,u,
+xgn,am9,m,Masjid Muhammad Al Fateh
+lyl,rr,u,
+ld6,1dh,m,Masjid Jamek Tasek Chempedak
+ao9,7f1,s,Surau An-Nur
+n1p,2m3,m,Masjid An-Nur Mukim Junjong
+m1x,1rc,s,Surau As-Saajidin
+8zj,10nt,m,Masjid Lama Lenggong (Masjid Al-Warithin)
+su,3la,s,Surau At-Taqwa
+udl,34x,m,Masjid Abdul Rahman Putra Kampung Keladi
+civ,cyb,m,Masjid Ar-Rahmaniah
+aa7,ptf,m,Masjid Toh Paduka
+awz,s4m,u,
+saq,4t3,s,Surau Al-Muhajirin
+62,zl5,s,Surau KKTM Lenggong
+d0k,g8e,u,
+9r1,jpl,m,Masjid Haji Yunus Sungai Segar
+fq9,ud,s,Surau Changkat Dain
+lk9,36t,u,
+r1a,2rb,u,
+fwx,lmq,s,Surau Lata Tebing Tinggi
+ggr,ker,m,Masjid Ulu Mengkuang
+j46,j9a,u,
+w2n,31q,m,
+tms,3b1,s,Surau Ar-Rasyidin
+12jr,2k5,m,
+tds,29l,m,
+tdp,29s,u,
+so2,29t,m,
+so7,29r,u,
+xso,17d,s,Surau Taman Ara Jaya
+10n5,q6,s,Surau
+11al,go,s,Surau Nurul Huda
+11f1,7f,s,Surau
+12iz,1f6,m,Masjid Ar-Rahman
+gtp,21u,s,Surau
+xd9,1pd,s,Surau Taman Ara Suria
+1qz,3xz,m,Masjid Permaisuri Tuanku Hajah Haminah
+2sz,586,u,
+3ei,60m,s,Surau al-Hidayah
+g5c,252,u,
+6w2,zi2,m,Masjid al-Aliah|مسجد العلية
+oc7,fkl,u,
+1e7,bo7,m,Masjid Jamek Tebuk Panchur
+s4c,3w9,m,Masjid Jamek Makmur|مسجد الجامع المعمور
+w16,18k,s,Surau
+xy2,2rc,s,Surau Taman Desa Pemai
+li5,ps,s,Surau Raudatussobirin
+lx0,g9,s,Surau An- Nur Taman Tasek Indah
+li8,78,u,
+10tv,6p,m,Masjid Al-Muhsi Simpang Tiga Tasek Gelugor
+xxd,2g0,s,Surau
+rp,2s4,m,Masjid Jamek Bagan Serai
+149,24m,u,
+s77,5n6,m,
+r0r,2r1,m,
+r26,2y9,s,Surau
+11m6,3ik,m,Masjid Sultan Abdul Halim Muadzam Shah
+102w,3ar,s,Surau
+z75,3lp,m,
+qbg,dv,m,
+u6e,4tp,m,Masjid Al-Huda
+ylk,40d,m,
+s6c,210,m,
+t99,2vq,m,Masjid Al-Muttaqin
+sqa,2a0,s,Surau Al-Muqarrabin
+rk7,261,s,Surau Riadhusollehin
+kq,yh5,m,Masjid Al-Hamidiah
+1ke,ynv,m,Masjid An-Nasariah
+ry7,2d4,s,Surau Taman Kempas
+pit,hq,s,Surau An Nuur
+pam,1f3,u,
+mw1,25s,m,Masjid Jamek Tasek Junjong
+sdu,2sc,s,Surau Taman Seri Petaling
+rzl,2wc,m,
+sy2,6ca,m,Masjid Al-Furqan
+xq1,y0,m,Masjid Jamek Ara Kuda
+a29,5qm,s,Surau Al-Faizin
+al4,6kz,m,Masjid Al-Afdhal
+b8i,6zj,m,
+m1o,9v6,m,
+pr4,xu,s,Surau Taman Jambu
+pr8,xx,m,
+pqz,xr,m,
+pdg,1g,s,Surau An-Nur
+ccs,1254,m,Masjid Ubudiah Kampung Sumpitan
+7y0,1055,s,Surau Taman Bukit Senyum
+h1r,eqi,m,Masjid Abdul Karim
+hv8,ebd,m,Masjid Al-Barakah
+iwy,i8u,m,مسجد القرية رنتاو ڤنجڠ سلاما ڤیراق
+gyf,f4o,m,Masjid Ar-Rashdiah
+i95,h61,s,Surau Nurul Huda
+j9w,it1,s,Surau An Nuriah
+k20,k99,m,Masjid Al Huda
+q3s,12p,m,Masjid Jamek Kariah Machang Bubuk
+psz,2v9,m,Masjid Saidina Ali S.J.W
+8zc,10ns,m,Masjid Lama Lenggong (Masjid Al-Warithin)
+8ol,10f5,m,Masjid Jamek Lenggong
+47v,zge,s,Surau Kota Tampan
+ptl,32d,m,Pusat Modal Insan
+2ta,z6j,s,Surau
+3xj,bpw,m,Masjid Bukit Merah
+a1q,a4d,u,
+418,6u1,m,Masjid Jamek Ar Ridzuan
+q3z,1e,s,Surau

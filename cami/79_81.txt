@@ -1,0 +1,31 @@
+ekn,11x2,m,
+jdu,mtb,m,
+l89,htl,m,
+nwm,fb0,m,
+rfa,f32,m,
+wsq,fjw,m,
+tp7,rju,m,
+u0l,rmm,m,
+wh2,xu7,m,
+b74,nqm,m,
+bc6,nsi,m,
+91u,lef,m,
+ww0,spz,m,
+kot,s3q,m,
+mvm,s0r,m,
+8ly,111i,m,
+1u0,zz8,m,
+xwe,irm,m,
+ylq,opf,m,
+8og,10u1,m,Çat Merkez Yeni Cami
+93k,z6k,m,
+whb,f3p,m,Merkez Çarşı Cami
+wcu,e76,m,Emek Camii
+wug,ezf,m,Fatih Cami
+whn,eop,m,Aşkale Yeni Cami
+w4f,evp,m,
+78m,vww,m,
+tr4,m7n,m,
+biz,lo3,m,
+y89,zr1,m,
+8gu,10xe,m,

@@ -1,0 +1,14 @@
+kcx,bvf,m,Firdous Masjid Old Markaz Tando Adam
+jwz,bme,u,Tablighi Markaz
+kn9,cdy,m,Pathan Masjid
+k2x,by5,u,EidGah
+kov,ciq,u,Madani Markaz Faizan E Madina
+jvu,bdd,m,Masjid-ul-Muslim'meen
+k12,blg,m,Jama Masjid Barkat Ali Ghosia
+jtg,bx8,m,Masjid Darus salam Mosque
+k0n,ccz,m,Muhammadi Masjid
+kgv,c6t,m,Makki Masjid
+kbi,c2b,m,Farooqi Masjid
+km4,c1r,m,Juman Shah Masjid Tando Adam
+kqz,cue,m,Huzaifa Masjid
+1yy,11x7,m,Masjid Ali Al Murtaza

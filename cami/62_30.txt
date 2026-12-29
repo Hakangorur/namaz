@@ -1,0 +1,22 @@
+u27,igi,m,مسجد الصحابة
+tj7,i9h,m,مسجد أرميل
+s2c,ime,m,مسجد||Mosque
+r39,j8w,m,مسجد عمر بن عبدالعزيز||Omar bin Abdulaziz Masque
+yqj,jhh,m,مسجد الهاني||Al Hani Masque
+z6p,jk3,m,مسجد ابوقرين||Mosque
+nir,hi7,u,
+mny,gw4,m,مسجد الخزاخزة||Mosque
+kvs,ehx,u,
+d1a,33w,u,
+evh,7l5,u,
+rrv,j9f,m,مسجد الرحمن||Mosque
+dce,6c1,m,مسجد ام القري
+yom,jx6,u,
+u27,igh,u,
+dce,6c3,u,
+d5i,7bg,u,
+edt,6pu,u,
+evj,7l7,u,
+tfh,k9k,u,
+s2b,im6,m,
+r3f,j91,u,

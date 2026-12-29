@@ -1,0 +1,58 @@
+htu,p62,m,Kocadere Köyü Camii
+8i4,vlk,m,Hatime Ana Ulu Camii
+9o3,whe,m,Tacettin Aslan Camii
+3b1,elh,m,Seddülbahir Köyü Eski Camii
+ayv,11at,m,
+ata,12id,m,
+3hj,xog,m,
+48g,zcy,m,
+7in,hgv,m,Tarihe Saygı Camii
+9uh,mg9,m,Behramlı Köyü Camii
+3x5,gzn,m,Şehitler Abidesi Camii
+b86,xvp,m,Conk Bayırı Camii
+8v7,w77,m,
+bbg,ut3,m,Fatih Camii
+baj,zie,u,
+bi0,tac,m,Tabib Hasan Paşa Camii
+bqj,vso,m,18 Mart Camii
+bgu,uwp,m,Yalı Camii||Yalı Mosque
+7aw,uhj,m,
+7rb,u85,m,Cami
+8ex,vdo,m,
+9mw,w03,m,
+b06,v8o,m,
+asg,w9i,m,dumlupınar camii
+ayd,vud,m,Anafartalar Cami
+b8h,vs2,m,Arslanca Cami
+b6w,v96,m,Kurşunlu Cami
+b94,v4o,m,Tıflı Camii||Tıflı Mosque
+bva,w3d,m,Kocatepe Cami
+cc1,w2v,m,Şehitler Cami
+bdc,wxt,m,Hüseyin Özcan Cami
+cr8,vxb,m,Seyit Onbaşı Cami
+d1l,ys2,m,Cami
+an7,v9c,m,Cami
+mb2,uj6,m,Kumköy Camii
+ab4,1105,m,
+bb8,uyj,m,Fatih Camii||Fatih Mosque
+64s,sig,m,
+6i1,wf1,m,Cami
+e46,rrc,m,Şehitler Camii
+3gd,enz,m,Seddülbahir Köyü Cami
+48t,wm6,m,Cami
+8lo,w8f,m,Turan Mildon Camii
+80r,vmc,m,Cami
+ben,wgs,m,Mecidiye Cami
+6mh,z0s,m,Cami
+bgs,w2n,m,Orta Cami
+c33,vmy,m,Necip Paşa Cami||Necip Pasha Mosque
+cte,wfr,m,Yahya Çavuş Camii
+419,tzm,m,Cami
+7an,uty,m,
+7sn,uqb,m,Cami
+i7t,rsu,m,Bigalı Köyü Camii
+789,hfc,m,Alçıtepe Köyü Cami
+10j,pql,m,
+1ml,w9q,m,
+d7d,sbq,m,57. Alay Camii
+cgo,x2f,m,Kınalı Kuzular Cami

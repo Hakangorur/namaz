@@ -1,0 +1,3 @@
+nzc,1df,m,Mezquita Khaled Ibn Al Waleed|مسجد خالد بن الوليد
+bs3,6xh,u,Iglesia Bíblica Bautista
+mhl,fj,m,El Centro Islamico Del Ecuador - Mezquita Assalam|المركز الإسلامي الاكوادوري - مسجد السلام|Ecuadorian Islamic Center - Alsalam Mosque

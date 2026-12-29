@@ -1,0 +1,70 @@
+12h4,8q6,u,Hazrati Dovud
+56w,pwc,m,masjid
+2xh,5g9,m,jom'e masjid
+6f4,7qa,m,jom'e masjid
+lce,7qf,m,jom'e masjid
+35u,ad9,m,jom'e masjid
+m4m,8n1,m,jom'e masjid
+njj,adf,m,jom'e masjid
+s0u,cyo,m,jom'e masjid
+5do,4zm,m,jom'e masjid
+20e,4kg,m,jom'e masjid
+qux,fq6,m,jom'e masjid
+4yd,7iz,m,jom'e masjid
+2l8,4wi,m,jom'e masjid
+5v,k0s,m,jom'e masjid
+4a1,pjy,u,
+5of,ynw,m,jom'e masjid
+3vs,ok8,m,jom'e masjid
+41a,ou8,m,jom'e masjid
+48k,woy,m,jom'e masjid
+6kl,vm6,m,jom'e masjid
+3p8,cpz,m,jom'e masjid
+34k,nir,m,jom'e masjid
+50s,pqx,m,jom'e masjid
+4yd,czw,m,jom'e masjid
+6qg,qb8,m,jom'e masjid
+46z,wcn,m,jom'e masjid
+1dg,nqv,m,jom'e masjid
+4kc,jgu,m,jom'e masjid
+2lk,zqp,m,jom'e masjid
+4jf,ohw,m,jom'e masjid
+4fn,p5r,m,jom'e masjid
+6t7,d1g,m,jom'e masjid
+5u9,h02,m,jom'e masjid
+bcf,p5h,m,jom'e masjid
+9l9,t9j,m,jom'e masjid
+beo,pv6,m,jom'e masjid
+8zp,krg,m,jom'e masjid
+9ew,zyd,m,jom'e masjid
+8an,11wj,m,jom'e masjid
+9b9,tfu,m,jom'e masjid
+7no,11yp,m,jom'e masjid
+85y,vlh,m,jom'e masjid
+g03,jbk,m,jom'e masjid
+8vn,usu,m,jom'e masjid
+7vm,rq0,m,jom'e masjid
+9n5,11rk,m,jom'e masjid
+cz0,eva,m,jom'e masjid
+acc,w2f,m,jom'e masjid
+it9,nj5,m,jom'e masjid
+919,10z5,m,jom'e masjid
+jln,da4,m,jom'e masjid
+avw,xsg,m,jom'e masjid
+gh2,10lz,m,jom'e masjid
+mcc,j69,m,jom'e masjid
+hkb,vrg,m,jom'e masjid
+t2u,zln,m,jom'e masjid
+oe9,103x,m,jom'e masjid
+tf5,10me,m,jom'e masjid
+2zg,djo,m,Тезоб-ота мечеть
+nj5,adt,u,
+3tt,p8x,m,Ko'k gumbaz masjidi||Kuk Gumbaz Mosque
+3v6,pg1,m,Hazrati Imom masjidi||Hazrati Imam Mosque
+3td,p4w,m,jom'e masjid
+9dj,t3k,m,Мечеть
+4fr,p60,u,Малик Аштар
+4fv,p68,u,
+49x,pju,m,Ишан-пир-кадийская мечеть
+hke,vrh,u,
+2zg,djp,u,Тезоб-ота

@@ -1,0 +1,26 @@
+rlu,10iw,m,مسجد التقوي||Mosque
+yb8,t77,m,مسجد سعيد الخويلدي
+xcz,11l7,m,مسجد
+p9f,a4s,m,مسجد بن نائل
+1px,w1z,m,مسجد الوطية
+y7o,sjh,m,مسجد النور
+yec,s0l,m,مسجد زلطن العتيق
+xud,qyk,m,مسجد صلاح الدين
+ydg,rws,u,ساحة صلاة العيد||Square Eid prayers
+ywn,rwq,m,مسجد بلال بن رباح||Mosque
+103u,qwn,m,مسجد الصحابة||Mosque
+tuy,10mf,u,
+u7a,11up,m,مسجد علي بن أبي طالب
+s7y,115t,m,مسجد ابوبكر الصديق||Mosque
+s6b,12d7,m,مسجد خالد بن الوليد||Mosque
+wwm,qi5,m,مسجد عمر بن الخطاب||Mosque
+sht,xe0,m,مسجد||Mosque
+te1,10fx,m,مسجد عرجون||Mosque
+r7j,113q,u,
+reo,109u,m,مسجد|مسجد التقوي|Mosque
+yee,s0k,u,
+tv8,11l9,m,مسجد رقدالين
+zyq,q9r,m,مسجد الشيخ الهادي ابوصبيع||Mosque of Sheikh El Hadi Abu Zebe
+wrp,xw9,u,
+wwo,qi5,m,
+wm1,th3,m,مسجد خليل الرحمن

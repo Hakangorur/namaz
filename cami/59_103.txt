@@ -1,0 +1,42 @@
+8vj,cdl,m,مسجد حاج طالب
+efg,602,m,مسجد مرتضی علی دریس
+9k0,bu2,m,مسجد سید محمد کاشی
+95x,bug,m,مسجد شهدا||Shohada mosque
+9pa,d0p,m,مسجد ملابرات||Malayerat mosque
+9p9,d1u,u,حسینیه
+97a,bs7,u,حسینیه مصلا
+981,bo3,m,مسجد حاج رضا|مسجد الحاج الرضا
+95v,bgf,m,مسجد امام حسن مجتبی
+8w8,bxc,m,مسجد امامزاده سید محمد
+9j8,cmn,m,مسجد شیخ
+9i3,cvq,m,مسجد امام رضا
+9hf,cw0,u,مهدیه||Mahdieh
+9du,c51,u,
+80w,bo4,m,مسجدسیدالشهدا||Seyyedoshohada Mosque
+8ow,bu9,m,مسجد امام زمان
+8or,bt7,u,حسینیه||Hosseynieh
+8mc,c73,m,مسجد امام جعفر صادق
+9ks,bt5,u,حسینیه
+96i,ce1,u,حسینیه تهران||Tehran Hosseynieh
+8rv,c1l,m,مسجد حاج اسماعیل
+8zj,c4c,u,مصلای نماز جمعه کازرون||Mosalla of Kazeroun
+9ab,ch0,m,مسجد امام خمینی||Imam Khomeini mosque
+95e,c4p,u,حسینیه بازار
+93a,c2v,m,مسجدبازار
+98v,bwh,m,|مسجد
+984,bi1,m,مسجد امام حسین
+9fl,cfr,u,
+37x,b8v,u,بی بی شیرین||BibinShirin
+8qf,aig,m,مسجد چهارده معصوم
+c1f,7sq,m,مسجد دانشگاه
+a8a,9t3,m,مسجد ابوالفضل عباس ع
+y99,s2r,m,
+c1t,10nk,m,مسجد امام خمینی||Imam Khomeini Mosque
+hke,7ew,u,
+fo2,dff,m,
+fm8,dj6,u,آرامگاه علامه دوانی (آرامگاه علامه جلال‌الدین محمد دوانی)||Jalal al-Din Davani Mausoleum
+9e8,aeh,m,مسجد الزهرا
+7gy,8ap,m,مسجد صاحب الزمان||Sahib Azzaman Mosque
+97d,bse,u,حسینیه مصلا
+hqm,7hv,u,
+jrg,10se,m,

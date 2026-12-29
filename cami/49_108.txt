@@ -1,0 +1,12 @@
+3x,son,m,
+27z,u6h,m,
+28x,ta2,s,Prayer Room
+28t,taa,s,Prayer Room
+g9,vl1,m,Reem Central Mosque
+2dd,v9f,m,Imam Al-Tayeb Mosque|مسجد الإمام الطيب
+32h,xxn,m,Jumma Mosque
+2z,stm,u,
+3y,sop,u,
+23s,s5b,u,Souq Al Anshetah
+1dx,tb0,u,
+5fq,zs0,u,

@@ -1,0 +1,37 @@
+ooe,z8y,m,Bilal Masjid
+yhb,11sv,m,Bilal Mosque Chak 14 Gd Tehsildar
+f8r,8iq,m,Masjid - Khaatam un Nabiyyin
+znw,11gl,m,Mujahid Pura mosque
+z2x,10j7,m,Lahi Fazil Shah Mosque 🕌
+foe,6wj,m,Rafi Garden Mosque
+msj,xwf,m,Jammia Masjid C line
+vla,sw0,m,Jamia Masjid Ibrahim New
+vu1,sxa,m,Ghusia Masjid Aka Ghunbband Wali Masjid
+vuu,t40,m,Boharh wali Masjid
+bzg,7t6,u,
+9ii,y4,m,جامع مسجد|مسجد جامع|Jamia Masjid
+y7c,9k,m,Masjid Qasima
+y4a,59,m,Ahle Hadees Masjid
+ntu,yab,m,Masjid Gole Chowk
+11zv,640,m,چک خدایاربھٹہ جامع مسجد
+11xt,5xw,u,
+avw,7f8,m,Masjid Baba Farid
+tzc,tpa,m,جامع مسجد|مسجد جامع|Jamia Masjid
+igf,qzw,m,مسجد
+oca,yfo,u,Janazgah
+skb,12k1,u,مدینہ
+cah,8hd,m,Eidgah Masjid
+bo9,8e8,u,Jamia Rasheedia
+dlr,6ar,m,Masjid-e-Shuhada
+rwq,2l,u,
+dd9,6sz,m,Masjid Sadiq-e-Akbar
+dcy,6gl,u,Al Quds
+dbr,6nc,u,Gulzar-e-Madina
+f0y,6u3,m,Masjid Al Razaq
+usb,m1n,m,جامعہ مسجدمحمدیہ|جامع مسجد المحمدية|Jamia Msajid Muhammadia
+usd,mad,m,Jamia Masjid Muhajireen
+umb,m8h,m,Jamia Masjid Ali Murtaza a.s
+de8,686,m,Tanki Wali Masjid
+ipm,qyh,m,الجہاد مسجد||Al Jehad Mosque
+j1w,q9r,m,سی ایم ایچ مسجد||CMH Mosque
+oc2,yfm,u,Janazgah

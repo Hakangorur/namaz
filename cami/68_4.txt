@@ -1,0 +1,25 @@
+8et,6he,u,
+8ku,6ts,u,
+8wa,7kq,m,Vieille mosquée
+8ua,6vl,u,
+89r,6yv,u,
+8uf,7ay,u,
+8w0,75m,u,
+8ll,7b7,u,
+7ll,7pl,u,
+9t0,90e,u,
+8w5,75v,u,
+89m,6yz,u,
+93d,8ge,m,مسجد عبدالحميد بن باديس. حي محمد بوضياف
+110t,d3w,m,
+10ih,d2b,m,مسجد سلمان الفارسي
+10j4,djd,m,المسجد العتيق
+10x7,dp3,m,مسجد الشهداء
+bsa,eb0,u,
+ibc,eo8,m,|مسجد فاطمة الزهراء عين الروينة
+mlc,hp2,u,
+859,7i3,m,Bilal bin Rabah Mosque
+846,8l5,u,
+83z,7zv,m,Mosquée Ali ibn Abi Talib|علي بن ابي طالب
+7pp,82e,m,
+8j3,85x,m,Mosquée Mère des Croyants Aïcha|مسجد أم المؤمنين عائشة

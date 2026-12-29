@@ -1,0 +1,11 @@
+lbp,uty,m,Masjid-e-Ilahi (Markaz) Mosche
+yfl,11q0,u,Khwaja Nagri Darga
+nj2,10ux,m,Noorani Masjid
+lt7,okl,u,Eidgah
+lfr,peq,m,Jamia Masjid
+kvg,uv8,m,Quba Masjid
+ku8,u1b,m,Momina Masjid
+kqa,tnj,m,Madina Masjid
+kdo,t5g,m,Tayyaba Masjid
+k2z,r7i,m,Jamia Masjid
+jis,wy4,m,Kariganuru Masjid

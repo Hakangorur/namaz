@@ -1,0 +1,10 @@
+u5v,ac0,m,Jama Masjid
+u8k,am6,m,Al Raza Masjid
+u36,anp,m,Gausiya Masjid
+u4o,b4z,u,Usmaniya Masjeed-Alsami Nagar Ytl
+ua8,bmd,m,Tahir Nagar(Tayade Nagar) masjid
+tmb,axy,m,Masjid-e-Furqan
+t8t,bbq,m,Memon Colony Masjid
+tv4,ba1,m,Kohinoor Masjid
+tth,b06,m,KGN Masjid
+szx,8fn,m,Sunni Jama Masjid

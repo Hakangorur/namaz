@@ -1,0 +1,4 @@
+ocl,24h,m,Noori Masjid
+ocl,1z6,u,Pehani Eidgah
+oc0,1yf,m,Hussain Masjid
+pdu,wcz,u,

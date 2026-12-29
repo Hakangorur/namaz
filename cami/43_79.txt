@@ -1,0 +1,71 @@
+59e,yt6,m,مسجد الجعرانة||Masjid Ji'ranah
+fa,twc,u,
+mu,t50,u,
+k,t9f,u,
+d0,szg,u,
+55,srj,u,
+49,t22,u,
+6p,tk4,u,
+juf,20l,m,مسجد المحسنية
+1135,1132,u,
+10gg,116v,u,
+11gw,11xh,u,
+118m,11j0,u,
+10u3,11d3,u,
+7xn,p39,u,
+auo,d1b,u,
+akl,bpj,u,
+drg,52g,u,
+5s6,l0k,m,||Masjid
+jl,k7l,m,مسجد هاجر نيازي||Masjid Hajar Niazi
+b4w,k6m,u,
+11hv,12cv,u,
+11gi,12cs,u,
+10d8,11jl,u,
+lj,lpf,m,مسجد المحمادي||Masjid al-Mahmadi
+kd,m75,m,مسجد أنس بن مالك||Masjid Anas ibn Malik
+ub,m26,m,مسجد سمرة بن جندب||Masjid Samra Ibn Jundab
+wk,lq4,m,مسجد الغفران||Masjid al-Rafuran
+1ay,m2j,m,مسجد السريحي||Masjid as-Surayhi
+1mf,ll2,m,مسجد زهرة العمرة||Masjid Zhra al-Umrah
+1s5,m2b,u,
+1z7,l5l,m,مسجد الرحمة||Masjid ar-Rahma
+276,lga,m,مسجد الاحسان الخيري
+2gm,m0c,m,مسجد الخولاني||Masjid al-Khawlani
+28z,m8q,m,مسجد الربوة
+2gm,me6,m,مسجد مزنة السلوم||Masjdi Muzna as-Salum
+2qu,ltw,m,مسجد معلا المحمادي||Masjid Ma'ala al-Mahmaadi
+2sv,mx6,m,مسجد لافي المجنوني||Masjid Lafi al-Majnooni
+3dt,mw5,m,مسجد ساعد الصاعدي||Masjid Sa'id as-Sa'edi
+3td,n47,m,مسجد حميد اللحياني||Masjid Hamid al-Hiani
+3l0,lb6,m,مسجد المشمس
+3pd,l6b,m,مسجد الفودة
+3tk,l7y,m,مسجد فوزية الحسيني||Masjid Fawzia al-Husseini
+44u,lp1,m,مسجد الشنقيطي||Masjid As-Shanqeeti
+40k,lyh,m,جامع ابن القيم||Masjid Ibn al-Qayyim
+4id,lxo,m,مسجد الفردوس||Masjid al-Firdous
+4kd,m25,m,مسجد الصلاح||Masjid as-Salah
+4o1,llp,m,||Masjid
+4n1,lc6,m,مسجد حمزة بن عبدالمطلب||Masjid Hamza bin Muttalib
+4vv,lav,m,مسجد ام المؤمنين
+54k,l85,m,مسجد الشيخ أحمد عمر||Masjid as-Sheikh Ahmed Omar
+596,lcn,m,مسجد قيس بن ثابت||Masjid Qais ibn Thabit
+5ew,lpy,m,مسجد المصباح
+63s,jy7,m,مسجد حجز النوارية||Al Nawariah Mosque
+5em,knl,m,مسجد الحريري||Masjid al-Hariri
+5k9,kjo,m,مسجد الوسيلة والفضيلة
+585,kkn,m,مسجد عواد الوافي
+53u,kcr,u,
+4hk,khl,m,مسجد عائشه السبحي||Masjid Aisha as-Sobha
+48y,kvf,m,مسجد الجابري||Masjid al-Jabri
+4au,l3f,m,مسجد الرحمه||Masjid ar-Rahma
+42x,klq,m,مسجد الحريري||Masjid al Hariri
+1a,zn3,m,مسجد القبة||Masjid Qubbah
+9b,zol,m,||Masjid
+96,zaf,m,||Masjid
+q3,kbx,m,مسجد بكر المحمادي||Masjid Bakr al-Mahmadi
+23c,m7f,u,
+24p,m1e,u,
+57c,l1u,u,
+6op,jhw,u,
+5vc,kht,m,مسجد طريق الهجرة

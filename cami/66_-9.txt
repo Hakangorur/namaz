@@ -1,0 +1,13 @@
+10b4,fpx,m,Mosque Al Markaz - مسجد المركز
+11ot,zxv,m,مسجد بوغيلاس شرفاء احفاد حسان
+10uz,11v8,u,زاوية سيدي عبدالله إمرابطن Zawiya Sidi Abdellah Imrabten|زاوية سيدي عبدالله إمرابطن
+10h7,11kw,m,مسجد القصر الكبير آيت حسان Masjid Al-Qasr Al-Kabir Aït Hassan|مسجد القصر الكبير آيت حسان
+11dl,1105,m,مسجد تيتمار Masjid Titemmar|مسجد تيتمار
+1144,10s1,m,مسجد آيت يعقوب Mosquée Aït Yaacoub|مسجد آيت يعقوب
+11g4,1063,m,مسجد إفرعون Masjid Ifraoun|مسجد إفرعون
+116e,10ey,m,مسجد آيت رحو Masjid Aït Rahou|مسجد آيت رحو
+116m,10bj,m,مسجد آيت مزي Masjid Aït Mezi|مسجد آيت مزي
+11hh,1063,m,مسجد آيت سعادة Masjid Aït Saada|مسجد آيت سعادة
+3ax,124n,u,
+2gj,11f4,u,
+zz4,f98,m,Achohadae Mosque - مسجد الشهداء

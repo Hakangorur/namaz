@@ -1,0 +1,39 @@
+o92,opp,m,جامع النصر||Al-Nasr Mosque
+ofi,op6,m,جامع التركمان||Turkmen Mosque
+o4s,oe7,u,كنيسة (مغلقة)
+8cf,1hf,m,جامع خوفله
+o2x,o88,m,جامع الايمان||Al-Iman Mosque
+rs4,sfv,m,مسجد
+prb,xin,u,
+112w,py7,u,
+128i,kdy,m,Pınarbaşı Camii
+12ik,kff,m,Karşıyaka Camii
+1047,14d,m,Yeditepe Merkez Camii
+104z,17o,m,Bezge Mahallesi Yeni Camii
+wkc,a0t,m,Kulaç Maahllesi Camii
+1017,5ml,m,Yenice Mahallesi Camii
+119b,104f,u,
+10g6,j9l,m,Erbaşı Mahallesi Camii
+10cc,hhr,m,Meriç Çift Düldül Camii
+rol,bz5,m,Aşağı Pulluyazı Mahallesi Camii
+xfs,7kv,m,Yalaz Mahallesi Camii
+1019,12u,m,Bezge Mahallesi Merkez Camii
+zy5,ktg,m,Kuyubaşı Mahallesi Camii
+kt4,c68,u,
+xsy,zf0,u,
+v3o,4to,m,Hacı Hüseyin Camii
+fen,t51,u,
+v6o,4ng,m,Araplar Camii
+uzd,53y,m,Yeni Camii
+uwf,5gz,m,Ordu Camii
+vba,5ic,m,Hacı Mahmut Kartal Camii
+ye0,64j,m,Kösrelik Mahallesi Camii
+10rh,5qn,m,Olgunlar Mahallesi Camii
+10u1,7c5,m,Şakşak Mahallesi Camii
+j4w,uxh,u,
+nw5,vb4,u,
+v56,4a5,m,Hacı Hanifi Camii
+122g,nxh,u,
+w1p,ebw,u,
+109t,925,m,Kışlak Kızılgöl Camii
+viw,42s,m,Hacı Bilal Camii

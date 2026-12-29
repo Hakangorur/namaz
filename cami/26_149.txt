@@ -1,0 +1,27 @@
+qfl,j9k,m,Jamia Masjid
+txj,h66,m,Umme Aysha Jamia Masjid
+vck,ffs,m,Jadeed Jumma Masjid
+2oo,lxy,m,Valiyulla Darga Sharif Moschee
+lr8,iue,m,Mosque
+oky,122u,m,Noorani Masjid
+moy,kri,m,Rahmaniya Jumma Masjid Manipura
+ky8,kdg,m,Jumma Masjid
+hh1,o3n,m,Masjid-e-noor
+fia,128n,m,Masjid And Madrasa
+f50,j7m,m,Jumma Masjid Muloor
+cx9,k6g,m,Jamiya Masjid
+a1h,11dw,m,Noorani Masjid
+8yx,uyd,m,Jumma Masjid
+7hu,l2m,m,Hejmady Kodi Masjid
+5k0,nek,m,Salafi Masjid Kolnad
+1vk,q69,m,Soorinje Mjm Masjid
+5q,tnk,m,Jamiya Masjid Permude
+5lo,p97,u,
+vck,fft,m,Jadeed Jumma Masjid
+ve4,fn4,m,Masjid-e-Muawiya bin Abu Sufyan
+nkm,iv2,m,Masjid-e-Halima
+qfk,j9o,u,
+ebm,xae,m,Nitte Masjid
+70k,mw3,u,
+rbp,mkd,m,Masjid e Manipal||Manipal Masjid
+78,pj7,m,Muhiyuddin Jumma Masjid

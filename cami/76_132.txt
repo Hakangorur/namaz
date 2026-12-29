@@ -1,0 +1,6 @@
+ra2,11um,m,MIYONA jom`e masjidi|مسجد كاتدرائية ميون|Cathedral Mosque MIYONA
+r9a,10xi,m,jom'e masjid
+r00,11b5,m,jom'e masjid
+ne7,xx8,m,MENGAL HOJI jom`e masjidi||Cathedral Mosque MENGAL KHODZHI
+klh,7te,m,jom'e masjid
+tm4,1073,m,Bibiqorasoch jom`e masjidi

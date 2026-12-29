@@ -1,0 +1,76 @@
+t0z,8w8,m,Ekhlaspur Baitul Amin Jame Mosque
+mlm,l9f,m,Haji Bari Mosque
+fab,dj,m,DM Khali Bazar Makki Jame Masjid, Shakhipur
+es0,3t3,m,Baitul Jannat Jame Mosque, Shariatpur - Bhedarganj Hwy
+df2,169,m,Kobiraj Bari Jame Mosque, Shakhipur
+ds8,166,m,Akhan Bari Jame Masjid, Shakhipur
+fn9,1z8,m,Akhan Bari Jannatul Mawa Jame Masjid, Mosque, Shakhipur
+ds4,64y,m,Rahmania Didar Bari Jame Masjid, Shariatpur - Bhedarganj Hwy
+dmy,4ty,m,Rari Bari Panjegana, Masjid, Shakhipur
+e7t,4ie,m,Mazi Bari Baitul Amin Jaame Masjid, Shariatpur - Bhedarganj Hwy
+ehw,38b,u,
+el7,4d3,m,Balarchar Muhammadia Hafizia Madrasha, Mosque, Shariatpur - Bhedarganj Hwy
+k1b,out,u,Sorder Bari Jame Mosjid
+978,okr,u,সোন্দড়া মুন্সী বাড়ী জামে মসজিদ||Sondora Munshi Bari jame moshjid
+5lc,eix,m,Bashi Patwary Bari Mosque
+hay,c6s,u,Begum Mosjid
+uyh,124s,m,মসজিদ
+lye,11yh,m,চাঙ্গিনী কেন্দ্রীয় জামে মসজিদ||Changini Central Jame Maszid
+gm2,bmv,m,Patwari Bari Masjid
+gmx,bpa,m,Mizi Bari Masjid
+pqi,fb8,u,Matlab Kawmi Madrashah
+pph,fad,m,Matlab Balur Math Jame Masjid
+pjr,f43,m,Dhakirgaow Baitullah Jame Masjid
+12hh,zmc,u,KeronKhal Moddo Phara Jhame Mosjid কেরনখাল মধ্য পাড়া জামে মসজিদ
+qwu,fxr,m,Matlabgonj J.B. Pilot High School Jame Masjid
+svx,izp,m,Dhali Bari Masjid
+x4x,1z0,m,sardarbari jame masjid
+7tc,sv0,u,West Bhadur Jame Mosjid
+ca0,cid,u,Al Noor Jame Mashjeed
+irh,j9n,u,
+i7m,j1v,m,মিজি বাড়ী মসজিদ||Mizi Bari Mosque
+i69,j7j,u,
+s0y,uvg,m,Kumarkasha Moddho Para Jam-E Masjid
+tu6,qtv,m,পালাখাল পশ্চিম পাড়া জামে মসজিদ রোড
+jex,rb9,m,হাজীগঞ্জ বড় মসজিদ||Hajiganj Grand Mosque
+hwn,jdd,m,
+tg3,11h8,m,
+t10,8wb,m,Ekhlaspur Baitul Amin Jame Mosque
+dez,15w,m,
+fa3,d7,m,DM Khali Bazar Makki Jame Masjid, Shakhipur
+fnm,1z8,m,
+ehx,38b,m,Aal yeakubiya Jamey mosque, Unnamed Road
+inh,clh,m,Baitun Nur Jame Masjid
+kwi,d1o,m,
+kwj,d1s,u,
+bba,ee8,u,হযরত শাহজালাল (র.) জামে মসজিদ
+b2d,zdc,u,
+xw2,ndm,u,
+qqw,m8s,u,Sorkar Bari Jame Mosjid
+39q,y0y,u,
+vo4,mba,m,Tushpur Shahi Jame Masjid তুষপুর শাহী জামে মসজিদ
+31e,mdj,u,পশ্চিম কেরোয়া দারুশ সালাম জামে মসজিদ
+2zx,m4l,u,শাহাদাতপুর বায়তুল আমান জামে মসজিদ
+958,w4o,u,
+11tx,124g,m,পল্লী বিদ্যুৎ জামে মসজিদ
+9nv,vmr,u,
+9qn,vfo,u,
+99x,wbx,u,
+87v,vi1,m,Nagmud Bazar Mosque
+87e,vf5,u,Nagmud Bazar EID Gah Math
+8s5,vgd,u,
+97f,vdm,u,
+hig,au5,m,Boro Masjid
+8aa,rqf,u,Sonapur Courasdha Jame Moszidh
+hh8,cbl,u,Rail Way Jame Mosjid
+gpv,bfz,m,Baitul Hafiz Jame Masjid
+gqb,bg5,u,Chowdhury Bari Maktab
+gnm,bjg,u,Chowdhury Bari Mosjid
+3pi,yb3,m,Amanat Shah Jame Mosjid
+12fv,106p,u,সুরপুর দখিন পারা জামে মসজিদ
+jex,raz,m,
+hqg,ceg,m,Chandpur Govt College Jame Masjid
+4c1,k5h,m,mufti Ahmed jame masjid
+qtc,ftk,m,Upazila Health Complex Jame Masjid
+hxk,j9v,m,পোলের গোড়া মসজিদ ও ঈদগাহ||Poler Gora Mosque and Eidgah
+hfi,bwy,u,

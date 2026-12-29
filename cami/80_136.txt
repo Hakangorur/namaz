@@ -1,0 +1,35 @@
+5k3,wii,m,Boymoqli jome masjidi
+4rr,ewm,m,Umar ibn Xattob jome masjidi
+5kx,cq3,m,Ibn Abbos jome masjidi
+63a,bp6,m,jom'e masjid
+89v,d6a,m,Xon xo'ja jome masjidi
+iw7,heu,m,Elomon jome masjidi
+6vy,mtq,m,Oltinsoy jome masjidi
+a0v,r81,m,Toshkesgan jome masjidi
+dun,w7i,m,Oqar jome masjidi
+qo8,dvn,m,Paxtaobod jome masjidi
+n5y,wbu,m,Imomi A`zam jome masjidi|جامع كاتدرائية امومي عزام
+ou6,667,m,Islom Nuri jome masjidi
+t1n,upd,m,Yusuf jome masjidi|مسجد الكاتدرائية يوسف
+s7,181,m,Ravot jome masjidi
+of0,6vv,m,Xolid ibn Valid jome masjidi
+u6a,g4y,m,Baxmallik jome masjidi|جامع كاتدرائية بخمالك
+kzu,kf9,m,Xo'ja Ismoil jome masjidi
+9r5,128w,m,Qoratepa jome masjidi
+adu,11qq,m,Usmon ibn Affon jome masjidi
+hxe,tp2,u,
+v0a,6fe,m,Shomurod ota jome masjidi
+yyy,5jh,m,Zaynulobidin jome masjidi
+d4e,cce,m,Qusom ibn Abbos jome masjidi
+7vt,373,m,Ko'k jome masjidi
+e19,kcs,m,Duvlonboy jome masjidi
+e67,ilv,m,Keriz jome masjidi
+hst,6jd,m,Kattabo'z jome masjidi
+bx5,3ja,m,Gumbuloq jome masjidi
+7tg,kt9,m,Taraqqiyot jome masjidi
+71i,c5o,m,Oq masjid jome masjidi
+ud2,to6,m,Alisher Navoiy jome masjidi|مسجد الكاتدرائية أليشر نافوي
+y35,ccj,m,Mulla Said jome masjidi|مسجد كاتدرائية ملا سعيد
+x7f,lm4,m,Gulzor jome masjidi|مسجد كاتدرائية جولزار
+w17,114n,m,Hazrati Usmon jome masjidi|مسجد حضرة عثمان الكاتدرائية
+rdo,keh,m,Yangi qishloq jome masjidi

@@ -1,0 +1,55 @@
+11tw,fad,u,Abu Bakka
+xav,445,m,Musharna Masjid
+1210,fb9,u,Madrasa Jamia Aasia Sdiqa Lilbanat
+oeb,lib,m,मस्जिद||Masjid
+nu1,loi,m,मस्जिदे बलाल||Masjide Balal
+nos,lwx,m,मस्जिद||Masjid
+nrd,l6x,m,जामे मस्जिद||Jame Masjid
+niz,kpm,m,हास्मी मस्जिद||Hasmi Masjid
+nx2,ldu,m,मस्जिद||Masjid
+nbi,ltd,m,जामे मस्जिद||Jaame Masjid
+po7,lnq,m,जामिया मस्जिद||Jamiya Masjid
+p5z,kyb,m,छोटी मस्जिद||Chhoti Masjid
+p6i,l01,m,जामिया इस्लामिया मस्जिद||Jamiya Islamiya Masjid
+ow9,l9o,m,सानो मस्जिद||Sano Masjid
+p0j,l9j,m,नुरी मस्जिद||Noori Masjid
+owr,hu1,m,जामे मस्जिद||Jaame Masjid
+ohy,iw6,m,मस्जिद||Masjid
+mij,iz7,m,मस्जिद||Masjid
+mjt,izv,m,मस्जिद||Masjid
+mkx,ivs,m,मस्जिद||Masjid
+nwr,ipb,m,मस्जिद||Masjid
+ngw,in3,m,रहमानिया मस्जिद||Rahmaniya Masjid
+krt,qhy,m,मस्जिद||Masjid
+l9t,mo6,m,Mosque
+kox,l21,m,Baadi Mosque
+lgs,lnh,u,
+kns,l8a,m,Mosque
+kj1,ogx,m,
+wf5,8g1,u,
+nun,har,u,Jama Mashjid
+m7h,gv3,u,Lautna Jamay Mashjid
+oqn,ggi,u,Purwari Tole choati Mashjid
+osa,gcx,u,Mansari jamaya Mashjid
+nxo,ftw,u,Mashjide Emdadiya
+oyu,gft,u,Mansari Mashjid Utrwari Tole
+ow8,gez,u,Mashjid Utarwari Tole
+o3p,f9r,u,Moti Mashjid Somali Tole
+nqn,ffj,u,Jamiya Mashjid Jokaha
+o5z,eoq,u,Jamiya Mashjid
+ng3,f5m,u,Mashjide Fatima
+ody,elq,u,Edgah Mashjid
+nn5,f79,u,Chan Mashjid
+mt9,f7v,u,Sunahari Jamiya Mashjid
+n5r,edh,u,Kahadijtul Kubra Mashjid
+mqr,gem,u,Husaini Mashjid
+nml,fva,u,Jamiya Mashjid Motipur
+mhw,gd1,u,Madni Mashjid
+moi,gan,u,Jamiya Mashjid Laxminiya
+l4d,fjs,m,Jama Masjid Mahuliya
+ljs,fq9,u,Jamiya Mashjid mathiya
+lhc,fqj,u,Mathiya Mashjid
+l92,hi8,u,Amrbinal Khatab Mashjid
+kv3,gvf,u,Jamiya Mashjid Madina Tole
+kki,ifd,m,Banjaraha Masjid
+o0n,n7y,m,जामे मस्जिद||Zayma Masjid

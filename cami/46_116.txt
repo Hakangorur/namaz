@@ -1,0 +1,69 @@
+6f3,e1b,u,
+5lh,451,u,
+3ac,725,u,
+4a3,ab5,u,
+691,9zg,u,
+5i7,dny,u,
+9i8,zpg,u,
+12io,ol2,m,مسجد اليقين||Al Yaqeen mosque
+10fp,846,u,
+zrd,8g8,u,
+zct,86h,u,
+10gw,nvo,u,
+10h4,i8x,m,مسجد الطويات
+u12,aqt,m,مسجد القرن
+vcx,b04,u,
+uon,awp,m,جامع نفعاء
+ozb,729,u,
+nnz,3em,u,
+nso,1se,m,
+ntq,3mb,u,
+p7u,8k4,u,
+nz5,mj,m,
+nih,2qx,m,
+o8p,59c,m,
+ogz,5to,m,
+p66,829,m,
+rh4,82s,u,
+o12,tl,m,مسجد مازن بن غضوبة||Mazin bin Ghadobah Mosque
+10yr,12g7,u,
+uyy,11pu,u,
+zvu,1033,u,
+106f,8g9,u,
+105w,8k2,m,مسجد سيف بن خميس العامري
+zw5,c06,u,
+avx,wop,m,
+977,rzv,u,
+a2j,sm0,u,
+bsx,uw8,u,
+ar3,wbc,u,
+8dv,q7q,u,
+92u,oe7,u,
+7u2,nit,u,
+2p1,frk,u,
+10v4,ia6,m,
+gwn,amv,m,
+115o,104k,m,Masjid Al Mukhtar|مسجد المختار
+x5i,y7a,m,مسجد حُذيفة بن اليمان
+w7c,xh9,u,
+x64,xun,u,
+zmw,11dy,m,جامع الجليل
+1224,31t,m,
+zqr,cje,m,
+zbo,d9k,u,
+w3e,864,u,
+qey,134,m,مسجد
+yuu,8l4,m,مسجد
+108w,117f,m,Ali Bin Abi Talib|جامع علي بن أبي طالب
+10xh,1258,m,|جامع الوارث بن كعب
+10xn,11z0,m,|جامع عمر بن الخطاب
+111w,11e6,m,|مسجد البركة
+107n,11yd,m,|جامع عمر بن عبدالعزيز
+12ch,11ug,m,|جامع الإحسان|Jamee Al Ehsan
+o8k,iy,u,
+v4r,axq,u,
+r32,1m0,u,
+1153,pbj,u,
+1146,nwf,m,جامع العوابي||Al Awabi Mosque
+o6p,5l,m,مسجد اولاد راشد بن عزيز الخصيبي
+100k,9lb,m,جامع السلطان قابوس فنجا

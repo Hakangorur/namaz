@@ -1,0 +1,35 @@
+ej4,dcq,u,
+eg9,dbn,u,
+ees,dh4,m,Masjid An Nuur
+ek5,d29,m,Masjid Al Syamri
+e8t,dam,m,Masjid Jami Masigi
+e86,dwo,m,Masjid Al Hidayah
+f3v,dnd,m,Masjid Nurul Bahri
+eml,dr5,m,Masjid Al Muhajirin
+eqk,dmd,m,Masjid At Taqwa
+es3,dax,m,Masjid Masigi
+ekx,cwp,m,Masjid Al Iqtida
+ewu,d08,m,Masjid Nuruk Ikwan
+f0n,djm,u,MASJID ARRAHMAN
+exh,dms,u,
+f0l,d8k,m,Masjid PU Kampal
+fco,dge,u,
+hho,a6k,m,Masjid Al Ikhlas
+hu3,9ug,m,Masjid Nurul Falah
+hai,aym,m,Masjid Al Fathu
+h1e,9lx,m,Masjid Al-Huda
+hc6,9o3,m,Masjid Qaribon
+8o3,g2t,m,Masjid Al Irsyad
+8q8,gyc,m,Masjid urul Da'wah
+9o1,gk2,u,Msajid Nurul Hilal
+9nt,ge5,s,Mushola
+9ox,gc3,s,Musholla Al Hidayah
+b1m,flp,m,Masjid Al Huda
+a80,gcp,m,Masjid Nurul Islam
+efy,dps,m,Masjid Darussalam
+asu,g4g,m,Masjid At Taqmin
+9x3,gj3,s,Mushollah Al Khalik
+ez6,dcr,u,MASJID AL AZAR
+enx,ds6,u,MASJID BAABUSSALAM
+ewz,dp5,u,MASJID DARUL HIDAYAH
+9ui,gaq,s,Musholla Al Amin

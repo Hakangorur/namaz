@@ -1,0 +1,5 @@
+12hq,gik,m,Masjid Al Mujahidin
+11ul,go6,m,Masjid Ar Rahman
+11xg,fvb,m,Masjid Nurul Iman Banglas Barat
+1285,f05,m,Masjid Sabilunnajah
+xml,764,m,Masjid Al istiqomah, Sukajadi, Tenan

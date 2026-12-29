@@ -1,0 +1,43 @@
+tnl,a0b,m,موكب جامع وحسينية أسد الله
+ek0,zrt,m,جامع رشيد كاظم
+mpk,d3e,m,جامع الكبير
+eg5,ybg,m,
+dtl,zil,m,Ahsti Mosque
+f1s,zst,m,مزگەوتی سەیدان|جامع السادة
+uyq,9w0,m,مزگەوتى ستار|جامع ستار|Star Mosque
+uew,9pj,m,مزگەوتى کۆماری|جامع جمهوري|Komari Mosque
+ubz,aj6,m,مزگەوتی سادە|جامع السادة|Sada Mosque
+tub,apy,m,مزگەوتی ئیمان|جامع ايمان|Iman Mosque
+un6,ahw,m,مزگەوتی نەوەکانی سەلاحەدینی ئەیوبی|جامع احفاد صلاح الدين|Ahfad Salah al-Din Mosque
+ut5,aiq,m,مزگەوتی فاروق|جامع فاروق|Faruq Mosque
+v2n,af8,m,مزگەوتی هەنجیرە|جامع هەنجیرە|Henjira Mosque
+vdf,a6g,m,مزگەوتی قازی موحەمەد|جامع قاضي محمد|Qazi Muhammad Mosque
+vca,9uc,m,مزگەوتی ئیمام شافعی|جامع امام شافعي|Imam Shafi Mosque
+v9e,9jv,m,مزگەوتی حاجی یاسین|جامع حاجي ياسين|Haji Yassin Mosque
+uoo,9fz,m,مزگەوتی حوسێن مەلا وەهاب|جامع حسين ملا وهاب|Hussein Mala Wahab Mosque
+uqn,a1n,m,مزگەوتی حاجى خەیریە|جامع الحاجة خيرية|Haji Khayriyah Mosque
+v4c,9ok,m,مزگەوتی عبدالکریم المدریس|مسجد عبدالكريم المدرس|Abdul Karim al-Mudarris Masjid
+tyc,9za,m,جامع طوز الكبير||Duz Grand Mosque
+twv,bbn,m,مزگەوتی میعراج|جامع معراج|Miraj Mosque
+tqr,8gz,m,جامع سيد مهدي||Sayed Mahdi Mosque
+t6v,8wu,m,جامع الشهداء||Shuhada Mosque
+sq4,8jy,m,جامع الصبور||Sabur Mosque
+spb,9c8,m,جامع الشهيد طاهر||Shahid Tahir Mosque
+t2s,9wr,m,جامع فردوس||Firdaws Mosque
+umw,9ze,m,مزگەوتی بەهەشت|جامع بەهەشت|Bahasht Mosque
+uoq,9qq,m,جامع الرحمان|جامع الرحمن|Rahman Mosque
+xhm,7f5,m,مزگەوتی خالید بن وەلید|جامع خالد بن وليد|Khalid ibn al-Walid Mosque
+twg,a4f,m,جامع رسول الاعظم||Rasul al-Azam Mosque
+tgw,9xr,m,جامع امام علي||Imam Ali Mosque
+tm2,amz,m,مزگەوتی شێخ ئیبراهیم|جامع شيخ ابراهيم|Sheikh Ibrahim Mosque
+v26,9em,m,مزگەوتی جەلال حاجی شاکر|جامع جلال حاجي شاكر|Jalal Haji Shakir Mosque
+u6d,aob,m,مزگەوتی ڕیگای بەهشت|جامع ڕیگای بەهشت|Regay Bahasht Mosque
+tmj,9k7,m,
+9yw,shf,u,
+e1e,yvv,m,جامع الروضة
+744,wtx,u,
+edh,z8j,m,جامع مدحت
+esq,105z,m,
+mkb,cqb,u,
+lmi,cnd,u,
+n3w,d7x,u,

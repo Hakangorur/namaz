@@ -1,0 +1,52 @@
+vyv,1t4,u,Jamie's Sabeel
+vyt,1t4,u,Jamius Sabeel
+eh1,hh2,m,Masjidussunnah
+c3t,hre,m,Masjid ar Rasool
+cjn,hi3,m,Mohideen Jummah Mosque
+c2e,hha,m,Masjid Al Minan
+c8j,hex,u,Darussunnah Annabawiyya Thowheed Masjith
+dzd,hg6,m,Meera Meththai Grand Mosque
+la3,87o,m,JAMIUL AKBAR JUMMA MOSQUE
+lve,8k7,u,Masjithul Hutha
+n2n,7ql,u,Abdul Rahuman Musjid
+n3n,6am,m,Mosque, Eastern University
+emf,hez,m,Mohideen Thaika Mosque
+e9d,h04,m,Husainiya Mosque
+gem,fd2,u,Jamius Salam Jummah Masjith
+wuj,23q,m,Masjidus Salihath
+wmt,23b,u,
+wq7,22w,m,Aaysha Masjid, Valaichcenai
+wlf,1th,m,Masjidul Hairath
+wef,24f,m,Baduriya Masjid
+w8t,1o6,m,Markaz Masjid
+w0d,206,m,Huda Jumma Masjid
+vcj,1xk,m,Buhary Mosque
+yrb,h3,m,Masthul akpar thaika mosque
+ydh,8i,m,Masuthul Hanthu Jumma
+vv4,1ky,m,Oddamavadi Mohideen Jumma Masjid
+e4l,i25,u,
+ecy,ign,m,Al Manar Mosque
+vte,1uq,m,Aysha Masjid
+vec,1j0,m,Rilwan Mosque
+v3u,1ih,m,Meera Jumma Mosque
+llh,7y6,m,Markazul islamic masjidh
+e5l,ia2,m,Central College Mosque
+e7j,ilq,m,Anver Mosque
+vp0,1xa,m,Abrar Masjid
+djz,h8y,u,Kuba Jummah Masjith
+l0t,80y,m,Aatrankarai Mohaideen Jumma Mosque
+lwo,7xu,u,
+m09,8g2,m,
+lv1,850,m,Markas Jumma Mosque
+92z,67r,m,Irunooru Vill Mosque
+lnk,8k4,u,Suhadha Masjith
+ur9,1nn,m,Bathuriya Jummah Mosque
+vjf,1pk,m,Masjidul Hair
+vk1,1sv,m,Hassan Masjid
+vl5,1il,m,Masjidun Nahr
+vp5,1lb,m,Irshad Masjid
+v87,1wh,m,Darus Salam Jumma Masjid
+e25,hwh,m,Islamic Centre Mosque
+mdc,86a,u,Kadiriya jumma mousq
+w4u,1j7,m,Bazar Masjid
+ut8,20e,m,Hilriya Jumma Masjid

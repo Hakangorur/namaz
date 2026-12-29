@@ -1,0 +1,69 @@
+cfd,12a1,u,
+2rk,sus,u,Faizan e Haidar e Karrar, Haidari Muhalla, Magra, Josacha, Balakot
+a1b,xoz,u,
+ook,64g,u,
+ok6,5lu,u,
+oj3,5t9,u,
+ohp,5ue,u,
+onl,5tg,u,
+oo5,5z9,u,
+ond,5hn,u,
+osg,5yr,u,
+ovo,5wx,u,
+osj,5qy,u,
+rp8,g8z,u,
+rrs,gy5,u,
+q7x,l27,u,
+omu,ohz,u,
+o9k,pp7,m,Marya Mosque
+o82,ru3,m,Satoul Mosque
+oxm,t4c,m,Darigai mosque
+pr9,uyj,m,Sar kas mosque
+l2n,4ox,m,Kopra mosque
+s9y,b8c,m,Qala masjid
+ogq,6xg,u,Koz kalay
+ofu,6zp,u,Manz kalay
+obl,715,u,Bar kalay
+odn,6z6,u,Gatu jumaat
+oso,64e,u,
+ofr,5ev,u,
+k8q,5n3,u,
+nzi,4em,m,Raoo masjid
+nm5,4qc,m,Bagla masjid
+p4l,2bq,u,
+p3a,2ie,u,
+p97,2o9,u,
+ph4,2h0,u,
+pfe,2yg,u,
+pk6,2wu,u,
+onz,6rk,u,
+p1x,6gb,u,
+opm,712,u,
+p5x,53j,u,
+oxl,582,u,
+oz2,5ia,u,
+ofa,p8,u,
+mj2,hy,u,
+vtl,c88,m,Kot Mosque
+lxk,bvu,m,Masjid
+6f5,a5w,u,
+67y,a4a,u,
+16e,gnk,m,Mosque Kotli Bala
+3vo,dwu,m,
+3sl,e3e,m,Mosque Chinara
+4tw,enw,m,Eid Gah Jalgali
+415,das,m,Mosque Karmang
+dr7,1ap,u,Tableeghi Markaz Battagram
+onj,5td,m,Pokal Jamia Masjid
+rcj,a11,m,Masjid e Tooba
+omt,4vk,u,Spedar
+ozf,5cs,u,Dormanao Jumat
+pcv,dj3,m,Jamia Masjid Shohada
+42g,by1,m,
+puo,3uu,u,Banday
+pch,4mp,u,Tablighi Markaz
+phv,4zc,u,Roghantoon Jumat
+pl2,4zq,u,Banne Madrasa
+phg,4bk,u,Bazar Jumat
+p6r,3na,m,مسجد بلال||Bilal Masjid
+pik,3x9,m,Kolotay Masjid

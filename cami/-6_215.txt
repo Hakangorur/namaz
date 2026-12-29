@@ -1,0 +1,10 @@
+jxz,an1,m,Masjid Agung Al-Mabrur
+kg8,a4z,m,Masjid Jamiek Hidayatullah
+kr8,abz,m,Masjid At-Taqwa
+mdo,9sx,m,Masjid Al Barkah
+i9c,8mb,u,
+h5v,88u,u,
+ky9,cng,m,Masjid Al-muqorrobin||Al-muqorrobin Mosque
+ypb,bqt,s,Mushola Pulau Kepayang
+iz1,faw,m,Masjid Al-Muhajirin
+jxe,9q9,m,Masjid Al Ihram

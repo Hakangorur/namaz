@@ -1,0 +1,46 @@
+bbv,bsp,u,SUA MASJID
+ide,s77,m,
+k7f,upk,m,
+d8e,cql,u,
+dkl,ckt,m,Ahmadiya Mosque
+dtv,c23,m,Msikiti wa Hawaya||Hawaya mosque
+eef,azt,u,Msikiti wa Mapande Chamwino
+e4i,bet,u,Msikiti wa Sarafia
+di8,bim,u,Msikiti wa Mafiga
+jb4,t61,u,Msikiti wa Mikese
+hgw,jmv,u,Msikiti wa Kingolwira
+jgm,a4z,u,
+jfm,aqm,m,Msimamo Mosque
+jju,ben,m,Kihonda Mosque
+mlo,d76,m,Kiegea A Mosque
+j0l,ae2,u,
+is8,bcd,m,Masjid Taquwa Kihonda
+ht7,bs7,m,Al Masjid Swalihin
+hdh,cgc,u,place of warships
+elp,d6c,m,Mfungua Kinywa Mosque
+gdq,d7g,m,Sina Mosque
+g50,crs,u,
+f4r,d16,m,Mambi Mosque
+hcz,dsn,m,Kayenzi Mosque
+i89,exq,m,Abuthuri Mosque
+etx,cvd,u,
+eju,crn,u,
+e6a,czu,m,Uhuru Mosque
+eae,cu6,m,Mtawala Mosque
+fb1,avy,u,Msikiti Mpya
+fl8,ano,m,Maziwa Mosque
+dro,czp,m,Masjid Taq-waa Mji mpya
+bmg,eeo,m,Masjid Kibwe
+fel,bcp,u,Masjdi Aqswa
+e3u,bs5,m,Kimunyu Mosque
+bxv,dxl,m,Kibwe Mosque
+df4,dg7,u,Islamic Foundation
+fpr,aqm,m,Ibn Abbas Mosque
+efr,cy9,m,Amani Mosque
+dgf,d1v,u,Khoja Shia Ithna-Asheri
+eba,dde,m,
+g30,9tm,m,Mosque (Mazimbu Ndani)
+d7i,crb,m,Morogoro Mosque
+da1,cz3,m,Bohora Mosque
+d8g,bv8,u,Msikiti wa Mahita
+bbv,bsm,m,SUA Masjid

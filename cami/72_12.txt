@@ -1,0 +1,115 @@
+g1n,ux4,u,
+cz5,hg9,u,
+t52,zvm,m,MOSQUEE ABDELLAH BEN OMR
+ccj,cwn,u,
+451,9jt,m,مسجد عقبة ابن نافع
+4n6,9ms,u,
+d2o,fsv,m,مسجد السنة شلغوم
+sw8,m8n,u,
+rt4,mjj,u,الشيخ الحسين
+vng,bqm,u,Kobbat Si Zebbouchi
+8dl,tr2,u,
+89s,uh7,u,
+oh2,l9t,m,mosqué
+bfg,ph,m,مسجد أوﻻد عزيز
+cc0,cqp,m,المسجد العتيق
+c3h,cet,u,
+co4,dkj,m,Mosquée Zaitouna
+coa,ecm,m,mosquée 1 novembre
+cdd,cob,u,
+cg7,c6a,m,Mosquée El quds
+ctu,cxf,m,mosquée didouche
+cpl,ede,u,1 Novembre
+up0,ov1,m,Masjid Ennour|مسجد النور
+uly,oxn,m,Mosquée Omar Ibn El Khattab|مسجد عمر بن الخطاب
+za5,kgo,m,Mosquée Ibn Badis
+jii,zqj,u,
+910,ra7,m,المسجد العتيق
+9jb,srg,m,مسجد الإمام مالك بن أنس
+a80,bmn,m,المسجد العتيق
+nk2,2tg,u,
+cp4,clo,u,
+x14,oss,u,النور
+qxv,n2c,m,|مسجد أبو بكر الصديق
+e2d,tt1,u,
+ddi,pir,m,مسجدالمشتى
+dgz,u4q,m,مسجد علي ابن ابي طالب
+ajp,sgi,u,
+9oo,l9o,u,
+8xc,q2n,u,
+9jw,skv,u,عبد الله حمو عبدو
+10wg,lp,m,مسجد عمر بن الخطاب
+jj0,lu3,m,Mosquée Al Forqan|مسجد الفرقان
+dmb,ite,m,Omar Ibn Al-Khattab Mosque
+tsj,106s,m,
+tea,wj2,u,
+ucq,r96,u,
+syi,ppz,u,
+rjj,mtl,m,|مسجد علي بن أبي طالب
+qxc,n2j,u,
+mr8,ssc,u,
+co7,clc,u,
+561,357,m,مسجد عبد الحميد بن باديس
+5yv,4bj,u,النصر
+8g2,qp1,m,مسجد بلال بن رباح
+8t7,110a,m,مسجد عقبة بن نافع عين لحمة
+izg,m3l,m,Mosquée Emir Abdelkader مسجد الأمير عبد القادر|مسجد الأمير عبد القادر
+ix8,llp,m,Mosquée Othmane ben Affan
+jgr,mhm,m,|مسجد عمر ابن الخطاب|Omar Ibn El Khatab mosque
+j4i,mtn,m,Mosquée Imam Ali Bin Abi Talib مسجد الامام علي بن ابي طالب|مسجد الامام علي بن ابي طالب|Imam Ali Bin Abi Talib Mosque
+3t8,7vb,u,
+idf,md5,m,مسجد عائشة أم المؤمنين
+heu,qw4,m,مسجد بلال بن رباح
+hf2,qvx,m,
+uzm,nr1,m,مسجد التقوى
+ub4,9rm,u,عقبة ابن نافع
+vfo,2sv,u,
+vja,35t,m,Mosquée Etakwa
+105x,dhc,m,Mosquée Aboumouhadjer El Dinar
+102c,dcu,m,Mosquée Aboubakr Essadik
+kra,12dv,m,Mosquée Ammar Ibn Yasser
+wnz,95d,m,Mosquée Abou Bak'r Essidik - Mechta Redjas
+ytk,kik,m,Mosquée Moubarek El Mili
+ynk,kkl,m,Mosquée El Fath
+ymb,k03,m,Mosquée El Forkane
+x4a,9b4,u,
+xgd,9fj,m,Mosquée Al Rahmane
+yff,bcf,u,
+xvr,cmd,m,Mosquée Al arsa
+v2b,fa3,m,Mosquée Ouled Bouhama
+k65,10xo,m,مسجد السلام
+k51,11oa,u,
+k34,11yp,m,Mosquée El Nour|مسجد النور
+d5v,cpb,u,
+8w1,rfc,m,Mosquée Ben Haddad
+z7g,2e6,m,
+z2h,k2i,m,Mosquée Bentayar
+y2w,kwq,m,Mosquée Ettaouba
+yxh,kqq,m,Mosquée el Nour مسجد النور|مسجد النور
+zkc,kqy,m,MOSQUÉE EN CONSTRUCTION
+y3c,jba,m,مسجد عثمان بن عفان
+xvg,k1l,u,
+xp8,kwc,u,
+uy,hz1,u,
+n4,hs8,u,
+ni9,uh,u,
+x35,9lo,m,Mosquée El-Nour Redjas مسجد النور رجاص
+hz5,129,u,
+yvb,lar,u,
+z4x,l3x,u,
+z7f,kni,u,
+y9b,jq9,m,مسجد عائشة أم المؤمنين
+10py,127n,u,
+12g2,77n,u,
+zpf,ep2,u,
+z99,69l,u,
+9m1,s7t,m,مسجد النور
+12gr,5ab,m,Mosquée Islah
+zaz,3k4,u,
+116e,8c3,u,
+nhv,1d7,u,
+zf2,2vf,m,
+ze8,2v1,m,Mosquée EL EMIR ABDELKADER
+10dj,1bt,u,
+kdo,3zy,m,Mosquée de Riahat مسجد الرياحات|مسجد الرياحات
+12b8,4j6,u,

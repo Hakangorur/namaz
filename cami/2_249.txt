@@ -1,0 +1,120 @@
+nyy,wdj,m,Yayasan Pendidikan Al Khairaat Kampung Jawa Tondano
+nuj,wn4,m,Masjid Ali Abdul Mutawa
+11n6,qhi,m,Masjid Raya Ahmad Yani Manado
+10l6,qsr,m,Masjid
+11kd,q5n,m,Masjid Kyai Modjo Wenang Utara
+zwo,tc0,u,Mushalla Quba
+oo4,qz1,s,Musholla Al - Musyafirin Jalan Teterake
+zzv,swk,s,Musholla Al Faiz Malendeng
+yph,jkf,s,Mushollah Ummu Salma Tateli Dua
+ni6,ryr,s,Musholla SPBU Pertamina Matani Satu 7495310
+11xr,r92,s,Musholla
+ytd,ohe,m,Masjid
+10p5,vb5,m,Masjid
+11qm,r56,m,Masjid
+10pd,qob,m,Masjid
+z2o,wov,m,
+10ok,qcq,u,
+10ij,ume,m,
+11r3,ram,m,Masjid
+x5u,q5b,m,Mesjid Imam Bonjol Pineleng
+xr7,py6,u,MASJID AL MUTAQIN
+sb4,pk4,m,Masjid At Taqwa
+w2g,qbg,m,Masjid Imam Bonjol
+n1v,pqz,s,Mushola Uluindano
+y9m,nqm,m,Masjid Al Muhajirin
+1182,r9k,m,Masjid As-Sallihin
+10mw,qhc,m,Masjid
+11q0,qf5,m,Masjid Awwabiyn Kampung Kodo
+103n,tra,u,MASJID IAIN AL JAMIAH
+103t,tli,u,MASJID QORDOVA
+11xt,rk0,u,MASJID BABUL JANNAH
+10vj,q7h,m,Masjid R A Kartini
+10jw,si6,u,MASJID AT TAMIR
+yte,o2e,m,Masjid Besar Azidin
+yz6,qsw,u,MASJID AL HIJRAH
+11vd,qvz,m,Masjid
+yhg,q1m,m,Masjid At Taqwa
+z9w,o57,u,
+110l,s1q,m,Masjid Al-Amin
+z1p,nk4,u,
+yic,p05,s,Mushola Al Baidah
+zbp,ovr,m,Masjid
+11f8,pyc,u,
+z3m,puw,m,Masjid Iqro Karombasan
+zsm,tqq,u,MASJID AL AMANAH
+11us,rs7,m,Masjid
+113t,rjm,m,Masjid Al-Ihsan Dendengan Dalam
+115c,rjd,m,Masjid Al-Iksan
+11dc,sb2,u,
+z0l,plw,m,Masjid
+102b,qrl,m,Masjid Nurul Birri
+10f0,pqi,m,Masjid Hidayatullah
+10sy,pt2,m,Masjid Firdaus
+10lb,sqf,u,MASJID ATTAQWA
+1095,ti3,u,MASJID AL HIDAYAH
+yll,qmf,u,MASJID JAMIATUL MUSLIMIN
+11im,rg5,m,Masjid Darussalam
+zyv,q32,m,Masjid Al Mujahidin
+107z,tbg,s,MUSHOLA AS-SHABIQ
+107b,tal,u,MASJID AL - HADAD
+zvj,t2l,m,Masjid al-Djufrie Lingk. I
+10sp,qwk,s,Mushola At - Tohirin
+12jn,r7j,m,Masjid
+1264,rvw,m,Masjid
+1293,rso,m,Masjid
+zlv,rth,m,Masjid Al Makbulin
+11ob,r0p,s,Mushola Raudhatul Jannah
+zdu,q6a,m,Masjid Al Abrar
+zzv,rlb,u,Gereja GMIM Bethesda
+10xm,qyg,m,Masjid Al Kautsar TVRI Sulawesi Utara
+10vl,r7o,u,Mosholah Al Marhamah
+1112,r47,u,MASJID AR RAHMAH
+11az,qy9,s,Musholla Al-Fajar
+z2i,r6j,m,Masjid Al Asmaul
+zi4,qoa,m,Masjid Al Fajar
+11g1,s6q,u,
+1078,s0u,m,Masjid Al Ansar
+11w8,r2h,u,MASJID AL IKHLAS
+124f,t7w,m,Masjid
+11wt,r78,m,Masjid
+12ej,skx,m,Masjid
+127r,ssw,m,Masjid Al Irsyad
+12ew,r2t,m,Masjid Nurul Hidayah
+1247,qx4,u,MASJID AL AMANAH
+izq,96n,u,Tumpaan Baru
+nuh,wms,m,Masjid Ali Abdul Mutawa
+ny6,wdf,m,Masjid AL-Falah Kiay Modjo
+11o8,rq4,s,Mushola
+11ym,rou,m,Masjid
+12eg,qkv,m,Masjid
+1294,qqz,s,MUSHOLA ASSYAFIAH
+12c2,qn3,m,Masjid
+1265,qoi,u,MASJID MASYHUR
+126y,s3p,u,MASJID ASHABUL KAHFI
+ojt,6hq,u,
+nfq,54z,u,
+1236,rf6,m,Masjid
+11p5,qz1,m,Masjid KH. Arsyad Thawil
+1152,sj5,u,
+11gc,rf0,m,Masjid Al Hijrah
+100h,t1f,u,MASJID AL GUFRAN
+1082,t6w,u,MASJID JAMI' NURUT TAQWA
+11jj,qfx,u,MASJID ALMUBARAKHA
+11w9,rgi,m,Masjid
+11xd,s61,u,MASJID AL FATAH
+105y,stf,u,MASJID AL ISTIQOMAH
+104j,rp2,m,Masjid Al Mawaddah
+10hl,rau,u,MASJID NURUR RAHMA
+10v8,r0j,u,MASJID THURUL ARQAM
+10zm,qu1,u,MASJID USWATUN HASANAH
+o7e,wck,m,Masjid Diponegoro
+ybf,js7,m,Masjid Al Ijtihad Tateli
+vs2,11in,s,Mushola Jamiatus Sholihin
+wa1,11hb,m,Masjid Agung Pangeran Diponegoro
+11ro,r3s,m,Masjid
+n4z,uqf,m,Masjid Al-Hijrah
+n94,uye,m,Masjid Al-Haq
+ndb,vdn,m,Masjid Besar Nurul Yaqin
+10i5,r6d,m,Masjid Al Maghfira Banjer
+10wl,sav,s,Mushola Madani Merpati

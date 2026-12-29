@@ -1,0 +1,20 @@
+4sm,1lv,u,Nurul Sa'adah
+ach,ia8,m,Masjid Ar Rohman
+ccr,hhk,m,Masjid Raudatut Ta'lim
+cr0,i6m,s,Mushola Al-Huda
+cqw,ibx,m,Masjid Raudhatul Jannah
+807,55n,m,Masjid Al-Ikhlas
+dvq,e6c,m,Masjid Al-Istiqomah
+659,x8c,m,Masjid Mathali Ul Huda
+5x5,11fq,m,Masjid Al-Hikmah
+5fx,116o,s,Surau Al-Mujib
+5fc,10vy,m,Masjid Al-Karisar
+6d6,10uv,m,Masjid Ar Naazhirin
+4mh,10t3,s,Surau Ash Shiffa
+5nf,11fu,s,Surau
+5vo,11yx,m,Masjid Suhada1
+5i2,11zp,s,Surau Al-Fajar
+fac,zyc,u,
+9zb,imp,m,masjid Sirajudin Belitang Dua
+3rt,10dh,m,Masjid Sudirman
+4xm,11j2,m,Masjid Al Amin

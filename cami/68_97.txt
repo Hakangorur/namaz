@@ -1,0 +1,101 @@
+g4d,fru,u,صاحب الزمان (عج)
+g44,fo2,m,مسجد جامع سامن
+hh0,uwo,m,مسجد امام حسین
+huo,v9s,m,مسجد صاحب الزامان
+n5h,pwg,m,مسجد نرجس خاتون
+ngu,qoq,m,مسجد دانشگاه
+of0,m1o,m,مسجد کوثر
+g3j,g8t,m,مسجد المهدی||Almahdi Mosque
+p7,aqg,m,مسجد بین راهی||Mosque along the way
+n51,ogx,m,مسجد چهارده معصوم||14 Masoum Mosque
+myk,or7,m,مسجد فاطمیه||Fatemiyeh Mosque
+mn9,pk5,m,مسجد امام حسن مجتبی
+lys,onz,m,مسجد نبی اکرم||Mosque of the Prophet
+mlw,ojc,m,مسجد امام رضا||Imam Reza Mosque
+mcf,oqy,m,مسجد عاشورا||Ashura Mosque
+n5l,pq1,m,مسجد ام البنین
+nrj,o01,m,مسجد اعظم||A’zam Mosque
+mlp,oum,m,مسجد صفی
+jop,r7m,m,مسجد بهشت هاجر||Mosque
+m55,m3f,m,مسجد الزهرا
+ndx,pa7,u,حسینیه صاحب زمان
+nuz,oq5,m,مسجد انصارالحسین
+n9h,pb4,m,مسجد انصار المهدی
+nod,phn,m,مسجد علی اکبر
+ol5,mok,m,حسینیه ثارالله
+mra,pa7,u,حسینیه سید الشهدا
+m76,q05,m,مسجد امام حسن مجتبی||Imam Hasan Mojtaba
+mdh,q1a,m,مسجد قمربنی هاشم||Qamar Bani Hashem
+mz5,o7h,m,مسجد باب الحوائج
+lqr,p0t,m,مسجد امام جعفر صادق||Imam Ja'far Sadeq Mosque
+msz,oj3,u,تکیه ابوالفضل
+mqs,oc8,m,مسجد صاحب زمان
+n3c,nt7,m,مسجد فاطمه زهرا
+np0,ofa,m,مسجد امام موسی کاظم
+njx,oq5,m,مسجد مطهری
+mrd,pkn,m,مسجد جوانان سجادیه
+m8c,obd,m,مسجد دوطفلان
+nx8,nfy,m,مسجد مسلم عقیل
+ndp,p2j,m,مسجد امام حسین
+ox9,njg,m,مسجد سیدالشهدا
+mmu,p5f,u,حسینیه سرچشمه
+nzv,nk1,u,مهدیه ملایر
+n3y,rnd,m,مسجد ابولفضل
+n0u,rdr,m,مسجد چهارده معصوم
+4x1,3lo,m,مسجد امام سجاد||Imam Sajjad Mosque
+hb2,s3m,m,مسجد ابوالفضل||Abolfazl Mosque
+11o3,hbd,m,مسجد امام حسن مجتبی
+qwg,fmu,u,
+njf,nrp,m,مسجد نبی اکرم
+4t9,40d,m,مسجد ابوالفضل||Abolfazl Mosque
+1en,az5,m,مسجد صاحب زمان||Saheb Zaman Mosque
+1bd,b9m,m,مسجد خاتم الانبیا||Mosque of Khatam Al Anbia
+kj8,vk,u,
+n95,gjf,u,
+n5o,ghu,u,
+mcr,n38,m,مسجد امام حسین||Imam Hussein Mosque
+1b9,b2s,m,مسجد اعظم فاطمیه||Fatemieh Mosque
+b6q,bww,m,مسجد حضرت ابوالفضل العباس (ع)||Hazrat Abolfazl Al-Abbas Mosque (AS)
+mdq,pe8,m,مسجد امام جعفرصادق
+mu0,q2u,u,
+72b,339,m,مسجد امام سجاد||Imam Sajjad Mosque
+in3,l8g,u,
+i1f,vb6,u,
+oyt,l9p,u,
+yfg,9ar,u,
+10kr,936,m,مسجد جامع
+mox,opp,m,مسجد جامع
+4ul,9l0,u,
+lhf,p24,m,مسجد الهادی
+6rx,6md,m,مسجد جامع||central Mosque
+6rj,6m0,m,مسجد ابوالفضل||Abolfazl Mosque
+8bu,5kj,m,مسجد امام حسین||Imam Hussein Mosque
+8bz,5k0,m,
+jbs,hwo,m,مسجد امام حسین||Imam Hossein Mosque
+mox,opp,m,مسجد جامع ملایر
+ngv,qos,m,
+kaq,r11,m,مسجد دانشگاه
+gpv,ex5,u,
+nfd,nt3,u,مصلی بزرگ ملایر
+n0u,pxw,m,مسجد سیفیه||Saifieh
+pc,aqi,m,
+pc,aqi,m,
+pc,aqi,m,
+1gr,b4z,m,مسجد النبی||Al-Nabi mosque
+c1a,12kn,m,مسجد ام البنین
+wsh,e6f,m,مسجد النبی
+ov9,ofm,m,مسجد مسکن مهر
+6av,9tu,m,مسجد فاطمه الزهرا (ع)||Fatemeh al-Zahra mosque
+4mp,7fs,m,مسجد امام زمان||Imam Zaman Mosque
+czt,ow1,m,مسجد علمدار
+mu2,q2v,m,
+n0p,py4,m,
+n5i,pwh,m,
+nv2,oq4,m,
+d4y,3pd,u,
+mno,onu,m,مسجد شیخ الملوک
+b9z,bz8,m,مسجد امیر حمزه||Amir Hamza Mosque
+8e7,5sy,m,مسجد جامع||Central Mosque
+m55,m3d,m,
+m54,m3d,m,
+o2a,nru,u,حسینیه هیئت خدام الحسن علیه السلام

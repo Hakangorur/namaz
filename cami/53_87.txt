@@ -1,0 +1,30 @@
+fpb,o9h,m,مسجد
+4bc,7mj,u,
+2zs,891,u,
+2jy,7ua,u,
+27l,7n8,u,
+34u,85m,u,
+39w,7wx,u,
+1zk,euk,u,
+dk,agz,u,
+gj,a6k,u,
+9u,a5d,u,
+nqp,stp,m,مسجد
+nwl,sx7,m,جامع البطين
+nss,t6h,m,مسجد الامير فهد الفيصل بالبطين
+o4q,sxl,m,مسجد الكحلوت
+o5l,sob,m,مسجد الرشايدة
+o6g,so4,u,مسحد الفالح
+oak,spk,m,مسجد
+nuv,sle,m,مسجد
+tux,afu,u,
+tir,age,u,
+u3e,9x4,u,
+th6,9yo,u,
+tts,b6w,u,
+u80,b1s,u,
+u4n,ann,u,
+u7t,a4y,u,
+tpn,arz,u,
+r10,mal,m,جامع الدغمانيات
+u3b,9x1,m,

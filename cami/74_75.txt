@@ -1,0 +1,152 @@
+4ok,10tw,m,
+9kx,1244,m,
+wtt,eci,m,Yeşilova Cami
+wp4,ezp,m,İbrahim Halilullah Camii
+vfv,i3u,m,
+zk6,65t,m,
+xv9,zt8,m,
+lwi,pbw,m,
+m1k,p6g,m,
+hy6,8g4,m,
+z50,105i,m,
+ycf,xo1,m,
+y7z,xo8,m,
+d0,ay1,m,TÜRKYURDU CAMİ
+gn,w74,m,Günaltı Mahallesi Camii
+j06,ek1,m,
+iiw,gjw,m,Dumanlı Camii
+fpj,hzb,m,
+46d,qmp,m,
+3ll,t0z,m,
+hbo,koi,m,
+5uy,hmt,m,
+6yk,fuj,m,
+jfp,l4p,m,
+t38,y4k,m,
+v6q,10ge,m,
+ljc,y5i,m,
+kc2,11aw,m,
+djw,jjy,m,
+uns,2qz,m,
+yxe,yzc,m,
+2eg,1081,m,Sadettin Bilgin Camii
+hz2,yab,m,
+22n,10vt,m,Tekke Camii
+28k,111j,m,Mahmut Paşa Camii
+2cl,110e,m,Çarşı Camii
+2ic,113d,m,Sadettin Camii
+2h5,1180,m,Mağara Camii
+k0i,80r,m,
+onc,xzq,m,
+bs,o5u,m,Çarşı Camii
+e6,oce,m,Hacı Aynzilha Kara Camii
+1ar,n9l,m,Selimiye Camii
+19r,nru,m,Hacı Habeş Pekmez Camii
+2v,mid,m,Hz. Bilal Haşemi Camii
+9s,nlr,m,Ganime Hatun Camii
+wpq,epx,m,Merkez Camii
+wx8,et5,m,
+x4b,egn,m,
+1al,10ry,m,
+199,10g6,m,
+298,zql,m,
+lp,mm5,m,Ulu Camii
+qm,mvq,m,Metin Özmen Camii
+12f,mw8,m,Marufoğlu Camii
+159,mnf,m,
+1ho,m71,m,Kadirefendi Camii
+18j,m4w,m,Hacı Osman Camii
+s8,mbm,m,Nizip Çarşı Camii
+ogl,56h,m,
+ojt,5bv,m,
+prq,7ea,m,
+t0r,t61,m,
+t3j,tgy,m,
+30,mth,m,Rıza Karaduman Camii
+bw,mfu,m,İstasyon Camii
+oa,nam,m,Fatih Sultan Mehmet Camii
+ym,nma,m,Çoşkun Özkaya Camii
+z0,o4q,m,Hatice Kübra Camii
+8j5,85k,m,
+8dw,7pp,m,
+12x,ik,m,Çaybaşı Mahallesi Camii
+kul,10u7,m,
+2gg,zhy,m,Muhittin Aykılıç Sanayi Camii
+1xx,10qq,m,
+ut,11k1,m,
+2mu,1192,m,
+47w,ym9,m,
+x0,lm3,m,Hz. Ömer Camii
+h23,y9v,m,
+ufy,7bk,m,
+v7i,6c5,m,
+58z,acw,m,
+2aj,63t,m,Sinan Mahallesi Camii
+gft,cm2,m,
+btx,aev,m,
+9yp,3c9,m,
+a1c,3by,m,
+v4,mmu,m,Müftülük Camii
+cf,n49,m,Hz. Ebubekir Camii
+33x,epw,m,
+won,e4m,m,
+5f1,xah,m,
+71r,vwq,m,
+75s,vp7,m,
+crv,twn,m,
+eop,v4k,m,
+g89,ztm,m,
+ibu,2b6,m,
+jix,42d,m,
+o9x,6v,m,
+33v,2a0,m,Besi Organize Ali Şeker Camii
+era,gt,m,
+iim,v5p,m,
+moa,zxv,m,
+hlw,yq1,m,
+izv,sab,m,Halfeti Ulu Camii
+q33,11v7,m,
+i80,qa0,m,
+py,nid,m,Hz. Ali Camii
+1rg,lwb,m,Akevler Camii
+15j,zfg,m,Suboyu Mahallesi Camii
+1t0,11dk,m,
+2gj,l2e,m,
+2ew,l6x,m,
+2io,l6m,m,
+ttl,waz,m,
+1tb,ndl,m,Hacı Mehmet Kılıç Camii
+1vc,mvp,m,Hacı Cuma Kılıç Camii
+14r,mch,m,Hacı Müslüm Kaya Camii
+ry,m6q,m,Bilal Çeker Camii
+gz,lny,m,Hz. Osman Camii
+y0z,2dc,m,
+eri,124v,m,
+nhy,172,m,
+62i,tjj,m,
+v5,10t7,m,
+3xu,w3u,m,
+8qw,zu2,m,
+g8i,z28,m,
+p0j,uka,m,
+ju1,vli,m,
+ke0,11h2,m,
+kyu,10zw,m,
+qad,11ux,m,
+pxs,11y3,m,
+qan,125w,m,
+qob,10wj,m,
+kq6,10ui,m,
+zgt,nzm,m,
+rmd,xd8,m,
+wat,11xa,m,
+sya,zjt,m,
+twl,11jl,m,
+20j,120i,m,
+1qz,vpr,m,
+822,x5x,m,
+uqx,a0c,m,
+107y,93h,m,
+y2l,mv9,m,Aşağıkaravaiz Köyü Cami
+jf4,isz,m,
+m8p,ijw,m,

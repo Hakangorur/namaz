@@ -1,0 +1,112 @@
+m57,l5w,u,Məscid Bayramkoxalı
+k5b,r1g,u,İslamçılıq Məscidi \ Kürd Eldarbəyli
+ork,qt7,u,Cənnət Savabı Məscidi \ Bılıx
+w09,xhf,u,Seyidqışlaq Məscidi
+u81,ks8,u,Ləzgi məhlə meçidi
+ycs,dov,u,Absal məhəllə Məscidi
+thv,kqz,u,Şeşbər Baba ziyarıtgahı \ Soltannuxa
+ne0,1285,u,Etiqad Məscidi \ Ruşan
+s0h,110g,u,Nuraləm Məscidi
+vov,zth,u,Həzrə Məscidi
+w8f,11r8,u,Bunud Ümmət Məscidi
+yas,ypx,u,Səltənət Məscidi
+ybj,xh2,u,Cümə Məscidi
+yu8,yvq,u,Qırmızı Məscid
+xzr,urr,u,Həzrəti Abbas Məscidi
+zhn,wge,u,Həzrəti Süleyman Məscidi \ Əzəmli
+wcx,sv1,u,Meydan Məscidi
+110i,r0t,u,Qəbələ Cümə Məscidi
+11a5,rmx,u,Səkkizguşəli Məscid
+11o8,qik,u,Salehlər Məscidi
+zza,pwy,u,Yeni Məscid Qəbələ
+12jg,nc8,u,Məscid
+w2c,kfa,u,Yurd Məscidi \ Kiçik Pirəli
+117t,iq2,u,İmam Zaman Ağa Məscidi \ Uludaş
+zyo,glz,u,İmam Hüseyn Məscidi \ Yemişanlı
+11ix,f8a,u,Həzrəti Fatmaxanım Məscidi
+11jo,gnw,u,İstək Məscidi
+znq,kir,u,İmam Zaman Ağa Məscidi
+wtk,a9q,u,Gənclər Məscidi
+1090,apl,u,Göy Məscid
+y77,8hw,u,Binyət Məscidi
+xz6,71q,u,Adil Məscid
+wle,7a1,u,Ağ Məscid
+toj,hx3,u,Həmrəylik Məscidi
+yo8,427,u,Həvvaxanım Məscidi \ Dəymədərə
+zjw,18a,u,Dördminarəli Məscid \ Padar Oğuz
+bqi,ifg,u,Məscid Mədrəsə
+4yg,egy,u,Məscid
+fnc,3dv,u,İnsaf Məscidi
+1ns,1fk,u,Məscid
+9z4,myc,m,
+xvt,ofl,u,Məscid
+10zy,r0m,u,
+uq,bxa,u,Məscid
+zza,px1,u,
+ssy,5z2,u,Fatimə Zəhraxanım Məscidi
+rzc,45p,u,Ya Hüseyn Məscidi
+lr5,3x5,u,Cəngi Məscidi
+mky,2p,u,Nurlu Qəlblər Məscidi
+s3e,dv7,u,İmam Həsən Məscidi
+rmf,c2u,u,Dəyərlilər Məscidi
+q08,c2f,u,Zəhmətkeşlər Məscidi
+m3w,8or,u,Cümə Məscidi
+oq8,8wy,u,Müzəffərlər Məscidi
+p8y,9n5,u,12 İmam Məscidi \ Quşlar
+pkd,ulq,u,Divanə Məscidi
+yi1,y2n,u,Cümə Məscidi
+qoc,hjc,u,Səs Məscidi
+p6t,jqh,u,İnsanlıq Məscidi
+rjr,ipa,u,Cəngi Məscidi
+qv4,ltx,u,Cümə Məscidi
+qh2,nor,u,Qeys Məscidi
+prx,pih,u,Məscid
+pu5,ncy,u,Şıxalı Ağa Məscidi
+n2x,qye,u,Dürüstlər Məscidi
+lxc,q00,u,Şərəf Məscidi
+str,r5b,u,Şeyx Səfi Məscidi \ Yengicə
+om4,d9c,u,Hacı Məscidi
+nev,eiv,u,Ağ Məscid
+oiu,il1,u,Xalq Məscidi
+j0t,j5x,u,Seyran Məscidi
+j5h,q34,u,Zəhmətkeş Məscidi
+f5i,ukv,u,Cümə Məscidi
+dwv,tld,u,Hacı İsaq Məscidi
+gg9,xnp,u,Sahib Əzzaman Məscidi
+fpr,zzk,u,İmam Rza Məscidi
+g4r,127p,u,Xan Məscidi
+abr,6bs,u,Hacı Bədəl Məscidi
+bix,iq7,u,Təzə Məscid
+bqs,ifg,u,
+bxm,hou,u,İnam Məscidi
+bju,f5r,u,Əhli-Beyt Aşiqləri Məscidi
+btb,bmk,u,İmam Hüseyn Məscidi
+8ak,r8p,u,Oruc Məscidi
+4tl,qnc,u,Zaman Məscid
+997,jvy,u,Avaz Məscidi
+5xc,d8v,u,Məscid
+a97,f3x,u,Şükran Məscidi
+3kq,v58,u,İmam Əli Məscidi
+42n,sf8,u,Güllü Məscid
+38p,ibi,u,Pakizə Məscidi
+26o,jeg,u,Həzrəti Süleyman Məscidi
+1za,erx,u,Rəstəcə Məscidi
+179,mop,u,İmam Rza Məscidi
+27p,n1o,u,Aran Məscidi
+or,ubm,u,İmam Rza Məscidi
+426,10fx,u,Sabiyə Məscidi 1900-cu il
+1199,84j,u,Şan Məscidi
+f7e,r0,u,Əhli-Beyt Məscidi
+d62,6sn,u,Musa Peyğəmbər Məscidi
+bix,18q,u,Sevinclilər Məscidi
+cie,256,u,Kəramət Məscidi
+ab4,1gg,u,Vətəndaş Məscidi
+ajl,py,u,İmam Əli Məscidi
+8st,4ru,u,Şəms Məscidi
+7qw,415,u,Ağ Məscid
+5y9,3ct,u,Nuh Peyğəmbər Məscidi
+5nu,1ck,u,Məhəmməd Peyğəmbər Məscidi
+2rh,2ao,u,Əhli-Beyt Məscidi 1770-ci il
+458,arj,u,İmam Zaman Ağa Məscidi
+170,5op,u,Hacı Ağamirzə Məscidi
+9bd,b8,u,Rüxsar Məscidi

@@ -1,0 +1,19 @@
+ww1,x92,s,Muslim Prayer Room
+otp,ypi,m,Masjid Al-Birr
+xhe,2wt,u,Al-Majid Centre
+ir1,vqd,s,Islamic Prayer Room
+epv,j7m,m,Mubarak Mosque
+epa,j6g,m,Masroor Hall
+z9c,bc,m,Abu Bakr Masjid
+owb,z55,m,Shah Jahan Mosque
+q18,ire,m,Camberley Mosque
+zaf,17h,u,ShahJalaal Islamic Centre
+z0b,40h,u,Reading Islamic Centre
+z3q,4wi,m,Aisha Masjid & Islamic Centre
+1159,s8r,m,Medina Mosque
+yl3,3om,m,Jamme Masjid Reading
+z0t,3ws,u,Jamiat Ahl-alHadith
+ywn,2rs,m,Jamia Masjid Ghousia Reading Islamic Centre
+1271,zck,m,Faizan-e-Madinah
+iw3,iia,u,Harland Hall
+z1e,1f0,m,Central Jamme Masjid (Reading)

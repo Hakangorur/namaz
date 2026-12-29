@@ -1,0 +1,175 @@
+44q,fz3,m,Nili Masjid
+3kq,noe,m,mosque
+735,gxv,u,
+bly,ihp,m,Sunehri Masjid
+h4d,d4u,u,
+9k2,mi1,u,
+hlq,dai,u,
+i3h,cyb,m,Sulemani Masjid
+hg2,dj8,u,
+hl2,dm2,u,
+hlt,dm9,u,
+h1m,d2t,u,
+h1n,d60,m,Madina Masjid
+hnz,ddn,m,
+ikf,ck5,u,
+9a0,m1s,m,Fatami Masjid
+cbp,7c1,u,
+4vf,m8d,m,Chappar Wali Masjid
+4jt,kye,m,Masjid e Zakir Bagh ذاکر باغ مسجد
+csd,g2l,u,
+7j2,aum,m,Hazrat Sayyed Gayasuddin Chishta Rahemtullah Alleh
+1yy,ede,m,Mughal Mosque
+90j,1dc,u,
+blk,he0,m,Masjid Badal Beig
+73i,iqo,m,Markazi Masjid
+gew,ddb,m,Mosque
+b5i,hr0,m,Masjid Beri Wali
+98r,hiq,m,Masjid Kasturba Gandhi Marg
+a2r,gjh,m,Masjid Irvin Road
+f3a,gzt,m,Akhil Hind Tanzeem Aimma-e-Masjid
+6s3,ikl,m,Lal Masjid Madrasa Habib
+bna,ht3,u,
+bp3,vww,u,
+cfs,gaz,m,Masjid Sheikh Gama Wali
+c97,hx6,m,Small Mosque
+3rt,mjh,m,Anusia Mosque
+3ub,mnb,m,Kahinoor Mosque
+3t2,mjn,m,Vsmania Mosque
+bae,gm9,m,Firoz Shah's Mosque
+dk2,f90,m,Shah Wajid Mosque
+2y8,f8h,u,
+4tp,ltd,m,Jamia Masjid
+1tp,en0,m,Masjid Haji Ali Jaan
+sa3,lp1,m,Badi Masjid
+fnt,7hv,m,Mosque
+72t,is2,m,Alami Markaz Banglewali masjid
+30q,gw8,m,Firoz Manaz Mosque
+e26,pjh,u,
+afm,h2m,u,
+9hn,ghw,u,
+pa,duu,m,Masjid Dibya Wali
+168,hgw,m,
+78o,iqw,u,
+bqj,7fl,u,
+3u0,ndg,m,Jama Masjid Shajeen Bagh
+abo,gul,m,Moti Masjid
+3o,n87,u,
+8gp,mhq,u,
+2a7,jhm,m,Madni Masjid and Dargah
+4fv,d55,u,Munir khan tomb
+7gf,mw1,u,Tomb
+b8a,hup,m,Amrood wali Masjid
+b6n,hwn,m,Shrine of Turkman Bayabani Masjid
+b9b,hxs,m,Anjuman Masjid
+bhm,hxi,m,Chatta Sheikh Manglo Masjid
+bj1,hx2,m,Lal Masjid
+bcd,id4,m,Masjid Saguwa Wali
+bby,ihu,m,Masjid Dai Wali
+6nm,j95,m,Noor Masjid
+6c7,j1l,m,Shahi Masjid
+ax2,ijr,m,Masjid Nabi Baqsh
+bv4,fv8,u,Idgah
+1l7,e12,u,
+1k9,dxf,u,
+6u3,jjl,m,Hazrat Nizamuddin Railway Station Masjid
+b71,hsu,m,Hauz Wali Masjid
+c38,h6f,m,Fatehpuri Masjid
+b9i,h5y,m,
+4ts,ltg,u,
+bml,i0j,m,Jama Masjid|المسجد الجامع
+8al,ihg,u,
+71i,is5,u,Urs Mahal
+71u,inn,m,Jamaat Khana Masjid
+54i,mai,m,Khaliullah Masjid
+582,lw5,m,Nooh Masjid
+559,lt2,m,Rahmani Masjid
+541,m09,m,Jamia Masjid Batla House
+56y,m5s,m,Masjid Shadab
+579,lnj,m,Jama Masjid - Zakir Nagar
+a47,l06,m,Ek Minar Masjid
+ay0,faf,m,Fariha Jame Mosque
+hia,d9l,m,Kushal Road Mosque
+h1k,d5s,m,
+ijm,cj8,m,Abubakr Jama Masjid
+exe,p96,u,
+jp1,clr,m,Masjid Hazrat Nizamuddin Auliya
+jir,clb,u,
+h6w,ddw,u,
+iza,cf0,m,Noori Masjid
+jcz,d06,u,
+i4c,d7v,u,
+hkz,d6b,m,
+hja,d87,m,
+hl8,d6h,u,
+i1p,c4u,u,
+9hm,mcs,m,Mohammadi Masjid
+9kd,mgb,u,
+8m9,mdj,m,Shahi Masjid
+9wx,iof,u,Jamiat Ulama-i-Hind
+bfi,y9i,u,
+6xo,6lh,m,Mosque
+7de,9d0,m,Jama Masjid
+cll,fxv,m,Masjid Jungle Wali
+9hj,mmx,m,Masjid Alfatah
+2ks,akp,u,Sultan Garhi Tomb
+6ul,96v,m,
+3bv,ken,m,Jama Masjid Giri Nagar
+c8a,h8b,u,
+g20,edi,m,
+ax3,fpx,m,
+axm,fph,m,
+drn,ngs,m,
+7is,9ep,u,
+3sh,gbu,m,Siri Fort Masjid
+bdv,hdn,m,Masjid Ahle Hadees
+95s,g7r,m,Jama Masjid, New Delhi
+2e4,gir,m,Jahanpanah Masjid
+akj,gtx,m,Masjid Abdul Ghani
+abd,gpn,m,Masjid Abdus Salam
+f3a,gzt,m,
+ayd,gys,m,
+45g,dvm,u,
+kui,edu,m,Masjid
+ui,dpt,m,Son Burj
+6xu,irv,m,Kali Masjid
+c3p,ire,m,Moti Masjid
+4tu,gtg,m,Moth Ki Masjid
+f1f,yra,m,Masjid
+92z,41x,u,
+bz0,fym,m,Takiya Masjid
+cd9,fwx,u,
+cbx,fxk,u,
+c1i,hw6,m,Shahi Sunehri Masjid
+baq,iwl,u,
+31w,gqd,m,Kali Masjid
+308,gjf,u,
+24a,gne,m,Jama Masjid
+c3o,hi2,m,Masjid Shahi Bagh Wali
+101,itc,m,مسجد بیت الہادی||Masjid Baitul Hadi
+ax7,fot,m,
+4mr,5j4,u,
+1hb,dwj,m,Moti Masjid
+a2r,gjf,m,
+3m6,ndt,m,Tayyab Masjid
+77o,p86,m,Jama Masjid Sector 8 noida
+htc,cmj,u,
+158,e99,m,Madhi Masjid
+81r,ibp,m,Kaka Nagar Mosque
+8gs,iw2,m,Qila-i-Khuna Mosque
+5bx,m37,m,Hari Masjid
+c38,h6f,m,Fatehpuri Masjid|مسجد فتحبوري
+6y2,ckt,m,Shahi Masjid
+f6l,orb,m,
+8k4,7ta,m,Masjid A Madrasa
+d9h,cxn,u,
+d7w,cuj,u,
+hjb,d8u,u,
+aye,hw6,m,Faiz Elahi Mosque
+1wq,eaa,m,Quwwatul Islam Masjid|مسجد قوة الإسلام|Quwwat-ul-Islam Mosque
+bhi,hfo,m,Oonchi Masjid
+1i2,efz,m,Jamali Kamali Mosque
+bjz,hfx,m,Masjid Mubarak Begum
+bfi,id4,m,Shah Jahani Masjid Pataudi House
+221,dmz,u,Mehrauli Shahi Eidgah
+afm,iy4,m,Jami Masjid

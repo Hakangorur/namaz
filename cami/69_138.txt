@@ -1,0 +1,357 @@
+2va,8pd,m,AbulfazlAbas Mosque
+1wa,86h,u,
+1pe,84z,u,
+2hz,8zo,m,مسجد دانشگاه پلی تکنینک
+2rw,9hj,m,KPU Teachers Mosque
+e8,8o9,u,Emam Riza
+9m,79k,m,Rasol Akram Mosque
+bh,82a,m,مسجد الزهرا
+eh,8i9,u,Emam Hasan Mujtaba
+2xj,86b,m,Jaghoriha Mosque
+6x,6uw,u,Hazrat Bilal
+64,75b,u,Omer Faroq
+1xi,96a,u,Madina
+30j,8n7,u,
+2kk,847,u,Zainab Kobra
+32c,82j,u,
+2da,8zo,u,
+yf,ara,u,
+t3,5j5,u,
+1ze,5m6,u,Qayim Al Mohammmad
+1m6,3i4,u,
+rx,389,u,Ahli Bait
+un,deq,u,Jafaria Chindawol
+20a,7ve,u,
+28o,88g,u,
+2b2,8pm,u,Takya Khana omemi Afshar
+4,65t,u,
+af,68d,u,
+45,69v,u,
+uz,drk,u,
+10l,pr,u,
+zf,dfq,u,
+rg,da9,u,
+u7,d5a,u,حسینیه مهدیه چنداول||Mahdia Chindawol
+mh,cdh,m,مسجد سلمان فارسی||Salman Farsi
+2w3,c06,u,د امام ابو حنیفه رح جومات
+9pu,lkm,u,
+9qs,ldt,u,
+auc,gki,u,
+bfa,gew,u,
+bew,gjt,u,
+bhz,gbp,u,
+dlr,ekk,u,
+e40,cnf,u,
+dys,c35,u,
+cfc,5sb,u,
+d9r,3cb,u,
+3h,p09,m,د قبا مسجد
+up,dy1,u,||Baba-e Khudi
+2td,7xp,u,
+30k,doh,m,مسجد سردار مدینه||Masjid Jami Sardar Madinah
+37a,9iv,m,Masjid Jami Abdullah bin Masood
+2fu,8nc,u,
+3de,c55,u,
+39n,bxw,u,
+2gt,bxe,u,
+471,g72,u,
+3z0,gq7,u,
+43t,b9u,u,جومات خانه اسماعيليه||Jomat Khana-e- Ismailia
+3ye,bea,u,
+j2,9j6,u,
+11v,bcq,m,||Muhammadya masjid
+526,by1,u,
+5rz,bne,u,
+5ia,bdv,m,||Sarwar Kinat Mosque
+5ng,av2,u,
+2jn,b4r,u,
+3v8,bik,u,
+4y5,brh,u,
+3se,czr,m,||Hussainia Mosque
+6b4,ble,u,
+6ry,bes,u,
+71y,bij,u,
+690,ayw,u,
+6cd,a0t,u,
+62v,9xg,u,
+6kx,9em,u,
+78n,94s,u,
+87l,5oh,u,
+8ez,57w,u,
+7m7,a35,u,
+7jz,9qv,u,
+77x,9l4,u,
+6tq,95t,u,
+6tn,913,u,
+69q,92s,u,
+4sw,86s,u,
+3pz,c25,m,||Masjid Jama
+2cd,g7g,u,
+1au,50o,u,نبوی جومات
+7zn,hxy,u,
+bb4,lf6,u,
+2zd,os5,u,
+1m,k75,u,
+7tp,hro,u,
+7oe,ibm,u,
+7v7,i9p,u,
+7v1,ioq,u,
+7rf,iwr,u,
+7l5,jdn,u,
+83h,h9m,u,
+86n,gvm,u,
+851,h2w,u,
+7vk,h66,u,
+7zc,ghm,u,
+81o,fxh,u,
+1ol,pz2,u,
+6ps,69f,m,مسجد شاه مردان||Shah Mardan Mosque
+iur,9cu,u,
+6r0,5v9,u,
+7h2,6a7,u,
+74r,5zr,u,
+mzl,bl3,u,
+ni8,bqf,u,
+5dt,973,m,||مسجد امام اعظم ابو حنیفه
+3ix,a1u,u,
+3eq,abn,u,
+6tx,647,m,||مسجد حضرت نوح
+72t,66w,u,
+6vs,6ad,m,||مسجد خیرالناس
+fx,pqm,u,
+10q,oin,u,
+15e,nie,u,
+qn,nsq,u,
+6z,fgs,u,
+2n6,9u0,u,
+2co,5po,u,
+125l,htk,u,
+wob,cwb,u,
+m5u,bkw,u,
+sjk,dfe,u,
+6se,6jg,m,مسجد خلفای راشدین||Kholafa-ye Rashedin Mosque
+6hi,c2u,m,Ismael Zabiullah Jame Mosque
+4hd,so7,u,
+3tt,k5i,u,
+66w,69t,u,
+5ek,8hp,u,
+5ed,8ik,u,
+10s,gtg,u,
+rk,hab,u,
+4s5,8jz,u,
+4qt,8s2,u,
+4vt,909,u,
+td,9l7,u,
+wsv,kvz,m,speen masjid
+1wb,gxm,u,
+3c1,cgq,m,مسجد جامع حاجی محمد داد
+4rf,tja,u,
+2wd,dfw,m,مسجد جامع شیرپور
+2wy,kk1,u,
+4y3,cuh,u,
+1p1,avf,u,Imam Hadi
+i04,9r9,u,
+1ic,dbn,u,
+yp,cjs,u,
+1sa,deg,m,مسجد جامع باغبان باشی
+36y,mrm,u,
+2pj,cre,m,مسجد ابوذر غفاری||Abuzar Qaffari Mosque
+117q,hcg,u,
+10ug,f9i,u,
+116s,ep5,u,
+g3,aal,u,
+3fo,dn3,m,مسجد جامع قلعه موسی
+3rq,dnl,m,مسجد یادگار||Yadgar masjid
+ts,e4d,m,مسجد جامع صاحب سید مهدی علیه رحمه
+h2m,83p,m,مسجد جامع سردار مدینه
+a97,638,u,
+jjm,9dw,u,
+oee,71r,u,
+9a2,617,u,
+2xb,cj7,u,
+3ho,c5x,u,
+bug,hdg,u,
+r4f,emr,m,مسجد جامع کاریز||Kariz Mosque
+1k6,h6e,u,
+1m4,gsc,u,
+1nk,d3p,m,مسجد جامع حاجی میرزا جانی
+cp,4ls,m,مسجد جامع امام حسین(ع)||Emam Hussain Mosque
+1ju,8ht,m,Quete Mosque
+q7x,dw6,m,
+r4f,emu,m,
+17,6eu,u,Hazrat Balal
+7c,6z2,u,Quran Atrat
+ev,2q5,m,Al Zahra Mosque
+pu,31o,m,Khatamul Mursalin mosque
+y0,3ft,m,Khulafai Rashidin Mosque
+88,2vf,m,
+qs,dhk,m,
+3ad,g8f,u,
+23i,6q4,m,
+3ay,dwj,m,مسجد الاقصی شریف
+6xk,8mz,u,
+wob,cwe,m,
+bu,bdy,u,Madrasa Khatamunabiyen
+1kp,g0i,u,
+14i,ewg,u,
+2pn,fi2,u,
+1zj,d1c,u,
+1vf,d4n,m,مسجد ولایت
+1d6,eo1,m,مسجد عیدگاه||Eid Gah
+179,dxh,m,پل خشتی جامع جومات||Puli Khishti Jamia Masjid
+1ac,d1w,m,مسجد حضرت نبوی||Hazrati Nabavi
+lh,fdo,u,Aashuqan Aaerfan
+1lh,dg6,m,د حاجي عبدرحمان جامع جومات||Abdul Rahman Mosque
+30u,f6h,m,||3rd Macrorayan Mosque
+1hi,azl,m,مسجدجامع عرفان
+2oi,aoy,m,مسجد حضرت نعمان ابن ثالث
+6k2,5no,u,
+md,50z,m,(مسجد امام مهدی (ع||Imam Mahdi Mosque
+4ls,eo6,u,
+13h,nxh,u,
+62j,jba,u,
+12c4,crf,m,||مسجد
+2qn,e2d,m,Wazir Akbar Khan Mosque
+2k6,32o,u,
+7lo,k0f,u,
+62t,jbz,u,
+84w,ik1,u,
+dhc,fx7,u,
+b8p,id7,u,
+af9,th9,u,
+bcu,spq,u,
+dv3,s1q,u,
+ugs,ls8,u,
+kl,fd0,u,
+1rg,eqx,m,مسجد جامع شرقی شش درک
+1tx,efx,u,
+xz,db6,u,Takya Khana Chindawol
+u3,e4j,u,
+17,ffv,u,
+8i,f49,u,
+9h,fr1,u,
+fl,fva,u,
+gu,g4i,u,
+2cw,9i1,m,
+2n0,9tp,u,
+1an,du9,u,
+1v0,hwm,u,
+1rn,i0p,u,
+3dd,nnw,m,
+1ad,44g,m,مسجدمحمدمصطفی(ص)
+473,chn,m,Masjid Rasool Akram
+9z,k5c,u,
+hw,91j,u,
+3lo,hph,u,
+4nn,dje,u,
+61f,fth,m,مسجد
+6m0,fvo,u,
+6nw,fof,u,
+34a,eip,u,
+32c,dy3,u,
+77s,b9h,u,
+6lk,ac1,u,
+6nl,apo,u,
+2f8,8lt,m,
+2wf,dfy,m,
+624,77k,m,مسجد عبد الواحد شهید
+63g,71v,u,
+5yd,6ac,u,
+6xn,6zq,u,
+50f,bez,m,مسجد جامع حضرت خضر||Labe Jar Mosque
+xhs,ic6,u,
+3d4,bg0,m,مسجد حضرت زکریا
+4br,c69,m,Masjid
+3eu,f9p,u,
+2f1,jgz,u,
+382,dij,u,
+11t7,bx0,u,
+3c3,cof,m,مسجد شریف حضرت یعقوب||Yaghoob Mosque
+11m6,c30,u,
+2wk,ba4,m,مسجد جامع الحاج غلام دستگیر بره‌کی
+1ik,9gp,m,مسجد جامع سنگ کش‌ها
+35b,cty,m,مسجد شریف جامع میر عبدالکریم آغا صحه دوم شیرپور
+37v,d5e,u,
+nmd,4m2,u,
+3iw,ct3,m,Qalai Fatullah 4th Street Masjid
+20u,7i4,m,مسجد امام اعظم||Imam Azam Masjid
+jbo,9v7,u,
+iqb,beh,u,
+893,67w,u,
+lm,9sc,u,
+k,b2c,m,مسجد جامع خواجه ملا
+2mh,bni,m,مسجد جامع حضرت نوع
+3h5,i80,m,
+3nq,c3o,m,
+3vb,bim,m,
+3lm,bbw,m,مسجد موسی کلیم الله
+3ly,bc9,u,مدرسه موسی کلیم الله
+3u5,bri,m,
+10sq,cn4,u,
+5k4,7zq,m,
+cea,60h,m,
+4y8,bri,m,
+kn4,c77,u,
+5s1,bnl,m,
+5rf,bv6,m,
+117q,hcf,u,
+10uj,f9i,u,
+116r,ep4,u,
+11x1,gip,u,
+17o,d8d,m,مسجد شاه دو شمشیر||Shah-i du Shamshira
+171,a0p,m,Kabul Universiy Mosque
+1bm,9pe,m,مسجد جامع سید جمال‌الدین افغانی
+3h9,9vt,u,
+3bj,a54,u,
+8r,3dj,m,masjidi Qamar Bani Hashim
+9ei,6d8,u,
+5y6,93x,m,
+77x,9l4,u,
+8lj,6lx,m,مسجدجامع شهرک طلایی
+6dt,9ny,u,
+5sg,cqm,m,
+6ex,91l,u,
+4cw,cfs,u,
+84b,5eb,u,
+7vo,b1u,u,
+757,9yg,u,
+6td,9i4,u,
+7jo,av8,u,
+7ae,a81,u,
+7eb,9st,u,
+7pd,9ab,u,
+6iy,8gc,u,
+3hk,9l8,u,
+5qh,8bc,u,
+6ww,92w,u,
+s6,dkg,m,
+1na,94r,u,
+3ix,a1u,u,
+1a8,d1j,m,
+6ls,97n,u,
+2sd,d05,m,Masjid Haji Yaqub
+2xl,cor,m,
+d9,upy,u,
+z,q76,u,
+1x3,fdj,u,
+3h,rb6,u,
+4by,mz6,m,
+de,mw3,m,Abu Darda
+1gp,s9x,u,
+1k5,h6d,u,
+1m3,gsc,u,
+12s,sov,u,
+wc,tam,u,
+1m8,r0b,m,
+w5,k24,m,مسجد جامع ابراهیم خلیل الله
+1zt,ge9,u,
+1zo,geb,u,
+6o,4ht,m,مسجد جامع طفلان حضرت مسلم||Teflan Muslim Mosque
+5m6,glj,u,
+mc1,214,u,
+n0p,58k,u,
+pa8,507,u,
+10oc,nnv,u,
+10ot,nvq,u,
+10qr,o0p,m,
+11bx,ppk,m,

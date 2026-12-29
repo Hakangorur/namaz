@@ -1,0 +1,7 @@
+ipn,8my,m,Suomen islamilainen Diyanet Yhdyskunta مسجد|مسجد
+fqi,967,m,Mosque - Masjid
+g92,61f,m,Darul Aman Masjid & Islamic Center
+i0n,9rw,u,Resalat islamilainen yhdyskunta ry
+ghc,675,u,Muslimien rukoushuone
+10gx,7sm,m,Islamilainen rukoushuone
+uu3,8g6,m,Kerava Mosque

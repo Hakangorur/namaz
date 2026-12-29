@@ -1,0 +1,172 @@
+b4u,vxd,u,
+fyx,lxn,u,
+ph,g0q,m,Мечеть с. Чишки
+337,gaf,m,Мечеть с. Лаха-Варанды
+pdr,gwy,m,Мечеть поселка Маас
+pl7,gbw,u,
+oz7,cem,u,
+ljs,p01,u,
+n0a,g93,u,
+mig,ig0,u,
+p4w,hql,u,
+lv0,t38,u,
+9ye,i9o,u,
+59v,4hz,u,Рузбан маьждиг
+62s,84o,u,Докх маьждиг
+olo,hu5,m,мечеть
+8hr,11xq,m,Центральная мечеть
+4z6,4cx,u,
+oii,eyq,m,Мечеть «Сердце Чечни»|مسجد قلب الشيشان|The Heart of Chechnya Mosque
+oby,d41,u,
+qdd,fme,m,Мечеть
+pr2,btc,m,Мечеть
+cnp,a4e,u,Агаев Вахин цIарах маьждиг
+mjm,ig7,m,
+oj4,eyy,m,Мечеть «Сердце Чечни»|مسجد أحمد قديروف|The Heart of Chechnya Mosque
+oek,1258,u,
+p8i,ebo,m,Беркат
+9iz,3ge,u,
+9i3,83c,u,
+c7q,44n,u,МартантIер хуьжар
+sua,77w,m,
+rue,yfm,u,
+ts8,7nc,u,
+n51,i1m,m,Мечеть им. Изнаура Несерхоева
+p4x,hqk,m,
+mo0,hfy,m,Мечеть
+op3,go2,u,
+js5,k82,u,
+j4b,vv8,u,Мескер-Эвлар доккха маьждиг
+yii,1103,m,
+512,bhy,u,
+4ri,8nr,u,
+cnl,a4c,m,
+l8e,g8k,m,Мечеть Суьлкер
+ltn,h5a,u,
+ymv,m6w,u,
+n0a,g94,m,
+ljs,p00,m,
+lv0,t38,m,
+fhm,mt1,m,
+62s,84n,m,
+6vb,7hx,u,
+4vx,58a,u,Лакхар маьждиг
+59u,4i1,u,
+5pa,4o9,u,
+4en,3u0,u,
+5q7,wd,u,Докх маьждиг
+5cb,w9,u,Рузбан маьждиг
+exs,wqf,u,Чух-Барзера маьждиг
+e77,wlx,u,Майданера маьждиг
+er2,weg,u,
+e6e,xgi,u,
+dec,w1r,u,Гуо болчер маьждиг
+dzj,wo0,u,
+ead,w7l,m,
+ea5,vfd,u,
+eqd,vos,u,
+ez7,vkg,u,
+ehv,w00,u,
+7tx,4ub,u,
+95v,4du,u,
+an6,4g7,u,7-гlа школ уллер маьждиг
+clf,469,u,Керла-Юкъера маьждиг
+8xd,45q,u,
+8js,36n,u,ТугIичура маьждиг
+8d0,3h1,u,
+92p,2si,u,
+89x,2wk,u,
+7q0,3l2,u,
+9xp,2rl,u,
+9wk,2do,u,
+97x,3yd,u,
+95z,4vd,u,
+7i3,4ki,u,
+920,3lm,u,Эльдарханов урамер маьждиг
+8q6,3q8,u,
+87s,45v,u,Титов урамер лакхар маьждиг
+8lk,402,u,
+7w0,3pk,u,ТIай уллер маьждиг
+7yv,378,u,Баталов урамер маьждиг
+79c,3jy,u,
+9t9,3pb,u,Майданер маьждиг
+a0p,42p,u,
+9yx,3qq,u,
+9gr,4zd,u,Марнан-Йоцу-Юртар маьждиг
+a99,3ux,u,
+ajs,3lq,u,
+awh,476,u,
+9aq,22d,u,ЙиолгIа школ йолчера маьждиг
+9f3,u7,u,
+ab3,2vm,u,Жим базарар маьждиг
+a36,222,u,Довха маьждиг
+ad9,20f,u,
+sdg,ghc,m,
+ang,1ci,u,
+ar5,1u6,u,Можа маьждиг
+b10,2c8,u,
+btn,2d3,u,
+b49,25g,u,
+ayl,1yv,u,
+bbi,1x8,u,Пешхой-Юкъер маьждиг
+ayb,19o,u,Тужаевер туька уллер маьждиг
+aex,3aa,u,Идрисов урамер маьждиг
+aon,3ek,u,
+aoz,37e,u,Хьаки маьждиг
+b36,3ge,u,
+bbq,31b,u,
+az9,31p,u,
+ccv,3xm,u,
+bjq,3az,u,
+gyv,4ul,m,Мечеть им. Арсанукаева Могомед-Бешира хаджи
+mj3,h3l,u,
+ka9,bvs,u,
+bai,uyh,u,
+ejb,pba,m,Центральная Мечеть
+prf,e2o,u,
+ezk,j24,u,
+fjh,pq0,u,
+mob,dxl,u,
+lst,dtm,u,
+ei1,wkk,u,
+e64,w6r,u,Хьалхалер рузбан маьждиг
+mjz,seu,m,Мечеть имени Аймани-Хаджи Кадыровой
+l8v,czo,m,Центральная мечеть
+qu2,ekk,u,
+ohi,e5h,m,Мечеть имени Шейха Дени Арсанова
+cm1,9dk,m,Старая Мечеть
+m4e,fnk,u,
+qmx,asm,u,
+90d,ir3,m,Мечеть
+tmw,ff9,u,
+oom,ftk,m,Мечеть имени Хамзата бин Абдул-Мутталиба||Hamzat Bin Abdul-Muttalib Mosque
+osr,fhu,u,
+ly3,gme,u,
+q0l,emn,u,
+oz6,ceo,m,
+jvl,cn2,u,
+tht,20a,u,
+mc5,tg8,u,
+ln0,ta0,m,
+mty,tw9,m,
+52g,bnn,m,Джума-мечеть с. Алхазурово
+hop,59q,m,Мечеть
+i3u,5ee,m,Мечеть
+h28,4qz,m,Мечеть
+hzy,5ys,u,
+hxn,571,m,Мечеть
+oun,i14,u,
+pyz,iff,m,Мечеть
+pw9,il6,u,
+a02,4h8,u,
+4z3,4cx,m,
+h6g,hty,u,
+osh,11ye,u,
+9fu,40r,u,
+947,30y,u,
+9dt,2jz,u,
+9l1,2fu,u,
+8x5,2yx,u,Мартанйистер маьждиг
+o4u,hza,m,
+o6w,i0r,m,
+c3j,v71,m,Мохьмад Пайхмаран(с.I.с.) цIарах маьждиг / Мечеть пророка Мухаммеда

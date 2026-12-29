@@ -1,0 +1,14 @@
+ixf,1rp,m,Jamiya Masjid
+7ji,rxv,m,Muhiyuddeen Juma Masjid
+7jc,jc,m,Jamiya Masjid
+6dg,2d7,m,Mahammadiya Masjid Mariyadi
+5ui,1ed,m,Badriya Jumma Masjid (sunni)
+5sw,nu,m,Khilla Sunni Jamia Masjid Kotebagilu
+5nz,nt,u,Chamansha Darga
+5bh,qwi,m,Hayatul Islam Mosque
+4wo,ga,m,Masjid Ayesha Salafi
+4hh,x4p,m,Muhyiddeen Juma Masjid
+4dk,oz0,m,Juma Masjid
+3kw,60g,m,MJM Jama Masjid
+152,atr,m,Venuru Jumma Masjid
+de,ok6,m,Arafa Jamia Masjid Atthaje

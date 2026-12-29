@@ -1,0 +1,16 @@
+9h7,12k2,m,Xo'ja Orif ar Revgariy Mohitobon jom`e masjidi|مسجد خوجة عارف الرفاعري ماهيتابان|Cathedral mosque of Khoja Arif ar Revgari Mahitaban
+7ip,nvh,m,Abduzohir jom`e masjidi|جامع الكاتدرائية عبد الظهير|Cathedral mosque Abduzokhir
+2j1,ufk,m,Chiriqchi jom`e masjidi||Cathedral mosque Chirikchi
+26s,tx0,m,Xo'ja Beshik jom`e masjidi|مسجد خوجة بشيك الكاتدرائية|Cathedral mosque of Khoja Beshik
+1l5,pcb,m,Xo'ja Peshku qishlog'i|هودج كاتدرائية البيدق|Cathedral mosque "Khoja Peshkoo"
+6vf,lwu,m,Xo'ja Rushnoi jom`e masjidi|مسجد كاتدرائية خوجا روشنوي|Cathedral Mosque of Khoja Rushnoy
+846,o4i,m,Halim Polvon jom`e masjidi|جامع الكاتدرائية حليم بولفون|Cathedral Mosque Halim Polvon
+4yz,11nc,m,Xo'ja Maxmud Anjir Faxnaviy jom'e masjidi|جامع الكاتدرائية خوجة محمود انظير فجناوي|Cathedral mosque Khuja Mahmoud Anzhir Fagnaviy
+aho,tob,m,Iskogare jom`e masjidi|مسجد الكاتدرائية اسكاجارا|Cathedral Mosque Iskagara
+7jq,1112,m,Shayxi Darvesh jom`e masjidi|مسجد كاتدرائية الشيخ دارفيس|Sheikh Darves Cathedral Mosque
+9lp,wo4,m,Xo'ja Sharofiddin jom`e masjidi|مسجد خوجة شاروف الدين|Cathedral mosque of Khoja Sharofiddin
+1dg,ecq,m,Shayx Umar ibn Ahmad Al-Qoqishtuvoniy jom`e masjidi|جامع الكاتدرائية الشيخ عمر بن احمد الكشتيفوني|Cathedral mosque Sheikh Umar ibn Ahmad al-Kokishtivoni
+3sv,taj,m,Malishoyak jom`e masjidi||Cathedral mosque Malishoyak
+dkv,ypm,m,Qori Fazliddin jom`e masjidi|جامع الكاتدرائية مسجد الفضل الدين|Cathedral mosque Corey Fazliddin
+9fb,12k9,u,Xoja Muhammad Orif Ar-Revgariy
+4n6,jjd,m,Boboarab jom`e masjidi|كاتدرائية جامع بوبو العرب|Cathedral mosque Boboarab

@@ -1,0 +1,3 @@
+fvo,i3v,m,Mithi Mosque
+fup,i6v,m,Madinah Masjid
+fvd,i9c,m,Masjid

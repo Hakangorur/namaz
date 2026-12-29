@@ -1,0 +1,103 @@
+jhw,j5c,u,
+lds,ihb,m,مسجد بن العثيمين
+k27,f9i,m,مسجد السيدة خديجة رضي الله عنها
+j74,ika,m,مسجد
+lr6,igr,m,مسجد طيبة
+k6g,g0o,m,مسجد اسامة بن زيد
+l5w,lps,m,مسجد السيدة زينب
+k2b,flv,m,مسجد عكاشة ابن محصن||Aukashaa
+p35,if9,m,مسجد
+oq0,ics,m,مسجد شارع 19
+o0m,i5n,m,مسجد باب الريان
+id6,had,m,مسجد خباب بن الارت
+ism,ghd,m,مسجد
+ite,ft8,m,مسجد
+ih1,gov,m,مسجد قباء
+jfp,gzb,m,مسجد الفتح
+j63,h2k,m,مسجد جبل الرحمة
+jcg,hbu,m,مسجد تبوك
+iyx,h1m,m,مسجد بوجفول
+ivd,hcw,m,مسجد جبل عرفات
+jxw,h2g,m,مسجد النور
+k0g,h8e,m,مسجد التنعيم العتيق
+kgs,h46,m,مسجد الاسراء
+kqk,hk0,m,مسجد القدس
+kd4,i89,m,منارة مسجد التنعيم لتحفيظ القران الكريم
+jt1,it6,m,مسجد الشهداء
+kjf,hqp,m,مسجد غزوة بدر الكبرى
+k5o,h8n,m,جامع مصراتة
+kuh,jmn,m,مسجد
+l66,kbk,m,مسجد طلحة
+kj1,hj6,m,مسجد أم القرى
+k2h,j6k,m,مسجد ابي دجانة||Masjid Abu Dujana
+ksw,ihg,m,مسجد
+k7f,j2p,m,مسجد رويفع الأنصاري
+lk5,ggm,m,مسجد رياض الصالحين
+lpd,grr,m,مسجد شهداء أجدابيا
+krd,ijk,m,مسجد الزبير بن العوام
+iyy,h1n,m,مسجد غزوة الخندق
+lx3,hna,m,مسجد
+bzf,pdh,m,مسجد خديجة بنت خويلد
+yw6,9en,m,مسجد|مسجد البلاد|MOSQUE
+jst,hui,m,مسجد الجهاد
+k13,hxh,m,مسجد ذات الرقاع
+ik8,ga8,m,مسجد البنيان
+k3y,jqq,m,مسجد ابوهريرة||Abu hurira
+kea,i9r,m,مسجد التنعيم
+j00,hyr,m,مسجد نور الرحمن
+iwr,i7h,m,مسجد السلام
+jy1,gla,m,مسجد باب الريان
+jxq,hld,m,مسجد الالباني
+k8k,hax,m,مسجد زاوية بن عيسى||Azauih
+jvm,fy2,m,مسجد الحسن والحسين
+jpo,j5x,m,مسجد الأمام مسلم
+kar,fpb,m,مسجد الأمام الحسن البصري
+k87,hpp,m,مسجد الكرامة
+k64,hkb,m,مسجد الكرامة|محمود الفاخري
+jjn,fee,m,مسجد ابن تيمية رحمه الله
+ybh,acp,m,مسجد||Mosque
+dto,ae2,u,
+k07,j3f,m,مسجد الشيخ بن باز رحمه الله
+xws,a2k,m,مسجد باب الرحمة
+jg3,fyt,u,
+j1u,g6t,u,
+ixn,fdq,u,
+m68,gy6,m,مسجد الأنبياء
+iu6,3qn,u,
+wz0,co9,u,
+zo7,bl1,u,
+ldw,ihb,u,
+lr5,igr,u,
+k6c,iis,u,
+kqv,gkz,u,
+kip,g8y,u,
+iye,gqw,m,مسجد عثمان(البيت المعمور
+ilh,h2p,m,مسجد|مسجد الفرقان
+i0w,hcw,m,مسجد الشروق
+k54,iqe,m,مسجد خالد بن الوليد
+mps,hrn,m,مسجد
+l8e,hi0,m,مسجد الفلوجة
+kh2,h3w,m,جامع الإسراء
+jxu,h2b,m,جامع
+k0m,h8o,m,مسجد التنعيم
+isj,gha,u,
+itq,ftd,u,
+ih4,gov,u,
+ibz,gx5,m,مسجد العروه الوثقه
+iht,hfz,m,مسجد حطين||Hutten Mosque
+ioo,gpi,m,مسجد غزوة حُنين||Ghazouat Hounain Mosque
+jfw,gze,u,
+j65,h2e,u,
+jcf,hbr,u,
+iz5,h1e,u,
+ivc,hcr,u,
+k9b,gvv,m,مسجد باب السلام
+kqq,hjf,u,
+kx2,gu2,m,مسجد البقيع
+jyh,iez,m,مسجد بلال
+jma,i6p,m,مسجد اسماء الله الحسنى
+jin,hxr,m,مسجد الصفا
+ix0,hr1,m,مسجد اليرموك
+ke6,i9y,m,مسجد
+ik9,ga9,m,مسجد
+p2r,3g2,m,

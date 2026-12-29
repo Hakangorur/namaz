@@ -1,0 +1,35 @@
+83o,boy,u,İmam Sadıq Məscidi \ Kottec
+ac,v15,u,Cümə Məscidi
+6n6,arb,u,İslam Məscidi
+qf,r9m,u,Fatmai Məscidi
+2s3,122v,u,Hacıseyid Muxtar Məscidi
+2kw,129l,u,Məscid
+5w9,11oq,u,Məscid
+25p,lho,u,Hacı Səfərəli Məscidi
+2nh,lxd,u,Həmzə Məscidi
+2k1,gq6,u,Saray Məscidi
+bvy,1ze,u,Yaşma Yolüstü Məscid
+3oa,pep,u,Goradil Məscidi
+28u,qe8,u,Əlbətti Məscidi
+270,qis,u,Hacı Heybət Məscidi
+28u,qlk,u,Salam Məscidi
+3fg,wjy,u,Aşağı Məscid
+27b,svy,u,İmam Hüseyn Məscidi
+3hi,c6c,u,Türk Məscidi
+3ks,a18,u,Məscid
+34w,ccg,u,Hüsniyyə Məscidi
+4d5,8c3,u,İmam Hüseyn Məscidi \ Stansiya Sumqayıt
+5qd,gcd,u,Məscid \ Corat
+74x,c9g,u,Məscid \ Əşya bazarı Sumqayıt
+87x,amr,u,İmam Rza Məscidi \ Kimyaçılar Sumqayıt
+1ea,9ar,u,Sumqayıt Təzə Qəbirstanlıq Məscidi
+1fr,hgc,u,Saray Qəbirstanlıq Məscidi
+2b1,r63,u,İmam Hüseyn Məscidic\ Fatmayı
+2r0,l2e,u,Məscid
+5jk,g1b,u,Corat Məscidi
+6qu,124u,u,Yeni Məscid \ Nardaran Bağları
+55h,a9l,u,
+4pz,rzc,u,Həzrəti Abbas Məscidi / Fatmayı bağları
+2o4,12ik,u,Həsən bəy Məscidi
+5yk,f0d,u,Cümə Məsçidi
+9e5,4hu,u,Hacıbəyverdi Məscidi

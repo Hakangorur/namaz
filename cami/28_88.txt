@@ -1,0 +1,19 @@
+n2s,t3s,m,مسجد الزراري||Al-Zarari Mosque
+ohz,tcw,m,جامع الزبيدي
+2tq,d9y,m,جامع الأميرة أم جلوي
+d9n,jh0,u,
+5m,ng4,m,مسجد بيت الدلالي
+yhr,xcs,u,
+ptc,uqb,u,
+cmh,jbb,u,
+d4w,jgd,u,
+dxg,jl4,u,
+7ef,fh2,u,
+uu,djy,u,
+dxr,d2g,u,
+ebh,eh0,u,
+774,f43,u,
+16f,dkv,m,جامع الإيمان
+3ms,d5a,m,مسجد التقوى
+fvh,nzz,u,
+6u6,dms,m,مسجد دار الحديث بمفرق حبيش

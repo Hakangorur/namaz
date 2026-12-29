@@ -1,0 +1,87 @@
+rg4,pql,m,Masjid Al-Oukhouwa
+p7w,ph9,m,Masjid Al Hikma
+ri2,v4a,m,Mosquée Al Firdaws
+u0z,tpp,m,Masjid Ar Rayane
+uhs,xjv,m,Masjid Youssef
+rzh,skb,m,Mosquée Bilal
+sku,meh,m,Mosquée Al-Inâba
+ra1,pvh,m,Mosquée Abou Bakr
+t0e,raw,m,Masjid Ibadou Rahman
+osc,mpm,m,Mosquée Al Ahibba
+pna,q5l,m,Mosquée de la Ligue des Musulmans de Belgique (LMB)
+tdk,phq,m,Masjid Ibn Rushd
+t29,qb4,m,Masjid El Chatibi
+s0w,s67,m,Mosquée Bilal
+sb1,qco,m,Mosquée Al Aziz
+mvx,ore,m,Masjid As-Sabirin
+5j,i1f,u,Sultan Eyüp
+xm7,ww6,m,Rahman Camii
+xi5,wwg,u,Annasr
+7uc,pa5,m,Masjid As Selam|مسجد السلام
+sh9,sgg,m,Mosquée Kouba
+xzm,3ei,m,Moskee Aalst (Masjid El-Muslimeen)
+sqs,ra5,u,El Mouahhidine
+rfn,qo0,m,Mosquée Omar Ben Khatab
+rd4,pa7,m,Masjid An-Najah
+rhd,qc2,m,Masjid Al Moustakbal
+rlb,qg8,m,Dar Ulum Camia Causia
+sge,syg,m,Xhamia e Besimit
+qpk,qel,m,Masjid Al Abidin
+qfg,pqe,m,Masjid Assounnah
+ran,qf3,m,Mosquée Hamza
+pz3,pli,u,Minhaj-ul-Quran International Belgium (Brussels)
+qgu,o4q,m,Mosquée El Ghofrane
+t11,ur6,m,Mosquée Attawba
+qns,ppv,m,Mosquée Al Fath
+pjm,stk,m,Mosquée El Mouhagirine
+rm5,q6f,m,Mevlana Cami
+pwu,t6v,u,Bangladesh Islamic Cultural Centre
+rt0,syf,m,Xhamia e Xhumasë
+snr,t3o,m,I Romani Dzamija Ebu Hurejra
+rhv,obl,u,Bošnjački džemat Da'wa
+s2d,psx,m,Xhamia Shqiptare Al Albani
+q1c,pdr,m,Dinayet Anderlecht Merkez Camii
+t06,igy,m,Bait-Us-Salam||Bait-us-Salam Mosque
+rks,sjz,m,Fatih Camii
+rnz,slu,m,Hicret Camii
+rju,suq,m,Masjid An-Nour
+syj,t3d,m,Mosquée Ahl Allah
+r45,pm1,m,Masjid Al Khalil
+rdk,pm7,m,Mosquée Al Imrane
+rli,q5l,m,Masjid Al Mouslimine
+q87,qk7,m,Masjid Ettawhid
+qcr,qe1,m,Masjid Al Jadid
+rhq,pkc,m,Masjid Attadamoun
+rti,qcz,m,Masjid Badr
+rl6,q17,m,Mosquée El Moutakine
+pr5,q5w,m,Masjid Al Mouhsinine|مسجد المحسنين
+poz,puh,m,Masjid Essalem
+nqx,of1,m,Masjid Al Karam
+p31,pkc,m,Masjid Ibn Massoud
+rwk,t5b,m,Mosquée BİF Ahmed Yesevi Şubesi
+sj4,rt6,m,Mosquée Arrahma
+rka,srg,m,Ak Camii
+s0d,sae,m,Mosquée Al Ansar
+rhc,s9p,m,Mosquée Al Azhar
+m9d,ll4,m,Al Ansar-moskee
+sbv,rrn,m,Ülü Cami
+smv,n6c,m,Masjid Malik bin Anas
+s2o,pnx,m,Masjid Annasr
+rdi,smm,m,Mosquée Imam Malik
+r0l,t3w,m,Mosquée el Oumma
+s0f,qfr,m,Mosquée Arafat
+rs3,nlh,m,Mosquée Anwars Chababs
+rkf,q3v,m,Mosquée Darul Ulum Jamia Islamia
+ti3,102b,m,Al Islah Moskee
+ri5,v48,m,
+ro1,smg,m,
+qhz,tx7,m,Grande mosquée de Bruxelles - Grote Moskee van Brussel
+tg7,qrb,m,Mosquée Raja
+pz2,o8v,u,Maison du Dialogue – LMB
+q4t,o6y,m,Mosquée Al Amal - Al Amal Moskee
+ty0,zzx,m,BIF Zaventem Camii
+e6z,fnn,m,Mosquée de Tubize
+h5c,ja2,m,Masjid Arrahman
+ki6,l5h,u,Cultureel Islamitisch Centrum van Beersel
+m0x,pe4,u,Bait-ul-Mujeeb||Baitul Mujeeb
+r52,st6,m,Selimiye Camii

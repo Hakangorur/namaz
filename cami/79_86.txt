@@ -1,0 +1,65 @@
+78u,uwy,m,
+470,5ls,m,
+6qc,7tb,m,
+8xp,4zj,m,
+d6p,16d,m,
+exq,25x,m,
+f8u,2u0,m,
+fvd,4wd,m,
+795,t4s,m,
+79u,xvn,m,
+95y,y36,m,
+a0o,t0b,m,
+wwb,dbb,m,
+y70,b4s,m,
+xzi,98m,m,
+cgs,ipz,m,
+7yz,2iu,m,
+7ra,ih,m,
+yh8,d57,m,
+g7z,3ua,m,Hayrat Cami
+g8g,3kb,m,Kurtuluş Cami
+gux,3cr,m,Fevzi Paşa Camii
+h8d,43o,m,Cezmi Gök Cami
+hd2,4ap,m,Lise Cami
+gy5,413,m,Ulu Cami
+h2b,4ap,m,Musa Ağa Cami
+hg7,4n0,m,Halil İbrahim Cami
+hm2,45c,m,Karaca Cami
+hq0,40q,m,Mikail Aydemir Cami
+hxr,48i,m,Ömer Faruk Cami
+i04,3tm,m,Hazreti Osman Cami
+i9r,4a2,m,Fevzi Bulut Cami
+idq,4od,m,Beşevler Orhan Cami
+muj,2ru,m,
+gfs,2aw,m,
+gnu,2bl,m,
+gif,35a,m,
+fn5,3ke,m,Yavuz Cami
+fwh,3am,m,Kasımiye Cami
+frk,4cz,m,Köprü Kıran Cami
+ga1,4hz,m,Bediüzzaman Cami
+g95,4tj,m,Hani Baba Cami
+gi6,4cs,m,Murat Cami
+ge2,43l,m,
+grz,407,m,Meydan Cami
+gcu,3sa,m,Kerim Yıldız Cami
+h8t,15i,m,Batıkent Cami
+gxk,1er,m,Polis Cami
+g5z,121,m,Su Çatağı Köyü Cami
+ace,t1i,m,
+a3l,t6y,m,
+pjr,7p1,m,
+gov,6kz,m,
+hb5,38y,m,Hazreti Hatice Cami
+gul,2ns,m,Ağrı Merkez Ulu Cami
+gfc,2yd,m,
+h55,2la,m,
+hfp,3yy,m,Hatunoğlu Cami
+aia,ssf,m,
+drj,j5i,m,
+gkf,15t,m,
+gmi,5so,m,
+crg,5p3,m,
+fle,760,m,
+gx7,4ew,m,

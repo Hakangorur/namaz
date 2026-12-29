@@ -1,0 +1,9 @@
+280,29s,m,masjid agung
+1l6,2cu,s,MUshola Blok A0
+1lb,1x6,m,Masjid Blok A
+2ho,1dm,m,Masjid Blok C
+2xu,2ir,m,Masjid Blok D
+1n8,25o,s,Mushola
+2b5,1wc,s,Mushola B2
+109a,qws,m,Masjid Al-Ikhlas
+y1u,ppb,m,Masjid Al-Muhajirin

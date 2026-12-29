@@ -1,0 +1,21 @@
+io1,cai,m,
+102e,la9,u,
+p19,2ph,m,Mosque
+q3v,101g,m,Mosque
+ph5,bg1,m,Mosque
+nqu,v0r,m,Mosque
+k75,1d0,u,
+yju,7sf,u,
+yjx,81u,u,
+ha2,fbz,m,جامع قرية الجديدة
+e9w,g2y,m,جامع قرية المختلف
+eg7,g09,s,مصلى العيد بقرية المختلف
+7t6,lon,m,جامع عقلة بن جبرين
+h0h,hax,m,جامع قرية قمران
+syz,exa,m,
+t2b,f4z,m,
+row,fol,m,
+scv,fkd,m,
+kdd,ufs,u,
+k8w,uvm,u,
+jmc,syq,m,

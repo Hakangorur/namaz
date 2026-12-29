@@ -1,0 +1,619 @@
+2ws,i6c,m,مسجد الإحسان||Al-Ehsan Mosque
+91t,cfu,u,
+98t,bpk,u,
+1sa,k8a,m,جامع الشربتلي
+1o3,jfp,m,مسجد ام الخير
+1o5,j4q,m,مسجد الزمزمي
+grc,81j,u,
+ga4,8pc,u,
+krz,89s,m,مسجد باجنيد||Bajnaid Mosque
+ms4,9l9,u,
+56e,geo,m,مسجد بالبيد
+jss,fca,m,مسجد التقوى
+5bo,fyg,m,مسجد البر
+59l,g4c,m,مسجد الابرار
+53y,g75,m,مسجد الخليل
+1hh,cnw,u,
+1wd,cv3,u,
+lf,cji,u,
+3qn,nf5,m,جامع الوالدين||alwaldin Mosque
+5t3,avh,u,
+33j,gdn,m,
+5bb,dyk,u,
+439,hge,m,
+4sd,f0g,m,مسجد الصحابة
+358,g5u,u,
+30b,g57,m,Tin Mosque
+509,h9t,u,
+no9,6o7,m,جامع الوالدين بحي الصواري|جامع الوالدين
+4o6,eav,u,
+5y1,gsu,u,
+6cb,h2s,u,
+675,gbt,u,
+5x1,gci,u,
+6l1,h1a,u,
+69p,gqi,u,
+5b6,h57,u,
+6ew,hhg,u,
+5bf,gxs,u,
+914,dn1,u,
+8ws,dcw,u,
+9ym,cnu,u,
+9fv,dfn,u,
+9eo,d9c,u,
+35o,cuh,u,
+3d0,c76,u,
+ntq,56l,m,مسجد الحرمين
+noq,4y3,u,
+35n,mou,m,جامع أبو أحمد
+dxq,10a3,s,مصلى الخير
+1ii,rls,m,مسجد الخير
+521,9aq,u,
+jgi,b6o,u,
+7iy,97u,u,
+j27,avt,u,
+86y,8pc,u,
+ig9,awf,u,
+emk,8nj,u,
+ezm,8lp,u,
+fv5,8r4,u,
+eei,96x,u,
+eb4,86x,u,
+fh0,8lq,u,
+ev7,87f,u,
+c36,a8h,u,
+d5k,9iv,u,
+cpr,9lh,u,
+bx5,8vl,m,مسجد الجمجوم
+bk9,94y,u,
+bkf,8uy,u,
+axr,aq6,u,
+aea,avr,u,
+1po,d6b,m,مسجد الزاهد
+1m6,ddq,u,
+4g,ed6,u,
+1n1,cwz,u,
+z0,d3v,u,
+2e8,d3r,u,
+14s,do1,u,
+2sk,cjz,u,
+1u3,jy3,u,
+1o7,jp9,u,
+1nr,jz2,u,
+9bq,aek,u,
+bb0,9xy,u,
+8g3,idn,u,
+79b,k4f,u,بيت جده
+5mw,g1h,u,
+7p4,fd6,m,مسجد حسان بن ثابت
+a1c,ef9,m,مسجد
+4xl,cmy,m,مسجد
+92k,bau,m,مسجد ابن عباس||Ibn Abbas Mosque
+92g,bma,m,مسجد الغيث
+428,gfg,m,مسجد العزيزية||Masjid el-Aziziyah
+jhr,gd7,m,مسجد
+924,aci,m,
+2kt,i9w,m,مسجد سيد الشهداء
+7zy,gdy,m,مسجد الإحسان جدة
+6yo,awc,u,
+2mw,ey8,u,
+c1s,gxp,u,
+36x,fbn,u,
+2t0,fh3,u,
+bh3,7s3,m,مسجد الرحمة||Al Rahma Mosque
+7hq,84u,m,Island Mosque
+6v8,ep4,u,
+5ws,fnk,u,
+3fq,gt8,u,
+39n,h4w,u,
+3d6,g7f,u,
+2z0,gx0,u,
+3f7,gkg,u,
+jpp,el3,m,مسجد أم مطلق
+8xd,ay1,u,
+8vx,bag,u,
+9bk,ayi,m,مسجد طيبة
+9ek,apa,u,
+3a6,be6,m,Sulaiman Mosque
+90q,f15,u,
+av9,azz,u,
+alg,akw,m,|مسجد عائشة|Aisha Mosque
+7k3,9cz,m,Bin Laden Mosque
+abw,7wv,m,Corniche Mosque
+ce1,85z,u,
+9ln,8nm,u,
+8ho,8y5,u,
+8kg,gq8,u,
+8cm,gfz,u,
+8l0,gk8,u,
+8sn,glz,u,
+6vb,8jn,u,
+4gt,d3b,m,مسجد
+6q9,8bm,m,Abdulqadir Faqih Mosque
+7h8,ijo,u,
+7rg,iey,u,
+4d8,9i1,m,جامع أمل العناني
+55i,fs2,m,Tawheed Masjed
+7ga,cwh,m,مسجد الشيخ زكي عمر
+712,d2x,m,مسجد سوق البوادي
+75l,cza,m,مسجد الخير
+fey,84q,s,مصلى الحيمي
+2qk,h3b,m,
+1ou,ia1,m,جامع الإمام الشافعي||Imam Al-Shafi'i Grand Mosque
+417,dd8,m,
+2ed,c62,u,
+3vz,e4l,u,
+6qv,a3l,m,مسجد سوق الشاطئ
+5rr,aex,m,
+5u9,9ze,m,
+8xz,eo2,m,جامع التقوى
+2wc,hcc,m,
+72x,bua,m,مسجد التويم
+75d,bz3,m,مسجد النور
+7s8,gvd,m,
+9gm,ev4,m,مسجد التقوى - Mosque of Piety
+666,9ca,m,
+cyk,9ti,m,
+36d,b79,u,
+2yz,bg3,u,
+70y,bfz,m,
+78i,dhz,m,
+6l2,bdd,m,
+67a,bgt,m,
+6h0,b1p,m,HRH Prince Sultan Mosque|جامع الأمير سلطان
+6la,aw0,m,
+zz,eqa,m,Eskan mosque
+8n9,apv,m,
+8es,aqz,m,مسجد ابن القيم الجوزية||Masjid Ibn Qayyim Al Jawziah
+8qf,b2y,m,Masjid Al Amoud
+6tf,aj8,m,جامع البركات||Albarakat Mosque
+6xr,ad0,m,جامع أبو داؤد|جامع أبو داود|Abo Dawood Mosque
+6ma,acu,m,مسجد الزهراء||Al-Zahra Mosque
+8dh,bvj,m,
+819,bmi,m,
+8ca,eh0,m,
+8my,ep2,m,مسجد المروة
+8pj,eye,m,
+76i,erf,m,
+8ph,e5t,m,
+8kr,bje,m,
+775,gkq,m,
+bh4,a92,m,
+8so,acz,m,
+a1y,avy,m,
+l3z,ckj,u,
+l5d,c6s,m,
+d8k,8wg,m,
+kdr,euo,u,
+kl0,ex5,u,
+k35,f8r,u,
+kln,g0i,u,
+ksd,fuj,u,
+53h,9yy,m,
+7q8,ck1,m,
+7mr,ag3,m,
+8l6,9qh,m,جامع العباس
+e2a,glc,u,
+bls,8e6,m,
+c57,8ap,m,
+71d,jib,u,
+8q8,9f5,m,جامع الخيرات
+391,9qm,m,
+3b2,a15,m,
+2ts,gaw,m,مسجد جامع الزهراء||Al Zahra Mosque
+30c,g5d,u,
+6fb,ahp,m,
+pg0,fl6,m,
+prq,fhv,m,
+ptv,fw1,m,
+p5d,ebw,u,
+q0k,fv4,m,
+pbl,gjh,m,
+nav,bhz,m,
+n1k,bpr,m,
+n0a,b2o,m,
+mu6,b8k,m,
+m5z,ds3,u,
+lzs,dv8,m,
+ltj,dv6,u,
+lrc,67j,m,
+mwc,6k9,m,
+7rs,gd5,m,
+4tn,d41,m,جامع الأميرة الجوهرة
+6mw,gl7,m,
+5oe,fi7,m,
+5kc,fqk,m,
+535,eg0,m,
+45w,ci5,m,||Masjid Al Lami
+3t9,h0u,u,
+46d,h56,m,
+9az,e0x,m,جامع النور
+3pg,hyd,u,
+4mg,hbm,m,
+meq,5nh,m,
+mhg,5wc,m,
+m7o,5il,m,
+ljq,654,m,
+b8m,hq5,u,
+ju7,5yk,m,
+kqu,78k,m,
+l50,7zh,m,
+8ua,9ry,m,مسجد النهضة
+8o1,bs2,m,
+98l,cc0,m,
+bba,atj,m,
+bvt,9so,m,
+ce5,9v4,m,مسجد ابن حمد||Ibn Hamad Mosque
+35b,dte,u,
+a9f,bj6,m,
+lnc,f56,u,
+b86,913,u,
+8rj,cf6,m,
+8sy,cs9,m,
+8gd,crb,m,
+qdb,evu,m,
+pza,f36,m,
+qy3,fq3,m,
+rif,gkc,m,
+99j,ex0,m,مسجد أبو بكر
+oax,am3,m,
+ol7,aeo,m,
+8tm,ccj,m,
+8mx,c7n,m,
+9ow,cpt,m,
+9vu,d1x,m,
+jh1,dj2,m,مسجد عبدالعزيز عبدالله شربتلي
+91l,dzy,m,جامع الفرقان
+91t,e7r,m,
+6ti,f5u,m,
+8gs,f7k,m,
+58q,hl9,m,
+93q,ego,m,مسجد سيد الشهداء
+tlz,ej3,m,
+sfv,emo,m,
+s5g,e6p,m,
+3wt,j42,m,
+3x1,imv,m,
+4nk,jde,u,
+547,ivj,u,
+4te,ime,u,
+6ti,fok,m,مسجد ابن القيم
+7bl,f6g,m,
+82q,ako,m,
+7ig,g85,m,
+7va,g2a,m,
+3ut,hql,m,
+56p,jbk,m,
+8ru,bsh,m,
+7go,biw,m,
+591,ek7,m,
+27d,ebu,m,
+6k9,bzw,m,
+jws,6y8,m,
+k48,5za,u,
+kmc,85v,m,
+m3d,ezi,u,
+n21,fn1,m,
+m9c,fud,m,
+lfa,fjf,m,
+log,epj,m,
+ma4,egj,m,
+mkh,f1w,u,
+ml1,du9,m,
+m5a,e3f,m,
+m2h,fdf,m,
+ab9,bad,m,
+9q9,blg,m,
+kcp,976,m,مسجد الأمير عبدالله بن محمد
+kg3,82e,m,
+kks,7fy,m,
+lad,7tr,m,
+l3v,7h4,m,جامع بر الوالدين
+m4y,81x,m,
+3l5,dq7,m,مسجد الاميرة طرفة||Princess Tarfa Mosque
+546,ih6,m,
+65z,ic2,m,
+4yf,dy3,m,مسجد بن عبيد
+3y8,g96,m,||Al Bassam Mosque
+12x,ff3,u,
+1bo,f9x,u,
+iz9,ex2,m,
+nvc,7h6,m,
+lie,7of,m,
+6sz,hy1,m,
+7ou,jhs,m,مسجد العنود بنت فيصل بن عبد العزيز
+7ri,i73,m,
+fdh,8vr,u,
+jde,8ka,m,
+jw9,88s,m,
+koh,986,m,مسجد بانافع
+ncr,acx,u,
+3ra,cxj,m,مسجد بقشان||Bugshan Mosque
+41i,eqa,u,
+8pk,f4v,m,
+7wg,abj,m,
+460,gmy,m,
+4vj,ggo,m,
+4pu,h0w,m,
+4ex,g8d,u,
+5it,bs8,m,
+luy,4k7,m,
+jk6,5sv,m,
+jls,6e7,m,
+jnu,6ql,m,
+k3a,6ju,u,
+nty,bll,m,
+ocg,bbb,m,
+oib,awy,m,
+osa,arj,u,
+oyv,ajv,m,
+p8h,b9d,m,
+flg,fx4,m,
+fq5,gaj,u,
+fui,g2e,m,
+fz7,fup,m,
+6i8,fs4,m,
+9me,auk,m,
+wxr,o79,m,جامع ابو بكر الصديق-رضي الله عنه-
+84g,gyu,m,
+a0c,fvb,m,
+862,hb4,u,
+8fy,hqt,m,
+8h1,i2h,m,
+8bk,i6q,m,
+83p,i33,m,
+81n,ibt,m,
+7xt,hwg,u,
+7td,hh8,u,
+84y,iii,u,
+70p,iu6,m,
+76l,itd,m,
+6qr,iib,m,
+6lt,i1x,m,
+6w2,i71,u,
+71c,i2b,m,
+718,if4,m,
+6ly,j5h,m,
+6cs,j5z,m,
+6cm,ius,m,
+664,j5r,m,
+64p,iuy,u,
+67r,jfa,m,
+7c5,j6g,u,
+7e7,jef,u,
+71j,jb3,m,
+7bu,ica,u,
+bya,97x,m,
+c6n,9cy,m,
+cap,90v,m,
+f4a,8q2,m,
+986,dff,m,
+hgu,9qw,u,
+9ue,c28,m,
+6u4,gyc,m,
+4f7,bro,m,
+6ud,g0z,m,
+6mo,g2f,m,
+6hc,g8i,u,
+6v9,gkw,m,
+8vn,a6r,m,
+9zo,a5b,m,
+7y1,cye,m,
+eu0,93r,m,
+jjr,52q,u,
+k26,4ug,u,
+n0n,4mq,m,
+75u,fk7,m,
+7yv,gmh,m,
+7j6,grh,u,
+7n9,h5a,m,
+d3h,883,m,
+81n,j9o,m,
+ja9,d5k,m,
+9up,bfn,m,
+ml6,elb,m,
+lxb,gjn,m,
+m5n,grj,m,
+lfe,g62,m,
+jor,94n,m,
+jlz,8wx,u,
+jyv,8zf,m,
+k6b,8pk,m,
+jxl,8is,u,
+7fu,fi7,m,
+k93,7fm,m,
+92q,dqp,m,
+iu7,b3n,m,
+6r1,drz,m,مسجد عبدالله بن سند الغامدي
+bkl,anx,m,
+979,9zn,u,
+gdi,da2,m,
+lc0,cfm,m,
+ldu,cvu,m,
+l6s,csq,m,
+lvi,d93,m,
+lyl,dk0,m,
+jek,epd,m,
+jjx,ey7,m,
+k99,gu8,m,
+kjc,gr1,u,
+ju2,gmw,u,
+kba,g39,m,
+kef,fv4,m,
+k47,fzj,m,
+jsv,g8b,m,
+jmb,g3t,m,
+kt1,gmk,u,
+l21,gm7,m,
+l0t,g7p,m,مسجد با صابرين
+lp8,gss,m,
+lh6,gim,m,
+i9c,8bh,m,
+89t,bgc,m,مسجد نور الرحمن||Noor AlRahman Mosque
+4ca,ftq,m,مسجد التعاون||Masjid Ta'wun
+95c,fc9,u,
+8z2,fld,u,
+9am,fqj,u,
+8ys,fxp,u,
+8qg,fgp,u,
+7no,di6,u,
+5tu,dkn,m,
+5j6,dfd,m,
+5w0,c3h,m,مسجد محمد عبده||Mohammed Abdo Mosque
+5qj,cux,m,
+5ud,ck6,u,
+63o,cyf,u,
+79n,duh,u,
+9m1,bca,m,مسجد النقاء
+8sq,d4q,m,
+9p7,c5k,m,مسجد طه ياسين
+9gw,bpx,m,
+9s2,a5j,m,مسجد المفلحون||Al Muflihoon Mosque
+7tz,ewy,m,
+7hb,dr9,u,
+9m5,fkd,m,
+9za,b3g,u,
+9jz,f9w,m,
+5k7,gsd,u,
+94l,d2q,m,مسجد الايمان||Masjid Al Iman
+9pr,d8b,m,جامع الإحسان
+9ox,fve,m,
+9et,ek1,m,
+9rf,eev,m,مسجد الهدى
+5m0,d5s,u,
+5ox,bvz,m,
+6lc,d8s,m,جامع نور الإيمان
+64z,d42,u,
+6h8,d0c,u,
+5kh,e6s,u,
+5y5,d6d,m,
+t3b,iwy,u,
+588,equ,u,
+41e,fug,m,مسجد
+73n,gsb,m,
+8tx,eer,m,مسجد الخير
+2a8,az3,u,
+54m,c6j,m,مسجد الكيال||Kayyal Mosque
+2z6,cqy,u,
+4ti,ebm,m,
+r8x,i6b,m,
+1gt,hef,u,
+4tz,j6o,m,
+9dg,gfo,m,مسجد
+40g,iev,m,20
+6na,blh,m,جامع الخلفاء الراشدين
+113,i6a,m,مسجد اليحي||Al-Yahia Mosque
+7h,ija,m,مسجد حسان بن ثابت
+9ci,g43,m,مسجد
+8zn,g7n,m,مسجد
+924,gi7,m,مسجد
+8mt,gbj,m,مسجد
+1it,hvc,m,جامع السيدة رقية||Sayyida Ruqayya Mosque
+5qk,hlk,m,
+59e,bmn,m,جامع الإمام محمد بن حمبل
+5qw,92d,m,
+77k,8ua,m,
+131,icm,m,مسجد الأمهات||Al-Ummhat Mosque
+11i,ify,u,
+bo,j0s,m,مسجد زيد بن جاريه
+lx,ivw,m,مسجد خالد بن الوليد
+1zl,hxb,m,مسجد الفرقان
+8c,j5k,m,
+9p,jo8,m,مسجد الريان
+d0,jg5,m,مسجد رياض الصالحين
+6pw,btl,m,
+fn,j7w,m,
+632,hjx,m,مسجد
+k9,jdn,s,مصلي الملك عبدالعزيز
+5my,hb2,m,مسجد
+8u,jcc,u,
+go,jni,m,مسجد شيخ الاسلام الامام بن تيمية
+67v,imn,m,مسجد السعداء
+oe,j7h,m,مسجد الرضوان
+sk,jf1,u,
+z4,hyx,m,مسجد الرحمن
+64b,had,m,مسجد
+4nv,fr7,m,مسجد الرضوان||Al-Redwan Mosque
+7fa,ehl,m,
+9th,g5w,m,
+a06,g7j,m,Alawaben
+7pk,eg9,m,مسجد الرضا||Al Redah Mosque
+9p1,g5s,m,
+9ph,g79,m,
+9ux,gde,m,
+4op,g7e,m,
+a0l,g1d,m,alaokten
+1ih,kb0,m,
+13l,hr1,u,
+1i9,kk6,m,
+a4z,g0n,m,مسجد
+66g,cnu,m,Harithy Mosque
+1oq,e2x,m,مسجد الملك سعود||King Saud Mosque
+6ye,bxr,m,
+8cy,ad5,m,
+8no,a4p,m,
+6sk,c79,m,مسجد الشعيبي||Alsheabi mosque
+6b7,byp,m,
+6a3,bqs,m,مسجد حديقة الطاسان
+ae1,9n0,m,
+6fl,c7g,m,
+861,9j5,m,
+8hp,9lj,m,
+5mb,au7,m,مسجد
+17a,iz2,m,
+jwf,axh,m,
+jzg,bcq,m,
+k55,9w3,m,
+13q,hgn,m,مسجد الفتح
+1fz,ieu,m,مسجد عمر الفاروق
+bi2,dv4,m,مسجد مطار الملك عبد العزيز الدولي||King Abdulaziz International Airport Mosque
+egw,dys,u,
+dw4,e8j,m,
+1dx,i4r,m,جامع الفردوس
+1qz,htp,u,
+1py,hfz,m,مسجد النور
+1a6,hiz,u,خديجة بغلف
+9us,ajj,m,
+10kc,sct,s,مصلى العيد
+10r3,s1i,m,مسجد السيدة لطيفة عباس فريد رحمها الله
+10w9,shn,m,مسجد الكوثر
+10h6,s3n,m,جامع الفرقان
+10k5,rwk,m,مسجد مستور بن سعدي رحمه الله بمدينةغران
+108j,s7t,m,مسجد التوحيد
+10dm,so1,m,مسجد مطيع المعبدي رحمه الله
+c,kib,u,
+23,lc0,m,جامع العروة الوثقى
+875,8pa,m,
+104,fup,u,
+2b5,ibs,m,مسجد جامع الخير
+kgj,5ak,m,
+jod,7bc,m,
+nq3,4ig,m,
+18w,gig,u,
+x5,hhn,u,
+qii,fg2,m,
+1b4,foz,u,
+7ry,amb,m,
+7ld,bmy,m,
+7b4,ax7,m,مسجد التقى||At-Toqa mosque
+7a7,afq,m,جامع عائشة القربان||Aisha Alqurban Mosque
+7e3,a37,m,
+100y,smc,m,مسجد أسامة بن زيد رضي الله عنه
+zta,u1a,m,جامع حي اليمانية
+ztn,tk4,m,مسجد حي الفيضة الجديد
+1119,vpv,m,جامع التوحيد بحي الربوة
+11b8,vnk,m,مسجد حي الربوة الشمالي
+119k,vzw,m,مسجد حي الربوة الشرقي
+12hn,sxm,m,جامع حي المقر بمدينة غران
+pg8,18c,m,
+dn9,9gz,m,
+gj,kaj,u,
+rf,k8u,u,
+10f,kef,u,
+19c,kka,u,
+n4,jyb,u,
+2c8,gsx,m,
+2cb,gsc,m,
+2ci,gtb,m,
+2c9,gsw,u,
+6v2,d3k,m,مسجد السلام

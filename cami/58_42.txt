@@ -1,0 +1,29 @@
+443,12dm,m,مسجد عثمان بن عفان رضي الله عنه
+9tb,ngn,m,مسجد
+cj7,n63,m,مسجد سي صالح
+aib,m78,u,
+95s,qsa,m,مسجد
+4nh,11fn,m,مسجد
+9uz,mou,m,مسجد الم|مسجد المقريزي
+9rg,mlx,m,مسجد علي البراني
+mim,75y,m,مسجد
+eqh,nb2,u,
+eqi,nb1,u,
+59v,11gp,u,
+4k5,121t,u,
+516,113w,u,
+a84,m96,u,
+cvz,my4,u,
+c87,m6q,u,
+cg3,m88,u,
+bx0,m8g,u,
+cj4,mu5,u,
+d1a,nep,u,
+dvd,msb,u,
+e8d,mos,u,
+dhx,mot,u,
+84n,ln9,u,
+83l,m3y,u,
+8ly,lv7,u,
+85c,q85,u,
+anu,mn8,m,مسجد القدس اوجله

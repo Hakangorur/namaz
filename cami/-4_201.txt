@@ -1,0 +1,50 @@
+6ld,t9r,u,Mushalla Kaum Muslimin
+62x,th7,m,Mesjid Zu'ama
+6d4,tex,u,Mushalla Uswatun Hasanah
+68a,thd,u,Mushalla Baitul Ummah
+7h7,sqy,m,Masjid Darul Muttaqin
+5zm,tj8,m,Mesjid Darul Falah
+4a0,v6z,m,Mesjid Khairul Iman
+6ov,ttl,u,Mushalla Padang Tandikek
+6my,u7p,m,Mesjid Darul Hikmah
+6jo,tzs,u,Mushalla Koto Merapak
+6f0,umi,u,Mushalla Lubuk Buaya
+6bm,uxt,m,Mesjid Lubuk Buaya
+7ok,t45,u,Mushalla Rimbo Kalam
+4j1,sei,u,
+634,s1f,u,
+53h,sct,u,
+613,t16,u,
+5hv,w0r,u,
+6yi,upa,u,
+6xv,urd,u,Mushalla Nur 'Aini
+5a5,tau,m,Masjid Raya Da'watul Iman
+5t3,u2w,u,
+68l,x0a,u,
+51d,urq,m,Syuhada
+n5w,gdr,m,Masjid Jami'shilaturrhaim
+nvb,fyw,m,Masjid Nurul Imana
+a2f,r73,m,
+11e,xvf,m,Mushalla Al-Fajar
+d,z20,m,
+5vg,u83,m,Mesjid Raya Darul Ijtihad
+5sa,twq,m,Masjid Baiturrahman
+5w5,uhf,m,Masjid Istiqomah
+2hx,wmw,m,Masjid Taqwa
+1xv,tez,m,
+8ww,twy,m,Masjid Nurul Iman
+9i8,tov,m,Masjid Baiturrahman
+991,stc,m,Masjid Raya Baitul Ihsan
+8ks,qqr,m,Masjid Raya Ath-thayyibah
+qn3,e2i,m,Masjid Nurul Haq
+mw4,got,m,masjid padang marapalam
+maj,gwe,m,Masjid Nurul Ikhlas
+gyg,lvz,m,Masjid Raya Taqwa
+gy2,n83,m,Masjid Al Manar
+gre,ohn,m,Masjid Jami' Nurul Islam
+gfs,p9h,m,Masjid Istiqlal
+fmi,q15,m,Masjid Nurul Hikmah
+32j,w6m,m,
+zuc,a88,u,
+6le,t9p,u,
+6t8,t4o,m,Mesjid Nurul Falah

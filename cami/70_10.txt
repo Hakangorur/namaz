@@ -1,0 +1,31 @@
+9vm,e02,u,
+tdi,u0g,m,مسجد النور
+tkj,sap,m,
+g85,ztn,m,مسجد مالك بن نبي
+shv,eb8,m,مسجد الشيخين
+u5j,ru9,m,Masjid Taouba|مسجد التوبة
+uls,sj6,m,مسجد بلال||Mosque Billel
+tqh,qfu,u,
+wv3,9cg,m,مسجد عمربن الخطاب||Mosquée Omraban Al-Khattab
+xf3,a3d,m,مسجد أحمد حماني||Mosquée Ahmed Hamani
+uzd,t19,m,مسجد حي النصر||Mosque Ennasr Neighborhood
+ugy,rfr,m,مسجد عثمان بن عفان
+ty8,seh,m,Masjid Elatiq|المسجد العتيق
+t3q,siv,m,Masjid Cheikh BAchir Ibrahimi|مسجد الشيخ البشير الإبراهيمي
+tfz,t4e,u,خالد بن الوليد
+t63,t6a,u,طارق بن زياد
+t8i,to0,m,|مسجد حي 300 مسكن
+ttb,soh,m,مسجد الرحمة
+nxc,sww,m,مسجد البشير الابراهيمي
+unk,tkk,m,مسجد أبي ذر الغفاري
+sxm,ron,m,مسجد حمزة بن عبد المطلب
+udn,rzm,m,مسجد اﻷمير عبد القادر
+ts3,rcj,m,مسجد عمر بن الخطاب
+zmu,8xb,m,
+ji7,iu2,m,
+9b7,dso,m,
+11l4,xky,m,
+9sr,dba,m,مسجد سيدي محمد الحاج||Sidi Muhammad El-Hadj mosque
+9sr,db4,m,مسجد سيدي محمد الحاج
+9t2,d8k,m,الجامع العتيق
+9vk,d9z,m,مسجد سيدي عمر

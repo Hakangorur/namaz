@@ -1,0 +1,30 @@
+h5h,jo,u,MASJID AL-IMAN
+d4q,3zp,s,Mushola Al Khoromah Moronge
+dlv,18w,m,Masjid Al Falaq
+dha,1lk,m,Masjid Al Mutaqin
+coj,tu,m,Masjid Al-Hikmah
+cnr,1e9,m,Masjid Al-Hikmah
+cwi,v3,s,Musholla
+d7i,q6,m,Masjid Sirajudin Lebuhe
+e44,16w,s,Mushola An Nur
+e5s,108,m,Masjid Al Fitrah
+e0r,16j,m,Masjid Al Munawaroh
+e4v,13e,m,Masjid Al Hidayah
+c9a,3pn,m,Masjid Al Falah Kalaleha
+e55,31z,u,MASJID NURUL HIDAYAH
+dxe,34l,u,MASJID DAIRUL AQRAM
+cyi,41w,m,Masjid Khalid Bin Walid Al Awal Moronge
+ck1,4cg,m,Masjid As-Syukur
+e6t,ko,m,Masjid Asy Syukur
+eoz,2kk,m,Masjid Al Makmur
+elk,2r9,u,MASJID AN-NI'IMA
+8xr,502,m,Masjid Sabilal Muhatadin
+93m,5ne,m,Masjid Al-Ikhlas
+fv9,14f,m,Masjid Al-Muhajirin
+g8l,1bw,u,Rumah Ibadah HPK
+gaz,1c0,m,Masjid Baiturrahim
+fbg,15f,m,Masjid Nurul Yakin Kalekube
+fvr,1j6,m,Masjid Nurul Iman Kalekube
+fb8,26s,m,Masjid Al Hilal Bahang
+fpx,1sg,m,Masjid HPK Towoe
+exi,2ge,m,Masjid Ashabul Kahfi

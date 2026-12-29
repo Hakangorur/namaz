@@ -1,0 +1,113 @@
+jg4,9qi,u,
+j41,92f,u,
+bmt,bez,m,مسجد المطياخ
+ko,z57,u,
+4b,zdn,u,
+d7v,10jl,m,Abdu Rahman ibn Awf Mosque|مسجد عبد الرحمان إبن عوف|Abdu Rahman ibn Auf Mosque
+d88,110m,m,مسجد الشيخ عبدالله بن خلفان بن جميل السيابي
+2b5,rn3,m,جامع|جامع هلال بن ناصر
+cpx,121s,u,
+fwh,mkp,u,
+fvx,lxn,u,
+g5a,m7k,u,
+k8,sid,u,
+3lg,zyo,u,
+eol,zg3,u,
+eko,ngm,m,Mosque
+htn,fpa,m,Mosque
+hw8,fc2,u,
+i6t,drh,m,جامع المغسر
+jku,8h7,m,Mosque
+hj5,ho7,m,جامع التقوى
+kqf,exo,m,جامع البلوش||Al Balush Mosque
+lmp,8pq,u,
+l2s,91z,m,مسجد علي الهدابي
+jfx,hkn,m,مسجد سعيد الكحالي
+f7h,lt1,u,
+h2a,ifa,m,مسجد محطة شل السوادي
+cg0,ya7,u,
+cqb,yph,m,جامع السلاحه
+ltm,20n,u,
+ljt,2cg,u,
+luu,2d9,u,
+24j,4ph,u,
+cxk,t8v,u,
+8l3,rti,u,
+ihz,i7r,u,
+iof,igr,u,
+ivb,9kb,u,
+j3e,985,u,
+mf4,1ri,u,
+h1i,cx7,u,
+knn,7am,u,
+k2f,68s,m,مسجد عبدالله بن عمر
+kcc,b6w,u,
+lej,aiq,u,
+lgd,b4k,u,
+khi,bf4,u,
+l5r,ade,u,
+l2q,a1w,u,
+m8p,8rp,u,
+kh4,b8m,m,جامع الشعيبه
+k8l,b6w,u,
+m6b,8ps,u,
+mco,8gn,u,
+mfn,89r,u,
+lns,9ym,u,
+lbb,9xq,u,
+kxx,ajl,m,جامع العليم
+kvg,dlx,u,
+kvd,ejg,u,
+kmi,e0g,u,
+kbz,f7h,u,
+kpk,f7c,u,
+kic,f9k,u,
+ii0,dvz,u,
+icc,dnx,m,جامع الحمد
+ing,dy8,u,
+ije,e8j,u,
+iif,e2x,u,
+ip8,ed9,u,
+iwk,dyu,u,
+it2,g5z,m,مسجد الإمام جابر بن زيد
+jym,7je,m,
+jy9,c4k,m,جامع الشيخ خميس بن محمد الخميسي
+m0w,7t7,u,
+koi,elg,s,مصلى العيد أبو عبالي الساحل
+dgz,ttm,m,جامع السلام||Al Salam Mosque
+mgw,1bn,u,
+mvl,1p1,m,مسجد محطة المها الثرمد
+n4i,1dw,u,
+n2g,uc,m,جامع الغريفه
+n5g,pa,u,
+mx6,ex,m,جامع المشافره
+mzf,2o,m,مسجد سيف
+n50,89,m,مسجد الغوارب
+nlq,456,m,جامع ودام الساحل
+nwq,4ap,m,مسجد الإمام الخليل بن أحمد الفرادهيدي
+nz3,45q,m,مسجد النور
+ny6,3xz,m,مسجد الصرم
+nrh,3hf,m,مسجد يوسف محمد العثمان
+o3p,3q4,m,مسجد الحارة الغربية
+njl,384,m,مسجد الريان
+izd,b6w,m,جامع المصنعه
+j64,9fz,m,جامع الطريف
+il8,axf,u,
+cc0,xav,u,
+b6t,x1y,m,
+b6t,x24,u,
+khi,k0x,m,جامع السوادي الساحل||Sawadi as Sahil Mosque
+ddh,qcb,u,
+bxp,4,u,
+jgp,cxs,u,
+j4u,50k,u,
+jhc,5nz,u,
+ef1,12a5,u,
+fwn,uqp,u,
+je0,4zy,m,جامع الملدة
+jfi,53u,m,مسجد طالب الحق
+irz,5ka,u,
+j85,5ek,s,مصلى العيد
+cxf,t96,u,
+lpy,ap4,u,
+lo9,ax1,u,

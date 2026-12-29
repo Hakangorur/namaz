@@ -1,0 +1,85 @@
+eqt,1183,m,Mohammed Al Fateh Mosque|مسجد محمد الفاتح
+dtx,yb9,u,נבי סראקה||Nabi Sraqa
+f0j,101j,m,مسجد التقوى||Al-Taqwa Mosque
+cb4,11ro,m,Ahmed Bin Hanbil Mosque|مسجد احمد بن حنبل
+cmr,1147,u,Al-Kholafa' Al-Rashdein
+c6e,11wv,m,مسجد صلاح الدين||Salah Al-Din Mosque
+cs3,10rl,m,Sharhabil Mosque|مسجد شرحبيل
+ci0,116a,m,Al Kholafa'|مسجد الخلفاء
+chd,10xb,m,Hablah Mosque|مسجد حبلة
+f4j,10qa,m,Mosque|مسجد
+ezk,113g,m,Al-Emam Al-Bokhari Mosque|مسجد الإمام البخاري
+f4y,104j,m,Al-Hosain Bin Ali Mosque|مسجد الحسن بن علي
+exe,zqa,m,Ibn-Taymah Mosque|مسجد إبن تيمية
+ema,10d5,m,Abo Bakir Al-Sedik Mosque|مسجد أبو بكر الصديق
+e6s,10vd,m,Mosque|مسجد ابن عباس
+ek5,10tb,m,Mosque|مسجد عثمان بن عفان
+eei,110d,m,Mosque|مسجد ام المؤمنين خديجة
+ei8,10fl,m,مسجد أبو عبيدة
+e32,10ie,m,مسجد وديع حسنين
+dxg,10ix,m,مسجد الزاوية
+2dw,u0l,m,مسجد العباسية||Al-'Abbasiyya Mosque
+ehr,nli,m,مسجد سيدنا علي||Sidna Ali Mosque
+491,jq6,m,מחמודיה|مسجد المحمودية|Mahmudiya
+92c,10u5,m,||Salah Al-Din Mosque
+4a1,jic,m,מסגד הים|مسجد البحر|The Sea Mosque
+42r,jwb,m,מסגד סיקסיק||Siksik Mosque
+c0m,z1a,u,
+8vx,11an,m,||Bilal Mosque
+8kb,10eh,u,
+8ts,10v2,u,
+itx,yz2,u,
+i49,yuq,m,مسجد عمر بن الخطاب ف||Mosque of Omar
+hn7,z19,u,
+hea,zhp,u,
+i4g,y3m,u,
+ma5,1151,u,
+m2b,zxk,u,
+lzs,10k1,u,
+ljj,10va,u,
+8ln,10xe,u,
+8us,10j8,u,
+917,109v,u,
+bxl,yp6,u,
+lwu,116s,u,
+axd,10cz,m,Khreish Mosque
+54d,kbq,m,مسجد حسن بك||Hassan Bek Mosque
+axf,12hq,u,
+cmu,114i,u,
+cmu,10x3,u,
+crv,10rn,u,
+b39,12cj,u,
+c6c,11ww,u,
+cuw,115h,u,
+equ,1188,u,
+ej5,zyr,u,
+ex9,zqf,u,
+dvz,10pv,u,
+cb4,11rp,u,
+cax,11t7,u,
+coz,10qp,u,
+chc,10xc,u,
+cjq,10p5,u,
+f0r,101l,u,
+f4q,10qh,u,
+f52,10yk,u,
+eej,110d,u,
+ei0,10fj,u,
+ec0,zxt,u,
+e3z,119d,u,
+em7,10d6,u,
+e36,10i5,u,
+ek9,10tc,u,
+ew7,10ry,u,
+eze,113n,u,
+hy3,ypd,u,
+iwo,11x9,u,
+jt3,125t,u,
+3mu,j65,m,מסגד עג'מי||Ajamy mosque
+3mj,jx8,u,
+2w7,j4d,m,מסגד ג'באליה||Jabalya Mosque
+546,kbk,m,
+bmj,yyd,m,مسجد الروضة||Al Rawda Mosque
+a3d,10em,m,مسجد عثمان بن عفان||Othman Bin Affan Mosque
+a1r,10kb,m,مسجد علي بن ابي طالب||Ali Bin Abi Talib Mosque
+a4c,107c,m,مسجد ابي بكر الصديق (القبة)||Abu Bakar As Siddiq Mosque

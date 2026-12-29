@@ -1,0 +1,9 @@
+45x,mdq,m,College Mosque
+31s,lat,m,||Kulefa'urashidin Mosque
+3d3,jxl,m,ቁባእ መስጅድ||Quba'a Mosque
+3pp,ka5,m,ቅዱስ ቁርኣን መስጅድ||Qudus Qur'an Mosque
+2cz,k96,m,ቢላል መስጅድ||Bilal Mosque
+2a3,l4v,m,አቡበክር መስጅድ||Abu Bekr Mosque
+3os,krn,m,||Abyssinia Mosque
+3xi,kpb,m,ጃሚኡል ሀቢብ መስጅድ||Jami'ul Habib Mosque
+2se,kbp,m,ኡመር መስጅድ||Umer Mosque

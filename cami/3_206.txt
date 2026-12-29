@@ -1,0 +1,191 @@
+rzr,en,s,Surau Taman Mutiara Ria
+rem,69m,m,Masjid Sultan Ibrahim
+r16,77r,s,Surau Nur Muhammad
+nwr,114b,u,
+tjw,ux9,m,Masjid Jamek Bandar Renggam
+qer,vp1,u,
+qn6,wa9,u,
+uj8,haz,s,Surau
+6xe,pqe,u,
+f0,u75,s,Surau Taman Megah
+lvf,3mb,m,Masjid Jamek Parit Kaseh
+q3j,oz6,m,Masjid Jamek Al-Falah
+pe8,nza,m,Masjid Jamek Simpag Renggam
+p2a,nlj,s,Surau Ar-Rahman
+rj0,mzh,u,
+p29,p63,u,
+q50,q6a,u,
+ppp,pl4,s,Surau Taman Renggam Jaya
+p91,o36,s,Surau Taman Samudera
+p4a,nzu,s,Surau kampung Melayu Simpang Renggam
+ofd,oay,s,Surau Taman Rekamas
+oqm,ogh,s,Surau Saidina Abu Bakar
+p0e,nck,s,Surau Taman Indah
+qn9,941,s,Surau Al-Ihsan Parit Raja
+p5x,9mh,m,Masjid Jamek Al-Firdaus
+4c8,uvo,u,
+sdc,1ft,u,
+ukg,1ok,u,
+vtf,2ab,u,
+xgu,2zn,u,
+yg3,hyc,m,Masjid Jamek Felda Air Hitam
+qlg,nbr,s,Surau Al-Mustakim
+m1x,o52,u,
+lqa,rr5,u,
+ibx,t5l,m,Masjid Al-Mukminin
+jc5,vzj,u,
+jn7,wya,u,
+lfv,iqe,m,Masjid Jamek Al-Rasyidin Kampung Parit Ghani
+lvf,nxm,u,
+nw9,ng4,u,
+m5d,277,u,
+mxi,2zu,m,Masjid Jamek Parit Kaseh
+qw8,c2o,u,
+jd7,62m,u,
+yg4,hyd,m,Masjid Jamek Felda Air Hitam
+yrw,1j1,m,
+ys4,1id,m,
+yqx,1ia,m,
+yqy,1im,m,
+ysh,1iq,m,
+108l,3dq,m,Masjid Jamek As-Syakirin
+1099,3do,m,
+108f,3ec,m,
+mvj,8f7,s,Surau Nurul Iman
+oje,98x,s,Surau Asy-Syakirin
+p4j,o00,m,
+r17,77r,s,Surau Nur Muhammad
+102l,h7k,m,Masjid Institut Veterinar
+7xz,vl2,m,Masjid Nurul Abyadh
+cau,fl3,s,Surau Al-Mukhlisin
+rec,6nm,u,B4 Mussolah
+rer,69m,m,Masjid UTHM
+4vu,11qk,u,
+s39,85a,m,
+rn0,7o9,m,
+sis,931,m,
+s8c,8jt,m,Masjid Abdullah Faqeh
+rmk,7o6,m,Masjid Riyad Hussolehin Pintas Puding
+tna,byo,m,
+tod,bjz,m,
+r2k,6fr,m,Masjid Jamek Kampung Jelutong
+ibh,7eu,s,Surau
+xpk,1aj,s,Surau Parit Senah
+xw4,1vf,s,Surau Parit Suratman
+lcz,3fx,m,Masjid At-Taqwa
+j6v,3j8,m,Masjid Raudhatul Jannah
+h6r,62h,m,مسجد جامع كمڤوڠ بهارو
+vb3,d09,s,Surau Sentosa
+lk,v8p,u,
+122k,j5e,m,
+blq,jrl,m,
+5o2,quc,m,Masjid Jamek Kampung Pulai Sebatang
+77q,pds,s,Surau Al-Falah
+6vi,pta,m,Masjid Mukim Ayer Baloi
+g4i,hu3,s,SURAU AN-NUR
+b6c,r8a,m,سوراو الهدى
+fp5,xwh,m,Masjid Al-muhajirin
+1y6,10dn,m,Masjid Kampung Pengkalan Raja
+274,ykr,m,
+10km,pt5,m,
+r03,1mw,u,
+r9c,2df,m,Masjid Jamek An-Nur Pekan Sri Gading
+qzl,5jl,s,Surau Taman Universiti
+sn5,9wi,u,
+q05,38f,m,Masjid Jamek Kampung Baru
+pej,39u,s,Surau Lorong 6
+qto,417,s,Surau Al-Mukhlisin
+qx4,4rg,m,Masjid Al-Faizin Tunggul Hitam
+kj1,1wd,s,Surau An-Nur
+jp5,13u,m,مسجد جامع الشكرين
+ra5,633,s,Surau An-Nur
+myv,so,s,Surau An Nur Qaseh
+igw,2f8,m,
+jhs,2qx,s,Surau Haji Taha
+nr9,4zv,u,
+o7r,517,s,Surau Nur Al-Huda
+p7m,518,s,Surau Al Munauwarah
+k7q,888,m,Masjid Ar-Rahman
+mco,8kl,u,
+p0z,asp,u,
+q33,auf,m,Masjid Jamek Al-Hidayah
+qaw,bgg,s,Surau Al-Fallah
+qvp,b02,u,
+ql7,bvh,u,
+uld,cet,m,Masjid Parit Sonto
+qah,nlk,u,
+r4o,3bv,s,Surau
+o56,3i0,m,Masjid Jamek Nur Iman
+pa0,4oc,u,
+pzd,5d8,u,
+qa3,5to,m,Masjid Jamek Riadhil Jannah
+pp0,6bs,u,
+oog,kap,m,Masjid Hidayatullah
+jtt,mco,u,
+jxl,nfy,m,
+kp7,nnd,m,Masjid Al Huda
+li5,nqu,u,
+mcr,ukf,m,Masjid Jamek Nurul Iman
+ftq,10xb,u,
+l90,a8n,u,
+iv2,bit,u,
+i6h,c7c,m,Masjid Jamek Kg. Sri Ladang
+hqf,d3p,m,Masjid Jamek Al-Muttaqin
+hzz,xt6,u,
+aob,m0l,m,مسجد جامع ڤكن ڤاريت تڠه
+h3b,jdt,m,مسجد جامع كمڤوڠ لوبوق سيڤت
+brr,ghp,m,Masjid Kampung Sungai Besar
+cpc,eb4,m,Masjid Jamek Kampung Sungai Merlong
+dfm,cxw,m,Masjid Jamek Nur Islam, Sg. Bagan
+duo,caf,s,Surau Haji Zubir
+du1,blu,m,Masjid Jamek Pekan Rengit
+fia,81e,m,Masjid Jamik Al-Ghafirin
+lkw,7y2,u,
+mko,8bt,u,
+noy,8p6,u,
+j53,axs,u,
+igw,cs8,m,Masjid Jamek Kg. Sg. Kluang Darat
+i6q,dqk,u,
+h8x,bzv,u,
+h3k,9oq,m,مسجد
+kmf,edl,u,
+hvg,eh9,u,
+lrj,6iy,u,
+t08,4f0,m,Masjid Tanjung Sebrong
+94q,o1w,s,Surau Kampung Parit Haji Ahmad
+8gx,of8,s,Surau As-Siddiq
+2bx,skc,m,Masjid Ar-Rahman
+z11,1zw,m,
+yrl,1i6,m,Masjid Jamek Sri Wangi
+pye,5lm,s,Surau Nurul Falah
+i74,mfc,m,سوراو
+im8,kzk,m,مسجد جامع ڤاريت واق جابير دارت
+ekp,xd6,s,Surau An-Nur
+hy6,gsc,m,مسجد جامع نورالايمان
+hfm,hbb,m,سوراو الفلاح ٣
+iid,gqi,s,Surau An'Nur
+hzk,je2,m,سوراو النور
+jy1,aco,m,
+j2d,9f5,m,مسجد ابرحيم
+imj,879,m,سوراو الفلاح
+kv5,80s,m,سوراو
+ko9,6bu,m,مسجد جامع الشاكرين
+eb6,p7b,s,Surau
+d40,rbm,m,Masjid Jamek Nurhidayah
+f2n,ni8,m,
+i8p,mzx,m,مسجد جامع ڤارت حاج ياسين
+mgb,9u9,m,Masjid Ar Rahman
+jjx,7wb,m,سوراو
+hzi,a5u,m,سوراو الايمان
+f4s,8yc,m,سوراو نورالهداية
+g2i,f13,m,Masjid Jamek Darul Sakinah
+c86,fc0,m,Masjid Jamek Pekan Tampok
+bnp,hxl,m,سوراو الحشر
+3bs,s59,s,Surau Parit Haji Dahlan
+45e,szx,m,Masjid Jamek Parit Yunos
+9ub,nbr,m,مسجد ڤكن سڠلڠ||Pekan Sanglang Mosque
+i7z,52i,s,Surau Al-Syakirin
+j25,4e1,s,Surau Kiyai Masrom
+jjw,29a,s,Surau Al-Firdaus
+ize,1jk,s,Surau Parit Raja Laut
+j4v,gf,m,سوراو الهداية

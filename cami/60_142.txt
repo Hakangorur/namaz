@@ -1,0 +1,114 @@
+cou,11ey,m,Jamia Masjid Jannat ul Firdos
+oqx,74,m,Ayesha masjid Chowk sethar
+jmq,11br,m,Jamia Masjid Ghousia
+jiy,11c7,m,Safari Town Mosque
+1079,2dn,m,Jamia Masjid Ismael
+zz2,2du,m,Jamia Masjid Zaman
+f1g,108n,u,کوثر
+ern,zmf,m,Aik Minar Wali Masjid
+d0d,xdf,m,Awano Wali Masjid Basti Awan Wali
+esb,ynq,m,عبدلی مسجد||Abdali Masjid
+e94,100b,m,Abu Bakkar Mosque
+ejx,ytx,m,Aik Minar Mosque
+dkz,11k9,m,Alkhair Mosque
+caq,y50,m,Almadina Mosque
+gl1,xsk,m,Bahare Madina Mosque
+g85,10w8,u,Darbar Syed Ahmed Saeed Shah Kazmi Sarkar
+hjx,10i2,m,Haidria Masjid
+dfs,11nq,u,Imambargah Mumtazabad
+gyn,xvy,u,Imam Bargah
+df1,yib,m,Jamia Masjid Farooq e Azam Madina Abad.
+eam,zug,m,Jamia Mosque Bagh Bagi
+j2g,1023,m,Jamia Mosque Muhammadi
+icl,10oz,m,Jamia Sahib uz Zaman
+e7k,102m,m,Janaza Gah Mosque
+hl4,10ov,m,Jlal Mosque
+eiu,xsu,u,Laal
+d0d,x9l,m,Masjid Basti Awan Wali
+f2e,ypv,m,Masjid Kakian Bibi Wali
+d48,xcn,m,مسجد اسٹریٹ 9||Masjid Street 9
+ga9,ysw,m,Mehrban
+f1i,100j,m,Shrine mosque
+fb5,105y,m,
+df7,11ht,m,Noor Mosque
+ghw,105w,m,Peer Khursheed Mosque
+e8p,10qr,m,Shah Khuram
+fj7,zu1,m,Wazir Khan
+gwo,1154,u,Imam Bargah Zainabia
+ddw,vc4,m,
+cp8,v1x,m,Sahaba Masjid
+cmy,v89,u,Khalid Bin Waleed
+d5e,zds,m,Jamia Masjid Anwar e Madina
+cq1,xtt,m,Jamia masjid Farooqia
+7gi,qtr,m,Shershah Jamia Masjid
+aa2,z6y,m,Jamia Masjid Madni
+c89,za1,m,Jamia Masjid Rehmat E Habibullah
+b7p,sz9,m,Gausia Masjid
+61i,e8a,m,Toba Mosque|مسجد طوبى
+5bm,g1q,m,Maheria Masjid
+5k3,ex4,m,Addey Wali Masjid
+3lm,eyh,m,Allah Wali Mosque
+43h,en4,u,
+g9j,10ye,m,شاہی عید گاہ مسجد||Shahi Eid Gah Masjid
+j39,yt4,m,Masjid Malik Manzzor Wali
+j8s,z23,m,Nandla Jamia Masjid
+qe6,lbu,m,Al-Imran Mosque
+mtu,qgy,u,
+my8,qke,u,
+hid,x3o,u,
+h1s,115l,u,Zain ul Islam
+hs1,117b,m,Al Haq masjid
+elj,10f1,u,Poongran
+enp,109k,u,Inayat Wilayat
+f5h,10zo,u,Qadimi Markazi Imam Bargah
+exw,111s,u,Sirajuddin
+et4,10qd,u,Madina
+et5,10ew,u,Ali Mohammad Khan
+ewa,10gt,u,
+ezl,10gh,u,
+ey3,10s0,u,Hussain Bux Chishti
+ej7,11fl,u,Khair-ul-Madaris
+et4,10j8,u,Hanfia
+f6p,11e7,u,Al-Khalil
+fig,11bw,m,Shrine mosque
+f25,10ma,u,Sirajha
+ett,100n,u,Qamarul Masajid
+eww,zx7,u,Darkhana Wali
+fc6,10tv,u,Qila Kuhna
+fz2,10ph,u,Mehriya
+frp,10sh,u,Rehmania
+fsb,1106,u,Dawat-ul-Haq
+ewn,10qg,u,Banga Bilal
+eu9,10pj,u,Noor Muhammad Wali
+eir,10iv,u,Neem Wali
+dwc,zz1,u,Murad-e- Rasool
+f7r,1041,u,Hammam Wali
+evg,zs8,u,Shah Wali
+epv,zyn,u,Reza-e-Mustafa
+ejk,10y1,u,Ahle
+ekk,11vz,u,Janazgah
+eqn,11yh,u,Abu Bakr
+gwi,11a4,u,
+bey,ym8,m,Jamia Masjid
+9yj,ut7,u,
+dp1,ylh,m,Madina Mosque
+dey,yyo,m,Nimra Mosque
+gmd,10sm,m,Tehreek-E-Islam
+gw9,xlm,m,Masjid e Jafria
+gw7,xmm,u,Imam Bargah Sher Shah
+gzl,10dg,m,مسجد بلال||Bilal Masjid
+enc,y0j,u,Eid Gah Sadar
+67n,iwo,m,masjid
+fd5,10el,u,مقبرہ شاہ رکن عالم|قبر شاه ركن علم|Tomb of Shah Rukn-e-Alam
+gru,xsl,m,Shrine Mosque
+fqx,ztk,u,Sawi Tomb
+f79,zs6,u,Khuddaka
+duj,zid,m,Khawaja Awais Kagha Mosque
+eox,10ds,u,Hafiz Muhammad Jamaluddin Musa Pak
+f3a,11ey,u,Hafiz Jamal Multani
+eey,zxj,m,
+ezz,103x,u,Imambargah Havili Mureed Shah
+f03,103e,m,
+fcn,10kq,m,Ghousia Hamidia
+fdy,10ef,m,Rukn-e-Alam Mosque
+fcp,109t,u,Al-Muzaffar

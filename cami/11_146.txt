@@ -1,0 +1,23 @@
+crn,l23,m,Masjid Al-Thaqwa
+cph,lbb,m,Masjid Al-Nasr
+cmx,l60,m,Masjid Al-Adhala
+cjk,lc0,m,Masjid Al-Hassan
+mmy,hr,m,Angolhitheemu Masjid
+kh6,vq2,u,
+esl,1ym,m,Ungulu Mosque
+pfe,10yg,m,Masjidhul Eesaar
+jq9,kc1,m,
+jsh,kak,m,
+jjz,k8k,m,
+cjk,lc0,m,Masjid Al-Hassan
+cmx,l61,m,Masjid Al-Adhala
+cpg,lbb,m,Masjid Al-Nasr
+crn,l24,m,Masjid Al-Thaqwa
+cxl,26s,u,
+til,uru,m,||Masjidhul Shameema Abdulla
+d3e,2ch,m,
+d3c,2ck,u,
+kag,uc,u,
+khq,xs,u,
+pki,10yy,m,Masjidhul Noor
+ppb,112z,m,Masjidul Munawwar

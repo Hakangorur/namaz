@@ -1,0 +1,13 @@
+7z4,5ku,m,Masjid Al-Yoosuf
+ztm,2th,m,Masjidul Falah
+yju,2bv,m,Masjid Ismail
+yms,29w,u,
+7v1,5e4,m,Masjid Mohamed Ali
+81b,5ek,u,Bodu Miskiyy
+10zx,tzp,u,
+ynw,2g6,m,Masjidul Hudha
+yaw,s7j,u,Masjdul Taqwa
+c9o,a3w,m,Dharavandhoo Mosque
+efh,9is,m,Dhonfanu mosque
+gq2,9jc,m,Old Kihaadhoo Mosque
+glh,9me,m,New Kihaadhoo Mosque

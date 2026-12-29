@@ -1,0 +1,22 @@
+sa9,lni,u,
+1om,g3c,m,مسجد امیر المؤمنین||Amirul Momineen Mosque
+1c,nsh,m,مسجدحضرت ابوالفضل شش بهره||Imam Hussain (AS) Mosque
+ipc,3l8,u,
+13o,phe,m,مسجد امام حسین||Imam Hussein Mosque
+viu,z76,u,
+v7a,zgk,u,قبرستان
+v0b,wjl,m,مسجد
+u8j,kb0,m,مسجد شهید محمدمراد هاشمی
+uz,puh,m,مسجد بقیه الله||Baqiyatullah Mosque
+11e,mlq,m,امام حسین||Imam Hossein
+dsg,isw,m,مسجد امام حسین علیه السلام||Mosque of Imam Hussain
+1om,g3a,m,
+1c,nsh,m,
+12ed,cu0,m,مسجد امام حسین
+127n,bx9,u,امازاده شاهزاده عزیز
+124x,bqy,m,مسجد صاحب الزمان
+1270,c4c,m,مسجد جامع اردل
+ji,pyi,m,مسجد امام سجاد||Imam Sajjad Mosque
+nz,p94,m,مصلی امام خمینی||Mosque of Imam Khomeini
+13a,phs,m,گلزار شهدا||Golzar Shahada
+13o,ph9,m,

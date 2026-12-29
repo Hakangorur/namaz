@@ -1,0 +1,314 @@
+3pd,ufs,m,Masjid Jamik Kemukiman Lamrabo
+iby,38a,u,
+4xb,sl5,u,
+un0,oqz,u,
+4m6,p01,m,Masjid Al-Huda
+2mq,l2v,m,meunasah darul aman lam lumpu
+bm,kad,m,
+19d,w6e,u,
+215,lwy,m,Masjid Bustanul Jannah
+oxb,nev,m,
+bva,xs1,m,
+bt0,y7i,m,
+aqg,vyc,m,
+bbc,wls,m,
+4v9,n7w,u,
+3mo,nws,m,Mesjid Baitul Muqarrabien
+408,nsc,m,Al Munawwarah
+4ux,oqc,m,Masjid Babuzamzam
+3rt,q68,m,mesjid ar-rahman
+5bl,o91,m,Mana Gp. Pande
+5f6,o8x,m,Mesjid Tgk DiKandang
+588,og8,m,Mesjid Al Muchsin
+4t9,o4o,m,Meunasah Peulanggahan
+502,ogi,m,Mesjid Tgk Dianjong
+2t8,npk,m,Masjid Baitul Musyahadah
+u4m,ojq,u,
+5mf,rxp,m,Masjid Al-Hasyimah (Putih)
+5ew,s4v,m,Masjid Tgk Chik Dilamnyong
+ue1,p08,m,Mesjid Babussalam
+5ka,qn2,m,Masjid Asrama Haji
+5et,qyj,u,
+53k,qvz,m,Mesjid Darul Falah
+5b3,qfk,m,Masjid Al Badar
+3vx,owh,m,Masjid Baitul Kiram
+3p6,ou3,u,
+4xv,q8d,m,Masjid Raudhatul Jannah
+4y4,pyx,m,Masjid Raudhatul Jannah
+1x7,rph,u,
+w8,qx5,u,
+3kx,oy9,m,Masjid Besar Pahlawan
+3iw,pcf,m,meunasah gampong lampaloh
+35e,pwp,u,
+31l,pyb,u,
+2jq,psw,u,
+2o5,q5q,u,
+4w5,ous,m,Masjid Al-Anshar
+4t2,ovs,u,
+4wg,oo4,u,
+57f,ola,u,
+5f1,pdx,m,Masjid Al-Abrar Lamdingin
+5gh,pqo,m,Masjid Lambaro Skep
+611,ot5,s,Musala Polisi Perairan Lampulo
+4o0,r1h,u,
+4bf,qv5,m,Masjid Sabilil Jannah
+3xi,rg0,m,Masjid Baitussalihin Ulee Kareng
+5dk,rev,m,mesjid besar Suhada
+5dl,sud,u,
+5gs,snv,m,Mesjid Jamik Unsyiah
+4he,reh,u,
+4o1,rzi,m,Masjid Hidayatul Islam
+3du,qzx,m,MASJID GAMPONG ILIE
+4lw,nla,m,Masjid Babussalam
+4fl,nz4,m,Masjid BANI SALIM
+4vz,n8h,m,Mesjid Ayoedhya
+4q4,nt3,u,
+4ba,lx1,m,Mesjid Baiturrahim
+xj,s9u,u,
+11u,ta1,m,Masjid Al Ghafur Gani
+tu,vwz,u,
+5os,slk,m,Meunasah Fathun Mubin Dusun Utara Darussalam
+2lt,lnz,m,Masjid Besar Baitul Maghfirah
+2xb,miw,u,
+2mt,m9t,m,Bisnis Lampoh Daya
+2lj,moj,m,Masjid Liwaulhamdi
+2b0,msp,m,Mesjid Babuttaqwa
+340,n6x,u,
+2nz,n7x,m,Mesjid Baburrahmah
+35b,nje,m,Mushalla Al-Musafir
+2wd,nkf,s,Musholla An Nur
+384,nwe,u,
+3da,nyz,u,
+4bj,ppc,m,Masjid AL Furqan
+47w,pg7,m,Masjid Babuttaqwa XII
+49i,pag,m,Masjid Al Khodir
+5j0,qes,u,
+27w,lv6,s,Mushollah al furqan
+2l0,o71,m,Mesjid Lamlagang
+382,mq7,m,Mesjid Babunnajah
+169,njd,u,
+17a,nol,u,
+1cw,njz,u,
+ty,nq9,m,
+qs,ngf,m,Masjid TVRI
+gq,npq,u,
+yu,nze,u,
+1e5,n7u,u,
+17l,mw3,u,
+32r,o3u,u,
+3be,obq,m,Masjid Al Falah
+q6,ug8,u,
+2f1,txg,u,
+13w,p3z,m,Masjid Al Faizien
+6l,nhc,u,
+bd,nla,u,
+1e3,pvg,u,
+2b7,pzw,m,masjid Al hidayah
+1pm,lay,u,
+2ho,l49,m,Mesjid Tgk Chik Mihraja Gurah
+b51,wnf,m,Masjid Nururrahman
+7mv,tq5,u,
+7bb,tpt,u,
+7iz,t0e,u,
+7bh,sxl,u,
+6zs,scw,m,
+6gy,sg7,m,mesjid Jamik Silang Rukoh Blang Krueng
+6bb,s4n,m,Meunasah Gampong Rukoh
+pjt,qru,m,
+3g1,l7q,m,Mesjid Lamteh
+1jd,mj8,u,
+w4,oqn,u,
+2g1,u8h,u,
+m4,qgs,u,
+fd,py8,u,
+5w6,pgv,u,
+6jj,qif,m,Masjid Baitussalam
+5vx,qua,m,Masjid Polda Aceh
+3f4,ok4,m,Mesjid Al Fitrah
+4ce,oqu,u,
+3hp,iwx,m,
+5sh,sz0,m,Masjid Babul Maghfirah Tanjung Selamat
+6vx,upa,u,
+6ma,uhj,u,
+u95,ogg,u,
+tzz,odu,u,
+56a,sgw,m,mushalla fakultas Teknik
+uib,ok2,u,
+5b3,sby,m,mushalla DKMA multipurpose building, South Afrika & Muslim Aceh
+4oe,q9q,m,
+5z6,shw,m,mesjid Fathun Qarib UIN AR-RANIRY
+1mq,ow0,s,Musala Stadion Harapan Bangsa
+2bn,pe5,m,mushalla terminal batoh
+5ox,qtm,m,Masjid Peurada
+5r3,rsc,u,
+6bg,r26,m,Masjid Al Wustha
+513,qf2,u,
+2xa,qpz,m,Masjid Raudhatul Jannah Gampong Pango Raya
+4ln,mht,m,Mesjid Al I'tibar
+4mv,mh5,u,
+4ik,m8m,m,Mushala SPBUN 18.232.004
+4sr,mvj,m,Mesjid Al Uswah
+4sc,mv6,m,Mesjid Al Uswah
+497,mkr,m,Meunasah Gampong Lambung
+44z,mxv,m,Masjid Syeikh Abdurrauf
+418,nx2,m,Meunasah Babul Silaturahmi
+3x7,mh9,m,Mesjid Meunasah Cot Lam Kuweuh
+43q,m7k,u,meunasah asmaul husna
+3oh,mno,m,Mesjid Meunasah Tgk chik lamjabat
+3v0,nkv,s,Musholla Punge
+3or,maj,m,Mesjid meunasah gampong blang
+3er,m8w,m,Mesjid Meunasah Nurul Iman
+3mw,mqb,m,Mesjid Tgk. Chik Lamjabat
+3lu,mpb,s,Musholla Lamjabat
+3jv,nlf,m,Mesjid Subulussalam
+3nx,ntq,u,
+3cp,nox,s,Musholla Tuan Di Pakeh
+3qc,ntq,s,Musholla Asrama Polisi
+3lt,n3t,m,Mesjid Gampong Baru
+4g5,nt2,m,Meunasah Muhajirin
+2yj,neh,s,Musholla Nurul Iman
+34t,nsn,m,Mushalla Al-Hidayah
+4xf,pl2,u,
+441,o2e,u,
+42i,o2b,m,Mesjid Al Mukarramah
+4g2,o2p,m,Masjid Tuha
+43m,nxg,m,Mushallah Al JABBARI
+3yx,oc4,u,
+3xi,o5b,s,Musala Blang Padang
+445,odo,u,
+3vz,o0g,u,
+466,o7g,m,Mushalla SD Muhammadiyah
+4fc,ofj,u,
+4sh,ohn,u,
+4ke,o21,m,Mesjid Taman Dianjong
+4eg,oe4,u,
+4h9,oef,u,
+4fd,o7r,u,
+3k2,q4o,m,nurul qamari
+407,pf6,u,
+3yo,p4m,m,Masjid Cut Mutia
+40i,oso,u,
+3xs,psj,m,mesjid lamsepeung
+3ig,pzj,m,mesjid jamik
+3ja,pn1,m,menasah gampong blang cut
+2ud,pqh,m,
+2x6,pnj,u,
+2wn,q2s,u,
+37o,pip,m,mushalla dunia barusa
+33s,pjc,m,mushalla Al mukhlisin
+2q8,po8,m,
+2rg,pbd,m,masjid Babut taqwa
+3pp,pez,m,meunasah al hidayah
+37k,pbq,m,Mushalla Al Darul Usrah
+sqz,jt0,m,Masjid Tuha Babul 'Ibad Teupinlayeu
+q4q,me1,u,
+2jg,lo9,m,Masjid Sultan Suleyman Termasyur
+575,q4c,m,Masjid Agung Al-Makmur
+1j1,o52,m,Mesjid Mibo
+19v,omt,s,mushollah MPU Aceh
+2i5,nnr,m,Mesjid Geuceu Kayee Jato
+3x5,ok4,m,Masjid Agung Almakmur (Oman)
+3s8,p9n,m,Masjid Al Hayat
+3ey,p3p,m,Mesjid Ateuk Deah Tanoeh
+4dq,pbd,u,
+4n8,pij,m,
+4jw,pa1,m,Masjid Baiturrahmah
+4sp,olh,m,Masjid Al Muttaqin Peunayong
+3jc,p34,m,
+sg2,ni2,m,
+rcl,ojl,m,
+24m,q6o,m,Masjid At-thahirah
+749,pae,u,
+51f,moc,m,Mushala Ulee Lheue
+79n,pv5,u,
+3y4,ndl,m,Masjid Miftahul Jannah
+5of,saj,u,
+25l,oli,m,Mesjid Lhong Raya
+4m5,p01,m,Masjid Al-Huda
+609,pbu,m,Masjid Al-Maghfirah
+5zu,pbg,s,Musala Dusun Gino
+5kq,p0u,m,Masjid Al-Hidayah Lampulo
+3m9,nz6,m,Mesjid Quba
+59t,oy3,m,Masjid Lampulo
+2tr,m1r,m,Dayah Mishrul Huda
+2y1,m6g,m,Mesjid Meunasah Babul Maghfirah
+2gh,n48,m,
+3rk,npq,m,Mesjid Al Muhajirin
+4zu,rtq,u,Meunasah Papeun
+44z,oh4,m,Masjid Raya Baiturrahman||Baiturrahman Grand Mosque
+5th,s7f,m,mushalla SMP negeri 8
+61u,s1f,m,Masjid Baitul Muttaqin
+2te,nuu,s,Mushola Kreung Aye
+2h5,ntf,m,Mesjid Al-Hasanah
+1tf,ob4,m,Menasah
+1z1,ns7,m,
+1pf,ns8,m,Menasah Lam Ara
+1xv,o5e,m,
+2dh,p3d,m,Masjid Nurul Huda
+1zt,oee,s,Musala Desa Lhong Cut
+1pa,osf,s,Musala SMK 2 Banda Aceh
+3we,p5z,m,Masjid Kantor Keuangan
+3tu,p31,s,Musala AL Manar
+18e,oqh,u,Musolah Darussa'adah
+2q7,ng1,s,Musholla Dinas Perumahan Rakyat dan Kawasan Permukiman Aceh
+35u,nbx,u,lapangan basket MTS N 3 Banda Aceh
+2xs,o8m,s,Musala Arafah
+1yt,nck,m,Mesjid Al Muttaqin
+2q3,ot6,m,Masjid Baiturrim
+1ev,o42,m,Meunasah Desa Lampeulot
+36d,ous,m,Masjid Al-Mukarramah
+2va,p1d,m,Meunasah Ateuk Jawo
+32r,ogo,m,Masjid Babhul Jannah
+1n3,nb3,m,Mesjid Al-Fitrah
+2c6,mmm,m,
+4g4,p7o,s,Musala Bulog
+4tj,p08,m,Masjid DPDA
+4bc,p54,m,Masjid Al-Azhar
+4pd,p9y,s,Musala SD Negeri 28
+4ge,pb9,s,Musala Bumi Putra
+49n,orq,m,Masjid Iskandar Muda
+4d3,p6a,s,Musala DPRA
+4w6,ox7,s,Musala Lampaseh Jaya
+3tt,q0d,m,mesjid lamsepeung
+3ci,kmy,m,Mesjid Meunasah Lam Manyang
+5gz,qht,s,Musala Dinas Keuangan
+5dg,py7,s,Musala Inspektorat
+1zj,l38,m,Meunasah Raya Gampong Lamgeu Eu
+3wy,nx5,m,mushallah Al ikhlas
+4at,mba,m,Mushala Taman Meuraxa
+ox,rji,m,Mesjid Gampong Lambaro
+264,rrt,m,Meunasah Krueng
+3re,qmd,m,Mesjid Baitul Mukminin Lamteh
+48o,rgs,m,Meunasah Ie Masen Ulee Kareng
+40l,r4r,m,Meunasah Lam Glumpang
+2zx,rta,m,MASJID MEUNARA BARO
+2ds,rgd,m,MEUNASAH SANTAN
+w2,rj3,u,MASJID JAMIK LAMBARO
+2z2,shx,m,MASJID MENASAH BARO
+3hg,s6a,m,MASJID BABUSSALAM LAM UJONG
+3j8,s3b,m,MENASAH DESA MENASAH BAET
+394,qzf,m,MUSHALA DAYAH DARUL AMIN AL WALIYYAH
+39y,qnd,m,MUSHALA DAYAH RAUDHATUL HIKMAH AL WALIYYAH
+3wp,qm9,m,MUSHALA DAYAH BUSTANUL AULAD-FATA ABU H. ABDUL HAMID
+d9r,9sr,m,
+3ek,ov2,m,
+3vx,otp,u,Mushalla Rawa Sakti
+47s,q81,m,Masjid Al Ishlahiyah
+r6w,k7e,m,
+6jo,oow,u,
+mwu,q8g,m,
+u1k,p0l,m,Masjid Baiturrahim Gampong Kuta Timu
+thr,pm0,m,
+lf3,o7b,m,
+rpx,qny,m,
+tdr,r28,m,
+q1c,ssw,m,
+1ku,msi,m,
+zl,n01,m,
+5ad,tj6,m,Masjid Jamik Kemukiman Tungkop
+oj,n62,m,
+44k,rsv,m,
+106,nix,m,
+1xj,n1n,m,
+7en,so9,m,
+3zr,o2e,m,

@@ -1,0 +1,129 @@
+ajw,tvx,m,Güzelyurt Camii
+g4j,2dg,m,Elvan Seydi Camii
+qbx,xhv,m,
+q6o,z1u,m,
+lmc,wjp,m,
+k8r,1fk,m,Aşağı Çavundur Eski Camii
+k86,17u,m,Aşağı Çavundur Yeni Camii
+di2,4wx,m,Taşpınar Mahallesi Camii
+6dl,6nm,m,
+ni3,bv,m,
+4zq,2wz,m,
+a0w,6f0,m,Yıldırımhan Camii
+9cm,9a9,m,
+byq,79t,m,Kalaba Cami
+h2i,cxu,m,
+k2b,8jt,m,
+hin,5h0,m,
+g7b,aci,m,Akkuzulu Eski Camii
+g6o,acl,m,Akkuzulu Eski Camii
+ije,1ow,m,
+ig0,30m,m,
+nnb,kal,m,
+101n,t5n,m,
+uz3,39v,m,
+tbc,32k,m,Okçular Köyü Camii
+nmz,3sy,m,
+ow4,hio,m,
+n55,ewo,m,
+9ai,z1a,m,
+8hp,wpv,m,
+ai8,d42,m,
+m1s,6eg,m,
+qjx,858,m,
+9si,81y,m,
+dxh,7rz,m,
+89q,i6e,m,
+acw,jvl,m,
+cq4,jwp,m,
+cam,pvc,m,
+1025,fik,m,
+10h0,fyw,m,
+11d6,g6l,m,
+y6d,jp2,m,
+y2a,jp1,m,
+sd3,ipz,m,
+10bw,lvz,m,
+10mh,krs,m,
+x1q,umf,m,
+yjg,sbt,m,
+zwt,mc6,m,
+jtf,104m,m,
+uxg,z6r,m,
+vzs,113h,m,
+d0j,u9p,m,
+fq1,wbn,m,
+f7q,pxi,m,
+hoe,qj0,m,
+iko,pcq,m,
+kcq,plm,m,
+kny,to5,m,
+qgg,jnb,m,
+tm6,mkl,m,
+tvu,qvm,m,
+t3j,su6,m,
+gli,gtb,m,
+fie,grd,m,
+xxo,1q5,m,
+6l2,q3g,m,Gölköy Camii
+ioy,127,m,
+6vj,vps,m,Şafak Camii
+hik,2dn,m,Hacı Bostan Camii
+h3w,27o,m,Sanayi Camii
+i0d,1dg,m,
+hyv,26p,m,Yeni Cami
+hyj,2ig,m,Kuba Camii
+ibj,2c7,m,Hafız Ömer Camii
+ih8,2cf,m,Cami-i Kebir
+iwa,2ju,m,Nur Muhammed Camii
+irp,2xq,m,Paşazade Camii
+ih9,2tk,m,
+ige,3nt,m,Ehlibeyt Camii
+hlq,3jc,m,Hazreti Ali Camii
+h7i,32l,m,Fatih Sultan Mehmet Camii
+gah,2y6,m,Samurkent Camii
+jff,1tb,m,Selimiye Camii
+gw1,3c5,m,Hz. Ebu Bekir Camii
+iu1,1zu,m,Barbaros Camii
+118b,lu2,m,
+7xc,2b,m,
+96x,3j3,m,
+8zo,4v5,m,Halil İbrahim Camii
+9mo,5ju,m,Yeni Aksa Camii
+a6m,6tx,m,Beyazıt Camii
+apg,6v7,m,Kuba Camii
+b81,76q,m,
+g16,acc,m,Akkuzulu Yeni Camii
+ho3,1j7,m,
+i9o,1l4,m,
+hyt,1tg,m,Yıldırım Beyazıt Camii
+fs1,2fs,m,Bahçeli Medine Camii
+c9,3fc,m,
+4x0,7zt,m,
+6lt,a0f,m,
+b8u,hqy,m,
+a3u,7f0,m,Furkan Camii
+a2g,6qz,m,Merkez Camii
+9rx,72x,m,Fatih Camii
+886,vnd,m,
+17e,c5,m,
+w3,6f,m,
+ivm,1nk,m,
+h6y,hy,m,Tekke Erenler Camii
+gzv,1to,m,Tevhid Camii
+gmi,1fd,m,Hacı Bayram-ı Veli Camii
+a88,6bg,m,Seyit Burhanettin Camii
+9it,6f1,m,
+asn,5px,m,Mevlana Camii
+3dk,yhn,m,
+iei,22h,m,Mevlana Camii
+emz,29v,m,Mescidi Aksa Camii
+fra,372,m,Hicret Camii
+c3p,r0,m,Güldarpı Mahallesi Camii
+cyf,xa,m,Ali İzzet Erdemir Camii
+1o,dxx,m,
+l51,2xs,m,Toki Camii
+4sa,89,m,
+8dj,vxr,m,
+t1o,11wr,m,
+y1x,jg5,m,

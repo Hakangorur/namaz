@@ -1,0 +1,20 @@
+cy0,ac2,m,Masjid Darul Taqwa
+cqf,9yc,s,Surau Abang Taib
+cgd,9vb,s,Surau Darul Ikhsan Kampung Melayu Bintangor
+bcq,c96,s,Surau Al Muhajirin
+qdf,qey,u,
+1vn,vps,m,Masjid Darul Hidayah
+lne,11zw,m,Masjid Al-Hidayah Sibu
+p5e,r9u,s,Surau Swan Square
+mwu,oqc,m,An-Nur
+ml6,p2d,m,
+aca,hc,m,Masjid Ar-Rahmah
+ilq,10b3,m,Masjid Al-Madinatul Husna Sibu Jaya
+rqr,rmi,m,Masjid Darul Halim (Baru)
+npw,q22,s,Rejang Park Surau Darul Taqwa Surau Darul Taqwa Taman Rejang
+mws,oqa,m,
+iwd,10rz,s,Surau Darul Husna
+igr,10fl,u,
+9tb,1bb,m,Masjid Al-Muttaqin
+92p,1sr,m,
+ml6,p27,m,Masjid Al-Qadim (Masjid Lama Kampug Nyabor)

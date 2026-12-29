@@ -1,0 +1,6 @@
+d56,1jy,m,Masjid-e-Mehraj
+dfx,270,m,Mohammadia Masjid
+dsb,2vd,m,Masjid-e-Bilal
+ctx,2t9,m,Masjid-E-Taneem
+crm,3aq,m,Masjid E Abubaker
+d8o,3hb,m,Masjid-E-Aqsa Khanapur

@@ -1,0 +1,119 @@
+mzb,tqr,m,
+mjr,wa1,m,
+mgt,11vb,m,
+mjn,11qz,m,
+ojv,11o3,m,
+yeo,12iu,m,
+zmc,xlp,m,
+1a4,d41,m,
+c8z,l13,m,
+3za,9tk,m,
+6v3,inp,m,
+60y,ibj,m,
+ec5,3o0,m,Ortaköy Camii
+ftv,48v,m,
+kc2,4f5,m,
+12a3,eke,m,Çukurören Köyü Camii
+ifu,ijq,m,Bedir Camii
+c3p,x39,m,
+de8,xuf,m,
+ddv,xxa,m,
+do5,xvk,m,
+dfe,10h9,m,
+awv,tjx,m,
+ban,ps1,m,
+89,emg,m,
+10in,1de,m,
+10rh,826,m,
+s90,4zy,m,
+s92,6z6,m,
+n3f,9fb,m,
+m35,c3s,m,
+10cm,un6,m,
+5yr,tze,m,
+8oh,wlu,m,
+9ur,119i,m,
+dc0,10q2,m,
+ni,u1t,m,
+4f7,zfk,m,
+5vh,zp2,m,
+66f,100r,m,
+5v5,10ds,m,
+83f,11e9,m,
+hei,pj,m,
+i4w,2wf,m,
+ffu,74u,m,
+bn2,cqi,m,
+cqj,h7i,m,
+ctg,gzl,m,
+e6v,gox,m,
+g68,jh6,m,
+hte,mcf,m,
+iv4,p6x,m,
+gtp,sfp,m,
+dz6,tb2,m,
+ewl,nxk,m,
+au,bxt,m,
+2z,e3w,m,
+pio,wxu,m,
+qvr,szo,m,
+qwa,piu,m,
+m4e,qt2,m,
+n95,q8r,m,
+o5y,nxh,m,
+os5,nqg,m,
+m7d,lo7,m,
+6ma,bbx,m,
+92f,na3,m,
+byg,l4z,m,
+7z5,rfy,m,
+iqq,h72,m,
+ml4,gw3,m,
+p9e,d3n,m,
+vcn,10uh,m,
+371,21f,m,Hacım Köyü Cami
+elg,1e,m,Bozkuş Köyü Camii
+mdm,4cq,m,Çamyuva Köyü Camii
+fni,1fd,m,Mesudiye Köyü Aşağı Camii
+fzp,1j6,m,Mesudiye Köyü Cami
+qow,10ij,m,Abdülhamid Han Camii
+hzt,j49,m,Çardaklı Camii
+rad,8mr,m,
+ufi,9yw,m,
+hkc,ftq,m,
+gqr,gi1,m,Sanayi Camii
+7ub,1kd,m,Yapağılar Köyü Camii
+928,1co,m,Yapağılar Camii
+do2,y,m,
+jg3,laq,m,
+by6,99,m,
+qzh,10jc,m,
+rea,10tn,m,Dumlupınar Merkez Cami
+qzq,118a,m,
+qv2,40t,m,
+dce,380,m,
+egg,a7t,m,
+fhn,blj,m,
+etm,fi7,m,
+wi8,vyh,m,
+bij,4m7,m,
+aii,75y,m,
+bm2,cz7,m,
+uv,zzu,m,
+xe,zfx,m,
+ijw,jn3,m,Baki ve Zeliha Öztürk Cami
+i99,k53,m,Şehitler Camii
+i9s,jk2,m,
+hip,j8a,m,Yunusemre Camii
+hll,ijm,m,Fatih Camii
+i4v,ix1,m,Dilek Camii
+ig3,iya,m,Mimar Sinan Camii
+imi,j6j,m,Süleymaniye Camii
+itj,izy,m,Acar Camii
+jky,j4q,m,
+i0z,i8u,m,Esentepe Camii
+i3z,ko0,m,İslam Mahallesi Camii
+ift,lhj,m,
+i2l,jfc,m,Malakoğulları Camii
+kha,jg1,m,
+fcy,9yp,m,

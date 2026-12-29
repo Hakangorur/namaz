@@ -1,0 +1,19 @@
+lfe,jvb,m,مسجد الفرقان
+zif,3s7,u,
+kk2,1286,u,
+kwv,jbe,u,
+l3n,j2j,m,Mosquée El-Hidaya
+kn1,j67,m,Ancienne Mosquée
+kfh,jl4,m,مسجد الكوثر
+ku4,jvg,u,
+jvb,jil,u,
+tch,q92,u,
+ycm,ype,m,مسجد الرحمة
+y2y,zct,m,مسجد الهدى
+kyw,khu,m,مسجد عمر بن الخطاب
+9gy,yrt,u,
+zpo,397,u,
+kk4,1281,u,
+skf,o0y,m,مسجد الرحمن
+sp4,nlf,m,مسجد خالد ابن الوليد
+z2k,zkj,m,مسجد عثمان بن عثمان

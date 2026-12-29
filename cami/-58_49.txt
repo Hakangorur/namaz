@@ -1,0 +1,3 @@
+loj,l71,m,Moghul Park Mosque
+q7a,gbp,m,Roodepan Mosque
+net,hs6,u,Homevale Jamaat Khana

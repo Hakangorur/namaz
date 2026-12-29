@@ -1,0 +1,50 @@
+bwo,eu9,m,مسجد الخلفاء الراشدين
+9bh,fsc,m,مسجد الشايقية||Shayqiya Mosque
+b5s,gf1,m,مسجد الثورة مربع 9
+98l,hb0,m,مسجد كلية هندسة البحر الاحمر||Red Sea College of Engineering Mosque
+9de,cla,m,مسجد الاسكان
+4tw,iqo,m,مسجد الكيلو
+aox,ghv,m,مسجد باوارث
+b13,gjm,m,مسجد خالد بن الوليد
+b5u,gsp,m,مسجد بشير
+agl,f3c,u,
+a8o,f5m,u,
+7qa,g1n,u,
+azc,h6i,u,
+7gm,g5d,u,
+a5l,fqb,u,
+b1q,g7b,m,مسجد الختمية
+aqy,got,u,
+a00,ffo,u,
+aov,f5w,u,
+bmv,h3w,u,
+bn6,gtu,m,مسجد الجدود
+8sz,giu,m,Mosque of Ibn Masood|مسجد ابن مسعود|Ibn Masood Mosque
+a7z,fl2,u,
+a4q,eia,u,
+90q,gsg,m,الجـــامع الكــــبير - بورتسـودان|الجامع الكبير - بورتسودان|The Great Mosque - Port Sudan
+8ei,gsx,m,مسجد شهداء الأقصى||Al-Aqsa Martyrs Mosque
+7fe,gx4,m,مسجد الجمارك
+bi7,gl8,m,مسجد موفق
+9g5,bb3,m,مسجد الاسكان
+bxw,gpi,m,Abu Bakr Mosque|مسجد أبو بكر
+8ul,h2a,m,مسجد الحديقة||Garden Mosque
+ame,elm,m,
+ah4,e5a,m,
+alg,i8i,u,
+4sb,gcj,u,
+5rl,fvp,u,
+6vk,gh1,u,
+4tv,iqm,u,
+7q5,g1r,u,
+7pg,gbe,u,
+67d,fz9,u,
+520,g58,u,
+5ex,fyt,u,
+5b0,g5x,u,
+5z9,f8p,u,
+644,fo9,u,
+67h,fix,u,
+603,fim,u,
+5lm,gb4,u,
+aov,ght,u,

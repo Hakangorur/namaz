@@ -1,0 +1,41 @@
+wbh,q5f,u,
+9ee,lpt,m,مسجد
+vxh,p9a,u,
+vu6,om8,u,
+xzc,7rs,u,
+vrq,s0n,m,مسجد القدس||Masjid al Quds
+w91,qj3,m,مسجد العودي||Al-Awdi Mosque
+w1z,pvm,m,مسجد محرم||Muharram Mosque
+w2e,qij,m,مسجد الرحمة||Al-Rahma Mosque
+w7n,qa4,m,مسجد العامرية||Al-Amiriya Mosque
+w9a,pr9,m,مسجد دعبش||Daabash Mosque
+w1g,qfg,m,جامع النور||Al Noor Mosque
+wc0,qis,m,مسجد الديلمي||Al-Dailami Mosque
+vvn,pr7,m,مسجد الهدى||Al-Huda Mosque
+wet,qdj,m,الجامع الكبير برداع||The Great Mosque of Rada'a
+wcc,qez,m,مسجد الرباط||Rabat Mosque
+vwk,pzg,m,مسجد الغفران||Al-Ghufran Mosque
+w9m,qcv,m,مسجد الرباط||Rabat Mosque
+w51,qwn,m,مسجد السلام||Masjid as Salam
+vqf,qvw,m,مسجد السنة||Masjid as Sunnah
+vpq,qkh,m,مسجد الفتح||Al-Fath Mosque
+7e7,nbk,m,مسجد عباد الرحمن
+w7s,qa4,m,مسجد العامرية
+w9d,pr5,m,
+w46,q7e,m,مسجد السماوي||Al-Samawi Mosque
+vw7,q7v,m,مسجد النصيري||Al-Nusayri Mosque
+w24,qbx,m,مسجد عباس||Abbas Mosque
+yg5,qqr,m,
+m19,jxw,m,
+rig,ozp,m,
+q82,xia,m,
+jx3,3hl,m,
+jwz,3hq,m,
+jxm,3bt,m,
+jxc,3bt,m,
+jzr,3ed,m,
+jzo,3e4,m,
+jyp,3em,m,
+jyl,3eo,m,
+k1f,3gb,m,
+k1d,3ge,m,

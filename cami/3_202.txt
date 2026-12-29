@@ -1,0 +1,75 @@
+eb6,4i1,m,Masjid An-Nur||An-Nur Mosque
+bqh,xi9,u,Al Hikmah II
+cyp,10wy,u,Istiqomah
+c5g,zgs,m,Masjid Al Mukminin
+9l0,2qt,m,Masjid Raya Al-Munawaroh
+9me,2i8,m,Masjid Darussalam
+a0s,tiq,u,masjjid
+7jm,vgi,m,masjid assalam
+cub,10pp,m,mushalla
+a04,cf,m,Masjid Raya Ujung Tanjung
+9ya,v54,m,Masjid Syifaus Sudur
+doe,wxx,m,Masjid Al-Arafah
+duz,x2a,u,
+dpl,x9t,m,
+di6,w8j,u,
+dnj,w5o,u,
+dvp,wq2,m,Masjid Nurul Bahri||Nurul Bahri Mosque
+e11,x8b,u,
+bej,vj1,m,Masjid Al-Muhajirin
+bfj,viw,u,
+clx,yl7,m,Masjid Hbiburrahman
+dtz,ykq,m,Masjid At-Taqwa
+cfh,zjf,m,mesjid alhuda
+c7d,za2,m,masjid nurul iman
+c49,yyp,m,masjid al amin
+d1m,x1k,m,
+d5q,xf1,m,
+ded,x9x,m,
+dkz,z0y,m,
+cz2,ykj,u,
+dp8,yqj,u,
+de4,yjc,u,mushalla al munawarah
+cbd,z1e,m,komplek masjid al hidayah
+bx0,zfk,m,masjid annur
+c2n,yro,m,Masjid Hasan Basri
+chk,y93,u,mushalla
+c94,y5y,u,
+d6j,y8n,u,mushalla al muttaqin
+d2r,y9c,u,mushalla
+d6i,ye2,m,Masjid al ikhsan
+e8y,tbm,m,masjid suhada
+e2q,sso,u,mushalla
+f16,ury,m,masjid as salam
+fbq,ux1,m,masjid al makmur
+csk,zop,m,masjid baiturrahman
+cy8,zvp,m,masjid jamiatul awam
+d3t,107w,u,Al-Qiam
+dd6,yap,u,
+cmv,zcv,u,
+c4s,xme,m,
+diu,yii,m,masjid fi sabilillah
+dkk,ywl,u,mushalla
+dcp,yps,m,
+dof,yif,m,masjid aj jadid
+d2a,z6x,m,masjid al mubin
+8tr,tch,u,
+e1o,yp9,m,masjid muawwanah
+e2p,yra,m,masjid al hda
+dkd,y5v,m,
+dnp,y3j,m,
+cut,10l0,u,
+csj,y9o,m,
+i03,gv,m,Masjid Darussalam
+inl,vr,m,Masjid Raya Rimba Melintang
+phh,wdz,m,Masjid Baiturrahim
+djg,wsy,m,
+de4,wp8,m,||Masjid Al-Azhar
+doi,z8k,m,
+d5q,xer,m,
+bdl,zdf,m,
+chs,y6r,m,
+dwm,xq9,m,
+cpg,wzf,m,
+dki,zon,m,
+dz4,z7r,m,

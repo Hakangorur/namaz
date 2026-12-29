@@ -1,0 +1,43 @@
+m5m,dsx,m,Masjid Raya Arafah
+l0o,elc,m,Mesjid Shiratul Jannah
+l28,efe,m,Mesjid An-Nur
+j34,iuk,m,Mesjid Al - Hidayah
+mj6,egi,m,Masjid Ahlusunnah
+ld8,cz9,m,Masjid Baiturahmah
+lb3,d50,m,Masjid LDII Sabilul Jannah
+l40,d96,m,Masjid Ar-Rudhah
+kzp,cqs,m,Masjid Nurul Amal
+ksk,csw,u,Mushalla Baiturrahman
+l5a,djf,m,Masjid Nur Hakim
+nrt,eks,m,Masjid Al-Hidayah
+l7c,dt0,m,Masjid Alkautsar
+ndh,dqd,m,Masjid Baitul Karim
+iid,elt,s,Musholla Al-Ma'shum
+ioc,eo8,m,Masjid Miftahul Jannah
+yei,120h,m,Masjid Baiturrahman
+syw,oi,m,
+t4l,11k,m,
+ijo,fw4,m,Masjid Agung Ushuluddin
+l3r,faz,m,Masjid Ihsan
+m19,euq,m,Masjid Al-Furqan
+m5g,dt0,u,
+gzb,h3x,m,
+jkw,h4m,m,Masjid Istiqlal
+jqj,gsp,m,Masjid Raya
+jjd,go6,m,
+lvh,e2q,m,
+mca,e4f,m,Masjid Al Badar
+mp1,dfg,m,
+m7v,exd,u,
+mb7,exl,u,
+jv5,ene,m,Masjid Baitul Amal
+jn9,ewj,u,MESJID AL AMIN
+igp,hj3,s,MUSHOLLA AL IKHLAS
+l6k,dyr,m,Masjid Baburrahmah
+l78,e6y,m,Masjid Assalam
+ljw,d0i,m,Masjid Al-Hijrah
+lgf,f4r,m,Masjid Jami'
+lj6,fk9,m,Masjid Baitul Rahman
+lfu,ft4,u,
+lfe,evc,m,Masjid Babulhuda
+l5q,dr7,u,

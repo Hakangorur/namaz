@@ -1,0 +1,92 @@
+4m8,98q,u,
+ap7,1mc,u,
+ayh,2kn,m,Masjid An-Nur
+b5g,1vt,s,Surau
+5oo,549,u,
+haz,a1j,u,
+flb,3j2,u,
+lol,zat,m,Masjid Ar-Rahmaniah||Ar-Rahmaniah Mosque
+k0a,5lw,u,Masijd Marzukiyah
+ho3,4qe,u,
+hms,725,m,Masjid Al-Huda
+gaf,115d,u,
+mt2,xgg,u,
+qkd,n3m,u,
+qme,m5c,u,
+g7j,10b,m,Masjid Badlishah
+11he,9s,m,Masjid Khalifah Umar Abdul Aziz
+wgw,qyx,s,Surau
+clh,3mk,u,
+hcd,10ec,m,Masjid Al-Hidayah||Al-Hidayah Mosque
+9kg,45u,s,Surau Pekan Simpang Lima
+m6e,rj,u,
+lax,2cd,m,Masjid Kariah Batu 4 Sapintas
+j32,48j,u,
+hpa,yjr,u,
+qqo,uhj,m,
+11h4,9y,m,Masjid Khalifah Umar Abdul Aziz
+4v4,86e,u,
+73a,7eb,u,
+7nl,77k,u,
+32f,8yw,u,
+2hc,6w0,m,Masjid Nurul Falah, Taliair 7 Sungai Leman
+4bz,65y,s,Surau
+75q,59w,u,
+8p3,4py,u,
+929,wi9,m,Masjid Sungai Tengi
+95k,wj8,s,Surau
+91h,wi6,m,
+917,wip,m,
+90u,wit,m,
+99g,wto,m,
+11vw,nz2,m,Masjid Pekan Lama Sungkai
+iey,ybx,m,
+pyc,mmk,m,Masjid Saidina Umar Ibnul Khattab
+isc,z4n,u,
+j1l,zak,s,Surau Al-Fattah
+j0x,yuz,m,Masjid Raja Muda Musa II
+s1s,122v,s,Surau Al-Falah Kampung Piong
+t5v,1284,m,Masjid Jamek Kampung Pasir
+1014,mpe,m,Masjid Jamek Kampung Rahmat Changkat Sulaiman
+12km,rx0,u,
+116b,9fu,m,
+kdu,7wa,m,Masjid Ahmad Saifuddin Iskandar Shah
+lnx,7mn,s,Surau Harisiah
+m3b,6s6,s,Surau Hidayatul Hamidiah
+jxd,8m8,s,Surau Sungai Bugis
+lrk,627,m,Masjid An-Nur
+cgw,ff,m,Masjid Hashimiah
+cqa,5t,s,Surau Irsyadiah
+7ac,4vs,m,Masjid Sungai Nibong
+h5d,x6q,m,Masjid As-Syukriah
+ioa,to6,m,Masjid Al-Makmur
+ok4,12ea,u,
+kfa,125c,m,Masjid Jamik Behrang Ulu
+mkz,12cf,m,Masjid Sungai Dara
+ywe,s06,m,Masjid Jamek Felda Trolak Utara
+wdf,ts4,m,Masjid Felda Trolak Selatan
+xr6,w0a,m,Masjid Jamek Felda Trolak Timur
+x2m,qps,s,Surau Feldajaya
+11mp,s9t,m,Masjid Jamek Felda Sungai Klah
+guf,n06,u,
+11qo,2ny,m,Masjid At-Taqwa
+1140,3ab,u,Madrasah Amaliah
+10vr,2bu,m,Masjid Al-Khairiah
+ane,6oz,s,Surau
+nrs,s1s,u,
+55c,5u6,m,Masjid As-Saidiah
+55g,5u0,m,
+184,7ad,m,Masjid Pekan Sekinchan
+94v,4ip,m,
+6mq,5f2,u,
+60y,5ms,s,Surau Nur Hidayah
+blx,17b,m,
+bls,17a,s,Surau
+94t,4j5,m,Masjid Ma'muniah
+1b7,7f8,u,
+g4m,adr,m,
+11cu,9hk,u,
+dlb,ubl,s,Surau Nurul Ehsan
+10bs,3x7,u,
+123h,3bt,u,
+11rf,4aq,u,

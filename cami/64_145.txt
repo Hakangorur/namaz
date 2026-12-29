@@ -1,0 +1,50 @@
+5gi,gqg,m,Jamia Masjid Gulberg City Sargodha
+6fb,cn4,u,Jamia Musjid Hamid Ali Shah
+ao4,b00,m,Noor Masjid
+1rf,8hu,m,jamia masjid
+1ux,8k2,m,Masjid ahle hadees
+1w1,8ha,m,Jamia Masjid tooba
+1sm,8j7,m,Jamia Masjid Usmania
+1xr,8nk,u,Madrassah lil banat
+k6b,v5c,u,
+7dj,ddv,m,Jamia Masjid Riaz-ul-Jannah (Deoband)
+7dm,doi,m,Usmania Masjid Kot Fareed Road (Deoband) عثمانیہ مسجد کوٹ فرید روڈ، دیوبند
+6l5,c95,u,
+6z1,d7y,u,
+773,diy,u,
+6pl,cla,m,Jamia Masjid Ashrafia
+4tf,g30,m,جامع مسجد|مسجد جامع|Jamia Masjid
+4u4,gcn,m,مسجد بلال||Bilal Masjid
+4s9,gnj,m,جامع مسجد|مسجد جامع|Jamia Masjid
+50f,gag,m,Masjid Ali Murtaza
+560,g3l,m,Masjid Usman Ghani
+59o,fy3,m,Masjid Central Model
+5mv,e2a,m,Universty Mosque
+6ys,d9z,u,Janazzgah
+6k4,cr0,m,مسجد بلال||Bilal Masjid
+6lf,cwz,u,Markazi Jama
+6ky,d3v,u,Grain Market غلہ منڈی||Ghala Mandi
+6wi,cut,m,Block 19 Masjid o Imam Bargah
+6pg,cxq,u,Rehmania
+72w,d1o,u,
+719,czy,u,
+6pq,dhg,u,
+aph,ckh,u,
+8ec,lcy,u,Muhammdiya Ghossiya
+b7h,113r,u,Badar
+7o4,fve,m,Jamia Masjid Johar Colony
+10uy,vn7,m,جامع مسجد||Jamia Masjid
+10ux,vmf,m,
+4p2,g0a,m,Al Muslim Masjid
+72l,ep2,m,Masjid-e-Gulshan
+6up,f2g,m,Mubarak Masjid
+6d6,e44,m,Ayesha Masjid
+9r1,hs2,u,Imam Bargah Qasr-e-Zahra
+9tt,hth,m,Masjid Ayesha Siddiqa
+9rd,hw0,m,Masjid Hanfia
+9no,hol,m,Masjid Abu Bakar Siddique
+68i,d02,u,
+yy4,tut,m,مسجد بھیرہ موٹروے سروس ایریا ساؤتھ||Masjid Bhera Motorway Service Area South
+z70,tvc,m,مسجد بھیرہ موٹروے سروس ایریا نارتھ||Masjid Bhera Motorway Service Area North
+6z6,ewy,u,
+5mu,e2a,u,

@@ -1,0 +1,5 @@
+rk8,127k,m,Moschee Merseburg|مسجد مرزيبورغ
+gdq,zyb,m,Moschee Weißenfels|مسجد وايسنفلس
+11az,y0s,u,IKC Islamisches Kulturzentrum Halle|المركز الثقافي الإسلامي هاله|Islamic Cultural Centre Halle
+10ra,x2h,s,Islamischer Gebetsraum|غرفة الصلاة الإسلامية
+11ay,y0s,m,

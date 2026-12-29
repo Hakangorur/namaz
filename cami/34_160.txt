@@ -1,0 +1,23 @@
+ipc,axi,u,
+km1,68r,u,Arempula Darga
+is2,8hp,m,Masjid
+j4h,atu,m,Jama masjid
+j0s,b56,m,Killa Masjid
+jou,axf,m,Masjid
+7z2,44z,m,Masjid, Nelakondapalli
+dta,7fs,m,Masjid - Mudigonda
+jag,bt4,m,Masjid E Firdous
+ipr,bjo,m,Tummalagadda Masjid
+j3f,bg0,m,Nizampet Masjid
+isx,ba7,m,Tabellah Masjid
+ivh,bh1,u,mominan
+i4j,bq6,u,Hussaini
+j0n,ayr,u,
+k52,bh9,m,Makka Masjid
+j9v,a7m,m,Moti Masjid
+ki2,c5a,u,Hussain
+j0u,b57,m,Killa Masjid
+eyx,rvc,m,masjid.
+i3q,gjp,u,
+im6,bq5,u,
+i11,bcn,u,Mustafa Nagar mjd

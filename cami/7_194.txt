@@ -1,0 +1,15 @@
+3qi,8j,u,MESJID
+12gt,p3n,m,Mesjid Perkantoran
+124r,qia,m,MESJID ASAL ( Mesjid Penampaan )
+129m,qd2,u,MESJID MUHAMMADIYAH BLANGKEJEREN
+11z9,qen,u,MESJID
+12ck,q8s,u,MESJID
+12cp,q4g,u,MESJID RAYA BLANGKEJEREN
+11js,qn5,m,Mesjid Al Kausar Raklunung
+11z8,qep,m,
+11ju,qn1,m,
+124q,q97,m,
+1286,qkv,m,
+128g,qnv,m,
+124q,qic,m,
+cc,2ie,m,

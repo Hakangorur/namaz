@@ -1,0 +1,41 @@
+ij0,tk,m,Jamal e Mustafa Masjid
+fc0,1f5,m,Ghosia Mosque
+fe4,pd,m,Ghosia Mosque
+fqj,1jf,m,Mosque Baqar Abad
+jdq,1j2,m,ملتان پبلک اسکول مسجد||Multan Public School Masjid
+iqc,kk,m,WAPDA Town Mosque
+kcw,78f,m,Masjid-e-Ammar
+glj,397,m,پی ایف ایل مسجد||Masjid PFL
+h9f,2u7,m,NFC IET Mosque
+f2a,13x,m,Jamia Masjid Al-Hafiz Al-Sheikh Muhammad Ameen Bin Abdurehman
+fyf,18x,u,Khizra
+38o,ok5,m,Jamia Masjid Usman-e-Ghani
+jv7,4du,m,Al Mustafa Jamia Masjid
+k1o,4td,m,Jamia Mosque Sheikh Al Noori
+fsq,16f,u,Jamia Islamia Anwaar-ul-uoom
+frk,1qr,m,Gulzar E Madina Mosque, Block V,
+fqg,1jb,m,
+flb,16q,u,madni masjad
+k3x,pp,m,
+j1y,1o9,m,
+mo5,wfi,u,
+e5v,m,m,Faridia Mosque
+eso,9j,u,Jamia Farooq e Azam
+38o,ok7,m,Jamia Masjid Usman-e-Ghani
+2pj,oxg,m,Hospital Masjid
+mz2,wha,u,
+2gu,nyq,m,College Masjid
+35k,ogz,u,
+3bf,oav,u,Jamia Rehmania
+2gz,omg,m,Jamia Masjid Ali Al Murtaza
+2t6,ol4,m,School Masjid
+2wa,ol7,u,
+hmn,q70,u,
+hr9,q73,u,
+l20,jm,m,BZU Jamia Mosque
+kfs,j9,m,jamia masjid staff colony
+lxw,aeb,m,جامع مسجد|مسجد جامع|Jamia Masjid
+ms4,boi,m,masjid
+k6m,8uz,m,masjid
+l4o,9j2,m,masjid
+llh,9t0,m,masjid

@@ -1,0 +1,25 @@
+11ci,s29,m,Masjid Qariah Kampung Sawah Sunggala
+zr0,rda,m,Masjid Warisan
+z1d,ry4,s,Surau Raudhotul Ulum
+xpk,shm,s,Surau Ubudiah
+wt3,ry1,m,Masjid Kem Segenting
+wlf,ta2,s,Surau At-Taqwa
+wqc,tu9,m,Masjid Kariah Telok Pelandok
+11qx,rtp,s,Surau Al-Hijrah
+xf1,ydh,u,
+wzk,z6g,m,Masjid Kariah Sungai Raya
+wnd,zgt,s,Surau Al-Hidayah
+yco,vn7,u,
+v3n,10mk,m,Masjid Kariah Tanjong Agas
+xsx,zzh,s,Surau An-Nur
+tt2,10nx,u,
+tkr,10lc,m,Masjid Almuttaqin
+sx9,1185,s,Surau Ar-Raudah
+sfj,124w,m,Masjid An Nur Al Alam
+ti5,10zc,u,
+vtq,rem,u,
+9ig,c7p,u,
+xz1,sbb,u,
+zk5,rik,m,Masjid Kariah Teluk Kemang
+127t,ql5,m,Masjid RAMD
+wyr,x70,m,Masjid Jamek Pasir Panjang

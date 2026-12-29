@@ -1,0 +1,112 @@
+6qm,579,u,
+6ss,58s,u,
+yjk,7c1,u,
+vg4,67e,u,
+xi4,8kr,m,Mosquée Al-Islah|مسجد الإصلاح
+xqj,8q7,m,Mosquée Al-Taqwa|مسجد التقوى
+x4j,7gx,m,Mosquée Salah Eddine el-Ayyoubi|مسجد صلاح الدين الأيوبي
+rwx,4ql,m,مسجد الحي
+kkw,2n9,u,
+yts,7qg,u,
+wqj,8w5,u,
+nx2,g7v,m,مسجد العرباض ابن سارية
+nxh,g6g,u,|المدرسة القر‘نية العرباض ابن سارية
+jhr,k5k,u,
+wyb,7ir,m,Mosquée Abi Dhar Al-Ghifari|مسجد أبي ذر الغفاري
+aq0,rnh,u,
+1gr,skz,u,
+32e,smi,u,
+10wb,q6x,m,
+xpk,8cg,u,
+v43,5tx,m,Sidi Belkacem|سيدي بلقاسم
+v61,5wt,m,Sidi Harrag|سيدي حراڤ
+wcp,7ef,m,Mosquée Mustapha Elramassi|مسجد مصطفى الرماصي
+w4d,7jg,s,Salle de prière|مصلى
+wkl,7m8,m,Masjid Taouba|مسجد التوبة
+w3i,7tx,m,مسجد عبد الرحمن بن عوف
+xha,6ws,m,مسجد بدر
+w9h,5l5,m,
+wv7,6mr,m,مسجد الحرية
+vz6,71w,m,
+vrl,7np,m,
+hlv,zus,m,مسجد زيد ابن ثابت
+hye,zhb,m,مسجد الشيخ الإبراهمي
+ruf,plh,u,
+ucl,7so,u,
+nqm,31r,u,
+nhm,3j6,u,
+qc9,hql,u,
+jfu,j7s,u,
+wx5,5ui,u,
+u35,572,u,
+w26,6gh,u,
+h0s,pg6,u,
+g6k,o44,u,
+yp9,7c4,m,mosquee Hassanain
+z1x,7ie,u,
+t66,6th,u,
+jq2,fj9,u,
+6c8,5cx,u,
+7jn,5f7,u,
+4fz,5fu,u,
+4pt,5sr,u,
+2fu,but,u,
+6qi,574,u,
+2ax,cew,u,Sidi el Hachemi|سيدي الهاشمي
+287,cgk,u,sidi bouchaala|سيدي بوشعالة
+jf3,jlm,m,مسجد عبد الرحمان بن عوف
+bag,9r6,u,
+6bo,pgn,m,Mosqué kalaa
+7ck,63b,u,
+7ev,5qn,u,
+6ww,62m,m,Mosque Yousouf Seddik
+6f6,5jw,u,
+6ws,5pp,m,Mosqué de la Sunna|مسجد السنة
+745,5mr,u,الزاوية العلوية
+5ox,5py,u,
+5uq,5uz,u,
+6d5,52l,u,
+77x,6y9,u,
+656,5ss,u,
+za6,7cc,m,Mosquée El Kawther|مسجد الكوثر
+61n,49h,u,أبو بكر الصديق
+ubj,lqn,u,
+12ai,myh,u,
+utx,hmn,u,
+umq,k9s,u,
+h78,ria,u,
+wzu,7yf,m,Mosquée Hamza ibn Abd al-Muttalib|مسجد حمزة بن عبد المطلب
+x7l,7zf,u,
+xds,8xu,u,
+z84,7x0,m,
+sph,dl0,u,
+lu7,clw,u,
+ie0,mae,u,
+709,6c4,u,
+6xw,53c,m,Grande Mosquée
+wfg,4pd,u,
+10tq,8ax,u,
+dkz,qg2,u,
+x1a,8il,m,مسجد البخاري
+x01,61s,u,
+s5t,5pr,m,nouvelle mosquée
+rtu,5lt,m,Mosqué Fakhr Eddine Arrazi
+ur1,5cy,m,Mosquée Al 3ouina
+uip,5mf,m,mosquée Klouaa Charef
+udz,5g7,m,mosquée Malik Ibn Anas
+113g,d20,u,
+a46,gfu,u,
+wav,6bp,u,
+xe1,6xk,m,Mosqué badr|مسجد البدر
+xj4,6ki,u,
+xgv,6al,u,
+xm5,73w,u,
+xny,734,m,Mosquée Merinide|المسجد المريني
+5z4,5ib,u,
+69y,67x,u,
+vk6,cty,m,مسجد الاحسان
+ve2,dj5,m,
+uh4,lim,m,
+wed,r2v,m,
+wj0,ujx,m,مسجد خالد بن سعيد
+byo,4sn,u,

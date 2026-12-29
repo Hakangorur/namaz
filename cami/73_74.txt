@@ -1,0 +1,170 @@
+5wu,2ra,m,Omar ben Abdulaziz Mosque|مسجد عمر بن عبد العزيز
+65h,2x0,m,مسجد قباء
+qfj,l48,u,
+4xn,l3t,u,
+bix,e3z,u,
+6na,39r,u,
+6m1,3lk,m,مسجد عمر بن الخطاب
+gh5,8vv,m,Ulu Camii
+sfa,34,m,Gözlüce Mahllesi Camii
+tas,2lj,m,Fericek Mahallesi Camii
+rat,4e2,m,Bektaşoğlu Mahallesi Camii
+uzv,521,m,Yeşiloba Mahallesi Camii
+vtm,5lu,m,Mehmet Turgut Camii
+wlc,6md,m,
+xmt,8j6,m,
+l2b,5rl,m,Kuzuini Mahallesi Camii
+qa9,b1v,m,Güldüzü Merkez Camii
+pki,4au,m,Bağarası Mahallesi Camii
+t50,5ld,m,Belenözü Mahallesi Camii
+fx4,9px,m,Hacı Mehmet Kazancıoğlu Camii
+iuv,eya,m,Acar Mahallesi Camii
+h01,gop,m,Hacı Arif Bayram Cami
+i7s,l0o,m,Ceritler Mahallesi Camii
+ga7,9hn,m,Yavuz Sultan Selim Camii
+g9f,bcq,m,Abdülhamid Han Camii
+gxo,8gy,m,Şakir Atik Camii
+gnt,8b3,m,Küzeyne Hacı Yusuf Camii
+h03,98z,m,Ferahiye Camii
+gl4,9ag,m,Kör İmam Camii
+f2t,9op,m,Şeyh Muhammed Mansur Camii
+gbf,6wo,m,Muhammed Bedevi Camii
+d8j,e04,m,Arpakesmez Mahallesi Camii
+gbr,8vt,m,Helvacıoğlu Camii
+gpd,90r,m,Hacı Derviş Camii
+xwz,zqy,m,Sazgın Mahallesi Aşağı Camii
+hsf,8rg,m,İmam-ı Azzam Camii
+gss,8oa,m,Murtaza Paşa Camii
+gsf,95a,m,Çalık Camii
+ji3,iro,m,Küplüce Mahallesi Camii
+kpe,ii1,m,Küçükkonak Mahallesi Camii
+rg8,qg9,m,
+kq3,wn8,m,Yeni Değirmen Mahallesi Camii
+o1g,12im,m,Tüzel Mahallesi Camii
+gnq,8y3,m,Katrancı Camii
+goz,8vo,m,Kara Kadı Camii
+gfz,94f,m,Şeyh Ahmet Camii
+gm0,936,m,Tabakhane Camii
+h69,9ho,m,Şurahbil Bin Hasene Camii
+jw6,cz7,m,Topdağı Mahallesi Camii
+a6j,19i,m,
+i1z,t4g,m,
+12ax,u6y,m,Rabia Camii
+omz,s6w,m,
+11sx,w06,m,Akbulut Mahallesi Camii
+yb7,1097,m,Havalimani Camii
+qom,s40,m,
+nj2,eoj,m,Polatbey Mahallesi Camii
+zfj,4md,m,Belentepe Mahallesi Camii
+gsz,hk9,m,Kapdeğirmeni Mahallesi Camii
+hp6,109w,m,Karacurun Mahallesi Camii
+ld1,uik,m,Kılcan Mahallesi Camii
+iea,prp,m,Karakoyunlu Mezrası Camii
+icb,12ax,m,Selmincik Mahallesi Camii
+v9f,ldw,m,
+pt1,gvd,m,Yılanca Mahallesi Camii
+5ci,iry,u,
+io6,mgh,m,Göktaş Mahallesi Camii
+tzg,9ep,m,Yeşilpınar Mahallesi Camii
+h6v,tnc,m,Erikliyayla Mahallesi Camii
+xro,3mo,m,Sabanlı Mahallesi Camii
+w1i,2b7,m,Koçyağız Mahallesi Camii
+y6c,dm5,m,Çöreklik Köyü Camii
+wd1,iju,m,
+pdw,127b,m,
+vhi,ncd,m,
+war,u2v,m,
+w1d,e13,m,
+gbh,944,m,Özbek Camii
+gjc,95s,m,Cüneyne Camii
+gj7,8zn,m,Muallak Camii
+go8,942,m,Mehmet Paşa Camii
+11j1,ytg,m,
+m4l,ei8,m,Hizolar Mezrası Camii
+ty5,ymf,m,
+xvk,kv7,m,
+xr7,lar,m,
+gnt,9jd,m,Hacı Cümbüş Cami
+gke,ar8,m,Beşevler Mehmet Recep Akis Camii
+g2k,ae4,m,Hacı Faruk Kayabaş Camii
+a60,108n,m,
+j09,7ur,m,Resul Osman TOKİ Camii
+8ib,ysv,m,Ar-Rai Mosque
+a7t,6fj,m,
+aej,m2u,u,
+38p,p28,u,
+3g0,q3q,u,
+7uc,gxp,u,
+4s1,qar,u,
+4wy,jjx,u,
+2sx,kqi,u,
+2qv,kk8,u,
+bca,vbh,m,Çıldıroba Mahallesi Camii
+644,v6e,u,
+4be,s19,u,
+48p,t6r,m,مسجد عمر بن الخطاب
+28g,o75,u,
+1bi,kot,u,
+ml,pw4,u,
+160,pw5,u,
+x7,pni,u,
+h50,p9e,m,Bozcayazı Mahallesi Camii
+f2i,kyc,m,Yavuzlu Mahallesi Camii
+e2y,lc8,m,Ekincik Mezrası Camii
+zyy,y8t,m,Hasan Hoca Sanayi Camii
+6l3,35c,m,مسجد الميتم الإسلامي||The Islamic Orphange Mosque
+6ik,44l,u,
+6nk,3wh,u,
+6ab,2zq,u,
+1xy,5xr,u,
+71t,3rs,u,
+62t,3gp,u,
+gbg,836,m,Selma Solmaz Camii
+gts,9b0,m,Muradiye Camii
+het,7zt,m,Hacı Nurettin Acembaba Camii
+757,3ji,u,
+65j,3xq,u,
+6v4,2zr,u,
+ylw,wpt,m,Körkün Merkez Camii
+gkn,8tv,m,Canbolat Paşa Tekke Camii
+gmu,8ts,m,Kilis Mevlevihanesi
+gr8,8za,m,Şeyh Hıdır Camii
+gj7,8jg,m,Zeytinli Camii
+hep,8qj,m,Fatih Camii
+h89,7me,m,Ekrem Çetin Camii
+bgm,6hf,m,
+126y,t18,m,Bağlarbaşı Camii
+114k,nbj,m,
+11ws,o8z,m,Karakuzulu Cami
+xeb,11vv,m,
+yhu,waj,m,Mahmut Dai Camii
+yow,whp,m,Şahinbey Mahallesi 1. Camii
+va5,frw,m,
+w0j,e5w,m,
+yjr,ckk,m,
+gh3,a3n,m,Hacı Salih Cami
+b7d,6du,m,
+10n,mg9,u,
+hyo,7fp,m,Toki Camii
+jnw,27r,m,Duruca Mahallesi Camii
+h7e,9s1,m,Bilal Habeş Camii
+gvw,937,m,Akcurun Camii
+118h,1239,m,Gürsü Mahallesi Yeni Camii
+gu5,a27,m,Asri Mezarlık Camii
+g4s,7q3,m,Şükrü Karapınar Camii
+hjc,9w8,m,Mevlana Şehitlik Camii
+cep,rvo,m,Bilal-i Habeş Camii
+11xa,zlu,m,Yalnızbağ Mahallesi Camii
+dcd,zzi,m,Merkez Cami
+127a,tl5,m,Abdulkadir Konukoğlu Camii
+kr6,b9a,m,Hacı Mustafa Servet Camii
+hyi,83d,m,7 Aralık Üniversitesi Camii
+h2l,7v8,m,Tutluk Camii
+g29,8kp,m,Hacı Mehmet Fahrettin Ballıoğlu Camii
+y7e,nxc,m,
+t62,zpd,m,
+yv4,ir3,m,
+12bx,jkt,m,
+7ez,knv,m,
+4tu,lta,m,مسجد مزارع دويبق
+i3a,8l7,m,Yunus Emre Camii

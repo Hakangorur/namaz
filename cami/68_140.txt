@@ -1,0 +1,90 @@
+v81,t8n,u,
+ta0,opi,m,
+tnk,pom,m,
+sx2,oma,m,Muslim Abad Mosque
+xdn,xjr,u,Hazrat Anis Bin Malik Masque
+xkr,tcy,m,Char Bagh Jami Masjid
+xc6,sfz,m,Hazart Naib Masjid
+uko,rz4,m,
+tjy,pmn,m,
+m0h,txn,m,Kadibagh Mosque
+sm6,o9y,m,
+xw1,x1y,u,
+10ra,s91,m,Mosque
+vtc,myp,m,Sediq Khan Mosque
+r2t,x13,u,Abobakar Masque||abu baker
+x0o,x98,m,Khwaja Sediq Mosque
+x2k,xgp,m,Mehtarlam Baba Masjid
+wig,xoq,u,
+i2a,127t,u,Masque
+gmr,11kr,u,
+pji,cjf,m,Mosque
+wq9,x33,u,
+xld,xsx,u,
+xf4,z13,u,Park Mosuqe
+vt8,zqf,m,Said Jamal Uddin Afghan Mosque
+wyi,wxy,m,Jwe Haft Masjid Sangi
+vdk,v9b,u,
+v5l,vkd,u,
+vb3,vk3,u,
+v0l,vlk,u,
+v0q,v5e,u,
+v1d,uy2,u,
+v4l,usl,u,
+v2q,uio,u,
+v3g,vpq,u,
+v9l,wjo,u,
+v86,vvi,u,
+vde,w48,u,
+vij,vxt,u,
+vgx,vjz,u,
+vjl,vg8,u,
+vxb,ui3,u,
+vr8,u3q,u,
+w4k,u85,u,
+trl,vmc,u,
+twq,ve4,u,
+xlv,uuf,u,
+uh7,vem,u,
+u49,vu9,u,
+zmx,qso,u,
+xvo,120x,u,
+xzy,10z3,u,
+ys3,12fw,u,
+10j2,119s,u,
+ws7,10vn,u,
+xzx,108e,u,
+y1o,107a,u,
+x24,zwg,u,
+zk2,zjn,u,
+vmo,ylo,u,
+xcr,y77,u,
+kb8,pyq,u,
+11ne,8ud,u,
+12j1,i0v,u,
+yfw,whz,m,Tablighan Mosque
+wv3,zz7,m,Eid ga Mosque
+xfl,zlh,u,Gumbazi Masque
+rwr,10a1,m,د ملا آخند زاده صاحب جومات
+x60,106l,u,
+zja,11qe,u,
+yf3,whr,m,Tablighan Mosque
+xyc,yko,m,
+wi1,1086,u,
+w42,zsq,u,
+wbh,xse,u,
+x1p,xnt,m,Abobakar Siddiq Mosque
+wce,1260,u,
+xq3,y3p,u,
+x0n,r69,m,
+ziw,r3b,u,
+100f,r16,u,
+zxv,qzi,u,
+zm2,r33,u,
+zn0,qso,u,
+zhr,qt2,u,
+wrx,q0s,u,
+xm5,mun,u,
+yn1,qn2,u,
+kb7,pyq,u,
+qzl,wxz,m,Abubaker Jama Jumat

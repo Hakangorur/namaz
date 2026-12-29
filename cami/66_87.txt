@@ -1,0 +1,51 @@
+tko,22h,m,مسجد البشير||Al-Bashir Mosque
+v4r,2x6,m,جامع الخلفاء الراشدين
+shu,8s0,m,جامع ابراهيم الخليل
+rvv,l4n,m,جامع الشاكرين||Al-Shakrin Mosque
+owu,nas,m,جامع بر الوالدين||Br Al-Walidain Mosque
+ryy,lmm,m,جامع سعد بن ابي وقاص||Saad Abi Waqas Mosque
+rmj,k9a,u,
+roa,jsf,u,
+rph,jrn,m,جامع سراج المنير||Siraj Al-Munir Mosque
+re2,k8d,u,
+qo1,kdv,m,جامع عثمان بن عفان
+qcs,ky4,m,جامع علي بن أبي طالب||Al- Bn Abi Talib Mosque
+ywf,rtn,m,جامع الحق المبين
+s4r,n01,m,جامع الويسي||Al-Waysi Mosque
+rlu,n5g,m,جامع المدلل
+s6j,ksb,m,جامع الرقيب
+rkh,ku9,m,جامع الفرقان
+r2g,l0n,m,جامع الراوي
+rlm,l30,m,جامع الفرقان
+r0i,k68,m,جامع شاكر الضاحي||Shaker Al-Dahi Mosque
+qz1,ksp,m,جامع الفاروق
+r67,kkk,m,جامع الصديق
+r39,kf3,m,جامع الشيخ خليل الفياض
+r7s,k14,m,جامع الفلوجة الكبير
+ro1,nrt,m,جامع الحسين بن علي||Al-Hussain Bin Ali Mosque
+r9u,mc2,m,جامع الخلفاء
+rxr,nkx,m,جامع الحسن
+pvc,lvn,m,جامع التقوى||Al-Taqwa Mosque
+ps8,mkq,m,جامع الشمري||Al-Shamari Mosque
+r6v,m7s,m,جامع الهداية
+s8i,l90,m,جامع احمد البدوي||Ahmad Al-Badawi Mosque
+pd2,mcn,m,جامع الانبياء
+scv,n89,m,جامع الشهداء|جامع شهداء الفلوجة|Al-Shuhada Mosque
+s1s,nh0,m,جامع الحسن بن علي||Al-Hassan bin Ali Mosque
+rzz,mv2,m,جامع سعد بن معاذ||Saad Bin Maaz Mosque
+rea,lzv,m,جامع سيدنا عثمان بن عفان
+s7r,mln,m,جامع التوفيق||Al-Tawfiq Mosque
+s1n,ks0,m,جامع الرقيب||Al-Raqib Mosque
+rrc,k01,m,جامع ابو ايوب الانصاري||Abu Ayub al-Ansari Mosque
+rj7,l3l,m,جامع الفرقان||Al-Furqan Mosque
+r9v,k7q,m,مسجد السعدون||Al-Sahdun Mosque
+r44,lr7,m,جامع حمود المحمود
+ilb,111h,m,جامع الطبيب||Doctor's Mosque
+vv4,r4v,m,جامع سيد الانام (عليه الصلاة والسلام)
+wiy,rpm,m,جامع الودود
+cnh,s4y,m,جامع الرحمن||Al-Rahman Mosque
+rz5,o5m,m,جامع الحسن البصري||Al-Hasan Al-Basri Mosque
+ty6,1jz,m,مسجد الروضة المحمدية||Al Rawda Mosque of Muhammadiyah
+pog,ngn,m,مسجد السلام السلفي||Al-Salam Mosque
+tuo,22a,m,مسجد سيدنا خالد بن الوليد|مسجد الخالدية الكبير|The Masjed of our master Khaled bin Al-Walid
+rrc,m14,m,جامع الروضة المحمدية||Rawdha Muhammediya Mosque

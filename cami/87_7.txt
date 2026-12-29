@@ -1,0 +1,11 @@
+8w6,pta,m,Masjid / Salle de Prière
+6fw,tc3,s,Salle de prière
+9kp,oex,u,Association des Projets de Bienfaisance Islamique en France
+9fd,qnj,m,Mosquée de l'Union
+9yy,oye,m,Mosquée du Foyer
+9mz,ofu,m,Mosquée La miséricorde
+cjz,361,m,Mosquée de Gignac
+9vq,p3x,m,Grande mosquée Averroes
+6bg,seo,m,Mosquée Aicha
+85a,sid,m,Mosquée En-Nour
+8u9,q5g,m,Mosquée Avicenne

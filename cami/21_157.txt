@@ -1,0 +1,25 @@
+hn4,g54,m,MIET Masjid
+gxv,h3s,m,Masjidul Huda
+iup,gk6,u,SEMPATTU MASJID
+fvy,3ua,u,
+lxq,l8n,u,
+n1e,jay,u,
+pp2,opj,u,
+o9y,fh3,u,
+msn,e80,u,
+ohx,e4o,u,
+oel,f5a,u,
+o1z,f6d,m,Nanna Munna Mosque
+oja,eth,m,Hajath Saiyad Mosque
+ohr,e5l,m,high road mosque
+ot0,ew1,m,Hazrat Chan Masthan Mosque
+kh3,oko,m,NITT Mosque
+p2u,f93,u,
+o7z,e3p,m,General Bazaar & Pensioner's Street Mosque
+o78,e3m,m,Ladies Niswan Masjid
+lxt,etv,m,
+ly9,ets,m,Jamal Mohamed College Mosque
+loc,esb,m,Markaz Masjid
+m8e,fbp,m,Jailaniya Mosque
+md8,ew5,m,Noor Mosque
+m4d,f1z,s,Prayer Hall

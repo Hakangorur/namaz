@@ -1,0 +1,126 @@
+idz,v50,m,Ganpur Baitul Jannat Jame Mosque
+4ch,11h0,u,এটুআই ভৈরব পৌরসভা ডিজিটাল সেন্টার||Mohammed Mamun
+c6y,c97,m,Al-Menon Mosque
+buf,ddj,m,Ghagotia Mosque
+8l,d9g,m,Mia Bari Mosque
+895,hot,u,
+4h4,ysg,m,Hazari Bari Jame Masjid
+4a5,xld,m,Nilkuti Bus Stop Jame Masjid
+4aa,xa3,m,Baganbari Jame Masjid
+46c,w9w,m,Narayanpur bustand(fajorer bari)jame mosque
+40j,tzy,u,মেরাজুল মোমেনিন জামে মসজিদ
+3n4,s34,u,শীবপুর বাজার জামে মসজিদ।
+2pn,pn3,m,Marjal Bus Station Jame Masjid
+2cj,p4m,m,Gabtoli Bazaar Jameh Masjid
+1l2,o1k,m,Lalkhartek Sharif Mosque
+1we,oex,m,Kamartak Bus Station Jame Masjid
+w0,mws,u,সৃষ্টিগড় বাজার জামে মসজিদ।
+b6,m0s,m,Srifulia Baitul Mamur Masjid
+jx,m34,m,Hazi Bagan Kazi Bari Jame Masjid
+6x,l1f,u,Tan Kunderpara Jame Mosjid
+c8o,2rs,m,Baitul Malek Jaamee Masjid
+wwv,brk,m,Natun Bazar Eidgah Masjid
+2nm,hyl,m,Dhanua Kazi Bari Mosque
+w5w,c1d,u,Hossainpur Hospital Jame Mosjid
+wcr,bqq,m,Hossainpur Upazila Jame Masjid
+wpp,brq,u,Thana Mosjid
+whz,bve,u,Court Mosjid
+w4h,bta,m,Hossainpu Jame Masjid
+pdm,dz2,u,Pakundia Upazilla Jame Mosjid
+tx9,7jk,m,Kateyapara Jami Mosque(কাতিয়াপাড়া জামে মসজিদ)
+ttm,7zx,m,Jami Mosque(জামে মসজিদ)
+u2s,7xu,m,Jami Mosque(জামে মসজিদ)
+u83,7jd,m,Mahlul Jami Mosque(মহলুল জামে মসজিদ)
+ffb,w4i,m,Medical College Masjid
+p45,xgp,m,Hospital Masjid
+yqq,lsz,u,
+ypv,lo8,u,
+xpj,lfd,m,Modani Masjid
+pd1,dxj,u,Pakundia Sadar Eidga
+nju,ebn,u,Sayadga Eidga
+mqy,ej1,u,Eidga
+lk9,ehz,m,Darul Islam Jame Masjid
+z0k,9yi,m,Gorbishudia Jame Masjid
+wut,6lm,m,Nama Porshipara Jami Mosque
+7fu,ht4,m,Mosque
+jb5,unv,u,Moitpur jame mosjid
+110e,n0y,u,মহিনন্দ চরপাড়া জামে মসজিদ
+3bf,11g0,m,Shahi Masjid
+8am,kky,u,চুলা আড়াইআনি জামে মসজিদ
+gt5,jb7,m,Dorgha Bazar Mosque
+fix,lko,m,Barachapa Bazar Central Mosque
+aj7,fkq,u,Nurani Mazibari Mosjid
+2az,hy0,u,ধানুয়া দক্ষিণপাড়া মসজিদ
+2xv,i3j,m,Shibpur College Gate Mosque
+2zp,hu9,u,Dhanua Eidgah
+38c,icx,m,Shibpur Bus Stand Mosque
+2zw,igq,m,Shibpur Thana Mosque
+2to,hsw,m,Amena Mosque
+2lw,hr8,m,Dhanua Molla Bari Mosque
+2rs,i9s,m,Ashrafia Madrasa Masjid
+em,v2m,u,Srinidhi Station Mosjid
+k60,cn1,m,Shah Mahmud Masjid o Balakhana
+xk3,mk4,u,Sholakia Eidgah math শোলাকিয়া ঈদগাহ ময়দান
+cbs,nwh,m,Uttor Poradia Bridge Songlogno Jame Mosque
+amv,c3s,m,
+avt,c4a,m,
+8q6,4xl,m,
+b47,f7e,u,
+ys2,qed,m,Isha Khan Jame Masjide
+6yj,ggw,m,Khan Bari Masjid
+6vq,glf,m,Sayeder Gaon Jame Masjid
+y9a,kyb,m,Pagla Mosque
+b4o,f2l,m,mosque
+894,hos,m,Mosque
+8d5,jkv,u,
+48n,11am,m,Bus Stand Masjid
+48t,117g,m,Meher Chan Jame Masjid
+yx8,24,u,Pachua Jame Mosjed
+yzv,vy,m,Bharuila Jame Masjid ভারুইল জামে মসজিদ
+yvp,xx,u,দক্ষিন পুখুরিয়া বাইতুল হামদ জামে মসজিদ
+z0e,24e,u,দক্ষিণ পুখুরিয়া জামে মসজিদ
+z6f,1un,u,পুখুরিয়া পশ্চিমপাড়া জামে মসজিদ
+z7d,39h,m,Gafargaon Bus Stand Mosque
+z77,3lh,m,Chan Jama Masjid চাঁন জামে মসজিদ
+z4b,3qg,m,Gafargaon Kendrio Bazar Masjid গফরগাঁও কেন্দ্রীয় বাজার মসজিদ
+z1k,3oe,m,Gafargaon Railway Station Platform Jame Masjid গফরগাঁও রেলওয়ে ষ্টেশন প্লাটফর্ম জ
+yw0,43f,m,Nishai Sorkar Masjid, gafargaon
+yrc,4cx,m,Gafargaon Markaz Masjid গফরগাঁও মার্কাজ মসজিদ
+ymu,4l6,m,Upazilla Parishad Mosque
+yjj,489,m,Baitul Salat Jame Masjid
+yed,4s2,m,Gafargaon Imam Bari Mosque
+14t,11q7,m,Jame mosjid
+w6y,cea,u,
+w29,bxd,m,Murgi Mohal Mosjid
+w5v,c1e,m,
+wyd,c3i,u,
+wwv,brk,m,
+z0k,9yj,m,
+wpp,brr,m,
+wcs,bqr,m,
+xin,lz9,m,shahidi mosjid
+xd7,lrd,m,
+xu7,j7r,m,Mosjide Hamida
+w4g,bta,m,
+xym,l5x,m,poura masjid
+usl,d1a,m,thadarkanda bazar jame mosjid
+u8o,fe9,m,ashutia bazar jame mosjid
+pdm,dz4,m,
+xjd,mgo,m,Sholakia mosjid
+yhd,laf,m,Shapla Mosque
+yd4,ld6,m,DC Office Mosque
+iva,mxo,m,kolamahal Jame Mosjid
+j5u,mrv,u,katiadi Central Eid Gah
+emv,hsz,m,
+54n,10ps,m,Bhairab Stadium Mosque
+wxh,bs1,u,Hossainpur Central Eidgah
+whz,bvc,m,
+1ey,11fs,m,Afccl new colony old mosque
+1f3,11gm,m,afccl new colony mosque
+4au,12cf,m,
+4q4,12ai,m,
+c4f,nwu,m,Poradia Bazar Central Jame Mosque
+871,r4h,m,Belabo Bazar Central Jame Mosque
+fiy,lko,m,Barachapa Bazar Central Mosque
+f1p,lga,u,
+k93,cbh,m,Sadi Masjid

@@ -1,0 +1,24 @@
+1jc,vct,u,Niyazoba Məscidi
+oex,a9y,u,Məscid
+k5x,eni,u,Böyük məscid
+ka2,d24,u,İmam Həsən məscidi
+jsz,b49,u,İmam Zaman Əsgəri məscidi
+jbp,g1v,u,Qardaşlıq məscidi
+g80,4ty,u,Əbülfəzl Ağa Məscidi
+egn,a6x,u,Ana Yurd Məscidi
+epb,9f2,u,Ramazan məscidi
+do5,d8d,u,Məhəmməd Peyğəmbər Məscidi
+bme,fjy,u,Xeyirxahlıq Məscidi
+c7l,8s2,u,Mübarək Məscid
+aa7,30h,u,Təzə Məscid
+a38,9gx,u,Yaşıl Məscid
+avi,9wg,u,Obalar Məscidi
+aqx,5vr,u,Həzrəti Abbas Məscidi
+ck0,5r,u,Məhəmməd Peyğəmbər Məscidi
+eg4,to,u,Ya Hüseyn Məscidi
+dfo,1x,u,Cümə Məscidi
+iat,3yg,u,Şəhidlər Məscidi
+h50,3h9,u,Yeni Məscid
+g41,385,u,Cənnət Qapısı Məscidi
+jrt,5w9,u,Yaşıl Məscid
+iuj,5kk,u,Bikəxanım Məscidi

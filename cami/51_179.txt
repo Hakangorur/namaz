@@ -1,0 +1,190 @@
+84i,6bp,u,
+mqg,3e1,m,Baitul Aman Jame Masjid
+rrg,g0,m,হারানো মসজিদ - Lost Mosque
+dfg,pcn,m,
+d82,q1t,m,
+d0x,qye,m,
+cq3,rkp,m,
+dmw,qqz,u,
+dpc,qqd,u,
+enp,prw,u,
+d00,qg2,m,
+78b,rvk,u,
+7gx,rzt,u,
+7ca,sc6,u,
+7lw,sbt,u,
+7yh,scp,m,Goytapara BGB Jame Mosque
+8fg,t0r,u,মদজিদ
+5zk,rx0,u,
+7p9,s3b,u,
+8yk,td9,u,
+65y,suz,u,
+5rw,r94,u,
+6be,rij,u,
+6cd,rfl,u,
+6os,rg4,m,Shoulmari Jame Mosque
+6mt,rhu,u,
+c5b,pax,u,
+c5u,pan,u,
+ck6,owq,m,
+b3p,q8u,m,
+bmb,qpl,m,
+bpd,r18,m,
+cch,r2v,m,
+b8u,puu,m,
+bi5,pkj,m,
+bku,pwn,m,
+bvf,pyc,m,
+bzq,pmi,u,
+chd,prz,u,
+co6,q4p,u,Jame Mosjid
+cq2,q4n,u,
+crq,q8o,m,
+crt,q9p,m,
+cxg,pw2,m,
+a5g,p9q,m,
+aip,p8p,u,
+4ip,o5d,m,Bagh mara mosque
+5fl,oh6,m,North bondorber mosque
+5fr,o86,m,char bondorber mosque
+5vi,od1,m,kutir char mosque
+5ph,npw,m,Foluyar char mosque(ফলুয়ার চর মসজিদ)
+c9d,ron,m,
+cby,rts,u,
+ad7,t26,m,Char Boalmari Jame Mosque ( চর বোয়ালমারি জামে মসজিদ )
+8wq,s6d,m,Danggua Para Jame Mosque ( ডাংগুয়া পাড়া জামে মসজিদ )
+8wz,s6o,m,Mosque based children and public education activities ( মসজিদ ভিত্তিক শিশু এবং প
+9op,s81,m,East Chengtapara Mosque
+a0h,r50,m,Majhi Para Mosque
+bum,et2,u,
+9h5,doq,u,
+6og,ohf,m,Moddho khonjon mara mosque
+6iz,ooz,m,South khonjonmara Mosque
+9vj,ozj,m,Mosque(মসজিদ)
+bsg,rjl,m,
+avz,cbk,u,
+8oz,qwj,m,Baroikandi Bazar Jame mosque ( বড়াই কান্দি বাজার জামে মসজিদ )
+91c,r2j,m,Mosque Okra Kanda ( মসজিদ ওকড়া কান্দা )
+95v,qxe,m,Batar Village Poshcim Para Jame Mosque ( বাতার গ্রাম পশ্চিম পাড়া জামে মসজিদ )
+9bq,r32,m,Batar Village Uttar Para Jame Mosque ( বাতার গ্রাম উত্তরপাড়া জামে মসজিদ )
+8e6,qv7,m,Boraikandi Mosque ( বড়াই কান্দি মসজিদ )
+8lv,eee,m,Dokkin Khamr bud jame Mosque
+6u2,flu,m,Tali para jame Mosque
+4rk,rcx,u,
+74n,rax,m,ChatlaKanda Mosque ( চৎলা কান্দা মসজিদ )
+6ll,qkr,m,Moddho Baushmari Mosque ( মধ্য বাউশমারী মসজিদ )
+6up,pmb,m,Mosque Dakkhinpara Taluarchar ( মসজিদ দক্ষিণপাড়া টালুয়ার চর )
+7cd,pya,m,Mosque Taluarchar PashcimPara ( মসজিদ টালুয়ার চর পশ্চিমপাড়া )
+76j,q9o,m,Taluar Char Mosque ( টালুয়ার চর মসজিদ )
+7bd,qlo,m,Jame Mosque Taluar Char O C R Songlogno ( জামে মসজিদ টালুয়ার চর ও সি আর সংলগ্ন 
+a6j,rwk,m,Jame mosjid
+a4v,rrt,m,Jame mosjid
+b0o,s8t,m,Jame mosjid
+aro,spz,m,Jame mosjid
+b26,rkw,m,Jame mosjid
+bhv,sdi,m,Jame mosjid
+bs9,sir,m,Jame mosjid
+a4e,r1m,u,Mosjid
+aj3,r7e,u,
+blu,r75,u,Dantbhanga Markaz Mosjid
+8tm,eez,m,Cacal Bazar jame mosque
+952,egg,m,Cascol notun grm jame mosque
+9n,k2m,u,Vanga Para Jame Mosjid ( ভাঙা পাড়া জামে মসজিদ )
+k8,k8p,u,Ansar Dilar Para jame mosjid ( আনসার ডিলার পাড়া জামে মসজিদ )
+qk,k1y,u,Beparipara Hafezia Madrasha ( বেপারী পাড়া হাফেজিয়া মাদ্রাসা )
+s8,k7y,u,Panati Para Jame Mosjid ( পানাতি পাড়া জামে মসজিদ )
+14l,kuc,u,Uttar Kodalkati High School Para Mosjid ( উত্তর কোদালকাটি হাই স্কুল পাড়া মসজিদ 
+9ka,ejx,m,Gov. jame mosque
+76l,pd8,m,South Bamcharre jame Mosque
+79,lbm,u,Uttar Chor Sajai Mandalpara Jaynal Master er Bari Songlogno Jame Mosjid (উত্তর চ
+ib,krv,u,Uttar Chor Sajai Mandalpara Jame Mosjid ( উত্তর চর সাজাই মণ্ডলপাড়া জামে মসজিদ )
+13u,ktt,u,Uttar Chor Sajai Mandalpara Mosjid & Maktab ( উত্তর চর সাজাই মন্ডল পাড়া মসজিদ ও
+10z,l9n,u,Uttar Chor Sajai Mandalpara Afajer Bari Songlogno Jame Mosjid ( উত্তর চর সাজাই ম
+7v1,po8,m,South tapurre mokaddesh house Mosque
+7ck,pag,m,Bancharre bazar jame Mosque
+8s3,q3u,m,South Tapurre jame Mosque
+8qu,q08,m,South Tapurre West jame Mosque
+af5,d3h,u,
+9up,q53,m,Moddho tangari para jame Mosque(মদ্ধ টাংগারিপারা জামে মসজিদ )
+9ic,q2k,m,Tapurre Mosque
+9fm,q36,m,Tapurre Mosque
+92i,eg8,u,Akatai Sokttoi
+61i,pag,m,Kurban Alli Jame Mosque
+3i9,och,m,mosque with d c road konachipara
+9mr,swe,m,Char Boalmari Jame Mosque
+9y3,phf,m,Hamidpur jame Mosque(হামিদপুর জামে মসজিদ)
+9yg,pp1,m,Hamidpur East jame Mosque(হামিদপুর পশ্চিম জামে মসজিদ)
+9u5,qab,m,tangari para jame Mosque(টাংগারি পারা জামে মসজিদ)
+a58,p9j,u,Mosjid
+4ar,l6q,u,
+39s,kse,u,
+2dm,lmk,m,Mosque nearby Katcha Road
+2cv,l39,u,
+86b,d8i,u,
+78v,dfn,u,
+6ie,dqj,m,Wakia Mosque
+bbn,qq0,u,ঊজান ঝগড়ার চর দক্ষিন পাড়া জামে মসজিদ
+80v,6g4,m,Sadua Damar Hat Beparipara Jame Masjid
+5ou,plu,m,Upazilla Model Mosque
+cgf,95i,m,Ulipur Shahi Masjid
+nq2,akk,m,
+6il,cet,u,
+6g5,cfi,u,Eidgah
+7pa,bci,m,macha bandha namachar jam e mosque
+nv2,9ep,m,Jama Masjid Station স্টেশন জামে মসজিদ
+nzg,96r,m,Upazila Masjid উপজেলা জামে মসজিদ
+sir,t6,m,Borobari Bus Stand Jame Masjid
+qoo,6ry,m,Kathal Bari Mosque
+nz2,aa8,m,Bus Stand Mosque, Kurigram বাসস্ট্যান্ড মসজিদ, কুড়িগ্রাম
+o43,aw0,m,Zilla Porishod Mosque
+o5y,b3q,m,Central Graveyard Mosque কেন্দ্রীয় কবর স্থান মসজিদ
+ojz,btu,m,Gowhor Park Mosque Kurigram
+zii,f0x,m,Jannatun Ferdowa Mosque
+zys,es8,u,নাগেশ্বরী দারুন নাজাত জামে মসজিদ
+8e3,5y1,m,
+bbm,qq0,u,উজান ঝগড়ার চর দক্ষিন পাড়া জামে মসজিদ
+78w,dfm,u,
+a05,spr,m,Char Boalmari Moddhopara Jame Mosque ( চর বোয়ালমারি মধ্যপাড়া জামে মসজিদ )
+yi,rsv,u,
+4tn,s84,m,khatiya mathhi jame mosque
+6s,qic,m,Pasta Dhoya Jame Mosque
+5zl,rx0,u,
+yj,r55,m,Chuliyar Char Jame Mosque
+fak,q6t,m,
+7ca,sc5,u,
+1k5,r85,m,Nama Bar Banda Jame Mosque
+zp,qyu,m,Chuliyar Char Jame Mosque
+33w,pus,m,market mosque
+31z,pma,m,mosque borai kandi
+21t,qs4,m,East Ezla Mari Jame Mosque
+149,ktj,m,jam e mosque
+2f1,pd7,m,boro madar tilar jame mosque
+1rw,p3l,m,New Chuliyar Char Jame Mosque
+1ch,kou,m,dhushmara mosque thana
+10r,q9x,m,Baytul Nur Jame Mosque
+7ce,pya,m,Mosque Taluarchar PashcimPara ( মসজিদ টালুয়ার চর পশ্চিমপাড়া )
+3pz,s0z,m,bamoner char nowda para mosque and tea stall
+4rp,rey,m,ratanpur mosque and cemetery
+af1,r3q,u,Graveyard
+5a8,pv1,m,Moddho Notan Para Jame Mosque
+551,pl2,u,Notan Par Jame Moshjid and Islamic Foundation
+5gt,pe7,m,Notan Para Govt Primary School mosque
+5tp,p0z,m,Roumari Jame Mosque
+3uq,puk,m,goyalgram nourth para jame mosque
+2wh,oas,m,thhonthhoni para mosque
+395,o2u,m,chakta bari mosque
+3fb,npe,m,Kanda para Mosque
+31v,qya,m,char fulbari eid gah field jame mosque
+2g6,pye,m,nourth ezlamari mosque
+2nk,psh,m,chhoto mardar tila mosque
+21d,r2c,m,Char Barobanda Jame Mosque
+18h,qru,m,Bar Banda Jame Mosque
+1co,rl8,m,Nourth Barbanda Jame mosque
+11i,rff,m,Borai Bari Jame Mosque
+x,q4a,u,
+5jg,d39,m,sordar bari jam e mosque
+9xq,r5t,u,Eidgah Ground
+9o4,rt8,u,Chengtapara Eidgah Ground
+a1k,spd,u,Char Boalmari Eidgah Ground ( চর বোয়ালমারি ঈদগাহ মাঠ )
+acp,t2k,u,Char Boalmari Uttarpara Eidgah Ground ( চর বোয়ালমারী উত্তর পাড়া ঈদগাহ মাঠ )
+btf,phf,u,Eidgah Ground

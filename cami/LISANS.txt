@@ -1,0 +1,3 @@
+Cami kayıtları: © OpenStreetMap contributors, Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright
+Kaynak: https://github.com/ambercatalbas/vaktinde-mosque-data (OpenStreetMap'ten haftalık alınır). Tarih liste.txt'nin ilk satırındadır.
+Bu klasördeki veri de aynı lisansla (ODbL 1.0) paylaşılır. Satır: enlem farkı,boylam farkı (1e-5 derece, 36 tabanlı),tür (m cami, s mescit, u belirsiz),ad|Arapça ad|İngilizce ad

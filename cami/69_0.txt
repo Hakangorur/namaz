@@ -1,0 +1,36 @@
+wzl,l74,u,
+x4d,t9v,u,
+re5,bjq,m,|مسجد صلاح الدين الأيوبي
+rnd,hfg,u,
+yxy,xmd,u,
+znu,cgr,u,
+7b5,eoc,u,
+pqp,c4m,m,مسجد النهضة
+mpq,b5p,u,
+qff,ctj,m,مسجد أبو الحسن الشاذلي
+qok,ab6,u,
+uc6,bdm,u,
+qvv,z7s,m,مسجد فاطمة الزهراء
+poi,bqw,m,Mosquée Atiq|الجامع العتيق
+11pc,10qu,m,Mosquée Ali Ibn Abi Talib مسجد علي ابن أبي طالب|مسجد علي ابن أبي طالب
+pll,blo,m,Mosquée Emir Abelkader|مسجد الأمير عبد القادر
+p5w,bs2,m,مسجد أبو هريرة
+prc,czi,m,Masjid Ennour|مسجد النور
+r1b,bvk,u,
+qqg,bjq,m,مسجد القدس
+qwc,amf,m,مسجد الخلفاء الراشدون
+py7,aqd,m,مسجد عبد الحميد إبن باديس
+pza,bq3,m,مسجد بو قادة
+qpk,c48,m,مسجد حمزة بن عبد المطلب
+qdq,buv,m,مسجد أبو بكر الصديق
+qbv,a6q,m,مسجد حذيفة بن اليمان
+q97,avb,m,مسجد طارق بن زياد||Masjid Tarek ibn Ziyad
+otk,bux,m,مسجد السلام
+k1s,bet,m,مسجد مصعب بن عمير
+jtk,b0b,u,
+kjx,b1a,u,
+qmb,bd0,m,مسجد أبو ذر الغفاري
+r6w,amc,m,مسجد عقبة بن نافع
+q4y,bfo,m,مسجد عبد الرحمن بن عوف
+t1b,btm,m,مسجد خالد ابن الوليد
+jb1,bx7,u,

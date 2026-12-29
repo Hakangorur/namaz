@@ -1,0 +1,53 @@
+646,uu5,m,Mesjid
+10qp,u0l,m,
+10wl,tx1,m,
+112s,u04,m,Masjid Darul Muttaqin
+1272,t2b,m,
+118u,tb0,s,Langgar Al-Inayah
+124o,tyv,m,Masjid Agung Al-Mukarram Amanah
+6kx,lcf,u,
+12h7,u6r,m,Masjid At-Taqwa
+68u,lyw,u,
+b1g,ow6,u,
+8i7,k3v,u,
+g4n,10zq,u,
+fk8,xme,u,
+fb1,xq3,u,
+ffg,xmh,u,
+inx,z79,u,
+gnt,12h2,u,
+3fg,sd2,m,
+42y,qq5,m,
+mfb,cb2,u,
+c3h,tcw,u,
+60d,x6z,u,
+5wc,w6r,u,
+nao,tn0,u,
+ngr,tcg,u,
+crr,1158,u,
+dpj,10x1,u,
+d3a,10th,u,
+cy7,10oi,u,
+cqa,11rz,u,
+d4i,120h,u,
+cmw,11oq,u,
+d8m,zhh,u,
+ehg,yco,u,
+e9o,ynd,u,
+i3d,10jj,u,
+csd,ytp,u,
+8ui,wce,u,
+9js,wer,u,
+82w,x3x,u,
+81u,v3c,u,
+amn,lrp,u,
+h60,ofh,m,Masjid Nor Taqwa
+7gc,11wt,m,Masjid Ilmul Yaqin
+5e2,128l,s,Langgar Musyarawatul Aman
+cdi,10n2,u,
+ato,1029,u,
+w8g,rju,m,Masjid Al-Mubarak
+10j7,tpy,m,Masjid Hikmatul Kiram
+10yn,uqc,s,Langgar Al-Amin
+12fy,w6x,m,Masjid Al-Amin
+116n,u2j,u,

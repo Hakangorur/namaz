@@ -1,0 +1,27 @@
+yi8,121d,u,
+ude,c2s,u,
+yvn,121z,u,
+jmj,aie,u,
+jqu,6gb,m,Masjid ar-Rida
+jdo,6uz,m,Masjid Hafsa مسجد حفصة|مسجد حفصة
+k3f,4sq,u,
+h5,tsf,m,مسجد الفيلالية
+ifu,jwx,m,مسجد الغفران
+i1i,kqd,m,مسجد جزهرة
+h5l,lja,m,مسجد عبد الله بن عباس
+hrh,ld5,m,مسجد القدس
+hk9,kz5,m,مسجد الياسمين
+h5y,mfr,m,مسجد الحكوشية
+h9t,mov,m,مسجد الشفري
+i1a,mci,m,مسجد عمر التهامي
+47h,10uc,m,Mosquée de Moulay Idriss مسجد مولاي إدريس|مسجد مولاي إدريس
+m12,5rs,u,
+m3h,529,u,
+m8y,5mr,u,
+koe,5ze,m,Masjid al-Fath
+k8t,5jw,m,Masjid al-Kabir
+jpl,60z,m,Masjid al-Houda
+jhl,5uh,m,Masjid al-Masira مسجد المسيرة|مسجد المسيرة
+jux,6y8,m,Masjid Agdal
+jff,5jz,m,Masjid Hay Lemon مسجد حي الليمون|مسجد حي الليمون
+k0w,4dm,u,

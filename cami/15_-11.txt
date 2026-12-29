@@ -1,0 +1,260 @@
+g0b,zqj,u,
+eka,113o,u,
+el8,zvb,u,
+evl,zxh,m,Mosquée du Petit Marché Koko
+ekv,107b,m,Mosquée Issa Keita
+bdh,10fv,m,Mosquée Djanatoul Firdaws
+g5j,10nm,u,
+flj,10j2,u,
+esk,10ai,m,Mosquée Moussa Diabaté
+ft8,10qk,m,Mosquée Lama Bamba
+exb,zo9,m,Mosquée de La Casse Ferraille
+flr,106d,u,
+e8c,zva,m,Mosquée Bilal de la Cité Ran
+es8,104j,u,
+efy,103m,u,Zaouia de Koko Ran
+f43,zvc,u,
+f56,zo2,m,Mosquée Odiennekourani
+f5e,10dt,u,
+ggr,10ft,u,
+gep,10df,u,
+g3x,108c,u,
+fyy,103k,u,
+fk5,10d9,u,
+ffg,1080,u,
+grn,108i,u,
+gog,107y,u,
+fxx,zqo,u,
+g3e,1036,u,
+elw,10dx,u,
+h3z,10d2,u,
+g2o,10ca,m,Mosquée Imam Moumounian Haquoa
+fmu,10cy,m,Mosquée de l'Entente
+fpp,yro,u,
+g2s,ym1,u,
+g3n,z8j,u,
+gew,zmi,u,
+gdp,1084,u,
+gbq,101w,u,
+gg6,100h,u,
+e5a,zhn,u,
+ggv,10kv,u,
+hkd,106n,u,
+hkm,109g,u,
+hdo,ztq,m,Mosquée El Hadj Dodo Yeo
+h7y,zrs,u,
+h66,101e,m,Grande Mosquée de Dar Es Salam
+g32,ylp,u,
+fz9,zb6,u,
+hfc,10bd,u,
+h51,102i,u,
+gp0,zy4,m,Mosquée Bengali Sylla
+fzv,zae,u,
+fsr,ydg,m,Mosquée Moussa Massif
+dbj,zed,u,
+er3,1114,m,Mosquée Wolof
+hix,zj6,u,
+hgt,zbo,m,Mosquée Massigui taqua
+h8l,zr4,u,
+h4m,zk4,m,Mosquée IMAM DIARRA MOUSSA (Awalawala)
+fum,10jy,m,Mosquée Houzeyfa Bin Yammane
+grt,10v6,m,Mosquée Al Rama
+gsn,10v4,m,Mosquée Al Rama
+gzv,1134,u,
+gte,10yl,m,Mosquée Salam (paix)
+gr0,116s,m,Mosquée Rahoudata
+gmf,10ug,u,
+ew9,113y,u,
+dr8,z5z,u,
+h7p,10pa,u,Mission Islamique Ahmadiyya
+hi7,114f,m,Mosquée Al Iklass
+hfg,114q,m,Mosquée de l'Institut Imam Mohamed Ben Ali
+h9n,10h9,u,
+fwi,xfy,u,
+hgb,10u3,u,
+hgj,10oq,u,
+hku,zvq,u,
+hok,zn8,u,
+hym,zlu,u,
+i0r,za6,u,
+hyk,ztk,u,
+hso,zx6,m,Mosquée Abdoul Bassit Konaté
+h8k,zkc,u,
+h82,11ka,u,
+heb,11ku,u,
+hdq,11ww,u,
+h00,11uj,u,
+h49,11g0,u,
+hb0,119u,u,
+h3u,1186,u,
+gxi,11b8,u,
+fdq,xmc,m,Mosquée Zawdjane
+g56,12gg,m,Mosquée de Soumahoro
+g4u,12a0,m,Mosquée Solahou al Ayoubi
+fqp,11xi,m,Mosquée Ridwane
+fad,11kz,m,Mosquée Ahaloulbeïth
+f25,11tv,m,Mosquée de Carrefour Église Anango
+eyh,11lh,m,Mosquée Diallo
+et5,11ny,u,
+eup,11hm,m,Mosquée Samogo
+hee,yoo,u,
+h4n,yud,u,
+h8j,ycf,m,Mosquée Louba
+hzg,yl8,u,
+hnl,yiv,u,
+hp6,yct,m,Mosquée Barakate
+hxg,ytq,u,
+hya,ytw,m,Mosquée Nahim
+hpd,yol,u,
+huo,y3l,m,Mosquée Oumar Boun Katab
+i2z,y9o,u,
+ibi,yh5,u,
+hms,z6h,u,
+hrb,z52,m,Mosquée Oumar Ben Katôb
+hxk,z22,m,Mosquée Mohamed Ben Abdoul Wahab
+h67,yzm,u,
+hap,z99,m,Mosquée Nassourou Dine
+hp7,xym,u,
+hqd,yyz,u,
+dcc,xeu,m,Mosquée L'Abondance
+dtm,y3w,u,
+e6r,yd4,m,Mosquée Al Saad
+gnz,y8m,m,Mosquée Aboubakar Sidik
+fwo,12fm,u,
+fzw,1259,m,Mosquée Wahhabite de Belleville 1
+fi5,121m,m,Mosquée Bougouni Mariam
+f6k,z5f,u,
+h3l,1278,m,Mosquée Medine
+gt8,1285,u,À Salam
+d77,yhe,u,Rahoudah
+cv2,xdt,m,Mosquée Al Mafaz (Le Succès)
+f99,zgh,m,Mosquée du Fils d'Oumar
+hj1,12k6,m,Mosquée Atahobah
+hwa,12j4,u,
+hdm,12fl,m,Mosquée Aboubakar Sidik
+d0f,yc1,u,
+i2k,111m,u,
+i1r,10q3,u,
+i62,10q4,u,
+hxq,10us,m,Mosquée Rahaman De Kottiakoffikro Carrier Près Du Pont Pablo
+hxh,10hy,u,
+it7,zs2,m,Mosquée Ousmane Afan Fofana Aboubakar
+iku,zlp,u,
+i6q,zz7,u,
+i77,128b,u,
+i9j,12fg,u,
+ctc,zqy,u,
+cws,ywg,m,Mosquée Fadiga Karamoko
+cli,z5g,u,
+d39,zn7,u,
+die,zvm,m,La Grande Mosquée du Commerce
+doc,124d,u,
+dxw,1214,u,
+hde,xqy,m,Mosquée de Gnakounkro
+izt,z9q,u,
+iww,zn4,u,
+iqh,z4b,u,
+ioh,yyh,u,
+ibp,yg5,u,
+dib,10pu,m,Mosquée Bilal
+eow,y89,m,Mosquée du Municipal
+cz4,11cu,u,
+cpf,10nh,m,Mosquée Ousamaï Bin Zeid
+dbm,zoy,u,
+cut,1002,u,
+d03,wol,u,
+ds5,w5u,u,
+dcr,10xo,u,
+dlz,110h,m,Mosquée Rahmane
+dmw,10wr,u,
+drs,10x3,m,Mosquée Al Fourquane
+doq,11ap,m,Mosquée Rah-Mah
+du3,11ba,u,
+en6,111n,u,
+c58,112t,m,Mosquée de Air France 3
+bj5,10uo,m,Mosquée Air France 3
+e3v,11jg,u,
+e6b,118w,u,
+efj,114y,m,Mosquée d'Agouattanoukro
+c7r,11jp,m,Mosquée du Cimetière Municipal
+cox,12j0,u,
+gtn,zlh,u,
+f5c,z4t,u,
+fhy,z81,m,Mosquée la Renaissance
+fp2,zcb,m,Mosquée la Renaissance Koko
+ft4,z6h,u,
+fyc,zgv,m,Mosquée de Medline
+fe4,z9b,m,Mosquée de Srosrobougou
+e1s,10z5,m,Mosquée El Hadj Kouyaté Zakaria
+f40,11dn,m,Mosquée Ishak Bakayoko
+hpi,10fw,u,
+hoj,10dn,u,
+hsb,10z0,u,
+gl3,10pv,u,
+h47,10z7,u,
+hr8,119u,u,
+gxy,ztb,m,Mosquée As Haboul Cahaf
+f5j,11od,m,Mosquée Takbir
+epl,zlk,m,
+er8,10cy,u,
+d9b,10nn,u,Zawya Cheick Dao
+f37,z63,u,
+fey,zl7,u,
+ejr,106h,u,
+e8f,vka,u,
+bj6,10uu,m,
+doy,ws5,m,Mosquée Campus 2 Uao
+t1w,24v,u,
+fic,yht,m,Grande Mosquée de la Zone
+f3q,10l5,m,Grande Mosquée de Bouaké
+es7,104d,m,
+fxw,zqt,m,
+du7,y3k,u,
+ft7,10qj,m,
+h8n,zr0,m,
+e6f,118z,m,
+esi,10al,m,
+doq,11aq,m,
+dbl,zef,m,
+hp5,ycu,m,
+evp,zxg,m,
+hwa,12j3,m,
+cv3,xdt,m,
+el8,zva,m,
+eg0,103l,m,
+edm,xc8,m,Mosquée du Campus 1
+h8z,zr9,m,
+er3,111e,m,
+f55,zo1,m,
+ibi,yh6,m,
+i2q,y8u,m,
+fro,xvx,m,Grande Mosquée de la Zone
+ham,z9a,m,
+fqr,yq5,m,Mosquée Sakapha de la Zone
+gmg,10uj,m,
+g0c,zqj,m,
+gzu,1132,m,
+grt,10va,m,
+gso,10v9,m,
+fgi,z02,u,
+gqz,116r,m,
+eox,zg4,m,
+hnk,yiu,m,
+h4j,zke,m,
+hyc,ytx,m,
+hxe,ytq,m,
+gtd,10ym,m,
+e98,zp6,m,
+huq,y3l,m,
+e8c,zva,m,
+i9j,12fd,m,
+hgm,zbv,m,
+f2z,111e,m,Mosquée de Yaoundé
+hdm,12fm,m,
+g4t,12a2,m,
+g55,12gj,m,
+cws,ywg,m,
+fcy,10dd,u,
+eov,zg3,m,Mosquée de la Rue Ourebos
+h87,yc5,m,
+coz,12iy,m,

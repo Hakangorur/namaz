@@ -1,0 +1,23 @@
+10ag,s6,m,Masjid Al-Amin
+pqe,2jx,s,Langgar As-Salam
+9vx,x5f,m,Masjid Al-Malik
+a9u,xa1,m,Masjid Baitul Maqdis
+rrx,5e,s,langgar
+stp,1a4,m,mesjid
+tlo,rr,u,
+2sp,vc7,u,Islamic Center Muara Teweh
+3kp,v2e,m,Masjid Shiratal Mustaqim
+3z9,v3h,s,Langgar Al-Muwafiqah
+3ea,ukq,m,Masjid Al-Hikmah
+2ud,tqm,m,Masjid Al-Muthmainnah
+72r,txq,m,Masjid Al-Huda
+ail,rzl,m,Masjid Hayatul Islam
+3oi,uab,m,Masjid Darul Aman
+33v,v5q,s,Langgar Darul Khair
+1c3,125s,u,
+an,z7z,m,Masjid Nurul Islam
+e6o,kde,m,Masjid Noorhikmah
+stx,3zj,m,Masjid Jami Baitul Amin
+qol,4lx,m,Masjid Al-Mubarokah
+pyj,78m,s,Langgar Al-Muhajirin
+qm9,8da,m,Masjid Al-Hikmah

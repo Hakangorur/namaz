@@ -1,0 +1,76 @@
+b3n,129w,m,Gedikbaşı Mahalle Camii
+1hy,11ei,m,Barış Mahalle Camii
+109j,x0o,m,Yarımağıl Mahalle Camii
+qrj,a0g,m,Zernek Mahalle Camii
+93i,ws,m,Örmeli Mahalle Elemeği Camii
+oez,n77,s,Güzelsu Mahalle Evliyabey Medresesi Mescidi
+pm3,12i8,m,Süngübayır Mahalle Camii
+p1y,y5g,m,Sevindik Mahalle Toygun Camii
+11fq,nmg,m,Umut Mahalle Üzengi Camii
+j0g,hv2,m,Dikenli Mahalle Camii
+103i,11q4,m,Elaçmaz Mahalle Camii
+1za,a7r,m,Dolaylı Mahalle Camii
+9td,mlh,m,Düzgören Mahalle Camii
+237,mk9,m,Tutak Mahalle Camii
+fdw,hq2,m,Giyimli Mahalle Camii
+oqs,nmq,m,Albenek Mahalle Camii
+cay,bd8,m,Koçgüden Mahalle Camii
+ree,3x4,m,Erkaldı Mahalle Camii
+ocv,hnv,m,Günbaşı Mahalle Camii
+oev,n7f,m,Güzelsu Mahalle Mollaömer Camii
+okq,nkw,s,Güzelsu Mahalle Hasanbey Medresesi Mescidi
+no4,aqu,m,Hacı Mahalle Camii
+sq6,96u,m,Hasankoç Mahalle Camii
+otw,8zw,m,Işıkpınar Mahalle Camii
+93e,wr,m,Örmeli Mahalle Camii
+ucs,y3s,m,Öveçli Mahalle Camii
+jro,rai,m,Murataldı Mahalle Camii
+vp9,tq2,m,Sadon Mahalle Camii
+jwp,10ak,m,Uzungedik Mahalle Camii
+sz0,j2q,m,Üçgen Mahalle Camii
+jdl,fyc,m,Tutmaç Mahalle Camii
+rqf,u0d,m,Tepegören Mahalle Camii
+1aw,331,m,Taşnacak Mahalle Münire Hatun Camii
+u7j,qul,m,Yaramış Mahalle Camii
+ldq,kw8,m,Mollahüseyin Mahalle Camii
+t6v,q20,m,Mustafabey Mahalle Camii
+eaz,fig,m,Yedisalkım Mahalle Birlik Camii
+a71,74m,m,Yedisalkım Mahalle Camii
+11p7,qqz,m,Umut Mahalle Camii
+ghv,8g1,m,Sapakonak Mahalle Camii
+qck,z7i,m,Yelekli Mahalle Camii
+sx1,ar9,m,Ortaköy Mahalle Sosyal Konutlar Camii
+jy2,o9w,m,Taşdünderen Mahalle Camii
+uyr,12kv,m,Yukarı Sütlüce Mahalle Camii
+tmo,1iq,m,Yolaşan Mahalle Camii
+vrc,992,m,Savacık Mahalle Camii
+tkz,1l4,m,Yolaşan Mahalle H.Sait Tunç Camii
+v21,10ci,m,Sütlüce Mahalle Camii
+hsu,m30,m,Yurtbaşı Mahalle Camii
+buo,41a,m,Yoldüştü Mahalle Camii
+nk6,srk,m,Sevindik Mahalle Camii
+s86,ap0,m,Ortaköy Mahalle Camii
+c4e,rbi,m,Doluçıkın Mahalle Camii
+v8u,t10,m,Karakoç Mahalle Camii
+8p7,fxl,m,Güleçler Mahalle Camii
+ahu,pex,m,Arındı Mahalle Camii
+fkd,6aa,m,Bağrıyanık Mahalle Camii
+tta,5ih,m,Bozyiğit Mahalle Camii
+naq,dzf,m,Akbulut Mahalle Camii
+ti4,1k8,m,Bozyiğit Mahalle Sosyal Konutlar Camii
+kl2,tz7,m,Ağıldere Mahalle Camii
+j6m,7dp,m,Bölmeçalı Mahalle Camii
+vzo,sc0,m,Abdalsincan Mahalle Camii
+gyk,gfe,m,Alnıak Mahalle Camii
+vbi,mzv,m,Cevizalan Mahalle Camii
+3v5,gug,m,Çatakdibi Mahalle Camii
+s6n,n0s,m,Çörekli Mahalle Camii
+s2d,lyo,m,Çörekli Mahalle Kırağı Camii
+hmf,68n,m,Dağarcık Mahalle Camii
+x09,49m,m,Gölardı Ky. Camii
+11yy,c8r,m,Güvelek Mahalle Ekecek Camii
+odw,nee,m,
+tri,5kb,m,Sabriya Cunni Camisi
+xcd,3vh,m,
+wqw,cvn,m,Ongün Mahalle Camii
+oe5,n51,m,Hoşab Mahalle Camii

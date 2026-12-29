@@ -1,0 +1,15 @@
+ff4,x3i,m,مسجد سيدي خليفة
+eza,x1e,u,
+fah,x4l,m,مسجد سيدي لخضر
+ggh,whj,u,
+fkl,x2v,u,
+fbe,wxd,m,مسجد سيدي عبد القادر البوطي||Masjid Side Abdulkader Alboti
+ff4,x3h,m,مسجد سيدي خليفة||Masjid Sidi Khalifa
+fjk,wfp,m,مسجد سيدي محمد بلعلمي
+fai,x4r,m,مسجد سيدي لخضر||Masjid Sidi Lakhder
+ezd,x1a,m,مسجد عمر بن الخطاب||Masjid Omer Iben Alkhatab
+f7z,wke,m,مسجد علي بن أبي طالب||Masjid Ali iben Abi Taleb
+ggi,whh,m,مسجد حي الدبدابة
+fis,wi9,u,زاوية سيدي محمد بن العلمي
+frs,wdd,u,زاوية سيدي أحمد بلعلمي
+f5k,x3q,s,مصلى

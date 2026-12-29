@@ -1,0 +1,13 @@
+61o,i32,m,Mohideen Mosque
+63p,hz3,m,Mohideen Jummah Mosque
+63e,hvd,u,
+hd8,d6q,m,
+i6,dwb,m,Grand Mosque
+28,ebh,m,Hijra Mosque
+6c,d6a,m,Kurinchakerny Mosque
+745,h7s,u,
+7fo,gs1,m,Masjith An Noor Jumma Mosque
+6ts,fpw,m,Jumma Mosque
+7n,dy3,m,Buhary Masjid
+3c,er0,u,
+rj6,5bp,m,Muhaidheen Jumuah Mosque / முஹைதீன் ஜுமு-ஆ மஸ்ஜித் / මුහෛදීන් ජූමු-ආ පල්ලිය

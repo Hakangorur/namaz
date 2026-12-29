@@ -1,0 +1,90 @@
+q8c,2n8,m,مسجد السلام
+tdi,as,m,مسجد جوهرة
+t67,3i3,m,مسجد آيت علي موسى
+x99,6r6,m,مسجد ولاد بن سيدهم
+xdm,5qx,m,مسجد دوي منيع
+uba,3dx,m,مسجد البركة
+i6u,89z,m,مسجد عين اغبال
+wqs,mk,m,مسجد الأمل
+xpl,2ou,m,mosquée zoualeth
+wa0,ph,m,مسجد أبو بكر الصديق
+vsc,16r,m,مسجد الرحمان
+vgh,17r,m,مسجد الهدى
+whh,x5,m,مسجد عثمان بن عفان
+w4i,sr,m,مسجد أبو هريرة
+vsq,u6,m,مسجد القدس
+uzn,250,m,مسجد رياض ويسلان
+vhx,1rc,m,مسجد سوق المثلث
+uwv,17a,m,مسجد ميشلن
+v8x,1lo,m,مسجد الفردوس
+ust,1g1,m,مسجد الإمام مالك (شاطو ويسلان)
+wth,y0,m,مسجد الريحان
+w4h,z8,m,مسجد ١١ يناير
+vbp,13a,m,مسجد السنة
+vud,s5,m,مسجد خالد بن الوليد
+wr3,7u,m,مسجد النور
+wao,td,m,مسجد التوحيد
+wpp,152,m,مسجد بلال بن رباح
+vud,10e,m,مسجد المسيرة الخضراء
+we9,13h,m,مسجد الإمام علي
+wl9,1s3,m,Mosquée zifer
+d3i,a00,m,مسجد الكوثر
+cxr,9e3,m,مسجد الرضوان
+k34,1bp,m,المسجد القديم
+jyw,64d,m,مسجد الرحمات
+jme,1g8,m,مسجد الإشراق
+l2y,my,m,مسجد المركب السياحي المنتزه
+lk6,39o,m,مسجد عمر بن الخطاب خروبة
+k3x,100,u,Zawiya Tijaniya
+iwz,1e5,m,مسجد
+jhc,qr,m,مسجد المنزه 3
+1cl,s4h,u,
+1138,jvq,m,مسجد المهاية
+m4s,yzx,m,
+11ps,zt5,m,|مسجد زيد بن الخطاب|Zayd ibn al-Khattab Mosque
+11uu,m3b,u,
+twk,ch,m,Mosquée Walili
+u83,1,m,Mosquée Laraichi
+e9w,9v8,u,
+fhb,ajb,m,مسجد الخلفاء الراشدين
+y3q,m8y,u,
+w86,1ee,m,مسجد التقوى
+wls,a40,m,مسجد بلال
+vg9,17m,m,
+w87,1eh,m,
+v8v,1m3,m,
+wqr,mj,m,
+33h,tfj,m,Masjid Abou Bakr Seddik
+f3q,115p,m,Mosquée al Kuds
+fk7,11hw,m,مسجد الكدية إيموزار كندر
+f4n,122m,m,مسجد آيت بلقاسم
+gof,116o,m,مسجد المخيم الصيفي إموزار كندر
+11ps,zt5,m,مسجد زيد بن الخطاب||Zayd ibn al-Khattab Mosque
+jhf,qq,u,
+jru,vt,m,مسجد السلام
+jmb,1g3,m,مسجد الإشراق
+rx,xoz,u,
+31l,uc0,m,Masjid Al Akhawayn
+ewb,a5g,u,
+ewe,a5b,m,Mosquée
+eei,9ch,m,mosquée
+dt1,9s2,m,mosquée
+fbm,9uc,u,
+1u5,tmb,m,Masjid Niger
+12g1,11uv,m,Masjid Jawamah
+12g0,11e1,m,Masjid Hay Riad
+11yu,y0q,m,Masjid Massira مسجد المسيرة|مسجد المسيرة
+12ij,y38,m,Masjid La Ferraille
+hzg,11rx,m,Mosquée Mohamed V مسجد محمد الخامس|مسجد محمد الخامس
+1mi,t5h,m,Masjid Mohammed VI مسجد محمد السادس|مسجد محمد السادس
+hq0,11fo,m,Masjid an-Nour مسجد النور|مسجد النور
+i9u,11ud,m,Masjid at-Taubah مسجد التوبة|مسجد التوبة
+2sz,tf1,m,Masjid Quartier Atlas
+11ik,11n8,u,
+u2q,5k,m,Mosquée al hoda
+twj,ck,m,
+tdl,ay,m,مسجد جوهرة
+xux,mey,m,Mosqué Ain Taoujdate
+w3e,ie,m,مسجد عمر بن الخطاب
+10j9,uxz,m,مسجد الإنبعاث
+11ul,119w,u,

@@ -1,0 +1,5 @@
+yr1,a96,m,Mosque
+3px,1297,m,Prince Sultan bin Abdul Aziz Mosque|جامع الأمير سلطان بن عبدالعزيز بالسليلة
+z7j,551,u,
+pzo,dfs,u,
+pzm,dfs,m,

@@ -1,0 +1,14 @@
+6j4,wic,m,مسجد رأس لانوف
+7fc,uyu,m,مسجد القديمة
+6nd,vqa,m,مسجد علي بن أبي طالب||Mosque Ali Bin Abu Talib
+myp,6pg,m,مسجد النور||Al-Nour Mosque
+o2h,4yy,m,مسجد عبدالله بن مسعود
+nv4,5h0,u,
+nls,60r,u,
+mw5,7bo,u,
+8cn,qu9,u,
+9by,qry,u,
+5zr,wrq,u,
+9bw,qrv,u,
+a22,pf2,u,
+eb3,jpr,u,

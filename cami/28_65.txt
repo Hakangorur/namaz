@@ -1,0 +1,102 @@
+j1s,116t,u,
+gpj,10e5,u,
+oqw,zrc,u,
+hcq,10mo,u,
+gdp,10e2,u,
+gp6,10dr,u,
+itx,11z7,u,
+hpq,11i8,u,
+mbu,11en,u,
+hmm,11n1,u,
+hei,11j6,u,
+h6i,11b5,u,
+hdv,1112,u,
+mgj,11cs,u,
+mi1,11km,u,
+n39,11vr,u,
+i15,100u,u,
+myu,11sp,u,
+mys,11sn,u,
+k0e,120l,u,
+hwh,10dn,u,
+j3h,120s,u,
+ih4,11dk,u,
+hpb,11vj,u,
+k4w,12bm,u,
+iw3,10sj,u,
+inl,110y,u,
+i9w,10hd,u,
+je7,11j3,u,
+jpv,11n0,u,
+j4m,11j8,u,
+qo5,xzy,m,مسجد انصار السنة
+qrk,y2k,m,مسجد حاج احمد
+qs9,xxf,m,مسجد المرحوم عبدالله التوم
+qy6,y3p,m,مسجد يس
+qzg,xz3,m,مسجد العشاي
+r4e,y4y,m,مسجد القرياب
+rae,y2j,m,مسجد ود من السيد
+qxe,yl4,m,الجامع الكبير
+qcg,ydn,m,مسجد نمره 7
+so3,vd6,u,مسحد فكي بشير القوراب
+sji,v57,m,المسجد الغربي الجديد
+siy,v4h,m,مسجد العركيين
+ix5,127o,u,
+jlg,11vw,m,مسجد اسحاق
+kbj,11x4,m,مسجد ود نفيع
+kjs,11up,u,
+iky,11wm,u,
+jmf,11dy,u,
+jzh,11gt,m,مسجد الفكي علي
+jtx,11aw,u,
+i09,10ji,u,
+iah,10gs,m,مسجد||mosque
+uhm,u4i,m,مسجد||mosque
+v2v,usb,m,مسجد||mosque
+10ex,jfx,m,جامع السوق||Market Mosque
+ird,117y,u,
+s8q,1034,u,
+jsq,12jb,u,
+jwm,12bc,u,
+k9s,12id,u,
+koe,12jm,u,
+c9p,10pd,u,
+gxj,113b,u,
+hig,10bs,m,
+bv1,z31,m,
+hnu,10oy,u,
+i0d,11cs,u,
+jri,124w,m,
+il5,11wn,u,
+hds,110w,u,
+dyk,zvh,u,
+htm,10bh,u,
+bjt,z62,m,
+aof,12fc,m,
+j4a,11j1,m,
+kjq,11um,m,
+dyk,zvs,u,
+ikf,1280,u,
+ik3,10o7,u,
+lgu,usn,m,مسجد||mosque
+qxe,yl5,m,الجامع الكبير
+qkw,yhg,m,مسجد ود حسان
+qce,ydo,m,مسجد حي الزهور
+qkq,y95,m,مسجد بيضاء
+qiv,xyp,m,مسجد
+qo3,y02,m,مسجد انصار السنة
+qri,y2f,m,مسجد حاج احمد
+qzd,xyz,m,مسجد العشى
+qy9,y3k,m,مسجد يس
+r4d,y4w,m,مسحد القرياب
+r5t,y8l,m,مسجد الحنداب
+r3t,ydf,m,مسجد الكجاكة
+qr8,ydi,m,مسجد السوق
+rab,y2g,m,مسجد ود من السيد
+qxj,ykf,u,
+so3,vd8,u,
+sjg,v59,u,
+six,v4j,u,
+ih3,10d5,u,
+j50,10mo,u,
+k7a,11dl,u,

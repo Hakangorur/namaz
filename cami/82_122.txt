@@ -1,0 +1,11 @@
+odc,7fl,m,Masjid
+nyv,7s6,m,Shohpir jome masjidi
+p6u,6qt,m,Boqireshon jome masjidi
+1151,4ee,u,Shorahan meshiti
+xy1,8w0,u,Qochqor ota meshiti
+ty8,gq8,u,Miskin bobo meshiti
+efg,m64,m,
+ksm,ed9,u,
+nvu,7v7,m,"Shopir" Jome masjidi
+mu3,aun,m,Jome masjidi
+aci,tvc,u,

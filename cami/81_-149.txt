@@ -1,0 +1,46 @@
+a2h,10vx,u,Bakhit Islamic Center
+8go,r7g,m,Masjid Al-Wadood
+a2h,10e5,u,South Brooklyn Islamic Center
+549,8lx,m,Masjid Al-Wali
+3ym,55f,u,Iqra Academy
+ag2,11vl,m,Fatih Mosque
+nvs,m6b,m,Masjid Al-Wadud
+vcw,6wa,m,Birch Street Masjid
+agz,11vj,u,United American Muslim Association
+abh,10zf,u,Islamic Society of Bayridge
+dc4,jqf,u,Muslim Community Center of Union County (MCCUC)
+utu,72z,m,Jam E-Masjid Islamic Center
+w80,rrm,u,Islamic Center of Passaic County
+hvc,xgi,m,Masjid Al-Salam Islamic Education and Information Center
+g2b,126t,m,Masjid Manhattan
+afm,wop,m,Staten Island Islamic Masjid
+8kv,vtz,u,Muslim Majlis of Staten Island
+and,q33,u,Noor Al-Islam Society
+asd,wlc,m,Masjid Al-Ihsan
+946,10bj,u,Bay Ridge Islamic Center
+soc,12h1,m,Dar-ul-Islah
+xti,n1n,m,Masjid Al-Nasr
+b9g,11a5,u,MCC Muslim Womens Center
+pwn,jio,u,Islamic Center of Verona
+uan,rmf,m,Ulu Cami
+h6s,xy0,m,Muslim Federation of NJ
+6d9,lzg,m,Masjid Al-Islam
+kgn,ni6,m,
+sil,u36,u,Albanian American Islamic Center
+aeb,vxs,u,Albanian Islamic Cultural Center
+7wa,12de,u,MAS Youth Center
+azs,12fl,u,Al - Mustafa Islamic Center
+ak9,11da,u,Beit El-Maqdis Islamic Center
+b91,1197,u,MCC Brooklyn
+wak,p5a,m,Masjid Jalalabad
+gup,z8r,u,
+hzq,x1i,u,Al-Tawheed Islamic Center
+i4d,p65,u,Islamic Center of Newark
+hq7,m5g,u,
+jy9,nza,m,NIA Masjid & Community Center
+2a7,2fg,u,Muslim Center of Middlesex
+lp9,10rp,u,North Hudson Islamic Educational Center
+zpu,y0v,u,Muslim Community Center of Paramus
+s9u,zeo,u,
+2ay,e9a,u,Muslim Community of New Jersey (MCNJ)
+fhe,ggi,m,Islamic Center of Union County

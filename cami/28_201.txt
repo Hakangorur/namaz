@@ -1,0 +1,36 @@
+5zt,8p0,m,Masjid Muslim Prayer Hall
+lri,vbi,u,
+3s3,ueb,m,Nurul Islam Mosque
+3a1,ueq,m,Pracha Samphan Mosque
+18b,uhy,m,Masjid Al-Huda||Al-huda Mosque
+15k,uiq,u,มัสยิดซอฮิบุซะมาน
+h61,5gf,m,มัสยิดนูรุ้ลฮูดา||Nurul Huda Mosque
+qgf,4zq,m,มัสยิดอิสลามวัฒนา||Islam Watthana Mosque
+tg7,3so,m,มัสยิดนูรุ้ลยะมาล||Nurul Jamal Mosque
+tmu,3zl,m,มัสยิดมูฮำมัดอาลียิสซอลีฮีน||Muhammad Aliyissalihin Mosque
+t4n,3ru,u,มัรกัสอยุธยา||Ayutthaya Markaz
+okm,573,m,มัสยิดตะเกี่ยโยคิณราชมิสจินจาสยาม||Takia Yokhin Ratchamit Chincha Siam Mosque
+ro1,36t,m,มัสยิดฟารุ๊กอุมาร๊อบนุลคอตต๊อบ อัลกอดีรียะห์||Al Faruk Umar Bin Al Khattab Mosque
+qd1,4tz,m,มัสยิดอาลียินนูรอยน์||Aliyin Nuroi Mosque
+oy9,5ed,m,มัสยิดญ่ามาลุดดีน||Jamaluddeen Mosque
+oys,4ws,m,มัสยิดยามิอุ้ลอิสลาม||Jamiul Islam Mosque
+shk,57c,m,มัสยิดอันซอริสซุนนะห์||Ansorissunnah Mosque
+sib,5b0,m,มัสยิดญันนะตุ๊ลนาอีม||Jannatul Naim Mosque
+sks,t1,m,มัสยิดซำซุ่นฮุดาห์||Samsun Hudah Mosque
+rrr,33m,m,มัสยิดนูรุ้ลอีหม่านวาริสซุนนะห์||Nurul Iman Waris Sunnah Mosque
+rnc,3js,m,มัสยิดดารุซซุนนะห์||Darus Sunnah Mosque
+s6y,2sn,m,มัสยิดอาลียิดดารอยน์||Aliyiddaroi Mosque
+s3e,5dv,m,มัสยิดไทย–ปากิสตาน||Thai–Pakistan Mosque
+mt4,4m0,m,มัสยิดมุอ๊าซบินญะบัล||Mu'adz bin Jabal Mosque
+n1i,2co,u,ศูนย์บริหารกิจการศาสนาอิสลามประจำจังหวัดพระนครศรีอยุธยา||Phra Nakhon Si Ayutthaya Provincial Islamic Affairs Center
+mq5,4s5,m,มัสยิดนูรู้ลอิสลาม||Nurul Islam Mosque
+qc6,4qy,m,มัสยิดอะฮ์มาดิยะฮ์ตุซซอลิฮาต||Ahmadiyya Tussolihat Mosque
+q4j,3po,m,มัสยิดตออีฟะฮ์||Thoifah Mosque
+prt,3re,m,มัสยิดอะห์มะดียะห์||Ahmadiyya Mosque
+pov,3sp,m,มัสยิดซุนนียะฮ์||Sunniyah Mosque
+p8d,3w7,m,มัสยิดฮิดายะตุ้ลอิสลาม||Hidayatul Islam Mosque
+pnd,54w,m,มัสยิดนูรุ้ลอิบาด๊ะห์||Nurul Ibadah Mosque
+plt,5k8,m,มัสยิดอัซซีรอจญ์||Assi Raj Mosque
+p6n,4ez,m,มัสยิดญ่ามาลุ้ลอิสลาม||Jamalul Islam Mosque
+osx,55v,m,มัสยิดอัรเราะห์มาน||Ar Rahman Mosque
+ozn,57h,m,มัสยิดกุฎีช่อฟ้า||Kudi Chofa Mosque

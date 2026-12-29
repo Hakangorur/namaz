@@ -1,0 +1,78 @@
+1ls,5lr,m,Karaahmet Köyü Camisi
+fi0,sgd,m,
+gx2,uoh,m,
+j76,tgn,m,
+8rd,st8,m,
+fqh,zoj,m,
+i8f,x8w,m,Afşin Fidanlık Camii
+c3k,mzn,m,
+f1y,coi,m,
+d9k,dt4,m,
+chk,fqo,m,
+bwa,ssr,m,
+c18,szy,m,
+e3l,wop,m,
+km1,kmy,m,
+n4j,kyi,m,
+jia,vvu,m,
+mjh,o6f,m,
+8qg,vnb,m,
+61b,t80,m,
+4fj,cfe,u,
+oi1,v3b,m,
+nsu,xe5,m,
+im1,vjp,m,Ersegunbey Cami
+11u0,10if,m,
+d34,110m,m,
+iza,w0n,m,Afşin Ulu (Pir Ali) Camii
+ekv,wld,m,
+545,z42,m,
+u2h,w1r,m,Yeşiloba Camii
+i8c,wd6,m,Afşinbey Atlas Camii
+3k3,11s0,m,
+w8k,wix,m,
+126l,1r3,m,Kuşcu Camii
+12dg,hz,m,Yeşilova Mezrası Camii
+s89,t4s,m,
+iws,vro,m,Cami
+iut,w1z,m,
+ijs,w3y,m,Cami
+ieh,v2a,m,Cami
+hmm,yrn,m,
+j2z,v5u,m,Cami
+jmq,w54,m,Cami
+jz4,wh2,m,Cami
+j8m,rcf,m,Eshab-ı Kehf Camii
+iee,vsb,m,Hazreti Osman Cami
+igt,xn6,m,
+1cc,r,m,
+1ov,jo,m,Beyazıt Camii
+1xm,gl,m,
+1vr,s,m,Şeyma Hatun Camii
+4pq,1wz,m,
+b3f,3q,m,
+ipb,uet,m,
+jbv,v3y,m,
+jbm,vl7,m,
+jbh,weq,m,
+omz,uac,m,
+sig,sqb,m,
+sen,slv,m,
+qov,pf1,m,
+qnr,p8x,m,
+8hl,vys,m,Oruçlar Camii
+72q,p00,m,
+5vl,sy4,m,
+9dr,yug,m,
+we5,vzm,m,
+se8,ngq,m,Cami
+kds,w2g,m,
+k0v,vos,m,
+ilm,x8s,m,
+l9j,11pj,m,
+io4,wae,m,
+zx2,mh,m,Kizılpınar Mahallesi Camii
+h60,t4m,m,
+itl,vy8,m,Eshab-ı Kehf Camii ve Külliyesi
+72m,oii,m,
+2tw,r1,m,

@@ -1,0 +1,114 @@
+qm8,113x,m,مسجد سعود بن علي الشويعي رحمه الله
+adr,u0,m,مسجد الزهيرية
+sij,108m,u,
+stj,10px,u,
+syb,10m3,u,
+sre,10dc,u,
+rus,10es,u,
+se3,10he,u,
+t26,10sh,u,
+tdx,114t,u,
+tnv,110m,m,مسجد محمد الظاهري
+11j2,2fp,u,
+sy0,11rs,u,
+3ed,wpi,u,
+oga,gao,m,جامع الرفايع
+4ss,rki,u,
+1ey,spi,m,مسجد
+uq5,12ef,u,
+qck,zwh,u,
+lb1,ogm,u,
+rld,53w,u,
+rq9,4yw,u,
+sjt,11p8,u,
+sg5,11yz,u,
+sj8,11fa,s,مصلى العيد الشمالي||Northern Eid Musalla
+sah,122p,m,جامع عبدالله بن عباس
+t4w,11ux,u,
+p5l,z09,u,
+qq8,10kk,u,
+qz9,10i3,u,
+re2,10l0,u,
+ry7,125m,m,جامع الشيخ إبراهيم بن صالح المزيني
+res,11av,u,
+spe,122b,m,جامع الضلعان
+tmq,10sd,u,
+tnv,110l,u,
+rpx,12f6,u,
+qci,zwn,u,
+qkz,10dn,u,
+r8i,126p,u,
+q4l,10bi,u,
+q3r,10lh,u,
+ryl,10hv,u,
+s2e,10xw,m,مسجد الإمام البخاري
+s6a,114c,u,
+rpw,11pa,u,
+u4g,11q9,u,
+qpw,zl9,u,
+sgo,128s,m,مسجد الشيخ محماس الدخيل
+sje,12d5,u,
+ro6,z40,m,مسجد نورة ناصر المسيميري
+qol,11py,u,
+qu0,11vz,u,
+qd7,119b,u,
+qbq,11du,u,
+u96,10y2,u,
+snp,12iv,m,مسجد صلاح الدين الأيوبي
+ss2,126m,m,مسجد زيد بن ثابت
+sn5,12a3,m,مسجد خزيمة بن ثابت
+tm1,12jr,m,مسجد حديقة الشباب
+tj8,12do,m,
+rr5,128q,m,مسجد الهدى
+s0e,zqc,u,
+s1m,zgy,u,
+s7f,zo6,u,
+rzi,z7x,u,
+snb,z36,u,
+sz4,yvt,u,
+ruc,zh7,u,
+sro,11u3,u,
+txn,126v,u,
+s8m,12kl,m,مسجد يزيد بن أبي سفيان
+rn4,10i9,u,
+svp,11fn,m,مسجد عمران بن الحصين
+srf,1176,u,
+sf6,12fp,m,مسجد عبد الله بن أم مكتوم
+ps2,10z6,u,
+s5d,11au,u,
+s9b,118m,u,
+s72,10gk,m,
+s6a,11t7,m,مسجد المريس
+sds,11qf,u,
+quf,11aj,m,
+r62,zgo,m,
+sn2,10l2,m,
+s9z,12d9,u,
+tio,125i,m,
+u80,12d4,m,جامع الشيخ عبد الرحمن زيد العامر
+s69,10fo,m,جامع عبدالله بن عمر
+ru7,10s5,m,مسجد عمر بن عبدالعزيز
+r8b,110x,u,
+r2l,1147,m,جامع خليفة حماد الشايع
+s3i,11ml,u,
+szh,12an,u,
+s6j,10qa,u,
+rj3,11j2,u,
+rvh,11ef,u,
+sc2,112k,u,
+sg8,10t9,u,
+shy,10z8,u,
+spr,110y,u,
+t5k,119d,u,
+tb4,11k1,m,
+two,11z3,m,
+ihn,dnr,u,
+qzy,10ud,u,
+r22,10om,u,
+rp2,104h,u,
+uib,127c,u,
+qui,sgr,u,
+t2o,11jr,m,جامع الملك عبدالعزيز
+tfm,11v2,m,
+51h,rrx,m,مسجد اسكان الخشيبي
+r1s,11wi,u,

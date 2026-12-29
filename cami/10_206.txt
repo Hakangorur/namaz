@@ -1,0 +1,210 @@
+pwe,9tx,m,Masjid Duyong Kecil
+nmd,9al,s,Surau Tok Kaya
+jh6,83z,s,Surau Pak Long Jang
+nxr,br6,s,Surau Haji Hussin
+mtp,bxi,m,Masjid Sheikh Muhyie Al-Azharie
+lwa,bhh,s,Surau Al-Muttaqin
+lwa,bhi,s,Surau Al-Muttaqin
+me8,clm,m,Masjid Kolam Kuala Ibai
+quo,aa1,s,Surau Tuan Haji Mat Ali
+qp9,aia,m,Masjid Kampung Seberang Takir
+pa1,9bs,m,Masjid Darul Islah Pulau Ketam
+pmi,8h6,m,Masjid Kampung Bukit Kandis
+pwe,b8q,s,Surau Haji Awang Abas
+qlr,9o6,m,Masjid Kampung Batin
+syi,8v5,m,Masjid Al-Ansar Kem Seri Pantai
+81o,83,m,Masjid Kampung Tajin
+ohi,7r5,m,Masjid Tok Ku Paloh
+eso,5qe,m,Masjid Kg Alor Limbat
+qai,62x,m,Masjid Kampung Petai Bubus
+x5u,5gg,s,Surau KKJ Kg Kolam
+jh9,3q3,m,Masjid Al-Hidayah
+y6g,3rf,s,Surau Pak Su Pe
+xju,50l,s,Surau Pantai Kg. Pengkalan Maras
+w97,6cg,s,Surau Al-Amin
+vv4,6dv,s,Surau Al-Hidayah
+vpn,5vw,u,
+mqp,asb,s,Surau Al Hidayah
+ghw,ym,s,Surau Kg Pelam
+pmi,aki,s,Surau
+ofi,7qv,m,
+kvn,3k8,m,Masjid Kampung Batu Hampar
+lxh,6l0,m,Masjid Kampung Beladau Kolam
+ntz,6i9,m,
+6dt,6mc,m,Masjid Pekan Ajil
+5ia,7tg,u,
+ccp,2j2,m,Masjid Kampung Nasi Dingin
+h56,28p,m,Masjid Abdul Rahman Limbong
+hah,f5v,m,Masjid Haji Ahmad Ibrahim||Haji Ahmad Ibrahim Mosque
+pz,o2q,m,Masjid Gong Balai||Gong Balai Mosque
+riu,9up,s,Surau
+uq1,6f0,m,Masjid UNISZA
+69m,6tm,s,Surau
+oig,8ji,s,Surau Al-Iman
+oat,8ir,s,Surau Lorong Siakap
+gcs,7p2,s,Surau Sofiah Fatimah Zaharah
+ge5,741,s,Surau Bilal Hj Mamat
+gkc,7ir,s,Surau Al-Ikhlas
+q87,85c,s,Surau Haji Nuh Gong Kijang
+jbe,5c7,u,
+n63,766,u,
+51m,5ek,s,Surau Ar Rahman, Kg Merbau Pulas
+oli,9co,m,Masjid Losong Haji Mohd||Losong Haji Mohd Mosque
+h5m,f8m,s,Surau As Salam Ru Rendang
+l5s,dj5,m,Masjid Sultan Ismail||Sultan Ismail Mosque
+lwh,d66,m,Masjid Tengku Tengah Zaharah||Tengku Tengah Zaharah Mosque
+oiv,9je,s,Surau Haji Ali
+qr8,8zs,s,Surau Al-Mustaqim
+rpb,95u,s,Surau Al-Barokah
+jqg,e00,s,Surau Rhu Renggeh
+i4w,e16,m,
+gb0,fnc,s,Surau Telaga Tiga
+bpb,id6,s,Surau Tokki Rosdi
+v6w,61y,u,
+v18,69o,u,
+h7i,2k3,s,Surau
+l2g,4qz,m,
+u7k,4tx,u,
+r9k,5zn,s,Surau As-Soliheen
+qy9,7mp,s,Surau Taman Desa Jaya
+utt,5z6,s,Surau Abidin
+pkb,9n2,s,Surau Wan Su
+qtd,6t3,s,Surau Mak Teh Pah
+9gf,jcj,m,Masjid Nahdatul Islam
+crt,hsf,m,Masjid Kampung Kelulut
+g90,g5p,s,Surau Pulau Kekabu
+q05,aum,m,
+ov2,apq,s,Surau Tengku Nik Maimunah Al-Hajjah
+oc2,ake,m,
+pjt,9cw,u,
+nut,bzj,m,
+c51,3nl,m,
+9fv,2h5,m,Masjid Kampung Kuala Kejir
+a6u,3ob,m,Masjid Kampung Tanggol
+a9p,6i0,m,
+9q7,13q,m,
+7x0,yz,m,Masjid Kampung Langgar||Kampung Langgar Mosque
+799,613,m,Masjid Kampung Jak
+6lw,8g5,m,Masjid Kampung Bukit Apit
+3j,5ij,m,
+3am,8hg,m,Masjid Kampung Bukit Diman
+8wl,jla,s,Surau Kampung Pulau Kerengga
+utb,uk,m,Masjid Bukit Wan|مسجد بوكيت وان
+xhs,4es,m,Masjid Al Ukhuwwah Mengabang Telong
+xzg,49h,s,Surau Al-Falah Mengabang Kapal
+jfn,3qx,u,
+x6d,4lk,s,Surau Darul Al Ridhwan
+u31,6cm,s,Surau Kita Kampung Jati
+s3r,77p,s,Surau
+ryt,77j,u,
+q0f,ag7,s,Surau Dato' Amar
+vyg,537,m,Kampung Padang Nenas Mosque
+kp8,dsy,m,
+psi,aml,m,Masjid Abidin||Abidin Mosque
+nq9,832,m,Masjid Al-Taqwa
+o0m,71g,m,
+od7,7xe,m,
+b4k,39h,s,Surau RnR Ajil
+hlq,2eb,m,Masjid Kg Kubang Palas
+ruo,55n,m,Masjid Kampung Bukit Berangan
+hyc,7sr,m,Masjid Bukit Payong
+oao,9lv,m,
+paa,bep,m,Masjid Al-Muktafi Billah Shah||Al-Muktafi Billah Shah Mosque
+lin,7ef,u,
+lj1,7dc,m,Masjid Al-Muttaqin
+fwx,fwo,m,Masjid Sultanah Nur Zahirah||Sultanah Nur Zahirah Mosque
+fw9,fw5,m,
+j7e,2hv,m,Masjid Pulau Manis
+vf2,6z5,u,Pusat Islam Universiti Malaysia Terengganu
+pii,6j9,m,Masjid Al-Ikhlas
+52c,7sx,m,Masjid Tok Randok
+pie,6it,m,
+aal,2f0,u,
+du7,2r0,m,Masjid Kampung Getang
+ar9,2sv,m,Masjid Kampung Sungai Ular
+aaq,2ev,m,
+ipt,ega,m,Masjid Rusila||Rusila Mosque
+f52,giw,m,Masjid Seberang Marang||Seberang Marang Mosque
+rvo,9a9,m,Masjid Bukit Tok Beng
+qkr,8dl,m,
+5q7,z8,m,Masjid Sultan Mahmud
+qsw,63w,m,Masjid Jamek Tok Jiring
+rt1,73h,m,Masjid Wakaf Tembesu
+fqe,3mc,m,
+r09,19h,m,
+gtj,84c,u,
+frb,5vp,m,Masjid Rawai
+fry,5vt,m,
+1j8,a89,m,
+kb2,9zk,m,
+q17,71f,m,
+71g,6u0,m,Masjid Kampung Bukit Perah
+6e5,6lx,m,
+c5z,6jj,m,
+c60,6jg,u,
+ouw,9b7,m,Masjid Kristal||Crystal Mosque
+kf1,d2s,u,
+kdo,c6p,m,Masjid Kampung Kubang Ikan
+wth,5qr,m,Masjid Jamek Mengabang Telipot
+rch,7by,s,Surau
+qoe,75t,m,
+yqu,3fy,m,
+yq2,3gk,m,Masjid As-Salam
+1gl,ncq,s,Surau Tanah Lot
+nrh,6xr,u,
+o0r,71k,m,Masjid Pulau Rusa
+o79,7i9,s,Surau
+od4,7xm,m,Masjid Paloh||Paloh Mosque
+oy1,75r,m,
+rc5,4n1,s,Surau
+jbl,9ry,s,Surau
+i8b,9gi,m,
+o8c,8pd,m,Masjid Losong Haji Mat Shafie
+6sx,7g0,m,Masjid Kampung Durian Rendang
+kp8,dsz,m,
+pqy,7ww,m,
+pqc,7xk,m,Masjid Tebauk - Bukit Tunggal
+qg1,7gl,s,Surau Pok Teh
+q6p,79h,m,Masjid Pengkalan Arang
+l04,cv5,m,Masjid Taman Pemin Jaya||Taman Pemin Jaya Mosque
+np2,bej,s,Surau
+pha,aod,s,Surau
+nzz,9g2,m,Masjid Tok Ku
+nzr,9ft,m,
+ntr,atv,m,
+ntp,ate,u,
+ojg,biw,m,
+oje,bje,u,
+nbk,bak,m,
+gje,fmt,m,Masjid As-Salam
+oih,8jl,m,
+oss,89h,m,Masjid Makmur
+ehf,h5h,m,Masjid Kampung Rhu Muda||Kampung Rhu Muda Mosque
+ups,6f2,u,
+m06,cun,s,Surau
+me8,cln,m,
+qcz,7n,m,Masjid Sungai Ikan
+h4h,6v5,m,Masjid Kampung Binjai Bongkok
+h4q,6v9,m,
+hyd,7se,m,
+nq5,23r,m,
+pmp,7q4,m,Masjid Kg Tanjung Bunut
+n6q,cqa,s,Surau Sekolah Menengah Kebangsaan Sultan Sulaiman
+sow,6r7,u,
+8hv,ha3,m,Masjid Kampung Gong Beris
+huf,74w,s,Surau Kampung Banggol Tasek
+i9l,6r0,m,Masjid Kampung Tasek
+i8n,6rm,m,
+hd7,62k,m,
+hfp,7lm,s,Surau Taman Hidayah
+ihb,7k7,m,
+oyl,6b1,s,Surau Al-Muttaqin
+nvk,75b,s,Surau Tanah Lot
+doa,f1p,m,
+do6,f2b,m,Masjid
+pl3,baq,s,Surau Haji Awang Bin Khatib Ahmad
+o57,7cl,s,Surau
+om9,9vz,s,Surau Baru
+npp,8gs,m,Masjid Lama Durian Burung
+q2d,92a,m,Masjid Seberang Bukit Tumboh
+h0f,a1f,m,Masjid Kampung Undang

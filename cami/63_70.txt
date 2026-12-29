@@ -1,0 +1,815 @@
+ng3,3uw,u,מקאם האימאם עלי
+ww,5t5,u,
+3z7,807,m,مسجد القاسم||Masjid Al Qasim
+2dr,72d,m,Al Zahra Mosque|مسجد الزهراء;مسجد الحاجة زهرة
+4q5,7qk,u,
+5so,wl,m,المسجد العمري
+1k3,7ax,m,مسجد الإيمان||Al-Iman Mosque
+mh,71u,m,Abu Aisha Mosque|مسجد أبو عيشة
+ed,5hs,m,Ain al-hoor Mosque|مسجد عين الحور
+jw,7sp,u,
+kz,61d,m,Mojahden Mosque|مسجد المجاهدين
+sw,82s,m,مسجد وصايا الرسول||Wasaya al-Rasoul Mosque
+7r,7cv,m,مسجد الموحدين
+yp4,g4n,u,
+kw2,i2x,m,מסגד סילוואן הישן|لجامع القديم سلوان|Old mosque silwan
+m1m,gu9,m,Nebi Akasha Mosque
+khk,hu6,m,جامع الثوري
+kul,j7l,m,مسجد الإمام الشافعي||Masjdi Al-Imam ash-Shafii
+l5e,ikd,m,مسجد محمد الفاتح||Mohammed Al-Fateh Mosque
+l8y,j55,m,مسجد الزهراء||Zahra Mosque
+2yr,5pv,m,مسجد الرضوان
+o1u,kkh,m,مسجد التوحيد||al-tawhed mosque
+nyh,iy3,m,مسجد أبو عبيدة||Masjid Abu Obaida
+o0g,j5n,m,جامع الخلافة||Masjid
+o2c,iv9,m,جامع الهدى||Masjid
+o5o,isf,m,مسجد الرحمن||Al-Rahman Mosque
+oah,ix0,m,مسجد الدعوة إلى الله||Masjid
+lb5,hp9,m,مسجد اليعقوبي||Al-Yaqoubi Mosque
+av,4an,m,مسجد||Mosque
+hno,axk,u,
+hk3,ai6,u,
+hib,apt,u,
+isa,j1n,m,جامع الحاج عواد||AlHaj Awwad Mosque
+k6k,jy1,m,Teba Mosque|مسجد طيبة
+2n5,6y4,m,مسجد السلام||Al-Salam Mosque
+27d,3d8,m,Al-Reda Mosque|مسجد الرضا
+3pn,7he,m,Al-Haras Mosque|مسجد الحرس الكبير
+mf,219,m,مسجد دورا الكبير
+fiu,ech,m,مسجد الخلفاء الراشدين
+f8e,duv,s,مصلى أبو صدير
+o6m,hhb,m,جامع شعفاط الغربي
+ul7,e47,m,مسجد عابدين
+umr,d4k,m,مسجد الاتقياء
+pb8,hl9,m,مسجد بدر
+1sd,c4n,m,مسجد||Mosque
+u0h,d8q,m,مسجد الفرقان
+foa,gx7,m,جامع عمر بن الخطاب||Omar Bin Al-Khatab Mosque
+fpd,ch8,m,Mosque|جامع الخضر
+f8e,cmo,m,Al-Khader Mosque|جامع الخضر الكبير
+fmd,j0d,m,مسجد القعقاع بن عمرو||Al-Ka'ka'a Ibn Amr Mosque
+fjv,e6k,m,Al_Kholafa' Al_rashideen Mosque|مسجد الخلفاء الراشدين
+ge8,l1e,m,Al-Obaydiah Mosque|مسجد العبيدية
+gtc,l64,m,Al-Noor Mosque|مسجد النور
+ezv,e5m,m,Dheisheh mosque|مسجد الدهيشة
+ey6,dwb,m,Nasr mosque|مسجد النصر
+icw,cj4,m,Al-Noor Mosque|مسجد النور
+f52,kfs,m,Um Al-Qurah|مسجد ام القرى
+etb,lcn,m,Al-Shuhada' Mosque|مسجد الشهداء
+eqv,ki9,m,مسجد ابو بكر الصديق||Abu Bakr Al-Siddiq Mosque
+eb2,knp,m,Omar Ben Alkhatab Mosque|مسجد عمر بن الخطاب
+en1,jh7,m,Abu-Thar Al-Ghafari Moaque|مسجد ابو ذر الغفاري
+dhm,juz,m,Za'tra Al-Kaber Mosque|مسجد زعترة
+cfm,gbd,m,Hamza ibn Abdel-Mutaleb Mosque|مسجد حمزة بن عبد المطلب
+ci7,fdd,m,Abu Njeam Mosque|مسجد ابو نجيم
+d2z,kd5,m,Ebad Al-Rahman Mosque|مسجد عباد الرحمن
+d9i,iys,m,Mosque|مسجد
+gat,aay,u,Al-Zawya|الزاوية
+gey,jb7,m,Abdallah Azzam Mosque|مسجد عبد الله عزام
+gsv,l6j,m,Al-Abrar Mosque|مسجد الابرار
+gre,m1m,m,Al-Noor Mosque|مسجد النور
+gn6,mc5,m,Al-Takwa Mosque|مسجد التقوى
+gne,n40,m,Mosque|مسجد
+h0b,n4u,u,
+hc4,mco,m,Hassan Bin Thabet Mosque|مسجد حسان بن ثابت
+ftl,l7p,m,مسجد عمر بن الخطاب||Omar Bin Al-Khattab Mosque
+fa7,lpl,m,Al-Naser Mosque|مسجد النصر
+fsb,jqb,m,Mosque|مسجد
+e69,92d,m,Mosque|مسجد
+auh,hh2,m,Tqo' Mosque|مسجد تقوع
+aei,h1m,m,Al-Anssar Mosque|مسجد الانصار
+bvg,cdd,m,مسجد أبو بكر صديق|مسجد أبو بكر صديق وادي النيص|Wadi Al-Nies Abu Bakr Mosque
+c93,epz,m,Al-Atqea' Mosque|مسجد الأتقياء
+dsh,i3s,m,Omar Ben Al-Khatab|مسجد عمر بن الخطاب
+eay,i95,m,Al-Da'oa Mosque|مسجد الدعاء
+e8n,htp,m,Al-Hemri Mosque|مسجد الحمري
+dpd,h0z,m,Mosque|مسجد خالد بن الوليد
+d18,gzr,m,مسجد الانصار||Al-Ansar Mosque
+d5a,hek,m,Al-Furqan Mosque|مسجد الفرقان
+gza,fd2,m,Abu-Baker Al-Sedeeq Mosque|مسجد ابو بكر الصديق
+gy8,f2b,m,Ahmad Ibn Hanbal Mosque|مسجد احمد بن حنبل
+gjj,fjh,m,Al A`zzah Mousqe|مسجد مخيم العزة
+ejz,ed1,m,Omar Ben Al-Khatab|مسجد عمر بن الخطاب
+6fw,b3j,m,Al Ess Mosque|مسجد العيص
+967,8lb,m,مسجد عصيرة||Asera Mosque
+4ja,7pw,m,مسجد الرحمن||Al-Rahman Mosque
+9n6,afg,m,مسجد عبد الله عزام||Abdalah Azzam Mosque
+2gi,88v,m,مسجد أبو عبيدة||Masjid Abu Ubaida
+1ej,8yq,m,Johar Mosque|مسجد جوهر
+60l,bkb,m,Al Hadmi Mosque|مسجد الهدمي
+1se,6pa,m,Al Salheen Mosque|مسجد الصالحين
+187,8hc,m,Al Mo'minen Mosque|مسجد المؤمنين
+xd,6pu,m,Sahabet Rasol Allah Mosque|مسجد صحابة رسول الله
+4pb,6tr,m,Omar Bin Al As Mosque|مسجد عمر بن العاص
+4jg,7s5,m,مسجد الشعراوي||Al Sha'rawi Mosque
+9qx,bf4,m,مسجد||Mosque
+16t,7ow,m,Dar Al Islam Mosque|مسجد دار الاسلام
+3w4,7ca,m,مسجد عبدالله السعيد||Abdolla Al Sa'ed Mosque
+8i6,2kv,m,Abd Al Ra'ouf Mosque|مسجد عبد الرؤوف
+2nm,6ok,m,مسجد عمر بن الخطاب||Omar Bin Al-Khattab Mosque
+rh,5zf,m,مسجد عابد الحرمين||Abid Al Haramen
+9ui,c5g,m,Mosque|مسجد
+4ft,791,m,مسجد عبد الحي شاهين||Abd Al Hay Shahen Mosque
+6pk,be6,m,Hamaza Bin Abd Al Motaleb Mosque|مسجد حمزة بن عبد المطلب
+a2,5sj,m,مسجد الأمجدين||Al-Amjadeen Mosque
+34v,66a,m,مسجد الغرباء||Alghoraba` Mosque
+2ci,7kg,m,Al-Atqia' Mosque|مسجدالاتقياء
+9aq,7vw,m,مسجد بيت أمر القديم||Beit Ommar Old Mosque
+58g,5rm,m,مسجد حسن البنا||Masjid Hasan Al Banna
+5mq,493,m,مسجد الشهداء||Al Shuhada'
+pt,5nf,m,Al Tawabeen|مسجد التوابين
+7go,2at,m,Al Omari Mosque|مسجد العمري
+2cg,5nq,m,Alwala' Mosque|مسجد الولاء
+29t,7f1,m,مسجد العابدين||Al-Abdine Mosque
+1kp,7x9,m,Qub Al Janib Mosque|مسجد قب الجانب
+5db,4zn,m,Al Rahman Mosque|مسجد الرحمن
+abb,648,m,مسجد||Mosque
+5yw,be7,m,Al Rahmah Mosque|مسجد الرحمة
+262,74m,m,مسجد الرباط||Al-Rabat Mosque
+3u1,8bw,m,Al Rashdeen Mosque|مسجد الراشدين
+2ud,7pq,m,مسجد الحسين||Al-Hussein Mosque
+356,6r5,m,Ibad Al Rahman Mosque|مسجد عباد الرحمن
+3uu,71n,m,مسجد ال البيت||Al Beit Mosque
+88v,2sq,m,Al Omari Mosque|مسجد العمري
+7g,4m8,m,مسجد ابو عبيدة||Abu Aobaida Mosque
+1k3,ch1,m,مسجد المصابرين||Masjid Al Musabrin
+6gn,b3f,m,Al Ess Mosque|مسجد النبي العيص
+11i,6bp,m,Al Okhwa Mosque|مسجد الاخوة
+11p,906,m,مسجد الشهداء||Al Shohada Mosque
+22e,5us,m,Mohamad Al Sadeq Mosque|مسجد محمد الصادق
+1z5,9cs,m,Khaled Bin Waleed Mosque|مسجد خالد بن الوليد
+188,67o,m,مسجد حمزة||Hamza Mosque
+y0,75t,m,Abu Thar Al Ghafari Mosque|مسجد ابو ذر الغفاري
+1bn,cqt,m,مسجد لوط||Loot Mosque
+3kv,6j5,m,Al-Imam Gnead Mosque|مسجد الامام الجنيد
+42h,6zh,m,مسجد الرباط||Al-Rabat Mosque
+1vw,7qi,m,Jabal Al Rahma Mosque|مسجدجبل الرحمة
+1i4,5z3,m,Ahmade Bin Hanbal Mosque|مسجد الامام احمد بن حنبل
+9k5,bvq,m,مسجد||Mosque
+aaj,64j,m,مسجد||Mosque
+2af,7qo,m,مسجد عالية||Alia mosque
+1c2,c66,m,مسجد التقوى||Al-Taqwa Mosque
+140,7sf,m,Al Bara` Mosque|مسجد البراء
+9dg,7vo,m,المسجد الكبير||Beit Ommar Big Mosque
+38h,7yz,m,مسجد نمرة||Nimra Mosque
+26t,6mn,m,Omar Aziz Mosque|مسجد عمر بن عبد العزيز
+387,6yk,m,مسجد الانصار||Al-Ansar Mosque
+6nz,7xe,m,مسجد الدروة||Masjid Ad-Darwa
+1np,866,m,Taybah Mosque|مسجد طيبة
+3kc,6zo,m,مسجد الجهاد||Algehad Mosque
+7qm,1gv,m,Al Sahabeh Mosque|مسجد الصحابة
+1rv,cxr,m,مسجد بلال بن رباح||Bilal Bin Rabah Mosque
+4kf,6dc,m,مسجد أجنادين||Ajnadeen Mosque
+1g1,8ca,m,Al Noor Mosque|مسجد النور
+5m5,arq,m,Shyoukh Mosque|مسجد شيوخ
+9hj,acp,m,مسجد ام المؤمنيين||Um Al-Mo'menen Mosque
+7is,271,m,Al Shaikh Husni Al Qasmi Mosque|مسجد وزاوية الشيخ حسني القاسمي
+9h9,auy,m,مسجد ابن تيمية||Ibn Taymeyah Mosque
+9ua,azt,m,مسجد||Mosque
+9hg,cb6,m,مسجد||Mosque
+9c7,az4,m,مسجد العروب الشرقي||Al-Arroub East Mosque
+1wj,7gs,m,Al Rayan Mosque|مسجد الريان
+1t8,5or,m,Al Abbas Mosque|مسجد العباس
+1aq,d4d,m,مسجد||Mosque
+4hw,860,m,Al Kawthar Mosque|مسجد الكوثر
+6f7,7f9,m,مسجد الرباط||Al-Rabat Mosque
+6k7,btv,u,Al Montaser Belah|المنتصر بالله
+1dq,867,m,Belal Mosque|مسجد بلال
+2p4,8aq,m,Alrawda|مسجد الروضة
+2du,8eg,m,مسجد المهاجرين||Masjid Al Muhajireen
+of,680,m,مسجد صلاح الدين||Salah Al-Din Mosque
+br,6uw,m,مسجد النور||Al-Noor Mosque
+26m,80b,m,مسجد علي البكاء||Ali Bakka Mosque
+180,86l,m,Al-Sabireen Mosque|مسجد الصابرين
+bgt,50j,m,Othman Mosque|مسجد عثمان
+82,68l,m,مسجد الأمانة||Al-Amana Mosque
+7m0,13h,m,Mosque
+6mo,88p,u,ديوان آل الواوي||Al Wawi Court
+2z6,3rv,m,Tafoh Big Mosque|جامع تفوح الكبير
+293,68k,m,مسجد خباب||Khabab Mosque
+44r,7lk,m,مسجد الفرقان||Alfurqan Mosque
+bpo,4xr,m,Al-Omari Mosque|المسجد العمري
+9e0,bx6,m,مسجد الصفا||Al-Safa Mosque
+lr,4o1,m,مسجد سنجر
+1b2,8ck,m,Al-Farouk Mosque|مسجد الفاروق
+7t9,11l,m,Om Allas (Khalwatyeh)|مسجد الخلوتية أم علاس
+kfd,lg1,m,Al Nhayyan Mosque|مسجد ال نهيان
+q47,bwd,m,Fatima Al-Zahra Mosque|مسجد فاطة الزهراء
+11ht,jwg,m,Selwad Old Mosque|مسجد سلواد القديم
+zul,mti,m,Dair Jreer Mosque|مسجد دير جرير
+p61,8ax,m,Al-Abrar Mosque|مسجد الابرار
+z51,iur,m,Ain Yabrud Mosque
+12h5,lwx,m,Al Mazra'a Mosque|مسجد المزرعة
+r1a,fv7,m,Al Haj Tawfiq Mosque|مسجد الحاج توفيق
+kus,l14,m,Al Noor Mosque|مسجد النور
+iny,lnk,m,Al-Rhaman Mosque|مسجد الرحمن
+prj,bbd,m,Abdulla Bin Jaber Mosque|مسجد عبد الله بن جابر
+tqp,8ub,m,Baitaur Al-Fuka Mosque|مسجد بيت عور الفوقا
+rj2,kau,m,Al Atqya' Mosque|مسجد الاتقياء
+ydg,5xx,m,Alfarooq Mosque|مسجد الفاروق
+kld,jhk,m,Al Faroq Mosque|مسجد الفاروق
+xme,mxg,m,Ramon Old Mosque|مسجد رامون القديم
+rr3,3bs,m,Bait Noba Mosque|بيت نوبا
+11pa,dfw,m,Mosque
+10g4,ho3,u,
+tw8,3dt,m,Bait Siera Mosque|مسجد بيت سيرا
+qsr,f6i,m,المسجد القديم||Old Mosque
+s0b,g1r,m,Qalandya Mosque|مسجد قلنديا
+r9k,idl,m,Mo'ath Bin Jabal Mosque|مسجد معاذ بن جبل
+oz1,bju,m,Abed Allah Ben AL Zubaeir Mosque|مسجد عبد الله بن الزبير
+11s4,nu6,u,
+r51,hsf,m,Handalet Mosque|مسجد حنظلة
+ugr,6xt,m,Bilal Bin Rabah Mosque|مسجد بلال بن رباح
+11jn,30e,m,Shaqba Mosque|مسجد شقبا
+kj1,jz5,m,Al-Abrar Mosque|مسجد الابرار
+jr4,ku6,m,Al Kafrawi Mosque|مسجد الكفراوي
+smz,4ta,m,Alsalheen Mosque|مسجد الصالحين
+ywy,beo,m,Mosque
+rps,a2w,m,مسجد صلاح الدين||Salah Al-Din Mosque
+yjv,1nn,m,Ne'leen Mosque|مسجد نعلين
+kyh,jrv,m,مسجد العزير||Al Oziar Mosque
+vns,kx5,m,Dair Dibwan Mosque|مسجد دير دبوان
+pka,8e5,m,Al Farooq Mosque|مسجد الفاروق
+10wb,cuf,m,Al Shuhada' Mosque|مسجد الشهداء
+ues,eyx,m,مسجد خالد بن الوليد||Khalad Ben Al Walead Mosque
+kki,kyh,m,Al Sahaba Mosque|مسجد الصحابة
+la3,jw3,m,Islam Abu Rmaileh Mosque
+wg5,fse,m,Alesra' Mosque|مسجد الاسراء
+11nl,k41,m,Selwad Mosque|مسجد سلواد
+x7b,ihm,m,مسجد بيتين||Biteen mosque
+10sd,iq1,m,Yabrud Mosque|مسجد يبرود
+zqd,d3f,m,Abu Shkhadem mosque|مسجد ابوشخيدم
+xnl,ee,m,Medya Mosque|مسجد ميديا
+v6g,g05,m,Jamal Abdel Nasser Mosque|مسجد عبد الناصر|Gamal Abdel Nasser Mosque
+11kq,bww,m,مسجد ابو بكر الصديق||Abu Bakr Al-Siddiq Mosque
+xkd,ey,m,Mosque|مسجد
+uyy,jq7,m,Burqa Mosque|مسجد برقة
+q93,aiq,m,Alqbaibeh Mosque|مسجد القبيبة
+v7s,d2s,m,Al Haj Brahem Mosque|مسجد الحاج ابراهيم
+ts2,5rl,m,Alkawthar Mosque|مسجد الكوثر
+x0x,h2c,m,Alsabeel Mosque|مسجد السبيل
+yna,3gf,m,Awlia' Allah Mosque|مسجد اولياء الله
+11uh,c8r,m,Cobar Mosque|مسجد كوبر
+10wu,vl,m,Qebia Mosque|مسجد قبيا
+uaw,g27,m,مسجد الرحمن||Al-Rahman Mosque
+tya,cyl,m,Bitunia Big Mosque|مسجد بيتونيا الكبير
+10eg,785,m,Jamala Mosque|مسجد الجمالة
+w1h,dzk,m,مسجد التقوى||Al-Taqwa Mosque
+10vz,k13,m,Abu Aubayda Mosque|مسجد ابو عبيدة
+sqj,h62,m,مسجد الأتقياء||Al Atqya' Mosque
+yp9,eaa,m,Abu Qash mosque|مسجد ابوقش
+11id,nhx,m,Kufor Malak New Mosque|مسجد كفر مالك الجديد
+yje,jdr,m,Al-Rahman Mosque|مسجد الرحمن
+yeb,1my,m,AL Rafate Mosque|مسجد الرفاتي
+tnl,56r,m,Alomari Mosque|مسجد العمري
+tlt,ghc,m,Al Hasan & Al Hoseen Mosque|مسجد الحسن والحسين
+zku,g8y,m,Jefna Mosque|مسجد جفنا
+x39,70e,m,Al Sadek Mosque|مسجد الصديق
+uww,53e,m,Mosque|مسجد
+unt,dto,m,Al Redwan Mosque|مسجد الرضوان
+t5y,h79,m,مسجد عب الله بن رواحة||Abd Allah Ben Rawaha Mosque
+kb1,lkv,m,مسجد صلاح الدين||Salah Al-Din Mosque
+ofj,dyu,m,Mosque|مسجد
+v62,gmw,m,Ali Mosque|مسجد علي
+kb8,kvz,m,Othman Mosque|مسجد عثمان بن عفان|Othman bin Affan Mosque
+l95,kf0,m,Al Shuhada Mosque|مسجد الشهداء
+x2y,n4y,m,Ramon New Mosque|مسجد رامون الجديد
+12gk,ccy,m,Jebya Mosque|مسجد جيبيا
+vmn,d54,m,Iben Taymeyah Mosque|مسجد ابن تيمة
+nv4,jp0,m,Dahyat Al Salam Mosque|مسجد ضاحية السلام
+vju,fk5,m,Een Mesbah Mosque|مسجد عين مصباح
+sq5,hae,m,مسجد البشير||Al Basher Mosque
+rbn,f2d,m,Sa'ad Bin Abi Waqqas Mosque|مسجد سعد بن ابي وقاص
+ugx,6lc,m,Bait Owr Mosque|مسجد بيت عور
+zk0,eoz,m,مسجد عمر بن الخطاب||Omar Bin Al-Khattab Mosque
+psw,9g5,m,Hamza Mosque|مسجد حمزة
+isj,kn8,m,مسجد علي بن ابي طالب||Ali Bin Abi Talib Mosque
+oze,bjk,m,Al Shaikh Mohamad Atalah Mosque|مسجد الشيخ محمد عطا الله
+yms,5nq,m,Mosque|مسجد
+hwf,ktr,m,مسجد الانصار||Al-Ansar Mosque
+pul,k2n,m,Jafar Bin Abi Taleb Mosque|مسجد جعفر بن ابي طالب
+si4,9qh,m,Al Tira New Mosque|مسجد الطيرة الجديد
+ykw,h38,m,Dahiat Almazra'h mosque
+ver,4i9,m,Saffa Mosque|مسجد صفا
+ric,hh9,m,Sa'ed Bin Amer Mosque|مسجد سعد ابن عامر
+ia3,ju3,m,Alshaikh Sa'd Mosque|مسجد الشيخ سعد
+wrg,7fp,m,Al Faruq Mosque|مسجد الفاروق
+11do,2q2,m,Al Sabereen Mosque|مسجد الصابرين
+w9y,g9f,m,Al Kawthar Mosque|مسجد الارسال
+wse,igh,m,Biteen New Mosque|مسجد بيتين الجديد
+zt9,dd8,m,Yaser Arafat Mosque|مسجد ياسر عرفات
+z2r,cg9,m,Abu il shekh Mosque|مسجد ابوشيخة
+rit,81y,m,Al Atqia' Mosque|مسجد الاتقياء
+r6v,hdt,m,Mosa Mosque|مسجد موسى
+njz,k00,m,Belal Bin Rabah Mosque|مسجد بلال بن الرباح
+ytu,gdq,m,Mosque
+z8i,hgl,m,Dura Alqare' New Mosque|مسجد دورا القرع الجديد
+zzy,809,m,Dair Amaar Mosque|مسجد دير عمار
+109w,f5l,u,
+smg,hki,m,مسجد عمر بن الخطاب||Omar Bin Al-Khattab Mosque
+pzj,koc,m,Omar Bin Abd Alaziz Mosque|مسجد عمر بن عبد العزيز
+si5,9l0,m,Al-Tira Old Mosque|مسجد الطير للقديم
+wvo,80t,m,Al Huda Mosque|مسجد الهدى
+ug0,g9p,m,Omar Ben Alkatab Mosque|مسجد عمر بن الخطاب
+rzs,fz5,m,Qalandya Mosque|مسجد قلنديا
+wwm,5gr,m,Bil'in Mosque|مسجد بلعين
+wcz,jei,m,Dair Dibwan Mosque|مسجد دير دبوان
+w2h,93j,m,Der Bazi Mosque
+10fm,3v2,m,Shebteen Big Mosque|مسجد شبتين الكبير
+r41,e7n,m,Al Faruq Mosque|مسجد الفاروق
+uhh,cnw,m,مسجد صلاح الدين الايوبي||Salah Al-Din Al-Ayubi Mosque
+rdw,hxm,m,Al Ram Mosque For Women|مسجد الرام للنساء
+u0y,h1k,m,Alkhulafa Alrashidin Mosque|مسجد الخلفاء الراشدين
+v69,gcf,m,Alein Mosque|مسجد العين
+129f,fc3,m,Al Farooq Mosque|مسجد جيبيا
+vu5,gue,m,Abuobideh Mosque|مسجد ابوعبيدة
+nxu,j08,m,Abu Obaideh Mosque|مسجد ابو عبيدة
+1023,d6b,m,Abu Shkhadem New Mosque|مسجد الشهداء الجديد
+r7i,j0l,m,Mosque|مسجد
+yip,1n9,m,Al Kawaja|مسجد نعلين الكبير
+kwa,jqz,u,كنيسة
+y9t,5i1,m,Kharbatha Mosque|مسجد خربثا
+r49,i17,m,Mona Mosque|مسجد منى
+olt,kps,m,Khaled Bin Al Waleed Mosque|مسجد خالد بن الوليد
+x5v,7gu,m,Kufur Neamah Mosque
+qxe,hud,m,Hamza Mosque|مسجد حمزة
+r87,8ll,m,Abu Ayob Al Ansari Mosque|مسجد ابو ايوب الانصاري
+tlk,dh2,m,Alawdeh Mosque|مسجد العودة
+10m1,8za,m,Baitello Mosque|مسجد بيتلو
+kak,ki7,m,مسجد صلاح الدين||Salah Al-Din Mosque
+uf9,dvl,m,Al Safa wa Al Marwa Mosque|مسجد الصفا والمروة
+ye8,gie,m,Algalazon Mosque
+10je,fz,m,Qebya Mosque|مسجد قبيا
+rph,juu,m,مسجد الانصار||Al-Ansar Mosque
+j5o,kef,m,Al Sediq Mosque|مسجد الصديق
+o6c,k6d,m,مسجد عناتا||Masjid Anata
+rpw,a4j,m,Auqba Ben Nafe' Mosque|مسجد عقبة بن نافع
+vb4,gll,m,Alomari Mosque|مسجد العمري
+knk,lr9,m,Omar Bin Abd Al Azeez Mosque|مسجد عمر بن عبد العزيز
+qx7,eal,m,Al Jeb Old Mosque|مسجد الجيب القديم
+w8h,9re,m,Der Bazi Mosque|مسجد دير بزيع
+yyq,jfl,m,Mosque|مسجد
+yo3,3li,m,Mosque|مسجد
+r0a,i7l,m,Bilala Bin Rabah Mosque|مسجد بلال بن الرباح
+yr7,gid,m,Hera' Mosque
+spq,le8,m,مسجد مخماس||Mekhmas Mosque
+uju,6gh,m,مسجد ابو بكر الصديق||Abu Bakr Al-Siddiq Mosque
+uh5,jkp,m,Mosque|مسجد
+yv5,g5h,m,Al Galazon Mosque
+wsc,gf6,m,Hamza Mosque|مسجد حمزة
+sd9,hiw,m,مسجد قلنديا||Qlandya Mosqeu
+10lr,ehc,m,Al Rahman Mosque|مسجد الرحمة
+jxy,lwb,m,Abu Horaira Mosque|مسجد ابو هريرة
+pen,g1e,m,Bait Hanena Mosque|مسجد بيت حنينا
+rq3,f9k,m,Abd Al Rhman Bin Owf Mosque|مسجد عبد الرحمن بن عوف
+svx,laz,m,مسجد السلطان إبراهيم||Alsultan Ibrahim Mosque
+q3c,xt4,m,Al Abaseyh Mosque|مسجد العباسية
+rwn,zne,m,مسجد هشام بن عبد الملك||Masjid Hisham Bin Abd Al Malik
+q09,y7u,m,Al Shahed Kasam Mosque|مسجد الشهيد القسام
+yfs,10cj,u,
+y6d,zwe,m,Mosque|مسجد
+qfy,xyt,m,Mosque|مسجد
+qj4,xp1,m,Mosque|مسجد
+yhk,zb9,m,Mosque|مسجد
+tgr,yx2,m,مسجد الدعوة||Masjid Ad Da'wa
+prz,y43,m,مسجد عقبة جبر||Aqbat Jaber Mosque
+zey,dws,s,مصلى الهندسة
+q0s,ylw,u,
+xni,fx6,m,Surda Mosque
+12e9,55p,u,
+125a,4vr,u,
+12j3,4vo,u,
+10jp,fz,m,مسجد الشهيد سليمان الخطيب||Mosque of the martyr Suleiman Khatib
+12fq,5on,u,
+3ew,8a5,m,مسجد جواد الهشلمون
+8j5,22l,m,مسجد الشهداء
+17v,6u4,m,مسجد المرابطون
+3hw,81o,m,مسجد بر الوالدين
+lo7,hsc,m,مسجد الهصطفى
+lcg,i8n,m,הכניסה המערבית|المصلى المرواني|Al-Marwani Mosque
+lqc,hsy,m,מסגד שייח לולו||Sheikh Loulou Mosque
+1i5,8ne,m,مسجد طارق بن زياد||tareq bn ziead
+lne,izl,u,
+lrp,i2y,u,الشيج مكي
+lm1,hvx,u,
+clk,j65,u,
+9hp,29a,m,مسجد ابو جياش
+3e8,7dg,m,مسجد محمد الفاتح
+8yu,2kb,m,مسجد العقبة|مسجد البقعة
+5d8,c1j,m,مسجد مصعب بن عمري
+fki,fa4,m,مسجد صلاح الدين||Salah Al-Din Mosque
+u32,gs2,m,مسجد عثمان بن عفان
+22l,876,m,زاوية و مقام و مسجد الزاهد||Al Zahid Sherin Zawiya and mosque
+ahe,gpy,m,مسجد الدعوة|مسجد الدعوة . المسجد الكبير .وسط البلد ..
+vrn,lrz,m,مسجد اجوذر الغفا ري||Mosque
+1xr,6zj,m,مسجد فاطمة||Fatimah Mosqe
+m0c,hn3,m,مسجد سعد وسعيد||Sa'd wa Su'ayd Mosque
+5fq,78n,m,مسجد صلاح الدين||Salah Al-Din Mosque
+keo,hpu,m,مسجد النور||Al-Noor Mosque
+q72,7ap,m,مسجد خرائب أم اللحم||Kharayib Umm Al Lahim Mosque
+5g0,78s,m,مسجد صلاح الدين الايوبي||Salah Al-Din Al-Ayubi Mosque
+lvt,hvg,m,מסגד אל אחמר|مسجد الاحمر|Al-Ahmar Mosque
+pl4,hew,m,مسجد أسيد بن حضير (الدعوة)||Masjid Usaid Bin Hudair
+qrj,boz,m,Beit Ijza Mosque|مسجد بيت اجزا
+ab4,64e,u,
+bry,4q2,m,مسجد صلاح الدين||Salah Al-Din Mosque
+bpf,51i,u,
+y3j,834,u,
+ymm,3co,u,
+rdw,z8o,m,مسجد أسامة بن زيد||Usama bin Zayd Mosque
+qqw,i57,m,
+qqw,i59,m,مسجد انس ابن مالك||Anas Ben Malek Mosque
+fix,f9p,m,مسجد صلاح الدين||Salah Al-Din Mosque
+ecb,glg,m,مسجد عمر بن عبد العزيز
+5bk,hve,u,
+1xn,70c,u,
+23e,7ya,m,مسجد باب الزاوية||Bab Elzawyeh Mosque
+1se,6pa,u,
+262,74n,u,
+26n,80f,u,
+1vw,7qk,u,
+1wv,7gq,u,
+yci,2ta,u,
+y7m,83u,m,Ras Karkar Mosque|مسجد راس كركر
+rd8,zmy,m,مسجد اريحا القديم||Old Mosque of Jericho
+ruh,yp3,m,مسجد عمر بن الخطاب||Omar bin al-Khattab Mosque
+sy9,ysq,m,مسجد الشهيد ياسر عرفات||al-Shahid Yasser Arafat Mosque
+sqs,zbo,m,مسجد الرحمة||al-Rahma Mosque
+s9t,zzs,m,مسجد فلسطين||Palestine Mosque
+rve,10rm,m,مسجد عثمان بن عفان||Uthman bin Affan Mosque
+qzd,yry,u,
+uz7,jq2,u,
+10ab,mbp,m,مسجد بر الوالدين||Bir Al Waledayn Mosque
+v6n,f4l,m,المسجد العمري||Al-Omari Mosque
+xtb,cyu,u,
+sn0,esg,m,مسجد شرحبيل بن حسنة||Sharhabil Bin Hasnah
+sig,ew7,m,Rafat New Mosque|مسجد رافات الجديد
+z9h,ddt,m,Al mazra'ah Mosque|مسجد المزرعة
+twd,fsn,m,Al Yarmok Mosque|مسجد اليرموك
+u5z,xfu,m,Al Nwa'meh Mosque|مسجد النويعمة
+ciu,h36,m,Al-Zeer Mosque|مسجد الزير
+xty,9bv,m,Aljaniyah mosque
+1011,7la,m,Dair Amaar Mosque|مسجد دير عمار
+2sv,la5,u,mosq
+8jx,h99,u,
+e6m,92i,u,
+sly,5g7,m,Bait Liqya Old Mosque|مسجد بيت لقيا القديم
+sho,5a6,m,Beit Liqua Mosque|مسجد بيت لقيا
+lgw,i4f,u,قبة المعراج||Dome of the Ascension
+wx6,beg,m,Ein Kinia Mosque|مسجد عين كينيا
+lft,hqp,m,
+ll6,hzr,u,
+vbq,b07,m,Ein Arik Mosque|مسجد عين عريك
+gz9,fd1,u,
+aok,ge0,u,
+39g,6r4,u,
+v6c,g03,u,
+x4t,5vw,u,
+ymv,5nw,u,
+v69,gcp,m,
+8l6,184,u,
+rv6,xra,m,مسجد المرابطين||Al Murabitin Mosque
+q4q,11u7,m,Al Sheikh Ismael Al Jamal Mosque|مسجد الشيخ اسماعيل الجمل
+vjy,fjp,u,
+tlm,ghf,u,
+tm3,ffs,u,
+ues,ez2,u,
+v4x,ee9,m,
+u15,h1h,u,
+tqp,gzo,m,
+vdb,hd1,m,
+xno,fx2,m,
+usy,dl9,m,مسجد سيف الله المسلول
+v7u,d2o,u,
+vmm,d54,u,
+uhi,cnw,u,
+tlk,dh2,u,
+tyb,cyl,u,
+qxo,huf,u,
+r7i,j0q,u,
+r8j,idd,m,
+r9j,idn,u,
+rpo,jv4,u,
+rj2,kat,u,
+mk9,kj7,m,
+kf4,lgc,m,Al Nhayyan Mosque|مسجد ال نهيان
+sq1,le2,m,
+sq6,ldm,m,
+spq,le7,m,
+svu,laz,u,
+l63,ikj,u,
+ky7,jrd,u,
+lav,jva,u,
+gou,ed8,m,Beit Jala Mosque|مسجد بيت جالا
+t0u,hly,m,
+smf,hkn,m,مسجد عمر بن الخطاب||Omar Bin Al-Khattab Mosque
+gy8,f2b,m,Ahmad Ibn Hanbal Mosque|مسجد احمد بن حنبل
+ge0,l1f,m,
+gsw,l6r,m,Al-Abrar Mosque|مسجد الابرار
+gtd,l66,u,
+gmy,lnn,u,
+gf2,jbl,m,Abdallah Azzam Mosque|مسجد عبد الله عزام
+hc1,mco,m,
+h0k,n53,u,
+gnf,n3z,m,
+grf,m12,m,Al-Noor Mosque|مسجد النور
+g5g,lwb,m,
+ftm,l7r,m,
+f52,kfx,m,Um Al-Qurah|مسجد ام القرى
+eqk,kid,m,مسجد ابو بكر الصديق||Abu Bakr Al-Siddiq Mosque
+eb0,kni,m,Omar Ben Alkhatab Mosque|مسجد عمر بن الخطاب
+kj1,jz5,m,Al-Abrar Mosque|مسجد الابرار
+d36,kcd,m,
+d2w,k45,u,
+dhr,jv2,m,Za'tra Al-Kaber Mosque|مسجد زعترة
+1i6,8ne,u,
+etl,lcb,m,Al-Shuhada' Mosque|مسجد الشهداء
+hvy,ktt,u,
+isn,knd,m,مسجد علي بن ابي طالب||Ali Bin Abi Talib Mosque
+fsh,jq7,u,
+ebc,i9s,m,Al-Da'oa Mosque|مسجد الدعاء
+e8p,htp,m,Al-Hemri Mosque|مسجد الحمري
+d5c,heg,m,Al-Furqan Mosque|مسجد الفرقان
+dsj,i3s,m,Omar Ben Al-Khatab|مسجد عمر بن الخطاب
+ia8,ju7,m,Alshaikh Sa'd Mosque|مسجد الشيخ سعد
+iny,lne,u,
+j5o,kef,u,
+jxz,lwa,m,
+kb1,lkw,m,مسجد صلاح الدين||Salah Al-Din Mosque
+kno,lr7,m,Omar Bin Abd Al Azeez Mosque|مسجد عمر بن عبد العزيز
+kb9,kvz,m,Othman Mosque|مسجد عثمان بن عفان|Othman bin Affan Mosque
+jr2,ku6,m,Al Kafrawi Mosque|مسجد الكفراوي
+k2t,km1,m,
+kaj,khq,m,مسجد صلاح الدين||Salah Al-Din Mosque
+klh,jhm,m,Al Faroq Mosque|مسجد الفاروق
+fmb,izr,u,
+fq3,i18,u,
+dpe,h0x,m,Mosque|مسجد خالد بن الوليد
+cev,gbc,m,Hamza ibn Abdel-Mutaleb Mosque|مسجد حمزة بن عبد المطلب
+bvq,g4o,m,
+ci1,fdi,m,Abu Njeam Mosque|مسجد ابو نجيم
+fob,gxu,m,
+fod,gx5,m,جامع عمر بن الخطاب||Omar Bin Al-Khatab Mosque
+fg3,g8o,m,
+fe4,diz,m,مسجد زيد بن ثابت||Zaid bin Thabet Mosque
+f8g,cmr,m,Al-Khader Mosque|جامع الخضر الكبير
+fpg,ch3,m,|جامع الخضر
+ek0,ed1,m,Omar Ben Al-Khatab|مسجد عمر بن الخطاب
+z2s,cg6,u,
+xmi,mxi,u,
+zuu,mtv,u,
+bqm,d62,u,
+k6l,jy1,u,
+kul,j7l,u,
+s0c,g1r,u,
+vn8,kx2,u,
+x2g,n5o,u,
+11hu,jwj,u,
+12i8,lx2,u,
+11sc,ntu,u,
+11nl,k42,u,
+10se,iq3,u,
+10g4,ho3,u,
+zku,g8x,u,
+109x,f5k,u,
+129g,fc4,u,
+ypa,eab,u,
+1024,d6b,u,
+ztb,dd0,u,
+yx1,bep,u,
+wri,7fq,u,
+wvp,80t,u,
+tv1,3x7,u,
+u4c,3sl,u,
+tnn,56r,u,
+11kh,bww,u,
+11ua,c8l,u,
+x5y,7gt,u,
+x39,70d,u,
+zzx,80a,u,
+10e8,786,u,
+ujt,6g9,u,
+ugv,6lh,u,
+uwy,53e,u,
+ves,4i9,u,
+y9z,5hy,u,
+yeb,1my,u,
+yjw,1nn,u,
+yip,1n9,u,
+10wa,cua,u,
+w8k,9re,u,
+w2e,93l,u,
+106c,8bq,u,
+10h7,9dt,u,
+10fi,3v1,u,
+xkf,ez,u,
+xnn,ee,u,
+prl,bbe,u,
+q96,ais,u,
+oz2,bjv,u,
+ris,81w,u,
+r89,8lo,u,
+sn0,4ta,u,
+sat,4wj,u,
+22d,5uq,u,
+ls,4o2,u,
+a3,5sj,u,
+82,68m,u,
+16x,7ox,u,
+1dr,867,u,
+1np,866,u,
+2dy,8eg,u,
+2ae,7qn,u,
+44s,7ll,u,
+3pr,7hc,u,
+38i,7yz,u,
+4q5,7qj,u,
+6f9,7fa,u,
+6nz,7xh,u,
+26t,6mm,u,
+28v,68f,u,
+bs,6uv,u,
+1ek,8yp,u,
+6c6,8vu,u,
+5g0,78s,u,
+4jc,7px,u,
+icv,cj2,u,
+pzl,koa,u,
+pu6,k2o,u,
+nux,jpb,u,
+10wi,vi,u,
+pf8,g1p,m,
+r3x,e7u,u,
+qst,f6p,u,
+rbp,f27,u,
+rzw,fyx,u,
+ofp,dys,u,
+rpz,a2z,u,
+sic,9kw,m,
+10wt,ps,u,
+1115,11b,u,
+111o,o5,u,
+r19,fvf,u,
+r4f,i1e,u,
+sjv,hdc,u,
+1p5,5p0,u,
+2z1,3ru,u,
+387,6yu,u,
+42f,6z6,u,
+4i0,863,u,
+5d2,503,u,
+613,bk9,u,
+5sn,wh,u,
+5nf,om,u,
+7qo,1gx,u,
+7kh,1vv,u,
+7go,2al,u,
+7tj,117,u,
+75p,2ap,u,
+786,1fb,u,
+7j0,270,u,
+8i8,2ks,u,
+7na,1eg,u,
+61b,8ad,u,
+6g8,b3r,u,
+6jy,btt,u,
+9c3,ayz,u,
+1k0,7ax,m,Eman Mosque|مسجد الإيمان
+p5y,8az,u,
+psv,9gf,u,
+mh,71w,m,
+prf,93f,u,
+pkd,8e8,u,
+q3k,bwu,u,
+183,8hl,m,Al Mo'minen Mosque|مسجد المؤمنين
+142,7sh,u,
+plp,bp1,u,
+ec,5hs,u,
+11jd,309,u,
+11yt,38t,u,
+11ds,2pv,u,
+jx,7ss,u,
+oi,681,u,
+sx,82r,u,
+ys3,1i4,u,
+10jt,fr,u,
+10r9,nj,u,
+wsm,igp,u,
+yje,jdk,u,
+bjl,dio,u,
+q3c,xta,u,
+q0f,y7x,u,
+q0l,ym5,u,
+t1d,y7p,u,
+wy,5t7,u,
+4ph,6th,u,
+11e,6bp,u,
+x4,6pq,u,
+67w,10h,u,
+b2f,7ed,u,
+88r,2sk,u,
+8u2,39f,u,
+9hc,294,u,
+ah9,gpy,u,
+b2n,g29,u,
+9d3,7vq,u,
+9vm,80s,u,
+965,8lk,u,
+8ao,37e,u,
+5mn,48p,u,
+586,5rf,u,
+11db,l4z,m,
+6pl,be9,u,
+m04,hmw,m,مسجد سعد وسعيد||Sa'd wa Su'ayd Mosque
+kgs,cfy,m,מסגד המעיין||Spring Mosque
+tw7,3dx,u,
+tqi,8ub,u,
+sii,9qc,u,
+m1m,gu6,m,
+m17,guy,m,
+lb4,i6g,m,מסגד אל אקצא|المسجد الأقصى|Al-Aqsa Mosque
+m3p,xbf,m,النبي موسى||Nabi Musa
+lfv,hpx,m,مسجد عمر||Mosque of Omar
+ll4,i48,u,قبة سليمان||Dome of Solomon
+ll7,i5j,u,כיפת שלמה פאשה|قبة سليمان باشا|Dome of Suleiman Pasha
+lgs,i4v,u,قبة النبي||Dome of the Prophet
+lic,i4c,u,قبة من أقراص||Dome of the Tablets
+lk4,iak,u,عرش سليمان||Throne of Solomon
+lhc,i45,u,כיפת חברון|فبة الخلیلی|Dome of al-Khalili
+le5,i3p,u,قبة موسى||Dome of Musa
+lbi,i50,u,قبة يوسف||Dome of Yusuf
+lfm,i3c,m,Fountain of Qayt Bay|سبيل قايتباي
+ljm,hfo,u,Al Huda
+1037,k8s,m,مسجد صلاح الدين||Salah Al-Din Mosque
+j5u,fs6,m,מסגד אל רחמן||El-Rahman Mosque
+iyi,fjn,m,مساجد حمزة||Hamza Mosque
+ix7,fen,m,מסגד שיח' מחמוד||Seikh Mahmoud Mosque
+fyw,f42,m,جامع
+juh,k5h,m,University Mosque|مسجد الجامعة
+mee,hop,m,مسجد الشيخ جراح||Sheikh Jarrah Mousqe
+mbg,ibh,m,مسجد عابدين||Abdeen Mosque
+o91,hp1,m,جامع شعفاط الشرقي (علي بن أبي طالب)||Shu'fat Eastern Mosque (Ali Bin Abi Taleb)
+pe0,hdu,m,مسجد شومان||Abdul Hameed Shoman Mosque
+pl0,hes,m,جامع الدعوة al-Da'awa Mosque|مسجد أسيد بن حضير|Usayd ibn Hudayr
+kjn,i1e,u,
+k0t,ix6,m,
+il5,iux,u,
+nyf,iyk,u,
+o0f,j5l,u,
+o6f,k6e,u,
+wwm,5gq,u,
+g2r,be1,m,
+gaw,aay,u,
+hia,apq,m,
+gvg,axa,m,مسجد الحريق||Al-Hariq Mosque
+hnp,axk,u,
+fxl,aml,u,
+hk4,ai5,m,
+gv0,au9,m,
+7e,25i,m,مسجد||Mosque
+1wf,8k2,u,אוהל יוסף
+mz8,jhz,m,מסגד סברין||Sabarin Mosque
+n6g,izd,u,אוחוד
+mwy,iv6,m,מסגד חרובה|الخروبة|Kharube Mosque
+n1t,j6e,m,مسجد الأربعين||Al Arbaein mosque
+nak,jm2,u,א תובה
+lza,je8,u,
+li0,iot,m,
+l90,j54,u,
+1xc,8k0,u,ג'אוליה (מסגד הנשים)
+vpk,g3p,u,
+jfk,iyf,m,جامع الابرار||Al-Abrar Mosque
+lgg,i6u,u,قبة السلسلة כיפת השרשרת|قبة السلسلة|Dome of the Chain
+iaq,hy8,u,מסגד אל עמרי
+hqv,htr,u,
+i8f,idb,m,مسجد الدعوة||Al-Da'wah Mosque
+hzf,i9u,m,מסגד אל מראבטין|جامع المرابطين|AL - MURABITIN
+th0,g6i,m,Tamim Aldari Mousqe|مسجد تميم الداري
+lga,i5m,m,قبة الصخرة כיפת הסלע|قبة الصخرة|Dome of the Rock
+12ec,55x,u,
+12j9,4vo,u,
+fs6,fuk,m,مسجد عمر||Mosque of Omar
+mia,8zd,m,مسجد عين رافة
+mnf,94t,m,مسجد||Mosque
+yuk,e41,u,
+pex,g19,u,
+qx9,ean,u,
+w1i,dzm,u,
+1i3,5z0,u,
+nq3,8bn,m,مسجد العزير
+ng2,8sa,m,מסגד אחמד חאג'י קדירוב||Akhmad Haji Kadyrov Mosque
+nk0,jzy,u,
+clk,j67,m,
+1z5,9cx,u,
+kzd,k6h,m,مسجد حمزة||Hamza Mosque
+rpz,f9r,u,
+fz2,7zj,m,مسجد وادي فوكين||Wadi Fukin Mosque
+id7,cj8,m,
+hl1,cxl,s,Al-Raj'a|مصلى الرجاء
+hfa,cez,m,مسجد الهدى||Al-Huda Mosque
+hfk,ceq,m,
+bvl,cd7,u,
+cmf,don,m,مسجد الثربة||Al-Thabra Mosque
+cry,czc,m,مسجد وادي رحال||Wadi Rahhal Mosque
+d61,dw4,m,مسجد الامام الشافعي||Al-Imam and Shafi'i Mosque
+kqh,m14,u,

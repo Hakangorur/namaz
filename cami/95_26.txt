@@ -1,0 +1,7 @@
+ngi,nt,m,Ahl al-Bayt Moschee und Solidaritätsverein|مسجد ونادي التضامن أهل البيت
+o0j,2m5,m,Al Sahaba Moschee||Al-Sahaba Mosque
+ot1,3ev,m,Islamischer Kulturverein "Al-Hakk" Moschee|مسجد جمعية الحق الاسلامية|Al-Hakk islamic culture society mosque
+o36,4of,m,Islamisches Kulturzentrum in Salzburg Moschee|مسجد المركز الاسلامي سالزبورغ|Islamic center Salzburg mosque
+eii,7cx,u,ALIF Hallein
+e9w,7gp,m,ATIB Camii - Moschee
+dzm,77b,m,Fatih Camii Moschee

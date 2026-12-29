@@ -1,0 +1,122 @@
+v2j,ibb,u,Islam
+zyc,q2e,m,
+zyz,po3,m,
+109r,p6z,m,
+10ee,oxz,m,Masjid Luhur
+101s,olo,m,
+1084,okn,m,
+zr8,op4,m,
+zy7,oi6,m,
+zw5,opn,m,
+zhl,olw,m,Masjid al-Salah
+x3t,mno,m,Masjid Assyuhada
+w3m,m1c,m,
+vq5,luj,m,
+vg7,lku,m,
+v0z,lkf,m,
+v7d,li6,m,
+v6v,ljz,m,
+vbk,lpq,m,
+uxt,ng0,m,
+v6x,ngw,m,
+uj4,nf5,m,
+uw0,n8l,m,
+upj,n9v,m,
+tvs,k7y,m,
+qey,n5f,m,
+prf,ni2,m,Masjid ar-Rohim
+pr1,nb9,m,
+pp0,n8z,m,
+pim,nl9,m,
+piq,nyr,m,
+pgx,nr2,m,Masjid al-'Ibad
+p5o,nzj,m,Masjid Besar Al'Munawwar
+pdi,nny,m,
+oq8,ofp,m,
+g8l,sig,m,Masjid Nurul Huda
+fua,swa,m,
+fxo,stb,m,
+fca,t6o,m,
+ejr,u4h,m,Masjid al-Amal
+ec8,uf3,m,
+dat,v4v,m,
+d8g,v8d,m,
+ezs,tjf,m,
+cx1,vnr,m,
+d1m,vlz,m,
+clx,w0d,u,
+bru,wp2,m,
+bpo,wrf,m,
+bgv,x0r,m,Mesjid Taqwa Muhammadiyah
+bej,x5m,m,Masjid Raya ar-Rahman
+b6a,x6v,m,
+9ei,yct,u,
+3c1,10ww,m,Mesjid Al Ihsan
+31y,112c,m,Masjid Raya al-Abror
+385,1140,m,
+2u7,115a,m,
+2to,116f,m,
+2e4,11ba,m,
+tpa,k5o,m,
+txy,jyt,m,
+tyl,k9r,m,Masjid Taqwa Muhammadiyah
+tww,kg4,m,
+t2o,kuv,m,
+sw0,kq9,m,
+xqi,bir,m,
+xz8,av4,m,
+xz9,b4o,m,Masjid Nurul Huda
+y1i,b0p,m,
+10vr,mpz,m,
+10pq,nv2,m,
+101j,o6z,m,
+xux,lfb,m,
+asi,x7s,m,
+zx4,kpl,m,
+zny,k6t,m,
+11t7,lua,m,
+upr,pio,m,
+x51,l70,m,
+y9d,kj4,m,
+thm,gjf,m,
+x2a,oe,u,
+u4b,1lp,m,
+qm2,mug,m,
+r4f,nus,m,
+d8p,ulm,m,
+hr8,tdf,m,
+pq1,p2x,m,
+s4j,jr2,m,
+s3x,jeb,m,
+c0m,wnf,u,
+10a3,8vh,m,
+94v,yeo,m,
+iz3,t5z,m,
+p9f,p8e,m,
+qwu,ms2,m,
+pjz,p8v,m,
+sqc,i2f,m,
+zyy,434,m,
+10n5,4og,m,
+zc2,9vd,m,
+z6c,9ym,m,
+103q,3za,m,
+ul9,ljd,m,Mesjid Al-Harpan
+s3v,la0,m,
+s73,kvz,m,
+sua,kvl,m,Agung Al-Abror
+sbo,l13,m,Raya
+s6r,ksq,m,
+t1s,kjb,m,
+u15,jdk,m,Al-Ihsan
+sim,lhs,m,Nurual Huda Aktampang
+pm5,nc6,m,
+ss5,lc1,m,Ali Mukhtar
+rz8,m5y,m,Al-Hidayah
+rkn,md6,m,
+u9y,kj2,m,
+tu9,krz,m,Masjid Taqwa Muhammadiyah
+t91,kpv,m,Mesjid Syeh Maulana Islam
+ure,x3y,u,
+t25,kq1,m,Masjid Al Jihad
+ttr,knb,m,Masjid Raya Nurul Majid

@@ -1,0 +1,43 @@
+10o,294,u,
+31t,217,u,
+bgk,10r,u,
+1co,1et,u,
+4r,1fe,u,
+9oj,25g,u,
+cj0,mv,u,
+2vu,xr,m,Mesjid
+2n0,vk,m,Mesjid
+95n,1hv,u,
+c3u,px,m,Masjid Darul Mukhlisin
+at9,dq,m,Mesjid
+if,w7,u,
+bu7,1kh,m,Masjid Babul Jannah
+9uf,161,u,
+a5h,zs,m,Masjid Babul Jannah
+cf3,121,m,Masjid Nurul Mu'jizat
+8p8,11s,m,Masjid Nurul Amin
+882,148,m,Masjid Ar Rahman
+6ub,12y,m,Mesjid
+7ce,y7,m,Masjid Miftahul Khair
+2m5,2u4,m,mesjid
+5aa,ha,m,Masjid Nurul Yaqin
+57n,df,m,Masjid Syuhada 45
+6co,rl,u,
+5vt,no,u,
+5ha,e8,u,
+4ej,at,u,
+6nq,v9,u,
+5b4,o4,u,
+411,88,u,
+3rv,6i,u,
+anq,104,u,
+aen,zg,u,
+b6j,c3,m,Masjid Babul Jannah
+a5f,vr,u,
+afl,146,u,
+vg,bf,u,
+i7,1vx,u,
+60,3au,m,Masjid Nurul Yaqin
+216,26k,u,
+9ib,188,m,Masjid Nurul Asma
+ckf,15d,m,Masjid Patta Surung

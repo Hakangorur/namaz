@@ -1,0 +1,5 @@
+1290,11dm,m,Selimiye Camii Nordenham
+ar2,dss,m,Gemeinschaft libanesischer Emigranten e. V.|مسجد مجتمع المهاجرين اللبنانيين
+aas,ia4,m,Hamidiye Moschee
+bt8,gah,m,Maryam-Moschee
+aoa,hqi,m,Haci Bayram Moschee

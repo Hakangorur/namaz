@@ -1,0 +1,96 @@
+12ct,p35,u,
+dft,upj,m,المسجدMosquée
+egk,xs3,m,مسجد البرايج أولاد ميمون
+dx9,y0l,m,مسجد الخربة أولاد ميمون
+o63,11ku,m,مسجد أبو بكر الصديق
+quj,127y,m,الجامع الكبير
+xba,w7k,m,مسجد أيت أوراحت
+12ar,q5w,u,
+ge7,vjo,u,jamma rouiss
+uf9,11va,m,
+ww7,sy5,u,
+rny,10hv,u,
+su5,zx6,m,Mosquée de Walhori مسجد والحوري|مسجد والحوري
+rv8,zy4,m,مسجد تغزوت
+wol,ute,m,Mosquée du Liban مسجد لبنان|مسجد لبنان
+wkn,vfw,m,Mosquée Mohamed V|مسجد محمد الخامس
+wdm,x6t,m,
+v2z,y6y,m,مسجد محمد السادس الكبير
+xwd,vm6,m,مسجد السيدة عائشة أم المؤمنين
+v5k,10ck,u,
+wkn,vfw,m,Mosquée Mohamed V|مسجد محمد الخامس
+wt0,vw0,m,Mosquée Enahda|مسجد النهضة
+xiv,vnc,m,Mosquée Charaf
+x8u,wnf,u,
+xrg,y8a,m,
+uwu,ywv,u,
+vwz,vog,m,
+vtq,w1i,u,
+w3d,wvt,m,Mosquée Badr مسجد بدر|مسجد بدر
+vc5,whq,u,
+vnk,wqd,m,Mosquée Sidi Youssef
+sce,100l,m,مسجد أموكاي
+szh,z60,m,مسجد المحسنين تاكركورت
+seq,zct,m,Mosquée Irhalne مسجد ارحالن|مسجد ارحالن
+rsl,yrx,u,
+sdy,10js,u,
+snt,10i4,m,Masdjid de El Mers|مسجد المرس
+vke,yuo,m,مسجد عمر بن عبد العزيز
+sxm,10r0,u,
+rdu,zbr,u,
+r2e,z9r,u,
+qns,zje,u,
+t1b,zqr,m,مسجد النهضة
+vty,yhe,m,Mosquée Abou Bakr Asidik|مسجد أبو بكر الصديق
+zoj,rda,m,مسجد تدارت
+spm,zwj,m,Mosquée de Igi Farden مسجد إكي فاردن|مسجد إكي فاردن
+tcf,11ld,u,
+rjg,1057,u,
+umd,zom,u,
+teu,12gq,u,
+oh2,113z,m,الجامع الكبير لمزار
+s11,10f5,m,مسجد الايمان الجهادية
+sds,ztu,m,مسجد المحسنين
+suw,yr2,m,Mosqueé Al Fath مسجد الفتح|مسجد الفتح
+scm,zp4,m,مسجد إلغياتن
+soa,zmt,u,
+spy,zfx,u,
+six,z2m,u,
+sw8,106i,u,
+s2z,105w,u,
+qxl,ztb,m,Mosquée Mohamed 5
+rcs,zt7,u,
+tsh,zx4,u,
+wlu,xyq,m,Mosquée Al Imam Malik|مسجد الامام مالك
+1xd,rux,u,Lalla Tarkmayoust
+9sp,r6c,m,
+qsp,11ba,u,
+sqm,114c,u,Avenue Abdelerrahim Bouabid شارع عبد الرحيم بوعبيد|شارع عبد الرحيم بوعبيد
+ui1,113r,m,
+wdm,x6t,m,
+tqa,xag,u,Hassan I
+tx6,x7q,u,Tadwart
+vea,y7c,m,mosquée Omar Iben Alkhattab
+vbz,xzk,u,
+w9n,yci,m,Mosquée Annour|مسجد النور
+w6e,y25,m,Abdullah bin Abbas Mosque|مسجد عبد الله بن عباس
+syn,11g7,m,
+wz9,x1r,u,
+xbb,w7m,m,مسجد أيت أوراحت
+xgz,y8c,m,Mosquée Saâda مسجد السعادة|مسجد السعادة
+ws0,xgi,u,
+woc,wsn,u,
+vol,x7i,u,
+vnm,xl7,u,
+wyi,u7q,s,مصلى أكادير
+uyi,1108,m,
+v2u,11gg,m,
+ubu,xpq,u,
+rwk,zip,u,
+wzu,ya5,m,
+xih,yvw,m,
+tyw,xn3,m,
+wcy,xva,m,
+vwd,wi6,m,
+udm,zh2,m,
+uvm,1038,m,

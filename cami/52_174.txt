@@ -1,0 +1,18 @@
+12iv,itw,m,Jama Masjid
+zfp,l9b,m,Tahira Masjid
+zcw,lf2,m,Sarouchiya Jama Masjid
+zha,l9o,u,Madrassa Sahbajiya
+vt6,kp0,m,Madarsa Anwarul Islam & Masjid
+zb3,kqq,m,Kari Sahab Mosque
+zbm,lbi,u,Jamia Madrassa
+uwu,kqq,m,Jame Masjid Mustafae
+11a1,l77,m,Jame Masjid Kanchanbari
+v52,ktk,m,Jama Masjid Rani
+wrr,krv,m,Hanafi Jame Masjid
+z7m,lln,m,Gausiya Jame Masjid
+xy0,li4,u,Eid Gah, Biratnagar
+z5x,lx5,m,Dhobi Tola Masjid
+yp9,mvj,m,Bilal Masjid
+zem,kpz,m,Asrafiya Masjid
+v0w,kwc,m,Ashrafia Jama Masjid, Rani
+z9y,kq8,m,Abu Bakar Masjid

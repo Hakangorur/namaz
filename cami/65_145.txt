@@ -1,0 +1,14 @@
+9tm,pyq,m,Masjid Dhok Karam
+hc3,yyy,m,Katas mosque
+7lr,yyi,m,Choran Mosque
+e4b,105l,u,Gulzar-e-Madina
+dyf,102i,u,Abu Hanifa
+gsl,11jr,m,GHS Mosque
+gwb,11eg,m,Okaf Mosque
+60c,ni0,u,
+b0e,k5a,m,مسجد حافظہ بی موٹروے سروس ایریا ساؤتھ||Masjid Hafiza Bi Motorway Service Area South
+kse,gqf,m,مسجد کلر کہار موٹروے سروس ایریا ساؤتھ||Masjid Kalar Kahar Motorway Service Area South
+n8c,cp2,m,Jamia Masjid Abdul Rehman
+lk9,gqv,m,مسجد کلر کہار موٹروے سروس ایریا نارتھ||Kalar Kahar North
+hc5,yyr,u,
+iwu,cdl,u,

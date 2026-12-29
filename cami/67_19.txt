@@ -1,0 +1,32 @@
+wu7,hh0,m,مسجد الملاجي
+x1h,g8k,m,جامع العداونة||Mosque
+3bu,xkq,u,Sidi Mbarek
+11e7,10hr,m,مسجد القاراج
+11ax,zg0,m,جامع الحمد||Mosque
+11lk,10a7,m,جامع السوق||Mosque
+11d8,113p,m,جامع الفوز||Mosque
+11cj,ztt,m,جامع خيرالدين||Mosque
+2un,sf8,m,مسجد تامزرط
+wvo,h1t,m,جامع بشيمة القلب||Mosque
+usd,hl4,m,جامع العوينة ببشيمة البرج||Mosque
+34b,100k,m,مسجد السماعلة
+8bd,uqr,m,
+3fr,100g,m,جامع مطماطة||Mosque
+2v8,s4w,m,Mosquée Moussa el Haj
+8ac,xpg,u,
+2pr,s8x,m,
+11au,zfq,m,مسجد الحمد
+11ln,10a7,m,مسجد السوق
+11cl,zu3,m,مسجد خيرالدين
+110v,10ts,m,جامع السلام||Mosque
+11e9,10hu,m,جامع القاراج||Mosque
+11dc,113q,m,مسجد الفوز
+c1g,vrw,u,
+3c1,xkd,m,
+5ng,oyj,m,مسجد الزراوة
+g,11ru,u,
+tg4,kvs,u,
+33u,znw,m,mosqée Al Azazna|مسجد العزازنة
+4uc,s7v,m,مسجد تاوجوت
+c9k,msj,m,
+cpk,mud,m,

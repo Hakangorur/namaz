@@ -1,0 +1,49 @@
+wjw,e45,m,Baidul Ashar Jumma Mosque
+53r,9cr,m,Pudhupalli masjid
+4y2,9a9,m,Shaik hussain masjid
+4yj,9hv,m,Haji appa palli masjid
+4wu,9m9,m,Arampalli masjid
+4vl,9wl,m,Kuruni thurai palli masjid
+4vv,9zn,u,Al-bukhari shareef
+4m0,9t2,m,Maraikar palli masjid
+4lb,9p3,m,Appa palli masjid
+4nv,9jj,m,Thayyam palli masjid
+4he,9cv,u,Masji hafil ameer palli
+560,9es,u,Sahib appa thaika
+59k,9gm,m,Kaatu thaika aroosiya palli masjid
+52j,9jb,m,Maghudoom jummah masjid
+507,9os,u,Zaviathul Fasiathush Shathulia palli
+53c,9rm,m,Shirupalli jummah masjid
+5cs,9rq,m,Masjid - Mikaeel (Irattai Kulathu) Palli
+5b5,a13,m,Karupudayar Masjid
+5jy,9y6,m,Masjid - Seyyidina Bilal Palli
+4cu,9ff,u,KMT Palli
+5ve,9uc,m,Masjid - Koman Mottaiyar Palli
+jll,d6o,u,
+jao,9vd,u,
+ndt,9qb,u,
+mmf,a45,m,AL-Masjidul bilall mosque
+4yg,9hx,u,Haji Appa Palli
+4xk,9md,u,Arampalli
+4vp,9np,u,Al-Jamiul azhar
+4vi,9pw,u,Kadai palli
+4vn,9wl,u,Kuruvithurai palli
+4vu,9zn,u,Majilisul Bukhari shareef
+4m1,9t3,u,Maraikar palli
+4lb,9p2,u,Appa palli
+4nw,9ji,u,Thayam palli
+4he,9cv,u,Hafil Amir Palli
+4cu,9ff,u,KMT Palli
+4y2,9aa,u,Shaik Hussain Palli
+53n,9cs,u,Puthupalli
+560,9ev,u,Sahib appa thaika
+59j,9gm,u,Kaatu thaika aroosiya palli
+52j,9jb,m,Maghudoom jummah masjid
+512,9na,u,Kadiriya Kodimara Sirnainaar Palli
+506,9os,u,Zaviathul Fasiathush Shathulia palli
+53b,9ro,m,Shirupalli jummah masjid
+5cs,9rr,m,Masjid - Mikaeel (Irattai Kulathu) Palli
+5b5,a14,m,Karupudayar Masjid
+5jx,9y7,m,Masjid - Seyyidina Bilal Palli
+5ve,9ud,m,Masjid - Koman Mottaiyar Palli
+56a,9qs,m,1000 Pillar Mosque

@@ -1,0 +1,27 @@
+bl9,12iq,m,Masjid Subulussalaam
+ay1,12b1,u,
+bc0,1228,m,Masjid Al-Bayyinah
+9iy,125c,u,
+af7,113p,u,
+add,11qe,u,
+b28,11fw,u,
+b0p,113w,u,
+bad,1105,u,
+a2v,10v6,u,
+9xx,118f,u,
+bbu,121z,m,Mesjid Al-Bainah
+5bm,qq4,m,Masjid Al Masyiah
+bg1,wm3,m,Masjid Al Akbar
+c9c,zm2,u,Majid Al Ghafur
+ikv,11wc,m,Masjid Al Islam
+eut,12g4,m,Masjid Al Amin
+bl9,12it,m,Kompleks Masjid Subulussalaam
+bb7,xj3,m,
+cb2,12ix,u,
+bz4,122l,u,
+asi,w93,m,Masjid Baiturrahim
+beh,yzb,m,
+d49,ysy,s,Surau Al Qodar
+c7k,wis,m,Masjid Nurul Huda
+buz,wpk,m,Masjid Al Isro
+bhc,wl6,m,Masjid Al Akbar

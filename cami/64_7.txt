@@ -1,0 +1,55 @@
+1233,bfs,m,Masjid Benghanem
+12an,b13,m,Masjid Al Ghofrane
+120r,cye,m,Mosquée Baba Saad;مسجد بابا سعد|مسجد بابا سعد|Masjid Baba Saad
+12av,bis,u,noor
+12co,b9w,m,Mosquée Kerkoura
+123c,cjn,m,Mosquée Baba Saad
+11rz,e1x,m,Mosquée Ali Ben Abi Taleb|مسجد علي بن ابي طالب
+mnj,7xk,m,مسجدا العباس بن عبد المطلب
+10sn,eni,m,Mosquée Badr
+11a2,eej,m,Vieille mosquée de Melika
+5rr,8lo,u,لشياخ
+kcf,8vv,m,مسجد سعد بن ابي وقاص
+11ze,e5z,m,Mosquée Abdullah Ibn Abbas|مسجد عبد الله بن عباس
+117r,fpb,m,Mosquée 3atique de Bounoura;مسجد العتيق بونورة|مسجد العتيق بونورة
+10r8,j2q,m,Mosquée Abou Bakr Assidiq|مسجد أبو بكر الصديق
+10tx,iyx,m,Mosquée Abu Abdullah|مسجد أبي عبد الله
+yc1,j5b,m,مسجد أبو مسور
+10tv,iyu,m,مسجد أبي عبد الله
+11za,dat,m,Mosquée Elwadi مسجد الوادي|مسجد الوادي
+11so,d6k,m,Mosquée Al Takwa;جامع التقوى|جامع التقوى
+11wo,dfj,m,Mosquée Houacha;مسجد حواشة|مسجد حواشة
+11us,d8r,m,Mosquée Khalid Ibn Al Walid;مسجد خالد بن الوليد|مسجد خالد بن الوليد
+11r8,e4d,m,Mosquée Ali Ibn Abi Talib|مسجد علي بن أبي طالب
+11fp,fli,m,Mosquée Ibad Er-Rahmane;مسجد عباد الرحمان|مسجد عباد الرحمان
+kwb,a2b,u,
+11qa,f43,u,
+ndd,6ft,m,مسجد حمزة بن عبد المطلب
+n24,70n,u,
+lvs,8xi,m,مسجد سيدي سليمان
+liq,9eq,m,Mosquée Di Noureine
+11pd,dgu,m,Vieille mosquée de Ghardaïa;جامع العتيق غرداية|جامع العتيق غرداية|Ghardaia Old Mosque
+rn1,m8f,u,
+rmf,m7k,u,
+k0l,9pt,m,مسجد علي ابن ابي طالب
+ky4,98z,m,مسجد التقوي
+ku6,ack,m,المسجد العتيق
+1142,f3r,u,
+10lg,f0n,m,Vieille Mosquée de Beni Isguen|مسجد آت يسجن العتيق
+10hx,f84,m,Mosquée Talamt|مسجد طالمت
+mnw,7y0,m,مسجد العباس بن عبدالطلب
+mc5,8bh,u,عمر بن الخطاب
+11sj,c4w,m,Mosquée Malik Ibn Anas;مسجد الإمام مالك بن أنس|مسجد الإمام مالك بن أنس
+127z,cu3,m,Mosquée Bougdemma;مسجد بوقدمة|مسجد بوقدمة
+bnj,9ho,m,مسجد عبد الرحمن بن عوف
+c2x,76y,s,مصلى العيد
+11uo,cgt,u,
+c2j,804,m,المسجد العتيق
+bnf,9i0,m,
+bno,9i1,m,
+bnp,9h3,m,
+bng,9hd,m,
+bnk,9he,m,
+bnn,9hl,m,
+bns,9hq,m,
+bnw,9hr,m,

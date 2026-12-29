@@ -1,0 +1,4 @@
+fpm,lpr,m,Mosquée Al Forqane
+pg4,pmd,m,Mosquée Lumiere et Piété
+rif,ulb,m,Mosquée Ibrahim Al-Khalil
+e0g,b7p,m,Mosquée de Lunel

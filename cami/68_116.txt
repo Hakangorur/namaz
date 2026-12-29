@@ -1,0 +1,40 @@
+ckd,ids,m,مسجد جامع برون
+179,clx,m,مسجد میرزا
+jo,ct9,m,مسجد ملایوسف
+2hn,8gi,m,مسجد حجة ابن الحسن
+2ig,8au,m,مسجد حضرت فاطمه زهرا (س)
+3wn,hbw,m,مسجد حبیب ابن مظاهر
+c78,ip5,u,
+2uw,h9k,m,مسجد ابوذر
+imt,k1i,m,مسجد
+1l3,cil,m,مسجد غفاری
+ifg,jhv,u,نمازخانه
+hz4,izv,u,
+132,cij,m,مسجد بازار
+939,ioz,u,
+949,tpx,m,مسجد فتح آباد
+pio,4je,u,
+oco,yj7,m,مسجد سیدالشهدا
+n5l,ysf,m,حسینیه اعظم
+n3s,ypd,m,مسجد جامع شادمهر
+19z,11d1,u,
+15m,11ln,u,
+85o,mvi,m,مسجد امام حسین
+171,cbw,m,مسجد جوادالائمه
+3al,hpr,m,مسجد و تکیه حضرت رقیه
+lg,c8n,m,مسجد جامع تون|جامع فردوس|Jameh Mosque of Ferdows
+o35,yev,u,
+o1t,ybo,u,
+o0z,yb3,u,
+sw,cn3,m,
+1q9,cyv,m,
+1pz,cz7,m,مسجد جامع و مصلی بزرگ فردوس||Jameh Mosque of Ferdows
+sw,cn3,m,مسجد حجّة ابن الحسن
+4bq,hoz,u,نمازخانه مجتمع رفاهی امام رضا
+li,c9v,m,شبستان آخوند ملا اکبر
+3b1,gsc,m,مسجد جامع اسلامیه||Greate Mosque of Islamiyeh
+6r,crk,u,گلزار شهدای فردوس
+1wd,dxp,m,مسجد چهارده معصوم
+2hp,emc,m,مسجد ولیعصر
+2yh,ew5,m,مسجد فاطمه زهرا||Fatemeh Zahra
+13i,dr2,m,مسجد امیرالمؤمنین

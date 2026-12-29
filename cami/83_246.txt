@@ -1,0 +1,7 @@
+ntx,oy4,m,Tiexi mosque
+o3c,vl6,m,皇姑清真寺
+o2u,vlp,m,
+o38,vls,m,
+n5j,xed,m,
+dgu,pil,u,苏家屯区清真寺
+n5h,xff,m,沈阳清真南寺||Shenyang Southern Mosque

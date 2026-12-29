@@ -1,0 +1,29 @@
+iw1,y9y,m,Masjid jengkalang
+ivz,ya1,u,Musola
+h57,ys5,u,Musolah motor pecah
+ga1,tgg,u,
+g4m,svq,u,
+gb4,ql1,u,
+gb5,trg,u,
+i49,w3d,u,
+h13,vky,s,Musollah congkar
+eel,109z,u,
+ein,10rd,u,MASJID BABUSALAM
+d4z,10yq,m,Masjid Baiturrahman Batok
+elg,110z,s,MUSHOLAH MUJAHIDIN GADONG
+c08,114q,m,Masjid Nur Yas
+giw,yuc,m,Masjid Nurul Barokah
+6a,633,m,
+biu,9mw,u,
+bxb,bfm,u,
+cee,a2v,u,
+8lv,3kb,u,
+8yw,22p,u,
+95w,4tp,u,
+eli,1115,s,Mushola Mujahidin Gadong
+epl,11xz,m,Masjid Nurul Anwar Reo
+eif,11rr,m,Masjid Nurul Huda
+f31,116o,m,Masjid Nurul Hakim
+el0,11m1,m,Masjid Nurul Falah
+fqp,10a8,u,
+eis,10r2,m,Masjid Babussalam

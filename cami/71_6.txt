@@ -1,0 +1,30 @@
+tzj,btb,u,
+twm,b44,u,
+ucx,c8u,u,
+y2x,5b7,u,
+fnx,p3,m,
+u7q,c7i,m,
+a4d,h29,m,المسجد العتيق
+xx2,wlm,m,Mosquée Abu Ayyub al-Ansari|مسجد أبي أيوب الأنصاري
+stg,kb4,u,
+sm2,jp0,u,
+ocq,2ig,u,
+m7a,dtr,u,
+y6u,wez,m,Mosquée Aboubakr Essedik
+zbj,s97,m,Mosquée Khaled Ben Walid
+i4j,6kr,u,
+xsv,w38,m,Mosquée Imam Ali|مسجد الإمام علي
+xwg,vzr,u,
+wyx,mid,m,
+9z9,h6h,m,مسجد حمزة بن عبد المطلب
+abl,h8h,m,المسجد الكبير
+a4c,h29,u,
+9w1,h1s,m,مسجد علي بن أبي طالب رضي
+9sd,gtt,m,مسجد النور
+ajs,h1j,m,مسجد أبو بكر الصديق
+awf,hi3,m,مسجد طارق بن زياد
+9ro,hoq,m,مسجد عبد الرحمن بن عوف
+a7w,hsm,m,مسجد عقبة بن نافع
+fp9,gjp,u,Moussala
+u3o,bql,m,Masjid Al saâda
+a9r,h9m,m,مسجد العتيق وسط المدينة

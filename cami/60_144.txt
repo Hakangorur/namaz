@@ -1,0 +1,25 @@
+2qe,rxf,m,Khizra Mosque
+xtn,ren,m,Makki Masjid
+y6z,r87,m,Mehmoodia Masjid
+z5g,r3t,m,Taha Masjid
+y52,riq,m,جامع مسجد|مسجد جامع|Jamia Masjid
+y2h,rdk,m,Usmania Masjid
+ygq,qy3,m,Jamia Masjid Darbar
+yhy,qxt,u,Darbar Baba Mian Channu
+xzs,rao,u,Imam Bargah
+y02,rdx,m,Jamia Masjid Ehal Hadees
+xxj,r9w,m,Jamia Masjid Ghosia
+2s0,r55,u,Markazi Janazah Gah
+10ap,7hy,u,
+11dz,9o7,m,مسجد بریلوی مسلک
+2sd,s6a,m,Jamia Masjid Madni
+2p3,s30,m,Usama Bin Zaid Mosque
+11ds,k6u,u,
+118y,kaa,u,
+y6z,r7b,u,Madrisa Arbia Islamia
+z62,r3x,u,Tablighi Markaz
+33k,r6j,m,Ghausia Wali Masjid
+3dl,r5q,m,Bagh Wali Masjid
+zqz,5kz,m,مرکزی جامع مسجد الفاروقیہ
+10ia,5un,m,Masjid
+wl1,1o1,m,مرکزی جامع مسجد

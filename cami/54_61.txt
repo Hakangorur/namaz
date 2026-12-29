@@ -1,0 +1,12 @@
+ppe,ovd,u,
+st7,qbo,u,
+uun,msh,u,
+ux5,mou,u,
+uac,nfw,u,
+ua3,nqj,u,
+uf3,nqr,u,
+nni,t1i,m,مسجد - محمد عبدلله زايد
+nkk,szl,m,مسجد - قذافي عبدلله زايد
+xyl,ocm,m,مسجد عموم المساجد
+xtf,o09,m,مسجد الشيخ نجيب البحرى||Sheikh Najib Al-Bahri Mosque
+y09,o92,m,مسجد الشيخ عيسي||Sheikh Issa Mosque

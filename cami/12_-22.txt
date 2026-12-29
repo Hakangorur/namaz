@@ -1,0 +1,18 @@
+mpt,he3,m,18th Street Mosque
+p6w,fix,m,Gilbrata Mosque
+p9p,fnd,m,Clara Town Central Mosque
+p8j,ftc,m,Clara Town Last Mosque
+xut,eb6,u,
+o4u,emw,m,Newport Street Mosque
+p2k,ex3,m,Clinton Yard Mosque
+p9f,fof,m,Clara Town's Mosque
+pcx,fql,m,
+p8i,ftd,m,
+p6x,fiv,m,
+p9p,fnf,m,
+sg3,gdt,m,Caldwell Junction Central Mosque
+sfl,gfo,m,Caldwell Junction Central Mosque
+ssi,gc4,m,Sarnor Yard Mosque
+sst,gbs,m,Sarnor Yard Mosque
+sse,gbs,m,
+wwi,e3n,u,

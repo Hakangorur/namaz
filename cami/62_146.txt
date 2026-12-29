@@ -1,0 +1,175 @@
+fqm,11n1,u,
+c9d,uyu,u,
+cwq,uug,u,
+dnq,uwg,u,
+e3o,w2g,u,
+elf,v10,u,
+eti,uc6,u,
+kjd,b6w,u,جماعت80 گ ب
+w2z,5sx,m,Markazi Sunni Rizvi Jammia Masjid
+ssg,9me,m,Mian Masjid Tech Town
+103a,jn6,m,University Mosque
+x5f,8qm,u,ALLAH WALI MASJID
+x6b,8v5,u,JAMIA MASJID
+uot,7du,m,Qadria Masjid
+uml,73f,m,Noorani Masjid
+u98,74a,u,Usmania Majid
+ukb,71k,m,Al Masoom Masjid
+zqo,bdu,m,University Masjid
+uno,776,m,Rasoolia Masjid
+uuk,73r,m,Usmania Masjid
+utp,7db,u,
+ur8,7fg,u,
+utp,7td,m,Jamia Masjid Aqsa Ahl Hadees
+v6a,7iq,u,
+veb,8p0,m,Jama Masjid Technical High School
+vtq,3q0,m,Ayesha Sardar Masjid
+wg6,5fy,m,Ayesha Masjid Jinnah Colony
+tlh,59d,m,Fardousia Masjid
+w19,3d4,m,Al Hadit Masjid
+sx0,59n,m,Namra Mosque
+z52,6oe,m,PMC Hostel Mosque
+wyo,9yl,m,Jamia Masjid Tauheed
+x1p,a1v,u,Al-Madina Quran Academy
+oq4,z,m,Jamia Masjid Farooqia
+xs2,2y4,m,Anwari Masjid
+t5z,58c,m,النور مسجد||Al-Noor Masjid
+vtg,913,m,Jamia Masjid Kohinoor
+xc6,6et,m,مسجد بلال||Bilal Masjid
+xsw,6ep,m,Jamia Masjid DPS
+x0m,6j5,m,Jinnah Masjid
+wd3,6qi,m,جامع مسجد|مسجد جامع|Jamia Masjid
+wf1,5ov,m,Goal Masjid
+vxd,5qq,m,Jamay Masjid Jhang Bazar Chowk
+vps,5pb,m,Masjid Ahl-e-Hadees
+vla,5r4,u,Imam Bargah
+vkm,5rz,m,Jamia Chishtia Masjid
+vil,5qo,m,جامع مسجد|مسجد جامع|Jamia Masjid
+vct,5m4,m,Mubarik Masjid
+v6z,5n4,m,Jamia Masjid Akbari Rizvi
+udb,5el,m,Masjid Quba Ahl e Hadees
+u3r,4n7,m,College Mosque
+w41,5jj,u,Markazi Imam Bargah
+w4e,724,m,Jama Masjid Akbar
+wht,5vy,m,Thana Kotwali Masjid
+wex,6db,m,تحصیل ولی مسجد||Tehsil Wali Masjid
+wi6,6dw,m,تحصیل مسجد||Tehsil Masjid
+vsf,57v,m,Jama Masjid Purani Sabzi Mandi
+vgz,4mv,m,Jama Masjid Allah Akbar
+vdr,4t1,m,Masjid Hazrat Amina
+v95,89s,m,Judi Masjid
+whm,4tl,m,Jama Masjid Baghdadi Gulberg
+w8u,5bp,m,GC University Mosque
+tuz,57k,m,Madni Masjid
+tod,52w,m,Gosia Masjid
+u1z,4wa,m,Saddiqia Masjid
+u9u,4y5,m,کالج مسجد||College Masjid
+wfa,3c8,m,Jamia Masjid Bukhari Shah Ilyas Park
+w14,2z4,m,Abu Bakar Masjid Shehbaz Town B Block Faisalabad
+vhi,34h,m,Ajmeri Mosque
+v0z,8kv,m,Masjid Khizra
+v5l,8ef,u,Bustan e Zahra Imam Bargah
+ujq,7st,m,Jamia Masjid Sabria
+wf9,4lv,m,جامع مسجد||Jama Masjid
+wbz,4l5,m,فاروقی مسجد||Farooqi Masjid
+vpm,3el,u,Jamia Ameenia
+vi7,61s,m,Jamia Cha Sheeri Masjid
+vdn,5xh,m,Sonahri Masjid
+v7j,adx,m,Lal Masjid
+y7h,7ot,m,Main Masjid
+y1m,3gc,m,Goal Masjid
+xgt,763,u,
+x77,4ik,u,Jamia Shekh Hadis Manzar e Islam
+y5z,88i,m,Masjid Niaz
+x96,8w7,m,Rasool Masjid
+wov,4co,u,Jamal e Medina
+yrx,8nr,m,Jamia Masjid Alfalah
+x57,95q,m,Masjid Habiba Hanfia
+xkd,9vt,m,Jamia Masjid Khurshid Ismail
+vjr,6b3,u,Jamia Sirajia Majid
+v8g,60u,m,مسجد بلال||Bilal Masjid
+vib,43k,m,Jamia Masjid Gunbad e Khazra
+sqa,6cg,m,Jamia Masjid Muqadis Ahle Hadith
+stf,64y,m,Yara Ghar Masjid
+spl,5mw,m,مسجد بلال||Bilal Masjid
+11wm,7x0,u,Bahria Grammar High School
+121b,800,m,Jamia Masjid Khizra
+zgd,bfm,m,Government Boys High School Masjid
+s84,1m1,m,Jamia Masjid Ghosia Rizwia
+sdz,1pl,m,جامع مسجد|مسجد جامع|Jamia Masjid
+snt,2m3,m,Markazi Jama Masjid Gulshan e Iqbal
+t6m,4ff,m,Jamia Masjid Jilania Razia St 10
+sm7,520,m,Jamia Mosque Siddiqia Peoples Town
+st8,51l,m,Fatima Mosque
+sd0,51w,m,Asghari Rizvi Mosque Madrasah Amna Tul Banat
+rzo,4tz,m,Masjid Al Harmain
+prx,3ev,m,Islamia Mosque
+wle,95r,u,Faizan E Madina
+12jo,gp9,m,جامع مسجد|مسجد جامع|Jamia Masjid
+1077,fxi,u,Jamia Mashid Allah Wali 199 RB Fakharabad
+zla,ei2,m,Jamia Masjid Hanfia
+zp1,ely,m,Madni Masjid Gattwala
+zge,czy,m,Marabah Jamia Masjid
+ypy,bwt,m,Kursheed Masjid
+wuz,9lp,m,Masjid Quba
+w2l,9i9,m,مدینہ مسجد|مسجد المدينة|Medina Masjid
+w5a,9eb,m,جامع مسجد|مسجد جامع|Jamia Masjid
+wcv,aim,u,Fatima u Zahra
+vkr,1c6,m,احمدیہ مسجد||Ahmadiyya Masjid
+yrg,76l,m,Crescent Mill Mosque
+ymq,7az,m,Bahar e Madina Mosque
+123d,8wn,m,جامع مسجد|مسجد جامع|Jamia Masjid
+qa0,60r,m,Ibrahimi Masjid
+uds,5ik,m,بغدادی مسجد||Baghdadi Masjad
+tb8,58o,m,صدیقہ مسجد||Saddiqa Masjid
+ths,55c,m,Muhammadi Mosque
+t4,16c,u,Darbar Warraich Shareef
+zja,12ha,m,Jamea Masjid Gosia Rizvia
+10h7,zg3,u,
+11uv,nxw,u,
+zhg,sdd,u,جنڈیالا خرد||Jandiala Khurd
+ptm,was,m,مسجد مہتاب||Jamia Masjid Mehtab
+cf2,mpp,u,
+cdb,n1q,u,
+1nb,19m,m,جامعہ مسجد چک ۴۴۳ گ ب واڑآئچاں||Jamia Masjid Chak 443 GB Warraichan
+1pi,1gy,m,مسجد چک ۴۴۳ گ ب واڑآئچاں||Masjid Chak 443 GB Warraichan
+w1y,5ly,m,Masjid Anwari
+w02,5h0,m,Masjid Qadria
+w71,9cz,u,
+ty2,662,m,Jamia Masjid Umer
+toi,62o,u,
+u2n,624,m,Jamia Masjid Hazoori
+tpo,663,m,Jamia Masjid Ghosia
+thu,5vm,m,Jamia Masjid Moti
+wkv,96a,m,فیضانِ مدینہ||Faizan-e-Madina
+ynk,czs,m,
+x7c,a2g,m,Maryam Masjid
+u44,4mz,m,College Mosque
+tex,60w,u,
+tlk,62l,u,
+tum,56x,m,مدنی مسجد||Madni Masjid
+v1v,7vi,u,
+veb,8po,m,Technical Mosque
+ymq,7b0,m,Bahar e Madina Mosque
+vxk,35b,m,Al Kareem Mosque
+vdb,35b,m,Minhaj ul Quran
+jlc,456,m,Jamiya Muhammadi Masjid
+jl5,3yr,u,
+jrg,41w,u,
+jok,3tc,u,
+szo,6ar,m,Jamia Masjid Tajdar e Madina
+t9d,63q,m,Markazi Jamia Masjid
+t6z,6di,m,Jamia Masjid Bilali
+aal,ztk,u,
+a9u,zu9,u,Darbar Sheikh Balawal
+zqq,be4,m,University Mosque
+ypx,om8,m,
+10fg,n4h,m,
+11fk,mbe,m,
+11sz,j9j,m,masjid
+z50,6o5,m,
+wki,79f,m,masjid
+yre,76r,m,Crescent Mill Mosque
+12jl,gpa,m,جامع مسجد|مسجد جامع|Jamia Masjid
+1238,8wm,m,جامع مسجد|مسجد جامع|Jamia Masjid
+rm,15n,u,دربار عالیہ وڑائچاں شریف چک نمبر 443 گ ب تحصیل سمندری ضلع فیصل آباد پاکستان

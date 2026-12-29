@@ -1,0 +1,34 @@
+rlt,11rx,u,
+sz9,10sz,m,Masjid Kesultanan Bacan
+qwc,11da,u,
+rh6,11nn,u,
+spe,10ux,u,
+rdj,12er,u,
+qk7,1138,u,
+qwg,11mj,u,
+thm,saj,m,
+r17,11y0,u,
+qwh,11mi,m,Masjid Ar-Raiyah
+r0y,11jq,u,
+qsr,11v1,m,Masjid Almakiyah
+ral,11uu,s,Mushollah Al Hasan
+rqe,12k5,u,
+rdg,12er,u,
+r67,11k8,u,
+py1,kd1,m,mesjid Al Muhajirin
+pxq,kcx,u,Mosallah
+o4m,n9o,u,
+hys,j7j,u,
+h2z,ld0,u,
+fkx,nag,u,
+t9r,uhg,m,Masjid 1
+t6f,uou,m,Masjid 2
+rwc,113r,u,
+spg,10uz,u,
+sz8,10sz,m,Masjid Kesultanan Bacan
+qwc,11da,u,
+rls,11rx,u,
+rfi,11ih,u,
+rh5,11nn,u,
+qk6,1138,m,
+s0o,11b0,u,

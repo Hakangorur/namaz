@@ -1,0 +1,36 @@
+50w,601,u,MASJID "DAARUL ISLAAH" IPU MEA
+odv,1jk,s,Langgar Al-Iklhas Desa Tetei Lanan
+1qs,5yc,s,Langgar Sirathul Jannah
+ez8,aau,s,Langgar At-Taqwa
+g70,dxv,s,Langgar An-Noor
+neo,fah,m,Masjid Miftahul Huda
+l6d,e9d,s,Musholla Baburrahmah
+ktg,e9c,m,Masjid Jami Al-Muhajirin
+3dl,j2o,s,Langgar Nurul Huda
+50w,600,u,MASJID "DAARUL ISLAAH" IPU MEA
+2mb,vc8,m,Masjid Al-Mujahidin
+7xe,vj3,m,Masjid Al-Muhajirin
+avp,rmt,u,
+b2v,rmk,u,
+faq,btk,m,Masjid Besar Sabilal Muhajirin
+1rh,zs9,u,
+rwk,ggr,u,
+1dk,j97,m,Masjid Darul Khairat
+5xb,hn6,m,Masjid Ainul Yaqin
+9ip,fl7,m,Masjid Darul Khairat
+fa5,cfu,s,Langgar Nurul Akbar
+fk5,cfi,u,
+fop,cmc,s,Langgar As-Salam
+g37,d1c,s,Langgar Nurul Huda
+g36,dq6,m,Masjid Al-Muhajirin
+fgp,c78,s,Langgar Nurul Hidayah
+fcs,c4k,s,Langgar Firdaus
+eue,g62,m,Masjid Miftahul Huda
+fc7,c04,s,Langgar Nurul Hayat
+fto,eqd,s,Langgar Firdaus
+g2m,gju,s,Langgar Nurul Muhaimin
+fp7,fq0,m,Masjid Nurul Iman
+dun,dr2,m,Masjid Nurul Khair
+gfp,306,m,Masjid Jami Nurul Jannah
+n7q,c19,m,Masjid Al-Hijrah
+2po,y14,m,Masjid Jami Sholaha

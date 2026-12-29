@@ -1,0 +1,11 @@
+r0u,uv,u,
+sbb,gp,m,|مسجد|Mosque
+qdr,31x,m,|مسجد|Mosque
+qb1,2um,m,|مسجد|Mosque
+r7e,1x3,m,|مسجد|Mosque
+sh2,2vy,m,|مسجد|Mosque
+prn,14w,m,|مسجد|Mosque
+f7m,rv4,u,
+12f2,m95,m,جامع قليب الترمس
+qqn,gz,m,
+qer,52,m,مسجد التواجرة||Masjid Attwajrah

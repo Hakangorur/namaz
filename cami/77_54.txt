@@ -1,0 +1,222 @@
+x6,2hy,s,Mescit
+wd,2bw,s,Mescit
+8pm,xq5,m,Nişancı Paşa Cami
+6kh,v6g,m,Küba Camii
+8cd,x6q,m,Ulu Camii
+8ju,wys,m,Sultan Camii
+bjt,p5e,m,
+8lm,t4j,s,Mescit
+bxx,6ac,m,Yanıkköy Cami
+7eq,61y,u,
+129s,oe7,m,
+pq9,qh0,m,
+mqs,rum,m,
+ji0,gjn,m,
+ixx,pcv,m,
+grj,r2y,m,
+kb3,yj5,m,
+qh7,ldo,m,
+asd,9po,m,
+ag0,dql,m,
+cjc,gnr,m,
+hy6,ru0,m,
+n1b,106k,m,
+qwv,100g,m,
+7y7,5ap,m,Safa Camii
+8f2,ci6,m,
+1go,yzj,m,Beşpınar Köyü Camii
+8f4,xfm,m,Göktaşlı Camii||Göktaşlı Mosque
+8ds,wfc,m,Karaköy Attar Hoca Camii
+hzj,10vd,m,
+k36,x42,m,
+kw6,ura,m,
+m00,vsp,m,
+lov,wtg,m,Sarıbeyler Camii
+mkg,yex,m,
+qna,lja,m,
+po3,ich,m,
+s5p,jdd,m,
+rz2,jdm,m,
+s0m,kc6,m,
+sy5,mfh,m,
+tww,lmi,m,
+vd3,oo2,m,
+vt5,nxc,m,
+w2q,qhh,m,
+zl9,qyd,m,
+r9f,pez,m,
+rh6,pmd,m,
+r13,qzt,m,
+l8n,qhk,m,
+jbu,r5e,m,
+j1q,t92,m,
+9bz,bca,m,
+9sq,bi1,m,
+8dx,53b,m,Mehmetpaşa Camii
+anf,slo,m,
+9xo,kyc,m,Yukarı Cami
+9xu,ky6,m,
+a7l,knm,m,
+9y3,ljg,m,
+9ht,vep,m,Altınçukuru Cami
+4ty,528,m,
+8t3,xvb,m,Alaybey Camii
+8b0,109c,m,
+4az,ycy,m,Spil Dağı Milli Parkı Camii
+86t,wmr,s,Gülgün Hatun Mescidi
+88d,5p4,m,Yeni Cami
+b6k,vw5,m,Cami
+3tz,11i5,m,Zeki Bayar Camii
+9s8,up2,m,
+8wp,vv3,m,Cami
+8hf,w1d,m,Şeyh Fenari Camii
+8ph,xhz,m,Hatuniye Cami
+96p,ytp,m,Cami
+9e9,z3u,m,
+97u,zwx,m,
+8z0,wt9,m,Yeni Cami
+899,wkm,m,İvaz Paşa Camii||İvaz Paşa Mosque
+8eh,wxf,m,Ali Bey Camii
+8s0,wo5,m,Kısık Cami
+8zp,wgv,m,Molla Şaban Cami
+9g9,wfj,m,
+88b,10jr,m,Cami
+8kq,xem,m,Çeşnigir Cami
+8h5,x3o,m,Muradiye Cami
+93b,ucj,m,Cami
+8oy,wi1,m,AynıAli Cami
+8u8,w8g,m,Malta Cami
+9qx,szr,m,
+94j,vg6,m,
+8hy,woi,m,İbrahim Çelebi Camii
+86o,wc9,m,Lale Paşa Camii
+97k,oz2,m,Cami
+aln,lj8,m,Akgedik Camii
+2i4,410,m,
+3e9,2yp,m,
+475,3ol,m,
+1u,gpx,m,Eğridere Camii
+1fo,4tr,s,Atatürk Mh. Kuba Mescidi
+1j,4gh,m,
+b9,415,m,Küçük Çiğli Camii
+gj,4eo,m,Hacı Alaattin Top Camii
+b2,3gr,m,Beytullah Camii
+vt,3qw,m,Hacı Hasan Özfidan Camii
+35,5s7,m,
+uu,2ub,m,Hoca Ahmet Yesevi Camii
+92d,xyr,m,Cami
+9ar,xo4,m,İstasyon Yiğitbaş Camii
+9b7,ym3,m,Cami
+9c9,znc,m,
+8d7,wck,m,Hacı Yahya Camii
+8vu,xrl,m,
+a55,wto,m,Hicret Camii
+abk,ufi,m,Cami
+8l6,wf5,m,
+921,s80,m,MOSB Camii
+5pl,ubo,m,
+1ht,4cn,m,700. Yıl Osmanlı Camii
+ic,4ul,m,Egekent Camisi
+8i5,5pb,m,Kasımpaşa Garaj Camii
+8ci,4z3,m,Cami
+6po,6cx,m,Gölcük Mahallesi İsmail Katmerci Merkez Camii
+6at,6iy,m,Hacı Mehmet Koyundereli Camii
+7ls,4r9,m,Atatürk Mahallesi Cami
+cqu,1yk,m,Buruncuk Cami
+auy,8zz,m,Haykıran Cami
+5ux,52u,m,Koyundere Cami
+80f,73d,m,
+89a,ttd,m,
+9m7,ue9,m,Cami
+97f,w1h,m,Cami
+8xm,x0r,m,Yarhasanlar Camii
+8z2,x93,m,Dervişali Camii
+8wz,zev,m,Cami
+9o2,w0b,m,
+awv,uhq,m,Cami
+9l4,xsj,m,Eski Sanayi Cami
+9f4,x8j,m,
+987,zd0,m,
+8bc,69i,m,Erginler Camii
+a95,sxr,m,TOKİ Camii
+e7z,11oh,m,
+d3l,10ic,m,Cami
+909,z1i,m,Cami
+sl7,54d,m,
+qgf,b53,m,Cami
+s9m,4uc,m,
+rp0,4zu,m,
+8pl,zto,m,Cami
+94f,t39,m,Cami
+8yy,tpp,m,75. Yıl Camii
+97k,upt,m,Cami
+c8j,q37,m,
+bs8,pns,m,
+dy4,nxa,m,Üniversite Camii
+d83,mi1,m,Cami
+8ib,799,m,Cami
+9kg,bbq,m,Emiralem Cami
+a29,v3k,m,Cami
+ag2,u72,m,Cami
+1uh,3ew,m,Mevlana Cami
+7t7,68c,m,Safa Cami
+7uh,6sm,m,Cami
+8o3,5aj,m,Menemen Cami
+feo,1qq,m,Helvacı Camii
+jt7,4h1,m,Cami
+9mx,3e4,m,Maltepe Yolu Cami
+7ro,5tm,m,Bahçeli Evler Camii
+9le,tmq,m,Şekerci Hüseyin Dede Camîi
+8yq,p51,m,
+9hq,w09,m,
+9iv,zl2,m,
+udm,523,m,Bölük Camii
+tpv,54c,m,Yenişakran Merkez Camii
+r3m,xoq,m,
+1078,5n5,m,Kızıl Camii (Koca Camii)
+y82,3rf,m,Kazıkbağlar Camii
+5t2,5a3,m,Koyundere Merkez Camii
+9e0,ak1,m,
+bm3,74z,m,Doğaköy Cami
+cha,ybk,m,
+u1r,4vg,m,
+wyo,429,m,Reşadiye İskele Camii
+zyi,5qa,m,Kubbeli Camii
+102x,5io,m,Küçük Cami
+1031,5ly,m,Yeni Cami (Hacı Ahmet Cami)
+qex,94v,m,
+wlp,7ep,m,Aşağı Şakran Cami
+xzp,953,m,Örlemiş Köyü Camii
+l4c,6l3,m,
+fid,3gh,m,
+k8v,jg6,m,
+k2h,jhn,m,
+hy0,i1n,m,
+j1k,dyi,m,
+fqg,f2v,m,
+cx5,ixj,m,
+gjz,pdi,m,
+f4o,93w,m,Çukurköy Mahallesi Camii
+vef,fbi,m,Atçılar Camii
+mtj,5lv,m,
+l81,1g5,m,Ali Ağa Camii
+6is,6qs,m,
+i31,txn,m,
+ipw,u5m,m,
+j2u,ug0,m,
+j8c,ufj,m,
+kb1,uvg,m,
+2k8,mjq,m,
+3n6,jcl,m,
+c63,qs3,m,
+8vb,v5h,m,Saruhanbey Camii
+88r,w5z,m,Arap Alanı Camii
+394,a7s,m,
+39a,a83,m,
+32u,3ey,m,
+x1,osn,m,
+vo,fw8,m,Eğridere Mahallesi Yukarı Cami
+1gc,buj,m,
+11l,341,m,Balatçık Camii
+8ik,vos,m,
+a13,sfr,m,

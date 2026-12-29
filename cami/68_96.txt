@@ -1,0 +1,47 @@
+xud,581,u,
+f1s,slv,m,مسجد جامع نهاوند
+11mc,m96,u,
+gql,scz,m,مسجد سید الشهدا
+rpd,901,m,مسجد جامع فیروزان
+s7q,8mm,m,مسجد صاحب الزمان
+erd,ta9,m,مسجد مهدیه
+ezk,sed,m,مسجد شهید آیت اله حیدری||Shahid Ayatollah Heidari mosque
+ezr,stb,m,مسجد حاج آقا تراب||Haj Aqa Torah Mosque
+f1l,sdn,m,مسجد جوانان||Youth Mosque
+rnf,99o,u,نمازخانه
+aip,w5n,m,مسجد||Mosque
+6w4,107t,m,مسجد قمر بنی هاشم||Qamar Bani Hashem Mosque
+nkm,11sq,m,مسجد||Mosque
+ez4,sde,m,مسجدالنبی||Al-Nabi mosque
+oa,2fu,m,مسجد صاحب زمان||Sahebe Zaman
+ey3,tkm,m,مسجد علی بن ابی طالب (ع)||Ali ibn Abi Talib (AS)
+f5l,sw0,m,مسجد گلشن||Golshan Mosque
+dqh,ioa,m,مسجد جامع نبی اکرم ص
+dkj,ip8,m,مسجد حضرت امیر المومنین ع
+dmh,ivt,m,مسجد جامع حضرت ابوالفضل علیه السلام||Abolfazl Mosque
+dsn,iyd,m,مسجد حضرت صاحب الزمان عج
+dql,itw,m,مسجد امام حسین ع||Imam Hussein Mosque
+dnf,j0u,m,مسجد امام حسن مجتبی ع||Emam Hassan Mojtaba Mosque
+rm2,wfo,u,
+n5v,xi0,m,مسجد صاحب الزمان||Sahib Al-Zaman Mosque
+n1m,xbm,m,مسجد حضرت ابوالفضل||Hazrat Abolfazl Mosque
+f8v,sgy,m,مسجد دوخواهران
+ger,s6i,u,
+gc3,tcj,m,مسجد بلال حبشی
+gqq,sd8,m,
+ids,xgf,m,مسجد
+llc,bzx,m,
+kp0,9q7,u,
+ie8,ben,u,
+icy,bik,u,
+evc,n3u,m,مسجد حضرت ابوالفضل العباس (ع)
+fgj,sij,u,مقبره شیخ منصور
+m9l,k2l,m,مسجد بین راهی امام حسین
+euv,n9d,m,مسجد امام حسین (ع)
+gqk,scy,m,
+ey5,tkn,m,
+e9n,swn,s,مصلی امام خمینی||Imam Khomeini musalla
+e9g,swc,m,
+fle,sav,m,مسجد امام حسین||Imam Hussein Mosque
+k8e,10te,m,مسجد امام حسن مجتبی
+k7g,10sf,m,زینبیه روستای آبدر

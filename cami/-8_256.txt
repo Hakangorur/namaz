@@ -1,0 +1,61 @@
+si7,hc0,m,Masjid Baiturahman
+mia,byh,m,Mesjid Assalamah
+mzq,e2b,m,Masjid Al Huda
+v6b,qys,m,Masjid An-Nur
+11yc,ohc,u,Mesjaid Jami Negeri Liang
+nf1,dj5,m,Masjid Al Mujahidin
+o2j,ee0,s,Musholla Baiturrohim
+1165,10h0,u,MASJID JAMI PELAUW
+qtq,hqs,m,masjid Nurul Hidayah latta
+vpq,677,m,Masjid
+mug,dez,m,Masjid Al Molision
+vlz,4bh,u,
+nca,dox,m,Masjid Jami
+w09,6hw,m,Masjid Tua Wapauwe
+w1b,6f6,m,Masjid Jami Hena Lua
+w66,6m0,u,
+w92,6lo,u,
+myz,dg7,m,Masjid Al Istiqamah
+vrb,7ja,u,
+n4c,dq7,m,Masjid Nurul Huda
+n40,dih,m,Masjid Al Falah
+s15,flg,m,Mesjid Al Hijrah
+ow5,foz,m,
+py2,gcp,u,
+pek,ffd,m,Mesjid
+o8f,elm,m,Mesjid Al Mustaqim - Asmil Batu Merah
+oeu,ekk,m,masjid al-Muhajirin
+mfq,bw7,m,Masjid Assalamah
+odh,90m,u,
+p7y,f4o,u,
+p8i,f4c,u,
+oi9,eke,u,
+nea,dou,m,Al Fatah Mosque
+lsr,6s9,m,
+omg,fah,m,Masjid Sin Alauddin
+n97,des,m,Masjid At-Taubah
+mzq,e2b,m,Masjid Al Huda
+odo,h0l,m,Masjid Al-Anshar
+oa4,eh3,u,
+vu8,a4e,u,
+sm2,gr1,u,
+t2k,h6g,u,
+ong,fkf,m,Masjid Amal Saleh
+mic,byh,u,
+zxs,vzu,m,
+vek,qlx,m,
+v69,qys,m,Mesjid An-Nur
+z3n,ppj,u,
+uvq,pqj,m,Masjid Kampus
+vke,q6l,m,
+y86,eui,u,
+vku,4cx,u,
+ncn,dhj,s,Mushola Al Amin
+mbg,brk,m,Masjid Baitul Makmur
+n45,dmk,m,Masjid Nurul Mujahidin
+yfs,ex6,u,
+sd7,hao,s,Mushola Nurul Misbah
+w4z,dpg,u,
+o5w,fbd,s,Musholla Al Muamalah
+oac,f44,m,Masjid Nurul Iman
+11ib,qey,u,

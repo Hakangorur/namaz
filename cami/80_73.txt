@@ -1,0 +1,109 @@
+10n6,ja4,m,
+12ds,e8s,m,
+1093,cv0,m,
+110n,g0m,m,
+zrq,edc,m,
+ydp,dy0,m,
+qkq,2sd,m,
+qrt,3na,m,Malkayasi Camii
+qys,3r9,m,
+qgk,7fc,m,Toki Cami
+q6b,69i,m,
+pho,53i,m,TEDAŞ Camii
+q04,54z,m,
+ql1,4ya,m,
+q6a,4b0,m,
+q21,4ka,m,
+pkm,4fp,m,Kümbet Camii
+r51,22r,m,
+nhk,4ao,m,
+n4k,4h2,m,
+12q,zsm,m,
+n9i,10y3,m,
+t51,ngz,m,
+gqq,9h3,m,
+prn,7pg,m,
+qeh,45x,m,
+kxr,py9,m,
+rea,euj,m,
+rtj,atr,m,
+s46,ar2,m,
+wj2,ems,m,
+4px,120n,m,
+608,vtq,m,Yıldız Camii
+56u,vrv,m,Camii
+365,xox,m,
+2vb,q06,m,
+42m,q2u,m,
+aua,oc7,m,
+b8e,o4q,m,
+9df,scw,m,Sarıyar Köyü 2. Camii
+9f2,sgz,m,Sarıyar Köyü Camii
+ypk,ha8,m,
+xzo,jh4,m,
+wp9,p67,m,
+zch,ol2,m,
+t4n,8o3,m,
+swk,4gx,m,
+smz,39o,m,
+mur,nxi,m,
+my7,nqt,m,
+mxv,nvy,m,
+3c6,28x,m,
+n12,rut,m,Çevreli Aydınlar Mahallesi Camii
+ma7,ufx,m,
+81k,ymk,m,
+o70,3gt,m,Ahi Paşa Camii
+oe1,3ft,m,Alaca Mescit Camii
+njb,403,m,Akdeğirmen Camii
+obm,3jv,s,Hacı Turhan Mescid
+pr2,8g,u,
+6pr,pcz,u,
+oq2,3ve,m,Garipler Camii
+np1,48v,m,Mahmut Paşa Camii
+odz,3kj,m,Takyeciler Camii
+pq2,35q,m,
+p92,3zr,m,
+oab,3vm,m,Ali Paşa Cami
+p0r,4d9,m,
+phc,3qr,m,
+suv,1vn,m,
+puz,4ff,m,
+q9d,4m7,m,
+qbj,51g,m,
+qlx,3br,m,
+o8r,4dv,m,
+xz9,j71,m,
+oqz,42a,m,
+ohf,44a,m,
+o01,44r,m,Hacı Behzat Camii
+nf4,4j9,m,
+mmj,3vz,m,Fatih Camii
+nol,44h,m,
+qat,5j2,m,
+nu8,40a,m,
+ojf,44w,m,Hatuniye (Meydan) Cami
+l9h,3hi,m,Geyras Camii
+l15,3lh,m,Eski Geyras Camii
+mva,3ss,m,Büyükbeybağı Camii
+sya,v3k,m,
+res,7kd,m,
+ovt,3th,m,
+p7l,1wn,m,
+p0l,1x5,m,
+phc,2dx,m,
+124e,ma2,m,
+mw4,ntc,m,
+mtx,rme,m,Çevreli Hürriyet Mahallesi Camii
+mub,rdn,m,Çevreli Merkez Camii
+wi4,dq7,m,
+qj5,3qj,m,
+11cn,yyl,m,
+qlr,2fm,m,
+qhp,310,m,600 Evler Camii
+yei,hwx,m,
+47i,l6d,m,Çırçır Köyü Camisi
+np4,4jd,m,Devegörmez Camii
+y6r,119d,m,
+sp5,v9q,m,
+of9,3p8,m,Tokat Ulu Cami

@@ -1,0 +1,419 @@
+cw5,120a,u,Klinik Kesihatan
+ojp,fu1,m,Masjid Qaryah Kampung Perlis
+xjm,x9l,u,
+tyz,ocu,s,Surau Jalan Madrasah
+puc,kw9,s,Surau Ara Green
+wof,vj8,u,
+va1,zit,s,Surau Al-Ihsaniah
+iqe,11eg,u,
+94c,12dh,u,
+yoo,112g,m,Masjid Jamek Jarak Atas
+tnr,zqa,s,Surau
+11is,118k,u,
+11gn,ywi,u,
+11z7,yvk,s,Surau
+11zy,yrv,s,Surau
+9sz,y8q,m,Masjid Qaryah Batu Tiga
+6x7,uu8,s,Surau Kampung Tengah
+666,vc1,s,Surau Al-Taufiqah
+74y,uzv,s,Surau Tuan Haji Husin
+7fl,yhb,s,Surau Al-Huda
+3ty,ziu,m,Masjid Al-Makmur
+4wh,tnz,s,Surau Al-Amin
+xa9,zh6,u,
+t90,10ok,u,
+8ve,xks,m,Masjid Ar Rahmaniah
+lyl,jpc,m,Masjid Jamek Kampung Binjai
+se8,wd0,m,Masjid, Mosque
+wnf,ms7,s,Surau Al Kahfi
+s6w,nem,u,
+xpe,va2,s,Surau Kampung Tok Sani
+l81,wz9,u,
+7eh,10om,s,Surau Ar Raudah
+79h,11v4,m,Masjid Simpang 5||Simpang 5 Mosque
+7m8,10uk,s,Surau Tuan Syed Ali
+80a,zsf,m,Masjid Jamek Titi Serong
+wdi,ppm,u,
+yhf,10fi,m,
+pmg,yqy,m,Masjid Tok Lebai Hashim
+b4x,zvx,m,Masjid Al-Amin
+u75,zro,s,Surau Tuan Haji Putih
+6xd,x8k,m,Masjid Jamek Parit Tok Ngah
+w0b,grl,s,Prayer room
+mh1,kfz,s,Prayer Room
+6xe,x8j,m,Masjid Parit Tok Ngah
+t64,wfm,s,Surau Kampung Belah Dua
+lor,lw3,u,
+t7f,zut,m,Masjid Jamek Haji Saad
+9t3,y8u,m,Masjid Batu Tiga
+9lo,wbc,m,Masjid Jamek Al-Huda
+cd7,ww0,s,Surau Sungai Udang
+bnl,10g5,s,Surau An-Nur
+rf5,w4o,s,Surau MCD
+cza,10u9,u,
+9uw,11ty,m,Masjid Parit Buntar||Parit Buntar Mosque
+12jt,tby,u,
+12b6,tcg,u,
+stc,zx3,m,Masjid Jamek Tengah Berapit
+ojf,wi9,u,
+v48,zse,s,Surau Penanti Kubang Semang
+mpu,hm6,u,
+8j2,11kr,u,
+q96,10sd,m,Masjid Al-Mustaqim
+aiz,11o2,s,Surau Al-husna
+ave,11sz,u,
+8o9,10v4,u,
+vux,11fg,u,
+wiu,qbg,s,Surau Bandaraya MBPP Lebuh Duke
+qrl,kz6,s,Surau
+q2x,zgb,u,
+116v,121x,m,Masjid Jamek Tasek Gelugor
+129a,x1t,s,Surau
+wrp,kot,m,Masjid Bukit Bendera||Penang Hill Mosque
+v1k,p8j,s,Surau Al-Kautsar
+vlp,s96,m,Masjid Terapung Butterworth||Butterworth Floating Mosque
+vph,nw2,m,Masjid Acheh Kebun Lama
+vye,11uj,m,Masjid Mengkuang Titi
+uwt,12an,m,Masjid Jamek kampung Mengkuang
+r4w,im1,u,
+vqt,m8a,s,Surau Abu Bakaras-Siddiq
+v61,mky,u,
+qk9,mn9,s,Surau Al-Barakah Halaman Kenanga
+pu2,mc6,u,
+s73,yll,m,Masjid Jamek Padang Lalang
+9x0,11ff,s,Surau Nurul Ehsan
+9wu,11fl,m,
+9xr,zri,m,Masjid Asy Syakirin
+7z7,vee,m,Masjid At-Taqwa
+1fv,xex,m,Masjid Jamek Pekan Kuala Kurau
+a74,10pj,s,Surau Nurul Ansar
+ua7,lq9,s,Surau Desa Baiduri
+x6y,ne8,u,
+ud2,vdn,s,Surau Al-Mukmin
+o07,kbm,s,Surau
+o5c,n46,s,Surau Sri Pantai
+plj,kx0,s,Surau Ar Rahman
+ufi,va8,s,Surau Tuna
+rlt,fp8,m,
+ywq,nrc,s,Surau Desiran Tanjung
+pgo,kz4,u,
+pql,l1p,s,Surau At-Tauhid
+l8e,kka,m,
+l8c,kkb,m,Masjid Al-Qahhar
+vmq,xu8,s,Surau Permatang Ara
+yjk,ug2,m,
+q7p,n2i,m,Masjid Jamek Sungai Nibong Besar
+u1t,w8n,m,
+wim,uap,s,Surau
+stm,n2s,s,Surau
+127m,12fx,s,Surau Uwais Al-Qarni
+yo9,ns1,m,Masjid Habib
+p9e,yi1,m,Masjid Tuan Haji Mohd Desa
+riy,z9r,s,Surau Bukit Kechil
+9u8,11pi,u,
+9u8,11tn,m,Masjid Parit Buntar||Parit Buntar Mosque
+5rn,uaa,m,Masjid Jamek Tanjung Piandang
+qbr,g0k,m,
+10ri,jfp,m,
+vk5,yoe,s,Surau
+tzj,zu1,m,Masjid Tuan Abdullah
+srl,znn,s,Surau
+n98,l54,m,Masjid Al-Mustaghfirin
+vtq,11nv,s,Surau Taman Seri Akasia
+vhw,119n,s,Surau Simpang Tiga Kampung Kubang Ulu
+vvu,11xm,s,Surau Mengkuang Titi
+10ii,zfj,s,Surau
+vws,zo6,u,
+hg6,127i,m,Masjid Baru (Utara) Sungai Bakap
+11z6,12i2,s,Surau Taman Sepadu Jaya
+10yh,yg5,s,Surau
+10tl,xw7,s,Surau
+11iq,xca,u,
+11fj,yc7,s,Surau As-Solihin
+oaq,101n,s,Surau
+a0k,10gr,m,
+a0t,10gl,m,
+9mc,112a,u,
+uob,120k,s,Surau
+bbt,yqu,m,Masjid Al-Fatah
+sed,zs0,s,Surau Taman Aston Barat
+k48,wkw,m,Masjid Bandar Cassia
+15b,w2e,m,
+l5c,yal,u,
+l5g,yar,m,
+107k,lf5,m,
+qa9,nqp,s,Surau Desa Putra
+v83,obd,m,Masjid Wan Chik Ariffin
+qly,gkq,u,Pusat Islam
+mqa,hlq,m,Masjid Maqbul Teluk Kumbar
+mpv,hn7,m,Dewan Masjid Maqbul Teluk Kumbar
+10xy,114j,m,Masjid Jamek Lahar Tembun
+xab,zh4,u,
+lop,lwd,m,Masjid Umar Abdul Aziz
+yoq,112g,m,Masjid Jamek Jarak Atas
+10ly,x61,s,Surau Kampung Setol Dalam
+10me,x18,s,Surau Luar Kg Setol
+q1g,10f3,s,Surau AL Muqarrabin
+8dr,10q1,s,Surau Nur Jihad
+85i,yw3,m,Masjid Jamek Tebuk Haji Musa
+k4k,wkg,m,
+124o,126o,s,Surau Taman Tasek Gelugor Utama Fasa 7
+ote,127c,s,Surau
+vyk,11ud,m,
+y48,wp6,m,
+me8,jse,m,Masjid Kampung Seronok
+9ip,11en,s,Surau Al-Hidayah
+twq,wa8,m,
+qlo,wub,u,
+ozp,m20,m,Masjid Umar Ibnu Al-Khattab Bayan Baru||Umar Ibnu Al-Khattab Bayan Baru Mosque
+owv,l06,m,Masjid Al-Huda||Al-Huda Mosque
+ufh,lz9,m,Masjid Bandar Baru Air Itam
+m28,imb,m,Masjid Al-Mashoor Al-Islam
+mud,k0o,m,Masjid Al-Hidayah Bayan Lepas
+sin,nfa,m,Masjid At-Taqwa
+vzt,pbk,m,Masjid Jamek Hj Wahab (Simpang Enam)
+vz6,pxp,m,Masjid Lebuh Acheh||Acheen Street Mosque
+vdb,ob9,m,Masjid Jamek Hashim Yahya
+tul,v6b,m,Masjid Jamek Seberang Jaya
+ttv,v7c,m,
+w76,pfv,m,Masjid Titi Papan||Titi Papan Mosque
+z7w,gjz,m,Masjid Jamek Teluk Bahang
+zfa,nmc,u,
+105t,lh2,m,Masjid Terapung Pulau Pinang||Penang Floating Mosque
+w4d,q5c,u,Nagore Dargha Sheriff
+wf0,pqk,m,Qaryah Masjid Jamek Benggali
+w0q,pmi,m,Masjid Jamek Perangin||Perangin Jamek Mosque
+wfq,p44,m,Masjid Tarik Air
+w2e,p30,m,Masjid Pakistan||Pakistan Mosque
+vo1,ou3,u,
+vmw,ode,m,Masjid Jamek Rawana
+xkq,mp0,u,
+z55,nnt,m,Masjid Karwa
+10sd,jg5,m,Masjid Lama Tanjong Huma||Huma Cape Old Mosque
+urc,gc3,m,Masjid Kamil Hassan Sungai Pinang
+u0c,exx,s,Surau Al-Hidayah
+tlz,ggf,m,Masjid Jamek Sungai Rusa
+ssf,ga2,m,Masjid Jamek Permatang Pasir
+rh5,h62,m,Masjid An-nur Titi Teras
+q87,h57,m,Masjid Daerah Barat Daya
+ps9,hie,s,Surau
+pv7,gug,m,Masjid Jamek Simpang Empat
+nnp,fnr,m,Masjid Pulau Betong
+mq6,jsq,u,
+nak,ks0,s,Surau Ar-Rahman
+ny4,lfx,u,
+n9c,l53,m,
+oid,l0b,u,
+pdw,msf,u,Madrasah Al-Ittihadiah Kampung Jawa
+pg5,mgg,s,Surau Zillus Solihin
+poo,m5g,m,Masjid Al Ittifaq||Al Ittifaq Mosque
+puu,n1h,u,Mussolla Taman Sri Nibong
+qkj,mjj,s,Surau Al-Hidayah
+qlq,mxg,u,
+qga,ncm,s,Surau Pantai Jerjak
+r1t,mp6,m,Masjid Jamek Al-Soghir Taman Pekaka
+t40,o1z,u,
+10az,iwc,m,Masjid Jamek Al-Rahman||Al-Rahman Jamek Mosque
+x7h,oev,m,Masjid Jamek Al-Munauwar||Al-Munauwar Jamek Mosque
+w3q,nwa,s,Surau Hospital Pulau Pinang
+vv2,o19,m,Masjid Jamek Shaik Yusoff
+sok,l9c,s,Surau Al Mutaqqin
+tzu,ld2,s,SURAU POLIS FASA2 TIMUR LAUT
+uu2,lh6,m,Masjid Jamek Paya Terubong
+uu2,lzt,s,Surau Kampung Melayu
+utb,mb0,s,Surau Sheikh Abdul Qodir Al Jailani Desa Mawar
+va9,mrs,m,Masjid Kampung Baru||Kampung Baru Mosque
+v5m,m1j,m,Masjid Jamik Al-Qadrie Ayer Itam
+v5w,no5,u,
+ssq,njs,m,
+t9j,ni4,s,Surau Bukit Gelugor
+tm5,oa9,m,Masjid Bukit Dumbar||Dumbar Hill Mosque
+u8n,o9q,m,Masjid Jamek Jelutong
+u5x,nrs,s,Surau Taman Seri Damai
+v2f,p19,m,Masjid Jamek Sungai Pinang
+v5k,p4t,m,Masjid Maqbul Sungai Pinang
+uwz,okk,u,
+v87,nup,s,Surau Taman Free School
+vh4,ov1,m,Masjid Jamek Kampung Rawa
+sjf,x8p,m,Masjid Daerah Seberang Perai Tengah
+tk4,vzy,u,
+sea,wcw,m,Masjid Jamek Al-Hidayah [Jalan Baru]
+suz,vsk,s,Surau Taman Pauh Jaya
+u92,vet,s,Surau Al-Hidayah
+uz5,ura,m,Masjid Sembilang Seberang Jaya
+v4v,v3j,m,
+u2q,su9,u,
+qkc,wtr,s,Surau Taman Pelangi
+u8u,smp,m,Masjid Jamek Bagan Dalam
+v0t,sjv,u,
+vo8,vyh,m,Masjid Jamek Permatang Pauh
+vm9,sue,s,Surau Al-Istiqbal
+vwc,ss7,m,Masjid Abdul Kadir
+wfb,sxe,m,Masjid Jamek Kubang Buaya
+xei,t7i,m,Masjid Bagan Jermal
+wfp,uk1,s,Surau Al-Ikhwan Mak Mandin 1
+wgz,tvt,u,
+x1j,tbt,u,
+a6y,129v,m,Masjid Al-Halimi
+b66,124a,m,Islamic Centre
+d9f,10rb,u,
+de1,10jw,s,Surau Nurul Falah
+f2m,11wg,m,South Seberang Perai District Mosque
+uvg,ztz,m,Masjid Jamek Kubang Semang
+z6v,10jg,m,Masjid Padang Menora
+3sd,tkb,u,Mussola ban pecah Sungai Burong
+w67,q0i,m,Masjid Kapitan Keling||Kapitan Keling Mosque
+opv,xl3,u,
+sqg,vm0,m,Masjid Jamek Kampong Setul
+t6y,vxs,m,Masjid Timah
+stj,y3k,u,
+srp,ybz,s,Surau Ibnu Sina Perda Timur
+s2s,yz6,m,Masjid Sungai Rambai
+rp0,xm2,u,
+okx,zpk,u,
+qkf,xs6,s,Surau An-Nur Taman Bayu Mutiara
+ory,xy3,s,Surau
+mu0,10d9,s,Surau Taman Perwira
+x68,uop,s,Surau Taman Mesra
+xlh,uw8,u,
+yn3,tfc,s,Surau
+yeg,tba,u,
+y92,tk6,m,Masjid Jamek Bagan Ajam
+m0o,11kk,s,Surau Al-Mustaqim Taman Enggang Indah
+lxs,129l,u,
+11i7,10ol,m,Masjid Jamek Pokok Machang
+z0a,xq1,m,Masjid Al-Marbawi
+z0k,xwl,m,
+yd8,x3p,m,Masjid Al-Amin
+99l,11su,s,Surau Taman Pekan Baru
+8xj,11g3,m,Masjid Al Ridzuan
+bh8,wg3,m,Masjid Jamek Sungai Acheh
+b9k,vji,m,Masjid Nur Al-huda
+rlk,g88,u,
+hfk,127g,m,
+h39,12cp,m,Masjid Lama Sungai Bakap
+n9e,k79,s,Surau As-Saadah
+lsz,ezf,u,
+r8p,11cx,u,
+zne,yny,m,Masjid Al-Ridwan Kampung Nyior Sebatang
+wt4,1027,m,Masjid Jamek Padang Ibu
+x7z,zx9,m,
+v07,w5p,m,Masjid Permatang Janggus
+x5p,xia,m,Masjid Jamek Al-Falah
+w5h,xrt,m,
+11f4,wun,m,Masjid Permatang Buluh
+102v,x2y,m,Masjid Tuan Samad
+zlk,x6t,m,
+yjt,x79,m,Masjid Jamek Haji Abdul Rashid
+11ph,tlz,m,Masjid Jamek Telok Air Tawar
+111i,tna,m,Masjid Daerah Seberang Perai Utara||North Seberang Perai District Mosque
+ywl,tk4,m,Masjid Jamek Kariah Bagan Lebai Tahir
+pqy,11r9,u,
+pxl,122j,s,Surau Al-Abrar Taman Sri Janggus
+pht,11kf,s,Surau Nurul Iman
+qr5,11iw,m,Masjid Cherok Tokun Bawah
+otz,10vw,m,Masjid Jamek Alma Jaya
+uwi,pf6,s,Surau As-Solihin
+s0m,ydp,s,Surau Jalan Keranji
+s0d,xy6,u,
+sk0,yau,s,Surau
+p84,kwz,u,
+sma,nym,m,Masjid Jamek Sungai Gelugor
+zhn,np4,u,
+pit,l5y,s,Surau Al-Muttaqin Sungai Ara
+vdf,n9b,m,
+ve2,nb6,m,
+p3o,w48,m,Masjid Bagan Nyiur Juru
+alu,10q2,s,Surau Al-Hidayah
+x8j,10w6,u,
+x77,v5i,u,
+rcv,yyh,s,Surau
+pre,11r2,m,
+pra,11rk,m,
+pqu,11r2,m,
+pqw,11re,m,
+pqr,11rm,m,
+pqh,11rd,m,
+otb,10uf,m,
+rd8,x26,m,Masjid Tuan Haji Ahmad
+rld,121h,s,Surau Al-Raudhah
+vfy,yy0,m,Masjid Jamek Al-Muhtadiin Bukit Indera Muda
+peg,111j,s,Surau Ar Rahman
+qk1,128b,m,Masjid Jamek To'kun Atas
+vxi,t0e,m,Masjid Jamek Telaga Air
+spv,we1,s,Surau Residensi Seri Pauh
+wxi,uns,s,Surau Taman Sentral
+oh5,lxb,m,Masjid Jamek Al-Ubudiah
+ong,lcl,s,Surau Desa Mayang
+nma,khh,u,
+vdy,n9r,m,Masjid Negeri Pulau Pinang||Penang State Mosque
+vah,poo,s,Surau Al-Falah
+s4a,x16,m,Masjid Permatang Batu (Simpang Empat)
+wb7,pte,m,Masjid Jamek Alimsah Waley
+nrp,klk,s,Surau Ar-Raudhah
+uol,s78,s,Surau Al Hidayah
+ut9,pfn,m,Masjid Albukhary||Albukhary Mosque
+ykj,ufm,m,Masjid Jamek Sungai Puyu
+yje,uzg,s,Surau Al-Muttaqin
+rom,zs8,s,Surau
+qvm,hwu,m,Masjid Al-Taqwa Kongsi
+tsj,tmc,m,Masjid Jamek Perai
+rup,xpx,m,Masjid Jamek Permatang Kebun Sireh
+okw,l5y,s,Surau Al-Mubarak
+tx3,waj,m,Masjid Papan Kampung Pertama
+m5m,ll3,s,Surau Mahabbati Rasul
+vci,10kj,m,Masjid Jamek Kubang Ulu
+10lm,uxv,m,Masjid Jamek Pekan Darat
+zbj,uyz,m,Masjid Jamek Permatang Tok Jaya
+11tr,uub,m,Masjid Jamek Permatang Tok Gelam
+xzm,xf3,s,Surau Al-Muttaqin
+yp5,viq,u,
+11zp,tja,s,Surau
+11fb,yrm,m,Masjid Jamek Ar-Rahmani Kampung Banggol
+ssq,njp,u,Suaru Kampung Kastam
+stq,mt7,u,
+1151,zi5,s,Surau
+11fq,zq1,u,
+zw9,zrl,m,Masjid Al-Taqwa
+10mw,11mg,m,Masjid Jamek Al-Islah Pokok Tampang
+kz5,12b3,u,
+nww,11mo,s,Surau Nurul Ehsan
+wlr,vzj,s,Surau BHPetrol
+36n,ucm,m,Masjid As Syafiq
+smb,ydg,m,
+oww,m66,s,Surau Bandar Bayan Baru
+p9a,m0u,s,Surau As-Syakirin
+8y0,10yu,m,Masjid Hijau Kampung Kedah||Green Mosque of Kampung Kedah
+a0z,10h0,s,Surau an-Najah
+9eo,10qe,s,Surau Kampung Kedah Tengah
+q1n,lhp,s,Surau
+95d,118p,m,Masjid Al-Ubudiah
+khc,zys,u,
+kq2,u3y,u,
+b3c,110r,m,
+qq8,11iu,m,
+qqk,11ir,m,
+lss,10pi,u,
+ltf,10qo,m,
+ljv,zt5,s,Surau Ar-Rashidah
+l7z,zyn,s,Surau Taman Tambun Jaya
+a74,1100,m,Masjid Al Islah
+a7v,110y,m,
+a8a,110u,m,
+a7y,10zs,m,
+a7x,110a,m,
+a6y,110y,m,
+a5l,10zx,m,
+a6m,10zb,m,
+bhj,11m8,m,Masjid Seri Ampangan
+biv,11m4,m,
+bgt,11l4,m,
+11sb,xnt,s,Surau An-Nur
+w79,psm,m,Masjid Pintal Tali||Pintal Tali Mosque
+w82,p5c,m,Masjid Jamek Al Marjan
+uid,o25,u,
+uph,os5,u,
+vrn,oqr,m,Masjid Jamek Haji Kassim
+puv,mpj,s,Surau An-Nur Lebuh Nipah
+r1d,nul,u,
+1pq,11cy,m,Masjid Jamek Sungai Dungun

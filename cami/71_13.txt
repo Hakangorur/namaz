@@ -1,0 +1,30 @@
+xd,nj0,m,مسجد حمزة بن طالب
+t8,nyf,m,المسجد العتيق
+xjm,zua,u,
+5hp,uqq,u,
+tz6,7s,u,
+e84,xi9,u,
+x8z,yk2,m,مسجد الايمان
+c5l,qb5,m,مسجد خالد بن الوليد
+bw7,nkf,u,
+10pe,ti3,m,
+101v,s75,m,
+104m,t3v,m,Mosquée Omar Ibn Khattab
+115s,snl,m,Mosquée Ben Badis
+102r,sm1,m,Mosquée Malek Ben Annes
+10eh,sfn,m,Mosquée Ali Ben Abi Taleb
+10l2,sz2,m,Mosquée El Atik
+f1i,861,m,Masjid Badr مسجد بدر
+cjf,b22,m,مسجد العتيق
+d19,bf9,m,مسجد النور
+cxj,asl,u,
+hje,cok,u,
+189,jjq,u,
+oe3,zd2,m,مسجد الفتح
+hpg,t3f,u,
+g1q,oyn,m,
+10a1,rqv,m,
+xeg,mcy,m,
+ysr,oap,m,
+zbo,jic,u,
+wme,fbu,u,

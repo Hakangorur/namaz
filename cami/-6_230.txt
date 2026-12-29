@@ -1,0 +1,400 @@
+3w5,74x,s,Langgar
+4u6,dvm,m,Masjid Nahdhatussyifa'
+goc,jyh,s,Langgar Nurul Huda
+fxm,hor,m,Masjid Al-Abrar
+fdd,hga,m,Masjid Miftahul Jannah
+gf9,i49,s,Langgar Nuruttaqwa
+gl0,ijh,m,Masjid Khusnul Khatimah
+efa,gn6,s,Langgar Sabilarrasyad
+e82,ggl,s,Langgar Baiturrahman
+ijx,l87,s,Langgar Manba'ussalam
+kek,li3,s,Langgar Nida'ussa'adah
+kaj,lbo,m,Masjid As-Sa'adah
+125p,hoq,m,Masjid Ash-Shamadiyyah
+zix,hlv,m,Masjid Jami Bustanul Jannah
+zuf,am1,s,Langgar Nurul Ikhlas
+sf0,6ab,s,Langgar Erfan Santi Al-Husaini
+esn,w2j,u,
+fws,1295,m,Masjid Daarussholihin Loksado
+fj3,yth,m,Masjid Muara Tanuhi
+cks,j9j,s,Langgar Al-Amin
+129y,dak,s,Langgar Nurul Fajri
+gf6,l9j,s,Langgar Darussalam
+ldm,mt3,s,Langgar Nurul Hikmah
+kjc,mee,s,Langgar Al-Kautsar
+qge,zj8,u,
+1q2,jjm,m,Masjid
+1gx,dsx,m,Masjid
+c5,dts,m,Masjid
+1m,e6c,m,Masjid
+1pi,avt,m,Masjid
+ri,bpx,m,Masjid
+h2,c9o,m,Masjid
+7l,ddy,m,Masjid
+m2,d4s,m,Masjid
+1ui,cmw,m,Masjid
+1tw,edv,m,Masjid
+1qt,e57,m,Masjid
+47,c0j,m,
+4hp,6be,s,Mushola
+4nq,67z,s,Mushola
+46x,6o0,s,Mushola
+4a3,6g8,s,Mushola
+4zo,600,m,Masjid
+5cm,5ud,m,Masjid
+bdy,7p,s,Mushola
+c4k,10,s,Mushola
+1br,6tk,u,
+1bz,6tp,u,
+1br,6tx,u,
+1bj,6tr,u,
+10q,6ln,s,Mushola
+aou,263,m,Masjid
+27d,5uo,s,Mushola
+5g3,5o0,u,
+5jy,5jt,s,Mushola
+61s,53o,m,Masjid
+6gw,4z2,m,Masjid
+7nf,4kk,m,Masjid
+6s7,9d6,s,Langgar
+65n,9ng,s,Langgar
+60g,9cf,u,
+5f3,8gn,m,Masjid
+5ty,81m,m,Masjid
+5n6,7d4,m,Masjid
+b7b,19r,s,Mushola
+2w5,46b,s,Mushola
+4pl,8li,m,Masjid
+4vw,7bk,m,Masjid
+4yz,6wt,s,langgar
+76g,9bh,u,
+83o,9et,s,langgar
+7du,a0a,u,
+4w6,a5x,s,Langgar
+4yo,9sq,u,mASJID
+3xl,6uz,m,Masjid
+42t,9c3,m,masjid
+3qh,7sq,s,Langgar
+3bz,7i5,m,Masjid
+2oc,95w,s,Langgar
+2ry,8vd,m,Masjid
+308,9te,s,Langgar
+3eo,9ls,s,Langgar
+29s,7z0,s,langgar
+231,7jv,u,Musolah
+1xm,7fx,m,Masjid
+1bg,6uq,u,
+1bm,6uu,u,
+1br,6v1,u,
+1c0,6v2,u,
+1c4,6v9,u,
+1cb,6vd,u,
+1ci,6vf,u,
+1cn,6vj,u,
+1ct,6vq,u,
+1d0,6vv,u,
+1d6,6w0,u,
+1dg,6w5,u,
+1dy,6wf,u,
+1ee,6x2,u,
+1em,6x7,u,
+1ew,6x7,u,
+1ey,6xn,u,
+1f9,6xo,u,
+1fm,6xs,u,
+1fv,6y1,u,
+1ga,6y9,u,
+1gh,6yd,u,
+1gx,6yl,u,
+1gy,6yw,u,
+1ea,6vr,u,
+1ei,6vy,u,
+1es,6w5,u,
+1f3,6wd,u,
+1fk,6wn,u,
+1ft,6wr,u,
+1fz,6wz,u,
+1g7,6x5,u,
+1gi,6xc,u,
+1gu,6xi,u,
+1h9,6xu,u,
+1hj,6y4,u,
+1hs,6yc,u,
+1dj,6v3,u,
+1dr,6vf,u,
+1d6,6uz,u,
+1cu,6un,u,
+1cg,6ua,u,
+1c0,6u5,u,
+1bb,6um,u,
+1b5,6uf,u,
+1aw,6ub,u,
+1ap,6u8,u,
+1j9,706,m,Masjid
+14,9wp,m,Masjid
+v4,8l7,m,Masjid
+13i,8ax,m,Masjid
+1f4,7az,m,Masjid
+w3,db6,m,Masjid
+3s,bp5,m,Masjid
+esh,lfi,s,Langgar Baburrahman
+q8v,ssf,s,Langgar Idzharul Ulum
+sgh,uce,s,Langgar Darussalam
+smv,uv7,u,SD Negeri 1 Murung A
+suh,voi,m,Masjid Mujahidin
+yp6,o8w,m,Masjid Darul Mukarramah
+wx1,t8j,m,
+eir,w6y,m,Masjid Jannatul Anwar
+dxx,n3n,m,Masjid Mujahidin
+71n,o1v,m,Masjid Nahdatul Muttaqin
+eml,12db,s,Langgar Ar-Raudhah
+fcn,ym9,u,
+g4k,x7d,u,
+g4h,x7s,u,
+dyg,uyo,u,
+5qj,d0y,m,Masjid Raya Nurul Falah
+w8k,tiw,m,Masjid Agung Riyadusshalihin
+gbc,jmk,m,Masjid Qoba
+enz,gu0,m,Masjid Ba'angkat
+gdp,i8b,m,
+ghc,kpc,m,Masjid Agung At-Taqwa
+i1n,kmw,s,Langgar Al-Ikhlas
+ifz,l1i,s,Langgar Darul Muqarrabin
+i8n,kri,s,Langgar Nurul Amin
+mp4,nuj,s,Langgar Nurul Huda
+zvk,cso,m,Masjid Ash-Shalihin
+10tr,d8j,m,Masjid Jami Agung Al-Badar
+zol,alk,m,Masjid Jami Al-Mubarak
+10z4,vzi,s,Langgar Al-Hijrah
+10ru,vos,s,Langgar Nurul Hidayah
+v6z,uh0,s,Langgar Darul Falah
+vsz,tn8,m,Masjid Ash Shulaha
+vdw,ttf,s,Langgar Al-Marhamah
+vhv,tux,m,Masjid Dalilul Falihin
+z3z,reo,m,Masjid Al-A'la
+eak,fxb,m,Masjid At-Thohir
+50z,blw,m,Masjid
+1010,c7j,s,Langgar Ar-Raudah
+sfj,7h3,m,Masjid Haji Bukti
+t18,7zx,m,Masjid Istiqamah
+cui,jdr,m,Masjid Besar As-Salam
+sll,8d0,m,Mesjid Jami Ibrahim
+e0j,sqj,u,
+ijk,u8h,u,
+wcn,xas,s,Langgar Da'watul Hasanah
+ulz,yde,m,Masjid Al-A'la
+vv1,tdh,m,Masjid Muhammadiyah Al-Mujahidin
+yx8,wvl,s,Langgar Nurul Huda
+28l,b8u,s,Langgar Al-Mukhlisin
+uiy,7sc,m,Masjid Ath-Thahiriyah
+s9t,76c,s,Langgar Nurul Yaqin
+w0j,tn7,s,Musholla Pemda
+wab,tsg,s,Langgar Al-Inayah
+vzd,te2,s,Langgar Shirathal Mustaqim
+w6v,tua,s,Langgar Kampung Melayu
+vtd,ttp,s,Langgar Al Wustha
+vpr,tu1,s,Langgar Gang Vetran
+vpr,tw1,s,Langgar Baiturruhama
+vrv,u1w,s,Langgar Kodim
+vzp,tzh,s,Langgar
+vre,tro,s,Musholla H. Hasan Abzul Azis
+vp1,tax,s,Langgar Kampung Arab
+v83,uq0,m,Masjid Batalion 621
+w0m,tb3,s,Langgar
+vsy,szt,m,
+vxn,u1y,s,Musholla
+w4v,tob,s,Musholla
+w5w,trf,u,
+vc1,sie,m,Mesjid Al-Ma'shum
+6ow,btu,m,Masjid Al-Mukarramah||Al-Mukarramah Mosque
+vfo,shf,s,Musholla Al Khair
+11dg,yqj,m,Masjid Nurul Huda
+10ho,z0a,s,Langgar Darul Ibadah
+10dq,zfv,m,Masjid Syuhada
+129k,sd8,m,Masjid Al-Mukarram
+11uu,x1z,m,Masjid Al-Mubarakah
+11e2,tka,s,Langgar Miftahul Jannah
+11b6,tsp,m,Masjid Darul Faizina
+10ht,srr,m,Masjid Darud Da'wah
+u6a,z0j,m,Masjid Al-Istiqamah
+u2c,z4x,m,Masjid Sidratil Muntaha
+sv4,rvo,s,Langgar Darul Mustagfarah
+u0i,u3q,m,Masjid Ash-Shalihin
+ur8,th9,m,Masjid Asy-Syuhada
+tvl,sy9,m,Masjid Baiturrahman
+r5e,rsa,s,Langgar Darusshalihin
+rcc,qna,s,Langgar Darul Falah
+rm5,q83,s,Langgar Pusaka
+uep,pzf,m,Masjid Al-Huffazh
+wfh,o69,m,Masjid Al-Mukarram
+x9o,r2m,s,Langgar Nurul Iman
+xhz,qze,s,Langgar Darul Mizan
+yat,qp5,s,Langgar Daruttaqwa
+yci,p6i,m,Masjid Al-Hurur
+109b,qhn,m,Masjid Al-Anwar
+zki,r20,s,Langgar Darunnajah
+10a2,onp,s,Langgar Darul Aman
+zeg,nk1,m,Masjid At-Taqwa
+wlm,nyc,s,Langgar Darul Muhibbah
+wtz,nk8,m,Masjid Da'watus Sa'adah
+w7n,oom,m,Masjid Al-Munir
+vlb,o1s,s,Langgar Rahmatullah
+x2y,s4l,m,Masjid Darunnafis
+wob,to6,s,Langgar Shahibul Iman
+sad,lis,m,Masjid An-Nashihin
+rvj,l2v,s,Langgar Mujahidin
+ps3,qbh,m,Masjid Jami At-Taqwa
+oes,orb,s,Langgar Al-Hidayah
+qb9,o87,s,Langgar Nurul Yaqin
+mjx,teo,m,Masjid Daruttaqwa
+mkj,rj7,s,Langgar Darussyukur
+k4a,tmy,m,Masjid Jami Tumarin
+lys,m39,m,Masjid Al-Aqabah
+ic0,svs,m,Masjid Al-Ubudiyah
+u5p,bwt,s,Musholla Darul Abrar
+u1a,c1c,m,Masjid Sabilal Muttaqin
+yfq,w8q,u,
+x42,unt,m,
+x8k,uq1,m,
+wuw,ugt,m,Masjid Al Mukhlisin
+sts,n3c,s,Langgar Nurul Abrar
+rjy,107a,m,
+qkx,tu4,m,
+wqy,tyb,m,
+10g6,syx,u,
+ybi,sus,m,
+ydm,pyb,u,
+wi3,tqm,m,
+ziw,qen,u,
+yjo,q98,u,
+ykz,qkx,s,Langgar Nurul Hidayah
+rex,p3o,u,
+yqy,qip,m,Masjid Al Azhar
+r9i,p9o,u,
+rcy,p8x,u,
+rsw,ore,s,Langgar Darul Istiqamah
+rpd,ovl,s,Langgar Baiturrahman
+zco,qe9,u,
+wka,pah,u,
+wow,pez,u,
+yrf,r05,u,
+z45,zgs,u,
+z22,yyq,u,
+yzj,yyl,u,
+ti8,qu4,s,Langgar Al Jihad
+wyf,t6d,m,
+vq0,zhg,m,
+uex,o4z,m,
+vp7,t5d,m,
+rm9,m37,m,
+104b,10gv,m,
+xwe,hu7,s,Langgar Darul Ihsan
+tb9,hwf,m,
+tg6,hzd,m,
+tjf,i2y,m,
+yuw,ynd,m,
+wvg,tn5,m,
+wyk,tmx,m,
+xd9,ttl,m,
+vqx,spg,m,
+v2a,qfb,m,
+pa2,pe8,s,Langgar Darul Huda
+wkr,z1o,u,
+uix,z4x,u,
+s3c,ogn,s,Langgar Baitunnashihin
+xra,qw7,m,Mesjid Darul Ubudiyah Pandawan
+xwt,qua,u,
+why,u3t,m,
+wmy,u51,u,
+wj6,u6s,m,
+m9x,r1g,u,
+vqv,tf6,m,
+y3j,qs0,u,
+r1m,qz3,m,
+v4r,rlm,s,Langgar Al Ibadah
+o6o,rd2,m,
+re5,zjs,u,
+oxu,p9f,s,Langgar Hidayatussalikin
+yjc,10t5,u,
+m84,v6k,m,
+m6y,wi9,m,
+r8s,phn,m,Masjid At-Taubah
+ye0,pgt,u,
+u0y,wwx,m,Masjid Jami Su'ada
+xod,qb9,u,
+xnv,pln,u,
+uvn,kb4,s,Langgar Darul Muttaqin
+tp9,r1f,m,Masjid At Taubah
+3s5,khu,m,Masjid
+rzt,go3,m,
+rzg,go2,m,
+wkj,u2l,m,
+vg2,xx0,u,
+wms,u07,s,Musala Al Ikhlas
+wk0,u05,m,
+vgm,tpv,u,
+vll,tn7,u,
+vbl,k0g,u,
+qd4,shf,s,Langgar Dalilul Falihin
+s79,t8g,m,Masjid As-Salam
+t5d,wfc,m,Mesjid Al Mubarak
+11ij,11q1,u,
+qxj,rwu,u,
+rnw,ptl,u,
+ojm,p25,s,Langgar Al-Huda
+wyf,w36,m,
+qcv,pmz,u,
+11fp,zjz,m,
+s7o,o90,s,Langgar Nurul Jamaah
+x08,mz8,u,
+3ql,967,m,Masjid Istiqamah
+cge,h04,s,Langgar Darul Huda
+7it,9at,m,Masjid
+7l5,993,u,Makam Syekh Salman Al-Farisi
+a7l,2fn,s,Mushola
+5vq,876,m,Masjid
+bgt,3j,m,Masjid
+bfr,bx,s,Mushola
+3sf,n0z,m,Masjid
+13n,ab4,s,Mushola
+6fb,egc,m,
+rz5,ol7,s,Langgar Darul Ibadah
+412,kt0,m,Masjid
+31y,lao,m,Masjid
+bby,ig,s,Mushola
+5po,5dl,s,Mushola
+3rd,7kz,s,Langgar
+39x,anu,m,Masjid
+1ia,as2,m,Masjid
+apm,1su,s,Mushola
+1bk,7d6,m,Masjid
+2jg,apj,m,Masjid
+ms,a3p,m,Masjid
+233,8t5,u,
+30s,8hm,m,masjid
+2lh,9kh,m,Masjid Asy-Syura
+b4m,18h,u,
+1rt,770,m,Masjid
+4hb,8h8,s,Langgar
+gfd,fki,m,
+skt,7bl,m,
+sjq,7aj,m,
+b70,1ua,s,Mushola
+8ly,3p0,m,Masjid
+fwd,f6w,m,
+fwa,f73,m,
+fwr,f7m,m,
+5nm,9jy,m,Masjid
+578,5g1,s,Mushola
+46g,nck,m,Masjid
+2ks,bt1,m,Masjid
+2d3,5go,m,Masjid
+jbv,iyi,u,
+cbc,fnl,s,Langgar Al-Muhajirin
+5p0,87y,u,
+4tb,7fi,s,Musholla Ar-Raudhah
+1f0,d44,s,Mushola
+2zr,bu9,s,Langgar Darul Falah
+36d,a2s,s,Langgar Darul Muttaqin
+1ab,7xg,u,
+2ht,6gh,s,Langgar Miftahul Khair

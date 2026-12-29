@@ -1,0 +1,66 @@
+u7,hbv,m,جبار قاری متجیدی||Jebbar Qari Mosque
+mb,ync,u,
+9a,yka,u,
+l1,z0v,u,
+zy,z3p,u,مصلی نماز جمعه
+n7,z6d,u,
+m7,z9p,m,مسجد صاحب الزمان
+ta,z3w,m,مسجد قربان محمد آخوند صحنه
+uc,ysb,u,
+uc,xps,m,مسجد چاودار آخوند
+17s,100t,u,
+1c2,zkh,m,مسجد پوری (داولی حاجی)
+1ku,12hh,u,
+2k,ysv,u,
+1qe,yz7,m,مسجد و دارالقرآن ابراهیم خلیل الله
+4vv,6ow,u,خلفای راشدین
+1gc,zq5,m,مسجد ملا شاجان
+58k,6aj,u,
+5kt,66b,u,
+5nb,68d,u,
+5tq,69i,u,
+5ug,6eg,u,
+55w,610,u,
+58x,5xz,u,
+5fi,5v1,u,
+5lr,5z2,u,
+64z,5ur,u,
+64u,64c,u,
+61h,5pt,u,
+5vy,5v2,u,دارالتحفیظ عاصم کوفی
+69m,5pa,u,
+4zg,6a1,u,
+4wq,5px,u,
+4i5,69l,u,
+4ns,6a6,u,
+4tk,6c4,u,
+50u,5az,u,
+5ih,5v5,u,
+5lm,5qu,u,
+5h1,5cv,u,
+4ib,5yf,u,
+rk,h2w,u,حوزه علمیه نور بناور
+zp,h46,u,
+x3,hoq,u,
+6ay,51m,u,
+5tp,5x6,u,
+5sf,5tc,u,
+5ph,5qo,u,
+5p0,62m,u,
+6dr,5m4,u,
+6kw,5kk,u,
+597,5h0,u,
+5ed,63l,u,
+54q,5s4,u,
+14b,h0q,u,
+1ss,g73,u,
+596,564,u,
+60x,5zr,u,
+5bt,5s2,u,
+4nn,5qd,u,
+rz,hzn,m,مسجد جامع||Omchali Central Mosque
+18k,ypw,u,عیدگاه و مصلی قدیم آق قلا
+63,yad,s,مصلی آق قلا||Aq Qala Musalla
+5qk,636,u,حوزه علمیه نعمانی گمیشان
+5nr,5d8,m,مسجد جامع و عیدگاه گمیشان
+1gf,zf7,m,مسجد آخوند رهبر

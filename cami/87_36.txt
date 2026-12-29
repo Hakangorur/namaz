@@ -1,0 +1,219 @@
+e30,v8w,u,Mesdžid Brutusi
+s8c,3hc,m,Džamija Kreševo Rijaset IZ
+r29,g0f,m,Džamija "Aial Zayid" Miševići
+ah,85m,m,Džamija u Glavatičevu
+wmq,8xy,m,Džamija Duhri
+efn,q9y,u,
+g2p,lh,m,Džamija Brđani
+d3l,1ur,m,Džamija Džepi
+m38,bel,m,Džamija Pazarić
+m2b,cu2,m,Glavna džamija Pazarić
+m1j,cti,u,Glavno šehidsko mezarje Pazarić
+nb9,na8,m,Džamija Kovači
+pea,r5v,m,Džamija Dobrinja 3B
+fla,pgs,u,
+msv,7bj,m,Şaban Cengiz džamija
+11tv,l3b,u,
+rv1,tl9,m,Pofalićka džamija
+ev0,rlm,m,Džamija Ostojići
+ru4,l0c,m,Nova dzamija Osjek
+bh7,uht,m,Džamija Godinja
+11s7,flb,u,
+10ys,5e,u,
+8hv,1d3,u,
+s54,x4d,u,Hadži Sinanova tekija
+osz,ow9,m,Butmirska džamija
+s9n,vaj,m,Džamija
+s6f,vmz,m,Džamija "Ciglane"
+q86,rhf,m,Džamija Šehadet||Shehadet Mosque
+640,njn,m,Džamija Ljuta
+1f6,hft,m,Džamija u Odžacima||Mosque in Odžaci
+rnn,x98,m,Tabački mesdžid
+rjh,wyz,m,Bakr-babina džamija
+qg2,s6q,m,Džamija Švrakino Selo
+qgw,so3,m,Džamija Aneks
+qcd,tnj,m,Džamija Hrasno brdo II
+qbm,r4k,m,Bosanska džamija
+q03,qx7,m,Džamija Al-Walidein-Gazzaz
+qn4,tr9,m,Šanac
+qgo,t86,m,Šehidska džamija
+quo,v2d,m,
+r6v,up5,m,Jordanska džamija
+qy8,w0o,m,Soukbunar džamija
+rev,wh7,m,Džamija Hasan Čoban Zade
+r7k,w0o,m,Džamija Hadži Turhan
+rk4,vkt,m,Magribija
+r3l,ww1,m,Džamija Sinan Halife Voloder
+ram,yhb,m,Džamija Jarčedoli
+qx5,wt5,m,Džamija Komatin h. Memi
+r1p,x21,m,Džamija Velika Berkuša
+r95,wp5,m,Džamija Žagrići
+rao,xv8,m,Sagr Hadži-Alijina
+r7w,x0j,m,Terzibašina džamija
+r1b,x8w,m,Džamija Toka
+r5q,xel,m,Huremusa
+r7m,wv5,m,Džamija Gazgani hadži Ali
+rox,wye,m,Džamija Ferhadija||Ferhadija Mosque
+rdp,wxn,m,Karaferhadova džamija
+r8a,x3f,m,Džamija Balibegovića
+rfe,wst,m,Džamija Mjedenica
+rbr,x0p,m,Brdo džamija
+rg4,x50,m,Džamija Čokadži Hadži Sulejmana
+r9g,x9p,m,Gazi Mehmed begova džamija
+rdv,xi5,m,Džamija Hrvatin
+rcs,xmd,u,Podtakiša
+riv,xsj,m,Džamija Čeljigovići
+rnu,xjp,m,Hadžijska džamija
+rec,x9k,m,Kekeki-Sinanova džamija
+pl0,qcw,m,Džamija Dobrinjskih gazija
+tf7,ufj,m,
+sd8,un3,m,Džamija Gornji Velešići
+rpn,x9z,m,Baščaršijska džamija
+rr4,voq,m,Džamija Gorica
+zii,ko8,m,Džamija Ilijaš
+srk,oq5,m,
+ri1,qwi,u,
+sb4,ojh,m,Džamija Heroja Sokolje
+rak,s1s,m,Mesdžid Baitul Islam||Baitul Islam Mosque
+s30,rrm,u,
+s5p,pjw,m,Džamija Briješko brdo
+rok,poo,m,Briješće
+sf6,osq,m,Šehidska džamija Sokolje
+spp,lol,m,Bojnik
+rst,s0q,m,Džamija Buća Potok
+rv5,ov9,u,
+tz3,lio,u,Ahatovići
+rjq,qp6,m,
+rnz,qhu,m,
+yld,kg0,m,Džamija Stari Ilijaš
+akj,e26,u,
+z8l,mnr,m,Džamija Misoča
+shb,wm6,m,
+s87,3hh,m,Hadži Hasanova džamija
+ryd,w4g,m,Džamija Kulin H. Bali
+cvc,hka,m,Džamija Umoljani
+11rp,dlk,m,Džamija Rosulje
+11m2,dp9,m,Hadži Muruvetova džamija - Kraljevac
+11pz,dw2,m,Alaudinova džamija
+11uz,dus,u,
+11fy,dwr,m,Šerefudinova Bijela Džamija
+11k5,e09,m,Tabačka džamija
+q29,n3n,m,
+pne,n2s,m,Džamija Ilidža
+e0b,kld,m,Džamija Lukavac
+qo7,p8n,m,Džamija Stup
+p78,qya,m,Džamija Dobrinja 1-C5
+rsc,xkb,m,Džamija Kučuk Kjatib Mujhudin
+rh7,xnp,m,Jakub-pašina džamija
+rza,wqc,m,Kasim Katibova džamija
+s9j,wqd,m,Uskudar Ahmed Čelebi džamija
+snh,uzg,m,Džamija Donji Velešići
+qhf,lj1,m,Muhadžirska džamija
+pq2,kuo,u,
+rrp,xbv,m,Čekrekčijina
+rur,xab,m,Bakijska džamija
+rwh,x4k,m,Jahja-pašina džamija
+rvc,x0h,m,Džamija Buzadži H. Hasan
+rz1,wyu,m,
+s1k,wwk,m,Džamija Davud Ćelebije
+s7n,x48,m,Džamija Sarač Ali
+smi,xs9,m,Džamija Grličića brdo
+s34,z0g,m,Obhodža Džamija
+r00,xfw,m,Džamija Hitri Sulejman
+s83,wfl,m,Džamija Nebrdilo H. Ali
+os2,nxk,m,
+s1b,x7k,m,Džamija Sagrakći H. Mahmud
+10af,lda,m,Džamija Mrakovo
+plm,p9v,u,
+rkv,x8b,m,Careva džamija
+rmb,vuk,m,Alipašina džamija
+11mk,dul,m,Hadži Hasanova džamija
+11fj,dm3,m,Jeni-Ber džamija
+lrg,fiq,u,
+10c4,ery,u,
+10ib,jl1,m,Nova Džamija Ilijaš
+s52,xje,m,Arabi Atik džamija
+ntx,pbm,m,Džamija Hipodrom
+u92,rys,u,
+9en,13w,m,Spiljani - Džamija
+ha3,it,m,Džamija Šunji
+zs5,2f9,m,
+msb,ol6,m,
+uu9,qye,m,Džamija Vogošća
+owl,fo3,m,Džamija Hadžići
+rxo,xgq,m,Džamija Peltek Husamedin
+rwd,xeg,m,Džamija Šejh Feraha
+cmd,ydj,m,Džamija Trnovo
+r3h,st6,m,Kuvajtska džamija
+k43,kyz,m,Tekija
+tia,10fs,u,
+qpx,rtv,m,Istiklal džamija
+q7p,qhg,m,Džamija Kralj Fahd
+t47,uqr,u,
+tm6,tog,m,Adil-bega Zulfikarpašića
+rz8,xlr,m,Miščina
+l65,4ik,m,
+vkv,rlf,m,Džamija Blagovac
+s61,xo5,m,Džamija Bali Zade H. Mehmed
+s2l,xqn,m,Džamija Šejh Muslihudin
+s34,x1u,m,Džamija Mimar Sinan
+rpn,x3r,m,Gazi Husrev-begova džamija|جامع الغازي خسرو بك|Gazi Husrev-beg Mosque
+r1g,u1s,m,Džamija Ummu Arif Zabadne
+s15,wle,m,Sarač Ismailova gornja džamija
+rwr,wn4,m,Sarač Ismailova džamija|جامع سراج اسمعيل
+s41,w73,m,Džamija Hadži Džafer
+vly,vo4,m,Džamija Nahorevo
+t1v,wgx,m,
+sm9,w5d,m,Malezijska džamija
+svb,vu5,m,Džamija Jezero
+s2q,xds,m,Tabak hadži Sulejmanova džamija
+s79,xee,m,Džamija Kjose Sinan
+sfy,x0p,m,Džamija Budakovići
+sdb,xce,m,Hubjaragina džamija
+sdy,xps,m,Rogo Zade
+k5d,ky8,m,Ratna džamija Igman|مسجد المجاهدين
+rzw,xwd,m,Lubina džamija
+qzt,tbt,m,
+r06,tbn,m,
+r05,tb3,m,Hadži Idrizova džamija
+rz5,y42,m,Džamija Sinan vojvoda Hatun
+mdf,afu,u,
+nvt,rfz,m,Džamija Gornji Kotorac
+rxc,xv0,m,Džamija Iplidžik Sinan
+sr1,xe9,m,Džamija Sedrenik
+msp,nz8,m,
+mi2,oza,m,Džamija Lasica
+c2f,rk3,u,
+yfm,5p7,m,
+paz,n1u,m,Džamija Lužani
+oi5,qak,u,
+s23,hpu,m,Džamija Gladno Polje
+nxa,mwr,m,Džamija Glavogodina
+nzz,oc3,m,Ali begova
+r21,mpv,m,Džamija Doglodi
+s1o,y1e,m,Musluk
+s39,xvq,m,Strošići
+rv2,xzh,m,Bijela džamija
+rsj,y1r,m,Hadži Mahmud Hendek džamija
+rur,y6q,m,Džamija Hadži Hasana Než-Zade Dol
+sbp,xjm,m,Buzadži hadži Jahijina
+rxs,yaa,m,Carina
+s0i,y9s,m,Mokro-zade Sinana Vojvode
+ryx,xaz,m,Naksibendi tekija potok
+t16,yyu,m,Džamija Hladivode
+ogx,o6l,m,
+ubd,t6h,m,Džamija Ugorsko
+uk7,tus,m,Džamija Orahov brijeg
+rw5,uel,m,Džamija Bakarevac
+u4t,su5,m,
+thc,xms,u,
+qmi,hk5,u,
+pgb,gik,u,Džemat Donji Hadžići
+oe3,g3h,u,
+p49,ec6,m,Džamija Grivići
+jsy,vay,u,
+u8x,ryu,m,
+wcf,oa3,u,
+xp0,4n2,u,
+1032,47l,m,
+11ie,ian,m,

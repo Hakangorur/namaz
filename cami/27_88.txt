@@ -1,0 +1,56 @@
+550,4z,m,جامع الخير
+11qm,n6p,m,جامع الولي الشيخ محمد القسيمي
+5xa,1r1,m,جامع الرضوان
+72w,1pc,m,مسجد الرأفة
+77s,1fi,m,جامع بن باز
+76g,1l0,m,مسجد الأنصار
+5ru,lk,u,
+5xw,fy,u,
+6sg,3vc,u,
+764,3yv,u,
+5iy,1kj,u,
+6u5,2ps,u,
+7vl,27n,u,
+dny,72o,u,
+5gh,1dy,m,مسجد البخاري
+5ru,275,m,جامع الخير
+5l1,2fm,m,جامع بازرعة
+10oz,d5q,m,جامع البر
+5p6,12w,m,جامع الغفران
+5i4,32t,m,مسجد علي بن حمد الرمل المناعي
+110g,ssl,m,مسجد ابوبكر الصديق
+zfb,e2c,m,جامع الرحمن الظهار|جامع الرحمن شارع تعز|mosque alrahman aloudain street
+108u,bvv,u,الانصار
+621,1jz,m,جامع الروضة
+51t,9g,m,مسجد الرأفه
+zum,ec8,m,مسجد التوحيد
+zpa,egj,m,جامع حُمران
+w6i,p67,u,
+vzz,owo,u,
+vp2,o5a,u,
+1167,cek,m,مسجد التوحيد
+6ud,198,m,جامع فاضل||Fadhel Mosque
+z1p,e4u,m,جامع معاذ بن جبل
+5f0,na,m,مسجد التقوية||Masjid at Taqwiyah
+5dk,lz,m,مسجد عبد الهادي||Masjid `Abd al Hadi
+5cj,um,m,مسجد الاشرفية||Masjid al Ashrafiyah
+5ai,pg,m,مسجد المعتبية||Masjid al Ma`tabiyah
+668,2xg,m,جامع الهزاع
+5iv,tk,u,
+10c9,cv7,m,جامع الرحمن
+10xp,e7b,m,مسجد مارح
+vb3,ch9,m,مسجد السنة
+usg,c7j,m,Mosque مسجد
+uvz,bz5,m,مسجد ذي البقلة
+uvi,ce6,m,الجامع القديم||mosque
+uwf,cke,m,مسجد
+10ky,do4,m,مسجد عمر بن الخطاب
+10bq,dsm,m,مسجد الحمزة
+10g7,dl1,m,مسجد الضياء
+10nl,dic,m,جامع عمر بن عبدالعزيز||Mosque of Omar bin Abdulaziz
+6wy,12i,m,جامع هائل سعيد - عصيفرة||Haiel Saeed Mosque
+jcd,8h7,m,
+jbr,8q6,m,
+jco,8r6,m,
+5iz,2ns,m,جامع الخضراء||AlKadraa Mosque
+5p3,2l8,m,Omar Mosque|جامع عمر ابن عبدالعزيز

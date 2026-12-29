@@ -1,0 +1,16 @@
+68d,qp8,u,மக்கதூம் ஞானியார் ஜும்மா பள்ளிவாசல்
+6l6,qe1,m,Masjid Al Aqsa
+6b9,r12,u,சிராஜும் முனீர் மதரஸா
+6rn,q3n,m,Nallur Jumma Masjid
+6ar,qjc,u,Madina nagar pallivasal
+679,qtv,m,Naina Muhammad Periya Kuthba Pallivasal (Jumma Masjid)
+6bk,qrw,u,Ayyapuram Naina Muhammad Jumma Palli
+xjx,6bl,u,Vavar Swami Temple
+65f,r2j,u,ஜாமிவுல் அன்வார் ஜூம்ஆ பள்ளி
+6b8,r0t,u,சிராஜும் முனீர் மதரஸா
+6rf,q3o,m,Nallur Jumma Masjid
+6ah,qit,m,Madina Nagar Pallivasal
+670,qt0,m,Naina Muhammad Periya Kuthba Pallivasal (Jumma Masjid)
+6b8,qrn,u,Ayyapuram Naina Muhammad Jumma Palli
+6g2,bye,u,
+657,r2m,m,ஜாமிவுல் அன்வார் ஜூம்ஆ பள்ளி

@@ -1,0 +1,174 @@
+115t,vgh,m,Masjid Jami' Sirojul Mu'minin
+11y1,mu9,u,MASJID NURUL HAMID
+ywk,qlk,m,Masjid Nurul Haq Kejaksaan Tingi Kalbar
+xxb,dhm,m,Masjid Baiturrahmat Sungai Kakap
+y1l,dy6,m,Masjid Baburrahman
+y5w,doo,m,Masjid Darussalam
+zs9,q7e,s,Mushola Ulul Albab SMA 3
+wv4,rks,s,Surau Al Ikhwan
+y9r,thj,m,Masjid Kayu As-Syukur
+ytx,s8p,m,Masjid Al-Falah
+ygm,tg6,m,Masjid Al-Ikhlas
+ywe,s50,m,Masjid Baitussalam
+z2a,s0f,m,Masjid Al-Huda
+xwf,t7z,m,Masjid Hudarrahman
+121g,nfw,m,Masjid Al-Amin
+toy,uhg,s,Surau Nurul Iman
+108u,nxm,m,Masjid At-Taqwa
+wav,ruo,m,Masjid Al Jihad
+yug,rhp,m,Masjid Besar Islamiyah
+114b,qv0,m,
+zi1,phb,m,Masjid Polresta Pontianak
+zay,pet,m,Masjid SMAN 1 Pontianak
+yd6,qsq,m,Masjid Polnep
+z6q,p8n,u,
+z0s,p76,u,
+yr5,p56,u,
+ylo,p5l,u,
+108u,nxn,u,AT-TAQWA
+10ot,ssc,m,
+100n,osc,u,
+y9r,thi,m,Masjid Kayu As-Syukur
+ytu,s8x,u,
+rxc,vx5,u,
+108u,nxn,u,AT-TAQWA
+114w,p6t,u,
+10qo,ptt,u,
+10p8,oi8,m,
+y2u,r46,m,Al-Azhar
+y6d,qpn,s,Mushola Istiqomah
+10iv,n2r,m,Masjid Atthayibah
+xq3,rcg,u,Perdagangan
+y0s,r5h,u,Majid Muhammadiyah Pontianak
+ygx,r17,m,Masjid Al-Muhtaddin
+1109,oss,m,
+108v,p3f,m,Mesjid At-Taqwa
+103y,otp,m,
+100q,os8,u,
+10p8,pe8,u,
+zev,qhp,m,
+zvn,qx7,m,Masjid
+zlf,que,u,
+1245,oer,m,
+yjv,n74,u,
+ynk,mzz,u,
+10tn,o95,u,
+ztz,p44,u,
+zo5,p6k,u,
+zlq,pft,u,
+106r,pfj,m,
+za2,o4b,m,Masjid Al-Hadi
+uri,unp,m,Masjid Al-Muhajirin
+ufb,uoz,u,
+u4w,uzz,u,
+10ry,ntd,m,Masjid Baturrahim
+zjy,nzu,u,
+zhn,o8v,u,
+114x,nrb,m,Masjid Darul Muttaqien
+10av,njr,m,Masjid Al Hikmah
+1151,o2g,m,Mushalla Al Mubarak
+x08,rqh,m,Ikhwanul Mukminin
+10f2,mq1,u,
+xkx,p42,m,masjid Nurul khairiyah
+xya,sy2,s,Surau Al Mursyidin
+12c5,sqy,m,
+10gu,tcb,m,Masjid Taman Yasmin III "Darussalam"
+snd,t94,s,SURAU NUR IKHLAS
+115n,mtc,u,
+zv8,rgx,u,
+zvi,r4b,u,
+1014,r24,u,
+zwd,ra2,u,
+zsh,r5z,u,
+wdv,qsf,u,
+100j,r7r,u,
+wbt,r0e,u,
+112b,pum,m,
+113a,pob,m,
+w1a,r6b,u,
+w36,rh5,u,
+116y,m5i,m,
+xv2,rkw,u,1
+y41,r6f,u,
+11ar,rsq,u,
+10ax,odm,u,
+11pn,p05,m,
+11k4,oq6,u,
+10ij,qtr,m,Masjid Jami' Sulthan Syarif Abdurrahman
+xv7,qic,u,
+xy8,qhp,s,Mushola At-Tarbawi
+114j,lw5,m,
+105s,rka,u,
+109m,r0l,u,Al-Badar
+zpz,raq,m,Masjid Al-Muhsinin Tambelan Sampit
+10jp,mh5,u,
+zd4,s0z,u,
+zsi,rmr,s,Surau Al-Ilham
+101c,rw6,u,
+z9y,rnt,u,
+ua8,pss,u,
+zd5,rjj,u,
+zhb,rk7,u,
+zg5,rh2,u,
+zlj,rgt,u,
+zk4,rcq,u,
+z8w,r97,u,
+z6w,rgk,u,
+zgt,qtr,u,
+xyi,no5,u,
+zdm,r48,u,
+10wc,mab,m,
+xcr,rvr,u,
+x10,sdz,u,
+yhp,s1a,u,
+ymk,rzp,u,
+z2a,s0f,m,Masjid Al-Huda
+z5e,rsu,u,
+ygo,se2,u,
+ylc,sai,u,
+z18,sc6,u,
+11um,rsu,u,
+11xy,o2b,m,Masjid Al-Murshalaat
+11s4,nvn,m,
+10au,s6b,u,
+1072,s7e,u,
+10i1,s96,u,
+10fs,rvf,u,
+10m1,rsg,m,Masjid Nurul Huda Tanjung Hilir
+1197,rb1,u,
+zwx,t20,m,Masjid Al-Furqan
+zxa,t2u,m,Tempat Wudhu Masjid Al-Furqan
+zxo,t8x,s,Mushola Babuljanah
+102p,n3k,u,
+10yz,mm7,m,
+11di,s39,u,
+11kr,rq2,m,
+zqr,rkn,u,
+12ao,qfe,s,Surau Nuruddin
+121d,qpp,s,Surau Trijaya
+xb9,nhg,u,
+122b,rfk,u,
+12c6,quc,u,
+11vb,qt5,u,
+zw5,sin,s,Surau Muhajirin
+zdp,pyb,u,Mujahiddin
+12hg,mal,m,Masjid Nurul Jannah Tps
+10pw,sxw,m,
+12cm,pso,m,Masjid Al Ihsan
+108u,nxn,u,At-Taqwa
+1122,qfg,s,Musholla Ferry Pasar Siantan
+spu,v5g,m,Masjid AL ISRA
+yn9,t2i,m,Masjid Annubuwah
+yi3,svy,m,Masjid Attaqwa
+ucj,wh1,u,
+v7b,xn9,u,
+uuy,ufh,m,
+10ek,qd5,u,
+pr2,u6a,m,
+qol,uvo,m,Masjid Istiqbal
+rzo,vc7,m,
+rki,vt5,s,Surau Al Musyawarah
+rm2,vn5,u,MASJID AWWALLUDIN
+rkf,vn5,m,
+wjh,myi,u,
+srf,vn9,m,

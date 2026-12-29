@@ -1,0 +1,76 @@
+s0,gtb,m,Masjid Al-Karomah
+4zv,7fi,u,
+4hp,7bb,u,
+4ew,79e,u,
+6ez,67d,m,Masjid Al-Jannah
+b54,kj3,m,Masjid Baitul Muttaqim
+g9,wqz,s,Musholla Nurul Huda
+r4,wq8,m,Masjid Jamie BAITUL MUTTAQIEN Pipisan
+1i,vco,m,Masjid Jami Al - Muttaqin
+1ga,nk2,m,Mesjid Al Mu Tadin
+1lx,nq9,m,Mesjid BTN
+28j,nap,u,Masjiid
+ege,3bj,u,Darussalam
+dwo,p77,m,
+1ys,lrq,m,
+cpe,olh,u,
+bf4,owp,m,
+dcx,ouf,m,Masjid Agung Indramayu
+bp2,rc7,m,
+bhq,rs4,m,
+b87,set,m,
+bey,s84,m,
+blx,rtj,m,
+bhp,ret,m,
+c4h,hiw,u,
+ben,hyr,u,
+bcx,j07,u,
+azi,tbi,m,Masjid Jami Baiturrohiem
+b7b,tgj,u,
+bix,t51,m,M.T Syarif Hidayatullah
+2lj,xqi,m,Masjid Al-Ikhlash
+b1n,8dj,m,
+bbh,8l0,m,
+d8k,6ld,m,
+dko,6ux,m,
+din,6rf,m,
+dm7,6ju,m,
+d8q,6gi,m,
+dfp,6or,m,
+dak,6jt,m,
+cua,6o7,m,
+ctz,6tj,m,
+crg,6vn,m,
+d85,68u,m,
+df6,65y,m,Al Furqon
+dn8,6cz,m,
+dl3,66q,m,
+dib,6bh,m,At- Taufiq
+dq3,5kn,m,
+cwj,689,m,
+85f,79d,m,
+6d6,mb9,m,
+diz,3so,m,
+dzw,3kv,m,
+dwp,4ed,m,
+d8g,nm,m,
+dsc,i3,m,
+4o7,25d,m,
+491,2rw,m,Masjid Jamie Hubaidillah
+2mn,xtl,m,Masjid Sirotol Mustaqim
+5yv,64f,m,
+6p3,530,m,
+2ws,eh8,u,
+76x,3wp,m,
+7gr,3hv,m,
+2fc,ct4,u,
+2fz,etm,m,
+1wj,dbg,m,
+28y,e5e,m,
+bsm,k1q,m,
+6t7,sh8,m,
+8yx,7z7,m,
+8tr,7ue,m,
+3g4,um8,m,Masjid Jami' Al-Mujahidin Segeran
+dr4,oy8,m,
+duf,otz,m,

@@ -1,0 +1,30 @@
+2xs,fhw,m,Çobankol kənd məscidi||Chobankol village mosque
+b2w,c4f,u,Car Kənd Məscidi
+1d5,inx,u,Camaat Məscidi \ Gözbarax
+3bi,kt7,u,Meşəli Məscidi
+26t,dpg,m,Qımır kənd məscidi||Gymir village mosque
+344,cw0,u,Bazar kənd məscidi
+41l,gjt,u,Ana Məscid
+5cd,g0z,u,Çəhrayı Məscid
+8yb,bv2,u,Cümə Məscidi
+az0,cjx,u,Cümə Məscidi \ Zilban
+9jw,cl0,u,Zəyəm Məscidi
+9wh,a1a,u,Kənd məscidi
+a67,aws,u,Zagatala Mərkəzi Məscidi
+9u2,bk8,u,Cümə məscidi Tala çay
+a8y,8do,u,Zəhmət Məscidi \ Qazangül
+f8i,6yd,u,Yaşıl Məscid \ Qəbizdərə
+97c,7j8,u,Cümə Məscidi \ Göyəm
+8j2,49b,u,İmam Hüseyn Məscidi \ Dardoqqaz
+93m,5lz,u,Yurd Məscidi \ Sumaylı
+e9u,5bl,u,Xanlıq Məscidi
+b3e,3g0,u,Nəzakət Məscidi
+bp5,69y,u,Məscid \ Mazıx
+ybd,3yt,m,
+vjt,a1t,u,
+ys0,368,u,
+znx,1z4,u,
+ztk,1tq,u,
+lrf,yop,u,
+fi9,11xj,u,
+a6o,axl,u,Zagatala İslam Universiteti

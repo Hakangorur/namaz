@@ -1,0 +1,23 @@
+5zn,cg0,m,مسجد الروحاء||Masjid Al-Rawha
+5nj,cn8,u,الروحاء
+h7p,gmw,m,مسجد مفرق حزرة
+y8o,zzm,u,
+b8,fk9,u,
+r6,fgi,u,
+vv,epv,u,
+1aw,fah,u,
+yxq,12d2,u,
+wd9,128m,u,
+yxd,11zk,u,
+zm4,1291,u,
+xrk,116v,u,
+v30,bxp,u,
+q9r,167,u,
+yg5,11rx,u,
+ylm,128a,u,
+wkw,12ho,m,مسجد الحجار||Masjid Al-Hajjar
+xpt,128o,m,مسجد الهداية||Masjid Al Hidayah
+u76,1272,u,
+u5r,12dx,u,
+10ah,11ry,u,
+iwd,gkn,u,

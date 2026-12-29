@@ -1,0 +1,26 @@
+14u,uw8,m,At Taubah
+fjf,hfb,m,masjid
+1195,128n,s,Langgar Darul Muttaqin
+1174,11tn,s,Langgar Baitus Salam
+10i2,emb,m,Masjid Agung Al-Jabir
+33i,rfa,u,
+2r4,w4f,u,
+1o7,v49,u,
+1kg,v4p,u,
+1el,upy,u,
+1c8,vsy,u,
+18j,x1g,u,
+2gq,x38,u,
+2vd,vt0,u,
+3n0,x75,u,
+7kp,srw,u,
+4mx,scb,u,
+11qp,124a,s,Langgar Al Ihsan
+11cf,120e,m,Masjid Nurul Hikmah
+10u5,11l8,s,Langgar Al-Ikhlas
+126n,128n,m,Masjid Nurul Islam Mantangai
+11z6,128e,s,Langgar Fathurrahmah
+4mz,yb1,u,
+6t4,11r4,u,
+4y1,zh4,u,
+id2,lrg,m,Mesjid

@@ -1,0 +1,18 @@
+87t,qng,m,Bilal Masjid
+7ws,qji,m,Jamia Masjid
+7mk,qc4,m,مسجد اقصی
+7ar,qwf,u,مرکز ابو ہریرہ
+7gj,qwt,m,مسجد
+7h4,qld,m,مسجد
+7gz,qg7,m,مسجد
+7gp,q60,m,مسجد
+7jd,pvt,m,مسجد
+51d,p4z,u,
+7ob,ydu,m,جامع مسجد|مسجد جامع|Jamia Masjid
+zm,wsf,m,جامع مسجد|مسجد جامع|Jamia Masjid
+7re,q70,m,جامعہ مسجد غلہ منڈی
+7ti,q1c,u,مدرسہ
+848,q8g,m,جامعہ مسجد اقصی گلاب
+f34,40n,m,جامع مسجد|مسجد جامع|Jamia Masjid
+et4,43a,u,Eidgah
+mv1,rnt,m,مسجد جامع||Jamia Masjid

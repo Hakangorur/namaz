@@ -1,0 +1,6 @@
+tg2,111u,m,Masjid Al Huda|مسجد الهدى
+t21,11nu,m,Masjid Buhari Muslim
+t02,12dj,m,Mesjid Al Furqan|مسجد الفرقان
+tjm,10nu,s,Musholla SPBU Pertamina Soguo 7495709
+s1n,10dd,m,Masjid Nurul Iman Jalan Trans Sulawesi
+s7o,10v2,m,Masjid Salongo Timur

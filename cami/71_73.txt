@@ -1,0 +1,129 @@
+wli,9h3,m,مسجد مصعب بن عمير||Musab Ibn Umair Mosque
+xat,9cu,m,جامع شعيب||Shuaib Mosque
+x9r,ag5,m,مسجد الصليبة||Al-Saliba Mosque
+x35,als,m,مسجد عقبة ابن نافع||Mosque of Uqba ibn Nafi
+x1n,9wv,m,مسجد الفلاح||Al-Falah Mosque
+wp8,9xc,m,مسجد أبي ذر الغفاري||Sahaabi Abi Zar Ghaffari
+wfb,9or,m,عبد الله أبن عباس||Abdullah ibn Abbas Mosque
+xh3,ab4,m,مسجد النور||Al Noor Mosque
+t1o,ac1,m,مسجد الحسين||Al-Hussein Mosque
+sw8,a5e,m,مسجد المسطومة الكبير||Al-Mastouma Grand Mosque
+zbe,gbh,m,جامع الحسين||Al-Hussein Mosque
+s7p,mz9,m,جامع الإيمان
+s0s,mmq,m,جامع الهدى
+sde,miv,m,جامع أبو بكر الصديق
+s8l,nih,m,الجامع الكبير
+say,nku,m,جامع الزاوية
+spq,nm8,m,جامع الروضة
+s9l,o7d,m,جامع الصافي
+s03,nl0,m,جامع بلال
+rlh,nk8,m,جامع عائشة
+rpm,nwl,m,جامع المجاهدين
+rqe,n9h,m,جامع التوحيد
+srj,o9b,m,جامع الرحمن
+sb5,oxv,m,جامع عباد الرحمن
+z6h,gh6,m,الجامع الكبير في بينش||The Great Mosque of Binnish
+z9o,gk6,m,مسجد الشيخ شعيب||Sheikh Shuaib Mosque
+zg6,gnj,m,جامع التوحيد||Tawhid Mosque
+zcq,goy,m,مسجد باتال||Battal Mosque
+z03,gds,m,جامع الهداية||Al-Hidayah Mosque
+z4s,gp5,m,جامع الشيخ إبراهيم||Sheikh Ibrahim Mosque
+z5y,gmn,m,مسجد الايمان||Al-Iman Mosque
+zlh,fzj,m,مسجد خديجه بنت خويلد||Khadija bint Khuwaylid Mosque
+z0d,fut,m,جامع الإحسان||Al-Ihsan Mosque
+yuv,h1q,m,مسجد الرحمن||Al-Rahman Mosque
+yyu,gjr,m,مسجد الشيخ علي||Sheikh Ali Mosque
+z4t,g1h,m,جامع الروضة||Al-Rawda Mosque
+yym,g6y,m,جامع عمر بن الخطاب||Omar Ibn Al-Khattab Mosque
+y0k,9ju,m,مسجد الفتح
+xxf,ai6,m,مسجد عثمان بن عفان
+8qt,4s8,u,
+94o,40p,m,مسجد جوني
+gm8,1uu,u,
+ef7,3b1,u,
+h23,48k,u,
+3kf,3fp,u,
+31x,vfu,u,
+xc9,a9e,m,جامع الأقرعي||Al-Aqra'i Mosque
+xbk,a7g,m,جامع الشيخ برغل||Sheikh Burghul Mosque
+nx3,89y,m,جامع عثمان بن عفان
+v9g,hdp,m,جامع الكبير سرمين||The Great Mosque of Sarmin
+x6c,9j4,m,جامع بلال بن رباح||Bilal Ibn Rabah Mosque
+xia,9lu,m,
+wb7,a2p,m,
+xv7,9re,m,مسجد الأمة||Mosque Ummah
+wyl,9a0,m,جامع عبيدة بن أبي الجراح|مسجد أبي عبيدة بن الجراح|Mosque of Ubaidah ibn Abi al-Jarrah
+xss,axm,m,مسجد زيد بن حارثة||Zaid bin Haritha Mosque
+x9r,ag6,m,
+wza,a5k,m,مسجد عمر بن عبد العزيز||Umar ibn Abd al-Aziz Mosque
+x1n,9ww,m,
+xna,b4a,m,مسجد عائشه بنت الصديق||Aisha Bint Al-Siddiq Mosque
+bki,dqn,u,
+bjz,dqi,m,
+bjz,dqo,m,
+bk0,dqu,m,
+bjt,dqi,m,
+bjv,dqn,m,
+bjv,dqu,m,
+v9g,hdo,u,
+y0k,9jv,u,
+xam,9cn,m,
+z6i,gh8,m,
+z9q,gk6,u,
+zg6,gnk,u,
+zcs,gp3,u,
+z07,gdy,u,
+z4u,gp5,u,
+z5y,gmr,u,
+zlh,fzk,u,
+yyu,gjt,u,
+yyj,g70,u,
+zbf,gbi,u,
+xc8,a9j,m,
+xxd,ai7,u,
+sw9,a5g,u,
+v2s,8hl,u,
+o0k,838,m,جامع سالم
+s40,5gt,u,
+tro,dng,u,
+x8u,b3b,m,جامع المصطفى||Al-Mustafa Mosque
+wuc,ank,m,حي الشيخ ثلث||Sheikh Thulth Mosque
+x9l,ad4,m,مسجد الحمصي||Al-Homsi Mosque
+ws2,b3l,m,مسجد البركات||Al Barakat Mosque
+x7z,amg,m,مسجد ادلب الكبير||The Great Idlib Mosque
+xg3,aij,m,جامع الساحة||Al-Saha Mosque
+xdm,afz,m,جامع العمري||Al-Omari Mosque
+xaw,9s1,m,جامع الفرقان||Al Fourkan Mosque
+xar,9cu,m,جامع شعيب||Shuaib Mosque
+wso,9jo,m,مسجد سعد بن أبي وقاص||Saad bin Abi Waqas mosque
+wgr,9we,m,مسجد الأبرار||Al-Abrar Mosque
+wad,an2,m,مسجد الرحمن||Al-Rahman Mosque
+wef,aey,m,مسجد التوحيد||Al-Tawhid Mosque
+wq4,a81,m,مسجد الروضة||Al-Rawda Mosque
+wpa,9xg,m,مسجد أبي ذر الغفاري||Sahaabi Abi Zar Ghaffari
+10pe,8uc,u,
+10kq,50n,u,
+10zn,6j4,u,
+tmu,dmu,u,
+10af,45m,u,
+t96,8lr,u,
+sds,9zu,u,
+na9,hz8,u,
+11xp,drc,u,
+ttc,ykx,m,appears to be masjid
+o7z,89e,m,الجامع الغربي
+o5y,81m,m,جامع بلال بن رباح
+cb5,eq6,u,
+xr6,a1k,m,جامع الحسين||Mosque of Hussein
+byv,ee5,u,
+wc6,9tr,m,مسجد السلام||Al-Salam Mosque
+b6m,ij0,u,
+amf,igq,u,
+ast,imp,u,
+mfi,56o,u,
+112w,fgg,m,جامع أبو حفص
+11bo,fxy,m,المسجد الأموي
+w8r,10v3,m,
+tbp,y6o,u,
+wiu,a3e,m,جامع الحياة||HAYAT The Mosque of Life
+h4o,4ls,m,

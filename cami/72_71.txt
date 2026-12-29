@@ -1,0 +1,17 @@
+r0q,t4f,m,Haymaseki Mahallesi Yeni Camii
+r5u,rd4,m,Maraşlar Camii
+rud,si5,m,Haymaseki Mahallesi Camii
+v2p,zdt,m,Beyköy Mahallesi Camii
+9wk,xx4,m,Kapısuyu mah cami
+vd9,tda,m,
+j10,10hs,m,Ceylandere Mahallesi Camii
+r8f,pmr,m,Karaçay Camii
+swd,t67,m,Avcılarsuyu Mahallesi Camii
+sk6,vqb,m,Höyük Mahallesi Camii
+rva,poi,m,Hacı Remzi Güngör Camii
+6hc,10xx,m,Samandağ Merkez Camii|جامع السويدية المركزي
+6k9,1134,m,Terzi Mehmet Camii|جامع السويدية
+u8n,w9m,m,Gözcüler Mahallesi Camii
+mkc,m67,m,Kale Mahallesi Camii
+h1s,ytu,m,Büyükoba Mahallesi Camii
+u94,v9f,m,Arpaçiftlik Mahalelsi Camii

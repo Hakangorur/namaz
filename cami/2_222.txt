@@ -1,0 +1,15 @@
+cgk,zwq,s,Surau Al-Musafirin
+d0m,109l,m,Mosque PGA
+n6s,tuw,m,Masjid Salatur Rahman
+jav,y28,s,Surau Wahdah Al Ummah
+ewq,zw0,s,Surau Darul Hassanah
+zoi,10zc,m,Masjid Darul Syifa'
+gwq,znd,m,Masjid Darul Syakirin
+xcz,zqn,s,Surau Darul Iman
+g6m,10wi,m,Masjid Al-Amin
+hwf,zfl,s,Surau Darul Solehi (P.D.R.M.)
+gj1,zrv,s,Surau An Nur
+il6,zg9,m,Masjid Besar Sri Aman
+i6g,10ae,s,Surau Hayatul Islam
+g6v,10we,u,
+rct,d7c,m,Masjid Al-Hana

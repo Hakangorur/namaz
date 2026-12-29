@@ -1,0 +1,39 @@
+rdi,irk,m,مسجد يونس السمالوسى||Masjed Yunis AL Smalosy
+r73,iov,m,مسجد الفتح||Al Fath Mosque
+rek,ibi,m,El-Tana'eem New Mosque|مسجد التنعيم الجديد
+rmq,j98,m,مسجد الإخلاص|مسجد الاخلاص|El Ekhlas Mosque
+rds,j7k,m,مسجد الأفراد|مسجد الافراد|Al Afrad Mosque
+reg,lcr,m,Alwahed Alahad Mosque|مسجد الواحد الاحد|Alwahed Alahad mosque
+r8o,l8k,m,Mosque caliphs Alracedan|مسجد الخلفاء الراشيدين|El kholafaa El Rashedeen Mosque
+rk2,khw,m,مسجد المروة|مسجد المروه|Al Marwa Mosque
+te6,5p6,m,مسجد النور
+q0s,q1m,u,
+rji,ohl,u,
+s1r,av0,u,
+rcy,im5,m,المسجد الكبير - جامع الملك||Al Masjed Al Kaber
+ra2,joc,m,مسجد الغفران||Al Ghofran Mosque
+re1,kvu,m,Habib Rahman Mosque|مسجد حبيب الرحمن
+rgi,kmz,m,مسجد قباء||Qubaa Mosque
+rda,kej,m,Fajr Al Islam Mosque|مسجد فجر الاسلام|The Dawn of Islam Mosque
+rf5,lqu,m,Kawthar Mosque|مسجد الكوثر
+si7,d5r,m,Porto Matrouh Mosque|مسجد بورتو مطروح
+rtf,d3r,m,مسجد الخلفاء الراشدين||El Kholafaa El Rashden Mosque
+sjw,76c,m,مسجد عقبة
+rvy,92d,m,مسجد فاطمة الزهراء
+sgw,7v3,m,مسجد عقبة2
+s9u,8bo,m,مسجد على بن سلطان العلي الأزهري
+pua,91i,u,
+s1y,a4e,m,مسجد التوحيد
+rg9,icl,m,مسجد التنعيم||Masjed Al Taneem
+rgj,hsn,u,
+rkr,hkp,u,
+udg,3c5,u,
+uea,3nd,u,
+p81,kks,u,
+qi4,ine,u,
+qe7,ifd,u,
+q87,hu8,m,مسجد الانصاري
+qhy,gyw,m,Hassan Allam Mosque|مسجد عمر بن عبدالعزيز
+sr1,c1b,u,
+rqh,m88,u,
+t0t,5qu,m,مسجد النور

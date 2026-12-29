@@ -1,0 +1,10 @@
+2el,huw,m,KATTA MASJID jom`e masjidi||Cathedral Mosque KATTA MASJID
+3nu,4kv,m,BESHGUMBAZ jom`e masjidi||Cathedral Mosque BESHGUMBAZ
+3cd,gox,m,ABDURAHMON HALIFA jom`e masjidi||Cathedral Mosque ABDURAHMAN KHALIFA
+224,6dn,m,CHORGUMBAZ jom`e masjidi||Cathedral Mosque CHORGUMBAZ
+74x,8uk,m,OQTEPA jom`e masjidi||Cathedral Mosque AKTEPA
+2r1,flh,m,ALLAYOR ESHON jom`e masjidi||Cathedral Mosque ALLAYAR EASHON
+f0k,ikc,m,QORABAYIR jom`e masjidi||Cathedral Mosque KHORABAYIR
+3xl,7id,m,G'OYIB OTA jom`e masjidi||Cathedral Mosque GOYIB ATA
+qoo,gyx,m,JARQUM jom`e masjidi||Cathedral Mosque JARKHUM
+drr,xfd,m,RAXIMSO'FI jom`e masjidi||Cathedral Mosque RAKHIMSUFI

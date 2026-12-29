@@ -1,0 +1,67 @@
+4gl,f1p,u,
+3us,a11,u,
+39n,dib,u,
+3wu,dhh,m,Mosquée Mohammad Elbachir Elibrahimi
+l9h,w6p,m,Mosquée El Falah
+lj7,w37,u,Hosein Ibn Ali
+4b5,dwr,m,مسجد التوبة||Masdjid at-Tawba
+4ih,dyd,u,
+es8,e9h,m,Mosquée Othman Ibn Affan|مسجد عثمان ابن عفان
+2x1,77j,m,Mosquée Cheikh Amar Abbas|مسجد الشيخ المجاهد عمار عباس
+rly,6r,m,Mosquée Essahaba
+48u,6dw,u,
+cer,obi,u,
+4cx,dnn,u,Première Rencontre
+f1n,em4,m,مسجد أبي بكر الصديق سريانة
+2rv,exw,m,مسجد الأنوار
+4tp,ekw,m,
+40o,cy3,m,Mosquée Ennour|مسجد النور
+4xk,f6l,m,
+3z8,c3z,u,
+4d7,neg,m,Mosquée Omar Ibn Al Khattab|مسجد عمر بن الخطاب
+2k5,ey9,m,مسجد أبي هريرة
+2xr,fgn,m,مسجد معاذ بن جبل
+900,ix1,m,مسجد أبي ذر الغفاري
+3j0,cvn,m,Grande mosquée 1er-Novembre-1954|المسجد الكبير 1 نوفمبر 1954|1st November 1954 Big Mosque
+3fi,d2o,m,مسجد حي النصر
+2a2,80w,m,مسجد الصابرين
+2x6,77b,m,مسجد العلامة الشيخ عمار عباس
+43b,b5k,u,omer ben abd alaziz
+ivj,dev,u,
+fgo,eos,u,
+nxk,ab4,m,Mosquée Khaled Ibn Walid
+r6l,ckk,m,مسجد أنس ابن مالك
+3ha,c3e,m,مسجد الأرقم
+3sw,daf,u,
+31s,bvo,u,
+2h1,c5o,u,
+2kg,d01,u,
+2vw,cz7,m,مسجد علي بن أبي طالب
+2uk,dbd,u,
+3j2,ema,m,مسجد العربي التبسي
+3fm,ec2,u,
+2kj,eym,m,|مسجد أبي هريرة|Abi Huraira Mosque
+2q4,dv8,u,بلال بن رباح
+3he,f61,m,Mosquée Athman ben Afane|مسجد عثمان بن عفان|Athmane ben Afane Mosque
+3z2,dod,m,Mosquée El Atik|المسجد العتيق
+3au,drv,u,Mosuée Abou Bakr Assediq
+331,e5j,u,
+48n,dfs,m,Mosquée Errahmane|مسجد الرحمان
+1j6,gdq,u,
+1wy,fks,m,مسجد الأنصار
+51e,ers,m,Mosquée Othman Ben Afane
+4l4,dx2,m,مسجد جعفر بن أبي طالب
+1lj,t6q,m,مسجد علي إبن أبي طالب
+4us,bpd,u,
+me,68f,m,مسجد الفرقان
+89g,hq2,u,
+ufc,miq,m,Mosquée Larbi Tebessi
+5ex,b4s,u,
+5c4,bne,m,مسجد ابي ذر الغفاري
+9l2,sob,u,
+317,eph,m,Hasan El Banaa
+ajg,226,u,
+dp6,1145,m,Mosquée El Rahmane
+3t4,dpb,m,Mosquée Oussama Ibn Ziad|مسجد أسامة إبن زياد
+2hy,e8t,m,مسجد السلام
+2zr,dhk,m,Mosquée Oqba Ibn Nafiî|مسجد عقبة بن نافع

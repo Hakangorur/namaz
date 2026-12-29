@@ -1,0 +1,26 @@
+tag,8v,m,جامع الامام موسى الكاظم||Al-Imam Musa Al-Kazm Mosque
+rba,9c,m,جامع السلمان||Al-Salman Mosque
+nmu,fi,m,جامع الفرج||Al-Faraj Mosque
+obh,xb,m,جامع الامين||Al-Amin Mosque
+ndh,1nw,m,جامع ابي القاسم محمد||Aba Al-Qasm Mosque
+pha,1ve,m,جامع سيد عبد الهادي||Sayd Abul Al-Hadi Mosque
+p3w,1j1,m,جامع اهل البيت||Alh Al-Bait Mosque
+t3w,174,m,جامع سيد الشهداء||Sayd Al-Shuhada Mosque
+nc9,ng,u,الصفاء||Al Safaa
+t9b,fvg,m,جامع الإمام علي عليه السلام
+t39,g4k,m,جامع قائم آل محمد
+oxl,1ag,m,جامع النقيب أحمد جميل
+skk,ys,m,جامع العلوي
+u59,1xo,m,جامع الائمه المعصومين
+wgp,25n,u,
+u8v,wo,m,جامع الرشاد
+tmv,2r0,m,مسجد الامام الرضا
+udv,2dj,m,جامع الإمام المهدي
+w8p,28s,m,جامع الامام علي
+u4a,1xo,u,
+7l7,6ag,m,مرقد ألصحابي سلمان المحمدي||Mosque of Salman Al-Muhammadi
+104d,48a,m,جامع السيدة زينب
+smp,1j1,m,جامع العبيدي
+r3w,hs,m,جامع الزهراء الكبير
+mld,ii,u,حسينية ولي العصر
+t9p,2of,m,جامع الرسول الاعظم

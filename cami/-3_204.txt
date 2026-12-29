@@ -1,0 +1,102 @@
+17v,8k8,m,Masjid Al-Mujjahirin
+11f,7q8,s,Mushola Nurul Ikhlas
+16m,80a,m,Masjid Nurul Falah
+j07,7t1,u,MASJID AL-HIDAYAH
+idq,7j2,s,MUSHOLA AL HUDA
+huw,7au,u,MASJID NURUL IMAN
+irk,64d,s,MUSHOLA
+e6m,8cy,u,Al - Muchlisin
+e33,86j,u,Nurul Fallah
+5qj,zy,u,
+2be,a4j,m,Al-Mukarrom
+a4t,ogm,m,Al-Mujahiddin
+wl,8pd,u,
+6q6,o3k,m,Masjid Nurul Ikhwan
+gsp,klu,m,Masjid At-Taqwa
+idn,63h,m,Masjid Al-Ikhlas
+1h,b0u,s,Langgar Nurul Ikhsan
+eyq,lnc,m,
+eld,81l,u,
+ecy,7xb,m,
+18p,93y,m,Masjid Istiqomah
+e4z,7pl,s,LANGGAR
+ee3,8gs,u,
+esm,86t,m,
+edf,7xr,u,Al-Huda
+dro,8pr,m,
+eky,7uk,u,Al Islah
+ean,8rv,m,
+f3j,8hb,u,
+ihh,4q4,u,MASJID AT TAQWA
+i8a,4md,m,
+j2k,2dj,m,Masjid Baitul Jalal
+fn,98r,u,Muhammadiyah
+z7,97r,u,
+13k,9ho,u,
+1xh,9d2,u,
+1lm,91f,u,
+x1,8bf,m,Masjid Jihad
+ys,6t5,u,
+2sp,9to,m,Al-Hijrah
+v1,7wh,m,Masjid Mujahidin
+wt,79u,m,
+9e,5e8,m,
+e8x,fkf,u,At taqwa
+c4,8td,u,
+6y,930,m,
+kb,9d4,m,
+6n,8mq,u,
+f3,7yg,u,
+eft,79u,u,Al- Falah
+ex9,6l2,u,Nurul Iman
+psr,5bv,m,
+5rl,3vx,u,
+4aq,68t,u,
+20i,8z3,u,
+sj,a4p,m,Nurul Iman
+fc5,9in,s,Musholla
+h9y,7al,s,Musholla
+ega,8lv,s,Mushola
+bc6,6xf,m,
+a1i,37v,u,Nurul Huda
+9p5,2lp,u,Nurul Yakin
+9xy,3di,s,Musholla
+9ti,2h6,s,Musholla
+fxd,eqk,s,Musholla
+fiq,eee,s,Musholla
+3iy,9t2,u,BAITURAHMAN
+2zj,gkx,u,AT - Taqwa
+3t6,9x2,u,
+di,5ke,m,Mushala Arraudhoh
+7vr,4vz,m,
+no,60c,u,
+2o,7qp,m,Baitul Mutaqin
+1br,8f2,u,As Salam
+1gp,z3g,m,Masjid Nurul Ikhlas
+3de,a3u,s,Musholla
+no,8i9,m,Masjid Al Kautsar
+5z,kc6,m,AL - Falah
+1f1,8uf,m,Masjid Jami
+k9,8lg,s,Musholla
+17l,9ag,u,
+1hg,8nw,m,Nurul Huda
+50c,8wq,u,
+4ve,8d0,m,Masjid Attaqwa
+57n,8li,s,Musholah
+55k,8ex,s,Mushola
+2ej,9bi,u,
+27i,99r,u,
+2c9,rvf,m,Masjid KH Zahruddin Usman
+qt,y61,m,Masjid Jami' Assa'adah
+7q,8d6,m,
+2if,xtd,m,Masjid Al-Ittihad
+2dg,teo,m,Masjid Al-Hidayah
+5zz,wic,m,
+p4h,usk,m,
+osr,uwk,m,Masjid As-Sholihin
+ny,92w,m,Masjid Al-Jumhuriah
+rm,924,u,Damkar
+r60,3ml,m,Masjid Al-Abror An-Nizomiyah
+pvu,s9,m,Masjid Al-Mufakat
+5ks,2s9,m,Masjid Al-Hikmah
+5fc,42q,m,Mushalla Raudhatul Ulum

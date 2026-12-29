@@ -1,0 +1,38 @@
+ceq,1221,u,
+bqa,129p,u,
+c2k,1232,m,مسجد زيد بن ثابت
+cq5,129v,m,مسجد النواورة|مسجد الشيخ موفق عمر بن مصطفى
+dpv,12b6,m,مسجد نوح
+bpr,11ln,m,مسجد عباد الرحمان
+bzs,112o,m,مسجد خديجة أم المؤمنين
+btk,11vy,m,مسجد إبراهيم الخليل
+c3v,11qh,m,مسجد الرحمان
+a6s,149,m,مسجد خالد بن الوليد||Khalid Ben Walid mosque
+aun,1q5,m,مسجد سهيل بن عمر||Sohail ben Amer Mosque
+9z6,12t,m,المسجد العتيق||Atiq Mosque
+brp,2h4,m,مسجد الحسن ابن علي||Hassan ben Ali mosque
+rcy,hvx,u,
+rn1,h1c,m,مسجد التقوى
+r2w,h0y,m,مسجد حمزة ابن عبد المطلب عين الابل
+r7h,hf2,m,مسجد حمزة بن عبد المطلب
+ww6,p7p,u,
+ag4,1lp,m,مسجد الرحمن
+dij,zn9,m,مسجد محمد بن مسلمة
+a7c,13e,u,
+bla,10zy,u,
+c6s,12h6,m,مسجد الحاج أحمد بن دحمان
+syf,at2,m,
+sx0,aio,m,
+s05,hi4,u,
+rna,h12,u,
+rt4,ftj,u,
+raf,heh,m,مسجد العتيق
+d30,12ah,m,|مسجد الامام ورش
+aul,1q6,m,
+brp,2h5,u,
+bjm,11x9,m,مسجد الإمام مالك
+bu0,10jf,m,
+u4w,irz,u,
+fph,jj1,u,
+iov,883,m,مسجد عثمان بن عفان
+zuu,hxo,m,

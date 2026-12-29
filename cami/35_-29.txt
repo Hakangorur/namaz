@@ -1,0 +1,22 @@
+7ae,41d,m,Mosquée Tali المسجد التلي|المسجد التلي
+73p,460,m,Mosquée Ahmedou مسجد أحمدّو|مسجد أحمدّو
+o7i,nts,m,|انفن ضريح الشريف محمد الحافظ|Unani
+o7m,nut,u,||Unufani charif muhamad hafiz
+6wz,465,m,Mosquée Ehel Tah مسجد أهل طه|مسجد أهل طه
+73l,46n,m,
+73o,45z,m,
+701,3po,m,Mosquée Ehel Cheikh Sidi مسجد أهل الشيخ سيدي|مسجد أهل الشيخ سيدي
+70w,3wn,m,
+6oe,3gk,u,
+729,3wt,m,Vieille Mosquée d'Elb Adress جامع العتيق|جامع العتيق
+76e,3wf,u,
+c69,k9f,u,
+6xu,4ct,m,Mosquée Ehel Mohamed مسجد أهل محمد عالي|مسجد أهل محمد عالي
+7af,41d,u,
+6qo,45a,m,
+6u4,3uz,m,Mosquée Ehel Obno مسجد ومحظرة أهل أبنو|مسجد ومحظرة أهل أبنو
+k62,xaz,u,
+6oj,3vm,m,Mosquée et Mahzerth tribal المسجد القبلي ومحظرته|المسجد القبلي ومحظرته
+6t4,3gt,u,
+6qz,45h,m,Mosquée El-Aziz|مسجد الشرقي
+71b,3wi,m,Mosquée Al-Tawbah|مسجد الجامع

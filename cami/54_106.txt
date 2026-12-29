@@ -1,0 +1,44 @@
+glq,2zb,u,
+fwi,39h,u,
+foi,37p,m,مسجد جامع اهل سنت
+9eo,oeg,u,
+qcy,cjg,m,مسجد امام محمد باقر علیه السلام
+q8h,es4,m,مسجد کوشک
+pu7,eok,u,
+psd,fcc,m,مسجد
+oh6,jme,u,
+qr6,eah,u,حسینیه صاحب الزمان خطیمی
+qqp,e98,m,مسجد صاحب الزمان خطیمی
+r16,d2c,m,مسجد کهوردان
+plh,f6m,u,رسول اعظم
+ewh,4k1,u,
+fxy,2jc,u,
+fze,2f2,u,
+fod,44k,u,
+fso,4aw,u,
+qs2,e12,m,مسجد
+ql2,d6m,u,باقر العلوم
+qxo,c6t,u,حضرت علی ابن ابی طالب
+9xl,4e,u,
+sed,f03,u,
+pe3,ecq,u,مصلی نماز جمعه
+e4w,3m2,m,
+put,dmo,m,مسجد امام جعفر صادق(ع)
+peq,eds,m,ساختمان مسجد جامع شهر لامرد
+hrn,2jl,u,
+qqo,e98,m,
+z32,83h,m,
+z36,83m,m,مسجد صاحب‌الزمان خالده
+z3p,8mf,m,مسجد محمد رسول الله
+ycy,ah2,m,
+ycz,ah4,m,مسجد امام حسین
+ytt,aky,m,
+ytu,al6,m,مسجد علی ابن ابیطالب
+ymd,aml,m,
+ymk,amh,m,مسجد چمکران چاه شرف
+xzj,vui,m,
+xw7,w9y,m,
+v9n,11lw,u,
+v9p,11lq,m,
+mqx,n6z,m,مسجد امام علی
+gft,3oh,u,

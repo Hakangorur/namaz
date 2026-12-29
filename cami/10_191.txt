@@ -1,0 +1,112 @@
+s48,zf5,m,Masjid Muhammadiah
+v07,vk1,m,Mesjid
+t5z,xhe,m,mesjid
+s93,x8r,u,menasah kp barat
+t36,yc9,u,menasah jl.baru pulo pisang
+jke,yaj,u,Meunasah, Gp. Mns Blang Sakti
+oef,zhn,m,Mosque Caleu
+old,10cs,m,Mosque Rumpong Abu Di Pasi
+lmt,up0,m,Menasah Lala
+rqj,ql5,u,
+tjh,snm,u,
+trb,sz3,m,
+ktx,vxr,m,Masjid
+mpv,10s5,m,Masjid
+n04,11em,m,Masjid
+mpx,10mn,m,Masjid
+mqv,10m9,m,Masjid
+lbh,zvm,s,Musholla
+lxj,z2j,m,Tempat Umum
+lvx,z7a,u,
+raj,wrx,u,
+rb4,ws8,u,
+ixz,wp1,m,Masjid
+k5u,xk1,m,Masjid
+ofq,z08,u,
+om0,wpv,u,
+q1k,vye,u,
+rog,127z,m,Masjid Al-Jihad Peukan
+j73,vfs,u,
+j7e,vny,u,
+lms,up3,u,
+kgb,wnw,m,Masjid
+ldj,xbv,s,Musholla
+izl,xm3,m,Masjid
+hwu,vwj,m,Masjid
+pmc,129x,m,Masjid
+rcn,10rg,m,Masjid Menasah Paleu
+h9p,tyo,u,
+hwk,toy,u,
+hpm,taz,u,
+io8,www,s,Mushola
+wqe,vta,u,
+akr,tle,u,
+ipx,x9j,m,Masjid
+r09,qyy,u,
+kqc,z2q,m,Masjid Nurul Ishlah
+ilf,vng,m,Masjid
+ihl,wsv,m,Masjid
+ij8,w95,m,Masjid
+ip3,wij,m,Masjid
+io8,wof,m,Masjid
+jlm,w7s,m,Masjid
+l9w,11ah,m,Masjid
+lc6,107v,m,Masjid
+kpg,zqn,m,Masjid
+kmh,101d,m,Masjid
+jds,y2v,m,Masjid
+m46,zmg,m,Masjid
+mw7,zxt,m,Masjid
+k5q,117o,m,Masjid
+l36,xp0,m,Masjid
+ley,yhn,m,Masjid
+qth,34p,m,
+qx6,35m,m,
+s35,60n,u,
+rnm,625,u,
+rng,624,m,
+riq,63m,u,
+nn4,y9z,m,
+ni1,y9i,m,
+n9b,yza,m,
+fny,ubp,m,
+tf2,zbv,m,Masjid Al-Falah
+tnb,ze6,u,
+udj,ypb,u,
+tka,zlc,u,
+n7o,7tq,m,Masjid al-Munawarah
+s6w,92g,m,
+pvr,rrt,u,
+z6j,p4e,u,
+lqi,10tn,m,Masjid Abu Daud Beureu'eh
+lji,10ya,m,Masjid
+rb3,11vy,m,Masjid
+rbr,10tw,m,Masjid baiturahman
+r93,10wo,u,Gampong Lambideng Desa Cot Mesjit
+ww6,w14,u,
+wgt,wh5,u,
+l5n,10ym,m,Masjid
+l88,115v,m,Masjid
+ld3,10zt,m,Masjid
+xea,ugb,m,
+qsc,11un,m,Masjid
+qw8,12cb,m,Masjid Menasah Paleu
+h4m,v8j,m,Masjid
+qan,1021,m,Mesjid Darul Huda Bambi
+lgn,wss,m,Masjid
+vq8,ubw,m,
+vlq,ugc,m,Masjid Besar Syuhada
+m5o,11tx,u,
+lj2,120b,u,
+lta,12fw,u,
+qs8,zxu,u,
+nly,115y,u,
+ncb,11jm,u,
+sjm,z9n,u,
+kc6,10kj,m,Masjid
+jw2,11c6,u,
+wsk,pls,u,
+imm,y3e,m,Masjid
+jj5,y9w,u,Meunasah, Gp. Mns Blang Sakti
+j5h,zl0,m,Masjid
+ox3,x7f,u,

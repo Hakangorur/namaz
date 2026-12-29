@@ -1,0 +1,145 @@
+caa,cwx,m,Fatima Masjid
+10q8,rgh,u,Noorani
+10p9,rc9,u,Markazi
+10l5,qx1,m,جامع
+10ow,qz3,u,گلزار مدینہ غربی
+10k7,rjk,u,Khalid
+10hy,rxj,u,آلیوالی
+y6s,8uw,m,madinah masjid
+c24,db0,m,Jamia Masjid Siddiqiya Minaar Wali
+pmh,r52,u,
+ptd,qy7,u,
+pvq,qwq,m,جامعہ مدینہ||Jamia Madina
+ps8,rej,m,جامعہ وہاب||Jamia Wahab
+pqs,rck,u,گلزارِ حنفیہ||Gulzar-e-Hanfia
+poh,rz4,m,جامعہ اسلام||Jamia Islam
+pku,rg7,m,مکرم مسجد||Mukarram Masjid
+p4f,pnv,u,Jamia Aqsa
+piw,rb2,m,جامعہ بلال||Jamia Bilal
+pf6,r66,m,جامعہ فاروقیہ||Jamia Farooqia
+pcq,rh0,u,
+pmo,r0i,u,
+plg,r29,u,
+pf9,rti,u,
+phj,rqg,u,
+pfh,s72,m,جامعہ صلى الله عليه وسلم||Jamia صلى الله عليه وسلم
+puw,red,u,
+p0m,rc0,u,
+oxh,qxv,u,جامح عمر||Jama Umar
+iqu,kac,u,
+iol,kek,u,
+jis,kuv,u,
+ozy,r4p,u,
+p3c,qvw,u,
+p6d,qwz,u,
+pe3,sm5,u,
+q2v,rzr,u,جامح الفضل||Jamia Al Fazal
+pya,s3t,m,جامعہ انورِ مصطفیٰ||Jamia Anwar-e-Mustafa
+pkb,r4p,m,جامعہ محمدیہ||Jamia Muhamdia
+pke,pqn,u,
+hcq,usv,u,
+pw8,pze,m,جامع بلال||Jama Bilal
+okp,pye,u,
+m7f,rh8,u,
+m8s,rg8,u,
+pb4,pfu,u,
+p50,spw,u,
+4hu,fwr,u,
+9xv,fyp,m,اکبر مسجد||Akbar Masjid
+a1d,g8r,m,Madina-Tul-Bashir Mosque
+795,e67,m,جامع مسجد|مسجد جامع|Jamia Masjid
+nme,be0,m,Peer Abdullah Shah Masjid
+ni5,bda,m,Bohr Wali Masjid
+bf6,eqy,u,
+lbe,utm,u,
+thz,wv3,m,Jamia Masjid Misbah ul Quran
+tj9,wse,u,Masji Ahal-Hadees
+tjw,wot,m,Sadaq Masjid
+q2n,qlu,u,
+fp1,f01,u,
+tei,jiv,m,Jamia Masjid Mohamdia
+tjb,jhq,m,Jamia Masjid Gosia
+hd7,b0f,u,
+35z,j1u,m,
+yag,o7h,u,
+1123,z5p,u,Jamia Masjad Anwar-e-Lasani
+111r,z00,m,Mosque Govt High School
+co7,ekm,m,Usmania Mosque
+ct7,emh,m,Jamia Masjid Noor
+d02,ei4,m,Makki Masjid
+f0j,dry,m,Jamia Masjid Rabaabi Ahlul Hadith
+er9,dul,m,Masjid Aman Ahlul Hadith
+f9z,dp9,m,Climax Town Mosque
+fyz,dn7,m,Jamia Masjid Wazir
+cuz,eu6,m,Jamia Masjid Din Mohammad
+d7d,ews,u,
+crs,f0f,u,
+e4g,ftk,m,Masjed Bait ul Mukaram
+eho,g6q,u,Imam Bargah Qasr-e-Batool
+f7f,gl4,m,GTDMC Mosque
+f36,gbh,m,Masjid Zaheer khan
+dvp,f9r,m,Silsila-e-Idreesia Mosque
+bk3,erp,m,فیضانِ مدینہ مسجد||Faizan e Madina Masjid
+c77,fgt,m,Madina Masjid
+cai,fhh,m,Al-Rasheed Mosque
+c7j,fpo,m,Al Badar Masjid
+agq,e7m,m,Hospital Mosque
+9p4,f1h,u,Jamia Muhammadia Ahl-e-Hadees
+9ji,eyi,m,Masjid Ibne Abbas
+bv7,cap,m,Mubarak Mosque
+9s5,fod,m,Um-Ul-Qura Mosque
+crg,dnk,m,Rehmania Masjid
+nld,b8t,m,Jamia Masjid Faisal Shaheed
+n3w,bo5,m,جامع مسجد|مسجد جامع|Jamia Masjid
+nvu,azn,u,
+nle,bb3,m,Masjid Ahle-Hadith
+now,b7r,m,Jamia Masjid Shah Suleman
+c1h,ehm,u,Machlion Wali
+cby,dv6,u,Noor
+xl3,8u5,m,Masjid e Musafran
+pch,s16,m,مسجد بی بی سکینہ||Masjid BiBi Sakina
+oi1,r39,u,
+flm,e6s,m,Masjid Zahida Rasheed
+u9b,wll,u,Darbar of Pir's of Alomahar
+3r3,pfd,u,Rajewala
+y03,111b,u,لاثانی
+y3k,110s,u,پہاڑ ولی
+yzf,11s1,u,عید گاہ
+yzx,11vq,u,Markazi
+zyf,12j4,m,جامع مسجد حنفیہ غوثیہ
+sox,w9o,m,شاہ بادشاہ مسجد
+on7,wzv,u,
+c9t,ehs,u,Baba Ramzani
+c4x,e3v,u,باغیچی والی||Baghichi Wali
+bsj,ej1,u,Mian Noor Deen
+h4s,s2q,m,Binna Masjid
+o19,ujq,u,
+p1v,rx8,u,
+c34,dd4,u,Madrassa Ashraf-ul-Ulum
+plx,rbe,u,
+bw0,d2u,m,Sitara Masjid
+bvp,d6p,m,Masjid Ali Ahl-e-Hadith
+o5m,ujy,u,گلزار مدینہ||Gulzar e Madina
+pc2,rlz,u,نورانی عید گاہ||Noorani Eid Gah
+pcm,rce,u,فاروقیہ عید گاہ||Farooqia Eid Gah
+owc,qby,u,
+a0b,fzx,m,جامع مسجد غوثیہ رضویہ||Jamia Masjid Ghosia Rizwia
+9xx,fys,m,اکبر مسجد
+a1a,g8w,m,Madina-Tul-Bashir, Mosque,Behaari colony, Gujranwala
+a1e,ftd,m,صغرا مسجد||Sughra Masjid
+cim,fp4,u,
+794,e6f,u,
+hua,b1w,m,جامع مسجد|مسجد جامع|Jamia Masjid
+d66,e6i,m,Molvi Saeed Mosque
+126o,11ty,u,Sachi Sarkar
+10nw,yda,u,
+bym,f8d,m,Shaikh Shah Soori Masjid
+c35,ck3,m,Eid Mosque
+109w,mvv,m,Rehman masjid
+h4u,s2c,m,
+o39,umj,m,جامع مسجد|مسجد جامع|Jamia Masjid
+prf,qkd,m,
+ppq,rhi,m,Noor Masjid
+pcn,rlf,m,جامعہ نورانی||Jamia Noorani
+flk,e71,m,Masjid Zahida Rasheed
+s12,g4t,m,

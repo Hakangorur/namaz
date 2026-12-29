@@ -1,0 +1,24 @@
+fz4,ogu,u,
+f7m,t5f,m,جامع بلال بن رباح||Mosque
+rcx,s2u,m,Mosquée Delehmia||Mosque
+n4p,vjk,m,Mosquée Farch Ghrib||Mosque
+m74,wyi,m,Mosquée El Mhafdhia||Mosque
+rsc,lpi,m,
+rnq,m3v,m,الجامع المركزي||Mosque
+61b,qek,u,
+5yk,qkh,u,
+sx9,riq,m,Mosquée Ksar El Hammam||Mosque
+7uh,88y,m,Mosqué El'Hidaya
+xou,wy8,m,Mosquée Ennour||Mosque
+bqg,wfy,m,Mosquée Markez Farah||Mosque
+7u3,8rn,m,Mosquée Ouled Belgacem||Mosque
+60h,1kb,u,
+111k,11i7,m,Mosquée Ouled Saad||Mosque
+rsn,lps,u,
+7ze,845,m,Mosqué Er'Rahma
+7nn,7d5,m,Mosqué El'Bachir
+djp,j94,m,جامع حمزة
+a33,iu3,m,جامع الصحابة
+zs8,yt3,m,جامع السعيدة||Mosque
+61f,qen,m,
+xpm,vib,m,جامع العكارمة||Mosque

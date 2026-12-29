@@ -1,0 +1,82 @@
+m1a,5jn,s,Fatihova Musalla
+110y,p2z,m,
+hn4,erx,u,
+s2e,ey2,u,
+jc,or6,u,
+5vi,r56,u,
+z53,h97,u,
+9aq,e1f,u,
+yip,v9r,u,
+x3q,u2m,u,
+yvs,m3n,u,
+gxd,d39,u,
+10ux,fwz,m,Čaršijska džamija
+10p2,fjt,u,
+10ve,fkb,m,
+wdb,s2q,u,
+xfd,i9i,u,
+xfd,i9x,u,
+xfd,i9w,m,Džamija Ćela
+10up,qs9,u,
+10uf,qru,u,
+10ug,qs7,u,
+10ug,qs7,u,
+ncf,czn,m,Trnavska džamija
+11di,gms,u,
+o96,23x,u,
+n7y,2xt,m,Džamija Došci
+m3b,5ra,m,Sultan Mehmed Fatihova Džamija
+xn9,8t2,u,
+wa7,cvc,u,
+lgi,dml,m,Džamija
+97z,bgn,m,Sanička džamija
+xtx,djm,u,
+zc8,cfn,m,Džamija Hambarine
+mcc,5bt,m,Nova Džamija Donji Kamengrad
+xzi,nid,u,
+zjd,p4c,m,Džamija u Hrnićima
+zr8,m24,m,Džamija Duračci
+12kt,fe2,u,
+10rc,q7c,m,Kalatska džamija
+k0l,dwt,m,Džamija bosanskih muhadžira
+kcu,cpy,m,Hamza-begova džamija
+fnb,i1s,m,Tominska džamija
+2h2,lhg,m,Gradska džamija
+118z,mu8,u,
+102p,ca8,m,Džamija Rakovčani
+dcb,j1t,u,
+vzy,sqi,u,
+10nr,c1l,u,Rizvanovići
+zts,qqm,m,Šehitska džamija Kamičani
+1127,qz2,u,
+10tb,rbj,u,
+4ti,mht,u,
+kjs,bd2,m,Džamija
+lta,wt,u,
+mdi,10t,m,Džamija Generala Mehmeda Alagića
+ws4,ojm,m,
+119z,bvi,m,Džamija Bišćani
+djq,gsz,u,
+pec,tm,u,
+pch,86o,m,Džamija Stari Majdan
+pon,87i,m,Džamija Gornji Utriš
+noq,asx,u,
+ei,n9v,u,
+c2l,kmh,u,
+7hw,dti,u,
+7fz,iwj,u,
+3ya,mmw,u,
+cqf,gn1,m,Džamija Gornje Hrustovo
+cko,l64,u,
+4he,i84,u,
+3nc,i6g,m,
+3og,9e5,m,
+o9w,3z4,u,Džamijs Vrše
+mrr,9q9,u,
+ahj,fvw,u,
+l3q,axz,u,
+6ir,gyk,u,Džemat Ramići
+jwt,g7f,u,Mesdžid Sanski Most
+2od,l81,u,
+lrl,8fw,u,
+m3u,zht,m,

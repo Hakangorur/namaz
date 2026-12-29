@@ -1,0 +1,8 @@
+24r,12ic,u,جوامع
+m7l,2z,m,Mosquée Ettakoua|مسجد التقوى
+mvq,52,m,Mosquée Mouadh ibn Djabal|مسجد معاذ بن جبل
+n1y,a1,m,Mosquée Ali ibn Abi Talib|مسجد علي بن أبي طالب
+n48,ec,m,Mosquée Omar ibn Abd al-Aziz|مسجد عمر بن عبد العزيز
+n5o,70,m,Mosquée Hamza ibn Abd al-Mouttalib|مسجد حمزة بن عبد المطلب
+mm1,45,m,مسجد عمر ابن الخطاب
+mxv,an,m,Djami Al-Djarid|جامع الجريد

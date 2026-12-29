@@ -1,0 +1,28 @@
+mfu,r4m,m,
+igc,gp,u,Al Khaif
+ij6,1e0,u,
+i6q,id,u,Taif
+io2,2do,m,Mosquée Khadija Bint Khouailid
+i4d,sl,m,Mosquée
+hp0,pu,u,Jawhara|الجوهرة
+hg2,176,u,
+hwa,191,u,El Boustane
+hl8,1fb,u,
+iye,75,u,Abou Bakr Essadiq|أبو بكر الصديق
+h1v,oz,m,Mosquée Maghfour
+gvg,9i,m,Mosquéé Assabil
+i9k,139,u,Sidi Moussa
+i9x,13u,m,Mosquée Al Massira
+hz4,1k1,m,Mosquée Mekka
+i5z,1rh,u,
+ged,ev,m,Mosquée Othmane Ibn Affane
+g8o,d4,m,Mosquée Abou Baker
+haj,aj,m,Mosquée Hay Essalam
+hwx,cd,m,Mosquée Al Qods
+mjf,c76,m,Mosquée de Kassba
+m7d,c2o,m,Mosquée Khadim
+mbh,c21,m,Mosquée El Zaytouna
+tbp,12jt,m,Grande Mosquée
+y9h,10it,m,
+xe6,x2q,m,Ola Blanca 2
+xed,wru,m,Petite Mosquée Ola Blanca 1

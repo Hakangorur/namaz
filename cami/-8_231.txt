@@ -1,0 +1,34 @@
+uia,xew,m,Masjid Al Jami
+ufb,x3l,m,Masjid An Nizam Muhammadiyah
+128t,10wk,m,Masjid Al-Wasilah
+l38,55j,u,
+lm8,4ym,u,
+kio,4nj,u,
+nba,9vu,u,
+mjv,5sc,m,Masjid Nurul Hijrah
+o80,36f,u,
+hla,6kq,u,
+m8c,7ku,s,Musholla Al Munawaroh
+may,80j,m,Masjid Agung Arrahman
+m2e,81h,s,Musholla Al Ikhlas
+mts,697,s,Musholla Al Ikhlas
+wwm,ldl,m,Masjid Al-Kautsar
+wl7,lax,s,Musholla Al-Falah
+wy2,kzb,s,Musholla
+rou,jq1,s,Musholla
+x13,m5x,s,musholla
+wr4,l88,s,Musholla
+y4w,i6i,m,Masjid Nurul Yaqin
+x7e,xuh,m,Masjid Jami Al-Mukhlisin
+ws6,vci,m,Masjid Baiturrahman
+tl6,v1o,m,Masjid Ziyadatul Abrar
+lur,d06,m,Masjid Habib Pangeran Syarif Ali Alaydrus
+u7d,xfp,s,Musholla Fastabiuqul Khoirot
+u7p,xnf,m,Masjid An-Nur
+10b0,ps0,u,
+10ys,p19,m,
+z8b,r0y,u,
+uig,xey,m,Masjid Besar Al-Jami||Al-Jami Mosque
+u3w,xiv,u,
+u4y,yxk,m,Mesjid Al Mujahidin
+10l6,zpp,m,Masjid Darur Rahmah

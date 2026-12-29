@@ -1,0 +1,164 @@
+lks,tsb,s,مصلى
+2sl,1km,u,
+70i,jt4,u,Chnad|شناد
+az0,3rw,u,M'erbaâtach|مالربعطاش
+6i6,9yk,u,Mzaret Haroune|مزارة هارون
+4zg,xrp,m,مسجد علي بن أبي طاالب
+2lo,8n1,u,Tikbab
+4ln,a9,u,Sidi Messaoud
+1k6,r9u,m,مسجد شهداء 11 جوان 1956 اڨارو|مسجد شهداء 11جوان 1956 اڨارو
+ad7,f8d,u,Msid Chta|مسيد الشتا
+5ca,11dd,m,مسجد النور
+kid,ykb,m,مسجد الفرقان
+nf8,qnm,m,مسجد السنة
+n59,ql1,m,مسجد التوبة
+lxy,qe9,m,مسجد معاذ بن جبل
+kla,o7v,u,
+khm,l2l,u,
+mim,nrk,m,مسجد سعيد بن زيد
+mu2,n56,m,مسجد أبوبكر الصديق
+n3b,nhp,m,مسجد صلاح الدين الأيوبي
+nib,nqk,m,مسجد الفتح
+no5,kxc,m,مسجد موسى بن نصير
+nc0,kb6,m,مسجد التقوى
+o9y,irq,u,
+ogg,gfa,m,مسجد عثمان بن عفان
+lrz,cxh,m,مسجد النور
+ltf,bum,m,مسجد أبي بكر||Abu Baker Mosque
+gge,70z,m,مسجد الخراشة القديم
+nw1,tu7,u,
+o6h,vif,u,
+d8b,k76,u,
+9w1,kpz,u,
+aai,kmd,u,
+90o,c6p,m,مسجد التوبة
+evf,lyl,m,مسجد قباء
+ftl,lak,u,
+c94,ibz,u,
+kh,6sv,u,
+lq0,10hd,u,
+gj2,um0,m,مسجد الهدى
+is3,yie,m,مسجد التوبة - لقراية
+fy5,uge,m,مسجد أبو بكر الصديق
+fjb,ttb,m,Mosquée Khalid Ibn Al-Walid مسجد خالد بن الوليد|: مسجد خالد بن الوليد
+kxe,9ve,m,مسجد عمر بن عبد العزيز
+mbm,zie,m,مسجد التقوى
+p25,ze3,m,مسجد القنار
+ihz,u7s,m,مسجد التوفيق
+jj2,zj1,u,
+jl2,wmm,m,مسجد الإرشاد
+hwt,x9t,m,مسجد عمر بن الخطاب
+nad,ylg,u,
+mzs,xu8,m,مسجد الأمين
+jqd,u66,m,مسجد الرسالة
+5h7,ofd,u,
+6z3,ol3,u,
+j1k,u6r,m,مسجد الهداية
+i9h,uye,m,مسجد بلال بن رباح
+klb,w5p,m,مسجد عبد الحميد بن باديس
+fqw,3em,u,
+h2y,4i5,u,
+l5e,7py,m,مسجد صلاح الدين الأيوبي||Salahu Ed-dine Al-Ayubi Mosque
+cu1,n8q,u,
+o2x,ib2,u,
+n25,j1i,m,مسجد الوفاء لله||Al Wafa Mosque
+mkw,cgw,u,
+hxr,rz6,m,مسجد الصحابة
+o1f,f3y,u,
+icj,qan,m,مسجد الإصلاح
+j03,qf0,m,مسجد الريان
+enb,vg2,m,مسجد عمر بن الخطاب
+il2,v0j,m,مسجد الإخلاص
+jga,n35,u,
+ij5,say,m,مسجد عمر بن الخطاب
+jhu,qap,m,مسجد حمزة سيد الشهداء
+gav,xmh,m,مسجد علي بن أبي طالب
+ns8,z7c,m,مسجد النور
+poj,11gm,u,
+6bg,ryw,m,مسجد مالك ابن انس - بوجوادة
+6u4,rah,m,مسجد النور
+6g0,nsl,m,مسجد رأس البور
+7rp,nd5,m,مسجد عقبة بن نافع
+7cg,mn3,m,مسجد عمر بن عبد العزيز
+cbw,mb5,m,مسجد الشيخ بلقاسم منيع|مسجد الشيخ بلقاسم بن أحمد بن منيع
+4gb,cla,m,مسجد أبي بكر الصديق
+4jo,cv6,u,Sidi Aïssa
+6pn,69f,m,مسجد البشير الإبراهيمي
+go4,73k,m,مسجد خراشة
+8dg,105,m,مسجد سيدي جابر||Sidi Jaber Mosque
+nni,izu,m,مسجد السنة
+nnp,jd9,m,مسجد الأرقم بن أبي الأرقم
+ot2,jtm,m,مسجد الهداية حي مصطفى
+nt5,k9h,m,مسجد عمر بن الخطاب
+nz3,l81,m,مسجد عقبة بن نافع
+ohf,h7g,m,مسجد عائشة ام المؤمنين
+mm6,n5y,m,Mosquée Khalid Ibn Al-Walid مسجد خالد بن الوليد|: مسجد خالد بن الوليد
+msr,o8x,m,مسجد البشير الابرهيمي
+iwu,emx,u,
+kbf,t5m,m,مسجد بلال بن رباح
+9ev,bpt,m,مسجد الفرقان
+k9w,lbv,u,
+h3i,wvr,m,مسجد الهدى
+hzz,ysn,m,مسجد الشيخ البشير الإبراهيمي
+e7b,o80,u,
+ny7,vtj,m,مسجد محمد البشير الابراهيمي
+o5z,w34,m,مسجد الرحمة
+m7w,qbe,m,مسجد المصطفى ﷺ
+l98,xpb,m,مسجد جعفر بن أبي طالب
+5il,mxk,m,مسجد الفرقان
+f1f,lb4,m,مسجد الكوثر
+kge,nc8,m,مسجد عبد الحميد ابن باديس
+lk0,ttb,m,مسجد سعد بن أبي وقاص
+6aj,t3f,m,مسجد سعد بن معاذ
+5t5,voy,m,مسجد البدر
+6bv,v5e,m,مسجد عبدالله بن مسعود
+faj,xlq,m,مسجد الإمام عبد الحميد بن باديس
+mv4,k92,u,
+2os,2ka,m,
+khi,qtp,u,
+kuw,zhq,m,مسجد مصعب بن عمير
+e4f,lm2,m,مسجد المجاهدين
+k6m,1087,m,مسجد الهدى
+lpf,uxb,m,مسجد علي بن أبي طالب
+dvv,zdt,u,
+l6r,v43,m,الهدى
+mm8,tos,u,
+mhs,v9h,u,التقوى
+kr7,ujp,m,مسجد سيدي يحيى||Sidy Yahya Mosque
+gxn,a11,u,
+eh9,w9,u,
+ag1,1nj,u,Sidi Boulqous|سيدي بلقوس
+bh9,2sf,m,مسجد تاسڤة
+cts,42g,u,
+d5y,4o0,u,
+b6e,3s8,u,
+o2v,kpu,m,مسجد عثمان بن عفان
+8c8,o8j,u,
+kyd,o02,m,مسجد النهضة
+jdz,qll,m,مسجد النور
+jm4,r0c,m,مسجد الكوثر
+ojg,k7g,m,مسجد الصخرة
+opu,kkz,m,المسجد الكبير
+otv,kdk,m,مسجد بلال بن رباح
+o69,jd7,m,مسجد النور - حي بن عاشور|مسجد النور حي بن عاشور
+nev,l46,m,مسجد الرحمة||El Rahma mosque
+h1s,11c7,u,
+68e,tm9,u,حمزة بن عبد المطلب
+m8e,y1g,m,مسجد علي بن أبي طالب
+9t7,bdp,u,
+2ij,f5s,u,Sidi Salah
+93k,3j9,u,سيدي علي||Sayyidi Ali
+l1a,8qg,m,
+4dk,11tu,u,
+5hw,zol,u,
+jjc,uyp,m,مسجد التقوى
+k91,ult,m,مسجد التوبة
+5qh,99g,u,Ben Amer|بن عامر
+hkg,tes,m,مسجد مالك بن نبي
+37g,xkd,u,
+39o,set,u,
+n9v,is1,m,مسجد عبد الحميد إبن باديس - حي 40 هكتار
+kdf,u4n,m,مسجد أبو بكر الصديق
+p0y,10jr,m,مسجد السنة
+j2p,oh8,m,مسجد التوبة - شادية قاوس
+iae,tlg,m,مسجد عمر بن عبد العزيز

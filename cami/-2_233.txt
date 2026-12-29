@@ -1,0 +1,58 @@
+xua,nv0,m,mesjid
+2r9,fg6,s,Musala
+2dh,fwi,s,Musala
+28l,g03,s,Musala
+2mg,h1a,s,Musala
+2q7,gc8,u,
+1xv,f7p,u,
+1hj,113e,s,Langgar Al-Muttaqien
+pf,10wx,m,Masjid Nurul Jannah
+z2j,11fp,m,Masjid Al-Muttaqin
+ykx,zrf,m,Masjid Nur Jannah
+7r9,kri,m,Masjid Darul Ibadah
+493,r82,s,Langgar Nurul Mustaqim
+75c,m9h,m,Masjid Hidayatulloh
+74b,ka3,m,Masjid Al-Falah
+6w4,soz,m,Masjid Raudhatul Jannah
+4iw,ps6,s,Musholla Al Misron
+3u6,ge3,m,Masjid HPK
+33m,f3j,m,Masjid Istana
+27i,fe1,m,Masjid Al Imaniyah
+1nb,h0d,m,Masjid Negara
+3oq,hvw,m,
+33z,fno,m,Masjid IKN
+10e7,q6a,s,Langgar Nurul Yakin
+xpf,mj6,m,Masjid Darussalam
+xqx,o71,u,SD Negeri 022 Fillial Loa Kulu
+8cd,l2n,m,Masjid Al-Akbar
+77c,l2d,m,Masjid Al-Amin
+60q,uiu,m,Masjid Istiqomah
+urn,tv4,m,Masjid Miftahul Iman
+ume,ttt,u,
+12bq,128m,u,
+11z0,120y,u,
+122r,rdc,u,
+121h,qvg,u,
+6rt,n4p,m,Masjid Al-Muhajirin
+6xu,lgo,m,Masjid Syaikhona Khalil
+489,ruv,m,Masjid Ar-Rahman
+2xm,ojp,m,Masjid Miftahul Fata
+1z9,sex,m,Masjid Al-Hidayah
+b3w,mom,m,
+6gg,rlk,m,Masjid Fastabiqul Khoirot
+6e2,k4o,s,Musholla Al-Ikhlas
+6j3,p4n,m,Masjid baitur Rahman
+6mk,oid,m,
+6ma,ojs,m,
+tfo,vhv,m,Masjid
+6ww,p5f,s,Musholla Al Ikhlas
+76n,kd0,u,
+75z,lsg,s,Musholla Al-Falah
+70h,nw9,u,
+7k2,lj5,s,Musholla Durrotun Nasikhin
+6o2,kd8,m,
+7r8,kri,m,
+772,s9c,s,Musholla Baiturrohman
+798,sk2,s,Musholla Darussalam
+6y8,stn,u,GPdI Sukomulyo
+700,ouh,s,Musholla Nurul Iman

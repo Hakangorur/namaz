@@ -1,0 +1,39 @@
+doi,li6,m,مسجد تجزئة حميدة
+dp0,li7,m,مسجد تجزئة حميدة
+cjs,lmn,m,مسجد الإمام مالك بن أنس
+clv,iwj,m,مسجد علي بن ابي طالب
+ccm,j7i,m,مسجد عبد الحميد بن باديس
+cky,j95,m,مسجد بلال بن رباح
+c7l,ifw,u,مقبرة لعبازيز
+civ,ie5,m,مسجد الرشاد
+e1b,j47,m,Mosquée Belgacem Benlahrech|المسجد العتيق
+eav,l29,m,|مسجد سعد بن معاذ
+ddb,k10,u,
+csn,jib,m,Mosquée Ettaoufik|مسجد التوفيق|Mosque altawfik
+crs,jes,m,مسجد ابو ذر الغفاري
+ccb,gyj,u,
+c0r,k4w,u,
+ddo,i36,m,مسجد أبو أيوب الأنصاري
+e4g,jqp,u,
+ej0,kbc,m,مسجد الجديد
+e5s,k5z,m,مسجد الرحمة
+dfj,kjw,m,
+ax,1071,u,
+ba,1037,u,
+ep4,k7k,u,
+ch7,m0m,s,مصلى
+cg5,liy,m,مسجد التقوى||Mosque Altaqwa
+t5a,u91,m,
+dna,jdn,m,Mosquée Si Ahmed Ben Cherif|مسجد احمد بن شريىف
+dxa,kx2,m,Mosquée Sidi nail|مسجد سيدي نايل
+dij,j9i,m,مسجد بن معطار
+dft,iva,u,
+e0m,kl8,m,
+nar,9zk,u,
+d8r,ixr,u,
+caa,kr9,m,|مسجد الرحمان
+d6o,hzy,m,مسجد الكوثر
+jo2,11ai,m,
+u5i,11r3,m,
+uod,11qx,m,
+ns0,9m4,m,

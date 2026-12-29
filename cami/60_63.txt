@@ -1,0 +1,127 @@
+2pn,eui,m,مسجد إسماعيل منظور||Ismael Manzor Mosque
+cn9,lx1,u,
+cdb,7kv,u,
+d84,av8,m,مسجد المتوكل
+d03,aqv,m,مسجد الرحمن الرحيم
+cbw,avo,m,مسجد أحباب المصطفى
+gne,gn2,u,
+crl,9lj,u,
+d66,8c0,u,
+cwa,8fc,u,
+ck1,8bk,u,
+d04,7ix,u,
+49z,2px,m,AlMarasem Masjid
+ae8,c3r,m,مسجد الإمام مالك
+1ja,d21,u,
+1gz,axu,u,
+16k,fmz,u,
+4y,jnb,m,مسجد مصر الكبير||The Grand Misr Mosque
+2f,js8,s,قاعة صلاة||Prayer Hall
+7s,jmt,u,ساحة الصلاة الرئيسية||Main Prayer Area
+3zq,2d4,u,
+4wx,8j,u,
+nph,j30,m,مسجد حي الياسمين
+mxo,izu,u,
+mc7,iic,u,
+nan,kq6,u,
+mgp,hh4,m,مسجد آلِ فرج||Aall Farag Mosque
+o4u,hnf,m,مسجد مجاورة ٣٦
+uqn,6g2,u,
+c31,f72,m,مسجد المغفرة
+alk,gii,m,مسجد شهداء بدر
+2p0,c10,u,
+7py,10c9,u,
+197,h6c,m,
+m4p,gxq,m,Neibourhood 15 Mosque|مسجد المجاورة 15
+pdd,imo,m,مسجد الدعوة
+boa,bcl,u,
+pmo,iqf,m,مسجد مالك الملك
+a3p,mo7,u,
+e2b,9qo,u,
+jat,d7o,u,
+4k5,rg,m,مسجد عمر بن الخطاب||Omar Ibn El Khattab Mosque
+76w,a47,m,المسجد الجامع
+636,b2m,u,
+6io,aki,m,مسجد خالد بن الوليد
+4c,jnv,m,
+5lu,dhw,u,
+ofw,iho,u,
+qo7,jxb,m,
+qo3,jxb,u,
+py8,icg,u,
+p0u,huh,u,
+p7r,g3h,m,مسجد القائد
+p1t,iri,m,مسجد رياض الجنة
+6bt,c9j,m,Al-Rahma Mosque
+2vh,d7l,m,
+5d3,s6,m,مسجد الشهيد عقيد طيار هشام حسني
+51b,1ws,u,
+21q,c1f,m,
+3rq,qnf,u,
+6a8,8k,m,
+92i,7o2,m,
+dkn,9jj,m,مسجد السلام
+d85,av9,m,
+9u0,998,m,مسجد الرحمة||Al Rahma Mosque
+147,2p8,m,Mivida Mosque 3
+sw,3is,m,Mivida Mosque 2
+5zz,cnd,m,مسجد الرحمة
+52d,y0,m,مسجد عثمان بن عفان
+cdc,7ku,u,
+cd7,7kv,m,
+1ei,2rw,m,
+bhp,83e,m,المسجد الجامع||Al Gam'i Mosque
+1dp,28q,m,
+2p0,c0u,m,
+4hh,b0,u,Al Sayyida Aisha
+d67,8bz,m,
+cwb,8fa,m,
+cjz,8bk,m,
+d01,7ix,m,
+4yo,225,u,
+4j5,1uo,u,
+ct5,fc6,m,مسجد الرضوان
+256,d3q,m,
+atz,o3y,m,مسجد إبراهيم المعلا
+bvk,o1v,m,مسجد الحبيب المصطفى
+cre,nob,m,
+5ei,1gk,u,
+22x,1nm,u,
+1it,1gu,u,
+2hm,1pu,u,
+2ya,1o2,u,
+2ml,1gv,u,
+3h3,2m2,u,
+16k,1mv,u,
+2sn,zj,u,
+494,18w,u,
+4u2,1l8,u,
+1iy,1qg,u,
+2er,2m8,u,
+5y,40u,u,
+b48,hqa,m,مسجد منيرة الحمد الخالد||Mounira Al Hamd Al Khaled Mosque
+dra,1nv,u,
+cr6,4ux,u,
+7xx,ajq,u,
+6wz,ay0,m,Anas Bin Malek Mosque
+6s1,bfi,m,مسجد حمزة بن عبد المطلب
+5qu,qlm,m,
+5vb,c8y,u,|سعد بن ابي وقاص|Saad Bin Abi Waqas
+1g6,7ts,m,
+1kn,7yw,m,
+1ju,7w7,m,
+f8z,bz6,u,
+e2x,7td,u,
+1ih,7wc,m,
+1in,7ur,m,
+80v,8wf,u,
+11v,9xn,u,
+r5,daf,u,
+gk,f3i,m,
+195,h6w,m,
+aq2,8p5,m,مسجد البانوراما||Masjid Al Panorama
+1mf,7ro,m,مسجد الفتاح العليم||Al-Fattah Al-Aleem Mosque
+391,fl3,u,
+78w,ayx,u,
+88r,b7y,u,Amr Ibn Alas
+8ad,a2j,m,مسجد نور الإسلام||Noor El Salam Mosque

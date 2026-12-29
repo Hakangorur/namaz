@@ -1,0 +1,92 @@
+7ph,wou,m,Fiwakesin mosque
+83d,wcr,m,Ridwanu. Lai. Irawo central mosque
+827,wgx,m,Ifeloju akorede mosque
+87l,x0x,m,Igbehinadun Mosque
+86v,xaj,m,Iya se community mosque
+89n,vzv,m,An-nur mosque
+7mf,whe,m,Alhaja salamat moyosore mosque
+8eh,xk3,m,Odogun central mosque
+7yk,w0x,m,Shams-ud-deen al Islamy: central mosque
+87h,x6c,m,Oseni Oluwa
+894,wzz,m,Ikeoluwa Mosque
+8cx,xfg,m,Central Mosque
+828,x54,m,Aonus mosque
+7pl,w52,m,Ard Ibadah mosque
+7lv,wpw,m,Ola Saati Mosque
+88b,xea,m,Olohun Akunwaleyin Mosque
+89s,wux,m,Alh. Abdul latest isolated eletu memorial moque
+7za,x6e,m,Aduramigba mosque
+7w0,w40,m,Iberu oluwa central mosque
+7xe,wen,m,Nasfat Society
+7qu,wik,m,Prince Kareem moyosore Ismail bako central memorial
+8cb,woi,m,Anuoluwa mosque
+8dx,wvs,m,Ajewole Olaniyan Central Mosque
+85f,vyd,m,Taqulaha central mosque
+88n,w0n,m,Ani baba mosque
+7me,wxl,m,
+86g,w2x,m,Agbesinga mosque
+7uz,vvc,m,Dauda abdusalami
+7mq,wre,m,Central Zawiyyat Tijaniyat Mosque,
+82o,x73,m,Ajegunle Orelope Mosque
+7tb,wqt,m,
+8ez,x1v,m,Asallatu Mosque
+1m7,hvu,m,Toluwani Ajumoni Central Mosque
+1pj,hvj,m,Mosque
+1rl,huj,u,Alhaja Amina
+1n7,hpg,m,Jamhiyatul sultoniyah mosque
+1n2,hpe,m,Jamsul central mosque
+1zw,hzs,m,Baba ke be mosque
+1ob,ia5,m,Alh. Rafiu Onikede Central Mosque
+1ue,i6u,m,Al Ameen mosque
+1q6,i7x,m,Mosque
+1ps,icc,m,Mosque
+219,iha,m,Mosque
+219,iho,m,Mosque
+202,icp,m,Mosque
+2j4,i5x,m,Ike oluwa mosque
+2g5,i84,m,Mosque
+2d3,hzg,m,Mosque
+2d3,hzu,m,Mosque
+288,ian,m,Kalimot mosque
+1s5,hkr,m,Olohun-kemi mosque
+1xm,hjs,m,Ideraoluwa central mosque
+284,hua,m,Mosque
+224,hsh,m,Akewushola Central mosque
+933,rmr,u,
+219,qck,u,Anwar-ul-Islam Islamic Movement
+7e4,j9p,u,
+5la,lx2,m,Idimu Central Mosque
+vp,sh2,u,
+1gn,u44,u,Unilag Islamic Center
+5mq,ox7,u,
+tz8,1o5,u,
+8be,qru,m,Lagos Airport Hotel Mosque
+6od,qpp,u,
+4fy,qch,m,Abdul-Kareem Sodunke Memorial Mosque
+72c,qd8,m,
+9b4,ph3,u,
+47u,qmn,u,
+4ag,qss,m,Alhaji Ibraheem Boladale Mosque
+1g5,spl,m,MSSN Yabatech mosque
+1hi,sqh,m,College Central mosque
+90k,uop,m,Agiliti Central Mosque
+9hq,12ik,u,
+800,11sg,u,
+7zz,122p,u,
+c0o,10t4,u,
+bfd,10t5,m,Alasalatuagbaye Central Mosque
+97t,opb,u,
+9dk,og1,u,
+1vd,ne0,u,
+b24,n98,u,
+2ja,p2z,u,
+55z,rk6,u,
+3he,v7r,u,
+8ko,rg9,u,
+1zd,rha,u,
+63y,vmz,m,Agboyi Central Mosque
+6b6,vh9,m,Fiwakesin Mosque
+682,vjb,m,Agboyi 2 and 3 Mosque
+6b1,vj9,m,Ideraoluwa Mosque
+63v,vp8,m,Odoyi Ratib Mosque
+69g,vxo,m,Anu Oluwa Mosque

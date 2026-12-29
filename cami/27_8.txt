@@ -1,0 +1,26 @@
+gcl,ei2,m,Mosquée Gobi
+kdu,9u,m,Mosquée Rabiou Zanguina
+kmk,i5,m,Mosquée Elh. Bagué Daouda
+kct,wj,u,
+kfd,w8,u,
+kk1,rh,u,
+kl9,eg,u,
+kn4,7p,u,
+kbo,t0,u,
+klm,r3,u,
+kms,nk,u,
+koi,mc,u,
+kb5,ht,u,
+kbg,vx,u,
+a1l,2d3,m,|مسجد
+a4s,2ld,m,|مسجد
+kil,wa,m,Grande Mosquée
+9a5,2cy,u,
+orl,kuc,u,
+ud6,3x6,u,
+uo2,4vg,u,
+tzr,4yv,u,
+ul6,5fq,u,
+x49,7il,u,
+qxc,3h1,m,Mosquée
+aqy,2p8,u,

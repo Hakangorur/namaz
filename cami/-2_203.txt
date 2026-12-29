@@ -1,0 +1,24 @@
+10hp,4rr,m,Masjid Al-Muqarrabin
+119n,x34,m,Masjid At-Taqwa
+11vi,127j,m,
+w6o,165,m,Masjid Ar-Rahman
+vsf,u0,m,Masjid Besar Muhajirin
+10y0,2nj,m,Masjid Agung Kuantan Singingi||Grand Mosque of Teluk Kuantan
+10cf,4pc,m,
+1018,5qi,m,Masjid Annisa' Taqwa
+10bo,5tu,m,Masjid Muttaqin
+y34,1sv,m,Masjid Nurul Falah
+11z6,qac,m,Masjid Nurul Huda
+12e0,u47,m,Masjid Nurul Iman
+115l,sgb,m,Masjid Babul Jannah
+zv1,5bg,m,Masjid Al-Jihad
+10dl,59a,m,Masjid Jannatul Makwa
+z92,4tk,u,
+yld,54k,m,Masjid Al-Hidayah
+zy9,4h4,m,Masjid Baitul Hamdi
+10ln,xti,u,
+yi4,4m3,m,Masjid As-Syuhada
+y6x,4jh,s,Musholla Asy-Syabur
+y59,4nq,s,Musholla An-Nuurrahman
+108r,5ij,m,Masjid Raya Teluk Kuantan||Teluk Kuantan Jami Mosque
+107j,4yc,m,Masjid Makkah

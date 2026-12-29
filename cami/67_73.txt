@@ -1,0 +1,73 @@
+iij,81o,m,جامع سنان باشا
+i90,7n3,m,جامع عمر بن الخطاب
+i20,7ue,m,جامع
+i6x,7uo,m,جامع المدينة
+iab,7zj,m,جامع الهدى
+icn,84n,m,جامع علي
+i3v,74x,m,جامع أبو بكر
+nr9,i7c,u,
+iij,fjs,m,جامع النور
+lbv,6d,m,الجامع الكبير
+10gn,bzt,m,جامع العجمي||Al Ajame Masjed
+pd2,r2,m,جامع عمار بن ياسر
+p3w,tr,m,مسجد علي بن أبي طالب
+104n,d70,u,
+10dn,d39,u,
+is8,bj5,u,
+zo9,c5x,u,
+107g,c2p,u,
+10fk,cri,u,
+ooz,48f,m,جامع علي بن أبي طالب
+ope,m4,u,
+oww,mc,u,الخليل ابراهيم
+z09,9tj,u,
+yqn,9hh,u,
+11ag,buj,u,
+ow6,wu,m,جامع أبو بكر الصديق
+p0a,yf,m,مسجد الحسنين
+12c2,5d8,u,
+120c,4ey,u,
+122p,4oo,u,
+12jd,4jr,u,
+oti,w0,m,جامع محمد الديلمي
+hyb,823,m,مسجد السيدة عائشة
+tsl,eix,m,جامع الرجاء
+tab,edy,m,جامع النور
+6f7,gae,u,
+i7e,fe9,m,جامع سيدنا ايوب
+isi,fr1,m,جامع زيد بن ثابت
+q3t,3pf,u,
+o9b,4ga,m,
+onj,4ld,m,
+aqb,x2,m,مسجد الأنصار||Al-Ansar Mosque
+jh1,gm8,u,
+jd6,ft9,u,
+j7c,g7w,u,
+ir9,fxx,u,
+aqy,efh,u,
+bfe,fay,u,
+bc5,e6p,u,
+pd4,r5,m,
+p48,ts,u,
+zlz,cpm,u,
+zo9,c5x,m,
+1030,bw3,u,
+107d,c2m,m,
+10gl,bzv,m,
+10fk,crl,m,
+op7,m7,m,جامع حمزة بن عبد المطلب
+11ai,bui,m,
+owm,x1,u,
+p0a,yd,m,
+lcb,6i,m,الجامع الكبير Aljamie Alkabir
+ll4,9j,m,مسجد الهداية Al-Hidayah Mosque
+12c5,5d8,m,
+hya,822,m,
+10dm,d39,m,
+6fk,ga6,u,
+adi,10e,m,مسجد التوحيد||Al-Tawheed Mosque
+mu,xn,u,
+ar4,efd,m,
+bf6,fb5,u,
+qiw,3np,m,
+q3v,3pc,m,

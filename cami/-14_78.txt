@@ -1,0 +1,1135 @@
+7k9,y1y,u,Msikiti wa chuo.
+syv,at1,u,
+cjg,or2,u,muslim
+hjw,ls3,u,
+v24,4t7,u,
+7e1,8tj,m,
+8m5,wmb,u,
+t39,809,m,Masjid Sharif
+sow,7uy,m,Masjid Markaz
+she,8ec,m,Masjid Fisabililah
+t7o,8hb,m,Ibadillalh Masjid
+s8t,bft,m,Masjid Ul Haqq Boko
+sjb,bih,m,Masjid Istiqama
+sbr,c5s,m,Masjid Ahogwa
+s9m,c1m,m,Boko Mosque
+ry1,c43,m,Wamy Mosque
+rs3,cls,m,Pazi mosque
+ra5,cis,m,Masjid Munawara Mosque
+rs2,coa,m,Masjid Fatmah
+rgp,cd3,m,Madina Mosque
+r9c,cqh,m,Daaru-Ulumi Mosque
+b0b,ilx,u,Nurul qamariyyah
+asx,ins,m,Binti Mussa Mosque
+auy,hy4,m,Masjid Taqwa
+aqu,iec,m,Masjid Fisabililah
+auv,i6f,u,Madina Tul Munawal
+b34,hyx,m,Masjid Markaz
+b4l,i8a,u,Masid Nur
+ao8,hzq,m,Masjid Mto Nyungu
+aiw,iqs,m,Masjid Mazongela
+agv,i09,m,Masjid Bwawani
+a9p,hrp,m,AL-Masjid Makuti
+awv,hkg,u,
+arl,hpk,m,Masjid Rahma
+aoj,hje,m,Masjid Nuur Kiwalani Mivinjeni
+apt,h6k,m,Masjid Muumin
+ao1,hap,m,Masjid Bilali
+ad7,h5o,m,Masjid Shibri
+a89,h41,m,Masjid Jongo
+am4,hat,m,Masjid Bilali
+a58,hhw,m,Masjid Aqswa
+adz,heb,m,Masjid Al-Fridaus
+ada,hk9,m,Masjid Al Farouq
+ac8,iqc,m,Masjid Fisabillah
+a8g,ic9,m,Masjid Al-Aqrabin
+a6t,iri,m,Al-Masjid Taqwa
+a4x,iui,u,Al Madrasat Issaquah Islamiya
+a38,it4,m,Masjid Tawhid
+a5c,j0m,m,Al-Masjid Rahman
+9vq,j30,u,Majim Wat Madrasa
+9jf,j0g,m,Masjid Swadakta
+9vn,j3a,m,Masjid Majimu Wat
+9sz,j74,m,Kigunga Mosque
+e5l,iep,m,Masjid Al-hjijazi
+e3f,i44,m,Al Masjid Istiqama Al Qadiriya Tanzania
+dz5,hhd,u,Msikiti wa Nida
+eme,ha3,m,Masjid Jabar hira
+ezx,ghr,m,Masjid Suratal Mustaqim
+f01,gor,m,Masjid Mubarak
+eu3,gxq,m,Ibin Masoud Masjid
+eif,i2e,m,Masjid Qadiriya Mgaza
+etp,ho2,u,Msikiti wa Papa
+evb,hnp,u,Msikiti Mdogo
+f0a,he3,u,Madina
+f00,hf7,u,Kibraten
+egf,hx0,m,Masjid Atayya
+chd,lgo,m,Zamzam Mosque
+cmd,lcg,m,Masjid Thamarat
+cw3,lib,m,Masjid Hacib Malek Kabucu
+crh,lit,m,Al Fattahy Islamic Centre (Friday Mosque)
+cbi,l4c,m,Masjid Jamhuriya
+czd,ktw,m,Masjid Hidaya
+fcm,ibt,u,Al-Madrasatu Nnajaahi Islamiya
+fc7,iby,m,Al -Masjid Jihad
+evv,itq,u,Madrassatul Zam zam
+evo,ity,m,Iptidaiya Mosque
+epi,iq0,u,Madrassatul Hidaya
+epz,ip9,u,Madrasa Ikisirun Waghaali
+f2p,id7,u,Msikiti wa Ngamia
+f8p,iji,u,Msikiti wa Joging
+f3z,ijk,u,Msikiti Mdogo
+exc,ifl,u,Mangala
+exl,io5,m,Almasjid Ummu Kailan Mosque
+f11,j01,m,Istiqama Mosque
+lhb,f5b,m,Masjid Sakina
+lo2,fgy,m,Masjid Muhajirina
+l5m,ffn,m,Masjid Mubaraak
+lvj,f1z,m,Masjid Hashim
+k1j,fzs,m,Mzee Juma Masjid
+mtw,ftm,m,Masjid Shura Moja
+a82,lfd,m,Masjid Taqwa
+a0p,ldv,m,Alhaziz Mosque
+9c4,l7f,u,Madrassatul Rishadi
+9h4,l6n,u,Madrassatul Rahman
+9bl,kzl,u,Madrassatul Hidaya
+99a,l1f,u,Madrassatul Buraaqu
+94y,kzo,u,Fisabililah Madrasa
+9c5,l7f,m,Nuru Qalbi Mosque
+9a6,kta,m,Masjid Nuru Ihudaa
+9q3,l1q,m,Masjid Malongo
+a37,l2s,m,Masjid Kombo
+9xw,l5s,m,Masjid Aisha
+9j7,l1d,m,Mabox mosque
+9kt,la1,m,Al Masjid Muhajirina
+abr,lu3,u,Madrassatul Minhaj
+a9y,ltd,m,Masjid Chaurembo
+acb,lyp,u,Al-ahbabir Ratuli Islamic Center
+acy,m5d,m,Masjid Tahakiki
+a4u,kwl,u,Madrassatul Tawassal Bil-Jalaalah
+a9a,kyf,u,Madrassatul Sabilul Hudaa Islamic Center
+a58,ks1,u,Madrassatul Iqraa Islamiya
+a4p,kr4,u,Madrassatul Ibt Daiya
+a84,kt6,m,Masjid Rahma
+gvz,exb,m,Masjid Nuurul Yaqiin
+fi5,gcf,m,Masjid Nuulrul Hudaa
+g1y,f6e,m,Masjid Salmaa
+fu7,f1k,m,Masjid Noor Muumin
+g4u,f8x,m,Masjid Baitil Muqaddas Ubungo Kibo
+g3b,g06,m,Masjid jamiil-Muslimiina
+de3,gx7,m,Masjid mina
+dtg,gpf,m,Masjid Nuru ( Kwa Ngunde)
+dyq,gzi,m,Masjid Kimbugu
+dsj,h3p,m,Masjid Firdause
+d5o,hwz,m,Warangi Mosque
+d03,hsn,m,Mzizima Mosque
+cr8,hfp,m,Masjid Jamiya
+dg3,i45,m,Masjid Sabur
+dqc,hzx,m,Masjid Islamia
+dmd,hz9,m,Masjid Aqswa
+hrc,kjt,m,Masjid Al Noor Mosque
+hhj,kvk,m,Masjid Rahman
+i54,keh,m,Sunday Masjid
+i9q,kc1,m,Mosque Abubakar Swaddiq
+i1e,kip,m,Masjid al iitiswaam(Butembo)
+fur,j3c,u,Mandrasa Zainu
+qal,dz2,m,Masjid Taqwa Tegeta Kibaoni
+pq5,efm,m,Masjid li Majumuilislamya
+pq6,e8t,m,Kwa Pingili Mosque
+pk9,elf,u,Al Masijid Mohamed Amir
+p43,cwt,u,Madrassatul Ridhwaa
+pej,d33,u,Madrassatul Rahmani Wazo
+oqo,cji,m,Nour Masjid Mosque
+p4i,cxm,m,Masjid Ridhwaa Tegeta
+pet,d3c,m,Masjid Rahman
+prs,do0,m,Masjid Hidayatul Islamiya
+p56,dag,m,Mahurumaini Mosque
+ofq,dfr,m,Masjid Swafaaa
+nhy,czu,m,Masjid Makuti
+oba,d2f,u,Maasjid Mahmood Islamiya
+o5r,clq,m,Kwa Wasambaa Masjid
+fzv,ipw,u,
+g3u,iyi,u,AL-Madrasa-Nuur-Fatma
+1nm,j9l,u,
+jyw,hyu,u,
+e46,m2r,m,Ngazija Mosque [53]
+vdx,92t,m,Masjid Mpiji Mbweni
+vp2,8pq,u,MSIKITI WA RAMADHANI - MBWENI MPIJI
+fc0,jkh,m,Ndugumbi Mosque
+dmw,klw,u,
+drq,kxg,m,Mosque Madina
+ht6,krv,u,
+g2t,j6l,u,
+cc2,l76,u,Madrasat Madhwari Islamiya
+g8u,j57,u,
+foz,jij,u,Qubah Kidile
+eoc,iib,u,Al-Madrasati
+g3j,jlu,u,Maarifa Islamiya
+esc,i1p,m,Masjid Aqswa Kwa Njani
+ex2,hsk,m,Masjid Qadiriya
+g0t,krb,u,Madrasati Jamia
+ex5,k6f,u,Baabu Ssalaamil Islaamiya
+f9s,kfq,u,Al-Madrasat Mujitahda
+d8f,isz,u,Nabawia
+f8a,jz9,m,Masjid Haqiir
+fad,jww,u,Msikiti Mkubwa
+dcv,je4,u,Masdij Neemah Tulaah
+d1x,jej,m,Masjid Ghulam
+css,j7n,u,
+ey3,k4i,u,Almadrat Shadhuly
+e9o,lq2,u,
+duu,kzj,u,
+dyj,lul,u,Sunni Muslim Jamaat
+dy1,lvt,u,Al-Raqeeb
+dxz,i2q,u,
+fkj,i5r,u,AL-Madrasatul Maa-wal Islamiyah
+eio,jne,u,Madrassa ( AZ- Har(Sharif Islamiyyah)
+ffw,i02,u,Al Madrasa Hassanayn Islamiya
+e1q,m08,m,Khoja Shia ithnasheri Mosque
+fhl,g8z,u,Al-Madrasat Tawhid Islamic
+d4d,k1o,m,Masjid Shafii
+d0v,jqs,u,Ibaadu Rahman
+d7t,kd9,m,Masjid Irshaad Salafy Mosque
+daf,jmd,u,Madrasatu Al Hassanain
+elq,lhb,u,
+fje,kna,m,Masjid Twahara
+74k,d7r,u,
+73b,dcl,m,Kipunguni B Mosque
+8c4,hg5,m,Buza Masjid
+ebs,l74,u,
+e51,ipc,u,Kwamtale
+h0f,hym,m,Masjid Quuba
+bpe,f0v,u,
+66q,g38,u,
+8y3,iww,u,
+936,jho,u,
+93e,jhz,m,Al Masjid Haq
+8z4,jee,m,Al Masjid Hamimu
+9mp,jk0,u,Madrasat
+97q,jqc,m,Al Masjid Mustaqiima Y. Dovya
+a4w,jse,u,Madrasat-Twaheeb
+a86,kt8,u,
+9tz,kjk,u,
+a29,jsq,u,Madrasat Swalihiin
+adn,k6u,u,
+ag9,k43,u,Madrasat Swiffat Nnabawiyatil Kareem
+ahk,jx7,m,Maarifa Mosque
+agk,k41,u,Madrasat Swiffat Nnabawiyatil
+9wm,jhk,u,Msikiti Ngamia
+7os,lwm,u,MASJID LMU-UMININA
+77b,m6m,m,Al Masjid Lkadiria Mkwama
+775,m07,u,Taqwa Islamic
+i40,jup,u,Alkhairiya
+ibs,iwd,u,
+mps,h98,m,Masjid Akram
+7tc,lh0,u,
+7t4,lhg,u,
+ag1,jft,u,Tarbiyatul Islamic Center
+9xv,k4d,m,Masjidul-Istiqaama Tandika
+6wb,lte,u,Al Madrasat Jabaliswafa
+6wk,m96,u,
+6pq,mn1,u,
+a5j,j9i,u,
+6np,laa,u,
+7eq,kzn,u,
+7i0,kzm,u,Madrasat Hidayaati
+7pb,l0j,u,
+7z0,l1q,u,
+83z,kqh,m,Masjid
+285,9jt,u,
+8r2,kje,u,
+7sy,kal,u,
+86w,jun,u,Madrasat Tanbih
+85k,k0a,u,
+85f,k05,u,
+85l,k0i,u,
+80a,ka3,u,Madrasa
+7dd,kif,u,Madrsasat
+7ht,kje,m,||Mosque
+7hf,kih,u,Almadrasa islamiya
+7he,kjm,m,||Mosque
+7ng,khd,m,Masjid
+72h,kfr,u,
+85g,k05,u,
+7kx,kce,u,Mbagala
+7lq,kc8,u,
+7m5,k7b,u,Madrasat
+e57,jow,u,
+e9k,jc1,u,
+dx6,jdd,u,
+f3e,73z,m,Kidudu Mosque
+dr6,kb5,u,Almasjid Ilala querter
+d8g,kpr,m,Masjid songea
+gdc,e0a,u,
+gw8,dk0,m,Masjid Baabul ilm
+h6n,h9e,u,Sinza Islamic centre
+czp,haz,m,Masjid Baytul
+cfm,h6o,m,Masjid Noor
+bgp,jpu,u,Mnajaahil Islamiyya
+c4n,hyk,m,Masjid Aqswaaa
+c5p,hqg,u,The center for Islamic Tawhiid Markazi Tawhiid 'Islamiya'
+cdh,huu,u,Almadrasat Makas Imaanil Islamiy
+crg,hto,u,Madrasa kwa Dobe
+pmf,f1f,m,Masjid ay-khalili
+amu,b5s,u,
+a76,9vo,m,Masjid Taqwa
+8ng,910,m,Mtongani Masjid
+83y,96r,u,Al.mahshar
+88i,8xj,m,Madina Mosque
+8im,a90,m,Darajani Mosque
+8ve,azq,u,
+8le,av1,u,
+q7m,e7j,m,Masjid Nuru
+qdf,e2n,u,
+ql7,eh6,u,
+ear,eco,u,
+c2e,foq,m,Masjid Ahmadi I. Al-Maseeid
+ceg,fty,m,Adili Mosque
+c1o,gri,m,Masjid Islamiya Tabata liwiti
+i0w,fvs,u,Msikiti wa mbuyuni
+b1o,iw9,u,
+ax6,jc2,u,
+f4h,emi,u,Mashine kwa Shule
+dsm,erq,m,Miraba Mosque
+dru,ew5,u,Al-Madrasasat Thanawiy Islamiya
+dry,eu7,u,
+fo9,fxp,m,Masjid Jumuiyatil Islamiya
+dt2,a03,u,
+d29,elu,m,Al-masjid Aqswa
+d7u,eda,m,Al Masjid Umar Bin Khatwab
+db0,dst,m,Mangara mosque
+fed,hhi,u,
+9nc,dqk,u,Msikiti wa Magereza
+89f,cr8,u,muslimina (mbwambwe)
+7xi,clj,u,alshamal
+94x,d2t,m,Masjid Shafy Mosque
+a60,coh,u,
+8r6,cor,u,markaz
+97j,dsb,u,
+98x,do2,u,Msikiti Wa Mtakuja
+a77,cs0,u,
+dnu,jkv,u,
+es8,kip,u,
+ew6,k6m,u,
+eq7,kgn,u,
+ebo,lh7,u,swainarayan temple
+aso,k20,u,
+bgr,jpt,u,
+b94,jos,u,
+bdq,k0c,u,
+g0t,iwh,u,Madrasa & Nursery School
+g2h,iqt,u,almasjidul tandale
+gsd,j9j,u,
+eo0,jhu,u,
+cz5,gae,m,Masjid Liwiti
+cza,ga4,u,Kavesu
+ce8,gj9,m,Masjid Ibni Baazi
+d23,fub,m,Kaburi Mosque
+cs1,fzc,m,Masjid Liwiti
+d26,fud,u,Sundown
+cub,gbr,m,Masjid Amani
+clh,gak,m,Abureira Mosque
+czc,ga4,m,masjid Taqwa
+cs2,fzf,m,Masjid Taqwa
+chp,ccm,u,Awatif hassan salehel dhaybyib
+dla,efj,m,Masjid Muzdalifa
+c8n,d6o,m,Masjid Nuru
+dh9,cx8,u,msikitini
+cg2,cmm,m,Masjid kwa ditopile
+gri,iem,m,Masjid Taqwa
+ghe,i7u,m,Masjid Sham
+fao,5gu,m,Massjid Shariff Mosque
+dp9,7f4,m,Kwatalani Mosque
+dpx,770,m,Masqat Madinah Mosque
+dwy,6jw,u,
+etu,6uf,u,Masjeed Noor
+e9r,7n8,m,Masjid Taqwa Mosque
+es3,7k8,m,Jihad mosque
+for,4y0,m,Al Masjid Suni
+g7n,6cy,u,
+dod,7po,m,Bbupoa mosque
+bmp,7u5,m,Al-Nour Mosque
+by1,8dx,m,King'azi A Mosque
+cnq,7wd,m,King'azi A mosque
+aiw,6kd,m,Lailat Kadir Mosque
+am0,6ul,m,Swali Suni Mosques
+ain,6mg,m,Masjid Huddat
+ayg,5nb,m,Masjid Nury
+e21,8ca,m,Masjid Masharu
+cx5,ifa,u,Mulzah Wilmar
+ks7,gwq,m,Masjid Al-Ihsan
+clh,iql,m,Masjid NNUR(Makukula)
+cr1,is0,m,Masjid Ghadafi
+ctn,iq1,m,Kibonde Maji Masjid
+d8k,it5,m,Masjid Nabawia
+d2v,iok,m,Masjid Bofu
+cj5,is1,m,Sheli Masjid
+d96,ix9,m,Masjid Jabbal Hiraaa
+d0z,ixv,m,Msufini Masjid
+cvv,jcj,m,Mitungi Mosque
+d1d,jcu,m,Gulam Mosque
+d10,jhi,m,Alforcani Mosque
+cq1,jhn,m,Dume Mosque
+cv4,j4n,m,Buguruni Mosque
+cv9,jjv,m,Answary Mosque
+ck2,j5t,m,Mgumba Mosque
+cha,j4q,m,Swahiba Mosque
+ccj,izd,m,Albaany Mosque
+fro,kn9,m,Masjid Nadhifu Mosque
+flc,kmd,m,Sheikh Fadhili Masjid
+fjy,kmx,m,Bi Rela Masjid
+f53,kht,m,Kisoma Masjid
+cye,k6q,m,Masjid Dodoma
+d46,jut,m,Masjid Tagwa
+d3p,k1y,m,Masjid Shafii
+cx8,k3b,m,Masjid Makuti
+d9p,jog,u,
+djw,jje,u,Quadiriya Islamic Centre
+cxm,jkg,m,Kadiria Mosque
+d4i,jpa,m,Somali Mosque
+cq3,js0,m,Quba Mosque
+d0v,jqk,m,Masjid Rahman
+dbp,kdo,m,Masjid Mwinyi
+d8j,khw,m,Masjid Istiqama
+jy1,hxz,m,Umar Bin Khatwab Masjid
+jz1,hyr,m,Shamsia Masjid
+kzo,hku,u,Msikiti wa wapemba
+l47,h89,m,Al-Maktoum Mosque
+l2o,h36,m,Alhudsa Mosque
+m9n,hlj,m,Kwa Zena Masjid
+m8d,gn7,m,Maarifa Masjid
+k6l,hcw,u,Msikiti wa Londa
+kd2,h6l,m,Ukwamani Mosque
+hde,i72,m,Masjid Al Nuur
+gyh,iq6,m,Masjid Kijitonyama
+gtj,j11,m,Masjid Salami
+ge7,ien,m,Waruguru Mosque
+ggp,i80,m,Masjid Sham
+gqf,idf,m,Masjid Taqwa
+gbi,isv,m,Mkali Masjid
+dki,f1s,m,Dalueshi Mosque
+dlr,eyw,m,Mshindo Mosque
+dej,f5i,m,Tawfiq Mosque
+dpp,g8q,m,Masjid Al Rauf
+da1,g5s,m,Nyambi Mosque
+dd3,fqn,m,Bin Masoud Mosque
+dma,fqr,m,Shabbab Masjid
+dil,gpp,m,Mzee Ramadhani Mosque
+d6m,gcz,m,Chonde Mosque
+ddo,glr,m,TIDC Mosque
+d8v,gnl,m,Khadiria Mosque
+exe,c8m,m,Mtolo Mosque
+ejk,cuk,u,Msikiti wa Vinne
+g35,egm,m,Alpha Imailia Mosque
+elz,dcv,m,Masjid Nuur
+f6b,daf,m,Masjid Tanesco
+f5v,dun,m,Masjid Ngangasi
+f9p,e7o,m,Masjid Lilah
+fqj,dr0,m,Alhaman Mosque
+fgt,e6v,m,Kahera Mosque
+fi2,e42,m,Swabirini Mosque
+eu7,bmv,m,Bulula Mosque
+e86,c12,m,Mlingo Masjid
+dxg,b21,m,Nur Masjid
+dxv,bm1,u,
+dx8,bt7,m,Kaanani Masjid
+gl1,dp6,m,Korogwe Mosque
+g89,eif,m,Masjid Imtithaly Baruti
+dm5,cwj,m,Bonyokwa Mosque
+dec,c74,m,Martin Mosque
+dcq,bu0,m,Mbaga Mosque
+byl,czv,m,Furqan Masjid
+bz3,cyh,m,Nuru Mosque
+bte,d18,m,Kwamnenga Mosque
+cel,bxp,m,Kwa Mwanamanga Mosque
+cfy,bdm,m,Masjid Othmaan Bun Affaan
+cnx,bk0,m,Mwajirina Mosque
+h0o,kjk,m,Masjid Swahilina
+gmx,kmc,m,Tauba Mosque
+gb3,kof,m,Bakwata Mosque
+jps,g3a,m,Londa Mosque
+iyc,fn0,m,Mbonde Londela Masjid
+iq6,f7c,m,Masjid Toab Mosque
+hst,ew8,m,Mbezi Mosque
+esj,ki1,u,Masjd Jibreel male madrasa
+eqd,keb,m,Nura Mosque
+fdk,jw7,m,Shazria Mosque
+eve,k9j,m,Masjid HAQ
+f9s,fwf,m,BAKWATA Mosque
+ex1,g23,m,Zam Zam Mosque
+eu1,fj1,m,Pogoroni mosque
+gla,j2g,m,Makuti Mosque
+gov,j9v,m,Masjid Islamic Mosque
+gle,j1i,m,Masjid Twariq
+g6q,iyz,m,Masjid Shura
+fuu,jrv,m,Juhudi Masjid
+fww,jo1,m,Masjid Mchangani
+fc9,ibf,m,Masjid Jihad
+epm,iq0,m,Hidaya Mosque
+euk,isp,m,Tadaiya Mosque
+eon,j31,u,Ikh_waan Islamic Centre
+et5,j2w,m,Wazee Mosque
+f32,j6a,m,Mwembe Chai Mosque
+f13,j0i,m,Libazi Mosque
+f8q,ir9,m,Al Masjid Rahman
+e1i,k5j,m,Msikiti mosque
+dr2,kwc,m,Masjid Madina
+dwm,ktd,m,Masjid Bagdad
+67d,93d,m,Masjid Alislamiya
+674,9cw,m,Madrasa and Mosque
+6wt,9lu,m,Kwa Chachara Mosque
+6q7,8yf,m,Tazara Mosque
+73n,8mh,m,Masjid Al Sawafi Dunda
+68r,8pe,m,Maembe Mosque
+6bs,8ug,m,Faljil Mosque
+69o,99l,m,Masjid Kheri
+7jc,96j,m,Masjid Qadim
+75m,96n,m,Rahisi Mosque
+7vd,9pb,m,Masjid Nnuur
+7rv,9k1,m,Masjid Masoud Sharif
+7jl,8gu,u,Madrasat Tarbia
+7jw,8lv,u,Madrasa Al_Munina
+7ly,8lc,m,Masjid Kheir
+53x,85m,m,Amani Masjid and Madrasat Islamiya
+fi7,j0z,m,Nulbalala mosque
+fkm,idn,u,Al Rahman mosue
+ffa,if8,m,Nurul huda mosque
+fj3,isz,m,Miftaha mosque
+hgr,kvz,m,Masjid Rahman
+iat,kc5,m,Masjid Abubakar
+is3,l2v,m,Masjid 36
+i5b,kot,m,Masjid Adl
+i0q,kjn,u,Swafaa Islamic Center
+i1y,k65,m,Davilla Mosque
+ib1,iw4,m,Munawwar Mosque
+h7v,jlb,u,
+i0f,jzk,m,Alkariya masjid
+i16,juq,m,Mkadamati mosque
+edv,k77,u,Fati-Hil Madrassat
+eoy,jhc,m,Kisumu Mosque
+elq,k76,u,Madrassa Noor
+e7i,le1,m,Bilal Mosque
+fxg,8wq,m,Swalihima mosque.
+gao,8nj,u,Bank of Africa
+fw8,7eb,m,Masjid Nuru
+fua,832,m,Masjid Rahman
+g7v,83p,m,Masjid Imaan
+dh9,8q3,m,Kwa Nipe Mosque
+e3s,93l,m,Manzese Mosque
+eo5,93x,m,Ibrahim Mosque
+fdd,aax,m,Mtakuja mosque
+dl4,99y,m,Magauni Mosque
+e30,9o4,m,Almasjidi Mosque
+cp3,ek1,m,Ab- dhahiry Mosque
+bvz,enw,m,Badiria Mosque
+cb7,ezu,m,Umbwelani Mosque
+bhr,fgf,m,Azhar Mosque
+bwb,ezl,m,East Karma Mosque
+boq,etp,m,Migomba Mosque
+bp3,dyp,m,Fil Sabili Llahi Masjid
+c4b,e4e,m,Masjid Rahman
+clf,f7q,u,Madrasat ya Qadramat Rasoul
+hbl,hep,m,Islamiya Mosque and Madrassa
+gdr,hxy,m,Masjid Fisajibillahj
+gmz,hiq,m,Jiddah masjid
+gdc,h86,m,Masjid Swaffa Mosque
+cyy,h50,m,Masjid Munawar
+d4v,gnw,m,Masjid Mina
+d1p,gv1,m,Masjid Muunin
+cm1,gx4,m,Masjid Riyaadhu Islaamiu
+d6p,hkb,m,AZ Sharifu Masjid
+d4p,hh5,m,Aqwa Masjid
+d6s,hm3,m,Lukuu Masjid
+d68,i3k,m,Masjid Wakfu
+do0,hn1,m,Masjid Nuur
+dfn,i4i,m,Masjid Dhawwa
+dqd,hya,m,Masjid Islam Mosque
+dmf,hz1,m,Masjid Swabul Mosque
+dri,gjv,m,Masjid Noor
+g8q,icn,m,Masjid Baharin
+fzk,ids,m,Masjid Munira Mosque
+g41,ibd,u,
+fxj,iup,m,Masjid Mbuyuni
+g59,ijt,m,Masjid Omary Farouk
+g56,ioy,m,Masjid Mubarakat
+bom,hnb,m,Masjid Sarafia
+bmz,h6y,m,Masjid islamic tauba
+boa,hfd,m,Masjid Rahman
+bm5,hfi,m,Masjid Al-Nuhu
+btp,hbt,m,Masjid Zavara
+buf,haw,m,Masjid Lilah
+cp1,i59,m,Masjid Relini
+cpf,huz,u,Msikiti kwa Mzee Khatibu
+cil,hxk,m,Al masjid kanuni
+c9k,hnl,u,Msikiti wa Kichanga Chui
+c9k,hu4,u,Msikiti Dume
+ccw,i4y,m,Masjid Spenco
+c8o,i7t,u,Msikiti wa Kidarajani
+f3s,lx3,m,Maamur Mosque
+f6i,m0e,m,Jamatkana Masjid
+ejz,lhj,m,Baniani Mosque
+g31,g44,m,Terminal Masjid
+fyq,gky,m,Rubada Masjid
+fo6,her,m,Al Masjid Hisan
+gd4,ff5,m,Msewe Mosque madrasa
+gcu,ffc,m,Masjid Islamiah
+flr,g1t,m,Nuurhudah Mosque
+fy6,fjs,m,Mwajirina Mosque
+ghf,fqy,m,Water institute mosque
+9nq,dqn,m,Magereza Mosque
+aiq,cqt,m,Masjid Rahman
+a4p,cen,m,Masjid Iddi Sudi
+a9h,d14,m,Kipwimbwi Mosque
+83g,d50,m,Masjid Makobe
+8ru,cva,m,Masjid Nassor
+8k1,d8c,m,Masjid Sharifu
+bdg,jwq,m,Masjid Swahaba
+auz,k36,m,Arab Mosque
+at3,k6g,m,Makuti Mosque
+at9,k2c,m,Ibazi Mosque
+b4t,jli,u,Latwif Islamic Center
+b84,joy,m,Makuti Mosque
+etn,lfb,m,Brahmar Kumaries Masjid
+fec,l7i,u,Muhumbili Musjid
+d5i,hjq,u,
+8tt,kwt,m,Masjid AL-HUDA
+ga0,1m2,m,kwa kubwaya mosque
+ipk,ivk,u,
+etf,jwr,m,Kichangani Mosque
+duf,jdx,u,
+ebr,l75,u,Masjud Shadhully
+e6z,kwk,u,Omar Bin Khatwab
+egq,k33,m,The Registrated Trustees of Masjid Mwinyimkuu
+e1t,kxf,u,Madrassa
+e3y,lfa,m,Masjid Manyema
+e9a,l1y,u,Al madrasat Mwanaasha
+e32,iu9,m,Masjid Al-ghadiir
+dmo,ku7,u,Al-Noozlah Islamic Center
+eap,l62,m,Zawiyat Mosque
+eey,kxq,u,
+e3s,j8a,m,Masjid Islah
+e50,kwc,u,
+e3y,ipi,u,
+emp,k9t,m,Masjid Nur
+e38,krq,m,Ally Masjid
+e42,lfv,m,Masjid Manyema
+dpq,ik2,m,Masjid Rahman
+eg7,jt0,u,
+dyi,kqc,u,
+dts,hmh,m,Jamia Masjid Imail Giga
+dxe,j78,u,
+eax,l2c,u,Madani Markaz
+e4e,l4h,m,Masjid Alaqswa (Makone)
+drn,kx9,m,Madina Mosque
+e96,l5l,u,Bismillah Mashallah
+ey1,lcr,u,
+fnn,kol,u,
+g4i,kps,u,Suleiman Bin Hamoud
+eam,l5q,m,Zawiyat Mosque
+f58,kh9,u,BAKWATA
+fb6,kkr,m,Tambaza mosque
+6uo,lq5,m,
+ess,kiu,m,Madrasatu Jibriil
+f89,jz8,m,
+fae,jwx,m,
+eqg,kec,m,
+f7q,k5c,m,
+ej4,kaa,m,Madrasa Tul
+ej1,kaj,m,Madrasa Tul
+ep0,jhd,m,
+eo0,jhw,m,Kisutu Mosque
+ego,k33,m,The Registrated Trustees of Masjid Mwinyimkuu
+etb,jwu,m,
+e50,kwe,m,
+e7b,ldg,m,
+eez,kxn,m,
+ean,l5r,m,
+eaq,l61,m,Zawiyat Mosque
+efa,l6v,m,
+efp,l7i,m,
+ev9,lct,m,
+ef5,l6i,m,
+efr,l79,m,
+eun,ld2,m,
+dxv,i2q,m,Jaba Mosquit
+e54,jov,m,
+dpb,ik7,m,
+dxo,i2n,m,
+e3x,j8c,m,
+e38,itd,m,T.I.C masjid Al-Ghadir
+dtr,hmm,m,Jamia Masjid Ismail
+drp,kxj,m,Madina Mosque
+e1h,k5h,m,
+dt1,kxm,m,Tanbiih Madrasat
+dr7,kb6,m,Al-Masjid
+dye,kqb,m,
+f5j,khb,m,
+fnm,kok,m,
+fb5,kku,m,
+g4g,kpe,m,Madrasat Suleiman Bin Hamoud
+fmn,kov,m,
+g4i,kpu,m,Jamia Suleiman Bin Hamoud
+faw,kjl,m,Masjid Iswillah Tambaza
+fl1,kmd,m,
+ek5,jka,m,Fulfilling Obligation
+ef3,l7c,m,
+efb,l73,u,Holy Quran Madressa
+h71,fsr,m,Msaud Mosque
+f0a,he5,m,Madina
+d03,hsr,m,Mzizima Mosque
+fo6,hep,m,Al Masjid Hisan
+f40,ijm,m,Msikiti Mdogo
+ate,ihg,m,Al Madrassat Qudrat-Lillah
+fus,in0,m,Masjib Bi Mtumwa
+eif,i2e,m,Masjid Qadiriya Mgaza
+6u1,lpp,u,Miraj Islamic Center Tanzania
+rs7,clr,m,Pazi mosque
+s8w,bfv,m,Masjid Ul Haqq Boko
+ra4,ciu,m,
+dz9,hhi,m,Msikiti wa Nida
+o5q,clq,m,Kwa Wasambaa Masjid
+p43,cwr,m,Madrassatul Ridhwaa
+pq4,efn,m,Masjid li Majumuilislamya
+dmc,hzb,m,Masjid Aqswa
+f8w,j84,m,Madrasatu Istiqaamatul Mu-Umin
+feq,j4k,m,Al Madrasat-Hidaya muslim
+ff8,ifc,m,Al-Mazjid Nurul-Huda
+fko,idk,m,
+g2g,iqs,m,
+fs8,idu,m,Mu-Umina
+g41,iyi,m,
+fqp,iyc,m,Masjid Taqwa
+g44,ibc,m,
+g56,ioy,m,
+fxe,iur,m,
+g0q,iwk,m,
+9ga,h5k,m,
+a5g,j9i,m,
+a5f,j0p,m,Al-Masjid Rahman
+a4v,iun,m,Al Madrasat Issaquah Islamiya
+cw4,lid,m,Masjid Hacib Malek Kabucu
+czb,ku5,m,Masjid Hidaya
+ax4,jc6,m,
+b09,im2,m,Nurul qamariyyah
+d65,h6m,m,
+d7a,i3l,m,
+i9p,kc6,m,Mosque Abubakar Swaddiq
+dsl,h3r,m,Masjid Firdause
+ibn,khb,m,
+fp4,hds,m,Al-Masjid Ihsan
+ebk,ifu,m,Tegemeo
+i1e,kis,m,Masjid al iitiswaam(Butembo)
+feo,hhm,m,
+dti,gph,m,Masjid Nuru ( Kwa Ngunde)
+dqc,hzy,m,Masjid Islamia
+esc,gze,m,
+cr9,hfq,m,Masjid Jamiya
+evp,itx,m,Iptidaiya Mosque
+cfk,h6u,m,Masjid Noor
+ex7,ifp,m,Mangala
+eo9,ha2,m,Mosque
+i5g,koy,m,Masjid Adl
+hzk,kke,m,
+hzg,kkv,m,
+ecl,iz9,m,
+ecm,izj,m,
+e50,ipf,m,Kwamtale
+ecl,izv,m,Aliy Hassani Mwinyi
+ec5,izw,m,
+ebk,j0c,m,
+ecb,j0j,m,
+ecr,j0a,m,
+gfn,jat,m,Masjid Hidaya
+ewh,hdu,m,
+cc1,l47,m,Madrasat Masjid Jamuhuria Islamiya
+efl,hza,m,
+cbl,l4d,m,Masjid Jamhuriya
+e5z,iet,m,
+exm,io7,m,Almasjid Ummu Kailan Mosque
+crg,liu,m,Al Fattahy Islamic Centre (Friday Mosque)
+g94,j55,m,
+g4i,jhn,m,
+f8t,ir8,m,Al Masjid Rahman
+hra,kk2,m,Masjid Al Noor Mosque
+eoc,iid,m,
+ei2,iza,m,
+ei7,htn,m,
+ei0,htr,m,
+f0t,gon,m,
+ezz,gos,m,Masjid Mubarak
+cge,j28,m,
+cmf,lch,m,Masjid Thamarat
+f2t,icx,m,
+f1z,ico,m,
+f23,icd,m,
+f1z,icy,m,
+chd,lgn,m,Zamzam Mosque
+eby,hfo,m,
+f8p,ijh,m,Msikiti wa Joging
+ewc,j3b,m,
+evc,hnp,m,Msikiti Mdogo
+etp,ho1,m,Msikiti wa Papa
+eu2,hod,m,
+fzi,jrq,m,
+ex3,hsl,m,Masjid Qadiriya
+hde,i6y,m,
+ezz,hfa,m,Kibraten
+g1z,f6e,m,Masjid Salmaa
+g20,f9n,m,
+fua,hxk,m,
+fmy,hvo,m,Masjid Qudsiya
+gcw,ffb,m,
+ghb,i7t,m,
+g4x,f90,m,Masjid Baituli
+fu5,f1n,m,Masjid Noor Muumin
+gw7,djz,m,
+ghz,h09,m,Madrid Madrasat Yaasin
+fbk,i57,m,Msikiti Wa Mpita
+c9q,itz,m,
+f7b,i3e,m,Wapemba
+ghg,hnr,m,
+chy,j8m,m,Manazill All
+d9o,jof,m,
+d9j,ixn,m,Masjid Jabbal Hiraaa
+b92,jos,m,
+b70,jmz,m,Al-Madrasatul Baabul Jannat
+ddm,k8y,m,Masjid El-Dawail
+b9p,k41,m,
+bak,k41,m,
+d1f,ixw,m,
+cfp,ikg,m,Mnyamani Mosque
+blt,jx1,m,
+ccj,iza,m,Masjid Al-Albaany
+dc8,kdz,m,
+epz,lrs,m,
+cdq,j18,m,Maktaba Ya Msikiti Al-Albaany
+gln,jzk,m,AL-Madrasat
+c27,hq3,m,
+d2v,ioh,m,
+cuy,j4t,m,Buguruni Mosque
+eu3,gxr,m,Ibin Masoud Masjid
+bog,kvt,u,
+gy9,jyp,m,
+dyt,gzk,m,Masjid Kimbugu
+d00,ik6,m,Masjid Rrahman
+b9z,k4f,m,
+baf,k4r,m,
+baq,k4p,m,
+7h6,kqx,m,Almadrasatu Ssalaamatu l-Islaamiyyat mosque
+dwo,lts,m,Al Jumaa Mosque Kitumbini
+dyo,lup,m,Sunni Muslim Jamaat
+e4l,lmw,m,Masjid Al Rawdha
+ahn,jxc,m,
+blq,jxb,m,
+iyr,iea,m,Mikocheni B Mosque
+b9v,k3q,m,
+ag0,jfu,m,Tarbiyatul Islamic Center
+9xw,k4d,m,
+9wo,jhk,m,
+a3c,l2p,m,Masjid Kombo
+9bn,kzm,m,Madrassatul Hidaya
+edk,lvr,m,
+99b,l1k,m,Madrassatul Buraaqu
+c6p,h12,m,
+aa2,lte,m,Masjid Chaurembo
+a25,jsr,m,
+c31,gst,m,
+a56,ks9,m,Madrassatul Iqraa Islamiya
+a4q,kr5,m,Madrassatul Ibt Daiya
+9j8,l1c,m,Mabox mosque
+bvs,gn9,m,
+9h5,l6q,m,Madrassatul Rahman
+9xx,l5v,m,Masjid Aisha
+9l1,l9z,m,Al Masjid Muhajirina
+9a3,ktb,m,Masjid Nuru lhudaa
+a0v,ldt,m,Alhaziz Mosque
+czd,ga3,m,
+a85,lfd,m,Masjid Taqwa
+d25,fud,m,
+a8d,h43,m,Masjid Jongo
+am5,hau,m,Masjid Bilali
+ao4,hap,m,Masjid Bilali
+a58,hhz,m,Masjid Aqswa
+c31,ici,m,Masjid Hassanat Kwa Kisengo
+c1m,i4w,m,Al Masjid Istiqma
+c9u,ibz,m,
+bvq,hkd,m,Masjid L-Khadhwir
+bnw,heb,m,
+bue,hax,m,Hilal Mosque
+bmb,hf2,m,
+bjp,hcm,m,Murzah
+bro,hr2,m,Madrasa
+fyv,i01,m,
+fop,i5i,m,Manzese Mosque
+c86,i6n,m,
+c8a,i72,m,
+cei,hv3,m,Almadrasat Makasi
+ca8,hl7,m,Masjid Hiari
+f9u,hpv,m,
+g1n,hod,m,Masjid Karim
+g3b,g09,m,Masjid jamiil-Muslimiina
+d5f,hjq,m,
+cyy,h4z,m,Masjid Munawar
+d7q,hav,m,Msikiti wa masoko
+gw1,exd,m,Masjid Nuurul Yaqiin
+g39,g41,m,
+dmc,hyz,m,Masjid Swabul Mosque
+d5q,hx1,m,Warangi Mosque
+asz,k1r,m,
+d6o,jrw,m,Madrasatul Mohamadiyatul
+ban,k3r,m,Tungi Friday Mosque
+bah,k30,m,
+bbe,k35,m,
+b6n,jqh,m,
+cx5,k2n,m,
+e4h,h59,m,Tabata Mosque
+ddp,gls,m,
+97q,jq9,m,Al Masjid Mustaqiima Y. Dovya
+9ji,j0h,m,Masjid Swadakta
+d8w,gnk,m,
+8xp,ish,m,
+8xc,isj,m,
+9t0,j74,m,Kigunga Mosque
+dd6,fqn,m,
+775,m07,m,
+8y1,iwx,m,
+78f,m67,m,
+dki,f1s,m,
+dlr,eyv,m,
+dil,gpn,m,
+93d,jhy,m,Al Masjid Haq
+a9o,hrs,m,AL-Masjid Makuti
+7or,lwh,m,
+d6n,gd0,m,
+9mp,jjy,m,Al Madrasat Ahbab Rasuulillah
+9sn,j2x,m,Madrassatul Mbonde
+9vo,j37,m,Masjid Majimu Wat
+4mr,pkv,m,
+9gb,jdc,m,Al Masjid Munawara
+9k3,j0s,m,Madrassatul Tarbiyya
+a39,it4,m,Masjid Tawhid
+a6t,irj,m,Al-Masjid Taqwa
+g8u,icd,m,
+cw0,jci,m,Malapa Masjid
+da3,g5r,m,
+ac6,iqe,m,Masjid Fisabillah
+ajw,hvr,m,Al Madrassatil - Fallaa
+apv,h6u,m,Masjid Muumin
+ad9,h5q,m,Masjid Shibri
+av0,hy6,m,Masjid Taqwa
+ady,heb,m,Masjid Al-Fridaus
+add,hk7,m,Masjid Al Farouq
+awf,if6,m,Madrassatul Muswaw-Wara Islamic Centre
+awy,hki,m,Mosque
+aoh,hje,m,Masjid Nuur Kiwalani Mivinjeni
+aoa,hzq,m,Masjid Mto Nyungu
+arl,hpj,m,Masjid Rahma
+agy,i0c,m,Masjid Bwawani
+app,ip4,m,Al Madrassat Shamsiya Kiwalani
+aqj,hgb,m,Madrassatul Taqwa Kiwalani
+aux,i6i,m,Madina Tul Munawal
+b4m,i8c,m,Masid Nur
+aqv,ieb,m,Masjid Fisabililah
+ani,iwj,m,Madrassatul Tambihi Kwa Kinunga
+asz,inu,m,Binti Mussa Mosque
+aj0,iqv,m,Masjid Mazongela
+8s2,cve,m,
+8r6,cor,m,
+dm4,cwh,m,
+dh6,cx9,m,
+dea,c74,m,
+cnw,bjy,m,
+byy,cyd,m,
+btf,d14,m,
+bjt,jj1,m,
+b2c,jpr,m,Al-Hikma Mosque
+hek,irb,m,Mikocheni mosque
+s9q,c1l,m,Boko Mosque
+sbp,c5q,m,Masjid Ahogwa
+lvi,f20,m,Masjid Hashim
+l5q,ffp,m,Masjid Mubaraak
+sja,bii,m,Masjid Istiqama
+pej,d34,m,Madrassatul Rahmani Wazo
+pev,d3d,m,Masjid Rahman
+snl,bye,m,
+r9d,cqk,m,Daaru-Ulumi Mosque
+qrj,e9h,m,
+qr9,e95,m,
+lhb,f5d,m,Masjid Sakina
+pq6,e8u,m,Kwa Pingili Mosque
+p56,dag,m,Mahurumaini Mosque
+qal,dz2,m,Masjid Taqwa Tegeta Kibaoni
+lo1,fgx,m,Masjid Muhajirina
+prr,dnz,m,Masjid Hidayatul Islamiya
+oqo,cjk,m,Nour Masjid Mosque
+gwi,61k,m,
+t37,807,m,Masjid Sharif
+ets,6ue,m,
+gl6,a56,m,Msikiti wa Makea
+8r7,9pp,m,Mjesa Masjid
+dcq,bu2,m,
+k1i,fzv,m,Mzee Juma Masjid
+erz,7k9,m,
+ofr,dft,m,Masjid Swafaaa
+nhy,czx,m,Masjid Makuti
+byl,czw,m,
+aiq,joe,m,
+8xe,isd,m,
+8z0,jec,m,
+acy,m5d,m,Masjid Tahakiki
+b1n,iwc,m,
+iim,ks0,m,Masjid Anwaar||Anwar Mosque
+gl1,dp7,m,
+e3e,i45,m,Al Masjid Istiqama Al Qadiriya Tanzania
+dg1,i4a,m,Masjid Sabur
+hqq,i5o,u,
+8r8,9p1,m,Madrasat Islamic
+842,kkf,m,
+8xi,isl,u,
+7oz,lwn,m,
+7go,kqp,m,Msikiti Wa Kizuiani||Kizuiani Mosque
+aio,joq,u,
+e8s,m1s,m,
+gc7,e2f,m,
+de3,gx8,m,Masjid mina
+ezx,ght,m,Masjid Suratal Mustaqim
+emc,ha3,m,Masjid Jabar hira
+ce7,gj8,m,
+dz0,m31,m,Burhan
+e1s,m0d,m,Khoja Ithna Asheri Jamaat
+dzg,m36,m,
+dwa,lwo,m,Darkhana Jamatkhana [17]
+c5r,hqg,m,
+crg,hto,m,
+otj,fuf,m,
+9q8,99j,m,Masjid NNuru Istqama Mosque
+b06,9h3,m,Mwembe kiboko
+ayo,9k3,m,Mskiti wa Kwa Mufti
+97a,9r8,m,Market Mosque
+a78,9vo,m,
+bcg,971,m,Mskiti wa kwa Orio
+9yr,a4g,m,Makuti Bangulo
+ad8,adm,m,Mhogo mchungu
+ayz,8nx,m,madrasat
+9lg,9og,m,Msimbazi Msikiti Mpya
+asb,9p8,m,Kwa mufti
+aw8,9o9,m,Kwa Mufti Masjid
+az7,8oc,m,msikiti hali ya hewa
+9t6,9pn,m,Nuru Islamia Masjid
+9ye,a2z,m,Al-Madrasatu Saadiyatu L_Islamia Bangulo
+8vb,azs,m,
+cxz,h4d,m,
+d1o,guy,m,
+def,gxu,m,
+ql7,eh8,m,
+qdf,e2o,m,
+rez,dr1,m,
+q7p,e7i,m,
+g7s,83n,m,
+fw4,7eb,m,Masjid Nuru
+fda,aav,m,Masijid Haq
+eiq,cuw,m,Msikiti
+g3a,ego,m,
+f3z,dl4,m,
+cuh,gbt,m,
+cs0,fzd,m,
+ceg,ftz,m,
+c0o,fzu,m,
+clh,gak,m,
+c1o,grk,m,
+cz6,gae,m,
+bhn,fgh,m,
+bpd,f0w,m,
+cb6,ezx,m,
+bmf,ftu,m,madrasatul
+bn7,fwf,m,tawhiid
+at0,fvi,m,masjid amana
+ecb,d3w,m,Msikiti
+f5t,dcv,m,
+eln,deq,m,
+i0y,fvs,m,
+eas,ecm,m,
+am0,6ub,m,
+ain,6mj,m,
+jpn,g35,m,
+iyc,fn2,m,
+dft,8ae,m,Al Masjid Lillah
+axt,j0y,m,
+f9c,epb,m,
+dej,f5j,m,
+dm1,ezm,m,
+f9q,fwa,m,
+fo7,fxq,m,
+g7l,c4o,m,Daruli Mustafa
+dpr,g8p,m,
+e9c,atv,m,
+eas,ant,m,
+emk,az7,m,
+dt2,a02,m,
+d28,els,m,
+d7v,ed5,m,
+dl8,efi,m,
+fpe,i4u,m,
+fag,hpz,m,msikiti wa kione
+fea,hhk,m,
+fwy,i2j,m,
+a79,cs0,m,
+901,drx,m,
+94y,d2s,m,
+97j,dsd,m,
+89b,cr9,m,
+8jx,d8d,m,
+9nc,dqk,m,
+83e,d4y,m,
+7xg,clm,m,
+a60,coi,m,
+grf,iem,m,
+gdq,if6,m,Waluguru Mosque
+gxp,irg,m,
+dfs,jwz,m,
+ddt,jq7,m,
+esd,i1q,m,Masjid Aqswa Kwa Njani
+h7v,jl9,m,
+f6m,m0b,m,
+asn,k23,m,
+bdr,k0c,m,
+bgn,jpu,m,
+b4t,jli,m,
+fcz,jg3,m,Madrasa
+fc9,ibz,m,Al -Masjid Jihad
+epi,ipz,m,Hidaya Mosque
+f12,j03,m,Istiqama Mosque
+fp0,jij,m,
+gse,j9n,m,
+g6u,iz0,m,
+gtd,jro,m,
+gry,jnf,m,
+fwz,fgy,m,
+cfz,cmn,m,
+chq,ccn,m,
+c8n,d6o,m,
+faj,5h4,m,Massjid Shariff Mosque
+gwy,618,m,Aisha Mosque
+dp8,7f2,m,
+dpr,77a,m,
+fop,4xw,m,Al Masjid Suni
+exa,7ja,m,Masjid Omary Bin Aktwalib
+e9r,7ne,m,
+cfz,bdm,m,
+gla,j2f,m,
+shd,8ed,m,Masjid Fisabililah
+ry1,c43,m,Wamy Mosque
+rgp,cd4,m,Madina Mosque
+p4j,cxn,m,Masjid Ridhwaa Tegeta
+oba,d2f,m,Maasjid Mahmood Islamiya
+ao6,qjs,m,
+a8g,icb,m,Masjid Al-Aqrabin
+b34,hz1,m,Masjid Markaz
+i59,kem,m,Sunday Masjid
+9i9,izs,m,Madrassatul Noorlhuda
+fi5,gcf,m,Masjid Nuulrul Hudaa
+9q3,l1q,m,Masjid Malongo
+rs0,coe,m,Masjid Fatmah
+sox,7uy,m,Masjid Markaz
+pkb,elh,m,Al Masijid Mohamed Amir
+cq4,js1,m,

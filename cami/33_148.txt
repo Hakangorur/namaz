@@ -1,0 +1,15 @@
+fmu,yni,m,Roshan Masjid
+fjy,z5c,m,Abubakar Masjid
+fq9,z4i,m,Rehmania Masjid
+g1r,y7s,m,Arfat Masjid
+fk5,xww,m,Inam Masjid
+fmh,y1j,m,Takwa Masjid
+e4n,10fd,m,Jama Masjid
+fov,i3k,m,Jama Masjid
+f6b,jck,m,Madina Masjid
+hnc,lwt,m,Sangli Phata Masjid
+4st,vmn,m,Jama Masjid
+9bk,weu,u,
+ib3,iru,u,
+euz,zf1,u,Idgah Maidan
+gwx,y2h,m,Masjid Umar

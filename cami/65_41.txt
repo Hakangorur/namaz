@@ -1,0 +1,25 @@
+1xc,5l4,m,مسجد
+2r5,63l,m,مسجد اليرموك||Al Yarmouk Mosque
+2hm,74x,m,مسجد
+27z,uy6,m,مسجد عبد الله بن عمر||Mosque
+gab,ydq,m,مسجد ابي سعيد الخدري
+2hp,5dl,u,
+2l,frp,u,
+4w,foh,u,
+588,b48,u,
+fc4,xw8,u,
+wo,boo,m,مسجد ونيس بوعمر||Mosque
+cja,stu,m,مسجد بوجراد امصبيح||Mosque
+b4i,pse,m,مسجد بوترابة||Mosque
+8bo,j7z,m,مسجد محمد بوحمد||Mosque
+3p,rx9,u,
+abj,z1q,u,
+8bp,j7x,u,
+jt,qrj,u,
+fdt,ygz,u,
+fqn,y25,m,مسجد عمر بن عبدالعزيز||Masque
+1xg,5l1,u,
+498,11uu,m,المسجد القديم
+4eu,11tk,u,
+jy,p96,u,
+b4h,ps8,m,

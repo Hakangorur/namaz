@@ -1,0 +1,287 @@
+sy2,9jp,m,Masjid Raudhatur Ridwan
+f1a,ijs,m,
+ewf,idg,m,
+f29,kej,m,
+jia,esp,s,Langgar
+1163,bfk,m,
+10yy,ajk,m,
+zdk,hj1,s,mushola nusaboard
+6ac,d0x,u,
+yua,ung,m,Masjid Bambu
+128m,rf8,u,
+11zf,85v,m,
+fho,lum,s,Langgar
+fa1,ktl,m,Masjid Nurruddin
+f94,kkg,s,Musala Miftahul Jannah
+myy,q40,m,Masjid Hidayatul Mutaqin
+gdh,l9a,m,Masjid Al Hijriah
+hjd,kxj,m,Masjid Fehin
+i3u,knk,u,
+jj5,kcx,s,Langgar
+ck8,maa,m,Masjid As'suada
+h7d,etp,m,Masjid Jami Ar-Raudhah
+oai,b9q,u,
+vjn,9bz,m,
+77w,nod,m,Masjid Jami At-Taqwa
+ia6,lfx,m,Masjid Hasnurul Muhtadin
+fkw,m0n,m,Masjid An Nur
+fg8,8ve,s,Langgar Nurul Iman
+fpt,9wd,m,Masjid Nurul Yaqin
+g5q,8tv,s,Langgar Da'watul Khair
+fit,84y,s,Langgar Ikhlasol Abror
+d68,87n,s,Langgar Al Munawar
+ei1,864,s,Langgar Al Ikhsan
+e7a,85b,s,Langgar Al Mubaroq
+f56,87y,m,Masjid Nussallal Yaqin
+11mm,12hi,m,Masjid Mathlaul Anwar
+22g,a60,s,Mushola Nurul Azhar
+21l,a15,s,Mushola Nurul Huda
+i6p,8pa,u,MUSOLAH NURUL JANNAH
+icu,8ni,u,MUSOLAH DAWATUL KHAIR
+ia9,8oe,u,MASJID JAMI FASTABIQUL KHAIROT
+i4j,8mz,u,MUSOLAH BABUSSALAM
+2br,a0b,m,Masjid Sirajul Munir
+2j5,a2a,s,Mushola Nurul Iman
+i6x,91h,u,MUSOLAH FATHUL HASANAH
+ihx,8lz,u,MUSOLAH ANNIDAH
+iht,95q,u,MUSOLAH ARRAUDAH
+j46,9dl,u,MUSOLAH ISTIQOMAH
+bs9,8hm,m,Masjid Dusun 4 Takisung
+ajo,bio,u,
+ai9,8te,u,
+b79,8ij,u,
+8p3,axu,u,
+8ve,bao,u,
+8yx,bqh,u,
+9sm,8m8,m,Masjid Darul Iqomah
+7yd,bnb,u,
+82s,b04,u,
+akw,8m1,u,
+zqe,n1r,u,
+j85,kg1,u,
+n7l,i1o,s,Musholla
+gms,hy4,m,Masjid Thoiratul Jannah
+ewf,id5,m,Masjid Uswatun Hasanah
+ehz,gue,s,Langgar Al Hijrah
+fs6,gmx,s,Mushola Babul Jannah
+gad,ga5,m,Masjid Hidayatusalihin
+h3t,oot,m,Masjid Darul Istiqomah
+mkw,iq7,m,Masjid Muhajirin
+mzz,jn5,m,Masjid Nurul Hikmah
+933,95t,s,Musholla
+f6g,kai,s,Mushola Nurul Ibadah
+fef,k5q,s,Mushola Darul Muttakin
+fkc,k4r,s,Mushola Darul Fallah
+gp2,lfo,m,Masjid Angsau Pelaihari
+gna,lcx,s,Musholla Darul Falah
+fgv,jh3,s,Mushola An Nur
+f1l,jdf,u,
+etg,jlh,u,Langggar RT 7A
+epr,ju9,u,
+eo9,kbh,m,Masjid Mutawakilin
+eb7,kam,s,Langgar Babussalam
+eum,k6o,s,Musala Al Ikhlas
+e02,sg0,m,Masjid Al Muhajirin
+f6k,phn,s,Mushola Baiturahim
+f36,plv,s,Mushola Baitulhuda
+i3n,qf4,s,Mushola Nurul Muhtadin
+hln,pri,m,Masjid Syafatul Ikhwan
+mcn,rrg,m,Masjid Al Ikhlas
+10y2,gmy,u,
+eti,jzz,s,Langgar Darull Mukminin
+f3f,jka,u,Majelis
+kq2,mjr,u,MASJID DARUL MUTAKIN
+kse,m9p,s,LANGGAR RT.10
+htq,onq,s,Langgar AL Amin
+h90,ozp,m,Masjid Jami
+pmi,efb,m,Masjid Al Hijriah
+7m9,hnc,m,Masjid Al Muhajirin
+7lz,hg6,u,Mushala Nur Ihyaidin
+yf3,4pg,u,
+110x,2ri,u,
+tyv,fim,s,Langgar Darussalam
+tnj,fjq,s,Langgar Darul Aman
+12bj,m2j,u,
+124i,1hr,u,
+7v3,vcu,s,Langgar RT 15 Desa Damit
+7mf,v68,s,Langgar RT 3 Desa Damit
+7eu,vro,s,Langgar RT 5 Desa Damit
+7fb,v2l,s,Langgar RT 1 Desa Damit
+7nl,vh4,m,Masjid Al Mujahidin
+867,v27,s,Langgar RT 16 Desa Damit
+81l,v7o,s,Langgar RT 15 Desa Damit
+8qk,von,s,Langgar RT 22 Desa Damit
+8gj,vuc,s,Langgar RT 23 Desa Damit
+8u7,vea,m,Masjid Al Abror
+8ku,w3k,s,Langgar RT 24 Desa Damit
+ayx,iu6,m,Masjid Syiar Muslimin
+7em,tg2,m,Masjid Miftahul Jannah
+7vl,tjv,m,Masjid Ar Rahman
+858,tld,s,Langgar
+p4o,woq,m,Masjid Sabilar Rasyad
+fi6,mpu,u,Mushala Komplek Sinar Atu Atu
+ekx,lif,u,MASJID AT-TAQWA
+djp,gp0,s,Langgar Nurul Yaqin
+cyt,h7h,m,Masjid Darusalihin
+xc8,7r8,u,
+w2y,6m2,u,
+w70,6iq,u,Mushalla
+wcw,6ev,u,Mushalla
+wij,69w,u,Mushalla
+wml,66y,u,Mushalla
+10ra,gu9,u,
+10lj,7l0,u,
+11du,5fp,u,
+11e6,7b9,u,
+zya,66y,u,
+z5r,7a3,u,
+z0x,7od,u,
+i6n,l7g,s,LANGGAR AL-IKHLAS
+uwg,fgk,s,Langgar Nurul Islam
+hrh,m6t,s,LANGGAR NURUL IMAN
+tzs,few,m,Masjid Jami Ihyauddin
+u3j,fmz,s,Langgar Siratul Muhtaqin
+u8m,fb9,s,Mushola Taufiqurahman
+iyt,kno,s,Musholla
+yxr,8tn,u,MESJID
+ydl,8xj,s,Langgar
+yan,9hd,m,mesjid
+yt7,9hi,u,
+1050,9fc,u,
+z3h,a1m,u,
+zme,hm0,u,
+107a,a0y,u,
+zuh,aim,u,
+ykl,ang,u,
+10z2,ajd,u,
+7vf,vvv,s,Langgar RT 12 Desa Damit
+85g,vqs,s,Langgar RT 13 Desa Damit
+e8z,lyc,s,MASJID LANGGAR DARUL HIDAYAH
+dej,mce,u,MASJID DARUL MUTAKIN
+da5,mby,u,MASJID DARUL IMAN
+dq0,ngc,s,Langgar At Taqwa
+dr7,nsk,s,Mushola Miftahul Jannah
+dls,nrn,s,Mushola Al Huda
+djk,nnz,u,Musola Al Anshor
+dne,n4p,s,Langgar Nurul Salam
+g6u,nne,m,Masjid Nurul Iman
+g0n,nrk,s,Langgar
+f7y,of1,s,Mushola Nurulhuda
+ep0,of8,s,Mushola Babussalam
+dzt,njn,s,Langgar Annur
+dws,njz,s,Langgar Toriqul Jannah
+h63,own,s,Langgar Nurul Huda
+f8x,p9h,m,Masjid Mujahiddin
+fhn,oqw,m,Masjid Al Muhajirin
+fc9,p0z,s,Mushola Darulhuda
+gu8,o7z,m,Masjid Darul Amilin
+gig,nu9,s,Langgar Al Ihlam
+gnz,ndx,m,Masjid Jami Al Muntamah
+f76,nql,m,Masjid Miftahul Jannah
+huo,kwj,s,Langgar Pabahanan
+ea5,knn,s,Mushola Darulfallah
+i85,lsy,s,LANGGAR NURUL HUDA
+hfb,l3i,s,Langgar Baitul Akbar
+dun,nrl,m,Masjid Al Hikmah
+caa,mle,s,Langgar Nurul Hikmah
+c0m,mx0,s,Langgar Nurul Iman
+ro2,fk1,s,Langgar Darul Ibadah
+rnl,fr0,m,Masjid Jami Al Falah
+rfh,fr9,s,Mushola Ar Rahman
+d88,hug,s,Mushola Fastabikul Khairat
+du1,h9w,m,Masjid Darul Muhtadin
+acb,8ic,m,Masjid Jami Antal A'la
+a3r,8g3,s,Musholla
+v0e,94j,s,Musholla Nurussaadah
+10q9,ntb,u,
+un2,fmf,s,Langgar Raudatul Aflah
+uyz,fod,m,Masjid Husnul Khatimah
+uzk,fl7,s,Langgar Al Fajar
+utf,fmb,s,Langgar Nurul Jannah
+vsc,9dd,m,Mesjid shiratul jannah
+xcz,a1g,s,LANGGAR
+wxu,a0j,s,Langgar
+xv6,ifr,m,Masjid Darul Hasanah
+iit,qey,s,Mushola Nurul Falah
+tmb,9dq,s,Langgar Nurul Huda
+255,10bf,m,Masjid An-Noor
+pvw,g1h,m,Masjid Taufiqurahman
+q43,fxg,m,Masjid Jami Khusnul Khotimah
+ed9,f46,m,Masjid Misbahul Jannah
+8e4,fy4,m,Masjid Nurul Qomar
+a36,i30,m,Masjid Syiar Muslimin
+101f,h5j,u,
+me4,tm1,s,Mushola Al Ikhsan
+mjr,tju,s,Mushola Miftahul Huda
+mwu,tqe,m,Masjid RT 17 Darul Muhajirin
+muc,u0l,s,Mushola At Taubah
+luo,stj,m,Masjid Nurul Iman
+mbe,tvj,s,Mushola Baitul Jami'
+m24,twh,m,Masjid Al Mukhlis
+mdw,t60,s,Mushola Darul Ulum
+mf7,t4z,m,Masjid Nurul Amaliyah
+m7n,tci,m,Masjid Darul Istiqomah
+hcu,ev3,s,Langgar Malawatul Khairiyah
+d6t,tbg,m,Masjid At taubah
+gxu,f6y,s,Langgar Nurul Huda
+h52,ex8,s,Langgar Raudatusaniah
+7yh,wey,s,Langgar RT 9 Desa Damit
+7mu,wac,m,Masjid Daruroja
+s2b,l46,m,Masjid Jamiatul Muhajirin
+slt,lf7,s,Langgar dan Yayasan Jamiatul Muhajirin
+mnd,s3z,m,Masjid Hidayatullah
+mi4,rra,s,Mushola Al Hikmah
+maz,rok,s,Mushola Baitul Hairi
+m8k,rmg,s,Mushola Hidayatullah
+ld1,s21,s,Mushola Hidayatul Mualafin
+kwc,rdj,m,Masjid Raudatul Muttaqin
+hmi,raw,s,Mushola Nur Iman
+kkn,r5q,s,Mushola Hayatul Ibadah
+d1h,t6w,s,Langgar Durotun nasikin
+dn8,te3,s,Langgar Nur Muhajirin
+djg,tpi,s,Langgar Nur Syuban
+aku,q5b,u,MASJID DARUL HIJRAH
+fpv,lhg,s,Musholla
+fgy,ke9,m,Mesjid Syuhada
+hal,mb0,m,Masjid Nurul Hikmah
+a1m,n27,s,Langgar Nurul Iman
+fn4,mfc,u,Mushala Komplek Cip
+fv4,mcs,u,Mushala Komplek Bajun Raya
+ftg,mpf,m,Masjid Darul Istiqlal
+ff4,kaq,s,Mushola Nurul Huda
+cng,h4q,s,Langgar Al Huda
+f5l,m9d,u,MASJID AL-IKHLAS
+dko,n6y,s,Langgar Bustanul Tolihin
+dhi,mzy,s,Langgar Riyadus Sholihin
+de0,myd,s,Langgar Nurul Huda
+d34,n66,s,Langgar At Taubah
+dby,n17,u,TPA Sabillal Rosyad
+dbg,n25,m,Masjid Darul Istiqomah
+g6r,nk9,s,Mushola Misbahul Khoir
+h8x,ew5,s,Langgar Al Falah
+ehp,s3k,s,Langgar Arraudah
+86q,t9q,s,Langgar
+73o,u7d,s,Langgar Al Hudari
+o8p,r2p,u,MASJID NURUL HUDA
+hg2,pa8,s,Mushola Nurul Taqwa
+ouf,w52,s,Mushola Al Amin
+m2w,ttq,s,Mushola Al Furqon
+kya,rf3,s,Mushola Nurul Hidayah
+iii,pne,m,Masjid Al Amin
+7ee,wk6,s,Langgar RT 7 Desa Damit
+97w,vfs,s,Langgar RT 21 Desa Damit
+8e7,utr,s,Langgar RT 17 Desa Damit
+7sm,uh2,s,Langgar RT 18 Desa Damit
+7yg,utf,s,Langgar RT 16 Desa Damit
+7k7,v4m,s,Langgar RT 3 Desa Damit
+7g2,vmv,s,Langgar dan TPA RT 4 Desa Damit
+cay,jde,u,Mushala Sungai Riam 1
+vvm,972,m,
+xcp,9hy,s,LANGGAR
+w5d,740,u,Mushalla
+w6i,6us,u,Kios
+yco,4hy,s,Musholla
+unr,95k,u,
+fe2,kzc,m,Masjid Agung Syuhada Pelaihari
+10b4,vff,m,
+yu7,unb,u,

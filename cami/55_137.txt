@@ -1,0 +1,43 @@
+pzu,72f,m,Amroti Masjid
+z2d,b9o,m,جامعہ مسجد پرانا صدر
+f3b,sq0,m,Makki Masjid
+f81,r8u,u,
+ft0,qaz,m,Masjid Bait ul Mukaram
+g6y,q7v,m,Jama Masjid Gulzar E Habib
+gaw,pzf,m,Masjid Akhuwat ul Islam
+gfo,qa3,m,Jama Masjid Yousaf
+hf5,ooi,m,Sukkur IBA University Masjid
+h40,otn,m,Masjid Al Hakeeem
+fyf,qvb,m,Mustfai masjid Micro Tower sukkur
+gf9,rd4,m,Masjid Farooq
+gfx,rau,m,Khadija Masjid
+fe4,qp7,m,masjid hussani
+ezd,qqr,m,Jama Masjid
+eef,r23,m,مسجد فاطمة||Fatima Masjid
+2s6,gi4,m,Norani Masjid
+ecz,tsl,m,Noorani Masjid
+etx,spi,m,Bab E Rehmat Masjid
+fcl,qot,m,Masjid Hussani
+fou,qkx,m,Public Mosque
+ezh,s5s,m,Masjid E Shuhda
+eu7,rvp,m,Sheikh Sheen Badshah Mosque
+eva,roe,m,Hudda Masjid
+epn,sbi,m,Jama Masjid
+enj,s4i,m,Masjid Allah Wali
+7q0,92i,u,
+i8c,oou,u,Muslim Bin Aqeel
+fl8,tcn,m,Jamia Masjid Khatam Ul Anbiya
+f38,sw5,m,Dar us Salam Masjid
+f2v,sui,m,Thanwi Masjid
+f7u,u35,u,Hazrat Syed Sadar ud Din Shah Rizvi al Naqvi Mazar
+fov,qkx,u,
+g15,p6e,m,||Township Masjid
+7ay,966,u,
+7lu,9sk,u,
+7lo,9w8,m,Sibghatullah Shah Masjid
+8k0,8sj,m,Waddi Masjid
+8ll,8vm,m,Nandhi Masjid
+18h,k5g,m,Masjid-e-Bilal
+epd,sbk,u,
+17a,k8t,u,Tablikh Markaz
+abk,moz,m,Lal Masjid Larik, Hadi Bukhsh Larik Village

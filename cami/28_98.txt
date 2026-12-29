@@ -1,0 +1,15 @@
+11vk,3ko,m,مسجد بحر النور||Bahr Al-Noor Mosque
+11x8,449,m,مسجد الخير||Al-Khair Mosque
+11s9,3w5,m,مسجد المروه||Al-Marwa Mosque
+12j3,4w4,m,مسجد ابن تيمية||Ibn Taymiyyah Mosque
+11gb,32y,m,مسجد معاذ بن جبل - فوه||Mu'adh ibn Jabal Mosque - Fuwa
+who,d3,u,
+zb7,1ox,m,مسجد بن لسود||Ibn Lasoud Mosque
+zip,20l,m,جامع العروة الوثقى||Al-Urwa Al-Wuthqa Mosque
+ztx,1xv,m,مسجد الشافعي||Al-Shafi'i Mosque
+118j,3al,m,مسجد بر الوالدين|مسجد برالوالدين|Bir Al-Walidain Mosque
+11bu,3ep,m,
+y0n,vb,u,
+zt8,1nx,m,
+11o8,3a3,m,مسجد أبوبكر الصديق||Abu Bakr Al-Siddiq Mosque
+124i,460,m,جامع التقوى||Al-Taqwa Mosque

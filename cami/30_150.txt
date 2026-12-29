@@ -1,0 +1,50 @@
+rym,bg9,m,Mosque
+qiq,b94,m,Jama Masjid
+y2e,1ly,m,Masjid
+t2d,9y3,u,
+7v2,btz,m,Masjid Nabavi
+10pf,163,m,Masjid E Umar
+10ij,aa,m,Sonapur Masjid
+1076,37,m,Husaini Masjid
+105f,13j,m,Noorul Islaam Masjid
+zui,6i,m,Saidapur Masjid
+zt7,10a,m,Parokhiya Masjid
+znn,127,m,Moti Masjid
+zf6,w8,m,Madani Masjid
+ykq,wc,m,Madina Masjid
+vg9,3gx,m,Noorani Masjid
+t8h,91c,m,Unkal Masjid
+sal,9y8,m,Noorani Masjid
+rwg,bbt,m,Jamiya Masjid
+rm1,bke,m,Makka Masjid
+r64,9nd,m,Noorani Masjid
+r62,bbf,m,Anjuman Masjid
+r1i,ano,u,Eidgah
+qob,bl2,m,Madani Masjid
+qns,8bf,m,Madani Masjid
+qll,aw8,m,Noorani Masjid
+qj7,anu,m,Mecca Masjid
+qed,a1q,m,Masjid E Umar
+q86,8l4,m,Madina Masjid
+q70,byc,m,Masjid-e-Nimra
+q46,8dm,m,Noraani Masjid
+q3d,9us,m,Madina Masjid
+pzf,8bu,m,Al_mehraj Masjid
+pyo,85g,m,Abubakar Masjid
+pwk,adr,m,Bilal Masjid
+puq,b0d,m,Qadriya Masjid Pendar Galli Bankapur Chowk
+pry,a43,m,Jumma Masjid
+ply,9rb,m,Sadashiva Nagar Masjid
+p8t,9ti,m,Noorani Masjid
+p6t,all,m,Abubakar Siddiq Masjid
+p3i,8ss,m,Masjid E Quba
+fyc,n4t,m,Aminiya Masjid
+dki,eqm,m,Jamiya Masjid
+a28,109r,m,Siddique Masjid
+9xw,10ai,m,Noorani Masjid (ahle Sunnatul Jamat)
+9ry,10bw,m,Jamia Masjid
+9fy,10tf,m,Madina Masjid
+9fo,i5c,m,Jamiya Masjid
+7dm,v6s,m,Madeena Masjid
+y29,1m0,u,
+u4x,7jw,m,Shanti Niketan Masjid

@@ -1,0 +1,59 @@
+c5h,qlr,u,مزگەوتی مامۆستایان
+ccs,ipm,u,مزگەوتی بازاڕ
+ziz,kue,m,مزگەوتی ڕێبواران|مسجد ریبواران|Rebwaran Mosque
+am0,nbg,m,مزگەوتی کەلاری کۆن|مسجد كلار كون|Old Kalar Mosque
+a5c,owv,u,مزگەوتی میعراج
+9xz,ppu,m,مزگەوتی شافعی
+ads,pwu,m,مزگةوتى غەزالی||Ghazali Mosque
+9ke,pul,m,مزگەوتی قازی محەمەد|جامع قاضي محمد
+ae5,p40,m,مزگەوتی سیراجەددین||Siraj Al-Din Mosque and School
+aqe,otj,m,مزگەوتی حاجی ئیدریس||Haji Idres Mosque
+9r4,o1j,m,مزگه‌وتی ته‌قوا|مسجد التقوى|Tqawa Mosque
+ady,nrc,m,مزگەوتی حاجی عەلی
+akv,o12,m,مزگەوتی بەهەشت|جامع بهشت|Bahasht Mosque
+avk,mtr,u,
+ak1,q6y,m,مزگەوتی دایک
+b6d,qis,m,مزگەوتی ڕووناکی
+axw,nc2,m,مزگەوتی ئەبووبەکر سدیق|جامع ابو بكر الصديق|Abu Bakr Sdiq Mosque
+a3i,nuz,m,مزگەوتی موسلم|جامع مسلم|Muslim Mosque
+9yl,nl3,m,مزگەوتی ئیمام بوخاری
+8z4,o17,m,
+crf,iqo,m,
+c6a,i84,m,||Imam Hamza Mosque
+byz,jeg,m,مزگەوتی ئاسوودە|مسجد ئاسودة
+cs9,gyp,m,مزگەوتی خێرخوازان||Xerxuazan mosque
+cd7,jhj,m,مزگەوتی شەهید عەبدڵا|مسجد شهيد عبدلله
+cfa,hwz,m,مزگەوتی شەهید ئیبراهیم
+d5s,qav,u,مزگەوتی ئیمان
+d25,vhp,u,
+d2o,vh4,u,
+b8h,nyr,u,مزگەوتی ئاشتی
+9xe,p2o,u,
+b88,rcy,u,مزگەوتی دەروازە
+8y5,opj,m,
+8yh,oqb,m,
+8yt,oq0,m,
+qqc,fme,m,
+ccp,ipp,m,Bazar Mosque
+93b,o8w,u,مزگەوتی شێخ برایم
+7r1,nft,m,مزگەوتی برایەتی
+f4j,x7z,u,مزگەوتی تازەدێ
+aln,pd6,m,مزگەوتی ئیمام ئەحمەد||Imam Ahmad Mosque
+im1,54x,m,مزگەوتی گەورەی سەرقەڵا|جامع سرقلعة الكبير|Great Mosque Of Sarqala
+9yn,mom,m,
+9m1,p88,m,مزگەوتی ئیمام عەباس|مسجد إمام عباس
+9px,owi,m,مزگەوتی شەهیدان|مسجد شهيدان
+auf,nts,m,مزگەوتی سەردار بەگ|مسجد سردار بةگ|Sardar bag Mosque
+9ya,ol9,u,مزگەوتی نوور
+a5a,ogr,u,مزگەوتی عومەر بن خەتاب
+8j5,oe3,m,مزگەوتی محمد مستەفا|جامع محمد المصطفى|Muhamad Mustafa Mosque
+a1h,pf9,m,Andaziaran Mosque
+dlb,egj,u,
+9h1,oho,m,مزگەوتی شێخ عبدالقادری گەیلانی|مسجد الشيخ عبدالقادر الجيلاني
+ax9,qvk,m,مزگەوتی بەردەسوور|مسجد بردسور|Bardasur mosque
+9fj,pig,m,مزگەوتی ئەبوبەکری سدیق
+a94,qih,m,مزگەوتی حاجی
+a5k,q4z,m,مزگەوتی سەڵاحەدینی ئەیوبی||Salahaddin Ayubi Mosque
+cwh,hd1,m,Haji Omar Mosque
+c07,tn7,m,مزگەوتی بەردەسووری کۆن||Bardasur mosque
+b3b,onx,m,مزگەوتی رووناکی

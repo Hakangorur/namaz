@@ -1,0 +1,92 @@
+4bt,l4q,u,
+4qx,r66,u,
+39q,szj,u,
+3a6,suy,u,
+4wz,my9,u,
+4s0,rc8,u,
+3c5,t30,u,
+7p7,xbo,u,
+3zy,les,u,
+3vk,lmb,u,
+42s,lf4,u,
+b9j,11xr,u,
+b62,126b,u,
+64f,mcz,u,
+6am,mhb,u,
+7kv,obg,m,جامع الحرجة
+mff,7r2,u,
+766,ghj,m,
+yf0,szl,m,مقر جامع محافظة هروب
+f2h,zku,m,مسقيّه
+8qe,kqc,m,جامع المرحوم محمد إبراهيم غاشم
+ork,p7j,m,جامع رايغة نخلان
+bey,afa,u,
+7i8,8ai,u,مجمع الدعوة بالطمحة
+39i,7s5,m,جامع الشيخ إبراهيم بن علي القصادي الطميحي
+3fs,687,m,جامع قرية الشدادة بالطمحة
+3g7,9e8,m,جامع قرية السرورية بالطمحة
+1w0,9si,m,جامع الأمير محمد السديري بجازان
+7n2,7x3,m,جامع الشيخ محمد حرشان الطميحي
+6u8,8my,m,مسجد المحمدية
+7gm,7e7,m,جامع عمر داحش
+7h0,8qu,m,جامع قرية تيهان
+777,8re,m,مسجد حلة القصادي
+7jm,72b,m,مسجد قرية الطراشة الشمالية
+95l,byc,m,جامع المريع
+cec,bvc,m,جامع الشيخ محمد الراجحي
+i82,yn5,u,
+ibn,xlk,u,
+j68,10f1,m,مسجد البلدية||Municipal Mosque
+6t4,bb4,u,
+9y9,i7s,u,
+a4z,fls,u,
+9k8,lsq,u,
+8kj,k5h,u,
+8rr,rdo,u,
+8qp,r2u,m,جامع القايم||Mosque Al Qayyim
+hyp,ro4,u,
+v8d,rab,m,جامع الجوف||Al Jouf Mosque
+fri,w3h,u,
+hyv,rnw,m,
+v8m,r9u,m,جامع الجوف||Al Jouf Mosque
+2l0,9mo,m,جامع قوات الطوارئ الخاصة
+2jk,9at,m,
+31g,y29,u,
+2xd,xtx,u,
+40k,tm7,s,مصلى العيد
+44a,qqu,s,مصلى العيد
+3f5,pxr,u,
+3pr,ps7,u,
+356,svq,s,مصلى العيد
+9oy,qw5,u,
+41k,w1m,u,
+3ln,xll,u,
+4qn,rxm,u,
+4ig,nhp,s,مصلى العيد
+4b9,wgn,u,
+j24,zr6,u,
+cz7,q6c,u,
+yj1,bhv,m,
+rz,p8i,m,جامع علي بن أبي طالب
+51i,lxy,m,
+4zq,loj,m,
+4sq,le3,m,
+535,m8n,m,
+7ss,lt6,s,مصلى العيد
+5zx,2op,m,
+3pj,th3,u,
+3th,tkb,m,جامع ابو النورة
+3xs,tnk,u,
+3vv,tqd,u,
+bu,12c5,m,مسجدالملك عبدلله بن عبدالعزيز||King Abdullah Mosque
+2f,12im,m,مسجد عمر بن الخطاب اسكان الروان||Mosque of Omar ibn al-Khattab housing Rwand
+5jc,mdg,m,
+ie9,vkf,u,
+1bp,11gm,m,
+ce8,bv5,m,
+bzx,9mt,u,
+6sz,baz,m,
+809,l8r,m,
+a42,m1a,m,
+8gs,kuo,m,
+8qz,r39,m,جامع القايم

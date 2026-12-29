@@ -1,0 +1,9 @@
+ceu,dl8,u,
+cj9,dts,m,Msikiti||Mosque
+chb,dtb,m,Mugumu Mosque
+ciy,daq,u,Twheed Islamic Centre
+cf8,dli,u,Al Madrasartifuruqan, Mugumu
+cn4,gzu,m,||Al-Ijumaa Mosque
+tgk,7qm,m,||Mosque
+col,he8,m,||Kisangura Mosque
+cgz,dr6,m,Msikiti||Mosque(msikiti)

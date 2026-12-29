@@ -1,0 +1,85 @@
+124h,pv3,m,أبو بكر الصّدّيق||AbuBaker Mosque
+11oh,pdc,m,جامع حمزة بن عبد المطلب||Mosque
+s0i,dd4,m,مسجد
+12hz,pr0,m,مسجد
+11gy,qvp,m,مسجد المدينة
+12jg,u9o,m,مسجد المرج القديم
+10wj,qm1,m,مسجد علي بن أبي طالب
+10mj,qnp,m,مسجد عبد الله بن مسعود
+111v,p4x,m,مسجد السلام
+11ac,p3r,m,مسجد
+nk7,11gu,m,مسجد الفاروق||Al Farouk Mosque
+cih,k2i,m,مسجد أويس بن عامر||Oayis Ben Amer Mosque
+11z1,oiq,m,مسجد عمر بن الخطاب||Omar Bin Khattab Mosque
+112w,nyi,m,مسجد الإمام مالك
+ds8,780,m,مسجد الرحمة
+fbu,7es,m,مسجد خزيمة بن ثابت||Khozaima Bin Thabet Mosque
+l2f,bct,m,مسجد المليطانية||Mosque
+wnp,oyp,m,مسجد عبدالرحمن بن عوف||Mosque
+11p2,oj6,m,مسجد الخلفاء الراشدين||Masque
+123h,p6m,m,مسجد شلتات
+izt,idk,m,|مسجد
+e93,7iq,m,المسجد الكبير||Grand Mosque
+11c9,pz4,m,مسجد الرحمن||Mosque
+njo,11t2,m,مسجد القدس||Al Quds Masque
+neq,11im,u,
+e2z,78d,u,
+ffc,6wh,m,مسجد عبدالله|مسجد عبدالله بن أم مكتوم
+d6m,5dp,u,
+f8q,7tl,m,مسجد جبل عرفات||Mosque
+fqk,7n2,u,
+eff,7d6,u,
+f4u,6ww,u,
+129v,owk,u,
+nbu,11d0,u,
+dl5,5tg,u,
+125i,1ss,m,مسجد بوجرار||Mosque
+wpd,8mk,m,مسجد الانصاري||Mosque
+12jn,n0c,m,مسجد الامام ابوعمر||Mosque
+121p,k4a,m,مسجد عبيدة بن الجراح||Mosque
+ycr,svo,m,مسجد الامام الشافعي||Mosque
+11sh,x8t,m,مسجد عبدالله بن الزبير||Mosque
+rtc,wsp,m,مسجد||Mosque
+6yo,ld7,m,مسجد||Mosque
+dtw,7nr,u,
+cxu,7o1,u,
+cv7,73r,u,
+d7q,617,u,
+e83,709,u,
+11gn,ref,u,
+ubs,wl1,u,
+yqf,dzq,u,
+7dz,31e,m,مسجد بلال بن رباح غوط السلطان
+vn8,gr2,u,
+cih,k2l,m,
+k47,exb,u,
+stw,4l,u,
+izr,idg,u,
+by4,5pk,u,
+92r,34r,u,
+tss,12f1,u,
+wpe,8mu,u,
+fff,6wb,m,
+syc,n1c,m,مسجد||Mosque
+1225,s6e,u,
+10wo,qm2,m,
+10to,pj4,m,مسجد
+11z4,oii,u,
+111d,q9t,m,مسجد آل ياسر
+111w,p4k,u,
+10tx,pvt,m,مسجد
+12be,r3i,u,
+124r,qvo,m,مسجد القدس
+11ii,qjb,m,مسجد بلال بن رباح
+b8n,rv,u,
+10ym,rnh,u,
+b97,i0,m,مسجد بومريم||Bu Mariam Mosque
+exq,7dk,m,
+s0k,dcp,u,
+ner,11im,m,
+wnt,oym,u,
+l2h,bcv,u,
+124r,pv5,m,
+124h,qfp,m,مسجد القدس
+11tt,o6x,u,
+esz,7sn,u,

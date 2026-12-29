@@ -1,0 +1,70 @@
+zg2,ykf,m,Star Line Mosque
+y21,ajs,u,Mosjid
+1075,sjl,u,Aftabbibi Eid Gah Moydan
+106z,si3,m,Aftabbibi Jame Masjid
+11oj,rqo,m,Shah Fir Chishti Jame Masjid
+11rd,rqk,u,Barahiguni Darbar Sharif
+11uw,rop,m,Baytul Falah Jame Masjid
+11tc,rb5,u,Barahiguni Eid Gah Moydan
+zuh,s4l,m,Suzat Ali Mia Barir Jame Masjid
+zzj,rxb,m,Sadar Uddin Bhuiyan Barir Jame Masjid
+106i,s0x,m,Abdul Latif Mia Barir Jame Masjid
+xp1,r41,m,Char Laxmi Gang New Mosque
+xxu,r5k,m,Samusl Haq Saheb Mosque
+xi3,qkq,m,Uttar Char Majlishpur Mosque
+xj7,rdh,m,Boro Bari Jame Mosque
+x9l,ra8,m,Saheb Bari Jame Mosque
+xt5,aa9,u,Hazipur Jame Mosjid
+xzy,a0d,u,Baitussalat Jame Mosjid
+y1o,9iy,u,Markas Mosjid
+y4s,9kz,u,Bazar Mosjid
+yb5,9ge,u,Chowmuhani Bazar Central Mosjid
+xkl,9wr,u,Foraji Bari Jame Mosjid
+xho,ab9,u,Kazi Bari Jame Mosjid
+xfc,alx,u,Ujj Bibi Sahebani Mosjid
+s5n,7m3,m,Noakhali Zila Jama Masjid
+xwh,9ts,u,
+x4n,9ul,u,Baitus Salam Jame Mosjid
+y0n,b6v,u,Abbas Ali Haji Bari Jame Mosjid
+xik,b07,u,Mohammadia Jame Mosjid
+xsc,awg,u,Taltola Jame Mosjid
+xm0,ba0,u,Hazi Hasan Ali Bepari Bari Mosjid
+xtv,big,u,Kabil Mia Jame Mosjid
+qem,u2v,m,Fatima Muhammad Bin Bakhit Mosque
+q75,txw,m,Hazrat Abu Bakr Siddique Mosque
+r3f,vo4,m,দারুত তাওহীদ ওয়াচ্ছুন্নাহ মাদ্রাসা ও মাসজিদ||Darut Tawhid Was-Sunnah Madrasa and Mosque
+qtm,vi7,m,মদিনা মসজিদ||Madina Mosque
+mhw,7zb,u,nstu moshjid
+miy,7p3,m,নোবিপ্রবি কেন্দ্রীয় মসজিদ||NSTU central Mosque
+miy,7oz,u,
+xqg,npq,m,London Mosque
+ntk,7y0,u,
+qqr,txb,m,Ismail Jaame Mosque
+22n,10ci,m,Bauria Mohammadia Jame Mosque
+qiw,wjz,m,Aminul Islam Jame Mosque
+qta,wjl,m,East Sujapur Masjid-e-Noor Central Mosque
+qob,u8l,u,
+xoo,80a,m,
+ubk,eca,m,
+ub7,eh2,u,
+yrc,e4k,u,
+u8e,evn,u,
+uae,e67,u,
+ss9,l8o,u,
+stk,lgt,m,Basurhat central mosque
+t51,lfz,m,Burir mosque
+12h3,u98,u,Rampur Anukazi Jame Mosjid
+11jl,vsn,m,Saiful Islam Jama Masjid সাইফুল ইসলাম জামে মসজিদ
+11if,vos,m,Lalpol Central Mosque Mosque
+zxu,xr1,m,Bhanga Takia Jame Mosque
+zsq,y1j,m,Tongirpara Jame Masjid টুঙ্গিপাড়া জামে মসজিদ
+yky,11ct,m,Masjid E Bilal মসজিদ ই বিলাল
+xnp,qsz,u,Poschim Char Laxmi Gang Eidgha
+xp1,r40,m,
+xxv,r5l,m,
+x5h,puz,m,
+xi1,qkr,m,
+xj7,rdj,m,
+x9l,ra8,m,
+12ep,ocu,u,মসজিদ
+xk2,9wn,u,

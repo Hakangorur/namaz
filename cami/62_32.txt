@@ -1,0 +1,16 @@
+8v7,kh4,m,مسجد ابوعبيده ابن الجراح
+69c,ntt,m,مسجد
+hbn,lyo,m,مسجد زيد بن ثابت
+e07,g25,m,مسجد أبو ذر الغفاري||Mosque
+fw1,127v,u,
+end,yi0,u,
+ga0,snx,m,مسجد
+ga1,sns,u,
+f06,qzu,u,
+hbo,lyn,u,
+8v9,kh7,u,
+ei8,w7f,u,
+ebf,ekr,u,
+bd2,gvn,u,
+bcy,gvw,m,
+69d,ntw,u,

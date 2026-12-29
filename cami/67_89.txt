@@ -1,0 +1,47 @@
+k6s,413,m,جامع طيبة
+kwh,535,m,مسجد حذيفة بن اليمان
+ln8,6rb,m,جامع الرحمن الرحيم
+iyi,9rz,m,جامع سارية
+j4i,alx,m,جامع الزهراء
+jgz,9i2,m,جامع سعد بن معاذ
+gmk,7d2,m,جامع السيد طارق النعيمي
+go0,7oh,m,جامع الشهيد حسين الحديدي
+iin,bex,m,مسجد وحسينية التحرير
+dkr,4t5,u,إمام عبد الله||Imam Abd Allah
+dl1,4tv,u,إمام سعيد عبد الله||Imam Said Abd Allah
+dke,4u5,u,إمام سيد عبد الله||Imam Sayyid Abd Allah
+855,cz4,u,إمام أبو خميس||Imam Abu Khamis
+g3j,e65,u,إمام أبو الكرم||Imam Abu al Karam
+c1k,erj,u,إمام الفرزني||Imam al Farazni
+11b2,xto,m,جامع الكبير
+izo,9t5,m,جامع سارية
+o2q,900,m,جامع الصمد-رگه الحاج سهيل
+jq4,aug,m,جامع الشابندر||Al-Shabandar Mosque
+jk4,b4p,m,جامع الفاروق||Al-Farouk Mosque
+kfk,4m0,m,جامع علي بن أبي طالب||Ali bin abi talib Mosque
+kv5,4dq,m,جامع الحاج خلف
+1196,yct,u,
+zh6,wm8,u,
+10sa,xiu,m,مسجد حي العصري
+10hz,xps,m,
+10qg,wsn,m,مسجد القادسيه||Al-Qadisiyah Mosque
+11b1,xtm,u,
+11b9,xku,u,
+10zu,wct,u,
+1188,rbu,u,
+i2s,8cl,u,
+igh,80h,u,
+hyl,7sl,u,
+i7o,7pr,u,
+hrk,7qq,u,
+jgx,7t4,u,
+h5f,7ou,u,
+h14,84t,u,
+h1b,8oe,u,
+hms,8ib,u,
+im6,7vw,u,
+jv0,7bs,m,جامع الاقصى||Al-Aqsa Mosque
+jgs,9in,u,
+ii0,9e0,u,
+rdg,ble,m,جامع البشير||Al Basheer Mosque
+brx,kqs,m,جامع الانوار المحمدية||Al-Anwar Al-Muhammadiyah Mosque

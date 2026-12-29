@@ -1,0 +1,82 @@
+8xq,x7d,u,
+f36,ux2,u,
+ppt,zl6,u,
+4yj,zf4,u,
+8m0,x3v,u,
+d5n,vnc,u,
+ax9,vdd,u,
+48m,z61,u,
+3vn,z5s,u,
+3ib,zew,u,
+3t1,ztz,u,
+3i7,1047,u,
+39n,zuf,u,
+39s,107s,u,
+31e,10do,u,
+3ow,yk7,u,
+4ig,103f,u,
+2j3,10kt,u,
+ipm,yor,u,
+ih5,ymx,u,
+ixk,yp8,u,
+ix2,yy5,u,
+ffw,w4b,u,
+c0a,vub,u,Lihyanite temple
+8mh,w5g,u,
+884,wam,u,
+86h,wjj,u,
+7v9,waz,u,
+89z,ym5,u,
+8ia,wle,u,
+9mk,w3x,m,مسجد العظام||Alitham Mosque, Al-'Ula
+8m2,x3u,m,
+86n,wje,m,
+8i6,wl5,m,
+8me,w5h,m,مسجد عبدالله المبارك
+7u9,wvd,m,مسجد محمد بن إبراهيم
+9vu,vzy,m,مسجد بلال بن رباح رضي الله عنه
+9qb,w2n,m,مسجد الصخرة
+a6r,vs4,m,مسجد أحمد بن يسرة
+axe,vda,m,جامع الشيخ خميس بن صالح
+cxw,vhd,m,مسجد السلام
+f3d,ux3,m,مسجد الجمعة
+eed,10lk,m,مسجد أبو عبدالله البديوني
+7qx,xbd,u,
+4lc,zq4,m,
+5f7,yv0,m,
+5dd,zax,m,
+55n,zlo,m,
+4s2,zs6,m,
+599,zgn,m,
+5bj,yi4,m,
+59w,y5k,m,
+5bb,xys,m,
+5np,x56,m,
+5av,xex,m,
+5ac,xfd,m,
+5o8,y74,m,
+7zg,yl8,m,
+876,yq5,m,
+83l,ydj,m,
+7uj,x3z,m,
+4wk,z3a,m,
+56m,z0p,m,
+4zt,y8t,m,
+83h,wzo,m,
+80b,ws2,m,
+7zz,wjv,m,
+7tl,wi3,m,
+7v7,wb0,m,
+8d3,wfb,m,
+8kv,w9d,m,جامع أبو بكر الصديق رضي الله عنه
+8oj,wfm,m,مسجد أحمد بن حنبل رحمه الله
+8tr,wnx,m,
+88q,x8p,m,
+89k,wsg,m,
+881,war,m,جامع موسى بن نصير
+bhc,ve2,m,جامع حمزة بن عبدالمطلب رضي الله عنه
+a01,vtg,m,مسجد عمر بن عبدالعزيز
+si8,r0i,m,
+ffy,w4f,m,
+80n,xv6,m,
+8iz,x6a,s,مصلى العيد||Eid Musalla

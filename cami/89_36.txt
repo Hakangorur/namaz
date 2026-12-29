@@ -1,0 +1,124 @@
+azo,t2v,m,Džamija Centar
+bgm,sr9,m,Džamija Klanac
+by8,ssj,m,Džamija Rijeka
+b0n,1zo,m,Džamija Medakovo
+b8v,4cq,m,Džamija Šije
+9i8,37h,u,
+dab,4jd,u,
+ia9,kjo,m,Džamija u Golaćima
+e7j,ox8,m,Pribavska džamija
+ems,nco,m,Čaršijska Džamija
+fyi,oo3,m,Drafnićka džamija
+6l3,yl8,u,
+6vv,17j,m,džamija čaglići
+hlv,pvm,m,
+fvw,10h2,u,
+f6p,1123,u,
+cv3,11qg,u,
+buz,11lq,u,
+fu4,usp,u,
+et8,ucn,u,
+dv0,uv2,u,
+ctg,zfr,u,
+70c,104g,u,
+7ru,10o1,u,
+97u,yho,u,
+8up,xka,u,
+dc5,qm6,u,
+ivt,o5a,u,
+iwe,q8t,u,
+jvq,up1,u,
+mxt,q6y,u,
+n81,s4l,u,
+ndp,v4w,u,
+pou,xo9,u,
+11b9,oln,u,
+g34,118n,u,
+lgx,66k,u,
+4hi,80p,u,
+7cq,7th,u,
+7c1,6n1,u,
+7ik,64h,u,
+id2,4oz,u,
+u4i,vdm,u,
+swu,vh2,m,Džamija Vida 1
+krd,cmv,u,
+kl7,cm4,u,
+5ta,1q6,u,
+nmv,csi,u,
+d0u,3ad,m,Džamija Lepenica
+ywi,l3s,u,
+yip,kq8,u,
+fj8,10g4,u,
+gl7,11t0,m,Džamija Ćehaje
+npk,cnv,u,
+f0k,6a2,u,
+ndq,v4x,u,
+hbu,hd1,u,
+igz,l3h,m,Džamija u Hodžićima
+i8u,dwu,u,
+i5k,cqn,u,
+mrn,8qo,u,
+i0s,hku,u,
+hha,g6k,u,
+i3c,fik,u,
+keu,ehc,u,
+nub,csh,u,
+ma3,c4r,u,
+hdj,au4,u,
+36f,10qw,m,Džamija u Puračiću
+t4v,wwo,m,Džamija Husejnija
+3t0,7o6,m,Nova gradska džamija
+3ig,7zs,m,Jusuf-Pašina džamija
+sz3,wlo,m,Sviračka džamija
+t3y,x4u,m,Reuf-begova džamija
+t1x,xf9,m,Džamija Bukvara
+pov,xoa,m,
+oxy,x9z,u,
+ny5,ytv,u,
+3pm,6v9,u,
+1131,l6m,u,
+z34,n71,m,Čaršijska džamija
+6vu,17o,u,
+76r,271,u,
+9e4,v5h,m,Džamija Miričina
+hek,e85,m,Džamija Klokotnica Polje
+3rc,yz2,m,Džamija
+dy,aq3,u,
+l6c,tyj,m,Džamija Džakule
+lf5,sns,m,
+plq,4m5,u,
+ptz,4js,u,
+m2e,3n2,u,
+d5b,6yq,m,Džamija Ševarlije-Potočani
+fb0,125s,m,Džamija Kiseljak
+fq5,12ah,m,Gradska džamija
+qy,1zp,m,Muharem-pašina džamija
+c0o,wl8,u,
+i4n,6ie,m,Džamija Trnjak||Trnjak mosque
+id6,6p5,m,Džamija Selimija
+hl6,5ka,u,
+ftz,nya,m,Bijela džamija
+fli,nq6,m,Šarena džamija
+fu1,nrg,m,Čiriška džamija
+ffd,nay,m,Lipljanska Džamija
+vud,5r,m,Džamija Velika
+rzz,10u8,m,
+ulv,wcz,m,
+wmy,yod,m,
+os7,s6f,m,
+pai,uby,m,
+rvn,uwa,m,
+rla,si6,m,
+t06,sfi,m,
+g8b,4qg,u,
+emp,ncb,u,
+gnh,cmw,u,
+df0,1e0,u,
+zn9,mmc,u,
+zfk,mpj,u,
+in5,8kh,u,
+inq,8tz,u,
+h83,4mq,u,
+f1d,3w8,u,
+azp,t2i,u,

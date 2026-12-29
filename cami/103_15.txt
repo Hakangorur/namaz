@@ -1,0 +1,48 @@
+9hi,aul,u,Bildungszentrum Bergkamen
+123l,cmj,m,Ar-Rahmah Moschee - Bosnjakisch-Albanische Kultur Münsterland e.V.
+9ja,zy,u,
+ym3,ber,m,At-Tawba-Moschee
+yx0,am9,m,Sultan Ahmet Camii
+cjz,jau,m,Ulu Camii
+eou,kmb,m,Selimiye Camii
+7fw,j5i,m,DITIB Moschee Bönen
+7o0,ldf,m,Mevlana Moschee Bönen
+33y,fcf,m,Moschee Unna
+g1v,ppw,u,Dzema'at Hamm
+7ko,c8e,s,Kamen Islam Birliği Küba Mescidi
+5ca,1li,m,Ibadullah Camii - Türkisch Islamischer Kulturverein
+6pv,v0,m,VIKZ Gahmen Camii
+7le,l7n,m,IGMG Ayasofya Camii Bönen
+bb2,jw0,m,Arrahman Moschee
+d2n,mve,m,Camii Girisi - Bildungs- und Kulturverein Hamm-Zentrum e.V.
+9dk,28t,u,
+fn7,p5o,m,Yunus-Emre-Moschee
+114n,8ux,m,Ar-Rahman Moschee
+56u,21s,m,Moschee Dortmund-Derne
+evx,jot,m,Mevlana Camii
+f6s,p7m,m,Yeşil Camii
+zbd,al3,m,Ditib Merkez Camii
+k1g,vca,m,Große Moschee
+wvt,9x4,m,Assalam Moschee
+7ii,bye,m,Kamen Eyüp Sultan Camii
+8e0,12j,m,Selimiye Moschee
+dk1,n7k,m,Zentral Moschee Hamm
+k7o,u8g,m,Bošnjački kulturni centar „Džemat“ Ahlen e.V.
+86c,8wu,u,Alevitische Gemeinde Kreis Unna e.V.
+10xp,lmg,m,Yeni Camii
+udx,a1n,m,Al-Mo'min Moschee||Baitul Momin Mosque
+k7t,uy4,u,Sufi-Zentrum
+9df,79e,m,Oberaden Moschee
+cyu,kqq,m,As Salam Moschee
+3s4,vjt,m,Zentralmoschee Werl
+k88,uwq,m,Fatih Moschee
+cz7,jgs,m,Suleymaniye Camii
+d2d,jf1,u,IGMG - Fatih sultan genclik merkezi
+bby,k6r,m,Fatih Camii
+b3c,jy3,m,Eyyup Sultan Moschee
+1141,8su,m,
+94c,a59,m,
+cil,jbs,m,DITIB - Ulu Camii
+34r,1fy,m,DITIB Ayasofya Moschee Scharnhorst
+wdz,zyc,u,Hicretmoschee Freckenhorst
+98t,9x1,m,Moschee

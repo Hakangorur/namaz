@@ -1,0 +1,5 @@
+rg7,ehy,m,Langur Mosque
+rep,ejw,m,Shamby wali Masjid
+rfn,eas,m,Jaarri Mosque
+rgi,e4q,m,Shah Mahmood Mosque
+rl9,ehw,m,Khan Mosque

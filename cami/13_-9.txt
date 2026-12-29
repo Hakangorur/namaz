@@ -1,0 +1,3 @@
+bht,mpy,m,Petite Mosquée
+ffu,st6,m,Mosquée Kotobi
+bp6,mfd,m,Grande Mosquée

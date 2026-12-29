@@ -1,0 +1,132 @@
+jp7,10t0,m,
+ekc,2si,m,
+s3t,x47,m,Kömür Camii
+sio,yvx,m,
+rwn,qiv,m,
+o33,qu7,m,
+l00,jv0,m,
+106r,1092,m,
+pj2,td7,m,
+rp6,obx,m,
+jim,6s0,m,
+4m5,1xn,m,Yazıkarakuyu Abdulkadir Alkan Camii
+11ax,z5n,m,
+t6i,11cn,m,
+11kd,xg9,m,
+rcm,o66,m,
+9a,zo,m,
+5un,q5f,m,
+bmq,txp,m,
+gmc,zt1,m,
+gom,zk3,m,
+2hq,jv9,m,
+9rl,9bj,m,
+9jh,t8,m,
+8y,4d3,m,
+7g4,huo,m,
+1gk,80h,m,
+bgd,11sr,m,
+ibp,2z8,m,
+nqv,j8t,m,İndere Köyü Camii
+lh1,owm,m,
+me5,lkk,m,
+kek,laa,m,Meydan Camii
+klf,l9i,m,
+lfh,mmm,m,
+jm2,m8w,m,
+jef,ik7,m,
+l8w,k7p,m,
+lh0,kmf,m,
+kqb,mme,m,
+9wi,d0m,m,
+kli,ls3,m,Sait Ağa Cami
+kqe,k13,m,
+lfu,l3q,m,Öncel Cami
+kxm,lpf,m,Fatih Cami
+kvp,lbx,m,Malazgirt Cami
+mfj,io1,m,TOKİ Cami
+jri,jbh,m,
+jds,jks,m,
+ij0,j2i,m,
+kua,kkq,m,Ebubekir Sıddık Cami
+kkc,nfu,m,
+jth,jql,m,
+iyr,jeh,m,Mehmet Kırcaali Cami
+k6c,lm3,m,Sıratut Cami
+k33,l47,m,Eskisaray Camii
+k77,ler,m,Yenipınar Cami
+k16,ljb,m,Kab Cami
+iiv,hum,m,Altınşehir Cami
+kh3,mdo,m,
+kwr,mk9,m,Yeşilyurt Cami
+l4g,l6z,m,
+jpz,k6i,m,
+k9n,k99,m,
+jn3,mvu,m,Bilali Habeşi Cami
+nm9,pkd,m,
+p4r,s08,m,
+5vr,6nt,m,
+5yb,119b,m,
+5ut,10rs,m,Vakıflar Cami
+6yv,10wp,m,
+7wv,11fq,m,
+abx,zpx,m,
+kw0,xqc,m,
+k8z,zbb,m,
+i9b,gth,m,
+j57,hid,m,
+kdt,idi,m,Hacı Keleş Cami
+kop,j6n,m,Tevhid Camii
+kry,gxz,m,
+m0w,n60,m,
+k83,neu,m,İnandı Cami
+k6g,muq,m,Mehmet Akif Ersoy Cami
+kfj,n1v,m,Eyüp Sultan Cami
+koh,mbe,m,Miraç Cami
+kx6,m0t,m,Maraşlılar Cami
+kak,ly2,m,Dursun Çavuş Cami
+gd,hi1,m,
+ek,hbq,m,
+5m0,h3y,m,
+ede,3dn,m,
+lap,llr,m,
+kzi,jbr,m,Mehmed Zahid Kotku Cami
+k5n,jyt,m,
+jgk,iwy,m,
+2s5,95h,m,
+jxq,irg,m,
+j5l,iza,m,
+cjm,jsf,m,
+k0s,kjy,m,
+j9h,nfy,m,
+jbp,mns,m,
+h6l,rbz,m,
+jlr,lj6,m,
+k0f,m91,m,
+kq4,kzm,m,Hastane Cami
+jz8,lgk,m,Çarşı Cami
+jvx,ley,m,Hacı Süleyman Cami
+jto,lef,m,
+jt4,ljr,m,Şeyh Muyiddin Cami
+jzi,lnm,m,
+k8j,md9,m,
+n2x,n14,u,
+mme,upy,m,
+k5c,la8,m,
+ofs,vv2,m,
+juk,mro,m,
+l9k,kx6,m,Nakib Havuz Cami
+jwd,i61,m,Aksa Cami
+ifk,mu6,m,
+iq4,l88,m,
+m7h,gpq,m,
+nfy,6ea,m,
+72g,ohv,m,
+3oz,5v3,m,
+5ok,10xs,m,
+eel,x6z,m,
+is5,h2j,m,
+f31,mrx,m,
+eo1,ywn,m,
+lef,geq,m,
+4g8,10yr,m,

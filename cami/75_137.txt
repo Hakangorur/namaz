@@ -1,0 +1,32 @@
+10sf,evx,m,Мечеть||Mosque
+wxx,mlh,u,
+p1s,lsy,m,Мечеть
+p47,l7z,u,
+pca,m5s,m,Мечеть Ургут махалля
+qbh,m0k,u,Масчиди Гоголь
+pvb,km5,u,
+qit,kci,m,Мечеть 14 микр
+qsi,pk3,u,
+s4u,wf1,u,
+s53,wes,u,
+oug,p6d,u,
+mhc,e09,u,Мечать села Хосилот
+h9j,opi,u,
+h9c,opt,u,
+h9l,opn,u,
+h9v,opf,u,
+10ni,dkx,u,
+10nk,dkw,u,
+cbr,93z,u,
+h5n,crb,u,
+h5n,crb,u,
+7c5,b8o,u,Масчити Чумъа
+7wb,chk,u,
+7wc,chh,u,
+yie,o93,u,
+wy4,ml1,u,
+yfb,log,u,
+qzq,mze,u,Масчити Ламанос
+o3o,b9u,u,Масчиди калони уч. Фрунзе
+o5l,hdr,u,Масчиди маҳаллаи Навкор
+qm1,krj,u,

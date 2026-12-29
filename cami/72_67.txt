@@ -1,0 +1,60 @@
+vge,sen,m,Ekşiler Mahallesi Camii
+udy,xgr,m,Göksu Camii
+wxv,yod,m,Demircili Mahallesi Merkez Cami
+eg6,ciu,m,Yeşilovacık Merkez Cami
+ha3,ctl,m,Oğuzlar Camii
+e2g,2de,m,Koçaşlı Mahallesi
+nmv,koe,m,İmamuşağı Camii
+yf1,jg7,m,Değirmendere Mahallesi Camii
+xme,z4m,m,Orta Camii
+y8q,za0,m,Gölcük Camii
+1128,10gx,m,İmamlı Mahallesi Camii
+123b,62y,m,Çağlayangedik Mahallesi Camii
+ze1,3p2,m,Şarlak Camii
+qzo,1uq,m,Kayrak Mahallesi Camii
+qh5,bdf,m,Gökbelen Mahallesi Camii
+o6v,2bs,m,Korucuk Mahallesi Camii
+cmb,ed6,m,Tisan Camii
+fzr,emp,m,Kargı Camii
+gnp,fdz,m,Akdam Camii
+i16,enn,m,Işıklı Mahallesi Camii
+tm7,wq7,m,Gazi mahallesi Belediye yeni cami
+tf7,w7g,m,Bucaklı Mahallesi Camii
+x6f,nb0,m,Karahacılı Mahallesi Camii
+njy,wau,m,15 Temmuz Şehidi Cuma Dağ Camii
+rzm,x3a,m,Yenimahalle Becili Cami
+yfx,21v,m,Zeyne Camii
+tod,w4n,m,Safa Camii
+tg8,x5q,m,Zeytinli Camii
+tzy,yj6,m,Merve Camii
+sjt,woo,m,Hoca Ahmet Yesevi Camii
+123g,jj,m,Aşağıköselerli Mahallesi Camii
+d2n,4an,m,Büyükeceli Camii
+tmm,y05,m,İmamı Azam Cami
+qq9,wqn,m,Burunucu Mahallesi Camii
+s58,y5n,m,Yenimahalle Evyap Camii
+uob,wkt,m,Eyceli Camii
+tl0,uzi,m,Tosmurlu Mahallesi Cami
+uqm,xgd,m,Afetevler Camii
+swg,y34,m,Örnek Camii
+sf0,y8e,m,TOKİ Cami
+uee,y8t,m,Mevlana Cami
+sya,wnb,m,Pazarkaşı Cami
+t5y,ws7,m,Merkez Alaaddin cami
+phg,tmk,m,Taşucu Toki Camii
+pjh,u96,m,Yeni Camii
+o6v,vwn,m,Mevlana Camii
+pdx,udg,m,Seka Camii
+kw6,o2f,m,Boğsak Camii
+oq0,tih,m,Reşadiye Camii
+nwx,8j0,m,Uşakpınarı Mahallesi Camii
+kwu,6l9,m,Ulupınar Mahallesi Camii
+ks9,8k9,m,Dedeler Mahallesi Camii
+q5m,fzk,m,Çamlıca Mahallesi Merkez Camii
+t2i,xda,m,Reşadiye camii
+f6n,de3,m,Yeşilovacık Camii
+pvw,wja,m,Gülümpaşalı Mahallesi Camii
+sey,yr2,m,Fatih Sultan Mehmet Camii
+scc,xq6,m,Yenimahelle Esentepe Camii
+ew7,dkp,m,Selçuklar Camii
+pm7,ekt,m,Şahintepesi Camii

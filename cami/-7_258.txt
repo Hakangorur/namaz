@@ -1,0 +1,10 @@
+50p,z4p,m,Masjid Al-Badiah
+5nc,xna,m,Masjid Nurul Mubin
+ca8,6cx,m,Masjid Nurul Insan Desa Iha
+6fc,tza,m,masjid dusun meuw
+6co,vor,m,Masjid Nabawiah
+5vy,wzv,u,M Al-Fajr
+5ts,wop,m,Masjid Nurul Falah
+3of,11ev,m,Masjid Al-Wahdar
+6y1,rcq,m,masjid al-iqra
+d3d,12hq,m,masjid nurul huda

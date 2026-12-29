@@ -1,0 +1,51 @@
+125o,yt8,u,Nurlu Sabah Məscidi
+zmp,10l0,u,Ağ Məscid
+10lt,120l,u,Şahlar Məscidi
+zgw,wbb,u,Etiqad Məscidi
+10cq,u7x,u,Xalq Məscidi
+xyl,11xy,u,Sübhan Məscidi
+uja,saw,u,Cümə Məscidi
+uiu,pra,u,Dilbərxanım Məscidi
+wba,w1b,u,Mustafa Kazdal Məscidi
+x8t,x5t,u,Baş Məscid
+xh9,qz5,u,Həzrəti Abbas Məscidi
+wm9,uel,u,Qurani Kərim Məscidi \ Avaran Qusar
+x4q,tls,u,Sübhün Mələkləri Məscidi \ Avaran Qusar
+11xr,oo4,u,Əhli Beyt Məscidi
+zzx,qfv,u,Qoşaminarəli Məscid
+10kl,q74,u,Savab Məscidi
+125b,m4t,u,İkimərtəbəli Məscid
+10rl,dhi,u,Kiçik Məscid
+11xb,ett,u,Həzrəxanım Məscidi
+125z,a3t,u,Bikəxanım Məscidi
+100z,bno,u,Nurlu Məscid
+x9i,dmi,u,Çəhrayı Məscid
+vjt,bqm,u,Yaşıl Məscid
+z2h,hi9,u,Köhnəqala Məscidi
+zc0,eet,u,Dağ Məscid
+q2l,hby,u,Fələk Məscidi
+s9e,nsq,u,Birlik Məscidi
+myt,8o2,u,Arslan Məscidi
+puz,aoh,u,Şahcahanbanu Məscidi
+qjw,cot,u,Yaylaqlar Məscidi
+qc7,f04,u,Ana Yurd Məscidi
+psj,gz4,u,Yaşıl Məscid
+dms,i5b,u,Avşar Məscidi
+b33,g64,u,El Məscidi
+ew5,i65,u,Camaat Məscidi
+dl5,e54,u,Zəhmətkeşlər Məscidi
+dli,e07,u,İcra Nümayəndəliyi
+drk,9wm,u,Dağ Məscid
+ds7,9nt,u,Məscid
+fa5,eo1,u,Göy Məscid
+7cy,xbb,u,Hacı Məscidi
+7mn,11c9,u,Əminamanlıq Məscidi
+9i9,n2s,u,Cahan Məscidi
+aqx,r5h,u,Gözəl Həyat Məscidi
+e4e,smi,u,Cümə Məscidi
+e1t,pfx,u,Mədrəsə Məscid
+s3q,ncw,u,
+10tc,1av,m,
+118r,3lc,m,
+116q,3rf,m,
+121n,x04,u,Xanlıq Məscidi

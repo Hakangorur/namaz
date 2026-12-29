@@ -1,0 +1,100 @@
+sas,8tl,u,مدخل النساء
+sjj,7iz,u,
+oca,oqw,m,مسجد بلال بن رباح رضي الله عنه
+mpe,u7f,m,المسجد العتيق||Mosque
+m9e,udn,m,Mosquée Bilel Ibn Rabeh|مسجد بلال بن رباح|Mosque Bilel Ibn Rabeh
+miz,ucw,m,Mosquée Uqba Ibn Nafi|مسجد عقبة بن نافع الكواشية
+na0,ugi,m,مسجد محمد السعيد زموشي||Mosque Mohamed assaid zammochi
+mg9,tig,m,مسجد عائشة أم المؤمنين
+m7z,103r,u,
+moi,snl,m,مسجد علي بن أبي طالب
+mww,tle,m,مسجد عمارة بلقاسم
+mvs,u4y,m,مسجد شنتلي||Mosque Chentli
+mp5,tmd,m,مسجد الهداية
+nfs,tm6,m,Mosquée Les Parents
+nj2,tnu,m,Mosquée Wifak
+nb4,sh6,m,مسجد الانتصار
+mzl,t5p,m,Mosquée khadidja
+n1l,stj,u,زاوية الشيخ جفال
+mg2,vni,m,مسجد شاريدي ميلود
+scm,8tu,m,مسجد عقبة بن نافع
+swn,abn,m,مسجد خالد بن الوليد
+mdr,vf7,u,
+w0e,fv,m,
+ss4,774,u,
+sok,6k8,u,parcel
+s3m,80a,m,
+s3s,80i,m,
+s3e,80d,m,
+sfy,9m3,m,مسجد الصحابة
+11le,cwx,u,
+ye4,cv2,m,مسجد معاوية ابن ابي سفيان عين ببوش
+svg,gdp,u,
+sbi,7cl,m,
+syn,87z,m,مسجد أبو حنيفة النعمان
+nlw,ukp,m,مسجد عبد الله بن المبارك||Abd Allah ibn al-Mubarak Mosque
+rmk,8c2,m,مسجد احمد حماني
+n23,ulj,m,مسجد الحاج حمادي اعمارة
+sfs,7t4,m,
+cgw,my4,m,مسجد دلفي
+cgz,mj1,m,مسجد عمر بن الخطاب
+mx2,u08,m,مسجد سي مصباح
+mya,u5e,m,مسجد أبا ذر الغفاري||Mosque Aba Dhar Al Ghifari
+mip,uol,m,مسجد عمر بن الخطاب||Mosque Omar Ibn Alkhattab
+t9p,9he,m,مسجد السلام
+sqj,8m6,m,مسجد أبي ذي الغفاري
+sfs,7t7,m,مسجد صلاح الدين الايوبي
+sy0,98y,m,مسجد بلال بن رباح
+tgv,6vg,m,Mosquée Université Larvi ben M'Hidi
+tig,7no,m,مسجد عبد الحميد بن باديس
+y58,eiw,m,المسجد العتيق خالد ابن الوليد
+siu,9bk,m,مسجد التوبة
+sxt,9n4,m,مسجد حذيفة ابن اليمان
+w1d,t3m,u,
+wgp,tcm,u,
+t5r,5z0,m,مسجد الامير عبد القادر
+s3m,80b,m,مسجد عبد الله بن مسعود
+ryh,90h,m,مسجد جعفر بن ابي طالب
+shp,a19,m,مسجد حذيفة بن اليمان
+syr,87j,m,مسجد أبو حنيفة النعمان
+zyr,4vk,m,مسجد الفرقان
+xt2,ebn,m,مسجد عمر بن الخطاب
+y3f,ehy,u,ارضية مدرسة قرانية
+y02,evg,m,مسجد حي الامل
+xy1,dy7,m,مسجد الاماء النسائي
+y0e,eio,m,مسجد عائشة أم المؤمنين
+yc3,e21,m,مسجد الامام البخاري
+xqa,e2o,m,مسجد ابي مهاجر الانصاري
+qot,ib1,m,
+q24,kgm,m,
+y3r,g92,m,مسجد الارقم بن ابي الارقم
+sfk,7ts,m,مسجد صلاح الدين الايوبي
+siz,9bi,m,مسجد التوبة
+q38,7fw,u,
+3ju,3wo,m,مسجد حمزة
+7g2,ixf,u,
+t5n,8tm,m,
+t6g,8tq,m,
+t65,8u4,m,
+t6l,8u5,m,
+t6h,8ui,m,
+t9j,9i1,m,مسجد السلام
+t9d,9hj,m,مسجد السلام
+t9c,9h9,m,مسجد السلام
+t9l,9hd,m,مسجد السلام
+t9r,9hd,m,مسجد السلام
+t9j,9hz,m,مسجد السلام
+rtc,9bt,m,mosquee hafssa oum mominin|مسجد حفصة ام المؤمنين
+rto,9bu,m,mosquee hafssa oum mominin|مسجد حفصة ام المؤمنين
+1pr,8so,m,مسجد العتيق
+1pi,8t6,m,
+swt,abb,m,مسجد خالد بن الوليد
+swf,abl,m,مسجد خالد بن الوليد
+swp,abr,m,مسجد خالد بن الوليد
+sxx,7il,u,
+tif,7nr,m,مسجد أبي ذي الغفاري
+tiy,7oh,m,مسجد أبي ذي الغفاري
+tio,7or,m,مسجد أبي ذي الغفاري
+tdd,7pa,m,مسجد عبد الله بن عمر
+s0u,8g8,m,مسجد عمر بن الخطاب
+sfz,7sd,m,مسجد صلاح الدين الايوبي

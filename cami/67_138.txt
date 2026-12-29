@@ -1,0 +1,95 @@
+7ck,hp2,m,مسجدخاتم النبین
+7ge,i0s,m,مسجدسخی
+7d7,huk,u,
+7ev,hup,m,مسجدابوبکرصدیق
+77t,j3i,m,مسجدقلعه نورالدین
+6z2,in3,m,مسجدشریف محمدیوسف
+70o,idu,m,مسجدامام بخاری
+6zd,i2m,m,مسجدامام عظم رملخیل
+621,hwy,m,مسجدشریف مامورعبدالکریم
+6gb,ia8,m,مسجدقریه ملاخیل
+7qg,hpl,m,مسجدنعمان بن ثابت
+7ql,hnk,m,مسجدامام ابوحنیفه
+728,gy3,m,مسجدابوبکرصدیق
+6gr,hy6,m,مسجدامام ابوحنیفه
+7rr,gtm,m,مسجدحضرت بلال
+7pa,hl4,m,مسجدعبدالله بن مسعود
+7jt,glr,m,مسجدسروری
+7ex,gf6,m,جاهاد مینه مسجد
+7gy,gou,m,مسجدابوحنیفه
+6z0,ixp,m,مسجدطوطاخیل
+8ik,jnr,m,مسجددوغ آباد
+7xk,ho7,m,مسجد قلعه شاهی
+auh,h07,u,دحضرت ابوذرغفاری جومات
+7yr,hw0,u,تکیه خانه قریه حاجی حسن
+877,gxv,u,جومات
+7xy,hwq,m,مسجد سیدحسن آغا
+ba0,h9s,m,مسجدمعیوبین
+986,j0p,u,مدرسه حضرت ابوبکر
+ae1,ist,m,مسجدمدنی
+a9q,j1q,m,مسجدترکانان
+9wn,hv1,m,مسجدعیدگاه
+92k,i1p,m,مسجد پیران
+atq,j01,m,مسجدباغشاه تیره
+avy,hxj,m,مسجدپوهنتون
+a8b,hf0,m,مسجدحضرت خالدبن ولید
+8hi,iij,m,مسجدقریه کرماشی
+91w,k3t,m,مسجدقریه زرگر
+8hc,htc,m,مسجدامام زمان
+7z6,gw2,m,مسجدحاجی نعمت خان
+b9t,h99,m,مسجدپشت اکادمی
+aha,idg,m,مسجدقبا
+axf,ids,m,مسجدبلال
+7wq,h3d,m,مسجدلیسه عالی ببرک
+ase,hhm,m,مسجدحضرت عباس
+aeu,h9f,m,مسجدعمرابن خطاب
+7ol,hg0,m,مسجدحضرت عثمان
+71s,hkq,m,مسجدآهنگرها
+8k6,hi2,m,مسجد شریف حضرت عمرفاروق
+6r6,hmq,m,مسجد حاجی یعقوب
+75q,h8y,m,مسجدشاه قصورولی
+7iv,if4,m,مسجدجامع قبا
+a8i,hr8,m,مسجدحضرت معاذبن جبل
+771,i46,m,مسجدلب جر
+72v,gt3,u,عبدالرحمن جومات
+7bc,gtz,m,نادر مسجد
+avf,ili,m,مسجدحاجی خوجدل
+845,h3n,m,عمرفاروق مسجد
+63z,kip,u,
+zk0,1y3,u,
+3os,d3n,u,
+3un,6xh,u,
+533,5l6,u,
+4x8,5m8,u,
+4xk,5jf,u,
+4u6,5g1,u,
+4ix,4wu,u,
+4fg,59h,u,
+101h,5pp,u,
+zvg,5rb,u,
+et4,s8x,m,د کندرخیلو جامع جومات||Kunder Khil Jamia Masjid
+er2,tmr,m,د آخوند صیب جامع جومات||Akhun Sahib Jamia Masjid
+giu,vuo,m,د سلطان خیلو جومات||Sultan Khil Masjid
+gag,vsi,m,د خڼخیلو جامع جومات||Khand Khil Jamia Masjid
+fhd,tkb,m,د حسین خیلو جامع جومات||Hussain Khil Jamia Masjid
+f8k,t6y,m,سید کرم بازار جامع جومات||Sayed Karam Bazzar Jamia Masjid
+b9j,jzn,u,
+11c1,2zm,u,
+itd,vjd,m,
+dxt,zdw,m,
+dxz,zeh,u,
+7t5,hbu,m,مسجدجامع حضرت عمر||Hazrat Omar Mosque
+85w,fnk,m,
+534,5l5,u,
+4x7,5m8,u,
+4u6,5g0,u,
+7hc,hqf,m,د بالاحصار تاریخي کلا جامع جومات
+yij,3j1,u,
+8mt,g2a,u,
+7d1,hhk,u,
+86y,fst,u,
+7z2,glz,u,
+7dy,gag,u,
+7gj,goz,u,
+ewe,qus,m,ګوډ قلعه منګل جومات||Goud Qala Mangal Masjid
+gb7,vgg,m,د پرس خیلو جامع جومات||Paras Khil Jamia Masjid

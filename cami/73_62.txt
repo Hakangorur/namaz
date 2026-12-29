@@ -1,0 +1,153 @@
+o2n,qc6,m,
+pef,yon,m,
+11ap,sx4,m,Camii
+120p,1us,m,
+vh1,8ef,m,Akçaalan Camii
+p1j,qhw,m,
+txc,l8x,m,
+vpl,6zk,m,
+110k,9lb,m,
+oim,11b8,m,Sülek Camii
+nl7,zfs,m,
+q43,k0b,m,
+rjy,e81,m,
+udl,4dt,m,
+urv,55u,m,
+vuw,5l5,m,
+xi3,8ss,m,
+v8v,ae8,m,
+z49,d07,m,
+10dj,e34,m,
+y5s,cuv,m,
+w7h,94u,m,
+10zg,6g3,m,
+11ns,61n,m,
+mlj,y3n,m,Çağlayan Cami
+100p,3t1,m,Camii
+osy,v6y,u,
+qj5,xc1,u,
+uro,8jo,m,Halil Kuş Camii
+v7j,3d5,u,
+wbg,865,m,Hacı Veli Camii
+ww5,7pb,m,Camii
+vmw,7je,m,Yıldırım Beyazıt Camii
+vyg,8ew,m,
+s1r,4hb,m,Belek Merkez Camii
+lyq,voc,m,Side Kemer Cami
+pd9,i0h,m,Camii
+kic,ty4,m,Selimiye Cami
+mav,zc5,m,Yeni Doğan Cami
+m16,107q,m,Emek Cami
+lys,zj1,m,
+m54,zti,m,Kuyumcu Yeri Cami
+mlu,zre,m,Biniciler Cami
+mfr,wpc,m,Hasan Fehmi Boztepe Cami
+mo5,wzt,m,
+mml,zaf,m,Şelale Cami
+wju,7t9,m,Yeşil Bahçe Cami
+wh6,7jd,m,
+tos,v1,m,Camii
+nby,yoy,m,Musulu Cami
+n1x,wme,m,Cami
+nn7,u9f,m,Cami
+otr,s4q,m,Camii
+psc,ota,m,Çolaklı Camii
+tsa,gni,m,Camii
+wmf,egz,m,Camii
+vsw,82b,m,Camii
+z1h,1tt,m,Camii
+msg,11bz,m,Cami
+n06,10rl,m,
+rbq,l7b,m,Camii
+wdn,8i1,m,
+wxw,877,m,Uhud Camii
+wk3,72x,m,Karşıyaka Cami
+xf8,16c,m,
+yb2,icp,m,Camii
+wgl,i6d,m,Camii
+vyw,i44,m,Camii
+o0n,vkb,m,
+s5q,v9t,m,Camii
+srv,xej,m,Camii
+mfb,x80,m,Kasaplar Cami
+o4f,zqb,m,Camii
+s8i,rn4,m,
+qx6,qd1,m,Camii
+onx,pe8,m,Camii
+r4y,omc,m,
+w7u,817,m,Serik Merkez Cami
+wrm,b8q,m,Camii
+x19,d3z,m,Camii
+xl5,ef3,m,Camii
+x9h,10z9,m,Camii
+vnp,9s5,m,Sanayi Camii
+vtq,8v1,m,Alaattin Camii
+10ov,1gc,m,Camii
+stb,8l1,m,Camii
+q3e,bmi,m,Camii
+re9,cmn,m,Camii
+tu4,82p,m,Camii
+vvb,7b9,m,Orta Mahalle Camii
+sud,djn,m,Camii
+uei,eji,m,Camii
+pom,fu1,m,Camii
+qgp,mky,m,Camii
+qr3,mzg,m,Camii
+qey,w91,m,Cami
+ql0,ytc,m,Camii
+qun,104u,m,Camii
+x3e,vyb,m,Camii
+ywu,kby,m,Camii
+t3u,o0f,m,Camii
+xvn,jn2,m,Camii
+11yt,j1k,m,Camii
+xc1,h5a,m,Camii
+yx7,c1l,m,Camii
+wfg,bkm,m,Camii
+10cz,7n6,m,Camii
+ze1,80a,m,Camii
+119l,4o5,m,
+x2l,5b1,m,Camii
+xpd,59h,m,Camii
+zgk,3dd,m,Camii
+yy1,6og,m,Camii
+12cw,ff1,m,Camii
+o53,11p3,m,Camii
+mm1,xt2,m,Yukarı Hisar Cami
+loz,uqo,m,Fatih Camii
+lvl,xl3,m,Bahçelievler Cami
+lqz,x6s,m,Hacı Ali Özen Cami
+mhc,ywp,m,Fatmahatun Cami
+lrd,y4n,m,Aşağı Hisar Alimehatun Cami
+n34,y6g,m,Sürücüler Cami
+ntf,ruz,m,Cami
+nz4,xi1,m,
+lex,x2r,m,Rukiye-Mustafa Avşaroğlu Cami
+ub7,i9z,m,
+x34,hdj,m,
+y6j,1242,m,
+xul,12e8,m,
+tcy,8aa,m,Karadayı Köyü Yeni Camii
+roe,c85,m,Ahmediye Camii
+roi,5xa,m,Mecekler Camii
+shx,tu,m,
+vg9,d9,m,
+o6q,ws2,m,
+n2b,uw1,m,
+op6,1112,m,
+oyx,sq4,m,
+wmb,98e,m,
+vht,6g6,m,
+zcg,9ml,m,
+w30,6wl,m,Müftülük Camii
+10aa,mj9,m,
+su5,qqt,m,
+ta5,84,m,
+m6u,ymf,m,Selime Hatun Cami
+lke,zq6,m,Sanayi Cami
+m1r,ydv,m,Hisar Büyük Cami
+m5q,z4u,m,Hacı Mehmet Turgay Cami
+lxw,z0u,m,Hocaoğlu Cami
+lfd,z0o,m,Manavgat Külliye Cami
+w0g,54i,m,
+ndr,wsn,m,

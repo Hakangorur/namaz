@@ -1,0 +1,38 @@
+6ys,y6x,u,Direction des Affaires Religieuses|مديرية الشؤون الدينية
+743,bry,u,
+6ty,xnm,m,Mosque KOTB Imam Malek مسجد القطب الإمام مالك|مسجد القطب الإمام مالك|Mosque KOTB Imam Malek
+5r1,12d1,u,
+592,103k,u,
+1ed,wis,m,Mosque Al Salam مسجد السلام|مسجد السلام|Mosque Al Salam
+so,vgf,m,Mosquée Omar Ibn El Khattab;مسجد عمر ابن الخطاب|مسجد عمر ابن الخطاب|Mosque Omar Ibn Al Khattab
+12p,w0i,m,Mosquée El Houda;مسجد الهدى|مسجد الهدى|Mosque El Huda
+gi,vyq,m,Mosquée Abi Dhar El Ghafari;مسجد أبي ذرالغفاري|مسجد أبي ذرالغفاري|Mosque Abi Dhar Al Ghafari
+wo,w46,m,Mosque Khalid Ibn Al Walid مسجد خالد ابن الوليد|مسجد خالد ابن الوليد|Mosque Khalid Ibn Al Walid
+avs,rrc,m,mosque el beldj مسجد البلج
+854,jyy,m,Mosquée Elhouda|مسجد الهدى
+8ib,guj,m,Mosquee Houdhaifa Ibn El Yaman|مسجد حذبفة بن اليمان
+azz,qrp,u,
+4yq,4q,u,
+88z,ehx,m,Masjid El Atik|مسجد العتيق
+1s5,rjq,m,Mosquée tamalt
+6ej,yv2,m,Mosquée Nasr|مسجد النصر
+6og,wzb,u,
+5da,ucm,u,
+5am,pwi,u,
+kp,kuv,u,
+64o,it0,m,Mosquée de El Hamidia
+8gk,fmh,u,
+7as,db3,m,Mosquee Billal Benou Rabah|مسجد ابن رباح
+7cq,e9d,u,
+800,vfl,m,Mosque el Falah مسجد الفلاح|مسجد الفلاح
+2rg,woc,u,
+7rm,vfp,m,Mosquée Al Rahman مسجد الرحمان|مسجد الرحمان|Al Rahman Mosque
+85x,ekn,m,Mosquée Ennour|مسجد النور
+6d8,9h8,u,El Nour
+kc,57l,u,
+721,yn4,m,Mosquée Nour el Islam
+9rk,l6x,u,
+5mv,412,u,
+38o,nm5,u,
+2z5,ud5,m,Mosqué El Falah
+89b,eql,m,Mosquée Errahmane|مسجد الرحمان

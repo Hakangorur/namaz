@@ -1,0 +1,2 @@
+10ws,rc1,m,Masjid Jaamac||Masjid Jamac Las-Anod
+ipc,hf6,m,Masjidka Jaamaca Kalabaydh

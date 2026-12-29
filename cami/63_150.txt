@@ -1,0 +1,17 @@
+ns6,t6c,m,مسجد بشارت||Basharat Mosque
+phi,t8a,m,مسجد مسرور||Masroor Mosque
+okb,t3g,m,مسجد مبارک||Mubarak Mosque
+paz,t5x,m,مسجد نور||Noor Mosque
+oal,tpy,m,مسجد انوار||Anwaar Mosque
+odc,t4u,m,مسجد ناصر آباد||Nasirabad Mosque
+nuh,t1j,m,Tahir Mosque
+nkb,szp,m,مسجد محمود||Mahmood Mosque
+n1q,t2e,m,مسجد مہدی||Mahdi Mosque
+p11,tk1,m,مسجد سبحان||Subhan Mosque
+p13,swu,m,مسجد رحمٰن||Rahman Mosque
+osp,t4k,m,مسجد ممتاز||Mumtaz Mosque
+oiu,t0s,m,مسجد فضل||Fazl Mosque
+npf,te7,m,مسجد بشیر||Basheer Mosque
+2xa,jff,u,
+11l2,jp3,u,Jagha
+olt,t1w,m,مسجد اقصیٰ|مسجد الأقصى|Aqsa Mosque

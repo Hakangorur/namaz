@@ -1,0 +1,66 @@
+iz6,uua,m,مسجد
+7g8,bzh,m,مسجد امین چنارانی
+yjo,x8l,m,مسجد محمد رسول الله||Mohammad
+8d8,4fy,m,مسجد امام حسین
+84y,4rk,m,مسجد صاحب الزمان
+a35,hr,u,ایستگاه ساحل برج
+5y3,8cv,u,حسینیه باغشن
+5pb,83o,m,مسجد باغشن
+qj1,103t,m,مسجد ام الایمه فاطمه الزهرا (س)||Fatima Mosque
+o4p,1237,m,حسینیه حضرت قاسم ابن الحسن||Hazrat Qasem Mosque
+t5p,11sp,m,مسجد حضرت زینب کبری (س)
+gf7,sv8,u,
+pcf,10br,u,
+rm7,10z4,m,مسجد موسی ابن جعفر
+rcg,1195,m,مسجد علی ابن موسی الرضا
+uf1,mdu,u,
+qku,zwt,u,نمازخانه||Praying Room
+olo,rsn,m,مسجد چهارده معصوم
+112i,ck0,m,مسجد جامع
+tc8,10a5,u,نمازخانه صادقیه
+otv,10ug,m,مسجد امام حسین||Emam Hosein mosque
+xkd,vlr,m,مسجد امام رضا
+qb3,z70,m,مسجد امام حسین
+tgs,12ba,m,مسجد فاطمه الزهرا
+skq,123h,m,مسجد جواد ائمه
+3py,zix,u,سید عبدالعزیز
+nti,12jo,m,مسجد امام حسن مجتبی||Imam Hassan Mosque
+apl,92a,m,مسجد جامع صاحب الزمان
+pz4,11a5,m,مسجد امام رضا||Emam Reza Mosque
+yjo,x8e,u,محمد رسول الله
+103t,ish,m,مسجد و حسینیه هاشم آباد||Hashem Abad Mosque
+o8o,122c,m,
+7g7,bzj,m,مسجد امین چنارانی
+uey,mdr,m,مسجد جامع شاندیز||Shandiz Grand mosque
+rqq,10cy,m,مسجد امام خمینی||Emam Khomeini Mosque
+qxn,11um,m,مسجد امیرالمومنین||Amir Al Momenin Mosque
+qxs,12is,m,مسجد حضرت عباس علیه السلام
+pxt,106w,m,مسجد الاقصی
+2gg,cdx,m,مسجد اهل بیت
+p8z,11p0,m,مسجد امام جعفر صادق علیه السلام
+pta,zxl,m,مسجد امیر المومنین
+8d2,4w1,m,بقعه قدمگاه رضوی||Place of the Foot
+ryv,zzj,m,مسجد وحسینیه قائم المهدی
+t6n,10nm,m,مسجد
+swd,1121,m,مسجد
+nsi,ru2,m,
+nuu,sri,m,مسجد جامع طرقبه
+nxd,sie,m,
+odd,108u,m,مسجد امام جعفرصادق||Emam Jafar Sadegh mosque
+rdf,12eb,m,مسجد امام صادق علیه‌السلام||Emam Mohammad Bagher Mosque
+sbu,12jm,u,
+s6e,125i,m,مسجد فاطمیه
+rir,11q1,m,جسینیه و مجتمع فرهنگی غدیر بابا علی
+t6n,10nb,m,
+1195,cas,m,مسجد نمازجمعه
+1170,ccy,m,مسجد سر خندق
+61e,8i3,m,مسجد جامع باغشن
+rfe,mz5,m,مسجد نغندر
+anq,92j,u,
+aws,90x,u,مرقد مطهر امامزادگان عین علی (ع) و زین علی (ع)
+vl2,oom,m,مسجد ولی عصر
+q3b,yb5,u,
+y68,wrb,m,مسجد
+ntl,12j7,u,
+ptf,11q7,m,
+pt5,yf5,m,مسجد پادگان امام رضا ع

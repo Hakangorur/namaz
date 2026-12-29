@@ -1,0 +1,89 @@
+5w1,cnd,u,مصلی نماز جمعه
+645,c38,u,
+2hs,hpd,u,
+hw,ep9,u,برف انبار
+10rf,qxn,m,مسجد
+1jy,11sb,m,مسجد جامع دامنه
+gq3,olp,m,مسجد صاحب الزمان
+56l,cho,u,حسینیه اعظم بوئین میاندشت
+5g4,cli,m,مسجد ولی عصر
+5x0,cos,u,مصلی نماز جمعه
+68p,cbv,u,
+6cu,cia,m,مسجد جامع المهدی
+4yc,a5c,m,مسجد امام زمان
+4vr,a8u,m,مسجد امام حسین
+53b,9ws,m,مسجد حضرت ابوالفضل
+1pv,6xl,m,مسجد ابوالفضل
+1pa,77b,u,
+1qz,72z,m,مسجد امیرالمومنین
+1kl,6px,u,حسینیه علی اصغر
+1w8,ccr,u,
+2zz,cth,u,حسینه
+2zr,czj,m,مسجد حضرت ابوالفضل العباس
+xm4,kob,u,حسینیه اعظم ابلولان||Hoseineyeh Azam Ablolan
+m0t,om2,u,حسینیه حضرت ابوالفضل
+lye,ogu,m,مسجد جامع
+1rb,71k,u,حسینیه
+1q4,71n,m,مسجد جامع افوس
+z2e,mn9,m,مسجد جامع گلپایگان||Masjed Jaame Golpayegan
+h7t,ob6,u,حسینه
+hmx,oh5,u,هیات حجت ابن الحسن العسگری (چشمه آخوند)
+ggl,oin,u,
+h4r,o5d,u,حسینه هیات حضرت ابوالفضل
+gzb,oc0,u,
+yjv,mai,u,امامزادگان هفده تن||Hefdah Tan
+102q,kmi,u,ولیعصر
+1031,kmo,m,مسجد قاضی زاهد||Ghazi Zahed Mosque
+z42,ml2,m,امام زاده سید السادات
+yuk,mru,m,مسجد حاج ملا علی||Haj Mola Ali Mosque
+yu0,mam,u,امام
+z9i,m7l,m,سقاخانه حضرت عباس||Saqa Khane Hazrat Abbas
+yuq,mrz,m,
+yzp,m9w,m,مسجد حاجی
+yno,mps,m,مسجد آمسیح||Amasih Mosque
+z8g,md7,u,میرزا ابوالحسن خان
+1jy,11s7,m,مسجد جامع شهر دامنه
+1in,11zz,u,حسینیه علی اکبری ها
+go1,osd,m,مسجد جامع
+12em,kg4,m,باب شیخ||Baba Sheykh
+xpf,kpx,u,پاچنار
+z47,ml2,m,مسجد سید سادات||Syed Saadat
+z89,mcz,m,مسجد میرزاابوالحسن||Mirza Abol Hasan Mosque
+z00,m9o,m,مسجد حاجی||Masjed Haji
+z25,mky,m,
+z2u,mlp,m,مصلی
+z2j,mld,u,مصلی گلپایگان||Mosalaye Golpayegan
+z38,mm4,m,
+10tg,rb7,m,
+10sz,rar,m,
+10ta,rb1,m,مسجد جامع گوگد||Masjed Jame Guged
+zhe,lx7,m,
+zga,lw4,m,مسجد حجت الاسلام
+yld,mc3,m,مسجد هفده تن||Hefdah Tan Mosque
+ylu,mbl,m,موزه امامزادگان هفده تن
+101u,sik,m,مسجد||Mosque
+zj3,tcw,m,مسجد||Mosque
+11g6,uzq,m,مسجد||Mosque
+11hl,uru,m,مسجد||Mosque
+11cy,uwo,m,مسجد||Mosque
+zmi,mi9,m,مسجد||Mosque
+yl6,mf8,m,مسجد المهدی||Masjed Almahdi
+ynd,lf8,m,مسجد امام حسین||Emam Hossein Mosque
+xm7,koe,m,
+10d6,1pz,m,
+10jm,jy4,m,مسجد فاطمه الزهرا(س)
+xi6,ki4,u,آقا محراب
+xig,kh4,u,حضرت فاطمه
+xzg,n7j,u,فاطمیه بهارستان
+yy9,m3t,u,اریاب
+z2c,m18,u,فاطمیه
+yq4,mfz,u,قاضی زاهد
+z96,lo8,u,چهارده معصوم
+105k,imt,m,نور الزهرا(س)
+yeo,lfb,u,امیرالمومنین(ع)
+xh0,kry,u,آقا وهاب
+zw5,pon,u,فاطمیه
+yfp,mab,u,حاج ابراهیم
+i8w,113f,u,
+ivy,zzf,u,
+ne4,yeo,u,

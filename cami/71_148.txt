@@ -1,0 +1,35 @@
+y4n,t27,u,Jamat Khana No2, Gutum
+yhp,svy,u,Jamat Khana No 3 Al Hadi
+z9q,sgm,u,Jamat Khana No 4, Glodas
+vn4,q58,u,Khomer Jamat Khana
+uy2,qo0,u,Upper Jutial Jamat Khana
+wa5,quo,u,Sonikote Jamat Khana
+wk2,sn9,m,Masjid
+ull,sfi,m,Jamia Masjid Faizan e Madina
+xic,tjg,u,Jamat Khana No.1 Darkhana
+vo2,pwv,m,Masjid Al Abbas
+w63,p06,m,Jamma Masjid Khulfa-e-Rashideen
+vbz,q18,m,Masjid e Jaffria
+whu,qrn,m,مسجد توحید||Masjid Toheed
+vu9,u3e,u,Jamatkhan No 2 Princabad
+v9l,ue1,u,JK # 6 Chashma Chowk
+vqc,unx,u,Jamatkhan No 12 Chandnichowk
+wdq,tzi,u,Jamat Khana # 1 Baig Market
+w0u,uqc,u,Jamatkhana No 7
+wef,uss,u,Jamatkhana No 13
+x0o,ula,u,Jamatkhana No 3 Chikaskot
+wh4,ti4,u,Jamatkhana No 4
+w58,t4h,u,Jamatkhana No 8 Majokal
+wom,npq,m,جامع مسجد اہلسنہ
+wo2,nwp,m,
+wno,nf5,m,مرکزی امامیہ مسجد جامعہ الشہید سید ضیاءالدینرضوی||Imamia Jamia Masjid Gilgit
+wk1,nuv,u,بیت الاحمدیہ
+wkr,nu5,u,اسماعیلی جماعت خانہ
+wd5,npu,u,امام بارگاہ
+w9i,ols,m,
+vqw,rmm,u,Zulfiqarabad Jamat Khana
+vzi,rjm,u,Imam Bargah
+vrp,rlr,m,
+vue,rv3,m,Masjid
+vrv,s2z,u,Prince Colony Jamat Khana
+yho,svv,u,Al-Hadi Jamat Khana

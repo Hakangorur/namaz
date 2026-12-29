@@ -1,0 +1,136 @@
+7ns,8xk,m,جامع شقفينوت
+6vu,flm,m,مسجد الماجد||Al-Majed Mosque
+3h9,u44,u,
+1i0,7s5,m,مسجد أحمد بن علي||Masjed Ahmed Bin Ali
+qq,64n,m,مسجد بغديرة||Masjed Baghadeereh
+rw,694,m,مسجد البرمة||Masjed al Baramah
+1ku,63v,m,مسجد الهدى||Masjed al Huda
+rg,630,m,مسجد السلم||Masjed as Salem
+u9,7op,m,جامع عقيل||Masjed Aljama
+sj,8hc,m,مسجد الشنفري||Masjed ash Shanfari
+1jn,cd7,m,مسجد الهدد||Masjed al Hadad
+u2,93j,m,مسجد عفيف||Masjid Afif
+5z3,c9r,u,Osama bin Zaid|أسامة بن زيد
+2vo,v6d,m,Rahma Mosque|مسجد الرحمة
+1gv,86n,m,Masjid Al Zawiyah|مسجد الزاوية
+67y,by4,m,
+7nw,8xa,m,جامع شقفينوت
+1p6,29a,m,جامع الإيمان
+1je,1ay,m,مسجد الشيخ أحمد محمد
+1mm,1gx,u,
+eo,1cs,u,
+g8m,2dc,m,مسجد اركوب
+hip,3b5,u,
+hwk,2d6,u,
+ejr,8wz,m,جامع أركبيت
+62,3tj,u,
+si,7h2,u,
+dl,4s9,u,
+411,ce0,u,
+371,20i,u,
+1lq,1ry,m,جامع خالد بن الوليد
+1uj,1p1,m,جامع عبدالقوي اليافعي
+jfl,6ld,m,مسجد قيرون حيريتي
+7ix,b87,m,جامع ظفار
+1p1,29l,m,Al Imaan Mosque
+dq,9i1,m,مسجد||Mosque Afif
+s2,78c,u,
+co,9uh,u,
+aqt,5px,u,
+dhi,u0g,u,
+2ya,uir,m,
+2ya,uih,m,Afif Mosque
+3ii,vf7,u,
+3im,vf5,m,
+3h7,u4a,m,
+3h6,u4g,m,Al Anwaar Mosque
+5qp,fds,u,
+65c,fga,u,
+6b1,gmh,u,
+6hx,gae,u,
+6vr,flq,u,
+1t1,c5s,m,||Mosque Al-Firdaws
+28l,c92,m,||Mosque Maryam Bint Imran
+xa,clt,m,||Mosque Al-Haddad
+15w,84i,m,||Mosque Sheikh Ahmed bin Issa Al-Maashani
+zi,884,m,||Mosque Al-Taraf
+6sl,6kh,m,
+6up,az9,u,
+1cr,54a,u,
+17q,6u2,m,مسجد عمر الرواس||Mosque of Omar Al Rawas
+32w,c51,m,مسجد فاطمه الزهراء
+33t,brb,m,مسجد خديجه
+3xe,bt6,m,مسجد
+2o,35p,m,جامع بيت فاضل||Bait Fadhil Mosque
+33d,ty2,m,Mosque Sheikha Salma Mashani|مسجد الشيخة سلمى المعشني
+8q,7x6,m,مسجد بخيتة
+331,tyf,m,
+1ri,7r2,m,Sultan Qaboos Mosque
+14h,dej,m,
+x2,4ju,m,مسجد معاذ بن جبل
+g3,5ql,u,
+3kj,g3c,u,
+4d7,ga8,u,
+3j,8a4,u,
+7c,8l8,u,
+mc,8o,u,
+6bi,bp1,u,
+38,zu,u,
+kp,ui,u,
+6lh,bms,u,مقيبل
+o1,6r2,u,
+pw,70t,u,
+l7,66g,u,
+1r6,4cu,m,Al Rahman Mosque
+5yl,bht,u,
+19s,4og,u,
+558,bos,m,جامع السعادة
+2pa,2cx,u,
+4n0,bot,u,
+4an,boc,u,
+4ao,c34,u,
+oh,2ry,u,
+br,2xo,u,
+ac,3x2,u,
+7p,3nv,u,
+3g,3dr,u,
+92,37l,u,
+7d,28q,u,
+mg,1r8,m,مسجد دار التقوى
+134,1dr,m,جامع ذو النورين
+1i8,251,u,نيجد عبدالله بن علي
+y3,fz,u,
+sl,15a,u,
+101,wa,u,
+os,5d0,u,
+wj,63m,u,
+xi,5qg,u,
+1gf,5g6,u,
+p,7yc,m,Sunrise Mosque
+1lq,6r8,u,
+10q,67c,u,
+12o,6fo,u,
+1ba,6f1,u,
+3cq,c8y,u,
+39k,bk1,u,
+1i4,6ap,m,مسجد
+1oa,8l6,m,|مسجد و قبر النبي عمران|Nabi Umrah Mausoleum
+1dy,5yh,u,
+12p,5w4,u,
+ss,6bm,u,
+p7,6m4,u,
+1jd,5xh,u,
+1b9,7s3,m,مسجد المعشني
+10j,8ds,m,||Mosque Al-Shanfari
+1ip,6k5,m,مسجد الهدى صلالة الجديدة||Huda mosque in New Salalah
+1ak,8u2,m,||Mosque Al-Rawda
+yb,6w7,u,
+wv,71a,u,
+o5,6e7,u,
+1hj,9mp,m,||Mosque Al-Mahrah
+go,a2p,m,Al Baleed Mosque
+gg,a8b,u,
+1bo,78p,m,جامع السلطان قابوس صلالة||Sultan Qaboos Mosque of Salala
+1h5,8qg,m,Masjid-Salman al-Farsi||Mosque Salman al-Farsi
+5,7rj,u,
+tp,cci,m,||Mosque Abu Bakr Al-Siddiq

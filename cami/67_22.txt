@@ -1,0 +1,46 @@
+mnm,1ns,m,جامع سيدي عبد القادر||Jamaa Sidi Abdelkader
+nbw,f9,m,Ben Achour Mosquée
+nki,114,m,Jamaa Bouziri|جامع بوزيري
+nc4,1b7,m,Moulay Taieb El Ouzani Mosquée
+m7p,2l2,m,جامع سيدي وحلان||Sidi Ouahlan
+muy,3id,m,جامع سيدي صباح||Sidi Sabbah El Joumi mosquée
+lyc,3ic,m,Mosquée Firdaous
+okn,2ru,m,جامع ابن العباس||Jamaa Ibn El Abbas
+5ry,6uz,m,جامع العويدات||Mosque
+ht,8fa,u,
+ao,8ni,m,Grand Mosquée
+lyv,2ri,u,El Hadada
+n0r,27v,m,Khaled Ben Oualid mosque
+nih,12j,u,Bouziri
+nc2,1av,m,Moulay Taieb El Ouzani Mosquée
+nkk,11f,m,جامع بوزيري||Jamaa Bouziri
+2dw,8h5,u,
+xa,8xg,u,Kbir
+lrh,sj,m,
+lr5,s8,m,
+lqw,s9,m,
+lqv,su,m,
+kbr,1dc,m,جامع السلام
+opl,2aq,m,جامع سيدي روبيل||Sidi Roubil
+m7q,2kv,m,جامع سيدي وحلان||Sidi Ouahlan
+ly4,3ip,m,Mosquée Firdaous
+nvj,1qv,m,جامع الترقتية - ترجت
+og7,1ag,m,Sidi Yati Mosquée
+ofv,1av,m,
+ofw,1ae,m,
+ogl,1ah,m,
+nbo,f3,m,Ben Achour Mosquée
+og7,9h,m,
+ofz,9l,m,
+ofs,9f,m,
+ofs,8w,m,جامع المقارسة
+lvs,28x,u,Jamaa El Ouchnia
+8zd,tf,m,مسجد التوفيق
+8u9,2w8,u,
+8wh,1vb,u,
+6rt,1oy,m,جامع شماخ||Mosque
+mnp,1no,m,جامع سيدي عبد القادر||Jamaa Sidi Abdelkader
+okg,2rs,m,جامع ابن العباس||Jamaa Ibn El Abbas
+o2f,9j,m,Sidi Mansour Mosquée
+onh,1zd,u,Ben Tanfouss
+mut,3i1,m,جامع سيدي صباح||Sidi Sabah mosquée

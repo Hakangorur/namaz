@@ -1,0 +1,19 @@
+ugx,1085,m,Mesjid Al-Barkah
+ud7,107n,m,Mesjid Raya Silaping
+tq6,108n,m,Mesjid Nurul Amal
+syi,zrr,m,Mesjid NUrul Hidayah Air Talang
+v4o,y0w,m,Mesjid Raya Lubuk Gobing
+uv0,wbd,m,Mesjid/Musholla
+uy9,vr8,m,Mesjid Nurut Taqwa
+v55,v9y,m,Mesjid An-Nur Gunung Tua
+u1i,tf3,m,Mesjid Raya Desa Baru
+twx,s08,m,Mesjid Taqwa Sukorejo
+tw1,rpl,m,Mesjid Karang Rejo
+y4i,tcx,m,
+z26,tqg,m,
+umh,xw6,m,Mesjid Taqwa Silayang
+uit,yvo,m,Mesjid Raya Muara Mais
+fsv,twy,m,
+eu3,o4a,u,
+foo,tff,u,
+fyz,t5y,u,

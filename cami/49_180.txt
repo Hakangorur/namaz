@@ -1,0 +1,387 @@
+b2g,z65,u,বানিয়াধলা চড়পাড়া জামে মসজিদ
+jx0,uxd,m,মাহমুদিয়া মাদরাসা জামে মসজিদ||Mahmudia Madrasha Jame Masjid
+k23,uwd,u,Zilla School Road Zame Mosjid
+jyo,uk2,u,সানকিপাড়া রেলক্রসিং জামে মসজিদ||Shankipara Rail Crossing Jame Mosjid
+jxs,ucs,m,সানকিপাড়া পুরাতন জামে মসজিদ||Sankipara Old Jame Masjid
+jyu,u2q,u,সানকিপাড়া নতুন জামে মসজিদ||Sankipara Notun Jame Mosjid
+k2j,ujp,m,Gulkibari Graveyard Masjid
+k5d,uou,m,Gulkibari Jame Masjid
+k99,v6a,m,কাচারী নূর মসজিদ||Kachari Nur Mosque
+kje,ud9,u,Kanchijhuli Saheb Quarter Jame Mosjid
+jlh,umk,m,Akua Haji Bari Jame Masjid
+jo3,ugk,m,Shenbari Road Jame Masjid
+jeo,utd,m,Baitul Iman Jame Masjid
+jp,uly,m,Raimony Madhya Para Old Jame Masjid
+x5,uhm,m,Moral Para Baitul Aman Jame Masjid
+3g9,uyt,m,Baghan Ameria Eidgaon Jame Masjid, Mosque
+5tu,uo3,m,Dargah Bari Jame Masjid, Mosque
+5i3,uld,m,Nigur Kanda Mosque, Mosque
+5n4,ujr,m,Darul Amin Masque, Mosque
+5uy,um1,m,Marcus Mosque, Mosque
+6jf,ug6,m,Masjid - Darirampur Tarafdarpara Jame Masjid
+5fe,uhb,m,Lotyarpar Jame Masjid, Mosque
+5x6,uhn,m,Upazila Health Complex Jame Masjid
+45n,un1,m,Dewan Bari Mosque
+62l,ufz,m,Upazila Model Mosque
+2j1,uyp,u,Ranggamati Jame Msajid
+4d2,ty7,m,Panchpara Big Mosque
+7hi,uk1,m,Baitul Millat Jame Masjid
+868,uj9,m,Bailor Charpara Shahi Jame Masjid
+8sg,ues,m,Baitut Takkoya Jame Masjid
+7yh,u6d,m,Bailor Angrachar Akandbari Jame Masjid
+ac5,v11,m,Ohed Ali Mandal Jame Masjid
+bl1,v2b,m,Ukil bare Jame Masjid
+b39,v1b,u,Kanhor Morol Bari Masque
+d1j,v3x,m,CBMC Masjid
+ced,v25,m,Panjegana Mosque
+ajv,usv,m,Bainna bari masjid, Mosque
+b8l,us3,m,Kanhor bazar Jame Masjid
+c2l,uv9,u,
+cbg,ur2,u,Khondokar Bari jame mosjid
+dw2,vg8,m,Churkhai Jame Masjid, Mosque
+gm2,vo5,m,Mymensingh Dhaka Bypass Junction, Mosque
+ese,vp6,m,Baitul Mamur Jame Mosjid, Mosque
+e8n,vjy,m,Baitul Falah Cemetery Jame Masjid
+f1u,vs8,u,Colonel Bari Jame Mosjid
+fbq,vsx,m,Azu Khana, Mirbari Jame Masjid
+g17,vqa,m,Jamiatus Sunnah Extension building, Mosque
+fb9,vt4,m,Mirbari Jame Masjid
+g8c,vo6,m,Youth Center Mosque
+fgd,vuo,m,Jhigartala Jame Masjid
+hox,vfh,u,Baitul Aman Jame Mosjid
+iky,v71,m,Baitun Nazat (Lil Giash One Najim) Jame Masjid
+h7c,v20,m,Kandabari Yasinia Jame Mosque
+hvt,wb4,m,Al Hera Jame Masjid, Mosque
+hdn,vsb,m,Darul Uloom Madrasah Mosque
+i5u,wfj,m,Nurus Salam Jame Masjid
+igo,wjc,m,Balashpur Kadar Sarkar Bari Jame Masjid
+ic3,wim,m,Haqqani Mosque
+hzr,w1o,m,Baytul Mamur Jame Masjid, Mosque
+ih2,wpk,m,Baitur Rahman Jame Masjid
+ihz,wrd,u,Ruposhi kaskanda jame mosjid
+hmp,uo1,m,Baitul Khalek Jame Masjid, Mosque
+ll8,qpx,m,Mosjid e Ali (R.), Mosque
+kmq,rk3,u,Bagerkanda Heritage Outside Gandhi House Eidgah Ground
+ia5,t8t,m,Kandapara Eidgah Jame Masjid
+k7n,rwa,m,Howladarbari Mohammadia Jame Masjid
+io7,to2,m,Baitul Mamur Jame Masjid
+j4l,sp7,m,Uzan Badera Darul Uloom Mohammadia Hafezia Madrasa and Jame Masjid
+kqv,r72,m,Baitul Aman Jame Masjid, Mosque
+jyt,v30,m,Notun Bazaar Mosque, Mosque
+jiz,v9v,m,Mymensingh Zilla Motor Malik Somoti Jame Masjid
+jms,v3b,m,Baytun Noor Jame Mosque, Mosque
+j8i,vfm,m,Shehora D.B.Road Jame Masjid
+j97,v96,u,Bostan Mosjid
+ix0,w13,m,Kachubari Kristapur Mosque Para Jame Masjid
+iym,w64,m,Dilkusha Jame Mosque
+km6,yj8,m,Naya Para Noor Jame Masjid
+jjf,x1v,m,Bytul Atik jame moszid, Mosque
+kap,yvg,m,Shambhuganj Jame Masjid
+kgw,yvd,m,Shamvuganj UP Jame Mosque
+lim,yg9,m,Taqwa Jame Masjid
+ocn,xhg,m,Gopinathpur Chakpara Jame Masjid
+pya,x38,u,Modhupur Bazar Mousqe
+l90,yg8,u,Alalpur Purbapara Botgas Tola Jame Mosjid
+rvi,wxy,m,Tarakanda Sub Registry Jame Masjid
+md0,yao,m,Pagla Bazar Baitul Mamur Jame Masjid
+ola,x2r,m,Gopinathpur Madhyapara Jame Masjid
+xol,siv,m,West Katuli Sarkar Bari Jame Masjid
+x2r,sop,m,Haji Bari Jame Masjid, Mosque
+sbq,wia,m,Bangabandhu Degree College Jame Mosque
+vks,tvo,m,Baitul Noor Jame Masjid
+v45,ua9,m,Kakani Bus Stand Jame Masjid, Mosque
+v1y,txn,m,Kakani North Para Jame Masjid
+w7k,t5l,m,Dhali Bazaar Panjekhana, Mosque
+w6f,t4r,m,Baitul Imam Jame Masjid
+vps,tiw,m,Biswas Bari Jame Masjid
+swh,w5p,u,
+sn7,weg,u,Taldighi Bhai Bhai Gorpsthan Jame Masjod
+t6s,w3a,m,Taldighi Sarkarbari Jame Masjid
+uub,u1h,m,Kakni Khan Bari Jame Masjid
+wgx,swt,m,Dhali Bara Masjid
+zhb,riv,m,North Godaria Jame Masjid
+y9k,sg0,m,Phulpur Markaj Mosque
+yqw,rxg,m,CNB Mosque, Mosque
+yvk,rrq,u,Mainuddin Bari Jame Moszid
+z9e,rpc,m,Masjid Ar Rayan, Mosque
+zbg,rms,m,Gangina Par Jannatul Mawa Jame Masjid, Mosque
+zkx,rsx,m,Kaziakanda Madrasah Jameh Mosque
+100o,rnm,u,Paschim kaziakanda Jame Mosjid
+10zb,rd8,m,Fatehpor uottor para James masjid
+11ct,rv9,m,Nakagaon Mir Bari Jame Masjid
+zel,rwi,m,Baitun Nabi Jame Masjid
+5g0,qm,m,Bade Gangair Baytunnoor Jame Masjid
+6ll,1nd,m,Norkona busstand Mosque
+cdx,6w6,m,Baitul Munir Jame Mosjid, Mosque
+8a5,27t,m,Madhupur Bus Stand Jame Masjid
+ari,5qi,m,Jalchatro Central Mosque
+8vg,2fx,u,Masterpara Jame Mosjid
+hlv,di9,m,Hajibari Jame Masjid, Mosque
+hlp,e4j,m,Ghoga Jam-E-Masjid, Mosque
+jdm,g8k,m,RAMPUR, PURBAPARA MOSHJID, Mosque
+hfx,dss,m,Baitul Aaman Jam-E-Masjid, Mosque
+hrk,dsc,m,Masterbari Jame Masjid, Mosque
+g05,c4j,m,Dr bari mosque, Mosque
+i5d,evb,m,Nimuria Sahib Bari Jame Masjid, Mosque
+j7o,g33,m,Old Lengra Bazaar Central Jame Masjid, Mosque
+iwn,fp1,m,Nimuria Uorpara Jame Masjid, Mosque
+fm6,bh5,m,Harinatala Uor Para Baitul Mamur Jame Masjid, Mosque
+erc,b2v,m,Rasulpur Jame Masjid (Mosque), Mosque
+g8u,c85,m,Kona Charipara Jame Masjid, Mosque
+iog,fml,m,Nimuria Khalpar Mosque, Mosque
+kez,j3h,m,Pouro Graveyard Mosque, Mosque
+kic,jwe,m,Muktagacha Big Mosque, Mosque
+khn,jc6,m,Al Mamun Jama Masjid, Mosque
+k9g,kk8,m,Muktagacha Upazila Mosque Complex, Mosque
+i8p,fw0,m,Nimuria Purbo Para Mosque
+kmb,m4a,m,Hafizia Madrasah and Mosque, Mosque
+fzz,cay,m,Qwait Mosque, Mosque
+i24,f2d,m,Nimuria Mosque, Mosque
+kof,myb,m,Nabab Ali Jame Masjid, Mosque
+gba,ciw,m,Gabtali Mosque
+gm5,d12,m,Alinagar Madrasa Mosque
+jzt,m9m,m,Baitul Aman Jame Masjid, Mosque
+k9q,jbq,m,Al Amin Jame mosque, Mosque
+kcv,jii,m,Baitul Jannat Jame Masjid, Mosque
+kcy,jz9,m,Mosjid E Nur, Mosque
+k90,kgx,m,Muktagacha Abbasia Kamil Madrasa Model Jame Masjid
+k7j,la1,m,Poyerkandi purbopara Jame Mosque
+keu,jtu,m,Thana Mosque, Mosque
+l3i,o2q,m,Mantala Eidgah Ground, Mosque
+keu,n99,m,Baitul Moqaddas Jame Masjid, Mosque
+l4x,o3p,m,Mantala Jame Masjid, Mosque
+l0n,t0x,m,Golgonda School Jame Masjid, Mosque
+kpf,nqt,m,Yar Uddin Bepari Baitul Aman Jame Masjid, Mosque
+l5w,ojl,m,Maizbari Paschim Para Gorasthan Jame Masjid, Mosque
+lif,re5,m,Khagdahar Madhyapara Jame Masjid, Mosque
+lfx,olh,m,Begunbari Mor Jame Masjid (Ganeshampur), Mosque
+lg7,qgo,m,Baishakhai Moulvibari Jame Masjid, Mosque
+kri,u0p,m,Noor Jame Masjid Complex, Mosque
+l45,sts,m,Waiz Kuruni Jame Musjid, Mosque
+lk2,s2u,m,CSD Jame Mosque, Mosque
+l5m,s2o,m,Dilkosha Madrasah and Jame Masjid, Mosque
+kml,tv5,m,Outer Stadium Jame Mosjid, Mosque
+ku8,tj5,m,Ayub Ali Jame Masjid, Mosque
+lck,s72,m,Bottola Bazar Jame Mosjid, Mosque
+kmj,u5q,m,Tangail Bus Stand Mosque, Mosque
+k6h,ue7,m,Mirbari Jame Masjid, Mosque
+j3v,w90,m,Baytus Sujud Mosque
+jf5,w5s,u,Director (Health) Office, Government office
+lbq,o56,m,Mantala Bazar Baitul Mamur Jame Masjid
+juv,vrp,m,Chowk Bazar Jama Mosque (Boro Masjid),Boro Masjid
+jgi,vwx,m,Railway Engineer Colony Jame Masjid
+jml,vv8,m,Kabbir khan Jame Masjid
+jou,vzg,m,Kaderia Namazkhana, Mosque
+li2,p28,m,Langrar Bazar Jame Mosque, Mosque
+lq0,pc8,m,Mirzapur Purwapara Zahuruddin Sarkarbari Jame Masjid
+lsl,qi2,m,Al Mansur Jame Masjid, Mosque
+lul,pmd,m,Kismot Chalk Jame Masjid
+lzs,q55,m,Noor Madina Jame Masjid, Mosque
+l7w,th3,m,Baitur Rab Jame Mosque, Mosque
+lml,s2i,m,Mymensingh Steel Silo Mosque
+l2j,u1z,m,UTTARA BAITUL AKRAM JAME MASQUE, Mosque
+lcz,squ,m,Salaha Market Jama Mosjid, Mosque
+lhy,sjs,m,Masjid Ayesha (RA), Mosque
+kww,tvl,m,Police Lines Jame Masjid, Mosque
+lhy,sdn,m,Hotel Silver Castle Mosque, Mosque
+l56,tv3,m,Mymensingh Police Line Nodir par markaz mosque
+kj1,udg,m,Kanchijhuli Saheb Quarter Jame Mosjid, Mosque
+km7,u7v,m,Forest Department Jame Masjid
+kcl,v06,m,Biddut Bhaban jame masjid, Mosque
+kt4,ult,u,Pouro Park Jame Mosjid
+kfv,uu5,m,Circuit House Mosque, Mosque
+kh8,uw9,m,Govt Teachers Training College Mosque, Mosque
+j7z,wep,u,Khan bari jame moshjid
+kd2,vcn,m,Kacharighat Jame Mosque, Mosque
+j6n,wht,m,Baitun Noor Sufia Jame Masjid, Mosque
+j4u,wfu,m,Baitul Jannat Jame Masjid, Mosque
+8dn,1ny,m,Nayapara Jame Masjid
+8i9,16g,m,Kaitkai Dakshin Para Jamem Masjid, Mosque
+8rb,52,m,Lokdeo Jame Masjid, Mosque
+8d5,1y1,m,Madhupur Hospital Jame Masjid, Mosque,
+1202,15e,m,Sherpur Markaj Mosjid, Mosque
+11mc,1p,m,Kusumhati Jame Masjid, Mosque
+12ek,aw,m,Namasheri Masjid, Mosque
+12ip,ot,m,Baitul Mamur Jame Mosque
+1193,7gt,m,Bargharia Jame Masjid, Mosque
+11l6,3ti,m,Sherpur Palli Bidyuth Samiti Jame Masjid
+11i1,439,m,Jura Pump Haji Mosque, Mosque
+11bx,8yf,m,Moddho Alinapara Darus Salam Jame Masjid
+zym,dr6,m,Upazila Parishad Jame Mosque, Mosque
+ztr,doh,m,Kayda Cemetery Jame Masjid -Mosque
+128c,2nw,m,Boyda Paranpur (Haruakanda) Jame Masjid
+10c2,dr4,m,Nakla Central Mosque
+11h2,4s9,m,Chairman Bari Jame Masjid, Mosque
+104e,etq,m,Badagoir Eidgah Ground, Mosque
+106x,dsi,m,Nakla Thana Mosque, Mosque
+116q,a2c,m,Chithlia Eidgah Ground, Mosque
+10hs,cq3,m,Jalalpur Purba Para Ahle Hadis Jame Masjid
+1118,amg,m,Poranbari jame mosjid, Mosque
+11g5,9db,m,Talukdar Bari Baitul Falah Jame Masjid
+zsy,g5m,m,Paiska Paschim Para Jame Masjid, Mosque
+ztb,iza,m,Bashati Shahi Mosque
+z7a,pba,m,Hazrat Belal (RA) Jame Masjid, Mosque
+z3a,qgg,m,Sahapur Baro Kurer Par Jame Masjid
+yyv,qr9,m,Anwar Khila Jame Masjid
+z8x,nob,m,Chanpur Jame Masjid
+zbj,qp9,m,Baitun Noor Jame Mosque, Mosque
+yw0,rmf,m,Baitunnur Jame Masjid, Mosque
+yy0,qfh,m,Sahapur Bazar Jame Masjid, Mosque
+zc6,jt8,m,Bashati Madhyapara Jame Masjid, Mosque
+yur,rbi,m,Sherpur Road Jame Masjid, Mosque
+yr7,qnm,m,Baitul Aman Jame Masjid
+zcc,f8u,m,Kursha Bilpar Jame Mosjid, Mosque
+yvg,qho,m,Sahapur Madhya Para Jame Masjid
+zp6,enr,m,Badagoir Taqwa Jame Masjid And Eidgah Ground, Mosque
+zkz,fdk,m,Kursha Baitul Falah Jame Masjid, Mosque
+z0z,od0,m,Harirampur Eidgah Jame Masjid, Mosque
+z0l,kly,m,Hossainpur College Jame Mosque, Mosque
+z6o,k0q,m,Bashati Purbapara Jame Masjid, Mosque
+yzq,kqv,m,Hosenpur Eidgah Ground, Mosque
+zzf,icy,m,Teghari Jame Masjid, Mosque
+yl4,lna,m,Vaitkandi Bazar Jame Mosque, Mosque
+zwx,e04,m,Hajrat Ali (R) Masjid, Mosque
+11ds,djf,m,Dhukuria Jame Mosjid, Mosque
+10yu,dm1,m,Gorer Gau Jame Mosjid, Mosque
+seq,xn,m,Hamidpur Borobari Jame Masjid||Hamidpur Borobari Jame Mosque
+1074,do0,m,Markaz Masjid
+k21,ueu,u,AMC Mosjid
+jmo,vo7,u,Station Mosjid
+jds,vmy,m,Brammopolly Mosque
+ikd,vh3,u,Polytechnic Jame Mosjid
+juj,vgc,u,Ganginarpar Mosjid
+h6g,xnd,u,BAU Jame Mosjid
+i94,wsr,u,Kewatkhali Eidgah
+gdt,mzg,m,Bashna Bazar Jame Mosque
+kph,u7w,u,
+j1b,vm7,u,
+fis,ng9,m,Sarutia Bazar Jame Mosque
+kb3,us2,m,Town Hall Mor Jame Masjid
+cdx,6xp,u,বড়বাইড এতিম খানা মসজিদ
+k1p,rk1,u,Badekolpa Baitul Aman Jame Mosjid
+kr5,u25,u,চুপশাহ বাবার মাজার||Mazar of Chupshah
+luy,r2k,m,Jamia Asrafia Khagdha Masjid
+liq,10ia,m,Mudarpur Akanda Para Mosque
+w12,u40,u,Autdhar Eidgha Field
+vvv,sce,u,Payari Haji Bari Jame Mashjid
+10al,rwn,m,kuriarpar Jame Masjid
+yh9,uog,m,BHUIYAN BAERI ZAME MOSQUE
+jef,uml,m,Darussalam Jame Mosque
+ddx,ver,m,Baitil Nur Jame Masjid
+kag,rrt,m,Wami Masjid
+kc4,rnz,m,Kalu Mondoler Bari Masjid
+k4q,xo8,u,চায়নামোড় জামে মসজিদ, মোমেনশাহী
+l47,tbu,m,Kazi Bari Jame Masjid
+vo0,k7x,u,চরনিয়ামত বড় মসজিদ
+r7,o60,m,Kandania Bazar Jame Mosque
+kt0,tr1,m,Kashore Jame Masjid
+kpz,tcf,m,Masjidus Suffa
+6k9,6ol,u,Dhalpur Uttorpara Mosjid
+62k,6os,u,Dhalpur Bazar Mosjid
+t9s,f4n,m,Piyarpur Railway Jame Mosque
+jt5,urm,m,মসজিদুত তাকওয়া||Masjidut Takwoa
+h6l,xo7,m,
+fts,nz6,m,Jame Mosque
+i4w,vdl,u,
+jm8,v37,m,Baytul Noor Jame Mosque
+62b,ufx,u,
+77f,uc0,m,Uzanpara New Jame Masjid
+b35,v13,u,
+w6i,t4k,u,
+sw7,w53,u,Tarakanda Model Mosjid
+wh0,swx,u,
+kqz,u76,m,Postal Colony Mosque
+seo,xn,m,Hamidpur Borobari Jame Mosque||Hamidpur Borobari Jame Masjid
+h15,mqg,m,Bashna Eidgah Math
+b3f,2z6,m,Pirojpur Poshimpara Mosque
+b14,3db,m,মসজিদ||Mosque
+8jb,2gq,m,Madhupur Hat Mosque
+8sb,2l1,m,Rani Bhabani Scjool Mosque
+8as,27l,m,Bus Stand Mosque
+6b5,uea,m,বাসস্ট্যান্ড জামে মসজিদ||Bus Stand Jame Masjid
+68s,u77,m,ত্রিশাল কেন্দ্রীয় জামে মসজিদ||Trishal Central Jame Mosque
+720,uik,m,Jame Mosque জামে মসজিদ
+7h3,uk0,m,Baitul Karim Jame Masjid বাইতুল কারীম জামে মসজিদ
+8dn,ujo,m,Zone Home Jama Masjid মন্ডল বাড়ি জামে মসজিদ
+a17,ur4,u,সম্মুখ বৈলর বায়তুল আকবর জামে মসজিদ
+apn,unm,u,বইলর ঈদগাহ জামে মসজিদ
+d0z,v3z,m,CBMC Masjid
+dp0,vob,m,Baitun Nur Jame Mosque
+erw,vov,u,Baitul Mamur Jame Mosjid বাইতুল মামুর জামে মসজিদ
+f1l,vs9,m,Colonel Bari Jame Mosque
+g2c,vq0,u,Jamiatus Sunha Mojahirul Ulam Madrasha জামিয়াতুস সুন্নাহ মোজাহিরুল উলাম মাদ্রাসা
+ikw,t85,m,Mymensingh Markaz Mosque
+kep,rmq,m,Kalu Mondoler Bari Masjid
+kah,rrv,m,
+l95,qzk,u,Baitun Noor Jame Mosjid
+lo7,ql2,m,Central Mosque, MEC কেন্দ্রীয় জামে মসজিদ, ময়মনসিংহ ইঞ্জিনিয়ারিং কলেজ
+hcx,vkt,m,Kadurbari Modina Mosque
+hud,vi6,m,Maskanda Staff Quarter Mosque
+i33,vhq,m,BSCIC Jame Mosque বিসিক জামে মসজিদ
+i96,vif,m,Al Masjidul Rashid আল মাসজিদুল রশিদ
+ika,vgs,m,Polytechnic Jame Masjid
+iuf,vi1,u,Baitul Muazzom Moszid
+jir,v9y,m,Mymensingh Zilla Motor Malik Somoti Jame Masjid ময়মনসিংহ জেলা মটর মালিক সমিতি জা
+jmi,v3a,m,Baytul Noor Jame Mosque
+jx9,v2x,u,Natunbazar Jam E Mashjid
+jyn,v69,m,Bus Syndicate Mosque বাস সিন্ডিকেট মসজিদ
+kfp,ujg,m,Mymensingh Eidgah Jame Mosque আন্জুমান মুফিদুল ইসলাম ঈদগা মসজিদ
+kjf,ud8,m,Kanchijhuli Shaheb Quarter Jame Masjid
+knl,u6d,m,T&T Office Mosque
+kx7,tuo,m,Police Line Jame Masjid পুলিশ লাইন জামে মসজিদ
+kw5,tt0,u,Majar of Pagol Shah পাগল শাহ্ বাবার মাজার
+l8g,t9s,m,Golgonda Mosque
+ldp,t3m,m,Balughat Jaam E Masjid
+lfp,sew,u,দারোগাবাড়ী জামে মসজিদ
+lla,s5c,m,Khagdohor Bazar Jame Masjid খাগডহর বাজার জামে মসজিদ
+ln0,rvw,u,B.G.B Mosjid
+lr8,rbp,m,Khagdohor Shahi Masjid খাগডহর শাহী মসজিদ
+i61,wgd,m,Nurussalam Jame Masjid
+ibf,wi7,m,Hakkani Masjid
+ign,wpc,m,Baitur Rahamania Jame Masjid
+j1t,wf7,u,Rajdhani Hotel & Restaurant রাজধানী হোটেল এন্ড রেষ্টুরেন্ট
+ix6,vue,u,Vatikashor Gurosthan Mosjid
+iy6,w64,m,Dilkusha Jame Mosque দিলকুশা জামে মসজিদ
+j3j,wkx,m,Jame Mosque জামে মসজিদ
+jdk,x97,u,All hara jame mosjid সকল হারা জামে মসজিদ
+k4o,xo8,u,চায়নামোড় জামে মসজিদ, মোমেনশাহী
+ltr,ybb,u,আলালপুর আশরাফুল উলুম মাদ্রাসা
+n7d,y74,m,Gopalpur Jame Mosque গোপালপুর জামে মসজিদ
+qm6,wop,u,মধুপুর আকন্দবাড়ী বায়তুল আতিক জামে মসজিদ
+ryv,wvo,u,Thana Mosjid থানা মসজিদ
+s8s,wv7,m,Tarakanda Jame Mosque
+sm1,w14,u,Ronkanda mosjid
+vy0,ub0,u,আউটধার পশ্চিম পাড়া জামে মসজিদ
+yii,s0y,m,Kazibari Jame Masjid
+yuu,rsv,u,Phulpur Bus Station Jame Mosjid ফুলপুর বাসস্ট্যান্ড জামে মসজিদ
+z53,ry1,m,Chankanda Bazar Jame Mosque
+z4z,rjq,m,Upazila Jame Masjid
+zvh,rtl,m,Indarapar Jame Masjid
+10w3,s0v,m,Khejurtala Jame Masjid
+10yv,dm1,u,Gorer Gau Jame Mosjid
+10vb,daf,m,Ferusha Jame Masjid
+10ew,dk3,u,Jalalpur Bridge Mosjid
+10bw,dqw,m,Nakla Central Mosque
+102v,h8y,u,গৌড়দ্বার মসজিদ
+z47,l0f,u,হোসেনপুর জামে মসজিদ
+10bn,n65,m,Singheswar Bazar Mosque
+zdi,twg,u,Nogua Fokir Bari Jame Mosjid
+8qr,281,m,Tara Mosque
+hfb,xbz,m,BINA mosque
+jq3,v82,u,
+kxl,th9,m,Mymensingh Central Jail Mosque
+k10,wk5,u,Lalkuthi Darbar Sharif
+k1u,wji,m,Lalkuty Mosque
+k2q,wxu,m,Mill Gate Bazar Jame Masjid
+k44,rxe,m,Kalu Mondoler Bari Masjid
+jdz,pfm,u,
+gdr,mzf,m,Bashna Bazar Jame Mosque
+fii,of1,m,Kukrail Jame Mosque
+ewk,vu4,u,
+kgj,ul3,u,Mymensingh Eidgah
+vo0,k7y,u,
+wia,gnr,u,Pathakata Kurerpar EID Gah Math
+83n,2br,u,মধুপুর ঈদগাহ মাঠ
+5jj,6ea,u,Poliata Jamtola Mosjid
+5k6,67l,u,Poliata Eidgah and Madrasha
+5gx,63m,u,Poliata Poraton Mosjid

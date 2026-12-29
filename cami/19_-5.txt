@@ -1,0 +1,35 @@
+n0z,m8,m,Ga Central Mosque
+mvm,i2,u,
+ykl,8az,u,
+yjt,8e0,u,
+ym8,8ed,m,Boli Central Mosque
+w43,15n,u,
+w40,12f,u,
+7jg,40s,u,
+s9s,4ny,u,
+ag0,301,u,
+uqg,b84,m,Loggu Central Mosque
+rnm,jgm,m,Kulkpawn Central Mosque
+1116,e31,m,Manwe Central Mosque
+10x5,e2h,u,
+yeg,8bk,u,
+xs3,ncv,u,
+mxb,jq,u,
+10fa,lqg,u,
+rkz,jkz,m,Fatima Abdullah Khalifa Al-Badur Mosque
+i0i,414,u,
+1zf,17q,u,
+jpf,ip,u,
+ysu,894,u,
+scp,4ov,m,Nassah Central Mosque
+ul1,b84,u,
+jsy,av,u,
+10zm,dyh,u,
+10tq,e39,u,
+10x2,e29,u,
+vnx,39q,m,Tanina Central Mosque
+11il,1j8,m,UBIDS Mosque
+5rm,6jy,u,
+sow,2wl,m,Poyentanga Masjid
+sfx,4no,u,
+scq,4ou,m,

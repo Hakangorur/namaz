@@ -1,0 +1,140 @@
+u0j,khl,m,Mosque
+vck,kvw,m,Brusubi Mosque
+10wd,ot0,u,
+dp9,jgl,u,
+wdw,mog,m,Mosque
+7cz,idq,m,Central Mosque
+u6o,mex,m,The Mosque in the Forest
+rjp,pev,m,Masjid Mosque
+ya3,oob,u,
+vdo,pih,m,Piccadilly masjid
+yel,oyt,m,Masjid Bilal
+uck,jt7,u,
+shw,myk,m,Jabang Market Masjid
+sqo,o9e,m,Masjid Haliou sinchu Alagie
+r1a,g9n,m,Tanji Mosque
+vhb,pvi,m,tabokoto main mosque
+ve8,pwd,u,madarasatul nuuru basir
+y47,p5j,m,
+sqq,o9e,m,
+sxo,o6z,u,
+v4x,ofq,m,
+uj6,k0n,m,
+uqr,p6f,m,
+uu6,oih,m,
+t8o,pih,m,
+tab,pn2,m,
+u9r,q70,m,
+tqd,pdj,m,
+kjd,smy,u,
+kr2,ssv,m,Marisending Masjid
+l94,rse,m,New Town Central Mosque
+x0z,nxw,m,
+vfv,kcc,u,
+rva,msj,m,Jabang Main Mosque
+pr4,prq,m,Trawally kunda busumbala
+vrj,kju,u,
+vrp,kjr,m,
+dsh,ik9,u,
+z9n,w71,m,King Fahad Mosque
+y9y,wt6,m,Half-Die-Mosque
+zdv,wdu,m,Banjul Mosque
+p3x,fkl,m,Bartukunku Mosque
+kdr,ig7,u,
+xgl,ndg,u,
+vl4,lqz,u,
+vz2,mkt,m,Basiru Jawara Mosque
+iv1,sc4,m,Manduar Mosque
+11bl,zwe,u,
+eam,iuw,u,
+3ru,uyo,u,
+lch,jvy,u,
+l1f,qda,m,
+kub,qsu,m,
+695,vkg,m,
+k0s,v74,m,
+3i9,sr4,m,
+dpj,wri,m,
+dch,wpj,m,
+hw6,vg8,m,
+m49,tzr,m,
+f93,w5v,m,
+zb7,oam,m,Pipeline Mosque
+wv2,p7d,m,Tallinding Central Mosque
+wv7,paz,m,Masjid Khalid
+61x,100o,u,
+yqc,p33,u,
+s7l,lfe,u,
+rsc,l4o,u,
+sno,l8a,m,
+sb5,kye,u,
+b7t,hbt,u,
+1139,p91,m,Mosque
+10wa,pcx,m,Mosque
+110p,poh,m,Masjidul Salam
+10hb,p1i,u,
+zz6,p1d,m,Masjidul Taqwa
+kw5,q0j,u,
+kt2,q6l,u,
+xes,ose,u,Jummah Gaddafi
+whb,pc1,m,Baitus-Salam Mosque
+zbf,p13,m,MDI Mosque
+knd,r8b,m,Brikama Central Mosque
+ryo,oaw,m,bohal Mosque
+s6u,ohs,u,
+11fw,z4o,m,Barra Central Mosque
+11ou,zan,m,Barra Mosque
+lz2,qs2,m,Welingara Mosque
+1175,zec,m,Barra Main Mosque
+zdj,w8m,m,New Perseverance Mosque
+vwg,ps2,m,
+v22,ota,m,
+ws3,nyv,m,
+w7x,pao,m,
+xau,mgt,m,
+wm4,o0l,m,
+v4n,ph0,m,
+ugu,puc,m,
+sx3,ogb,m,
+wv2,p7c,m,
+w7t,pai,u,
+zzj,p14,m,
+zyn,p16,m,
+zbd,oav,m,
+qka,qzb,m,
+sfp,okt,m,
+v4m,pgz,u,
+sp9,iug,m,
+tcp,j4s,m,
+uks,myt,m,
+v52,mkl,m,
+vc4,mds,m,
+xrv,ls3,m,
+xuz,lnm,m,
+lqt,s2t,m,
+m3g,rg6,m,
+lz0,rl8,u,
+lgi,s1r,m,
+kz7,rr7,m,
+kvp,s60,m,
+kri,rwt,m,Imam Cherno Alim
+kpu,sc3,m,Imam Manjang
+lm5,q6t,m,
+lzt,qip,m,
+m2j,uf9,m,
+l0g,yxs,m,
+ky1,zzc,m,
+joe,113d,m,
+k4o,117m,m,
+j3c,103s,m,
+lo9,wpv,u,
+x4j,obj,m,
+lpw,r1x,m,
+ku6,sz6,m,Imam Lamin Touray's Masjid
+twd,if7,m,
+wtl,m2e,m,
+sxn,o70,m,
+roc,p5m,m,Yarambamba Mosque
+urb,kb1,m,Brusubi Phase 2 Extention Mosque
+r1a,g9p,u,
+vha,pvk,u,

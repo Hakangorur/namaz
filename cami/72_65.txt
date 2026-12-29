@@ -1,0 +1,79 @@
+81i,108f,m,Denizci Mehmet Camii
+5ji,pti,m,Kıbrıs Camii
+5tw,q8n,m,Akdeniz Cami
+65v,pg0,m,Anamur Merkez Camii
+o49,xiv,m,Çukurabanoz Yayla Camii
+n27,w75,m,Çukurabanoz Mahallesi Camii
+x1g,1qo,m,
+69k,uft,m,Mamure Cami
+z97,4js,m,Örücü Oluk Cami
+be0,xo1,m,Karcı Osman Camii
+bkx,vhf,m,Rışvan Cami
+36y,lk6,m,Nasrettin Camii
+3jm,loa,m,Ortaköy Camii
+4zw,ku7,m,Kızılaliler Mahallesi Merkez Cami
+78m,9yq,m,Uçarı Mahallesi Eski Camii
+11d8,vla,m,
+122o,yq0,m,
+wsv,vno,m,Demiroluk Camii
+b5j,3la,m,
+jgf,2ld,m,Doganca Camii
+ryc,246,m,
+87g,4rx,m,Yakacık Cami
+5lk,s9i,m,Marulyalı Camii
+4jx,qoo,m,Akın Camii
+65g,q0b,m,Göktaş Camii
+8sh,11eb,m,Kökobası Mahallesi Camii
+mud,q7y,m,Çatak Camii
+fk5,wrm,m,Pınarlar Camii
+bph,x3u,m,Ak Camii
+6pi,r7f,m,Hocalar Camii
+5fv,scb,m,İskele cami
+6e7,qke,m,Orman İşletme Camii
+57s,lls,m,Aaltaş Mahallesi Camii
+9ey,6ls,m,Koyak Camii
+fh4,mtd,m,Belensazak Camii
+epa,mss,m,Kayabaşı Camii
+6l1,re9,m,Bahçe Mahallesi Yeni Camii
+6rw,vdk,m,Pullu Camii
+7sq,ucw,m,Bozdoğan Mahallesi Eski Camii
+6zb,tbl,m,Bozdoğan Merkez Camiİ
+jjk,o4t,m,Dibek Camii
+98m,slb,m,Çarıklar Mahallesi Perçemler Cami
+axc,u6h,m,Efeler Camii
+ahf,tv8,m,Hacı Adıgüzeller Camii
+9d2,10db,m,Çopurlu Mahallesi Camii
+aqp,yz7,m,Ustalar Mahallesi Camii
+9qz,1182,m,Hacıhıdırlı Mahallesi Camii
+6c7,miv,m,Emirşah Mahallesi Merkez Camii
+7ma,10mt,m,Bozyazı Merkez Camii
+623,r62,m,Değirmencikburnu Camii
+31s,n1g,m,Eyüp Sultan Camii
+7wj,120v,m,Kıyırgedik Camii
+dmh,ut8,m,Ormancık Mahallesi Yukarı Camii
+mrh,oha,m,Boğuntu Mahallesi Merkez Camii
+gqq,qwu,m,Sarıağaç Mahallesi Merkez Camii
+455,dut,m,Demirören Mahallesi Merkez Camii
+961,12jt,m,Sıcakyurt Mahallesi Camii
+7oh,sm4,m,Kocadut Camii
+5t0,pai,m,Ak Camii
+9is,qzs,m,Hacı Ahmet Camii
+64n,ooh,m,Yunus Emre Camii
+5gm,n3k,m,Veysel Karani Camii
+4ll,ly3,m,Kalemözü Camii
+5et,p95,m,Cengiz Topel Camii
+65a,nye,m,Kalınören Mahallesi Camii
+5ev,lqu,m,Karadere Mahallesi Camii
+4e2,pct,m,Tekeliler Camii
+5hn,p1e,m,Emir Sultan Cami
+73a,qub,m,Çeltikçi Camii
+6r0,qsp,m,Hacı Mehmet Sol Camii
+65z,qgk,m,Fatih Camii
+eh3,sfk,m,Akine Mahallesi Camii
+aht,ruf,m,Kadılar Camii
+99v,zvc,m,Gürlevik Mahallesi Yeni Camii
+ao2,ygb,m,Kötekler Mahallesi Camii
+9mw,ys5,m,Manastır Yenice Camii
+82f,5ru,m,Anıtlı Mahallesi Cami
+9dk,xq9,m,Ağzıkara Camii
+6ta,rn8,m,Sanayi Sitesi Camii

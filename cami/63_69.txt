@@ -1,0 +1,48 @@
+x41,i10,u,النبي روبين||Nabi Rubin
+49g,12kf,u,נבי צלח
+wu3,so6,u,
+wri,st9,u,
+wsp,smy,u,אבו בכר אל-צדיק||Abu Bakr Al Sadik
+hk,z9e,m,Al-Shuhada' Mosque|مسجد الشهداء
+1r2,10i0,m,Old Der Samet Mosque|مسجد ديرسامت القديم
+2j0,zta,m,Alkum Mosque|مسجد الكوم الكبير
+2nl,1083,m,Beit Makdoom Mosque|مسجد بيت مقدوم
+1g8,10pc,m,مسجد ديرسامت الكبير||Masjid Dair Samet Al-Kabeer
+qz,yin,m,Omer Ebn Elkhatab Mosque|مسجد عمر بن الخطاب
+hw,yye,m,Al-Umana' Mosque|مسجد الامناء
+au,100n,m,Obadah Ibn Elsamet Mosque|مسجد عبادة ابن السامط
+zxu,125f,m,Budros Mosque|مسجد بدرس
+3wx,10mi,m,مسجد الموحدون
+2xt,c8,m,Subhi Al-Shawah Mosque|مسجد الحاج صبحي الشوا
+53o,1055,m,مسجد محمد الفاتح
+2er,83,m,مسجد الشيخ أحمد ياسين
+4ia,10sq,u,العمري
+4ev,10ju,u,سعد ابن ابي وقاص
+hx,yyf,u,
+qz,yie,u,
+4ia,10sq,u,
+4eu,10k0,u,
+zxw,125c,u,
+1gc,10pa,u,
+2iw,zsw,u,
+1r0,10i8,u,
+yy9,uti,u,מסגד אל-עומרי
+2hf,ot,m,AL bashir Mosque|مسجد البشير
+3n5,lk,m,
+2xp,c2,u,
+2er,72,m,
+2er,82,m,
+2rg,82,m,Abdel aziz Rantisi mosque|مسجد عبد العزيز الرنتيسي
+46u,r4,m,مسجد كاملة غبن
+2sh,j9,m,Ben Omer Mosque|مسجد عمر بن الخطاب|masjed Omar ibn khattab
+wmu,snl,u,
+wsr,sxm,u,
+x6u,tt9,u,
+wj2,r14,u,אל חאלד אל אסלאמי||Al Hald Al Islami
+wp4,qrj,u,
+3b5,4h,m,Shadi Habob Mosque|مسجد الشهيد شادي حبوب
+482,36,m,مسجد أولو العزم||Aulu Alazm Mosque
+3q1,n,m,Sheikh Sa'ad|مسجد الشيخ سعد
+34a,5k,m,Al Shaheed Salah Shehada Mosque|مسجد الشهيد صلاح شحادة
+z7o,un0,u,
+cdl,4kp,m,مقام رأس الإمام الحسين||Maqam al-Nabi Hussein

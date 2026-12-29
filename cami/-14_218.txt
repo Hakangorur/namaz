@@ -1,0 +1,93 @@
+7dt,2ta,m,Masjid MIftakhul Iman
+a2x,cgw,m,Masjid Nurul Haq
+a2x,cba,s,Musholla Baitul Izza
+822,wio,m,Masjid Ash Shafir
+87d,wj3,u,
+9ly,9vo,u,MASJID RSUI Harapan Anda
+8ba,vya,u,Mushalla Asy-Syafi'i
+894,vtw,m,Masjid An-Nuriddin
+7nq,11jy,m,Masjid Baitul Muttaqim Pesucen
+7rk,128y,m,Masjid Baitul Hikmah Pesucen
+14d,3i0,s,Mushola Roudhotul Jannah
+8fu,tal,m,Masjid Agung Pemalang
+8sl,ai0,m,
+3sn,ap3,m,
+7l7,6hf,m,Masjid Darrul Muttaqiem
+7o8,6rs,s,Mushola Baiturrahim
+7lq,6o0,s,Mushola Darussalam
+7iz,6kb,s,Mushola Miftahul Janah
+7wk,6o6,m,Masjid As Syafiiyah
+83a,6x0,m,Masjid Nurul Iman Dapawi
+86r,6nr,s,Mushola Al-Ikhlas
+88z,6ri,s,Mushola Al-Falah
+4mp,vn4,u,
+8q3,u38,m,
+8yd,bqf,u,
+8w2,9ma,m,
+b4e,aht,m,
+664,bfq,m,Masjid Baitul Karim Bengle
+7e3,eje,m,Masjid Nurul Fathon
+dht,3nb,u,
+1iz,9x7,m,Masjid Baitussalam
+a85,ak5,m,Masjid Agung Kota Tegal
+9h0,b0j,u,
+64a,ae8,m,Masjid Jami' Nurul Anwar
+2qw,47r,u,
+asu,bcy,m,Masjid As Sholichin
+ajh,b76,s,Musholla Ittihadul Muttaqin
+9sd,8cg,u,
+8nt,244,m,masjid al magfiroh
+8oe,28m,s,Musholah
+8ql,1ui,s,Musholah
+8ji,253,s,Musholah
+a3h,2i3,m,
+bn8,8vo,u,
+b80,9rc,u,
+axp,9li,u,
+amb,9md,u,
+97i,5pc,m,
+92f,5kb,m,
+8zc,5ou,m,
+9by,96u,m,
+aku,9fo,m,
+4zg,atz,u,
+4v8,aos,u,
+g6,ap9,u,
+1oq,d9p,u,
+9lx,9vp,m,
+2vo,c9r,u,
+8x9,ee3,m,Masjid Nurul Akbar
+2wl,ea2,u,
+2ze,eh9,u,
+3ng,coc,u,
+3qt,d8g,u,
+9b7,ec8,m,Masjid Jami Bani Saryunah
+3y1,dkq,u,
+9a4,elj,m,Masjid Baitut Taqwa
+agl,a27,m,Masjid Ali bin Abi Thalib
+ai6,a5e,m,
+aqt,9f1,m,Masjid dan Ponpes Ibnu Sirin
+aj1,9cd,m,
+98i,a8c,m,
+9ys,a9z,m,
+77y,c9o,m,Masjid Dawuhan Utara
+5xk,efn,m,Masjid Baitul Mu'min
+b22,a2l,m,
+6rl,c8u,m,Masjid Jami Darussalam
+6q7,c2u,m,Masjid Tukul Al Karomah Cangkring
+ax6,bka,m,
+6z4,ccm,m,Masjid Jami Nurul Muminin Dawuhan Tengah
+a4i,agk,m,
+6sn,cby,s,Musholla Baitis Salam
+5yo,p9h,u,
+lj,aam,m,
+5iz,74s,m,
+1g4,agr,m,
+bh6,a0u,m,
+a3y,a6u,m,masjid Al-Hikmah
+92z,bis,m,MASJID AL-MUHTADIIN
+64j,p6r,m,Masjid Agung Baiturrahman
+dwa,1ei,u,
+6w2,2u5,m,Masjid Wulung Agung
+54p,ghs,s,Musholla
+4ce,dcs,s,Musholla

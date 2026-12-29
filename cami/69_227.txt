@@ -1,0 +1,31 @@
+jcs,ca3,m,旅郑清真寺||Lvzheng Mosque
+ge6,2ir,m,前刘沟清真寺||Qianliugou Mosque
+gg2,370,u,
+jqz,dax,m,清真女寺||Women's mosque
+jmg,c4v,u,民主路清真女寺
+jly,c4r,u,郑州小楼清真寺
+jlc,cnv,m,北下街清真寺||Beixia Street Mosque
+kmg,8hn,m,牛砦清真寺||Niuzhai Mosque
+o1l,5m4,m,石佛村清真女寺||Shifo Village Muslim Women's Mosque
+j3s,ae6,m,兑周清真寺||Duizhou Mosque
+jp0,htu,m,马庄清真寺||Mazhuang Mosque
+equ,obq,u,弓马庄清真寺
+jck,cc5,m,花园街清真寺||Huayuan Street Mosque
+h29,cev,u,武英里清真寺
+pl5,hwa,m,牤牛赵清真寺||Mangniuzhao Mosque
+q4x,dkr,m,梨园清真寺||Liyuan Mosque
+kuu,8zf,m,西十里铺清真寺||Xishilipu Mosque
+j77,ckq,m,清平里清真寺||Qingpingli Mosque
+j1s,cty,m,阜民里清真寺||Fuminli Mosque
+lcj,k3b,u,
+q5p,j3l,u,
+q7d,d04,m,高皇寨清真寺||Gaohuangzhai Mosque
+qj9,bss,m,路砦清真寺||Luzhai Mosque
+hwf,91p,m,汝河清真寺||Ruhe Mosque
+hd2,3gx,m,洪沟清真寺||Honggou Mosque
+gjn,3pd,m,刁沟清真寺||Diaogou Mosque
+4gr,gfq,u,华阳寨清真寺
+ktj,f3v,m,聂庄清真寺||Niezhuang Mosque
+js7,dax,m,
+jt8,dbl,m,朝真殿||Chaozhen Hall
+jsf,dby,m,郑州北大清真寺||Zhengzhou Beida Mosque

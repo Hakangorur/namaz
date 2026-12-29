@@ -1,0 +1,236 @@
+zi0,r8o,u,Lebukhali Anngaria Jame Mosjid
+znj,t5x,u,
+10f3,ttx,u,Talukder Complex
+ryv,gpg,m,Subidkhli Bazar Jame Mosque
+ru9,gm9,m,Upazila Central Jami Mosque
+rn9,gjt,m,Upazila Court Jamia Mosque
+okh,esj,m,Mia Bari Masjid
+ndx,f21,m,Kakriabunia Jame Mosque
+mre,e5w,m,Sinbari Jame Mosque
+ljh,d2l,m,West Sultanabad Jame Mosque
+j5g,cay,m,Chandokhali Bazar Jame Mosque
+buf,9ti,m,Jail Mosque
+ckt,9oa,u,মুসলিম পাড়া জামে মসজিদ
+hlm,a98,u,আফসার উদ্দীন খান পাঞ্জেগনা মসজিদ
+hlj,apf,u,বারঘর জামে মাসজিদ
+rj7,p0u,u,মৃধা বাড়ি জামে মসজিদ
+m2z,p4s,m,Boro Bari Mosque
+ll2,nr1,m,Khan bari jame mosque
+dsd,pcn,m,Abbas Ali Mredha Mosque
+dsk,pqm,m,Musullibari Jame Mosque
+ay9,hx8,u,মসজিদ আমতলী এ.কে. পাইলট উচ্চ বিদ্যালয়
+aou,hk9,u,এম ইউ স্কুল মসজিদ
+ad8,hn8,u,Amtali Govt. College Mosjid
+aa9,hc1,u,Amtali Ferighat Jameh Mosjid
+k5v,qnc,m,Mridha Bari Masjid
+k16,pyw,m,Badura Bazar Masjid
+rz1,psj,u,কবরস্থান জামে মসজিদ
+3az,2z5,m,Garjanbunia Jame Masjid
+5j5,30f,m,Nali Bazatr Masjid
+34,wkc,m,Hazi Barir Samner Mosque
+mq,x6s,m,North Noya Vangoni Amanillah Chawdhuryr Barir Samner Mosque
+25k,xxh,m,Kawkhali Govt. Primary School West Side Mosque
+245,w8d,m,Aziz Mridha Barir Jami Mosque
+1vj,zbw,m,Purbo Kawkhali Bot Tola Jami Mosque
+1v3,ykj,m,Chan Chairman Barir Mosque
+2d2,xbk,m,Abdul Ali Shikder Barir Jami Mosque
+1xo,wh1,m,Choto Baishdia Ekabbar Hang Barir Jami Mosque
+1ag,wig,m,West Koralia Baitul Al Jami Mosque
+wa,wkk,m,Al Modina Jami Mosque
+1i5,wrb,m,Kazi Barir Jami Mosque
+195,x2f,m,Fazle Ali Bari Mosque
+15j,xjb,m,Choto Baishdia Jami Mosque
+zg,xx9,m,Matabbar Barir Jami Mosque
+12q,yj7,m,Islam Mridha Barir Jami Mosque
+uq,yuf,m,Mohammad Hawlader Barir Jami Mosque
+10a,zm1,m,Purbo Vuiya Awla Barir Jami Mosque
+ix,1084,m,Haridra Khali Motiur Rahman Jami Mosque
+n,xc0,m,Aziz Khalifa Barir Jami Mosque
+ewm,12kc,m,SP Barir Mosque
+dw2,12ac,u,South Ronogopaldi Kha Barir Adha paka Mosjid
+dhb,6tb,u,
+dry,54g,u,
+edz,5vi,u,
+dzv,65x,u,
+em4,6ex,u,
+ex8,2e9,u,
+cbq,70o,u,
+d4z,67e,u,
+dcu,6ob,u,
+dos,6oi,u,
+ey9,7wm,u,
+fpk,7o5,u,
+fvi,7mo,u,
+eon,7ai,u,
+eh0,6jx,u,
+dgc,68t,u,
+eh6,63n,u,
+e55,5wk,u,
+fqs,6m1,u,
+ea3,5cs,u,
+e03,4s0,u,
+e9v,56u,u,
+f74,5vw,u,
+f98,5pb,u,
+f4c,4yl,u,
+gf9,5vt,u,
+fz5,5d6,u,
+fu0,4on,m,Mosque and Tube well
+f3l,4l3,u,
+fct,4fg,u,
+euh,46g,u,
+egx,41l,u,
+elz,3wx,u,
+epr,3f8,u,
+ey9,3j3,u,
+fbl,386,u,
+fg0,3dc,u,
+eaq,29v,u,
+emn,34v,u,
+fa8,2wj,u,
+9to,2pm,m,Hashem shikdar bari jamay mosque
+a2w,344,m,Khandakar's bary jamay mosque
+9di,3zb,u,
+9ne,4fg,m,Makbul Hawlader House Jamay Mosque
+9zn,4nj,m,Akhon Bari Jamay Mosque
+a2b,4b0,u,
+a9n,4ff,m,Gharami House Jamay Mosque
+abe,4c4,u,
+ajr,3vg,u,
+aqq,3vw,u,
+aio,52g,m,Akon House Jamay Mosque
+b2m,4kg,m,Rashid khan bari jame mosque
+azz,4x6,m,Rashid Hawlader House Jamay Mosque
+ba3,50k,m,Latabaria Madinatul Jamay Mosque
+bac,57a,m,Latabaria Musolliy House Jamay Mosque
+biq,59i,m,Boroitol Abdur rahim Jame Mosque
+bqh,62t,m,Aal-hera jame mosque
+bpg,6rq,m,Potkakhali goni bari jame mosque
+cbz,6ir,u,
+cbp,67v,u,
+c94,5zr,u,
+7ba,33l,m,Hamed Akon's house adjucent mosque
+7du,38w,m,Dofader Bari mosque
+7mu,3sh,u,
+7t8,3v2,u,
+819,45p,m,Munsi bari mosque
+85n,3tn,u,Talukdar bari adjucent moaque
+80l,3j4,u,
+5vi,3pr,u,
+68d,4ba,m,Molla Bari mosque
+6i4,2te,u,
+6jn,3ir,m,Baitul jame mosque
+6nt,3tb,u,
+746,2ns,m,Molla House mosque
+712,356,m,Akon bari mosque
+5ia,bd2,u,
+5gx,bcs,u,
+52y,bdg,u,
+5j1,c2j,u,
+5xq,bkj,u,
+699,byg,u,
+5pz,cjg,u,
+5g6,cwi,u,
+5dr,d2w,u,
+54z,d6o,u,
+4y4,bjz,u,
+65g,aos,u,
+4d7,dq9,u,
+3zc,d2v,u,
+4yu,adu,u,
+44f,bfy,u,
+3nk,clj,u,
+3p9,bat,u,
+4pm,8v9,u,
+6ya,bdv,u,
+5ut,abh,u,
+5ol,a3p,u,
+3oj,a78,u,
+3od,a5s,u,
+3ym,9or,u,
+rmn,q2t,u,জেলা পরিষদ শিশু পার্ক নামাজের স্থান
+zun,txy,m,Combined Mosque
+bg5,ibb,m,Korban Haji Bari Jame Masjid
+zap,qc7,u,
+rq3,pch,m,Ptuakhali District Model Mosque and islamic Center
+rq1,pcc,m,
+rgu,qr1,u,কলের পুকুর পাড় জামে মসজিদ
+r7q,pwn,u,
+zw4,t6i,m,Janata College Mosque
+zv5,suz,m,UNO Mosque
+s3e,peq,u,পুরান বাস স্ট্যান্ড জামে মসজিদ
+rng,owa,u,খাদেমুল ইসলাম মসজিদ
+ai6,hph,u,আমতলী উপজেলা নির্বাহী কর্মকর্তা অফিস মসজিদ
+rsu,o3v,u,বাইতুন নাজাত জামে মসজিদ
+rf4,pa7,u,বাবড়ি জামে মসজিদ
+rzw,onu,u,দক্ষিণ বৃদ্ধাশ্রম মসজিদ
+rwa,p32,u,মন্ত্রি বাড়ি জামে মসজিদ
+s6j,ozr,u,পুরাতন ফেরিঘাট জামে মসজিদ
+rdt,q5s,m,Alaqsa Mosque
+r30,q2x,u,গুলবাগ জামে মসজিদ
+qnm,of6,m,Tablig Markaz Masjid
+s2z,qa9,u,কাঠপট্টি জামে মসজিদ
+s4p,q2d,u,নিউ মার্কেট মসজিদ
+rfr,r06,m,Masjid
+s2x,pl8,u,পুরান ফায়ার সার্ভিস জামে মসজিদ
+rxz,qvi,u,কেন্দ্রীয় জামে মসজিদ
+ruh,r0a,u,লঞ্চঘাট জামে মসজিদ
+rlr,r3b,u,পুরান বাজার মসজিদ
+rlk,okt,u,বাসস্টান্ড মসজিদ
+rp9,qau,m,PTI Mosque
+r4n,qip,m,BADC jame Mosque
+qth,pge,u,পটুয়াখালী সদর উপজেলা পরিষদের জামে মসজিদ
+rzm,qoh,u,একোরেস্ট্রেট জামে মসজিদ
+rkz,q93,u,কাজী পাড়া জামে মসজিদ
+rsb,pxj,m,DC Bungalow Mosque
+smb,gwm,u,Subidkhali College Mosjid
+sg3,gwj,u,Darusunnat Jame Mosjid
+sax,gu7,u,South Subidkhali Jame Mosjid
+igw,b3p,u,গলাচিপা জামে মসজিদ
+c6k,9dw,u,আলিয়া মাদরাসা জামে মসজিদ
+cg9,9oe,u,টাউনহল বাসষ্ট্যান্ড জামে মসজিদ
+cc4,9dc,m,থানাপাড়া জামে মসজিদ||Thanapara Jame Masjid.
+cci,94w,u,বরগুনা সদরঘাট মসজিদ
+c2p,8yg,m,জামে মসজিদ
+c8a,8h1,m,Cod Masjid
+c7s,8cz,u,পাওয়ার হাউজ মসজিদ
+c6k,84m,m,ওয়াপদা মসজিদ
+c5m,8pv,u,বরগুনা কলেজ জামে মসজিদ
+c30,8tu,u,কলেজিয়েট স্কুল মসজিদ
+bwn,81l,u,ডাক্তার বাড়ী জামে মসজিদ
+c88,9k2,u,ডিসি অফিস জামে মসজিদ
+cdb,a02,u,বরগুনা চরকোলনী জামে মসজিদ
+c9c,a40,u,স্টাফ কোয়াটার মসজিদ
+c1m,9u6,u,হাসপাতাল জামে মসজিদ
+bud,a4l,u,পুলিশ লাইন মসজিদ
+ctu,92l,m,Modina Juma Masjid.
+cjb,970,u,মল্লিক বাড়ি জামে মসজিদ
+1107,qm9,u,Dudhal Mow Esakia Al- Aman Jame Mosjid
+z16,qd4,u,আল-ওলিদ জামে মসজিদ
+rqu,ohb,u,চৌরাস্তা মসজিদ
+s5q,qlo,u,Charpara Jila Prosasok Eidgah
+reg,q3o,u,আনসার ক্যাম্প জামে মসজিদ
+r5z,qc9,m,S. Shobuz Bag Mosque
+rdm,qjn,u,ঈদগাঁহ ময়দান
+rer,qzs,u,Al-Amin Bodding Masque
+gkk,mck,u,চুনাখালী বাজার জামে মসজিদ
+e5y,l9h,m,সাহেববাড়ি বাসস্ট্যান্ড জামে মসজিদ Mosque
+dy5,p1c,m,Kukua Bazar Masjid
+dq3,ovq,m,Miridha Baari Mosque
+ech,m32,u,সাহেববাড়ি জামে মসজিদ (সোনাউল্লাহ তালুকদার ওয়াকফে স্টেট)
+bg4,ibk,m,Korban Haji Bari Jame Masjid
+aka,i0o,u,হাজীবাড়ি জামে মসজিদ
+m30,p4x,u,
+bud,9tn,u,
+f13,23x,u,
+bww,bkf,u,
+bx1,bjq,u,
+r9i,q2a,m,PPI Mosque
+rj5,p0r,m,
+ryk,qk6,u,
+72v,2zu,u,Eidgah
+6bc,4hh,u,Eidgah
+6bj,ast,u,
+62l,dp1,u,
+4h5,dt5,u,
+3sh,c5s,u,

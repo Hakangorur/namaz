@@ -1,0 +1,97 @@
+26i,s6d,m,European Islamic Centre & Mosque
+3e6,sb7,m,Westwood Mosque
+k2a,zo,s,Musalla Maryam
+970,r7u,u,
+f2,k9w,m,Khizra mosque||Khizra Mosque
+tb,jtc,m,Jamia Mosque
+jus,2dz,m,Masjid-al-Momineen
+job,2tm,u,
+jxt,2hq,m,Masjid e Sajedeen
+lwm,77b,m,Madressa Islamia Mosque
+m1l,7tl,m,Ghousia Masjid mosque
+37j,vje,m,Madressa Taleem-ul-Quran and Qurtaba Masjid
+8du,qtf,m,Neeli Mosque
+oxr,kfa,u,
+pqp,m9o,u,
+2nl,sdr,m,Jamia Mosque Noor-E-Islam
+2is,sb5,m,Werneth Jamia Mosque
+3ak,su2,m,Oldham Mosque & Islamic Centre
+3k0,t62,m,Al-Khasra Masjid
+2hm,s44,m,Jamia Islamia Ghousia Masjid
+3ko,t49,m,Noorani Masjid
+2ie,ruy,m,Madrassa Taleemul Islam Markazi Masjid
+38x,vrd,m,Bilal Jamia Mosque
+74a,gfo,u,
+2mg,sq0,m,Masjid Hayat Un Nabi
+2sa,t3w,m,Ross Street Masjid
+2sp,t3a,m,
+2r1,t0r,m,Nagina Jamia Masjid
+2w0,uji,m,Jamay Masjid Muhammadia Saifia
+2up,umq,m,Jalalabad Jamay Masjid
+30k,upw,m,Greengate Jamia Mosque
+jfg,9as,m,Raza Jamia Masjid
+2n4,t80,m,Shahjalal Mosque & Islamic Centre
+2i9,t16,m,Masjid-Ul-Asqa and Islamic Centre
+joo,18h,m,Makki Masjid
+jon,1hn,m,Masjid Al-Hidayah
+jjm,14d,m,Masjid Tauheedul Islam
+j98,46,m,
+2fs,tqa,u,Jamia Mohl-Ul-Islam Siddiquia
+3rp,st7,u,Oldham Madani Academy
+jof,2tp,m,
+2rt,ut4,u,Al-Madina Islamic Educational and Cultural Centre
+2sa,uto,m,Al-Madina Jamia Masjid
+3ts,t6i,m,Madina Masjid & Islamic Centre
+2t8,v00,m,Nusratul Islam Masjid
+2vz,v48,m,Jamia Masjid Azmat E Islam
+2zi,v4p,u,Madinatul Ilm
+29u,u0g,m,Markazi Jamia Masjid Mohra Sharif
+3v5,sar,m,Shahparan Chadderton Central Mosque
+jxq,2sd,u,Khanqah
+fg,k8u,m,Khizra Mosque
+2rw,v8p,m,Jamia Mosque, Dar-ul-Aloom Naqshbandia and Community Welfare Centre
+jfd,wz,u,Kurdish Community Blackburn
+5p,k45,u,Al-Falah Islamic Centre
+iyb,2po,m,
+j0k,286,m,Jamia Ghosia Mosque
+jb4,3gr,m,
+ka5,20a,m,Masjid e Bilaal
+293,tjr,m,Medina Mosque & Islamic Centre
+jw9,1xs,u,
+zfl,104r,m,Jame Masjid & Madrassa Salafia
+5af,4hy,m,Zakariyya Jaam'e Masjid
+52t,42g,m,Al-Rahman Mosque
+6xb,5ah,m,Masjid-e-Noorul Islam
+71a,4dc,m,Makki Masjid
+48f,7ml,m,Sughra Mosque
+9bw,rd3,m,Bilal Masjid
+6ep,48a,m,Jamia Madina Masjid
+52v,4kx,m,Masjid Al-Jamia Darul Quran
+53o,5i7,m,Makkah Masjid
+59e,5gn,u,Markaz e Ahlebait
+5pp,4hv,m,Masjid Al Falah
+78x,4xi,m,Masjid-e-Usman
+5sm,6h6,u,Jamia Alavia Bolton
+73s,5aj,m,Taiyabah Masjid
+5uk,3ra,m,Masjid Al Aqsa
+gsf,v9m,m,Majid-e-Hamza Mosque
+7yx,54n,m,Masjid-e-Salaam
+9q5,qye,u,Faizan-e-Madina
+50y,4c1,m,Masjid E Ghosia
+763,5gs,u,Madrasatul Imam Muhammad Zakariya
+5f9,1tl,m,Masjid Adam Mosque
+5pg,4dl,m,Ashrafia Mosque
+iun,2jr,m,Masjide Noorul Islam
+6ad,50s,m,Madinah Masjid
+qas,mnc,m,Masjid Nimra
+q14,mpk,u,Gausia Madrassah
+pnl,mgj,m,Labbayak Ya RasoolAllah Masjid
+78i,4fm,m,Masjid Ahl Al-Sunnah
+q5t,lwz,m,Markazi Jamia Ghausia Masjid
+8hp,q8y,m,
+fz6,df6,m,Baitul Mukarram Mosque & Islamic Center
+3h4,spr,m,Oldham Central Masjid and Islamic Centre
+n5s,k42,m,
+94k,psd,m,Golden Mosque
+pw9,mmm,m,Masjid Al-Mustafa
+pyr,mju,m,Muhammadi Masjid

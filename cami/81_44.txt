@@ -1,0 +1,5 @@
+mpp,vjp,m,Τέμενος Αχμέτ Μπέη||Mosque of Achmet Bei
+lvy,voh,m,Τέμενος Ισκεντέρ Μπέη||Iskender Bey Mosque
+n0j,3ja,u,Geni Tzami
+1ff,fhp,m,Μεντρεσέ Τζαμί||Medrese Mosque
+1n2,fi4,m,Ορτά Τζαμί||Orta Mosque

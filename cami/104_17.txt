@@ -1,0 +1,25 @@
+mce,wya,m,Barboros Merkez Camii
+mce,wzl,m,Al Nour Moschee
+2s2,5i1,u,Bosniakischer Kulturverein Selam e. V.
+1y1,32b,u,Islamisches Zentrum Bielefeld
+2o3,2ln,m,Merkez Cami-i
+mr0,vvj,m,Ar-Rahman Moschee
+mdm,xdc,u,Deutsch-muslimische Gemeinde e. V.
+ny1,c1q,u,Türkisch-islamischer Verein
+bi3,aop,m,Verein zur Förderung der Erziehung und Bildung e.V.|مسجد أهل السنة والجماعة
+2ik,370,m,Mevlana Camii
+2ki,37u,m,Süleymaniye Camii
+s8,36a,u,Kasr-i Şirin
+flz,5jy,u,
+gg8,hhm,m,Hacı Bayram Camii
+5ji,iwt,m,Mevlana Camii
+1oc,49y,m,Yunus-Emre-Moschee
+941,cf7,m,IGMG Milli Görüs
+801,dxg,u,Islamischer Kultur Verein e.V. Herford
+28p,33v,m,Masjid-Tauhid-Moschee
+28t,v3a,m,Moschee Des Türkisch-islamischen Vereins
+27z,uiv,m,Türkische Ahmet-Yesevi-Moschee
+5d3,jed,u,Millî Görüş (IGMG)
+g4s,er3,m,Ayasofya-Camii
+5j9,iwk,m,
+8h5,c3i,u,DITIB Herford e.V.

@@ -1,0 +1,14 @@
+dli,2uf,m,MAMATMURODBOBO jom`e masjidi||Cathedral mosque MAMATMURODBOBO
+jw3,9vn,m,MUXTORXON HOJI jom'e masjid||Cathedral mosque MUKHTORKHON KHOJI
+u7g,b5i,m,ISLOM OTA jom`e masjidi||Cathedral mosque ISLAM OTA
+nht,aex,m,MULLO XUDOYBERDI jom`e masjidi||Cathedral mosque MULLA KHUDAYBERDI
+ms2,d0c,m,AXADXON jom`e masjidi||Cathedral mosque AKHADKHAN
+htd,20q,m,ABU BAKR SIDDIQ jom`e masjidi
+kbi,314,m,XO'JA MIRSAID jom`e masjidi||Cathedral mosque KHODJA MIRSAID
+yff,gue,m,DOMLA TILOV QOBIL jom`e masjidi||Cathedral Mosque of DOMLA TILOV KOBIL
+128c,m44,m,Haydarqul Hojibob jom`e masjidi||Khaidarkul Hozhibobo Cathedral Mosque
+y64,gs4,m,Xo'ja Kabul Axbor jom`e masjidi||Cathedral mosque of Khoja Kabul Akhbor
+10pt,psy,m,Xidirali o'g'li Erali jom`e masjidi||Cathedral mosque Hidirali ugli Erali
+bts,1r2,m,BOYMOQLI jom`e masjidi||Cathedral mosque BOYMAKLI
+5t8,d9,m,XO'JA SAMANDAR TERMIZIY jom`e masjidi||Cathedral Mosque of KHODJA SAMANDAR TERMEZI
+pih,703,m,SHOX MASHRAB jom`e masjidi|مسجد الكاتدرائية شاه مشراب|Cathedral Mosque SHAH MASHRAB

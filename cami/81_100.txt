@@ -1,0 +1,41 @@
+2m3,1v,u,Cümə Məscidi
+2sy,i5,u,Hacı Aydəmir Məscidi
+2ia,25,u,Keçəllər Məscidi
+4gp,oi,u,Hacı Qulaməli Məscidi
+4eo,gg,u,Cümə Məscidi
+4jx,dv,u,Ağa Məscidi
+3lv,2f9,u,Məscid
+41l,1wf,u,Əbülfəz Ağa Məscidi
+4od,ec,u,Səid Yusif Məscidi
+4se,na,u,Nardaran Piri Ziyarətgahı
+4ov,l3,u,Həzrət Hüseyn Məscidi
+2mo,ao,u,İmam Sadıq Məscidi
+2l3,1,u,Seyid İbad Ağa Ocağı
+2pk,bh,u,Hacı Əziz Məscidi
+4c6,c4,u,Kiçik Məscid
+4dx,hb,u,Şahnəzər Məğbərəsi
+6l1,4hg,u,Leyla Xanım Ziyarətgahı
+565,2uc,u,Yuxarı Məscid
+5h2,31a,u,Cümə Məscidi
+5f8,2pn,u,Zəhra Xanım Məscidi
+197,8o0,u,Axund Cavad Türbəsi
+1ai,8n7,u,Məşədi Qərib Məscidi
+19m,8n2,u,İmamzadə Mir Mövsüç Ziya
+qd,bjn,u,Hacı Məhəmməd Məscidi
+1da,5id,u,İmam Hüseyn Məscidi
+2gn,j7,u,Gövhər Bikə Məscidi
+4kr,m5,u,Hacı Bəxşi Məscidi
+1f4,9ko,u,Fatmei-Zəhra Məscidi
+1gc,9lc,u,Əli Ayağı Ziyarətgahı
+1lh,8k7,u,İmam Hüseyn Məscidi
+1bo,8qu,u,Cümə Məscidi
+1be,8r5,u,
+41i,1w2,u,
+5iz,2g7,u,Əbdül Məscidi
+1fr,9lc,u,Əli Ayağı
+140,8w1,u,Sahib əz Zaman Məscidi
+19u,8nb,u,
+5h2,31b,u,
+1f6,9ko,m,
+1gc,9lc,m,
+1gp,9jy,m,

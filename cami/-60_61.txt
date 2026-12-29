@@ -1,0 +1,22 @@
+cw0,10kj,u,Musjid-us-Saliheen
+d5p,11ob,u,Musjid un noor
+d1x,12fp,m,Lodge Grove Masjid
+d5p,12gw,u,Musjid Al Hilal
+dbw,x43,u,
+e8b,yih,u,
+cid,12kn,u,The Atrium Jamaat Khana
+6us,ugj,u,
+6ub,ugt,u,
+6uc,ugj,u,
+6ut,uh2,u,
+cvy,10kk,m,
+9k,y54,m,Taleemudeen Masjid
+84,y8g,m,Isipingo Beach Masjid
+cmx,12j1,u,
+cws,1262,m,Soofie Masjid
+crk,11i5,m,Mohammedeya Musjid
+fjm,11b2,m,
+fjo,11bk,m,
+fjq,11bb,u,
+e8n,yif,m,
+mnu,11vh,u,

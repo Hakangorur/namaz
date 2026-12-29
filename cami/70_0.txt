@@ -1,0 +1,52 @@
+viz,bzh,u,
+w4f,pe1,m,مسجد ابي راس الناصري
+vun,pa1,u,
+vxq,ph5,u,
+jfm,cnr,u,
+uqj,arj,m,مسجد علي اين ابي طالب
+ztz,eo2,u,Mausolée de Sidi Ali Ben Othmane
+zyk,mzq,m,مسجد ابراهيم الخليل
+zn8,mxt,m,مسجد السيدة خديجة
+wut,aur,u,
+wko,an0,u,
+2mt,45q,u,
+10ze,iua,u,
+uq3,bti,m,مسجد النور
+10sv,pb6,m,
+v49,9r6,m,Mosqué el Quods
+25e,3zy,u,
+8ad,6pt,u,
+syi,11wy,m,مسجد العربي التبسي
+sao,124v,m,Mosquée Ad-Dawah مسجد الدعوة|مسجد الدعوة
+sgx,11x8,m,Mosquée Ammar ben Yassir مسجد عمار بن ياسر|مسجد عمار بن ياسر
+ssn,11t2,u,
+wij,prx,m,مسجد الامير عبد القادر
+w3v,pn6,m,
+sbu,11ur,u,
+t7b,11xv,u,
+v9o,ed3,u,
+tky,9td,u,
+njy,9n8,u,
+v0c,a6p,m,مسجد الإمام الليث بن سعد
+p47,gqv,m,مسجد مطمور
+110h,sxz,u,
+10zj,iuh,u,
+xvu,gjv,u,
+26f,4fh,u,
+zpm,c0,u,
+q20,35j,u,
+uvr,950,u,
+ufd,9zk,u,
+ui5,afo,m,Mosquée El Islah|مسجد الإصلاح
+une,b8u,m,مسجد مصعب بن عمير -رضي الله عنه -
+uwi,c1d,m,Mosquée Al Imam Mouslim|مسجد الإمام مسلم
+94m,6rb,m,
+n58,q8c,u,sidi kada ben mokhtar
+n4f,q7u,u,
+uh6,ass,m,Grande Mosquée de Mascara
+ubt,bpw,m,Mosquée El Qods|مسجد القدس
+uge,b9s,m,Mosquée de l'Usine
+u8w,axk,m,مسجد المبايعة
+yh2,qll,m,مسجد الخشايشي
+yhe,qlm,m,
+p2y,gef,m,مسجد عوام ابن الزبير

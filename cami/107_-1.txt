@@ -1,0 +1,5 @@
+468,wem,u,Grimsby Islamic Centre
+jvm,bay,m,Jame Masjid
+iev,afr,m,Al-Salam Mosque
+jli,b9h,m,Hull Mosque
+j8e,bgf,m,Springbank Mosque

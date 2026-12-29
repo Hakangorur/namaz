@@ -1,0 +1,53 @@
+83l,shu,m,Suçatı Mahallesi Camii
+afn,s5l,m,Yolboyu Cami
+ay8,t0l,m,Hacıellezli Camii
+bsg,rac,m,Hamam Mahallesi Camii
+bx4,sae,m,Kadıköyü Camii
+c1c,w21,m,Barbanlı Mahallesi Camii
+boz,wts,m,Fatih Camii
+mwn,ko5,m,Diştaş Mahalelsi Merkez Camii
+mi1,pbu,m,Geçimli Alahan Camii
+bw0,c7d,m,Yalnızcabağ Camii
+k12,eb4,m,Kravga Camii
+k6m,ef6,m,Göper Camii
+jc3,geu,m,Esen Camii
+lui,ef5,m,Bayır Camii
+euq,h9f,m,İlice Mahallesi Mavili Camii
+evg,fi9,m,İlice Mahallesi Mavili Camii
+dsr,ee5,m,İlice Mahallesi Cami
+d5s,dhi,m,Çatakbağ Mahallesi Camii
+bc5,h9b,m,Tekeli Mahallesi Camii
+etk,kgc,m,Alaçam Mahallesi Camii
+udd,1on,m,
+b4o,xo0,m,Laal Paşa Camii||Laal Pasha Mosque
+bqa,xdy,m,Şehit Eyüp Karaman Camii
+ap0,y14,m,Selimiye Camii
+asu,x1w,m,İzmirli Camii
+y4,c73,m,Gezende Mahallesi Merkez Camii
+i2m,t6v,m,Burunköy Mahallesi Camii
+pfb,1056,m,Dağpazarı Mahallesi Camii
+416,yyc,m,Köselerli Mahallesi Cami
+ag8,x9o,m,Yunus Emre Cami
+ap5,xes,m,Yatırtaş Camii
+tjr,lnw,m,Narlıdere Sertavul Camii
+pvm,79p,m,Topkaya Mahallesi Camii
+na3,as8,m,Işıklar Mahallesi Camii
+ahw,yk0,m,Şehitler Camii
+be4,y0b,m,Hacıdabak Camii
+903,y3i,m,Palantepe Mahallesi Camii
+8hi,xzz,m,Palantepe Merkez Camii
+8or,xhb,m,Elbeyli Mahallesi Camii
+arv,xki,m,Doğancı Mahallesi Camii
+dk4,wfa,m,Ortaköy Mahallesi Yeni Camii
+b0m,z90,m,Yazalanı Mahallesi Camii
+ayq,yt1,m,Hacı Mustafa Öcal Camii
+bqf,yyd,m,Muradiye Camii
+ad3,wpr,m,Seydi Salih Camii
+c9o,uwf,m,Yolboyu Camii
+beu,xee,m,Hamidiye Cami
+gfh,yte,m,Esençay Mahallesi
+gfd,zgr,m,Yıldız Mahallesi Camii
+g73,10d1,m,Topluca Mahallesi Yeni Camii
+fb6,11mr,m,Deremasara Camii
+dga,10yc,m,Gedik Camii
+cfs,zyu,m,Kelce Mahallesi Camii

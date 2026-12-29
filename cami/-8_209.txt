@@ -1,0 +1,19 @@
+god,v0c,m,Masjid Darusallam
+gkt,uo3,m,Masjid Al-Hikmah
+xkd,6ya,m,Masjid LDII KHOIRUL HUDA
+lag,4ca,m,Masjid Al Falah Desa Kuang Anyar, Muara Kuang, Ogan Ilir, Sumatera Selatan
+pss,5i0,m,Masjid Al Husain Tabang Ilir, Muara Kuang, Ogan Ilir, Sumatera Selatan
+py2,5ig,m,Masjid Al Barokah LDII, Ogan Ilir, Sumsel
+pt9,5m7,m,Masjid Jami' Tanabang Ulu
+t5t,66x,m,Masjid Al Ikhlas
+11ow,y4n,m,Masjid al-Hikmah
+22d,11ma,u,
+gkt,uo2,m,Masjid Al Hikmah
+ohh,ljw,u,
+19,x6a,u,
+epj,93l,u,
+f7j,uoa,m,Masjid Darul Barokah
+gkp,uka,m,Masjid Pondok Pesantren As-Shiddiqiyah
+gyp,urc,m,Masjid Nurul Iman
+5bo,127n,u,
+2ea,11qo,u,

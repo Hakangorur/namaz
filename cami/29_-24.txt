@@ -1,0 +1,32 @@
+451,ry1,u,
+2rh,u07,u,
+2s6,u3o,u,
+2mn,txt,u,
+8cv,7ll,u,
+974,7k4,m,Grande Mosquée
+969,7fn,m,Mosquée Walisorodé
+ayq,5vi,u,
+abv,6bk,u,
+9qo,6m2,u,
+82s,c1j,u,
+6f9,i54,u,
+5th,m4u,m,Grande mosquée
+5i4,lym,u,
+5ie,lo1,u,
+5ue,p9z,u,
+58z,qcj,u,
+4wp,q3m,u,
+w9t,l7l,u,
+w1f,l1y,u,
+w5h,kyl,u,
+w7u,l21,u,
+120y,fw8,u,
+d2t,28d,u,
+ase,5qu,m,Grande Mosquée de Toubaboukani
+8oi,caf,u,
+7i5,eu3,u,
+6mj,g3p,m,Mosquée d'Ambidedi Poste
+6qt,itv,u,Ambidedi Rive Droite
+37a,usr,m,
+zuz,vzi,u,
+kul,3my,u,

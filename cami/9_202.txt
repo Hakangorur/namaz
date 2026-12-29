@@ -1,0 +1,144 @@
+hcs,9y0,u,
+umk,23l,m,Masjid Ismailiah Kg Pulau Mentimun
+cju,80r,u,
+7au,5sv,s,Surau Al-Falah
+8g3,7ij,s,Surau Al-Taufiqiah
+o83,67o,m,Masjid Al-Ghufraniah
+9zd,bfz,s,Surau Nurulhuda
+81a,74d,m,Masjid Muhibudin Shah
+77g,683,m,Masjid Panglima Kinta
+czl,c4b,m,Masjid Jamek Tanjong Rambutan
+bwp,cc1,m,Masjid An-Nur
+bou,cdv,s,Surau Al-Falah
+p9s,7bt,u,
+1an,vup,s,Surau Ladang Teh Sungai Palas
+5ai,vmw,m,Masjid Kampung Raja
+7px,5z5,m,Masjid India Muslim Ipoh||Indian Muslim Mosque Ipoh
+c98,dh3,u,
+33y,61g,s,Surau Al-Ikhtisom
+2w0,8ed,s,Surau Seri Palma
+2mt,6nb,m,Masjid Al-Hidayah
+8vn,4hy,m,Masjid Jamek Taman Kledang Jaya
+6oy,466,m,Masjid Al Ansor Buntong
+hom,a1y,s,Surau Al-Ikhlasiah
+h7d,96h,u,
+1br,9ld,m,Masjid Saidina Umar Al-Khattab
+cff,b9b,u,
+als,bmf,u,
+8mh,b3l,u,
+f2a,6n7,u,
+3cj,83g,s,Surau Ulul Albab
+85p,83n,u,
+8vf,aka,u,
+97i,7jj,m,
+515,9xg,s,Surau Al-Ehsan
+12c6,asv,m,Masjid Kampung Bawong
+ov6,598,m,Masjid India Muslim Sg Siput (U)
+yzt,am5,m,Masjid Al-Falahiah Perlop 2, Lasah
+wi9,52u,m,Masjid Felda Lasah
+8,bs4,s,Surau
+grm,9bu,u,
+he7,ael,m,Masjid At-Taiyibbin
+e1w,6ck,s,Surau Rafeah
+2o7,3it,u,
+9zg,8qb,s,Surau Taman Anda
+d5h,6lo,m,Masjid Al-Ansar
+6xo,5yc,m,Masjid Paloh
+p5e,44m,s,Surau Al-Bukhari
+cah,5w8,m,Masjid Muhammad Al-Fateh||Muhammad Al-Fateh Mosque
+7ez,5um,m,Masjid Sultan Idris Shah Ke II||Sultan Idris Shah II Mosque
+c2e,b2k,u,
+5s8,al6,s,Surau Al-Ihsaniah
+5cx,axq,m,Masjid Abdul Rahman Auf
+5ek,af7,s,Surau Al-Falah
+6dt,b0c,s,Surau An Nur
+67j,akw,s,Surau Al-Ikhlas
+5t8,a88,m,Masjid Solatiah
+5rn,9w5,s,Surau Al-Amin
+5i2,9ns,m,Masjid Sultan Yussuf
+53t,97j,u,
+dfh,125s,u,
+7g0,8z0,m,
+63u,acj,s,Surau Al-Hidayah
+6br,a3r,m,Masjid Al-Huda
+5xn,997,s,Surau Al-Ansar
+60u,8sd,m,Masjid Jamek Iskandar Shah
+6aw,97d,u,Madrasah Al-Mujahideen
+69s,9q5,s,Surau Syed Muhammad Jamalullail
+azu,8rn,m,Masjid As-Syarifah||As-Syarifah Mosque
+4sa,4iw,s,Surau Al-Amaniah
+384,46b,m,Masjid Al-Khairiah||Al-Khairiah Mosque
+75q,9y6,s,Surau Al-Tarbiyyah
+8yu,87d,m,Madrasah Al-Islamiah
+7sp,b15,s,Surau Al-Ansar
+8ce,b1t,m,Masjid Jamek Al-Amin
+ahl,4e9,s,Surau Ar-Rahim
+aq8,4yh,s,Surau Al-Abidin
+9ln,bxq,s,Surau
+6u1,9dz,s,Surau Wakaf
+6wj,9ss,m,Masjid Sultan Azlan Shah||Sultan Azlan Shah Mosque
+9bu,4vg,m,Masjid Ar-Rahman
+66s,8qf,u,
+1f0,ahw,m,Masjid Ahmadiah
+2pv,5bp,m,Masjid Ibnu Salam
+9k7,9q9,m,Masjid Al-Ijtimaa'iah
+79h,5v4,m,Masjid Pakistani Ipoh
+5dw,81s,u,
+5ja,8fj,m,Masjid Jamek Kampung Melayu Sungai Rapat
+5pu,7xy,s,Surau Rahmaniah
+48j,8kv,s,Surau Al-Falah
+6u8,9rf,u,PUSAT ISLAM
+5yb,76c,s,Surau An Nur
+9j1,8hk,m,
+fq4,6y1,s,Surau As-Syakirin
+fbj,6g5,m,Masjid Ar-Rahmaniah
+dep,74v,m,Masjid Al-Amaniyyah
+c41,7if,m,Masjid Al-Amaniyyah At-Taiyibah
+bn1,76n,s,Surau Ar-Ridzuaniah
+o07,ajg,m,Masjid Al-Falahiah
+du1,6c8,u,
+du8,6cz,m,
+dua,6dd,m,
+g4f,79c,s,Surau Al-Falah
+cx4,6u8,s,Surau Nur Ar Rahman
+cnz,7an,s,Surau Al-Hidayah
+9ws,3g7,s,Surau At-Taqwa
+bja,8a0,m,Masjid Muhamadiah||Chinese Mosque
+xtm,7wa,u,
+eaj,7nt,m,
+csv,9e2,u,
+f34,6qq,m,
+2m1,am4,s,Surau Kampong Tanjong
+283,7zj,m,Masjid Teluk Memali Seri Bougainvillea
+r3n,ecm,s,Surau Jalong Tinggi
+52u,847,u,Madrasatun Najah
+cjs,5ei,s,Surau Nurul Islamiah
+caa,59d,u,
+dhm,48c,u,
+2ch,6i4,s,Surau Pinji Mewah
+dn3,8v5,u,
+e69,9t2,u,
+81e,74k,m,
+929,6cl,m,Masjid Al-Aulia
+491,62i,m,Masjid Al-Furqan
+7gw,xf5,m,Masjid Lojing
+8y4,5bv,u,
+8ki,4x9,u,
+a38,5e9,m,Masjid As-Saddah
+aik,601,u,
+44j,7g0,u,
+39f,9hw,m,Masjid Jamil Al-Kholidi
+2ur,9te,u,
+an3,9a7,m,Masjid Asy-Syakirin
+26k,9gg,s,Surau An Nur
+2jz,9h9,s,Surau Al-Islamiah
+c9h,dh1,m,
+bzs,d3h,s,Surau
+bs3,cm6,s,Surau
+fpr,84r,s,Surau Diri Jumaat Nur Ain
+1wj,a0z,u,
+h7e,96h,u,
+bh8,56n,m,Masjid Al-Muttaqin
+qh8,p9y,u,Madrasah Darul Salam
+596,5jv,m,
+4tc,50n,m,Masjid Jamek Al-Dinniah

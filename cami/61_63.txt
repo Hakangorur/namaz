@@ -1,0 +1,87 @@
+hc7,mwk,u,
+fsg,4al,m,مسجد أبو غياتي
+rkv,2jj,m,مسجد السيد باشا أبو علي (مسجد الأوقاف)
+6ra,g0,u,
+2ib,di9,m,مسجد النصر||Masjed Alnasr
+xfu,2fi,u,
+ycj,1zx,u,
+12ak,4dm,u,
+rfz,2w,u,
+yih,2al,u,
+xzx,29l,u,
+xwg,2c6,u,
+lq0,ek8,m,مسجد البساينة
+lta,epf,m,مسجد عبدالمقصود
+luk,erw,m,المسجد الشرقي
+lx4,elr,m,مسجد العيايدة
+8zu,43m,m,المسجد الكبير
+a8k,xss,u,
+3o2,43e,m,مسجد الرحمن الرحيم||Al Rahman Al Rahim Mosque
+fjj,ad2,m,مسجد عزبة الاعصر
+2o8,dox,m,مسجد أبو العلا حسان
+6r6,fy,u,
+d1z,860,m,
+e3t,9c9,m,
+d1y,6n4,m,
+ehw,9nn,u,
+et5,9kd,m,
+ekb,9tm,m,
+fwu,a43,m,
+hls,d0j,m,Al-Rahman
+hii,cxz,m,Masjid al Nasr
+eu5,709,m,Al-Rahman
+eyj,70e,u,
+hhk,czu,m,مسجد المحطة
+cn8,6jf,u,
+ez0,74t,u,
+f32,6un,m,Masjid al fath
+ewn,792,m,
+hr4,d3b,u,Mahad al dini
+hqf,cyu,u,
+de9,6un,u,
+ewn,792,m,Mosque As Salam|مسجد السلام
+ewt,78t,m,Mosque As Salam|مسجد السلام
+eyn,70g,m,
+10r4,p3u,u,
+yhg,lj0,u,
+10jh,sun,m,مسجد الرحمن الرحيم||Masjed Al Rahman Al Raheem
+hd2,dc0,u,
+yaj,2da,u,
+xyj,v0,u,
+rx9,9vb,u,
+orj,akk,u,
+p84,bmj,u,
+ndo,ai6,u,
+nft,aob,u,
+pi4,agc,u,
+qza,a1m,u,
+s10,b6r,u,
+rui,a1r,u,
+s9e,b87,u,
+tm8,b8m,u,
+v6j,e6j,u,
+x4j,f4q,u,
+wmk,gh5,u,
+r09,b3x,u,
+puy,b9g,u,
+pyv,bas,u,
+r1b,dqx,u,
+u5x,h9w,u,
+uh8,hrg,u,
+uor,hib,u,
+srx,ebc,u,
+nzc,2qc,m,مسجد الرحمن|مسجد الرحمان
+ns8,9gp,u,
+oja,917,u,
+ogk,91k,u,
+p20,9f8,u,
+qpe,8nd,u,
+r0g,6ys,u,
+t92,9g6,u,
+uvh,bg1,u,
+uz3,dkp,u,
+11cm,fq6,u,
+n11,2hu,u,
+n4v,2eg,u,
+niw,2at,u,
+d70,1tr,m,

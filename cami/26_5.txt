@@ -1,0 +1,258 @@
+e2b,gqk,m,Mosquée Dareslam
+fgv,g5k,m,Grande Mosquee Dar Es Salam
+ev8,iq,m,Mosquee
+4vd,1x4,m,Mosquee
+9m8,f9b,u,Madjid Mohamed
+chh,227,m,Mosquee
+gxy,hn9,m,Mosquee
+dns,123,u,Koira Tegui Jingarey
+dsi,p9p,u,Daba Banda Guingara
+g7d,pd0,m,Mosquee
+d8w,vkb,m,Mosquee
+efn,t7v,m,Mosquee Principale
+du2,p7m,u,Gorora Guingarey
+g6f,p94,m,Mosquee
+frx,xwk,u,Jingarey Kalla Pathé
+dgf,boq,m,Mosquee
+b1a,ij4,m,Mosquee
+d4v,v9t,m,Mosquee de Labi Tounga
+9f0,r29,m,Mosquee
+bao,ps1,m,Mosquee
+fo6,fxp,m,Mosquee
+cku,1vc,u,Kobodey Jingarey
+aw4,qtr,m,Mosquee
+g43,lqj,m,Mosquee
+h59,vqx,u,Louloudje Juingara
+j31,kbr,m,Mosquee
+ck3,q1h,m,Mosquee Ballarey
+d6u,s7z,m,Mosquee
+hlr,ehu,u,Makaranta
+hfq,um9,m,Petite Mosquee
+99h,f9d,m,Grand Mosquee Windiberi
+fhj,vq4,m,Grande Mosquee
+eqz,t7w,m,Mosquee Gawo Taweye
+4ft,co4,u,Gakoy Jingarey
+dmu,pao,m,Mosquee
+b9k,tbj,m,Mosquee de Boulel Gaouri Issaka Koira
+fbe,s7o,m,Mosquee Louga
+g1x,p64,m,Mosquee
+iqr,k6u,m,Mosquee
+cvl,u8l,m,Mosquee
+bae,ica,m,Mosquee
+fmd,sr7,u,Jangarey Dolli
+f2u,k9l,m,Mosquee
+c3m,pwe,m,Masjid Hayul Kaim
+h2c,m2h,m,Mosquee
+9gh,fce,m,Mosquee Koiratagui
+ivy,kn1,m,Mosquee
+4xe,1w2,m,Mosquee
+aur,idu,u,Guinguiray
+fed,cys,m,Mosquee
+esg,dq,m,Mosquee Gobirko
+3n8,347,m,Mosquee
+9d6,fd9,m,Grand Mosquee Koiratagui
+cbh,sfw,m,Mosquee Koira Tegui
+cr6,1tr,m,Mosquee Principale
+9dq,o72,m,Mosquee
+e86,p7i,m,Mosquee
+cdl,rpy,m,Mosquee Barbe Gourouberi
+d7f,vqw,m,Mosquee Koyinza Kaina
+4uj,93s,u,Kiri Kambe Guingara
+fzd,p86,m,Mosquee
+ebw,uqa,m,Mosquee Principale
+9pb,hma,m,Mosquee de Diawando Ganga
+g5q,vxg,u,Jangarey Daney
+4xv,974,m,Mosquee
+ayr,pf8,m,Mosquee
+fpw,unl,u,Illo Kourey
+cb4,1is,m,Mosquee
+bau,qga,m,Mosquee
+gjz,l1o,m,Mosquee
+hay,vlh,u,Kindo Baba Fari Djingarey
+99v,av,m,Mosquee
+ivw,kbw,m,Mosquee
+gmn,t2d,m,Mosquee de Vendredi
+3k5,djb,m,Mosquee
+gu7,lx5,m,Mosquee
+hpm,epd,m,Mosquee
+4zx,1rl,m,Mosquee
+98y,rva,m,Mosquee
+co8,215,m,Mosquee
+def,b2c,m,Mosquee
+5ra,gxo,m,Mosquee
+dsx,oz2,m,Mosquee
+gc9,pa8,m,Mosquee
+ezu,s4k,m,Mosquee Bello
+g21,p7s,m,Mosquee
+ftd,xpn,m,Mosquee Koiratagui
+dcv,bu0,m,Mosquee
+av4,irn,m,Mosquee
+fu0,rox,m,Mosquee
+9tx,r4l,m,Mosquee
+ca0,p5i,m,Mosquee Ali
+e7n,gpb,m,Mosquee de Sekou
+cmi,1mv,m,Mosquee
+bi3,ojw,m,Mosquee
+aq9,inq,m,Mosquee Diawando
+fxk,uq0,m,Mosquee de Vendredi
+dsc,14b,m,Mosquee Koirazeno
+ce0,q7t,u,Bellare Jangarey
+3qd,2so,m,Mosquee
+e12,sk4,m,Mosquee Idi
+cph,1pd,m,Mosquee
+gt3,t1t,m,Mosquee Ousseini
+hat,ugl,m,Grande Mosquee
+dzv,p3t,u,Kabeyse Guingara
+b1i,sap,m,Mosquee de Bagawamou
+dse,vzq,u,Kohinza Jingarey
+eln,t86,m,Mosquee
+4vw,94k,m,Mosquee de Vendredi
+dxn,p1p,m,Mosquee
+bfe,tg4,m,Mosquee de Boulel Gaouri Modibo
+5lw,gu3,m,Mosquee
+ipn,kdk,m,Mosquee
+ciz,tv4,m,Mosquee Zawa
+bfu,uib,m,Mosquee Boulel Gaouri Zarma
+fbt,rip,m,Mosquee Hainikoye
+j18,k79,m,Mosquee
+c49,pan,m,Mosquee
+gmd,lg5,m,Mosquee
+dpd,tvj,m,Mosquee de Djassarey
+iw2,k60,m,Grande Mosquee
+fjg,qoj,m,Mosquee
+94y,fdh,m,Grande Mosquee
+bsl,ged,m,Mosquee
+hqs,emn,m,Mosquee de Zango
+6iv,ur0,u,
+6mv,uct,u,
+9pf,m2f,u,
+9su,lz2,u,
+dty,h0e,m,Mosquee
+6o9,ufa,u,
+6ah,vie,u,
+66l,xbb,u,
+7tm,r7o,u,
+lb6,b7p,u,
+vv6,jqd,u,
+mwq,l9l,u,
+ftf,fz1,m,Mosquee
+6bj,vp7,m,||Mosque
+ftf,fyz,m,
+ckv,1vd,m,
+cpf,1pc,m,
+dcv,btz,m,
+dge,boq,m,
+hpn,epe,m,
+hqs,emn,m,
+esh,dr,m,
+gxy,hn8,m,
+cb3,1ir,m,
+4xv,974,m,
+4vw,94m,m,
+94y,fdi,m,
+9d6,fd9,m,
+3k5,djb,m,
+d4u,v9t,m,
+99g,f9e,m,
+mju,zal,m,mosquée de kiota
+dsc,14a,m,
+5lx,gu3,m,
+dsi,p9p,m,
+du2,p7m,m,
+dsx,oz1,m,
+9gg,fcf,m,
+dt0,p9j,m,
+9pb,hma,m,
+f2u,k9k,m,
+h2c,m2h,m,
+gjy,l1o,m,
+fee,cys,m,
+gmd,lg5,m,
+ipn,kdl,m,
+ivw,kbw,m,
+5ra,gxo,m,
+bau,qgb,m,
+j17,k79,m,
+9su,lz2,m,
+c48,pam,m,
+fje,qoi,m,
+fhj,vq3,m,
+b9k,tbj,m,
+ezu,s4k,m,
+ca0,p5i,m,
+e13,sk5,m,
+ev8,iq,m,
+h59,vqx,m,
+hfq,um9,m,
+9ex,r2a,m,
+bi3,ojw,m,
+c3m,pwd,m,
+ce0,q7u,m,
+ck3,q1h,m,
+9dp,o72,m,
+has,ugl,m,
+e7n,gpa,m,
+dtx,h0f,m,
+bfu,uib,m,
+ciy,tv4,m,
+dse,vzq,m,
+gmn,t2d,m,
+gt3,t1s,m,
+fbe,s7o,m,
+fty,rox,m,
+fbs,riq,m,
+g1w,p64,m,
+g21,p7r,m,
+g7e,pd0,m,
+g6f,p94,m,
+j31,kbr,m,
+g43,lqj,m,
+fmg,sr7,m,
+iw3,k60,m,
+bsk,gee,m,
+ayp,pf7,m,
+cvk,u8j,m,
+er0,t7x,m,
+elm,t85,m,
+efm,t7v,m,
+fpw,unm,m,
+fxk,uq2,m,
+4uk,93t,m,
+d6u,s7z,m,
+d8w,vkc,m,
+d7f,vqx,m,
+bfe,tg4,m,
+cbg,sfw,m,
+av0,irg,m,
+av4,irp,m,
+aq8,inq,m,
+aur,idu,m,
+4zy,1rk,m,
+iqr,k6t,m,
+e2b,gqk,m,
+9tw,r4k,m,
+9m8,f9b,m,
+99u,av,m,
+aw4,qtr,m,
+3qd,2sn,m,
+3mv,33y,m,
+3n9,347,m,
+fte,xpn,m,
+fo5,fxp,m,
+hay,vlh,m,
+98x,rva,m,
+dzv,p3t,m,
+bao,ps1,m,
+4vd,1x6,m,
+4xe,1w2,m,
+e87,p7j,m,
+frx,xwj,m,
+dxn,p1p,m,
+4fs,co3,m,
+def,b2b,m,
+g5r,vxh,m,
+b1b,ij6,m,
+jxb,qeq,m,Mosquée de Harikanassou
+dns,122,m,
+chg,22a,m,
+cmh,1mv,m,

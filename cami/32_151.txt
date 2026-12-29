@@ -1,0 +1,11 @@
+12di,cr5,m,Jamia Masjid
+113n,pg6,m,Jamia Masjid
+10c8,f7k,m,Jamiya Masjid
+slc,457,m,Jamiya Masjid
+q78,ajo,m,Madina Masjid
+q43,aod,m,Jamia Masjid
+ecm,f6q,m,Makkah Masjid
+4r5,xyw,m,Noorulhuda Masjid
+4du,z5n,m,Bilal Masjid
+4do,yoh,m,Madina Masjid
+4bw,ywt,m,Jamiya Masjid

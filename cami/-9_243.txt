@@ -1,0 +1,71 @@
+qb7,wcx,u,
+mmh,rbh,u,
+9d7,557,m,mesjid kecil popalia
+s13,vf6,u,
+f56,wyi,u,
+ddn,x7r,u,
+nto,xcv,u,
+nly,xns,u,
+ox6,aow,u,
+w4w,asr,m,Masjid Babut Taaqwa|مسجد باب التقوى
+pbx,c91,m,Masjid Nurul Taqwa|مسجد نور التقوى
+xq7,8hj,m,Masjid Babul Gaffar|مسجد باب الغفار
+xzy,72s,m,Masjid Agung Kolaka
+y8w,7t9,m,Masjid Hidyatullah|مسجد هداية الله
+fa7,wdh,u,
+cbp,q7d,m,
+2bf,ld9,m,
+npj,7m3,m,
+ypo,71y,m,Masjid An - Nur Kolaka
+x4w,96n,m,
+p00,9kn,m,
+orj,8nr,m,Masjid Tajjudin|مسجد تاج الدين
+yv1,6kj,m,
+92f,3yk,m,mesjid raya popalia
+wcy,alg,m,
+weq,akn,m,
+wnl,aqo,m,
+wn7,ahh,m,
+wo8,9zk,m,
+z3w,60f,m,
+yl5,6u3,m,
+yl3,6ub,m,
+yle,6u3,m,
+yll,6u4,m,
+ylt,6u5,m,
+yln,6uf,m,
+yld,6ud,m,
+ykm,6v7,m,
+ykt,6uz,m,
+yks,6uo,m,
+ykl,6uz,m,
+yla,6ux,m,Masjid Baiturrahim
+y0j,746,m,
+xye,73f,m,
+y66,78r,m,
+y68,78b,m,
+yfp,744,m,Masjid Besar At-Taqwa
+z3k,6yc,m,
+z3s,6xq,m,
+yxz,7ft,m,
+yn6,7dt,m,
+zvw,4hi,m,
+12h1,4co,m,
+zjw,5b8,m,
+uh2,d32,m,
+up6,ca7,m,
+uvk,ci3,m,
+v4c,c8b,m,
+u3u,doo,m,
+t9l,djq,m,
+tcj,dx0,m,
+t27,dcm,m,
+tr2,cpi,m,
+9jv,1lr,m,mesjid raya anaiwoi
+9sf,1tm,m,mesjid hijau
+556,1n6,m,
+637,1ig,m,Masjid Al Qiamah|مسجد القيامة
+7b8,1sm,u,
+fgc,v5y,u,
+ggl,vzi,u,
+llt,vaa,u,

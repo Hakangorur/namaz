@@ -1,0 +1,5 @@
+e9e,d7g,m,Mosquée de Koki|مسجد كوكي
+i8m,ej9,m,Mosquée Haima مسجد حليمة الجامع|مسجد حليمة الجامع|Haima mosque
+p1c,5b6,u,
+f0l,1aq,m,Mosquée Kerfi مسجد كرفي|مسجد كرفي
+1e2,18y,m,Mosquée de Mobidougou مسجد موبيدوغو|مسجد موبيدوغو

@@ -1,0 +1,34 @@
+g90,1sn,u,
+4rf,3c7,m,Mosquée Émir Abdelkader
+4vy,2w0,m,Mosquée Imam Malik
+isj,b00,u,
+629,1hw,m,مسجد القدس Mosquée El-Kuds|مسجد القدس
+6df,1h9,m,El Fath|مسجد الفتح
+qw3,s1g,m,Mosquée Okba Ibn Nafaâ
+r2a,s8v,m,Vieille mosquée
+qz8,rd0,u,
+5q4,22v,m,مسجد عمر ابن الخطاب||Masdjid Omar ibn elkhatab
+6r4,2ur,m,|مسجد انس ابن مالك
+5cs,2fg,m,المسجد الجديد
+5fp,2a6,m,المسجد العتيق
+5m0,26l,m,مسجد عثمان بن عفان
+5np,21c,m,مسجد أبوبكر الصديق
+5b0,1vl,m,مسجد عائشة أم المؤمنين
+5lr,1qw,u,المدرسة القرآنية سي لخضر بيض القول
+6bp,1yy,m,مسجد النور
+64z,2h4,m,مسجد خالد بن الوليد
+84t,xe,u,
+64v,2gu,u,
+5mb,26d,u,
+5fs,2a0,u,
+11hk,rc,u,
+c0v,iwq,u,
+6br,1z2,m,مسجد النور
+4l2,x49,m,
+5st,1qp,m,مسجد عبدالله ابن عمر
+5q5,22w,m,
+50w,2ni,m,مسجد زيد ابن ثابت
+5au,1vj,m,
+5cr,2fd,m,مسجد سي المكي -الجديد-
+59t,2y9,m,
+r57,rtq,m,Mosquée Abbas Ibn Abdel Mouttalib

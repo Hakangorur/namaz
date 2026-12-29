@@ -1,0 +1,69 @@
+51z,eua,m,Masjid Al-Hidayah
+2iy,12gs,u,
+8ib,ywq,m,Masjid Al.Allaq Kpungmelayu
+9fv,11hg,m,Masjid Al.Mahrup Pal Tujuh
+9cb,1182,m,Masjid Mifftahul Jannah
+9pe,10l9,m,Masjid Nurul Al.Karanganyarpal Delapan
+ciw,ypd,m,Masjid Al.farhan Babakanbaru
+c6m,yff,m,Masjid Al.Syuhada Babakanbaru
+amg,zln,m,Masjid Al.Azhar.PAL Sembilan
+4wq,11nz,s,Mushola Arronna Sukari
+4wm,1115,m,Masjid Nurul Iman Sukari
+5lt,10jb,s,Mushola Al.Imron Sukari
+5sf,zqu,m,Masjid Taqwa Pagergunung
+3c6,y39,m,Masjid Al.Qudus Tebat pulau
+47j,xiq,m,Masjid Al.Qudus Tebat pulau
+4tu,xvp,m,Masjid Nurul Illahi Airpikat
+535,xxy,m,Masjid Aswatun Hasanah Airpikat
+5wd,y2q,m,Masjid Al.Annur AirpikAt.
+6jl,xne,m,Masjid Nurul Iman Barumanis
+6nn,xum,m,Masjid Nurul Iman Barumanis
+7at,xsz,m,Masjid Nurul Isl Airmundu
+81w,www,m,Masjid Ah'lulloh Sajad
+81z,ykt,m,Masjid Darul Ulum Sajad
+85o,ytl,s,Mushola Al.in Kampungmelayu
+8ed,yka,m,Masjid Al.Ikhlas Sentralbaru
+8ey,yno,m,Masjid Al.Muhin Sentralbaru
+8w6,zuk,m,Masjid Al.Hidayah Purwodadi
+954,105r,m,Masjid Al.Fallah Selat Sudiarjo
+9ce,10fp,m,Masjid Baitul Rohman Karanganyar
+l,11fb,m,Masjid Taqwa
+nl,12kp,m,Masjid Nurul Isl Lubukubar
+2iv,12h7,m,Masjid Al.Mutmainnah Dusunsawah
+3oh,12jl,m,Masjid Hikmah Baitul AkbarLubukkembang
+rll,kmf,m,Masjid Mujahidin
+rwc,kfp,m,Masjid Muhajirin
+u23,f6a,m,Ar-Rahmah
+t5b,fgs,m,Al-Istiqomah
+rqp,ib9,m,Al Amin
+rgw,h4u,m,Nurul Falah
+rqm,gxj,m,Nurul Iman
+k3f,rtf,m,Nurul Iman
+lqu,pbz,m,Baiturrahman
+mvv,o35,m,Al-Muttaqin
+n2w,nso,m,Al-Hidayah
+ylv,f2w,m,Masjid Syuhada
+oc5,mum,m,Masjid Al Jihad
+q3f,l9v,m,Masjid Arrahmah
+s8m,ix6,m,Masjid Al-Istiqomah
+qkl,e18,m,Masjid Agung Sultan Abdullah
+pr6,dhp,m,
+p9t,da7,m,Masjid Al-Ikhlas
+ayp,2jj,m,Masjid Nurul Iman
+ci4,4e2,m,Masjid Al-Mujahiddin
+cc0,4il,m,Masjid Al-Huda
+a0p,doy,m,Masjid Al-Hidayah
+fu1,w6o,m,
+9z5,10ap,m,Masjid Al.Istiqomah Karanganyarpal Delapan
+95t,xyy,m,Masjid Iba'adallah Sumberrejo
+awn,zb4,m,Masjid Al.Mutaqin Bangunjaya
+a8r,xxz,m,Masjid Al.Huda Desa Airbening
+bm4,yuh,m,Masjid Al.Barqah Bangunjaya
+bgh,yg3,m,Masjid Al.Thoibin Desa Airbening
+3lt,b2u,u,Gunung Selan
+55r,8zn,u,
+tbv,few,u,
+839,x3o,s,Mushola Sajad
+9pd,xk2,m,Masjid Nurul ImAn.Sumberrejo
+4b,126o,u,
+9fy,11h8,u,

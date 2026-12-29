@@ -1,0 +1,49 @@
+li,lve,u,
+2ak,48r,s,Surau Kampung Temehel
+2ld,qfg,u,
+5j,nzp,u,
+ri,4p3,s,Surau An Nur Kampung Melayu Jalan Lama
+q3,52l,s,Surau Taman Rakyat JPN
+131,5w3,s,Surau Al-Amin Taman Kota
+1ir,5bh,s,Surau Taman Sri Aman
+9t,5au,s,Surau Salasmasakin
+mr,4c4,u,
+mhc,ad2,s,Surau Rakyat Bekok
+105n,3v5,s,Surau
+ydf,31m,m,Masjid Jamek An-Nur
+j5w,329,m,
+2uy,oz5,u,
+2hw,p4b,m,Masjid India
+xq,4f1,m,Masjid Tunku Laksamana Abdul Jalil
+3sw,oc4,u,
+2ag,oae,u,
+2nn,ohy,s,Surau Bandar Jalan Omar
+8r,3kc,u,
+42v,qpg,s,Surau Al-Hadi (STABK)
+3v7,pl2,s,Surau Jumaat Kampung Paya
+4uv,q50,m,Masjid Jamek Kampung Tengah
+lj1,8v4,s,Surau
+2i1,p4j,m,
+1iy,m3i,m,
+7fs,u2a,m,
+85e,v8y,s,Surau
+3e1,pen,m,
+3ea,pej,u,
+3d5,p4i,s,Surau
+3d3,p3y,u,
+15q,mzd,m,
+15a,mzj,s,Surau
+1cs,nnu,s,Surau
+3ui,qdu,m,
+3l4,riy,s,Surau
+4d8,r3r,m,
+4d2,r3k,u,
+4cf,qts,s,Surau
+171,lfu,m,
+o8,p4p,s,Surau Taman Kluang Indah
+mwb,9s7,m,Masjid Jamek Bekok
+2yy,orc,m,Surau Al-Ghaffur mosque
+29j,p87,u,
+o2,nyy,m,Mosque Taman Delima
+10km,42e,m,Masjid Jamek
+tfn,1g2,m,Masjid Labis

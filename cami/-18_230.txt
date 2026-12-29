@@ -1,0 +1,56 @@
+zts,vhm,u,
+ztl,vn7,u,
+oh4,jm9,s,Musholla Fastabiqul Khoirot
+oio,11nr,m,Masjid Al Imron
+o5o,gkx,s,Mushola UT Denpasar
+s2e,elw,m,Masjid Al-Furqon
+m3s,foi,m,Masjid Al-Amin Prajarakcaka
+pp0,ewh,u,
+k11,csk,m,Masjid Al Ikhlas Bandara Ngurah Rai
+poy,gy2,m,Masjid Agung Sudirman
+qcm,hlv,s,Musholla Nurussalam
+o14,h1l,m,Masjid Sadar
+10h4,kxr,u,
+u2j,jjc,u,
+pp5,gxz,m,Masjid Agung Sudirman
+k7e,djm,m,
+r5l,b81,m,Masjid Al Hasanah
+ztr,vhl,u,
+ztk,vn7,u,
+po2,hpn,u,
+p2f,k42,m,Masjid Al Ihsaan - Sanur|مسجد الإحسان
+riv,l57,m,Masjid Chandra Asri
+kyv,dyv,m,Masjid Raya Istiqomah||Istiqomah Grand Mosque
+qd0,gh2,m,Masjid Raya Ukhuwwah||Ukhuwwah Main Mosque
+ptp,gqh,m,Masjid al-Falaq
+pyq,h3q,u,
+r39,hfr,m,Masjid Polda Bali
+p53,glq,u,An Nur
+pew,gux,m,Masjid al-Furqon
+qcs,h74,s,Musholla At-Taqwa
+jpt,dzi,m,Masjid Agung Asasuttaqwa
+jqy,dqi,m,Masjid Nurul Huda
+fej,ggs,m,Masjid Agung Ibnu Batutah
+q7f,f3c,m,Masjid Baitul Makmur
+q9w,ffz,m,Masjid Al-Ikhlas
+rd3,jap,m,Masjid Al-Hikmah
+s5g,jwo,u,
+p5u,h4y,s,Musholla Mandala Darussalam
+z9f,p2r,m,Masjid Al-Ala
+k75,d28,m,Masjid Minhajul Athfal||Minhajul Athfal Mosque
+giz,eja,u,MASJID TAMAN GRIYA
+j1o,guw,m,Masjid Jami' Mujahidin
+q32,e32,s,Musholla Syuhada
+r59,b87,m,
+r5p,b88,m,Masjid Al Hasanah Canggu Permai
+s2e,elw,m,Masjid al-Furqon
+l6c,i54,m,Masjid As-Syuhada
+fg8,dvd,s,Musholla Jannatu Aden Jimbaran
+f3l,cta,s,Musholla Umar Bin Khattab
+dz1,auw,m,Masjid Agung Palapa
+mb9,hgz,u,
+isf,d2q,m,Masjid Al-Huda
+o17,h1n,m,Masjid Sadar
+tl7,ea5,s,Musholla Al-Hidayah
+oot,d0h,s,Mushola At Taqwa Kerobokan Kelod
+o3k,hfa,s,Musholla Baitul Mukminin BKDI Bali

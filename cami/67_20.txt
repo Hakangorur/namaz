@@ -1,0 +1,68 @@
+1ne,628,u,
+ch1,p65,u,
+qzj,8td,m,جامع الفردوس||Mosque
+v3v,7wv,m,Mosquée||Mosque
+11zm,53,m,Mosquée El Aouinet||Mosque
+tgv,6si,m,الجامع الكبير||Great Mosque
+jks,6t9,m,Mosquée Limawa||Mosque
+c5k,172,m,Mosquée Essalem||Mosque
+cwu,17b,m,مسجد الطوبة
+dot,1a5,m,Mosquée El Ghofrane||Mosque
+931,mdu,m,
+sh0,725,m,مسجد ابو لبابة الأنصاري
+tz8,7dz,m,الجامع الكبير جارة
+frx,kfi,u,
+9c4,m2q,m,
+r94,7fv,u,
+8vj,mpq,m,جامع الفلاح
+9kc,lr5,m,جامع الفلاح
+cjh,17i,m,Mosquée Bilel||Mosque
+d17,r7e,m,
+y3t,5vp,u,
+xur,4zt,m,
+xo9,5gi,m,
+y1b,501,m,
+sf8,8p7,m,مسجد الغفران
+rs1,8ol,m,مسجد حي بن خلدوم
+sdk,9pj,m,مسجد الهدى
+qvr,8b0,m,مسجد المنارة
+tww,6zh,u,
+tp9,6vn,u,
+rqq,8z1,u,
+tok,87k,u,
+s09,87u,u,
+rli,7ux,m,مسجد زريق||Masjid Zrig
+cts,qx2,m,Mosque Essalam - Zarat
+3qt,122t,u,
+agj,qby,m,
+si5,57p,m,الجامع الكبير شنني
+ned,2iq,u,
+txz,831,u,
+rzi,7e2,u,
+s77,64h,u,
+tbf,739,u,
+86t,4zt,m,Mosquée Laffam||Mosque
+tk,b1h,u,
+tgn,6sm,u,
+nly,5e4,m,مسجد المدو
+trp,7v6,u,
+qfy,962,m,الجامع الكبير تبلبو||Great Mosque
+uoa,6bi,u,
+v8x,4rf,u,
+5xc,kzt,u,
+sls,7qt,u,
+s4h,5vb,u,
+107,v6d,u,
+3mc,79a,m,مسجد بني زلطن
+5ga,dsq,u,
+11v,gyc,u,
+2zh,kk4,u,
+4n0,k5h,u,
+d5l,hmj,u,
+ik7,cig,u,
+d9f,rbq,m,
+qvx,786,u,
+tx0,5km,m,Mosquée Al baraka||Mosque
+y1c,5ip,u,
+see,708,u,
+cx,116j,u,

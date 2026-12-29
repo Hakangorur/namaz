@@ -1,0 +1,9 @@
+vnf,12j9,m,Masjid At Taqwa
+z73,1089,u,
+z72,z86,m,Masjid Al Falah
+ydk,yyg,m,Masjid Baitul Mustajab
+y97,xl9,m,Masjid Nurul Islam
+yey,v95,m,Masjid Al Iklhas
+1055,t9z,m,Masjid Nurul Huda
+10bt,10z3,m,Masjid Nurul Hikmah
+zu4,1011,m,Masjid Nurul Huda

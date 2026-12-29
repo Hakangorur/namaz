@@ -1,0 +1,39 @@
+wss,1193,u,DITIB Türkisch-Islamische Gemeinde
+1251,jw8,u,
+jf5,8y9,u,
+6t,10eo,m,Ulu Camii
+w9i,11pq,m,Groß-Gerau Camii
+a8,10l3,u,Ümmet
+2u,soc,u,Dar'ul Erkam e.V.
+3r8,rai,m,Frankenthal Camii
+3j3,qsc,u,İGMG KGT Frankenthal
+2up,r3d,m,Merkez Cami
+9xj,s41,m,Al-Arkam-Moschee
+4vv,cvu,m,Grünstadt Camii
+4bq,5x9,m,Ayasofya Camii
+ccb,1cl,m,Kirchheimbolanden Camii
+1267,w8j,m,Moschee Arrahma
+124u,vcz,m,Fatih Camii - Mevlana Moschee -IGMG
+127u,vvb,m,Ümmet Camii
+1053,kos,u,Islamischer Kulturverein Mainz e.V.
+12j8,kae,m,IIS-Mainz Moschee
+11u2,rs0,u,Yanus Emre Camli
+1228,w7d,u,Gebetszentrum - Ahmadiyya Muslim Jamaat KdöR Rüsselsheim||Prayer Centre - Ahmadiyya Muslim Community Rüsselsheim
+3kp,qg7,m,Noor Moschee||Noor Mosque
+3v5,10gq,u,Verein zur Förderung der Integration und Bildung in Schönau
+plt,11fj,m,Aziz-Moschee||Baitul Aziz Mosque
+1161,4er,m,Fatih Sultan Moschee
+8mx,qhy,u,Alevitische Gemeinde Worms und Umgebung
+axn,rtj,m,IGMG Fatih-Moschee
+b50,sjp,m,Veysel-Karani-Moschee
+10sd,x1o,m,Ayasofya Cami
+10se,xah,m,Othman Ibn Affan Moschee
+11rs,plq,m,Bait ul-Ghafur Moschee||Bait ul-Ghafur Mosque
+w9a,11pz,m,
+pvw,1mp,u,Türkisch Islamischer Kultureller Verein
+r93,9ev,m,Sultan Ahmet Moschee
+105x,hwd,m,Barbaros-Moschee
+10aw,kjr,m,Bosnische Moschee
+b4t,skj,m,
+y4f,12e8,m,Bait-ul-Shakoor Moschee||Bait-ul-Shakoor Mosque
+j4i,8cg,m,Hicret-Moschee

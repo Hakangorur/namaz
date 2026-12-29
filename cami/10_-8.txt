@@ -1,0 +1,160 @@
+sza,504,m,Mosquée||Mosk
+pce,3te,m,Mosquée CIAD
+oap,4f9,u,An Nour
+nxp,48b,m,Mosquée du 05
+no1,462,u,
+nb7,43w,u,mosqée
+rl0,908,u,
+nic,2ht,u,
+n26,2fz,m,
+g2u,jtp,m,Mosquée Sylla
+fy0,kjx,m,Grande Mosquée de Grand-Bassam
+nq7,1te,u,Magic System
+ntq,2ll,u,
+nze,29q,u,
+nqf,4k8,m,Mosquée Sangaré
+fwu,khz,m,Mosquée Sénégalaise
+g8l,keu,m,Mosquée La Guidance
+nbe,3id,m,mosqué Sénégalaise
+gj6,ixv,u,
+g1h,k7y,u,
+g47,jh9,u,
+msg,29n,m,
+myk,1rs,m,Mosquée Marcory Sicogi
+x69,ey,m,Mosqué de Belleville
+n7m,2qr,m,Mosquée Rahman
+u6u,54m,m,
+mid,2ku,m,Grande mosquée de Koumassi
+lti,45u,m,Mosquée Tarnagda
+m7x,3ue,m,Mosquée TAKWA
+me6,3wt,m,Mosquée Rahman
+lrh,3yt,u,
+n0b,3gr,u,
+mo7,3ou,u,
+m0a,3sz,u,
+n3j,2fw,m,Mosquée Hamza
+ncz,2ef,u,
+nfb,2fc,m,Mosquée Rachide
+mz0,2hb,u,
+nip,2i3,u,
+nd8,2kp,u,
+mv6,3xk,u,
+n82,2jo,m,Mosquée Tour Sinine
+mzm,2k3,m,Mosquée de la Miséricorde de Koumassi Remblais
+myl,2k4,u,
+n8n,2tv,u,
+n8z,2tq,m,Mosquée Toure Nadjah
+njc,2m0,u,
+mr5,40w,u,
+mlg,3zm,u,
+lu9,3vc,u,
+mt4,3e5,u,
+mn3,37i,m,
+mra,30f,m,
+mq8,2vs,m,
+n3h,362,m,
+n0r,32k,m,
+n84,341,m,
+nar,33h,m,Mosquée Tawfike
+n7u,3bi,u,
+nbk,3ck,u,
+mzb,31k,m,
+mz6,359,u,Groupe Scolaire Baradji
+myc,352,m,Mosquée Zawia Baradji
+mpx,31a,m,
+mod,2zl,u,
+mp2,32q,m,
+mp8,39h,m,
+nbu,3b4,u,
+n60,32r,m,
+n79,30q,u,
+mu3,35d,m,Mosquéu NOUROULOUDHA
+mxy,335,u,
+na7,3dt,u,
+nhq,37s,m,Grande Mosquée
+ni4,35q,m,Mosquée Al Moudjahidinesl
+nem,363,m,Mosquée dAhl-Baldr
+ncc,39o,u,
+n9g,354,u,
+n8n,379,m,Mosquée El Hadj Seydou Sana
+n5v,35a,m,
+nfb,3fr,u,
+nkv,3ic,u,Zawya Rasrou Dine
+n1w,3dk,m,
+n1s,3d3,m,
+n6f,3ba,m,
+mho,3xo,u,
+n1f,2tx,u,
+n7r,2qa,m,Mosquée inchallah Allar
+mxj,2q4,m,Mosquée Remblais
+n8r,2lv,m,Mosquée Siaka Bamba
+ndk,2kk,m,Mosquée Aliizat
+mdf,34e,m,Mosquée Moussa Koné
+mfa,31i,m,
+m9m,38h,m,
+mn1,3eb,m,Mosquée Bilal
+mhj,3f1,u,
+mcs,398,u,
+m84,3a0,u,
+mjc,3dn,m,
+miz,3cd,u,
+mj2,3cd,u,
+mm6,3bn,u,
+mkl,3c8,u,
+may,3dr,u,
+m9w,3fb,u,
+mde,39x,u,
+g80,k5h,u,A.J.MCI
+swm,ta,m,Mosquée Inza Fofana
+m86,3af,u,
+vc5,19z,m,angre grande mosquée
+q17,1nm,m,Riviera Golf grande mosquée
+mfj,1if,m,Mosquée de Zone 4
+ng4,n7,m,Mosquée Libanaise de Marcory
+w8v,35,u,
+wq0,6l,u,
+vxl,1ag,m,Mosquée d'Angre Chateau
+t04,2wd,u,
+uvy,1ph,m,Mosquée Cheick
+ufn,127,u,
+u7p,69j,m,Mosquée Al-Bachir cité SIR
+xzn,1bs,u,
+jl2,4qh,u,Nouroul Anouar
+joq,6p,u,
+ts7,8pl,u,
+iw8,5v2,u,
+iys,6jm,u,
+r49,4fs,m,Mosquée Ar-Rahmane
+qou,4f1,m,Mosquée Principale d'Akouédo
+rm8,4uf,m,Mosquée Rahma Oumou Diakité
+rm8,4uf,m,Mosquée Rahma Oumou Diakité
+r8i,3xe,m,Mosquée de l'ancien camp akouedo
+o4i,2wh,u,
+r4f,1hp,m,Petite Mosquée Riviéra
+til,h1,m,
+nnp,yx,m,Grande Mosquée de Marcory
+nou,2yf,m,Grande Mosquée Sans-Fils
+n8h,23s,m,
+ssa,369,u,
+giw,k1t,u,
+n13,36z,u,
+nmv,d6,m,Complexe Culturel Al-Zahraa
+tiu,gy,m,Mosquée d'Aghien
+leh,1oi,m,
+10jy,f1n,u,
+rgu,84,m,
+hhv,q4z,m,
+vzo,p3,m,Mosquée de la star 9 B
+y59,1gc,u,
+y07,1bn,u,
+mog,2zm,m,
+mhi,3ew,m,
+ma3,3fa,m,
+vbk,1ad,m,
+pd7,4l7,m,Mosquée de la Cité Eden
+nzz,2ok,u,
+qw4,3ho,m,Mosquée de la Riviéra 3
+njl,2m6,m,
+qao,6be,m,Mosquée
+rll,3np,u,
+iim,88k,u,

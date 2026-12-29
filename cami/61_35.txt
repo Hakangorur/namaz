@@ -1,0 +1,7 @@
+uol,iwe,m,مسجد||mosque
+tea,mhl,m,مسجد عبدالله بن مسعود
+101d,7ed,m,مسجد الوسط||EL-WASAT Mosque
+1274,1cy,u,
+vdo,gsw,u,
+lfp,pwa,u,
+1271,1cs,u,

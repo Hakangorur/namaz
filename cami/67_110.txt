@@ -1,0 +1,15 @@
+lg3,6p4,m,مسجد عرب ها
+ler,60u,u,الزهرا
+l6r,5sx,u,
+laf,6mt,m,
+fk9,jxt,u,
+lh4,6mu,u,حسینه اعظم خور
+ldt,6z0,u,نمازخانه
+lih,6ng,m,مسجد جامع شهر خور
+l56,6sl,u,دوازده امام
+laz,6sw,u,هیات حضرت علی اکبر
+lfa,6ef,m,مسجد امام حسین
+lhp,6fh,u,هیات قمر بنی هاشم
+l3l,6fb,s,سالن نمازخانه مدرسه امام خمینی||School prayer hall Imam Khomeini
+la4,6mi,m,مسجد نبی
+21h,2xt,u,

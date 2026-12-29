@@ -1,0 +1,97 @@
+11j,4ko,m,
+qo,4d2,m,
+1p3,5a0,m,
+cn,gxr,m,Ortahisar Fatih Büyük Camii|اورتاهيسار الكبير مسجد فاتح|Ortahisar Fatih Grand Mosque
+an,hb4,m,Hacı Kasım Muhittin Camii
+s9,6v7,m,Dörtyol Sanayi Camii
+sv,87x,m,Trabzon Üniversitesi Camii
+xe,66z,m,
+kk,9b5,m,
+8l,f4r,m,Ayasofya Camii ve Müzesi||Hagia Sophia Mosque
+4t,fm6,m,Yavuz Sultan Selim Cami
+35s,3tl,m,
+1o6,57t,m,Yeni Cami
+dx,hxk,m,Iskender Paşa Camii
+68l,4u,m,
+5k9,hn,m,
+4g3,28e,m,
+3nm,2dm,m,
+34g,2i5,m,
+353,2bj,m,
+3bi,2v0,m,
+2w8,43j,m,
+1t3,3iz,m,
+12n,2jp,m,
+144,26v,m,
+v3,sq,m,
+w,110,m,
+mn,4lb,m,
+s2,57t,m,Sarıtaş Cami
+q2,5ky,m,Sarıtaş TOKİ Cami
+16v,5z0,m,Yaylacık Mahallesi Nuraniye Cami
+1jt,5yl,m,Kireçhane Cami
+1o2,5iv,m,Ak Cami
+2n4,4lk,m,Kavaklı Rahman Cami
+24v,4un,m,Yenimahalle Cami
+1me,5bd,m,Dürbinar Mahallesi Mezarlık Cami
+153,6lv,m,
+au,9vy,m,
+k6,8p1,m,
+z5,86h,m,Ulu Cami
+yv,7i6,m,
+16t,747,m,
+1fw,5ey,m,Dürbinar Mahallesi Merkez Cami
+1pg,506,m,
+1un,528,m,Belediye Camii
+3n3,3ih,m,
+3h2,hy,m,
+9f,go7,m,Gülbahar Hatun Cami|مسجد غولبهار خاتون|Gulbahar Hatun Mosque
+8,hlk,m,
+27,gcz,m,Erdoğdu Mahallesi Cami
+2t,gx6,m,
+8j,h06,m,Musa Paşa Camii
+e5,h6l,m,Tabakhane Cami||Tabakhane Mosque
+kv,h8v,m,Çarşı Camii|مسجد شارشي|Carsi (Bazaar) Mosque
+id,h7k,m,Müftü Cami||Muftu Mosque
+lz,h18,m,Pazarkapı Cami||Pazarkapi Mosque
+3m,fb1,m,Yeni Fatih Cami
+i7,g37,m,Yalı Camii
+io,ghf,m,Hızırbey Cami
+ml,h5l,m,Hacı Yahya Cami||Hadji Yahya Mosque
+2w,h52,m,Yeni Cuma Cami|مسجد يني جمعة|Yeni Cuma Mosque
+lw,gst,m,Hoca Halil Cami||Hoca Halil Mosque
+jo,guo,m,Molla Siyah Cami||Molla Siyah Mosque
+eh,fuc,m,
+ij,ho9,m,Yeni Kemerkaya Mosque
+fb,heh,m,Konak Cami
+k0,hc3,m,Ebubekir Camii
+lo,hbi,m,Hacı Salih Cami||Haci Salih Mosque
+29,i2d,m,Kudrettin Cami||Kudrettin Mosque
+3l,hkg,m,Tavanli Camii||Tavanli Mosque
+ah,hp3,m,Tekke Mosque
+na,gb9,m,Hal Cami
+ln,h4b,m,Sakız Hasanağa Camii
+1i,eie,m,Toklu Sahil Cami
+2i,gdr,m,Erdoğdu Bey Cami|مسجد أردوغدو بك|Erdogdu Bey Mosque
+by,gf2,m,Hamza Paşa Cami
+8,in7,m,Temel Araz Camii
+18h,4y9,m,
+xc,80b,m,Söğütlü Merkez Cami
+7s,751,m,
+1m5,25v,m,
+el,238,m,
+2es,2z7,m,
+157,3gx,m,
+2pu,2zx,m,
+4ts,v2,m,
+s2,h2s,m,Hanife Hatun Cami|مسجد حنيفة خاتون|Hanife Hatun Mosque
+zw,6ha,m,
+2g7,425,m,
+20s,231,m,
+48c,1pa,m,
+5qg,1l,m,
+3tp,1uo,m,
+1zu,c,m,
+29p,lt,m,
+1ba,36,m,
+1f9,x4,m,

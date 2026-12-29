@@ -1,0 +1,100 @@
+b9y,wag,s,Mescid
+7ll,11wn,m,
+nlr,nby,m,
+nnt,ic9,m,
+8r4,1rd,m,
+igh,fuv,m,
+7sl,11p8,m,
+q8g,i8a,m,
+xry,3j4,m,
+xoq,7tz,m,
+tvj,3i5,m,
+sxt,6bd,m,
+sei,8kx,m,
+nxq,kf6,m,
+qsy,ub,m,
+pg2,34h,m,
+nmb,8vp,m,
+kuq,fdx,m,
+jrd,hhx,m,
+lbt,l3v,m,
+lff,kse,m,
+slm,gwm,m,
+v4q,a58,m,
+87m,126e,m,Kadıköy Merkez Cami
+318,zp4,m,İmko Camii
+7um,121t,m,
+svb,n22,m,
+tpt,km8,m,
+vi4,h14,m,
+ftk,4h0,u,
+6fi,xym,m,
+5wp,xkd,m,Saklışerif Cami
+nus,8pd,m,
+o4n,8er,m,
+o2s,7vt,m,
+nkb,8gv,m,
+o0s,998,m,
+qh,10sf,m,Geriş Cami
+5us,yxk,m,
+6hu,wsi,m,Merkez Karabaş Cami
+6ii,vdy,m,
+6ud,vrs,m,
+8sk,ylx,m,Zeytinli Köyü Cami
+89y,ykn,m,Yeşilkent Cami
+lgl,p4r,m,Dağoba Köyü Camii
+3u1,8xg,m,Cami
+25,xpn,u,
+plf,5t9,m,
+36b,z16,m,Orjan Cami
+5jn,zfv,m,Hz. Ömer Cami
+4mc,ern,m,Ayvalı Burun Cami
+ek,zqf,m,
+6ot,wy3,m,Zağnos Paşa Cami
+c0,10qs,m,
+9z,116a,m,Koca Cami
+ch,112e,m,
+bri,35c,m,
+2a,11av,m,Hacı Ahmet Cami
+jr,10xe,m,Memiş Cami
+33x,zqr,m,İmko Cami
+126j,kzh,m,
+yxl,yss,m,
+nr4,8nq,m,Taşköprü Camii
+a9s,bz,m,
+5ev,p3c,m,
+5ia,ydc,m,Akçay Altınkum Cami
+nut,8zh,m,
+ocl,mh,m,
+11bx,uq4,m,Etili Köyü Camii
+12ix,rwf,m,
+12ac,ok7,m,
+z10,t2i,m,
+10fj,plu,m,
+y0m,j5z,m,
+ost,8p9,m,
+lac,6x1,m,
+nrr,g3d,m,
+4jq,chj,m,
+6iy,fkj,m,Doyran Köyü Camii
+57g,ix6,m,
+65n,ie3,m,Altınoluk Merkez Camii
+11vn,122h,m,
+rdr,bd1,m,
+3q4,83o,m,İbrahim Kurnaz Camii
+4dy,5eg,m,Yeşilyurt Camii
+3zh,2as,m,Arıklı Köyü Camii
+6pf,t90,m,
+568,j5e,m,
+5yn,dq1,m,Narlı Mahallesi Camii
+5ly,j7t,m,Evlat Cami
+7bd,x49,m,
+8p6,ujh,m,Güre Merkez Cami
+xam,10xx,m,
+5ma,l2o,m,
+7ng,s5e,m,Çamlıbel Camii
+8b1,10qa,m,YolörenBilal-i Habeşi Camii
+8wu,wh7,m,Kızılkeçili Camii
+9w2,11fv,m,Ortaoba Mahallesi Camii
+9s1,10xm,m,Ortaoba Mahallesi Aşağı Mahalle Camii
+5em,9bc,m,Adatepe Köyü Camii

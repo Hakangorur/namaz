@@ -1,0 +1,41 @@
+qo3,o42,u,
+qy6,pgr,m,Masjid Kampung Kasar
+shr,owx,m,Masjid Kampung Langkap
+nsi,pay,m,Masjid Pelong
+qjk,t90,m,Masjid Kampung Pengkalan Merbau
+rl5,tt2,m,Masjid Ar-Ridhwan Sungai Tong||Ar-Ridhwan Sungai Tong Mosque
+rmc,oia,s,Surau Asrama SMK Langkap
+rjt,olh,s,Surau Al-Falah
+qrp,uy7,s,Surau Haji Awang
+ieh,12hw,u,
+cep,v89,m,Masjid Kuala Ping
+cf2,v7w,m,
+hoa,szs,m,Masjid Kampung Teris
+zs9,qgo,m,Masjid Kampung Gong Terap
+wy8,qtq,m,Masjid Al-Amin
+bez,yc4,m,
+ae8,sxu,m,
+861,u0j,m,Masjid FELCRA Bukit Kapah
+5qq,y0w,m,
+4bi,11ck,m,
+4t1,zjo,m,Masjid Kampung Temir
+48i,100i,m,Masjid Kampung Pasir Nering
+v4k,rdz,m,
+oly,pjg,m,
+s73,k32,m,Masjid Kampung Payung
+ebf,pw8,m,
+ecf,q80,m,
+9cm,127k,s,Surau
+6vd,12i2,m,Masjid Kampung Telaga
+gbd,xi8,m,
+gbs,xic,m,Masjid Kampung Alor Lik
+3ya,xgb,s,Surau Kg Jenagor
+5kn,12d2,m,
+5kh,12d1,u,
+6jp,zd7,m,
+6ji,zdg,u,
+4r3,xjl,m,Masjid Kampung Kuala Dura
+q41,12fx,m,Masjid Sungai Ikan
+y97,pqf,m,Masjid Chalok Kedai
+y9l,pqj,m,
+vmw,oux,m,Masjid Chalok Barat

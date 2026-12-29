@@ -1,0 +1,18 @@
+wng,26,m,مسجد الحدبة
+wth,2u,m,جامع هبورك
+x23,5p,m,مسجد الرحمن
+zfn,4z9,u,
+z7q,50o,u,
+y1k,53a,u,
+y3j,4x5,u,
+y7j,53j,m,جامع حلفون
+qx0,13e,m,مسجد القرن
+qs6,13e,u,
+vwm,et,u,
+zep,5vu,u,
+vy2,se,m,
+wd8,hev,u,
+w63,haf,u,
+xtc,ndc,u,
+12k5,vwu,u,
+12g7,vi5,u,

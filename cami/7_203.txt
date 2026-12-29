@@ -1,0 +1,82 @@
+2sy,soa,u,
+5ib,tt7,u,
+p27,wz2,u,
+nmv,qtq,u,
+51,wz3,m,Masjid Kariah Bukit Piatu
+tzi,uat,u,
+va5,o39,m,Masjid Sultan Haji Ahmad Shah Cheroh
+rga,ua3,m,Masjid Kampung Gali||Gali Village Mosque
+p42,ulx,m,Masjid Al-Hidayah||Al-Hidayah Mosque
+343,c1v,s,Surau As-Sakinah
+5m9,c76,u,Madrasatul Jami'yah Jalan Padang Tembak
+5p1,cjv,s,Surau Nurul Iman
+182,bc3,s,Surau Desa Rening Jaya
+7j2,8w0,s,Surau Nurul Ikhwan
+33f,5fp,s,Surau Taufiqiah
+9f9,5ol,s,Surau Taman Tempua Bestari
+amf,5x5,s,Surau Kampung Pasir Putih
+bun,3oa,s,Surau Al-Wastiyah
+ow3,qgu,u,
+ntc,sie,u,
+upq,uz0,u,
+er9,144,s,Surau Taman Hijau
+ek6,1bq,u,
+ex3,1iw,u,
+evr,25n,u,
+f2o,1d7,s,Surau SMK Khir Johari
+11np,v99,m,Masjid Jamek Sega Tat
+woa,uge,u,
+qcf,ufn,u,
+16z,vsz,m,Masjid Kg Baru Bentong
+29e,var,m,
+4ny,30b,s,Surau Al-Saad
+64z,2jk,s,Surau
+mqg,rl4,m,Masjid Tengku Abu Bakar Raub
+v8p,uhg,u,
+eii,11f0,m,Masjid RTP Klau
+28n,vaj,m,Masjid Sultan Haji Ahmad Shah||Sultan Haji Ahmad Shah Mosque
+3y5,cas,m,Taman Ampang Indah, Kampung Ampang Pechah, 44000 Kuala Kubu Baru, Selangor
+njv,rlr,m,
+nk6,rm5,u,
+cbn,34p,s,Surau
+21a,va1,s,Surau
+m,vo1,s,Surau Kg Gemeti
+f0y,2gi,m,Masjid Al-Ikhwan
+iih,1dh,m,
+oxy,xhj,s,Surau An-Nur
+75f,ic5,u,
+12de,mzc,m,Masjid Kariah Kampung Tersang
+gue,i0i,u,
+hjo,gd1,u,
+114u,luf,m,Masjid Omar Al-Khattab
+4r1,byn,m,Masjid Jamek Al-Rahimah
+15l,aii,s,Surau Al-Hidayah
+2r9,bws,s,Surau Sa'odatus-Salam
+3ya,caw,m,Masjid Lama Al-Hidayah
+j6q,2kc,m,Masjid At-Taqwa||At-Taqwa Mosque
+jmc,6z,s,Surau Al-Hijrah
+71s,7zu,m,Masjid Al-Ubudiah||Al-Ubudiah Mosque
+9p5,5x4,s,Surau Gumut Tambahan
+anu,5kw,m,Masjid At-Taqwa||At-Taqwa Mosque
+akd,559,s,Surau Al-Hidayah
+c3w,2t8,s,Surau An-Naim
+502,bus,s,Surau Hospital Kuala Kubu Bharu
+39c,d4v,m,Masjid Darul Quran
+cz,ae2,m,Masjid Jamek Al-Khalidiah
+gzx,1q3,m,Masjid Al-Mursyidin||Al-Mursyidin Mosque
+e3y,1n2,m,Masjid Jamek Tanjung Malim
+d6n,1zq,m,Masjid Jamek Ar-Rahman
+djf,1ol,m,Masjid Syiekh Ismail
+d2r,1d3,s,Surau PPR Taman Danau
+4qh,byl,m,Masjid Jamek Al-Rahimah
+ejf,234,u,
+ez4,j6a,s,Surau Prayroom
+gia,i40,m,Masjid Sultan Mahmud Bukit Fraser||Sultan Mahmud Mosque Fraser's Hill
+dy,w0s,m,Masjid Tengku Sulaiman
+72f,7zc,m,
+f16,2gb,m,
+ckm,txx,m,
+er6,142,m,
+ek6,1br,m,
+f9q,1fu,m,
+f2n,1d7,m,

@@ -1,0 +1,40 @@
+11eo,ete,m,TO'RTGUMBAZ jom`e masjidi||Cathedral Mosque TORTGUMBAZ
+lho,ny6,u,Jurayev Mo'minxon
+qy4,nw5,m,QUM QISHLOQ jom`e masjidi||Cathedral Mosque KUM KISHLAK
+r8v,n6r,m,MAHOLLOT jom`e masjidi||Cathedral Mosque MAHALLOT
+t2v,mkh,m,HONOQOH jom`e masjidi||Cathedral Mosque KHANAKO
+bkh,evf,m,NAVRO'Z jom`e masjidi||Cathedral Mosque NAVRUZ
+jtq,geu,m,HAZRATI USMON jom`e masjidi||Cathedral Mosque KHAZRATI USMAN
+9jo,efc,m,NISHON jom`e masjidi||Cathedral Mosque NISHAN
+zn2,kdm,m,KAMANDI jom`e masjidi||Cathedral Mosque KAMANDI
+vi5,1jl,m,jom'e masjid
+nu8,8tr,m,AKBAR HALIFA jom`e masjidi||Cathedral Mosque AKBAR KHALIFA
+lil,izg,m,FAYZOBOD jom`e masjidi||Cathedral Mosque FAYZABAD
+pfz,pq5,m,MULLA YUSUF jom`e masjidi||Cathedral Mosque Mulla Yusuf
+nwc,b2s,m,TOSH jom`e masjidi||Cathedral Mosque TASH
+oge,e33,m,jom'e masjid
+on8,fxv,m,GUMBAZ jom`e masjidi||Cathedral Mosque GUMBAZ
+nsm,dn8,m,BURXONIDDIN jom`e masjidi||Cathedral Mosque BURKHONIDDIN
+l8f,28e,m,IMOMAYIN jom`e masjidi||Cathedral Mosque IMOMINE
+ovk,f64,m,XOJI XIZR jom`e masjidi||Cathedral Mosque KHODZHI KHIZR
+rvn,zdc,m,HILOL jom`e masjidi||Cathedral Mosque HILAL
+k3d,jp4,m,SAROY jom`e masjidi||Cathedral Mosque SARAY
+xgt,9fu,m,JUMABOZOR jom`e masjidi||Cathedral Mosque JUMABAZAR
+n9x,djz,m,XO'JA HOFIZ jom`e masjidi||Cathedral Mosque of Khoja Hafiz
+no8,dg6,m,HAZRATI SULTON ABULXAYR jom`e masjidi||Cathedral Mosque KHAZRATI SULTAN ABULKHAYR
+py0,hdu,m,MIRMIRON jom`e masjidi||Cathedral Mosque MIRMIRON
+wzp,wzs,m,FOZIL OTA jom`e masjidi||Cathedral Mosque FAZIL ATA
+sde,nej,m,Odina masjid va madrasasi
+shz,nl1,u,Qilichboy madrasasi
+s2c,mhp,m,KO'K GUMBAZ jom`e masjidi||Cathedral Mosque KOK GUMBAZ
+ni9,aig,m,QUYI BESHKENT jom`e masjidi||Cathedral Mosque KUYI BESHKENT
+rmh,l30,m,QILICHBEK QO'RG'ONCHA jom`e masjidi||Cathedral Mosque KILICHBEK KURGANCHA
+szu,oc6,u,
+sz7,odx,u,
+sz1,ogd,u,
+t23,ofr,m,
+pje,ljl,m,NAVO jom`e masjidi||Cathedral Mosque NAVO
+olg,oq9,m,
+11ah,d64,m,QUSAM OTA jom`e masjidi||Cathedral Mosque KUZAM ATA
+pzp,prb,m,ARALOVUL jom`e masjidi||Cathedral Mosque ARALOVUL
+pc9,9zu,m,CHORGUMBAZ jom`e masjidi||Cathedral Mosque CHORGUMBAZ

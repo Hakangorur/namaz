@@ -1,0 +1,143 @@
+7pz,6q0,u,
+84w,5zo,u,
+8bx,4zh,u,
+4o2,92l,u,
+4wq,9df,u,
+4eg,9ci,u,
+41m,9lk,u,
+3ci,ajv,u,
+3b9,9pz,u,
+4ro,bbu,u,
+vcv,m9s,u,
+uhv,vi7,u,
+v2f,vqv,u,
+vyi,t52,u,
+x7h,tor,u,
+ycb,rcc,u,
+tmy,246,u,
+snu,azr,u,
+m88,ykd,m,مسجد حضرت عمر
+m9v,y9o,m,مسجد شیخ کریم||Sheykh Karim Mosque
+mkb,yz3,u,
+4ui,nok,u,
+4q8,nag,u,
+ma9,zod,m,مسجد امام ابوحنیفه||Imam AbuHanifa mosque
+m25,yrb,m,مسجد تاس کپل||Taas Kapal Mosque
+56d,9ad,u,
+4xm,9zd,u,
+bvq,gqx,u,
+884,7mu,u,
+8ee,7is,u,
+4du,9xu,u,
+4ab,9u1,u,
+4e0,9l3,u,
+m4n,y7u,m,مسجد نبی اکرم
+zeg,84j,u,
+qv8,jxe,u,
+qoe,keu,u,
+qny,jj2,u,
+rxg,j63,u,
+pt2,lyl,u,
+yql,pkc,u,
+ykv,p7g,u,
+zij,oui,u,
+b2s,18n,u,
+61t,6ke,u,
+9bd,6gn,u,
+a06,4e4,u,
+99u,4bj,u,عیدگاه سرسوره
+8t3,455,m,مسجد ابوبکر صدیق
+8r1,4w0,u,
+8o5,4cw,u,
+81n,5u4,u,
+sfa,z7e,u,
+lzv,zn8,m,مسجد حضرت علی||Hazrat Ali mosque
+lhk,yj8,m,مجتمع فرهنگی شهید مولوی فیض محمد حسین‌بر||Molavi Hosseinbor Mosque
+lzq,z5y,m,مسجد حضرت صدیق اکبر||Hazrat Seddiq Akbar mosque
+mk1,zbx,m,مسجد امام حسین||Imam Hossein Mosque
+o8j,nh5,u,
+mil,xz6,m,مسجد حضرت علی شهرک||Hazrat Ali mosque shahrak
+90s,4nv,u,خاتم الانبیا||Khatam Al-Anbia
+8s5,4g0,m,مسجد
+8fx,4um,m,مسجد سرسوره
+8fe,7pe,u,
+mad,ysr,m,مسجد عمر فاروق||Omar Farugh mosque
+mb9,z06,m,مسجد فاروقیه||Farughieh Mosque
+w3g,brh,u,
+l33,yo9,u,مصلای شهر گشت
+g6c,wro,u,
+mcp,yw3,m,مسجد
+m9x,yta,m,مسجد عمر فاروق
+m8n,zbk,m,مسجد جامع خواجه||Khajeh Jame Mosque
+4r0,a3a,u,
+iaa,1270,u,
+q4a,za9,u,
+8tc,537,u,
+jrz,ypj,m,مسجد جلال‌آباد
+oky,n8t,u,
+n4g,qeg,m,مسجد هوت‌آباد
+w6h,94f,u,
+vpc,c1y,u,
+zd2,7up,u,
+4tb,9w1,u,
+541,a4j,u,
+4p5,apl,u,
+bb1,1n4,u,
+4mc,9y9,u,
+3wc,9pb,u,
+3gm,a27,u,
+8sr,4ml,u,
+91c,4vz,u,
+4e6,afi,u,
+550,9mf,u,
+3su,9y4,u,
+8lh,4kb,u,
+no9,p1v,u,
+pvu,o2k,m,مسجد بین راهی
+99f,6fu,u,
+701,9ia,u,
+4bd,8wb,u,عیدگاه پسکوه
+mfl,zeg,m,مسجد المویجعی
+8ce,5vf,u,
+83o,608,u,
+ser,hay,u,
+4io,awr,u,
+50g,b7j,u,
+9mz,4j8,u,
+70u,7f8,u,
+43r,aec,u,
+11tj,5bh,u,
+7kn,6n9,u,
+ml6,yb7,u,
+m8r,zbt,m,مسجد جامع خواجه||Gosht Jameh mosque
+mfk,zea,m,
+mkb,yz3,m,
+m4o,y80,u,
+mba,z0b,m,مسجد جامع فاروقیه||Farougiyeh Jame Mosque
+m8m,zbi,m,
+lzv,zn7,m,
+iab,126z,m,
+mba,z01,m,
+mad,ysq,m,
+m8a,ykd,m,
+m4o,y7w,m,
+m9u,y9n,m,
+mco,yw1,m,
+m8t,zc8,m,
+maa,zod,m,
+v2f,vqv,m,مسجد دشتو
+noa,p1v,m,مسجد خلیل‌آباد
+o8i,nh5,m,مسجد الله‌آباد
+q4b,za8,m,مسجد گزن
+snv,azr,m,
+pvu,o2j,m,
+90r,4nv,m,
+8td,537,m,
+4r3,a3b,m,
+4tb,9w0,m,
+540,a4j,u,
+4p5,apl,m,
+8fv,4ul,m,
+4mc,9y9,m,
+3gm,a27,m,
+8sr,4ml,m,

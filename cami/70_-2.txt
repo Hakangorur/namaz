@@ -1,0 +1,92 @@
+22b,8g2,m,مسجد طارق إبن زياد||Mosque Tariq Ibn Ziad
+c2n,mv6,u,
+clo,si9,u,
+11ej,zo5,u,
+sh7,11sq,u,
+fm7,s26,u,
+dsa,sdd,m,Mosquée des Martyrs|مسجد الشهداء
+duh,edj,m,Mosquée Moussa Ben Nassir
+gwx,y8w,u,
+7sg,d2x,u,
+4yg,lao,m,مسجد السيدة خديجة بنت خويلد
+f7d,r63,u,
+s7h,11qn,u,
+cei,nfd,m,مسجد النّور
+4y9,lyg,u,
+v23,9fm,m,مسجد عمر بن الخطاب عين الأربعاء||mosquée omar ibn al khattab
+ev4,4gd,m,Mosquée Abi Horaïra
+egi,r67,m,
+t4y,2ju,m,Mosquée Mousab ibn Oumayr|مسجد مصعب بن عمير
+e9z,ue2,u,arafa
+26q,9bh,u,
+11aq,10ig,u,
+oma,9om,u,
+v7q,522,u,
+mvt,7vw,u,
+ldc,yv,m,مسجد ابو بكر الصديق
+sxy,eni,m,الإمام الترمذي
+svz,eea,u,
+sk8,eb7,u,
+r97,858,m,مسجد الحسن والحسين
+vyk,dk9,m,
+xfg,1h8,m,
+z5f,tbh,u,
+uoz,mwc,u,
+t7d,jfg,u,
+v8g,hqv,u,
+vmu,qko,m,مسجد النور
+jul,ovc,u,
+fjm,red,m,Mosquée Moâouia
+fyw,rt8,u,
+g10,r89,u,
+fgq,s9l,u,
+fwv,si0,m,مسجد الحسين بن علي
+eh6,rgl,m,Mosquée El Kawthar
+gtl,sxp,m,Mosquée Mosaeb Ibn Amir
+gxk,tso,m,مسجد النور
+h0r,uaw,u,
+frh,u5k,u,
+sph,1s3,u,
+t7y,208,m,مسجد القدس
+ix4,hkn,m,|مسجد
+dsa,sdd,m,Mosquée des Martyrs|مسجد الشهداء
+euo,tln,m,Mosquée Al-Azhar|مسجد الأزهر
+epi,sg2,m,مسجد أبو بكر الصديق
+f8g,t04,u,
+f51,sju,m,
+fa9,tsf,m,Bachir El-Ibrahimi|مسجد البشير الإبراهيمي
+dui,edj,m,Mosquée Moussa Ben Nassir
+dg4,ysy,u,
+ndg,vh2,u,
+eok,t6t,u,Fatima Zohra 2
+gxm,tax,m,Mosquée Khaled Ibn El Walid
+gem,t60,m,مسجد معاذ بن جبل
+fgi,sko,u,
+e8q,ss3,u,
+ala,b43,u,
+gir,sj6,m,Mosquée Cheikh Belakbir (Zaouia)
+fst,tiu,m,
+ed1,s3n,m,Mosque Omar Ibn Khatab
+eyl,rld,m,Mosquée Rahma
+eg8,thd,u,
+e3d,s0e,m,Mosque Ibn Taymia
+f33,sgx,m,
+gme,s0r,m,Mosquée Ayoub
+vea,q0a,m,مسجد القارعة
+1hb,zw9,u,
+swb,2l0,m,Mosquée El Hoda|مسجد الهدى
+t7y,285,m,Mosquée Centrale|الجامع المركزي
+t99,27m,u,مدرسة قرآنية
+tkg,2oq,m,مسجد السلام
+emw,t2y,u,Fatima Zohra
+v7e,8zb,u,
+vez,98m,m,مسجد الزبير بن العوام رضي الله عنه
+fd0,t5q,u,
+n50,zhd,u,
+cta,nnk,m,مسجد الهدى
+cem,nfh,u,
+cfx,n41,m,Mosquée Ennour
+aik,t1i,m,
+wb3,jsg,m,
+xhg,kty,m,
+do4,rh0,u,Oum Elquora|ام القرى

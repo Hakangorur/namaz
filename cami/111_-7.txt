@@ -1,0 +1,15 @@
+vow,dpi,s,Muslim Prayer Room
+zin,ofo,m,Shahjalal Mosque
+xmw,sjz,m,Niddrie Masjid
+xtu,lqp,m,Idara Taleem Ul Quran Trust||Polwarth Mosque
+yap,n4x,u,Dar Al-Arqam
+10k2,ozo,u,Shia Community Centre Edinburgh
+x21,h77,m,Broomhouse Mosque
+syj,uh7,m,Madinah Masjid & Community Centre
+yc5,o8o,m,Edinburgh Central Mosque
+z4k,tdt,m,Portobello Masjid
+zl8,ipc,m,Blackhall Mosque
+v05,3s,m,Anware Madina Mosque
+x6u,pmo,u,IQRA Academy
+10fn,p27,m,Mohiuddin Jamia Masjid & Education Centre
+zjc,oa9,m,Anwar-E-Madina Mosque and Community Centre

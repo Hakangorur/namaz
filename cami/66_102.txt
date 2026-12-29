@@ -1,0 +1,21 @@
+4sf,1nq,m,مسجد
+yvv,d5o,u,
+3z8,6cw,m,مسجد امام جعفر صادق
+3z9,63c,u,حسینیه ارشاد
+49r,6st,m,مسجد المهدی
+6wy,10u3,u,
+6sv,111h,m,مسجد ولیعصر
+4se,1nq,m,مسجد
+yaj,d3r,m,مسجد امام علی||Emam Ali Mosque
+y8r,cu0,m,مسجد جامع||Great Mosque
+ydh,dn2,m,مسجد رضوی||Razavi Mosque
+yh8,dfe,u,تکیه امام حسین (ع) میمه||Emam Hosein Msque
+y8x,ct1,m,مسجد ام‌البنین||Omolbanin Mosque
+yg3,ckp,m,مسجد امام حسن ع||Emam Hasan Mosque
+ydr,czq,m,مسجد ابوالفضل||Abolfazl Mosque
+yn8,d0e,m,تکیه علی اکبر||Aliakbar Mosque
+yga,d5z,m,مسجد
+yap,zku,u,
+495,6ec,m,حسینیه فیض علویجه
+4i2,6xp,m,مسجد جامع حضرت فاطمه
+42o,6k6,m,مسجد جامع علویجه

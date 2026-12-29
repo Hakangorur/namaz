@@ -1,0 +1,6 @@
+in1,jbg,m,Masjid Baitul Ma'mur
+ivq,j5g,s,Mushola
+vk8,u1x,m,Masjid Al-Falah
+in1,jbg,m,Masjid Baitul Ma'mur
+ivq,j5f,s,Mushola
+z3r,xfq,m,Masjid Al-Ikhsan

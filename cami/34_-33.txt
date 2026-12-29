@@ -1,0 +1,3 @@
+3ds,vr9,m,Mosquée d'Ahsey Elgordan مسجد احسي الكردان|مسجد احسي الكردان
+5d3,x4g,m,Mosquée de Btavraot مسجد بتافراوت|مسجد بتافراوت
+bh4,z91,m,Mosquée de Lakraa Labiadh مسجد لكراع لبيظ|مسجد لكراع لبيظ

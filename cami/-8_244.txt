@@ -1,0 +1,60 @@
+10fz,9vh,m,Masjid Baburrahman
+dgv,edf,m,Masjid Jami Al-Mujahidin
+1cq,11ge,m,Masjid Jami Al Ihsan Icm
+zke,ang,s,Musholah
+8ue,hf3,u,
+99p,hmd,u,
+1i4,10ig,m,Masjid Landipo
+a9t,5zy,m,Mesjid Asy Syifa RSUD Konawe
+zb,12e6,m,Masjid Baitul Makmur
+2m8,11kv,m,mesjid miftahul ni'mah
+2i2,12gt,m,Masjid Jabal Nur|مسجد حبل النور
+ok,129y,m,Masjid Nur Ikhlas
+40e,12aw,m,Masjid Assaqatul Jannah
+2nt,104v,m,Masjid Ruhul Iman|مسجد روح الإيمان
+4ht,11qp,m,Masjid Lalodati
+2j8,zr3,m,Masjid Nurul Falah|مسجد نور الفلاح
+2lz,125x,m,Masjid Babbussalam|مسجد باب السلام
+4vz,11o0,m,Masjid At Taqwa|مسجد التقوى
+11fl,8d4,u,
+2jc,119r,m,Masjid Mujtahiddin|مسجد المجتهدين
+192,12ig,m,Masjid Babul Muttaqin
+1db,ugo,m,Masjid Pohara
+1sm,wbp,m,Masjid An Nur
+1nw,wyv,m,Masjid Hidayatullah
+65q,128r,m,Masjid Nurul Yaqin|مسجد نور اليقين
+ahy,38k,u,
+ap7,3wr,u,
+2dp,11im,m,Masjid Al MI'raj|مسجد المعراج
+7s9,zzi,m,Masjid Babul Taqwa|مسجد باب التقوى
+4kp,wxx,m,Masjid Desa Wonua Morini
+aur,2qd,m,Masjid
+b7q,2e8,m,Masjid AT-Taqwa
+b5o,3xf,m,
+b8x,3yp,m,Masjid
+c0x,5sk,m,Masjid Nurul Hudaa Kelurahan Anggaberi
+bfz,39h,s,Mushola
+9up,3fj,m,Masjid Rahabangga
+bti,a5u,m,Masjid Nurul Iman
+c84,a9t,m,Masjid Yaumiddin
+cje,a9d,m,Masjid Babutaqwa
+1y2,12h6,m,Masjid Baiturrahman
+on,12fh,m,Masjid Nurul Faisal
+2cd,10mb,m,Masjid Raudatus Shalihin|مسجد روضة الصالحين
+62x,b09,m,Masjid Al-Munawwarah Puday
+vk,1220,m,Masjid Nur Rahmat
+5ea,12kj,m,Masjid Sabilil Muttaqin|مسجد سبيل المتقين
+bcn,35h,s,Mushola
+bft,3ci,s,Mushola
+2zy,oaz,m,Masjid Amosilu
+63y,4m7,u,
+28a,107o,m,Mesjid An Nur
+2hx,11yy,m,Masjid Jabal Rahmah|مسجد جبل الرحمة
+8g1,31f,m,Masjid Nurul Ikhlas Ameroro
+98m,34b,m,Masjid Al-Ihsan Anggopiu
+8uv,240,m,Masjid Nurul Fatha Rawua
+8lj,2c8,m,Masjid Al. Habbi Desa Amaroa
+8o8,2cq,m,Masjid Tamesandi
+7gc,42a,u,
+6lq,4vn,m,Masjid Al Jamiah
+421,55z,u,

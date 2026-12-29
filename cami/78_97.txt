@@ -1,0 +1,20 @@
+110p,ub6,u,Sarvan kənd Məscidi
+wej,oxr,u,Şorsulu kənd məscidi
+w91,p3h,u,Şorsulu kənd Yeni məscidi
+ty9,luo,u,Qaçaqkənd Məscidi
+tsu,m5d,u,Şeyid Mirəziz Ağa Türbəsi
+ukk,mhr,u,Xanməmmədli kənd Məscidi
+q9y,k2j,u,Qırmızıkənd Məscidi
+ow9,ngh,u,Dördlər kənd İmam Bağır Məscidi
+okw,o51,u,Mürsəlqulu kənd xanım Zeynəb Məscidi
+obs,o8l,u,Xol Qaraqaşlı Məscidi
+nxv,pmh,u,Məscid
+nt0,orm,u,Xol Qarabucaq kənd Məscidi
+nhe,pzr,u,Xol Qaraqaşlı İmam Əli Məscidi
+lu2,sdm,u,Xol Təzəkənd Məscidi
+jn2,wmm,u,Xəzər qəsəbə Məscidi
+jpj,w9d,u,Həzrət Əbülfəz Məscidi
+oim,289,u,
+z3x,3nd,m,
+no3,odv,u,Xol Qarabucaq İmam Hüseyn Məscidi
+93e,7sx,u,Göytəpə Məscidi

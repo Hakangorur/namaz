@@ -1,0 +1,56 @@
+htv,myh,m,Mesjid Jami' Al-Munawar
+g5t,p4y,s,Musholla Poyowa Besar 1
+htr,myj,m,Masjid Jami Al-Munawar
+4az,1u0,m,Masjid Nurul Yaqin Ibolian|مسجد نور اليقين
+lcp,mfo,m,Masjid Al Mukarramah Otam Barat
+sd9,i0,m,Masjid Raudhatul Jannah|مسجد روضة الجنة
+tw3,8rp,m,Masjid Al Muhajirin Jalan Inobonto - Kotamobagu|مسجد المهاجرين
+inx,o13,m,Masjid Baitul Makmur
+ict,o8o,m,Masjid Ar Rayyaan
+sgn,5r,u,
+kfz,o5b,u,Maesjid Al-Hidayah Bilalang III
+k77,o74,m,Mesjid Nurul-Iman
+xe6,bsr,m,Masjid Jannatul Firdaus Tadoy
+y6j,ca1,m,Masjid Nurul Iman
+yjv,d2q,m,Masjid Khusnul Khatimah
+yjc,dag,m,Masjid
+xyj,cl9,m,Masjid Al Muqqrrabien Bantik
+x2u,bec,m,Masjid
+x6h,bfm,u,
+l89,o39,m,Masjid At-Takwa 1 Bilalang Baru
+99a,6ar,m,Masjid Al Musafir
+928,6wg,m,
+xvd,c9g,m,Masjid Ar-Rahman Bolaang
+48i,1z4,u,
+2z9,e4,u,MASJID KOSIO
+xxq,ci9,u,
+yo0,d4s,u,Taman Pengajian Tiara Fitra
+knp,nax,m,Masjid Ar Rahman
+3ab,wz,m,Masjid besar Al Farida
+ndw,ovw,m,Mesjid Tudu Aog
+5zp,56q,u,
+vxl,7tp,u,
+w8e,7zx,u,
+t9h,95t,u,
+t3e,98u,u,
+7zj,6ao,m,Masjid Madomang
+6co,k1t,m,
+w7f,7li,u,
+wdr,7dx,u,
+wi9,71p,u,
+ro9,and,m,Masjid Al-Ikhlas
+qdo,c2u,u,MESJID AL-MUNAWAROH
+q0x,cz0,m,Masjid JAMI' AN-NUR
+psw,d37,m,Masjid Al-Iklas Somalindungan Baru
+pu4,d6t,m,Masjid Al-hanum solimandungan baru
+omd,epi,m,Masjid Al Ikhlas
+we3,9wy,u,
+i3g,obw,m,Masjid Syuhada
+hvt,ndb,m,Masjid Al Ma'wa
+hfa,ndx,m,Masjid Istiqlal
+12js,mwc,m,Masjid Fastabiqul Khairat Poigar|مسجد فاستبقوا الخيرات
+12km,ml4,m,Masjid Nurul Amal Poigar I|مسجد نور الأمل
+grv,otg,m,Masjid Al-Huda
+gru,p3i,m,Masjid Mubarak
+sqw,8h,m,Masjid Ar Rayan|مسجد الريان
+jd7,ol2,m,masjid al-munawarrah

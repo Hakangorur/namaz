@@ -1,0 +1,3 @@
+58e,ofr,m,Mosquée
+gcp,cw2,m,Grande mosquée centrale de Djougou|مسجد جوغو
+pbj,nl,u,

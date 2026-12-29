@@ -1,0 +1,5 @@
+we,10sp,m,
+wz,10sb,s,Musalah Bethania
+2r,10xk,m,Mezquita Madina|مدينة مسجد|Medina Mosque
+oyc,863,m,Masjid (Mezquita) de Margarita
+s18,7m9,m,Masjid (Mezquita) de Colón

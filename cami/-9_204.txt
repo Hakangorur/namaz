@@ -1,0 +1,11 @@
+10o1,vpa,m,Masjid Baitul Makmur
+114a,wlr,s,Mushola Al-Mutaqim
+10un,w4e,u,Mushalla Baitul Atieq
+10ri,w81,m,Masjid Mauza
+zgu,vs4,s,Mushola Darul Ulum
+z6y,vr6,s,Mushola Al ikhlas
+z1f,vpu,m,Masjid Al muminun
+zjh,v7m,u,
+z6m,v5g,s,Mushola
+12gi,yot,m,Masjid Al-Mujahidin
+zp3,vrk,m,

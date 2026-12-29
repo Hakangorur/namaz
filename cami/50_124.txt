@@ -1,0 +1,12 @@
+b86,p9o,u,
+e98,p3b,m,GDA Grand Masjid
+9e4,p8b,m,مسجد گوادر||Gwadar Mosque
+ikm,voi,u,
+gg3,o16,u,
+b87,p9p,m,
+8e3,p2p,u,
+aor,p2n,m,
+89y,q2m,m,Jamia Masjid Shye Ghareeb Shah
+e94,p38,m,
+7mv,t1y,m,Akram Mosque
+hfj,zqv,u,ذکر خانہ

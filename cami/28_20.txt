@@ -1,0 +1,3 @@
+le3,99g,m,Mosquée chez Atta
+lct,9cl,m,Maison individuelle
+lj2,8xt,m,Mosquée chez Général

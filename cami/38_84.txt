@@ -1,0 +1,9 @@
+h1q,609,u,
+ifa,5id,m,جامع آل خثيم
+lrn,7fe,m,مسجد الحصن
+blc,f80,u,
+cnk,e7h,m,جامع الفرعة الشمالية
+ogy,5en,m,مسجد||Mosque
+9md,a3c,m,|الجامع الكبير بالنماص|The Big Mosque
+dei,8gs,m,
+cl1,f0y,s,مصلى العيد بالفرعة الشمالية

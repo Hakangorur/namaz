@@ -1,0 +1,8 @@
+lm8,bq5,m,些利街清真寺 Jamia Mosque|مسجد جاميا
+n1t,d90,m,九龍清真寺及伊斯蘭中心 Kowloon Mosque and Islamic Centre|مسجد كاولون والمركز الإسلامي|Kowloon Mosque and Islamic Centre
+lm8,bq0,m,回教清真禮拜總堂 Jamia Mosque|مسجد جاميا
+k09,i05,m,柴灣清真寺 Chai Wan Masjid||Chai Wan Masjid
+len,dss,m,愛群清真寺暨林士德伊斯蘭中心 Masjid Ammar and Osman Ramju Sadick Islamic Centre||Masjid Ammar and Osman Ramju Sadick Islamic Centre
+glc,gvz,m,赤柱清真寺 Stanley Mosque||Stanley Mosque
+wp9,5uh,m,Amsua Mosque
+of7,cuk,m,亞伯拉罕清真寺 Masjid Ibrahim||Masjid Ibrahim

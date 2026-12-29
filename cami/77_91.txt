@@ -1,0 +1,34 @@
+qda,ca9,u,حسینیه جناب قاسم
+qzb,cul,m,مسجد حضرت رقیه
+6yv,p4c,m,مسجد امام رضا
+6yj,pnj,u,
+71a,r0x,u,
+1vc,ayz,m,مسجد
+1mn,aoz,u,
+td6,vha,u,
+thv,vcd,u,
+tnk,vdf,u,
+tlx,vgz,u,
+xt4,9wc,m,مسجد جامع صاحب الزمان جلفا
+1lg,asi,u,
+fkt,n8p,m,مسجد ملانوروز
+fkw,n81,u,زینبیه
+zpn,1184,u,
+6yv,p4c,u,
+6yk,pnh,u,
+719,r0y,u,
+tlx,vh0,m,
+tnm,vdi,m,
+td6,vhk,m,
+thw,vce,m,
+q7n,ck7,u,مصلای هادیشهر
+qvb,chv,m,مسجد علمدار
+piv,fcz,m,مسجد بقیه الله اعظم||Bagiat Ullah Azam Mosque
+pbf,ckq,m,مسجد گرگر||Gargar Mosque
+utl,b3g,m,مسجد صاحب الزمان شجاع||Saheb Azzaman Mosque (Mosque of Shoja)
+pfl,cc4,m,مسجد جامع یعقوب
+r2w,cbb,m,مسجد قمر بنی هاشم
+r3u,btu,m,مسجد امام حسن مجتبی
+pq2,cux,m,مسجد و. حسینیه امام جعفرصادق
+p3j,c8h,m,حسینیه عاشقان کربلا
+pds,cmd,m,مسجد قره کوینک گرگر

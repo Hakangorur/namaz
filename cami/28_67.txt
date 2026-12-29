@@ -1,0 +1,96 @@
+kaf,bot,u,
+k17,btt,u,
+jrj,bw7,u,
+jq6,bo7,u,
+e5q,xvd,u,
+e6d,xcg,u,
+11gc,7uv,u,
+10rj,9z0,u,
+112n,8jk,u,
+11es,81m,u,
+ktq,8iz,u,
+12j1,o09,u,
+12et,o4f,u,
+123u,okf,u,
+t8y,3wn,u,
+qqm,30d,u,
+qf4,2p5,u,
+w9m,281,u,
+w2e,4l7,m,مسجد شيخ التجاني
+vt4,47i,u,
+x0h,1g6,m,
+woz,1pr,m,
+vhw,4kj,m,مسجد بلال بن رباح
+uqp,2oa,m,|مسجد
+vbc,19n,m,جامع العتيق
+uro,1dn,m,|مسجد
+v10,1o2,m,مسجد البوشي|مسجد
+u82,4eu,m,مسجد الرحاب الاسلامي
+uuo,3sr,m,مسجد الاخلاص
+vlj,4um,m,مسجد الانصار
+wg9,4vz,m,مسجد محمد مجذوب
+w1v,3qy,m,مسجد الفلاح
+vhz,z8,m,مسجد الدندراوية
+vcu,u5,m,مسجد ود مدني السني
+uw0,17e,m,مسجد شاطوط العتيق
+uf4,z4,m,مسجد التجانية
+ua3,309,m,مسجد الديموقراطي
+kvr,hr1,u,
+kaj,h90,u,
+jue,gf7,u,
+l0x,g6g,u,
+l6h,fxi,u,
+l19,fw7,u,
+jp7,zkh,u,
+j96,zq1,u,
+jgr,zo7,u,
+jlk,z5h,u,
+j5r,ze8,u,
+jfq,zhp,u,
+bjp,10ll,u,
+yk2,tvb,u,
+kpd,unq,u,
+kww,ufx,u,
+l0k,ujh,u,
+dgf,xml,u,
+l7l,ki5,u,
+gog,toi,u,
+tfe,hzn,u,
+114w,bn5,u,
+w4f,cpe,u,
+v1j,d18,u,
+vwo,hvb,u,
+9ei,dav,u,
+qxm,tvn,u,
+gv8,jyw,u,
+gr1,ifc,u,
+eep,l9y,u,
+ug9,4dd,m,مسجد الرضوان
+u7g,42t,m,مسجد صلاح الدين
+u8k,3hh,m,مسجد التوبة
+uql,4hx,m,مسجد النور
+ttp,4do,m,مسجد حبيب الله
+tpp,49u,m,مسجد ابضلع
+tov,3um,m,مسجد انصار السنة المحمدية
+v37,423,m,مسجد ابو سنون العتيق
+uuy,4d0,m,مسجد قباء
+v09,4bk,m,مسجد الفاروق
+wb2,4i6,m,مسجد الفاروق
+w1d,4bu,m,مسجد الرحمن
+vg6,4cv,m,مسجد التقوي
+vqe,4hy,m,مسجد الختمية
+vzp,3nf,m,مسجد الفرقان
+vua,3xj,m,مسجد المجمع
+vju,42j,m,مسجد الامين عبد المجيد
+vpm,3lo,m,مسجد عبد الباسط
+v1a,3mp,m,مسجد ابو بكر الصديق
+vfk,303,m,مسجد عمر بن الخطاب
+vkg,391,m,مسجد محمد حسين عوض
+vks,mo,m,مسجد العشير
+wh1,2b,m,مسجد الدباغة الكبير
+uh9,1cn,m,مسجد ابو سنون العتيق
+u23,3r2,m,مسجد حاجة نفيسة
+wj7,1r1,m,
+wlh,1ix,m,
+wox,1pq,m,
+oe7,5y,m,Almasgid alkabeer|المسجد الامامي

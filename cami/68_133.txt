@@ -1,0 +1,20 @@
+yre,1e2,u,
+3y,csm,u,
+mwc,ixo,m,Masjid Qaria Pitab Joy
+pba,6w0,m,sorkhsang mosque
+pcy,7az,m,khushnil mosque
+pby,7hz,m,badde mosque
+par,7pq,m,badde mosque
+pwy,8g6,u,منبر ده کلان
+pma,80j,u,منبر زیر قبرستان
+ri3,60a,u,منبر سربوم علیا
+rha,689,u,منبر سربوم علیا
+r5c,6q6,u,منبر سربوم سفلی
+rqe,583,u,منبر خارقول
+rmq,55z,u,منبر خارقول
+p4y,83j,u,منبر قلعه
+oy6,899,u,منبر قلعه
+oyz,8mn,u,منبر سرخجوی
+o9l,9pj,u,مدرسه علمیه سنگریز
+s6v,4f6,u,منبر دهن ایرگی
+uyc,4a2,u,منبر پای کوتل

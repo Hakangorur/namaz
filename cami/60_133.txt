@@ -1,0 +1,10 @@
+epi,yx4,m,Masjid Al-Umar
+80b,10k4,m,مسجد شریف ، نزد کلی کمالو
+cmy,121a,m,UoB Jamia Masjid
+gyn,11t6,m,جامعہ مسجد جناح ٹاؤن
+ee8,10wp,m,مسجد شریف عیسیٰ نگری
+ekd,11fz,u,
+f4a,yud,u,Jabal-e-Noor EidGah
+fab,115o,u,
+fx0,12fh,u,
+fwm,12hk,u,

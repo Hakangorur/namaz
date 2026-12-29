@@ -1,0 +1,105 @@
+ecc,m9m,u,MEUNASAH GAMPONG SEUNEUBOK ACEH
+eca,255,m,Mesjid Ar-Rauzah
+gwa,zuf,m,Masjid Babut Taqwa, Ulee Geudong
+h6n,zp3,m,Meunasah Dusun Cot Mesjid, Ulee Geudong
+i44,zia,m,Masjid Babul Imarah
+hw8,11c4,m,Masjid Sultan Malikussaleh
+ht2,f36,u,Meunasah Gampong Krueng Juli Barat
+fu8,f1z,u,
+gdu,pqt,m,Masjid Jamik Kuta Blang
+f9r,flf,m,Masjid Agung Bireuen
+dyu,fs3,u,
+frn,e59,u,
+f9j,e82,u,
+gq1,dis,u,
+eqg,api,m,Masjid Al Mukarramah Ulee Ceu
+fjf,n1g,m,Masjid At-Taqwa
+f14,nxj,u,
+ieg,rlm,u,
+fqw,840,u,Desa Kukue
+gfw,mkp,u,Komplek LPI Dayah Madinatuddiniyah Babussa'adah
+ear,n6,m,Mesjid Imum Syafi'i
+eh8,yne,u,
+gqb,inp,u,
+gbn,j4i,u,
+fyz,igq,u,
+hh1,h88,u,Meunasah Cot Lagasawa
+aaq,gt7,m,
+ciy,8cx,u,
+eip,8d9,u,
+d9f,8we,m,Meunasah Desa Alue Sijuek
+fm0,b1t,u,Meunasah Teupok Tunong
+dk1,9qd,u,
+cij,9dr,u,
+ce1,9lv,u,
+fw2,c2v,u,
+g1a,c2x,m,Mesjid AL-MADINATUDDINIYAH
+fv9,9aq,u,
+gc8,d5n,m,Menasah Geulumpang Payoeng
+fdn,g8o,u,
+fut,dni,m,
+b5t,gnx,m,
+f9j,e86,m,
+b94,gyo,m,
+c2u,evd,u,
+ffv,8ic,u,
+f93,8dy,u,
+gq7,dio,m,Masjid Taqwa Lipah Reyeuk
+gr1,dia,m,
+gr0,djp,m,
+gr1,djd,m,
+ejt,fz7,m,
+ee6,fz2,m,
+e8i,fpi,m,
+ek8,fuv,m,
+ehq,gwq,u,
+afz,ha8,u,
+fpa,791,u,
+f5d,6s7,u,
+euz,mg0,u,MUSHALA KAMPUS TIMUR
+ex9,ma0,u,MEUNASAH PAYACUT
+fti,cqz,u,
+fik,pb2,m,Masjid Al-Falah
+8u0,g73,m,
+f7s,ofv,m,
+jqr,zv9,m,Masjid Nurul Falah
+8g0,tv5,m,
+hua,wae,m,Masjid Besar Jabal Rahmah
+jhd,11u8,u,
+joa,110r,m,
+inn,vzp,m,
+fqt,frb,u,Meunasah Kota
+fpz,fh0,u,Meunasah Kulah Batee
+f7x,mb7,m,Masjid Besar Peusangan
+g1i,h9p,m,Masjid Cot Gapu
+fn0,gvk,u,Muhammadiyah
+g8i,ihz,u,
+g1q,ifr,u,Meunasah Cot Girek
+gg0,iqw,u,
+gtv,ir2,m,Masjid Cot Bada
+fm6,gj3,m,Masjid Geulanggang
+g0j,jww,m,Masjid Cot Ijue
+ifn,kzh,m,
+gwl,k8t,m,Masjid Jamik Balee Seutui
+gcy,gmy,m,Masjid Geulanggang Kulam
+f86,nge,m,
+ggz,mkn,m,
+f39,hks,m,
+hq5,yrf,m,
+jsb,yvp,u,
+eny,ytu,u,
+j9c,vug,m,
+jgl,rnh,u,
+hp7,s0z,u,
+i4g,sln,u,
+jow,ouf,u,
+ka3,qay,m,
+jql,pql,m,
+i6z,qez,m,
+i86,uy8,u,
+g3l,fw0,u,
+ftj,fwk,m,Masjid Geudonggeudong
+gds,foo,m,Masjid Al-Furqan
+fic,fuw,m,
+fyk,fe6,u,
+fok,fe4,m,masjid voa

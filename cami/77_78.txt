@@ -1,0 +1,169 @@
+foc,j80,m,Ahmet bey camii
+ced,bds,m,
+e0u,cia,m,
+dxu,d7p,m,
+bkg,ju5,m,
+8g5,ncx,m,
+ijc,gx6,m,
+dqf,vlv,m,
+amu,ie1,m,
+b77,csk,m,
+ad2,atk,m,
+96g,9ci,m,
+f0r,f0z,m,
+dz6,kah,m,
+e4m,ks8,m,Doğukent Cami
+9dg,elp,m,
+cjk,kiy,m,
+l6o,g0x,m,
+hh8,ffq,m,
+dvb,f9e,u,
+6bl,q2l,m,4. Murat Camii
+fvy,jbi,s,Ahi Musa Mescidi ve Türbesi
+fm3,jbv,m,Alacalı Camii
+fth,jky,m,Harput Esediye Camii
+buy,c1u,m,
+dio,llp,m,
+d5o,mcc,m,
+ben,gop,m,
+chi,iuy,m,
+gea,j2v,m,
+9y5,knq,m,
+9h7,kkx,m,
+9h3,k0u,m,
+ece,h8k,m,
+a9x,p22,m,
+a2y,bqz,m,
+bxj,hbj,m,
+fed,f5c,m,
+awo,9eg,m,
+aqn,qf5,m,
+dt0,g95,m,Bölge Camisi
+di3,ha4,m,İzzet Paşa Camii|مسجد عزت باشا|İzzet Pasha Mosque
+cla,cy1,m,Tedaş Camii
+c77,byp,m,
+c7b,b4s,m,
+dc5,i64,m,Hasan Tahsinpaşa Camii
+e5x,hga,m,İmam Efendi Camii
+cz7,fb4,m,Sürsürü Mahallesi Yeşil Camii
+cjg,fbz,m,
+cuc,hxm,m,
+dli,gaf,m,
+cua,gbf,m,
+d8y,dyp,m,
+dc8,ci7,m,
+fpx,jhc,s,Arap Baba Mescidi ve Türbesi
+dd7,hci,m,Saray Camii
+d3m,hnv,m,
+cwd,igq,m,
+d9t,j0j,m,
+dse,j0y,m,Malabadi Cami
+e3g,j35,m,Fetih Cami
+ee8,jvt,m,
+sca,opm,m,Sungur Bey Camii
+dnl,h1z,m,İhsaniye Camii
+dqf,hi5,m,
+dwy,h7o,m,
+dkn,ht5,m,Kışla Camii
+diw,ji9,m,
+dwc,jme,m,H. Müyesser Emin Canpolat Cami
+cgl,df4,m,Hacı Feti Camii
+c3s,ar0,m,
+bte,avq,m,
+c66,col,m,Hacıoğulları Camii
+div,iqm,m,Kırklar Cami
+czq,d82,m,
+d8v,ddi,m,
+d75,ei2,m,
+don,grb,m,Tevfikiye Camisi
+bsf,jls,m,
+8v3,n59,m,
+csf,9qd,m,
+dfz,d9j,m,
+d1x,jyh,m,
+c5z,jpe,m,
+s6c,pc9,m,
+scw,p47,m,Çelebi Ağa Camii
+d79,gmp,m,
+dfw,g01,m,
+cbi,e8c,m,Hacı Mustafa Şahin Camii
+bb7,fg8,m,
+ad6,f6x,m,
+85l,c1c,m,
+8g4,7bp,m,
+6p3,593,m,
+3t2,4yz,m,
+4dp,1vv,m,
+48i,3jn,m,
+4v6,11t,m,
+b7d,3m2,m,
+co3,fy2,m,
+cks,hyo,m,Çimento Fab. Camii
+e3q,jve,m,
+96n,n67,m,
+8y4,o2t,m,
+96n,obt,m,
+9h7,pr9,m,
+9r3,q1n,m,
+a73,qlw,m,
+e5x,ujv,m,
+d0n,hea,m,
+cya,bzt,m,
+5rz,4ne,m,
+ciq,ghj,m,
+e5w,g6w,m,
+9mw,hw2,m,
+98j,jf3,m,
+8nm,j03,m,
+8pr,iqj,m,
+7uh,jo0,m,
+bk6,r31,m,
+eq1,izx,m,
+d3c,g75,m,
+cwq,fqn,m,Hacı Sabri Camii
+ct1,e2f,m,
+duc,f9e,m,
+ei5,5wq,m,
+elm,4ea,m,
+2o5,ix2,m,
+bjb,i0g,m,
+ehm,jik,m,
+dl6,hfh,m,
+ezb,cwi,m,
+ejo,dd9,m,
+cpr,di6,m,
+g2y,48m,m,
+cft,eig,m,İmam-ı Azam Camii
+cm8,ejf,m,
+d6f,hyx,m,Hacı Osman Camii
+dxb,htv,m,Onurlar Camii
+ec2,d50,m,
+bfy,b4g,m,
+d1l,fyw,m,
+che,jku,m,Karşıyaka Camii
+9nm,jeo,m,
+6cj,nq7,m,
+64w,r6x,m,
+a31,9ba,m,
+8xl,7zg,m,
+7ex,6jk,m,
+ce3,j8c,m,
+exn,b1p,m,
+92q,kw1,m,
+cw6,cog,m,
+3dr,7x2,m,
+c00,lwn,m,
+6ea,1ya,m,
+51d,ksb,m,
+619,tpi,m,
+86f,oma,m,
+b0l,r8p,m,
+f2l,kai,m,
+asx,gsn,m,
+c0i,g1w,m,
+c71,j7d,m,
+fb9,dkl,m,
+fsd,jiu,m,Sara Hatun Camii
+fqr,jer,m,Meydan Camii
+fpg,ja2,m,Ağa Camii
+fwg,joy,m,Harput Ulu Camii

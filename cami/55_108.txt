@@ -1,0 +1,103 @@
+cx8,awt,u,آرامگاه شهدای گمنام||Tomb of the Unknown Martyrs
+m8i,vtk,u,
+jw1,17d,m,مسجد امام شافعی
+edx,117,u,زیارتگاه کنار زیارت||Konar-e Ziarat Mausoleum
+b9r,ltj,m,مسجد شهرک مهر
+chw,n36,m,مسجد باین
+khm,fy,m,مسجد بیمارستان
+eou,tt2,m,مسجد جامع امیرالمومنین علی (عل||amiralmomenin ali
+ckr,aa9,u,مصلی قدیم
+cgz,bjy,u,بیت‌الرقیه
+ciu,bkq,u,حسینیهٔ حاج شاجان||Haj Shajan Husayniyya
+cko,anm,m,مسجد کربلایی حسن
+cvf,alz,m,مسجد پیر مکرم
+d3h,uhe,u,
+d2e,tek,u,
+28h,5ro,m,مسجد جامع ده میان||Deh Miyan Masjid
+lnb,wlx,u,
+r6y,wkm,u,
+ebj,q3n,m,مسجد جامع لار
+ahs,olh,u,
+38,2pc,u,
+28j,5rw,u,
+2ba,9ja,u,
+25n,92s,m,مسجد النبی
+cbb,mkt,u,
+e22,qce,m,
+ea9,bcc,u,
+czy,afk,m,مسجد ولیعصر||Valiasr Mosque
+cwn,afc,m,مسجد الغدیر||Alghadir Mosque
+con,ad3,u,حسینیهٔ چهارده‌معصوم||Chahardah Masoum Husayniyya
+cq4,ajo,m,مسجد جامع||Jameh Mosque
+cy3,a4v,m,مسجد مهدیه||Mahdieh Mosque
+cv4,ahu,m,مسجد آخوند||Akhond Mosque
+cws,ajt,m,مسجد سیف‌الدین||Seyfoddin Mosque
+csr,ad4,m,مسجد جوادالائمه||Javad ol-Aemmeh Mosque
+cq6,aew,m,مسجد بقیةالله||Baqiyyatallah Mosque
+cli,ahd,u,بیت‌الزهرا||Beyt oz-Zahra
+cj9,ajk,u,حسینیهٔ ولیعصر||Valiasr Husayniyya
+cig,aiq,m,مسجد سیدالشهدا||Seyyedoshohada Mosque
+cez,arq,u,حسینیهٔ حضرت زینب||Hazrat Zeynab Husayniyya
+ch0,asf,m,مسجد صاحب‌الزمان||Saheb az-Zaman Mosque
+cg7,anj,m,مسجد جوادالائمه||Javad ol-Aemme Mosque
+cdp,b0j,u,حسینیهٔ ابوالفضل||Abolfazl Husayniyya
+cpu,bei,m,مسجد شهرداری||Shahrdari Mosque
+d2x,chz,m,مسجد چهارده‌معصوم||Chahardah Masoum Mosque
+dnk,a0u,u,حسینیهٔ شهدا||Shohada Husayniyya
+dqn,ayd,m,مسجد امام زین‌العابدین||Emam Zeynolabedin Mosque
+db2,9vv,m,مسجد فاطمةالزهرا||Fatematozzahra Mosque
+dpk,9ld,m,مسجد امام حسین||Emam Hossein Mosque
+dlx,ai8,m,مسجد امیرالمؤمنین علی||Amir al-Momenin Ali Mosque
+c91,aau,m,مسجد النبی||An-Nabi Mosque
+ean,arg,m,مسجد حضرت خدیجهٔ کبری||Hazrat Khadijeh Kobra Mosque
+cpe,bku,m,مسجد الزهرا||Az-Zahra Mosque
+dfg,as3,m,مسجد امام حسن عسکری||Emam Hassan Askari Mosque
+cnq,aex,m,مسجد علی بن ابی‌طالب||Ali Ebne Abitaleb Mosque
+cmk,aiq,m,مسجد علی بن موسی الرضا||Ali Ebne Mousa Ar-Reza Mosque
+evj,a7z,m,مسجد قبا||Qoba Mosque
+d93,aco,m,مسجد امام جعفر صادق||Emam Jafar Sadegh Mosque
+d5n,atw,m,مسجد باب‌الحوائج||Bab al-Havaej Mosque
+de0,b8p,u,حسینیهٔ امام حسین||Emam Hossein Husayniyya
+cs6,aht,u,بیت‌الزینب
+cn0,aal,u,
+cl3,bdr,u,
+cjg,c0f,u,
+cpu,alk,u,قدمگاه حضرت ابوالفضل
+cdy,btv,m,مسجد امام رضا||Emam Reza Mosque
+cik,ajd,m,مسجد امام حسن مجتبی||Emam Hassan Mojtaba Mosque
+cos,a0o,m,مسجد امام موسی کاظم||Emam Mousa Kazem Mosque
+cms,a39,m,مسجد ابوفاضل||Aboufazel Mosque
+c66,bcd,m,مسجد امام جعفر صادق||Emam Jafar Sadegh Mosque
+c6c,axj,m,مسجد ابراهیم خلیل‌الله||Ebrahim Khalilollah Mosque
+csh,aki,m,مسجد حاج ابوالحسن||Haj Abolhassan Mosque
+cve,alp,m,مسجد حاج حسینا||Haj Hosseina Mosque
+cve,alk,u,بقعهٔ پیر مکرم||Pir-e Mokarram Tomb
+c4p,arj,u,حسینیهٔ علی بن موسی الرضا||Ali Ebne Mousa Ar-Reza Husayniyya
+cpc,b8f,m,مسجد امام سجاد||Emam Sajjad Mosque
+d3f,akg,m,مسجد حاج شیخ حسن||Haj Shikh Hassan Mosque
+dqp,odv,m,مسجد دارالرحمه
+eib,qov,m,مسجد احمدی
+e2w,qd8,m,مسجد
+dx3,qu5,m,مسجد النبی نیروی انتظامی
+awb,qdi,m,مسجد جامع اهل سنت خور
+cu2,ada,u,حسینیهٔ اعظم||Azam Husayniyya
+cb8,ams,m,مسجد قمر بنی‌هاشم||Ghamar Bani Hashem Mosque
+cr3,btp,m,مسجد امیرالمؤمنین||Amir al-Momenin Mosque
+z9k,po1,m,مسجد صاحب الزمان ع
+z48,pmm,m,مسجد جامع
+dnh,r5n,m,مسجد حضرت امام علی
+eml,qlt,m,حسینیه فاطمه زهرا
+e60,qba,m,حسینیه آقا کاظمی
+ee7,q7i,m,حسینیه سادات
+ej7,qjn,m,شاه سلطان عباس
+ea5,qm6,m,مسجد امام رضا
+dz0,qds,m,مسجد شاهزاده
+dmr,q5i,u,قبله دعا
+dsk,q8l,m,مسجد ولیعصر
+e9h,qx2,m,مسجد امام خمینی
+e72,rq0,m,حسینیه باب الحوائج
+efe,rbf,m,مسجد ابوالفضل العباس
+epr,qfj,m,مسجد امام حسن مجتبی
+eoc,qgp,u,حسینیه استوار
+eoy,q3f,m,مسجد امام حسن عسکری
+e56,pqb,m,حسینیه اعظم

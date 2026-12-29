@@ -1,0 +1,88 @@
+jox,js,m,4th Mile Masjid
+jzb,kc,m,Dwaraka Juma Masjid
+595,k2y,u,
+j1p,zl,m,karattukunnu juma masjid
+ll,120q,m,||Mosque
+4i,11wp,m,||Mosque
+ci0,jix,u,
+cqt,key,m,Chungam Juma Masjid
+8e0,6fh,u,
+a5a,j1g,m,Malavayal Juma Masjid
+335,df8,u,
+cbc,cki,u,
+a5g,j1s,u,Essatul eslam Mdrasa
+h7v,bnh,m,Kenichira Juma Masjid
+cf4,in0,m,Dhottappankulam Masjid
+mwy,cpg,m,Rahmania Juma Masjid
+euw,l5v,m,nooriyya masjid
+43o,aaq,m,Juma Masjid
+8xi,6f6,u,
+9me,2gn,m,Masjidul Rahma
+bid,9wg,m,Nasuruthul Islam Sangam Masjid
+7ln,mjo,m,Masjid
+ac9,54,m,Kundilagadi Masjid
+9lf,68q,m,emily juma masjid
+coi,kad,m,Mosque
+afs,gxj,m,muslim mosque
+8zt,i2x,u,
+1yb,ant,u,
+p0i,24y,m,Ondayangadi Juma Masjid
+dl7,egn,m,AP Masjid
+huy,5n2,m,Crescent Public High School Mosque
+d1f,o5i,m,Sidhiquel Akbar Jumua Masjid
+gar,63l,u,Pachilakkad
+ilc,5t2,m,salma masjid
+17e,abw,m,kalladi maqamdarga sherif
+2e3,ztu,u,
+2aa,zyp,u,
+2px,2bw,m,
+it4,fgo,u,
+f46,ft,m,Nadammal Juma Masjid
+71s,fnw,m,Cheengavallam Juma Masjid
+jho,nn,m,Kattichirakkal Juma Masjid
+e1t,joa,m,Vellimad Juma Masjid
+6kv,k3u,m,Masjidul Surur
+207,dje,m,Valathoor Juma Masjid
+nae,8p,m,Mananthavady Town Juma Masjid
+nfu,g9,u,
+nfg,81,m,Muassa Juma Masjid
+m6e,96,u,
+dab,65h,m,Mosque
+din,5u8,m,Juma Masjid Kambalakkad
+chq,i53,m,Juma masjid
+cf8,k42,u,
+830,p35,u,Muum
+8oi,385,u,
+88d,5w9,u,
+8ea,6aq,u,
+a0e,nz7,u,
+8lz,6ct,m,Kalpetta Juma Masjid (Valiya Palli)
+8i7,od7,m,
+bir,mfj,m,
+8yv,67n,u,
+8z5,67r,m,
+9ab,3id,m,
+ih3,5lt,m,mosque panamaram
+j97,189,m,East Kellur Juma Masjid
+j1q,zm,m,karattukunnu juma masjid
+990,25t,m,mujahid mosque(jamayathul islam society)
+95h,27q,m,AP Mosque
+961,2b0,m,Mosque sunni
+43u,30b,u,
+517,3cr,u,
+dlu,aij,m,
+cex,cg8,u,
+cd8,cox,u,
+mwx,cpl,u,muslim tomb,pulpally
+col,kad,u,
+43k,bly,m,Arrapetta juma masjid
+48n,a1z,m,Meppadi mosque
+h7x,bng,m,Kenichira Juma Masjid
+afv,gxf,m,kuppakkolly mosque
+jig,y4,u,
+ilf,5oy,m,OLD MOSQUE PANAMARAM
+hnn,5pl,m,VADACHAL MOSQUE
+jeo,57y,u,KAITHAKAL JUMA MUSJID
+joy,4xl,u,KAITHAKAL JUMA MASJID
+igj,5p0,m,JAMATH MOSQUE
+jlh,237,m,Aaram Mile Mosque

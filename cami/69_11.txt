@@ -1,0 +1,64 @@
+s6v,gqu,m,Mosquée El Atik;مسجد العتيق
+adb,q4z,u,
+qzd,h02,m,Mosquée Amr ibn Al As;مسجد عمرو بن العاص|مسجد عمرو بن العاص
+xlt,11wf,u,علي بن ابي طالب
+j1l,ve0,m,مسجد الفاروق
+q61,hqj,m,Mosquée Al-Hassan et Al-Hussein;مسجد الحسن و الحسين|مسجد الحسن و الحسين
+sjn,t06,u,
+qu7,mqn,m,Mosquée Abu Bakr Al Siddiq|مسجد ابو بكر الصديق
+y0d,123e,m,مسجد ابو ذَر الغفاري
+quf,o2m,m,مسجد السدرة شتمة بسكرة||Mosque of Sedra in Chetma Biskra
+qva,nja,m,المسجد العتيق شتمة بسكرة||Old Mosque of Chetma
+n25,yki,m,مسجد أبي التقى
+r22,f6k,m,mosque okba ben nafea
+s1t,gg8,m,مسجــد القــــدس Mosquée ELKODS
+rok,jek,m,Mosquée Cheikh El Bachir El Ibrahimi;مسجد الشيخ البشير الإبراهيمي|مسجد الشيخ البشير الإبراهيمي
+sao,eql,u,
+t9z,fbp,m,Mosquée AADL;مسجد AADL|مسجد AADL
+ad6,q4u,u,
+rom,f29,u,
+qy3,g6d,m,مسجد السنة
+qvb,hrt,m,Mosquée Elbadr;مسجد البدر|مسجد البدر
+10fj,9zn,u,
+qab,g6a,m,Mosquée Et-Tawba;مسجد التوبة|مسجد التوبة
+qkj,hf9,m,Mosquée Abou Oubaïda;مسجد ابو عبيدة ابن الجراح
+rsm,gxj,m,Mosquée Tayeb Okbi;مسجد الطيب العقبي|مسجد الطيب العقبي
+rnh,gi4,u,
+qcd,gs8,u,
+cwp,50h,u,
+mdy,7pw,m,
+mdx,7po,m,مسجد علي بن ابي طالب
+qop,h31,m,Mosquée El Boukhari;مسجد البخاري|مسجد البخاري
+qto,gtn,m,Mosquée En-nasr
+rbk,h3j,u,
+rdn,hn3,m,La Grande Mosquée;الجامع الكبير|الجامع الكبير
+lis,5an,u,
+ra9,jks,m,Mosquée Abou Zohra;مسجد أبو زهرة|مسجد أبو زهرة
+r4f,gyr,u,
+r49,h8k,m,Mosquée Ibn Abbas
+rf6,it4,m,Mosquée El Feth
+rhc,i4f,m,مسجد عبد القادر جيلاني
+r75,fsu,m,Mosquée Abi Ayoub Al-Ansari|مسجد أبو أيوب الأنصاري
+qq7,fmp,m,Mosquée Es-salem
+r03,hdh,u,
+qqc,hwr,m,Mosquée Sidi Sahbi
+rpj,jpd,u,
+rqa,il1,u,
+jh3,vms,m,مسجد مالك إبن أنس
+jto,vhk,m,|مسجد أبو المهاجر دينار
+s2p,icq,m,مسجد عثمان بن عفان
+rv7,it9,m,
+cn8,2y6,u,
+12jh,l8q,m,مسجد مصطفى بن رمضان
+1274,kzo,m,مسجد السنة
+rxu,jbt,m,Mosquée Houdhaïfa ibn al-Yaman;مسجد حذيفة ابن اليمان|مسجد حذيفة ابن اليمان
+qe8,gdz,m,Mosquée Abouemohadjir Dinar;مسجد ابو المهاجر دينار|مسجد ابو المهاجر دينار
+s5u,iul,m,
+n21,ykl,m,
+c1h,nc,m,
+qtx,ewf,m,
+sal,ih2,m,Mosquée Si El Haoues;مسجد سي الحواس|مسجد سي الحواس
+qfm,egm,m,
+q2m,jtx,u,
+jeq,w1u,m,مسجد أبي بكر الصديق
+qqb,h9j,m,Mosquée Saâd;مسجد سعد ابن ابي وقاص

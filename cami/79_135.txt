@@ -1,0 +1,33 @@
+jt3,1kg,m,Alam ota jome masjidi
+ipa,a1h,m,Baxmal markaziy masjidi
+idh,b2z,u,
+vnk,tvg,m,jom'e masjid
+j6g,9zi,m,O'ray jome masjidi
+iif,gcb,m,Novqa ota jome masjidi
+isi,c9t,m,Jarbuloq Uyas jome masjidi
+kzj,gyh,m,Mulla Umar jome masjidi
+ekd,viy,m,jom'e masjid
+f4j,vtl,m,jom'e masjid
+it6,1122,m,Abay jome masjidi
+nzl,m6o,m,jom'e masjid
+o57,jvh,m,jom'e masjid
+cth,1sf,m,jom'e masjid
+d8a,4wi,m,Abu Hanifa jome masjidi
+fk4,55y,m,Qoratosh jome masjidi
+j24,ub9,m,jom'e masjid
+10qn,7am,m,Fayzulloh Maxdum jome masjidi
+vck,ago,m,Ma'rifat jome masjidi
+iyb,lf3,m,Bog‘imozor jome masjidi
+hy1,m7h,m,Abulqosim Xo'jaqulov jome masjidi
+101v,129u,m,Malik ota jome masjidi
+wf4,q8b,m,Parpi ota jome masjidi
+126c,wam,m,Ardaxshon jome masjidi
+htr,b64,m,O'smat ota jome masjidi
+h6l,c2i,m,Rahmatulloh ota jome masjidi
+jtk,boo,m,Ismat ota jome masjidi
+lef,spl,m,Molguzar jome masjidi
+hlu,y3z,m,Sulaymonxon hoji Tursunxon o'g'li jome masjidi
+f0k,4m5,m,Qatortol jome masjidi
+v9d,dy9,m,Sa'id ibn Vaqqos jome masjidi
+1030,6q9,m,Qashqabuloq jome masjidi
+icu,b81,m,Jabbor o'g'li Jumaqul jome masjidi

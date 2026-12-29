@@ -1,0 +1,9 @@
+1214,jc9,m,مسجد الرحمن
+se6,qpz,m,مسجد ال رمضان بندار الشرقيه
+p2b,qpy,m,
+s4b,rbz,m,مسجد مساكن بندار
+rvp,rzz,m,مسجد النفق
+sgw,qmn,m,مسجد آل حمد
+shv,qyi,m,مسجد آل عوض||Al Awad Mosque
+sku,qsn,m,مسجد آل سلطآن||Al Sultan Mosque
+pyf,u6x,u,

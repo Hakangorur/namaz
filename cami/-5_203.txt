@@ -1,0 +1,60 @@
+rt9,x2k,m,Masjid Baiturrahman
+s0f,waa,m,Jam'atul Muttaqin
+tce,zla,m,Baitul Qirom
+ty5,11se,m,
+ry0,vku,m,At-Taqwa
+ndk,k9m,m,Al-Ikhlas
+l85,e22,s,Musholla Nurul Islam
+ojm,ma1,m,Nurul Islam
+ooj,aha,m,Nurul Huda
+n7j,btr,m,Nurul Ikhsan
+nr1,bio,m,Nurul Hikmah
+mw1,crv,m,Nurul Hikmah
+ogs,abs,m,Masjid Taqwa
+o92,a1x,m,
+rav,aw2,m,
+qc7,anx,m,
+nrl,8xe,m,Nurul Ihksan
+otk,10a,m,
+o9n,lz,m,
+oid,o3,m,
+ooe,hu,m,
+j4v,2mh,m,Masjid At-Taqwa
+irm,2ss,m,Masjid Jabal Rahmah
+pro,2dv,u,
+pgy,2ew,u,
+kdl,zm,m,Masjid Raya Talang Kemuning
+owk,18h,u,
+owc,18v,u,
+owg,18p,u,
+ltk,nb,m,
+pzq,2ec,u,
+ldi,2m7,m,Masjid Raya Lolo Gedang
+pr2,79t,m,Masjid Mujahidin
+o0a,9ty,m,Masjid Nurul Ikhlas
+nxv,9qk,m,
+neo,jyu,m,
+tqy,11e1,m,Masjid Al-Falah
+tny,116x,m,
+t4d,101u,m,
+u3r,11xn,m,
+poq,75z,m,Masjid Istiqomah
+kxw,hw1,m,Masjid Al-Hijrah
+tuh,12hi,m,Masjid Baitul Quddus
+tln,xxv,m,Mushalla Al-Munawarah
+s56,5m9,m,Masjid Nurul Falah
+sbh,5jh,m,Jihadul Ichsan
+lbd,e0s,m,Masjid Nurul Islam
+pdw,7kh,m,Masjid Al-Ikhlas
+snc,48s,m,Masjid Subulussalam
+sqt,4rv,m,Baiturrahim
+s7y,2ba,m,Nurul Fata
+s0e,2fw,m,Masjid Raya Karang Pandan
+sh4,230,m,Baitul Makmur
+t8m,21n,m,Masjid Al-Madani
+t3d,1q6,m,Masjid Nurul Ikhsan
+uhz,3bj,m,Masjid Al-Furqon
+u3e,14j,m,Masjid Taqwa
+soa,55q,m,Nurul Iman
+sio,5dz,m,Mushalla Nurul Hikmah
+tq4,zq,m,Mushalla Nurul Amal

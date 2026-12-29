@@ -1,0 +1,272 @@
+8v0,h4o,m,Mosquée
+638,ao4,u,
+559,a22,u,
+6hn,8q1,u,
+6qk,8x7,u,
+37y,bj4,m,Mosquée de Farako Mountougoula
+kuf,n05,u,
+cco,366,u,
+6if,67f,m,Mosquée de Hanifa
+c2x,3ac,u,
+dys,37x,u,
+d47,3fk,m,
+d6q,33i,m,
+8mj,2qo,m,Mosquée Al Rahma
+c7u,5fs,m,Mosquée AMUPI
+7tg,2dw,u,
+9oh,62s,m,
+a61,4ti,m,Mosquée Dar Rachard
+99j,3u1,m,Mosquée wagabia
+97o,2zi,u,
+8hj,20p,u,
+7p5,6et,u,
+8hg,6u2,u,
+6gl,xs,m,Mosquée de Kalaban Coura
+64m,gvo,u,
+cz0,1nr,u,
+8ct,cd4,u,Zawia Tidjania
+6nf,3jd,u,Zawia de Mahi Haïdara
+b90,1me,u,
+6hc,44q,u,
+gmt,29f,m,
+ejb,2hy,u,
+fvl,2d8,m,
+6g1,n7o,u,
+hp1,31h,m,Mosquée Marché Falayan||Falayan Market Mosque
+99k,65j,u,
+6qy,clw,u,
+5t3,6fw,m,Mosquée Zavia
+5jx,lj,m,Mosquée Verte
+925,16y,u,
+5dl,1cq,u,
+7an,3tb,m,Mosquée de Faladié
+6bx,4n7,m,Grande Mosqué Attbougou
+5k8,1bx,m,Mosquée et Madersa Darl Al
+zx,dc,u,
+6v4,4ak,u,
+eyt,2vd,u,
+83k,2rv,u,
+4q1,kp,u,
+bmj,3r9,m,Mosquée Ousmane Madjid
+91m,38r,u,
+971,tf,m,Mosquée Boua Keïta
+dip,5pd,m,Mosquée Sunnah de Boulkassoubougou
+95y,sq,m,Mosquée Badala
+10h,9h,u,
+2z7,6kb,u,
+bj8,3i3,m,Mosquée de Bougouba
+4tq,d0,m,Mosquée Rassoulou Allah SAW
+bbh,169,u,
+1zb,e5x,u,
+7o4,3yg,u,OMCG Roqya Coran Guérit
+77t,bp0,u,
+ax5,252,u,
+b3k,20a,m,MOSQUÉE SANS FIL
+d4h,3x8,u,
+7up,59w,m,MOSQUÉE MAZDJIDOUL ZERNY
+7ql,1jb,u,
+7j9,3jv,u,
+5jv,1zy,u,
+eau,4ey,u,
+b1x,2f1,u,
+6yn,wj,m,MOSQUÉE HABIB LAH
+52g,pa,u,
+59u,18h,u,
+7es,60q,m,Mosquée Oudou Koné de 700 logements
+8q4,1r3,m,al izza mosque
+6fp,2nb,u,
+5jg,32o,m,Mosquee
+6j3,nag,u,
+90l,3u4,u,Sory ka misiri
+6rr,3ol,u,
+fia,43n,m,Mosquée
+bc1,iy,m,Grande Mosquée de Bamako|مسجد باماكو الكبير
+726,1hq,m,Mosquee Leyl Atoul Kha Dri
+6lw,at3,u,Diallo ka missiri
+b4o,it,u,
+8mh,34y,m,
+b9k,bo6,u,
+czx,2t6,u,
+66p,ra,m,
+dcg,2fb,u,
+75e,ay3,m,
+9ko,e23,m,
+cn9,2d6,m,Grande Mosquée de l'Hippodrome
+e0e,11a,m,
+e3k,51t,m,
+d0q,5ec,u,
+dmv,37o,u,
+6cb,41n,m,
+az1,47,u,Yacouba Guidon
+657,4xn,u,Village CAN
+8jt,3qo,m,Mosquée Sokorodji Sugu
+8or,2kg,m,Mosquée de Faso Kanu
+3aw,a50,u,
+dvk,cii,u,
+50y,6rn,u,
+4v3,69r,u,
+jh9,3v5,u,
+259,h37,u,
+6cu,4ez,u,
+647,5i8,m,
+8ax,xl,m,
+2j5,n3l,u,
+2ji,nqu,u,
+cow,5eh,u,
+da0,6k1,u,
+d7h,2ma,m,
+84x,1z9,u,
+3kz,66,u,
+40z,86,m,
+7s6,82u,u,
+gf4,d6q,u,
+p1g,487,u,
+967,jd,m,
+6ok,3wz,u,
+8vd,2wd,u,
+5eh,mzg,u,
+e12,4jy,u,
+dq4,4hn,u,
+f5f,f3t,u,
+ehh,4v3,u,
+7g5,so,u,
+7t2,5wx,m,
+9ol,6rm,u,
+7qi,6ex,m,Deuxième mosquée Kodjalani
+8cy,2bl,m,
+6ru,3op,m,
+720,3gw,m,Mosquée de Faladié Sokoro
+a75,6nh,m,Mosqué sema Missabougou
+79a,45u,u,
+79i,1r1,m,Mosquée Abdoul Wahab D
+7ed,1sh,m,Mosque koda
+6ci,5h1,m,
+7yd,42f,m,
+7tb,5xy,m,
+dbu,68k,m,
+8dd,1je,u,Fila missiri
+8jy,1m0,u,
+7pf,1se,u,
+732,3i9,m,
+91t,jq,m,Mosquée Badalabougou
+5p3,m,m,
+6mi,4a6,m,Mosquée de la Tour de l'Afrique
+68i,5d3,m,
+5ti,5t6,u,
+761,5ua,m,
+31s,6kv,u,
+33g,6a0,m,
+707,ahs,m,
+b3o,20a,m,
+4ji,85,m,Masjid al Hadji Wandja
+cqs,4l1,m,
+5u5,2bm,u,
+7p6,6eu,m,
+7ts,1k1,u,
+6fs,2n5,m,
+3av,3zn,u,
+4zu,1b9,u,
+48g,11o,m,
+5jc,32b,m,
+837,15x,m,
+8lv,19p,u,
+8n9,42d,m,
+bkm,4q5,m,
+cwb,1t3,u,
+ct9,3n9,m,Mosquee de Korofina-Nord
+cp1,3bk,u,
+d4o,1y6,m,
+7zx,3lh,m,
+7h5,2pd,m,
+79b,2tm,m,
+8qy,17,m,
+9bg,9q,m,
+7kt,1ke,u,
+dp1,o8,m,
+7x7,1cc,u,Flamisiri
+cn7,2d5,m,Grande Mosquée de l'Hippodrome
+8ch,2o,m,
+5dw,p8,m,
+6j3,34y,m,Mosqué Baby
+6b8,20g,m,
+dsy,6tz,m,
+87t,7x,m,
+7m8,5s5,m,
+6ob,acd,m,
+7ud,cd8,m,
+7su,91e,m,
+7ok,aa6,m,
+7pz,c4n,m,Grande Mosquée de Niamana
+7kd,b3u,m,
+epl,cel,m,
+7gu,7x7,m,
+br0,22n,m,Mosquée de Bakaribougou
+6jl,5pc,m,
+6kk,4nz,m,Mosquée Kadiatou Thiam
+68a,53q,m,Mosquée de la Tour de l'Afrique
+9jl,65b,m,
+a1t,76c,m,
+7qv,ch8,m,Mosquée Fourqan
+67c,3k,u,
+ehl,4vf,m,
+fat,2io,u,
+elx,5ml,m,
+18c,5ig,m,
+12v,7jj,m,
+1oh,5ii,m,
+yf,4vo,m,
+8bp,37m,m,
+bgl,3u5,m,Mosquée Bougouba Coura
+ebu,399,m,Mosquée de Vendredi
+ejj,38y,m,
+elc,37r,m,
+dh0,5y8,m,
+73j,a08,m,
+d69,2to,m,
+d2t,4uy,m,
+cse,6ll,m,
+ejy,431,m,
+eq6,4qy,m,
+ewq,556,m,
+ec6,6cd,m,
+flh,bhd,m,
+gc5,294,m,
+dy1,2un,m,Mosquée de Djanguinebougou
+eby,2xr,m,Mosquee Cherifla
+ef5,2gf,m,
+sac,yi5,u,
+8ys,6mm,m,
+8sk,7em,m,
+8wu,h41,m,Grande Mosquée de Baguinéda
+9eq,9y9,m,
+8ye,8vq,m,
+8wv,8rr,m,
+7hd,7mw,m,
+bc3,7z1,m,
+ci8,ng6,m,
+7wj,b1s,m,
+6se,i0b,m,
+6sf,hzw,u,
+7y5,gzu,m,
+7yh,gz9,u,
+6o2,253,m,Mosquée de ancien marché
+7l4,t1,u,
+7ft,sn,m,
+70k,13h,u,
+83n,wa,m,MOSQUEE PRIVEE
+8ap,1un,m,Mosquée masdjid zil jajali walikram
+5jo,2dc,m,Mosque du nouveau marché
+6c8,26f,u,
+er6,6bf,m,
+d0d,7lr,m,Grande Mosquée
+dzx,56a,m,
+g2g,2b8,m,
+75f,4hv,m,Mosquée de Banankabougou
+70q,42x,u,
+dq7,5cn,u,
+dam,59t,u,
+d8y,50r,u,
+dpb,68q,u,
+cbx,540,m,
+d40,5q0,u,
+dam,59x,m,

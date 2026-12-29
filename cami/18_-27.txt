@@ -1,0 +1,44 @@
+upk,qvf,m,Mosquée de Darah
+x2j,t20,m,Mosquée de Kalemodiadi
+xpg,sxt,m,Mosquée de Khibely
+y6a,ts2,m,Mosquée de Kènèdé
+yko,su2,m,Mosquée de Komokoyah
+100i,sxh,m,Mosquée de Morifindjan
+10c2,snr,m,Mosquée de Bayah
+xed,s23,m,Mosquée de Sabakhouré
+117t,qm0,m,Mosquée de Sagoyah
+w3g,qav,m,Mosquée de Madina
+wfl,px9,m,Mosquée de Guèmèkhori
+vns,q0h,m,Mosquée de Sagoyah
+v86,qaj,m,Mosquée de Sambayah forêt
+117n,roi,m,Mosquée de Sorywoula carrefour
+zvu,o2e,m,Mosquée de Kalema
+znz,my1,m,Mosquée de Modia
+wuy,na1,m,Mosquée de Dembayah
+x5q,ild,m,Mosquée de Gbaran
+x64,j6j,m,Mosquée de Mangué
+yh9,jdo,m,Mosquée de Dougayah
+zag,k6f,m,Mosquée de Gbayakhori
+125t,xy1,m,Mosquée de Laminaya
+124h,y4k,m,Mosquée de Bandalafinya
+125g,s8i,m,Mosquée de Soriwoula centre
+ds0,r3b,m,Mosquée de Contah
+zp9,zc1,m,Mosquée de Bambayah
+10ox,108f,m,Mosquée de Khoboto
+10fl,xsp,m,Mosquée de Yaya
+10h2,xzm,m,Mosquée de Tafori
+y68,12kr,u,
+x2e,zvw,u,
+112a,wot,m,Mosquée de Memalayah
+zmi,xqt,m,Mosquée de Kolibayah
+12cd,sn6,m,Mosquée de Filidè
+11xr,nh6,m,Mosquée de Dandayah
+z6q,ohy,m,Mosquée de Herico
+11wk,o8f,m,Mosquée de Koulèté
+yo9,ukw,m,Mosquée d'Allassoyah
+vx0,r3s,m,Mosquée de Katabé
+xd1,ve9,m,Grande Mosquée Préfectorale
+12ax,vj0,m,Mosquée de Wondi Fodéyah
+106q,10l0,m,Mosquée de Fodéyah
+we5,kuz,m,Mosquée de Tonkoyah
+xfi,vb7,u,

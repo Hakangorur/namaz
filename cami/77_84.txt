@@ -1,0 +1,62 @@
+11hp,sas,m,
+ari,39v,m,
+f9k,57n,m,
+vgw,5p,m,
+rj2,fgm,m,
+w57,ebm,m,
+110y,na9,m,
+bif,xtx,m,
+hn4,w4p,m,
+j9g,ytl,m,
+vh5,zj5,m,
+1l7,mr1,m,Seyyid Burhanettin Geylani Camii
+fma,pkj,m,
+b5p,7sg,m,
+j2p,zf0,s,Emir Bayındır Mescidi
+o5c,h0d,m,
+ouy,p4d,m,
+122f,mgf,m,
+t08,ryy,m,
+vgw,p7c,m,
+i7x,z95,m,
+iqg,zxs,m,
+jae,10n7,m,Büyük Cami
+mw,lze,m,Saadet Camii
+4r,lrk,m,Fazilet Cami
+13y,m20,m,Bahçelievler Cami
+12u,mdw,m,Hz. Ömer Cami
+164,lfu,m,
+129,ll2,m,
+2it,oae,m,
+1pi,knu,m,
+36c,htx,m,
+5wq,1f5,m,
+4iv,j2y,m,
+jki,129e,m,Merkez Ulu Camii
+j5n,zqc,m,camii
+cz8,nhh,m,
+5zo,1mv,m,
+3fb,8ob,m,
+1oy,lhf,m,Hz Osman Camii
+4f3,3s2,m,
+aq7,7l3,m,
+5hy,40m,m,
+5ko,3a1,m,
+joc,11lx,m,Hacılar Cami
+jyf,11vb,m,
+jbn,10v9,m,Selçuklu Camii
+1175,2nn,m,
+yxw,5ck,m,Mollakent Camii
+yme,5ab,m,
+100g,6r5,m,
+jtd,12d0,m,
+jax,wwl,m,
+5xr,1y4,m,
+5t3,19e,m,
+5nh,1v3,m,
+2fh,n59,m,
+99b,wfj,m,
+il6,10o2,m,Kadı Mahmud Cami
+ijm,10n1,m,İskender Paşa Cami
+a3o,xzj,m,
+4h5,2mp,m,

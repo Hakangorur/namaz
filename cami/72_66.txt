@@ -1,0 +1,60 @@
+c2d,qps,m,Hürrriyet Mahallesi Camii
+pvj,ve2,m,Saray Camii
+iyf,ux8,m,Eskiyürük Mahallesi Camii
+jrb,gij,m,Pembecik Mahallesi Dere Camii
+kv1,ojm,m,Teknecik Mahallesi Camii
+y32,pca,m,Kalfa Camii
+zpy,rn9,m,Örenpınar Mahallesi Cami
+lbp,yki,m,Emirhacı Mahallesi Camii
+b8p,a79,m,Akkaya Camii
+lp7,12ap,m,Çeçalanı Cami
+qxf,j6a,m,Bereket Mahallesi Camii
+nvz,5jj,m,Kızılca Mahallesi Camii
+z4s,6ij,m,Köseçobanlı Bardat Camii
+ydv,akb,m,Alanboğaz Camii
+ugd,ep3,m,Akova Mahallesi Camii
+ala,d7o,m,Mevlana Camii
+an5,dq3,m,Bilal-i Habeşi Camii
+wyr,mvd,m,Dayıcık Mahallesi Yeni Camii
+wv2,mjd,m,Dayıcık Mahallesi Belenbağ Camii
+q32,uwx,m,Merkez Camii
+t5c,vt6,m,Çukurasma Mahallesi Merkez Cami
+tgy,w3g,m,Tol Camii
+avl,oc1,m,Mevlana Camii
+m04,tvh,m,Bozağaç Mahallesi Camii
+puw,urx,m,Nişancılar Camii
+pj3,ves,m,Akdeniz Mahallesi Camii
+c46,qdx,m,Cumhuriyet Mahallesi Camii
+cw9,say,m,Karasaçlı Camii
+hb1,ukx,m,Hacı Emin Canpolat Camii
+ejw,hih,m,Gökçukur Camii
+7vm,sx,m,Kaledibi Mahallesi Camii
+ql0,usi,m,Hacıpınarı Nur Camii
+b7m,owa,m,Aydıncık Merkez Camii
+q0y,nao,m,Şeyhömer Mahallesi Camii
+rgq,ohq,m,İmamı Azam Camii
+osc,kg7,m,Ardıçpınarı Mahallesi Camii
+k2x,mk4,m,Gölpazarı Camii
+idk,n0y,m,Şehit Niyazi Kum Camii
+q09,h4b,m,Göktürk Mahallesi Camii
+qbc,i9e,m,Kutlubey Camii
+q9c,uae,m,Ayvalı Mahallesi Camii
+vmc,nd0,m,Nurullah Camii
+8jl,bd,m,Gökburun Camii
+80d,6y5,m,Tek Işık Camii
+8on,6zl,m,Tekmen Mahallesi Merkez Camii
+9hk,7zf,m,Meydan Camii
+ab9,9vb,m,Tekeli Maahllesi Merkez Camii
+aqz,c6v,m,Tekeli Mahallesi Camii
+7kb,1zb,m,Softa Camii
+cqx,12bp,m,Yanışlı Mahallesi Camii
+ql5,ui3,m,Alibey Camii
+7i4,2tv,m,Sazlıyokuş Camii
+aaq,m4a,m,Soğuksu Camii
+q4b,ug9,m,Hacı Ahmet Mert Camii
+qht,tle,m,Ayvalı Mahallesi Yeni Camii
+b6p,d8c,s,Sahabe Mescidi
+pr5,w49,m,Yenisaray Camii
+ccl,ta5,m,Hz. Ali Camii
+bx8,yfk,m,Karatepe Camii
+qxk,v8v,m,Hacı Bekir Pınar Camii

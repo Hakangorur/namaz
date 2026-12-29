@@ -1,0 +1,8 @@
+ifx,vat,m,Masjid At-Taqwa
+isv,wkc,m,Masjid Nurul Islam
+lqz,12b7,m,Masjid Nurul Huda
+l0b,11ec,m,Masjid Jami' Nur Rusdi
+ey6,rmj,m,Mesjid Air Balui
+azm,npm,m,Masjid Raudhatus Sa'adah
+ik6,4uq,m,
+iph,u51,m,Masjid Al-Amin

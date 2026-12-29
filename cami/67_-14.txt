@@ -1,0 +1,120 @@
+12fn,10l6,m,Mosquee F.A
+1216,102b,m,مسجد اليانس
+xjn,6dn,m,مسجد الأندلس
+w57,2n0,m,Al-Maghfira Mosque|مسجد المغفرة
+ywh,d6m,u,
+rtc,b2c,u,
+123t,9hy,m,Mosquee Al Motaqine
+uma,10a,m,مسجد التيسير
+faz,se0,u,
+vhy,6al,m,Mosquée Al Houda
+y3c,4x7,m,Harhoura Mosque|مسجد الهرهورة
+ysv,b01,m,Mosquée مسجد|مسجد
+11dn,exu,u,
+115g,8to,m,Mosquée Al Tauba مسجد التوبة|مسجد التوبة
+1039,d1l,m,Masjid Mega Mall (sous-sol)
+z4o,868,u,
+wmz,3q5,m,Mosquée Anas Ibn Malek مسجد أنس بن مالك|مسجد أنس بن مالك
+tt7,2an,u,
+ywm,d6d,m,Mosquée Annasr|مسجد النصر
+10z0,8gx,m,مسجد الفاروق||Al Farouq Mosque
+10z9,8ga,m,مسجد الفاروق||Al Farouq Mosque
+106n,8sf,m,
+ws8,8l2,m,Mosquee Enasser
+tow,10t,u,
+qum,4up,u,
+1036,dry,m,Mosquée Alikhlas
+zwy,94r,m,مسجد دار الحديث الحسنية
+vdw,5rr,m,مسجد حمزة بن عبد المطلب
+xna,7xv,m,Mosquée Al Anouar مسجد الأنوار|مسجد الأنوار
+x3e,855,m,Mosquée Al Ihsane|مسجد الإحسان
+x6k,7ol,m,Mosquée Attaqwa|مسجد التقوى
+wrz,4yl,m,Abu Houraira Mosque|مسجد أبو هريرة
+w57,2n2,m,
+ocq,4hd,m,Mosquée Al Omrane
+wop,37h,m,
+11kz,l5p,m,مسجد وزارة العدل
+11kf,n6y,m,Masjid Wlad Jaber
+wm8,76r,u,
+xga,eyw,m,Mosquée Nabie Allah Yahya alayhi salam
+nwj,gox,m,
+np1,gt7,m,
+w0t,5wk,m,
+u99,625,m,Mosquée Bouzoubaa
+12fb,jl9,m,Mosquée Hassan II
+123j,kno,m,Mosquée Moulay Al-Hassan
+y2r,7us,u,Abou Bakr
+11id,9k6,m,Mosque El Mouhsinin
+12en,9q8,m,Umrah Mosque
+11xr,9s2,m,mosquée
+pgo,6nw,u,
+123u,9hw,m,
+11cn,a9h,s,Salle de prière ENSIAS|قاعة الصلاة
+4bu,11a9,u,
+pb9,78i,u,Sidi Yahya des Zaer
+zd3,99k,m,Mosquée Cheikh Seif
+z88,9uw,m,
+x7y,40n,m,Mosquée des médecins
+106h,8sp,m,مسجد الفردوس||Al Firdaous Mosque
+zpd,aq4,m,Mosquée Krakcho
+10lm,aot,m,Mosquée Lalla Soukaïna|مسجد للا سكينة
+11xc,d76,m,Mosquée Arrahma
+11nc,kbg,m,Masjid Omar Ibn Al Khattab
+wjh,7le,m,Mosque Al Fateh
+x62,7pc,u,
+uwi,5a7,u,
+v9f,6bp,m,مسجد العلويين
+12de,atp,m,Mosquée Anas Ibn Malek مسجد أنس بن مالك|مسجد أنس بن مالك
+11kq,9bi,m,Masjid Faouz
+10a7,kx9,u,
+zgb,kyp,u,
+12gc,kce,m,Masjid Mohammed VI
+113d,ddz,m,Mosquée Mouline مسجد مولين|مسجد مولين
+11bo,dpk,m,Mosquée Oum Kaltoum
+1100,8y4,m,Masjid Ouhoud
+117g,8wn,m,Masjid Imam Malik
+1192,94e,m,Masjid Nour Mohammady
+11f8,98s,m,Masjid Ummah
+115i,9db,m,Masjid Omar Ibn Khattab
+10t6,e0r,m,Masjid Addéae
+112q,ei9,m,Masjid Amina Bent Wahb
+114e,e5g,m,Masjid Oum Al Hani
+11jq,e71,m,مسجد الإمام الشاطبي||Masjid Imam Shatby
+11qv,dkz,m,Masjid Al Hansalli
+yvc,b5f,m,Masjid Guedira
+yyy,9yt,m,Masjid Ridouane
+10bp,c8n,m,Masjid Karrakchou
+127j,e4n,m,Masjid Hassan II
+121r,eb9,u,
+11zj,egb,u,
+122c,en7,u,
+11n2,e8y,m,مسجد دوار الحاجة
+11u7,epu,m,مسجد ام القرى
+10hi,dv3,m,Masjid Haj Riffi مسجد الحاج الريفي|مسجد الحاج الريفي
+zgz,e0i,m,Masjid Aoutaiba مسجد عتيبة|مسجد عتيبة
+xqw,ecu,m,Masjid Assalam
+xzx,duu,m,Mosquée Lalla Asma|مسجد لالة أسماء
+10pf,880,m,مسجد محمد السادس||Mohammed VI mosque
+10km,8q8,m,Masjid Al Mohssinine
+107p,8az,m,مسجد المسيرة
+1030,7km,m,مسجد الرضوان||Arridouan Mosque
+11gc,emp,m,Masjid Aljoud
+11ju,f7w,m,
+11re,9om,m,Masjid Abu Bakr Al Siddiq
+11rn,9jl,m,Masjid Bilal
+11i9,95h,u,
+wki,6l6,m,Mosquée Annour
+wdk,6vo,m,Mosquée Redouane
+ye4,a1d,m,Mosquée Lalla Khadija
+12fg,e9h,m,
+122w,a40,m,مسجد علال بن حسين||Mosque El Qamra
+11it,8n5,m,
+1187,8dq,m,
+z1p,94k,m,Masjid Al-Andalous|مسجد الأندلس
+xxz,8s5,m,مسجد البشير||Mosque Al Bachir
+q1g,5l3,u,
+po2,66p,u,
+10t4,9rg,m,مسجد الأخوة الإسلامية
+110d,a6v,u,
+w5s,1o4,u,
+11y9,bmp,m,|مسجد حليمة السعدية

@@ -1,0 +1,4 @@
+sn,ttg,u,
+24v,plf,u,
+1g9,p48,u,
+50z,vvf,u,Қосөзен

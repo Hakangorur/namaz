@@ -1,0 +1,7 @@
+dmx,nc3,u,
+14k,dlv,m,Botaland Mosque
+bqr,iob,u,
+cb5,idv,m,Buea town mosque
+xd,gn5,u,
+yg,gm1,m,Mosqué New Town
+sk,gr8,m,The biggest mosque

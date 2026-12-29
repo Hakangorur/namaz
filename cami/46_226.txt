@@ -1,0 +1,9 @@
+a73,kew,m,小东营清真寺|مسجد دونغيينغ‎|Xiaodongying Mosque
+bc1,jns,m,清真先贤古墓
+bbl,jns,u,
+b9y,jlv,m,
+b97,jlv,m,先贤清真寺||Xianxian Mosque
+b96,jlh,m,
+94k,j6r,m,濠畔街清真寺||Haopan Street Mosque
+bad,jlg,m,
+9ph,jkh,m,怀圣寺||Huaisheng Mosque

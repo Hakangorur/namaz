@@ -1,0 +1,66 @@
+eub,11ba,m,Yığar Mahallesi Yeni Camii
+9xo,ves,m,Harunlar Mahallesi Merkez Camii
+idi,x81,m,Kıllar Mahallesi Cami
+j1n,qg8,m,Yavaşlı Mahallesi Camii
+uvv,g10,m,Kurtuşağı Mahallesi Yeni Cami
+wkq,okn,m,Karşıyaka Mahallesi Şahadet Camii
+v7f,12jx,m,Saray Mahallesi Yeni Camii
+t10,6r1,m,Hasan Fatih Cami
+nbl,a3q,m,Koçyazı Mahallesi Merkez Camii
+n4p,a5y,m,Koçyazı Mahallesi Yeni Camii
+myq,ail,m,Koçyazı Mahallesi Fatih Camii
+oky,hig,m,Mevlana Camii
+obc,hnu,m,Hacışıho Camii
+o79,iir,m,Hacıköse Camii
+yz8,pdj,m,Küçükhasan Mahallesi Merkez Camii
+xnj,tud,m,Odabaşı Mahallesi Camii
+wbu,zfy,m,Karayayla Mahallesi Camii
+uxq,116z,m,Saray Mahallesi Emirdağ Camii
+qms,ugm,m,Sertler Mahallesi Camii
+fxs,xum,m,Eğrikuyu Mahallesi Camii
+eyc,119i,m,Yığar Mahallesi Toplum Camii
+e8n,mi1,m,Turgut Mahallesi Eskikışla Camii
+a59,v59,m,Harunlar Mahallesi Yeni Cami
+8dj,to6,m,Hursunlu Mahallesi Yeni Cami
+63k,9im,m,Mevlütlü Mahallesi Hayrat Camii
+1y6,5v2,m,Pazarkaya Mahallesi Eski Camii
+yff,f11,m,Yukarıali Çomak Mahallesi Camii
+n82,i9r,m,Eyüp Sultan Camii
+nho,igz,m,Ravza Cami
+nzy,iba,m,Selçuk Cami
+o8s,i1l,m,Çarşı Cami
+ol7,hva,m,Merkez Camii
+nms,i4c,m,Merve Camii
+oic,ite,m,Kuba Camii
+t9a,ygj,m,Hacıfakılı Mahallesi Camii
+u53,10o8,m,İmamoğlu Mahallesi Camii
+uqh,123e,m,Saray Mahallesi Merkez Camii
+8nn,tgs,m,Hursunlu Mahallesi Camii
+9qw,nze,m,Turgut Mahallesi Merkez Camii
+f18,jkg,m,Kuzören Mahallesi Halil İbrahim Camii
+es0,jiv,m,Kuzören Mahallesi Merkez Cami
+ezn,8sn,m,Cebrail Mahallesi Camii
+gt5,7cs,m,Sıram Mahallesi Camii
+i23,56j,m,Kargalı Mahallesi Cami
+iqh,1nh,m,
+6lh,e0p,m,Koraşı Mahallesi Camii
+cyb,bk8,m,Ayrıtepe Mahallesi Camii
+5tj,bta,m,Mevlütlü Mahallesi Camii
+1qz,5ss,m,Pazarkaya Mahallesi Eski Camii
+vqy,aen,m,Piribeyli Camii
+vt2,ao1,m,Piribeyli Merkez Camii
+vfb,ajs,m,Sögütlü Camii
+10i8,fwv,m,
+uo7,g5m,m,Kurtuşağı Mahallesi Osmanağa Camii
+rvu,joa,m,Meşelik Mahallesi Camii
+yp4,p01,m,Küçükhasan Mahallesi Camii
+prj,bl6,m,Yesilyayla Camii
+orf,hek,m,Esentepe Mahallesi Camii
+nzg,hqv,m,Selçuk Yeni Camii
+nry,itl,m,Yıldırım Camii
+44y,rf9,m,Yeşiloba Mahallesi Camii
+yfb,ybu,m,İshakuşağı Mahallesi Merkez Camii
+z4c,u8f,m,Adakasım Mahallesi Ada Camii
+wj3,7ss,m,
+q5c,rf8,m,Böğrüdelik Mahallesi Camii
+9wg,o3a,m,Turgut Mahallesi Yeni Camii

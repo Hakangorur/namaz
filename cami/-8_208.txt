@@ -1,0 +1,41 @@
+ekn,a6u,m,Masjid Nurul Iman
+ibf,e57,m,Masjid Karang Agung
+dhj,bop,m,Masjid Rahmah
+jif,ct2,m,Masjid LDII Karang Sari
+g3k,dhy,m,Masjid Al-Hikmah
+al6,8cz,m,Masjid At-Taqwa
+j7l,dfk,m,Masjid Jami' Al-Muhajirin
+ds1,c02,s,Musholla Al-Ikhlas
+avs,41v,m,Masjid Nurul Iman
+e1x,d6x,m,Masjid Al Barokah
+441,9j7,m,Masjid Darussalam
+k4y,gha,m,Masjid Jauharul Anwar
+o97,owz,m,Masjid AL FALAH Lubai
+s3n,m7a,m,Masjid Darul Falah
+u3u,lu4,m,Masjid Al - Hasyimi Mandi Angin Sukamerindu
+v0z,lmk,m,Masjid DARULMUTTAQIN
+vhd,l9s,m,Masjid Bathah
+rgb,s9f,m,Masjid At Taqwa Jiwa Baru
+rjr,s9k,m,Masjid QOBA Desa Jiwa Baru
+zb6,1060,m,Masjid Pangeran Abdul Wahab
+lah,jwc,m,Masjid Al-Ikhlas Desa Menanti
+nl7,1062,m,Masjid Jamiatul Muamallah
+111z,jsk,m,Masjid Ruhul Islam
+yh9,kpy,m,Masjid Jami' Al Furqon Mosque
+zv4,jse,m,Masjid Abu Bakar As-Siddiq
+zkw,jv0,m,Masjid Ashabul Jannah
+ze9,jnz,m,Masjid At-Taqwa
+api,7km,m,Masjid Al Amin
+b6p,829,m,Masjid Al Amin
+92x,864,m,Masjid Al Mujahirin
+ekm,a6w,m,
+hph,dw9,m,Masjid Nurul Azhar
+ibb,e4p,u,
+hp2,cpb,m,Masjid Jamis Ar-Rahman
+i0e,cqw,m,Masjid An-Nur
+hk7,cwj,m,Masjid Baitul Mubaroq
+e8j,k4v,u,
+eeb,l68,u,
+e7l,kkk,u,
+e11,kaz,u,
+yr5,st6,u,

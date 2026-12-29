@@ -1,0 +1,5 @@
+nv1,b0c,m,清真西寺||West Mosque
+n86,au3,u,清真南寺
+nen,af7,u,祥和清真寺
+q3o,h3j,u,团结清真寺
+nt4,bi2,m,清真大寺|جامع خو خا خاوتا|Great Mosque of Hohhot

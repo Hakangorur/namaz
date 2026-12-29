@@ -1,0 +1,5 @@
+s50,1l4,m,المسجد الكبير||The Grand Mosque
+tv3,27z,m,مسجد جامع بوموسی|مسجد جامع أبو موسى|Boumousi Grand Mosque
+txb,2b2,u,حسینیه قمر بنی هاشم||Husseiniyeh Qamar Bani Hashem
+s5f,1uf,m,مسجد حسن ابن ثابت||Hassan Ibn Thabit Mosque
+sho,1va,m,مسجد سلام|مسجد السلام|Salam Mosque

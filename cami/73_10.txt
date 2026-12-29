@@ -1,0 +1,164 @@
+8tu,4qo,u,Lǧameɛ Ifuɣalen
+40a,j93,m,Mosquée El Nour
+46k,jhh,m,Mosquée Tizi El Ouali
+b0q,126y,m,Mosquée d'Aït Achour
+jjf,6k4,m,Masdjid Sidi El Mouhoub|مسجد سيدي الموهوب
+k1l,5z9,m,|مسجد سيدي والي|Masdjid Sayyidi Wali
+jn2,60f,m,Masjid Sidi Abdelhaq|سيدي عبد الحق
+l3r,1yl,m,|مسجد سيدي لخضر|Sidi El Khider mosque
+47x,wzo,u,Sidi Ahmed Saâdi
+iyx,4e5,u,
+kn4,4tw,m,Mosquée Al Ihsan|مسجد الاحسان
+ghd,1kt,m,Mosquée Ibn Toumert|مسجد بن ثومرث|Mosque Ibn Toumert
+9dk,35,m,Mosquée Taddert Tamokrant|مسجد ثادرث ثامقرانت
+hvq,3yr,m,|مسجد إغيل أوعزوق
+3go,vvw,u,Djamaâ Assouel
+9o9,pwc,m,mosque Souk El Ténine Centre مسجد سوق الاثنين المركزي|مسجد سوق الاثنين المركزي|Mosque Souk El Ténine Centre
+9gw,mt5,m,mosque louta مسجد لوطا|مسجد لوطا|mosque louta
+6tw,q7k,m,مسجد أيت عنان||Ait-Anane Mosque
+3eb,itz,m,mosque riff مسجد ريف|مسجد ريف|mosque riff
+3iq,jg7,m,
+91g,cpr,u,
+lg3,zz,u,
+cyg,c33,m,Mosquée Bilal Ibn Rabah مسجد بلال بن رباح|مسجد بلال بن رباح|mosque Bilal ibn Rabah
+bun,emc,m,mosque Othmane Ibn Aafane مسجد عثمان بن عفان|مسجد عثمان بن عفان|mosque Othmane Ibn Aafane
+jok,6be,m,Mosquée Sidi Sofi|مسجد سيدي صوفي|Mosque Sidi Sofi
+js1,6b8,u,
+jw8,6kc,m,Mosquée Abu Sufyan|مسجد أبو سفيان|Abu Sufyan Mosque
+atw,sbw,u,
+ahg,int,m,مسجد أوقاس||Aokas Mosque
+681,kgp,m,مسجد تازروت||Tazroutsr Mosque
+a87,hpl,m,مسجد تابلوة||Mosque Tabelout
+8i3,gmt,m,Mosque Hamza ibn abd al muttalib مسجد حمزة بن عبد المطلب|مسجد حمزة بن عبد المطلب|Mosque Hamza ibn abd al muttalib
+8uv,iue,m,مسجد عليون||Alioun Mosque
+b08,h8b,u,
+8ys,knl,m,mosque Abd el Hamid Ibn Badis مسجد عبد الحميد بن باديس|مسجد عبد الحميد بن باديس|Mosque Abd el Hamid Ibn Badis
+chx,ddz,m,Masjid Lmaadhene|مسجد لمعذان
+bzi,cpr,m,mosque Tizi Ahmed مسجد تيزي احمد|مسجد تيزي احمد|mosque Tizi Ahmed
+imk,3fo,m,Mosquée Ihaddaden|مسجد إحداذن
+ikb,326,m,Masdjid an-Nour|مسجد النور
+i7v,2qi,m,Mosquée Takliet Oufella|مسجد أوفلة تكليت
+i2p,3hc,m,Mosquée Ali Ibn Taleb|مسجد علي بن أبي طالب|mosque ali ibn abi talib
+3p6,lcq,m,Mosquée Bordj Mira مسجد برج ميرة|مسجد برج ميرة|mosque Bordj Mira
+3zy,m67,u,
+4wm,neg,m,Mosquée Darguina|مسجد درقينة
+aum,qlh,s,مصلى
+62e,uks,u,
+6rl,y3g,m,mosque Amridj مسجد أمريج|مسجد أمريج|mosque Amridj
+gc4,13i,m,Mosquée Hellil|مسجد هليل|Mosque Hellil
+k6n,6xw,m,Mosquée Errahma|مسجد الرحمة|Errahma Mosque
+jxv,32l,m,Mosquée Errahma|مسجد الرحمة|Errahma Mosque
+a3z,il5,u,
+jle,5zs,m,Masdjid Abd El-Hamid Ibn Badis|مسجد عبد الحميد بن باديس
+fer,4j2,m,Mosquée Salam|مسجد السلام|Salam Mosque
+jqt,5jh,m,Mosquée Si Hassan|مسجد سي حسن|Si Hassan Mosque
+jzb,5a0,m,Masjid Tawba مسجد التوبة|مسجد التوبة|Masjid Tawba
+jfc,43n,m,Mosquée Al Kawthar|مسجد الكوثر|Al Kawthar Mosque
+fbk,1wo,m,Mosquée Tala Hamza|مسجد ثالا حمزة|Tala Hamza Mosque
+32w,yl,u,
+f91,3f,m,Mosquée de Sidi Salem|مسجد سيدي سالم|Sidi Salem Mosque
+chb,dqr,u,
+iii,17q,u,Lǧameɛ n Buxyama
+f6z,ws,m,Lǧameɛ n At Mbarek
+fgp,2em,m,
+9az,51f,m,Lǧameɛ n Taddart
+8tu,4qn,m,
+cov,10in,u,
+jjy,2y1,m,Salle de prière|مصلى الإقامة الجامعية تارقى أوزمور
+7r,90d,m,Mosquée Ali Ben Abitaleb
+jl4,5zl,m,
+chx,yvy,m,مسجد عقبة بن نافع
+ch5,xwr,u,
+dc4,11e3,u,
+ax6,zbt,u,
+act,113w,u,سيدي لونيس
+66p,127a,u,Sidi Belabas
+k8j,4pe,u,El Forqane
+kkz,812,u,Mausolée de Sidi Aïssa|ضريح سيدي عيسى
+4l3,11ri,u,Sidi El Hadj
+7f1,ukr,u,Mouley Ali
+5s2,ru5,u,Sidi Ghit
+cyk,c3c,m,
+cyg,c33,m,
+cyk,c2v,m,
+bum,emd,m,
+k1k,5za,m,
+k6i,6xg,m,
+k6m,6xx,m,
+jei,6h5,m,Mosquée Ibn Khaldoun
+jjd,6kq,m,
+jjg,6k4,m,
+jjj,6jw,m,
+jjc,6ke,m,
+jje,6k9,m,
+joj,6bk,m,
+joh,6br,m,
+jon,6b7,m,
+jok,6bb,m,
+jw9,6kk,m,
+jwb,6kc,m,
+9ng,p63,u,
+9e8,qco,m,
+9eg,qcs,m,
+9eg,qcs,m,
+9ea,qcf,m,
+9e7,qcf,m,
+9e8,qcg,m,مسجد تيزي الوادي||Tizi el Oued Mosque
+ahi,inu,m,
+681,kgo,m,
+681,kgo,m,
+683,kgv,m,
+680,kgp,m,
+a86,hpt,m,
+a86,hpt,m,
+a87,hpm,m,
+8i1,gn0,m,
+8i3,gmt,m,
+8i3,gn0,m,
+8ux,iuc,m,
+b0c,h8j,m,
+b0c,h8j,m,
+b0c,h8j,m,
+b09,h8d,m,
+chx,ddz,m,
+j22,2ps,m,
+j1p,2pi,m,
+j1p,2pi,m,
+j22,2ps,m,
+j20,2p8,m,Mosquée Tazeboucht|مسجد تزبوشة|Mosque Tazeboucht
+ima,3fx,m,
+imw,3g2,m,
+imw,3g1,m,
+ima,3fx,m,
+iml,3fo,m,
+imo,3fg,m,
+ikc,325,m,
+i36,3he,m,
+i2q,3he,m,
+3ow,lc9,m,
+3pe,lcb,m,
+3p3,lc8,m,
+3p5,lcs,m,
+3zx,m68,m,
+6tt,q73,m,
+6tq,q80,m,
+6tx,q7k,m,
+4w8,ned,m,
+4w8,ned,m,
+4wh,ndt,m,
+4wh,ndt,m,
+4wg,ne4,m,
+4wh,ne4,m,
+k1k,5z9,m,
+k1o,5z3,m,
+hvu,3z4,m,
+hvm,3z9,m,
+hvm,3z9,m,
+hvq,3yu,m,
+gce,13l,m,
+gce,13l,m,
+gc4,13i,m,
+gc6,13o,m,
+jxt,32j,m,|مسجد الرحمة|Errahma Mosque
+jld,601,m,
+jld,601,m,

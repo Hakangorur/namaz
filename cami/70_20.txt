@@ -1,0 +1,26 @@
+12p,vxk,u,
+c81,dlg,m,Mosquée Bir El Fidh||Mosque
+ass,4x7,m,Mosquée Bir El Hlou||Mosque
+cq5,6tl,m,جامع عمران بالخرج||Mosque
+jvu,2d6,m,Mosquée Bir Eddawla||Mosque
+iys,4l9,m,Mosquée Echraitia Nord||Mosque
+cc4,qg,u,
+2tm,s7l,m,Mosquée Chaaleb
+49h,px7,u,
+cea,x2j,m,جامع النفاتية||Mosque
+nm3,zho,m,جامع اولاد الحناشي||Mosque
+28n,eg9,m,Mosquée Limaya||Mosque
+sj9,12k8,m,Mosquée Sidi Zid||Mosque
+zop,rpr,m,جامع الصديق أولاد بوزيد||Mosque
+5nm,11oh,m,Mosquée El Mraania
+kgh,dlc,u,
+3gc,40n,m,Mosquée Km 74||Mosque
+g4t,h7f,m,Mosquée Ettakwa
+h5g,fn5,m,Mosquée Essefafra||Mosque
+jlt,ann,m,Mosquée Louday||Mosque
+jsq,p96,m,Mosquée Chahda||Mosque
+gjm,nb8,m,Mosquée Regaiga||Mosque
+11d,1js,m,Mosquée Brahmia||Mosque
+1s8,yt,m,جامع أولاد الحاج||Mosque
+m0a,ttd,m,جامع شربان
+qcp,2rf,u,

@@ -1,0 +1,5 @@
+m4,7zh,m,Mosquée de Yoboki مسجد يوبوكي|مسجد يوبوكي
+is,7z1,u,
+ty,803,m,Mosquée Centrale de Yoboki المسجد المركزي يوبوكي|المسجد المركزي يوبوكي
+1ue,11fb,u,
+2np,104q,u,

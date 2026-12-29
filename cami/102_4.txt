@@ -1,0 +1,8 @@
+102,mmg,m,Mosquée Salam|مسجد السلام
+2k9,qss,m,Mosquée Nour
+1cb,non,m,Mosquée Errahma
+276,sjd,m,Mosquée Fath
+2fn,tds,m,Mosquée Omar Farouq|مسجد عمر الفاروق
+1ml,oqp,m,Mosquée Sounnah|مسجد السنة
+1gv,p3t,m,Mosquée Eyup Sultan
+29k,tdr,m,Mosquée Abou Dhar Al Ghifari

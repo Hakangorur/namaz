@@ -1,0 +1,126 @@
+vnq,u4i,m,مسجد الاحسان
+vbx,q3f,m,مسجد ابن صقر
+uw1,ri9,u,
+w31,tep,m,جامع عبدالعزيز بن رشيد
+utr,qeh,u,
+uli,qj5,u,
+uf6,qhf,u,
+v49,rkz,u,
+v2s,rug,u,
+uyr,s0d,u,
+vht,tds,m,مسجد عبدالله بن الزبير
+wkv,rpc,m,مسجد رجاء بن حيوه
+w4w,rb0,m,مسجد صالح الصالح
+vwr,rlu,m,مسجد محمد بن عبدالرحمن الربيعة
+w4c,ruv,u,
+wae,sbu,u,
+si7,vq3,u,
+vcu,s9i,u,
+vgl,tjv,m,مسجد ناصر بن عبدالله ابانمي
+vy8,tlh,u,
+whf,rzn,u,
+wlo,rwp,m,مسجد سعد بن معاذ
+wfi,ro5,m,مسجد عبدالعزيز بن سليمان المقيل
+wau,rg3,m,مسجد عبدالله الصالح
+vxd,ra8,m,مسجد عبدالعزيز ناصر المزيني
+vaf,r56,u,
+v92,qnt,m,مسجد البيهقي
+veg,qwi,u,
+v9c,qsm,m,جامع القادسية
+v61,qww,u,
+uq4,rsb,u,
+v9x,rmv,u,
+vhu,rtk,u,
+vni,rve,u,
+vm5,sh7,u,
+vof,t60,u,
+vw8,t0h,u,
+whr,so6,u,
+vs5,tfw,u,
+w8v,tqm,u,
+wqg,tfe,u,
+wir,tes,u,
+w9u,t85,u,
+vsd,stk,u,
+v7t,smy,u,
+v1k,sg2,u,
+urn,s9a,u,
+uzn,r0w,u,
+v4w,r6f,u,
+uri,qry,u,
+uoc,qo3,u,
+ufc,qmt,u,
+ukm,qep,u,
+un7,q7l,u,
+vax,qhx,m,مسجد علي الصنع الله
+vv1,r29,m,مسجد أبو بكر الصديق رضي الله عنه
+w6b,sjf,u,
+vs7,sb3,u,
+vgn,s2y,u,
+v6l,qdo,u,
+wrr,psg,u,
+wm9,ptv,u,
+wtc,p0d,u,
+wzs,p4x,u,
+wzt,pbp,u,
+x58,ovk,u,
+ws3,pkx,u,
+ebk,yl4,u,
+dv6,yh8,u,
+dig,yzc,u,
+de0,z9o,u,
+do5,ywe,u,
+dtf,ymz,u,
+v8j,s1q,u,
+y7f,s5m,u,
+y8d,ruv,u,
+105f,ra3,u,
+yi6,qrm,m,
+ylt,r1i,u,
+yoc,rkw,u,
+yod,rsg,u,
+ygo,rqj,u,
+2by,js9,u,
+t5h,tsx,u,
+t65,uhn,u,
+uj9,unl,u,
+vcu,t4o,u,
+v55,thj,u,
+v9k,t9x,u,
+uyc,tvy,m,مسجد التوحيد
+vh6,uaf,m,مسجد سعد بن عبيان المطيري
+uwl,tns,u,
+v95,uj1,u,
+wbv,v2t,u,
+w9v,unf,u,
+wcq,uv2,u,
+wll,v1r,u,
+w1g,ua4,m,جامع معالي المهندس عبدالعزيز بن محمد الحقيل ووالديه
+wjq,tnd,u,
+wp6,uer,u,
+wre,u67,u,
+wg7,ug2,u,
+wpn,uly,u,
+wn9,tyv,u,
+x1f,tnb,u,
+wtn,tmh,u,
+x5s,t2g,u,
+vsw,rh2,m,جامع عبدالعزيز بن عبدالرحمن الربيعة
+vqo,qt5,m,مسجد سليمان بن عبدالملك
+up6,sg3,u,
+vwv,s2x,u,
+w9m,rna,m,مسجد عمر بن الخطاب رضي الله عنه
+w3p,rv9,u,
+vr4,qmp,m,جامع / الشيخ طلق بن فاطم بن مجلاء
+v2v,ruk,m,
+wzs,srp,u,
+wba,swp,u,
+wfr,t0y,u,
+wll,sis,u,
+wq8,sqm,u,
+wvf,sy0,u,
+wp4,t5e,u,
+wux,t76,u,
+wgo,rj6,m,مسجد نوير السبهان
+sdf,vyc,u,
+wbn,wef,m,

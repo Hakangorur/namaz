@@ -1,0 +1,16 @@
+e3p,sxk,s,Musholla
+u51,zwl,m,Masjid Jihadul Ukhro
+u8e,10f9,m,Masjid Cunca Lawar
+vaq,3wz,m,Masjid Muntung
+tx0,3c3,m,Masjid Rangga watu
+tti,4he,m,Masjid Bambor
+a0v,m7j,u,
+86l,nes,u,
+wv0,3ox,m,Masjid Kengos
+wuc,2nr,m,Masjid Kondas
+8bb,nfx,u,
+8es,ni7,u,
+9uq,mr9,u,
+u52,zwk,u,
+u8j,10f9,u,
+w25,3l9,m,Masjid Ndewel

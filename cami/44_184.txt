@@ -1,0 +1,89 @@
+2sp,7vr,u,তালুকদার পাড়া জমে মসজিদ
+5c7,2o1,m,Baro Awolia Jame Mosque
+3xn,33e,u,Mirzakhil Darbar Sharif
+5ux,29c,m,Deodighi Jame Mosque
+5va,2tr,m,Baitus Salat Jame Masjid
+5qb,18k,m,Babunagar Jame Masjid
+5xu,3th,m,Kachari Jame Masjid
+4vt,2e6,m,Buripukur Jame Masjid
+f6d,gwp,m,Bandarban Central Mosque
+ez8,go8,m,Thana Masjid
+601,41r,m,Satkania Jumma Masjid
+6uq,2vx,m,মৌলভী পাড়া জামে মসজিদ
+526,4fy,m,Daroga Masjid
+2m6,807,m,Masjid Salman Farshi
+cly,4ho,u,Chagacor Jame mosjid, Dohazari. চাগাচর জামে মসজিদ
+fy1,2t0,m,Mozaher Para Khalifa Bari Jame Mosque মোজাহের পাড়া খলিফা বারী জামে মসজিদ
+11kp,hl1,u,
+4sc,2k4,m,Chairman Para Jame Mosque
+4v3,2tf,m,RohitPukur Jame Masjid
+4it,2wl,m,Manjiler Dargah Mosque
+5in,2h9,m,Masjid e Khaled Bin Walid
+3vs,38m,m,Majher Para Jame Masjid
+4dl,2ma,m,Masjid E Baitur Rahmat
+4h3,2ff,m,Yazor Para Jame Mosque
+56e,2hg,m,Kazir Para Jame Masjid
+5gm,20i,m,Neta Fakir Para Jame Masjid
+5m1,26c,m,Jurpukur Jame Masjid
+52y,23v,u,Sachi Para Jame Mosjid
+f65,gwr,u,
+aoz,7dx,m,Dokkhin Para Jame Masjid
+au3,7j7,m,Dharmapur Chander Para Shahi Jame Masjid
+aup,7sm,m,
+z6w,248,m,Fakirkhil Jame Mosque ফকিরখীল জামে মসজিদ Fakirkill Rd Rangunia
+g,6va,u,
+fx,70y,u,লোহাগাড়া উপজেলা পরিষদ জামে মসজিদ
+hp,6zb,m,Upazila Jame Masjid উপজেলা জামে মসজিদ
+12v,7au,u,Muhuri Para, Moshjid
+1jw,7rp,m,Jamee Mosque
+22a,7xo,m,Jamee Mosque
+3su,88g,m,Baitul Ekram Jame Mosque বায়তুল একরাম জামে মসজিদ
+41l,8cr,u,Shikder Dighi Jame Mashjid সিকদারের দিঘি জামে মসজিদ
+4ap,8et,m,Khondokar Para Jame Masjid
+7hs,5sz,m,Shahi Jame Masjid শাহী জামে মসজিদ
+7uq,5rj,m,Masjide Baitus Sharaf মসজিদে বায়তুশ শরফ
+7zx,5o7,u,Keranihat Central Jame Mosjid কেরানীহাট কেন্দ্রীয় জামে মসজিদ
+7x8,5vx,u,Keranihat Ibadat Khana কেরানীহাট ইবাদত খনার
+e3s,3xt,m,Dakshin Hasimpur Barapara Central Jame' Masjid দক্ষিণ হাসিমপুর বড়পাড়া কেন্দ্রীয় 
+es8,3hp,m,Khan Jame' Masjid খান জামে মসজিদ
+fcd,3ck,u,Khanzir Para Jame Mosjid
+g0q,2xl,m,Mozaher Para Muhammadiyya Jame Mosque
+goh,27r,m,Khan's Hat Shahe Jame Masjid খানের হাট শাহে জামে মসজিদ
+h4u,214,m,Al Amin Shahe Jame Masjid আল আমিন শাহে জামে মসজিদ
+h33,1v7,m,Bodumollo Shahe Jame Mosque
+hi1,20g,m,North Joara mojidia jame mosque উত্তর জোয়ারা মজিদিয়া জামে মসজিদ
+hxx,1vs,m,Amir Kulal Para Shahi Jame Masjid
+i1f,1gd,m,Masjid E Kharar মসজিদ এ খরার
+i1f,1g3,m,Talukdarbari Jame Masjid
+i1i,1cb,m,Hazarat Oni Khaja (Kazi Bari) Jame Masjid
+hxl,17c,m,Hajart Bui Kaja Mosque
+ipu,1ot,m,Rawshan Hat Jame Masjid রৌশনহাট জামে মসজিদ
+jvg,pd,u,
+k0x,l1,m,Azimpur Jame Masjid আজিমপুর জামে মসজিদ
+lif,b4,m,Gausul Azam Jame Masjid
+zqx,38p,m,Muhammadpur Jame Mosque মুহাম্মদপূর জামে মসজিদ Chittagong - Rangunia Hwy Ranguni
+109x,9zy,u,Taheriya Shahi Jame Maszid, Lichubagan, Chandraghona. তাহেরীয়া শাহী জামে মসজিদ, 
+1031,a4u,u,Dovashi Bazar Jame Moszid.
+101t,9zu,m,Chandraghona, Ferry-ghat Jame Masjid. চন্দ্রঘোনা, ফেরি ঘাট জামে মসজিদ।
+zo6,89c,u,Adurpara Eidgah
+zi5,7vh,u,চাষী বাড়ী জামে মসজিদ
+z8w,6er,m,Nazarere Tila Jame Masjid
+z9k,5wu,m,Paglamama Mosque পাগলামামা জামে মসজিদ
+z1w,5oy,u,গাজী রশিদিয়া পাড়া শাহী জামে মসজিদ
+1051,4t9,m,Rangunia Thana Mosque রাঙ্গুনীয়া থানা জামে মসজিদ
+105y,4ow,m,Matabbar Bari Jameh Mosque মাতব্বর বাড়ি জামে মসজিদ
+101r,4kx,m,Roajarhat Mosque রোয়াজারহাট জামে মসজিদ
+1019,49h,m,Baitus Sharaf Jameh Mosque বাইতুস্ শরফ় জামে মসজিদ Chittagong - Rangunia Hwy Ran
+104u,48s,m,Jilanee Jameh Mosque জিলানী জামে মসজিদ
+ztb,3pe,m,Isakhali Mosque ইচাখালী জামে মসজিদ
+zur,3p6,u,Isakhali Eidga Moidan
+zhk,2px,m,CPP Jeti Jame Mosque সিপিপি জেটি জামে মসজিদ Chittagong - Rangunia Hwy Rangunia
+zaa,1ci,m,Gusra Chumohaoni Mosque গোচরা চৌমুহনি জামে মসজিদ
+zn5,4p,m,Pomara Kha Jame Masjid খাঁ জামে মসজিদ
+5r2,4dg,m,Satkania Upazila Jame Masjid
+475,71k,u,
+5pb,13d,m,Mokkar Bari Jame Mosque
+4no,22z,m,Moddom Madarsha Koborsthan Jame Masjid
+4x8,241,m,Masjid E Osman Bin Affan
+46c,291,m,Sikdarbari Jame Mosque
+4aq,2i4,m,Hazrat Shah Fakir Maulana (Rh) Jame Masjid

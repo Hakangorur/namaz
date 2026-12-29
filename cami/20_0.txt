@@ -1,0 +1,82 @@
+74j,oo2,m,Area Mosque
+7g6,o6p,m,Area Mosque
+73h,ofu,m,Central Mosque
+585,rt4,m,Centre Mosque
+5fh,nii,m,Tachieku zongo mosque
+5vg,ncu,m,Tachieku centre mosque
+rv2,10wf,u,
+rlg,10qt,u,
+raf,zyi,m,Mosquée Zongo Kalamo
+q7a,10a7,u,
+pp2,10d6,u,
+q1f,1089,u,
+r90,10sc,u,
+ras,10wl,u,
+r1o,10wf,u,
+qyy,10ue,u,
+qw9,10ur,u,
+qtg,10rd,m,Mosquée Soanaaian Al Marouf
+qpy,10vi,u,
+qrr,10lq,u,
+rmr,110r,u,
+rm1,10tn,u,
+rkv,10ue,u,
+qy0,10jy,u,
+r5d,10n6,u,
+r1x,10dl,u,
+s58,zvh,m,Mosquée An'nour
+qek,zyu,u,
+quo,10n1,u,
+s04,1126,u,
+rvl,10to,u,
+rsc,10l1,u,
+qwc,zuf,u,
+rb9,xpa,u,
+rqk,10ii,u,
+rv5,10h8,u,
+rg2,10m2,u,
+rdv,10oh,u,
+r5t,10p5,u,
+r4r,10po,u,
+qjd,10ng,u,
+qlc,10on,u,
+qmu,10ip,u,Arasak
+s5a,11cx,u,
+rp1,10gj,u,
+qok,1098,u,
+r8d,10bo,m,Mosquée Baba Tchatcha
+rtg,114l,u,
+rta,110q,u,
+sc5,11c0,u,
+rhr,10qi,u,
+se2,11ju,u,
+rgt,10r3,u,
+mj8,z5o,u,
+mm4,zz5,u,
+s0u,10pp,u,
+r86,ztv,m,Mosque Al-Fadjr
+r29,107o,u,
+aoi,lgg,m,Campus Masjid
+ky2,ga9,m,Mallam Alhassan Mosque
+l6h,fxq,m,Wenchiki Central Mosque
+auy,lxl,m,Mallam Abubakari Mosques
+kvz,gdg,u,
+kwh,g5p,u,
+l2n,fw7,m,
+l6s,fr1,m,Lemam Dika Mosque
+lbx,fyp,u,
+ld8,fvj,u,
+l9k,fza,u,
+la2,g39,u,
+l3s,g39,u,
+k9r,gn2,u,Lala
+k9e,e9z,u,
+l0q,g6l,u,
+kn1,gim,u,
+l6y,g4p,u,
+l9f,g5u,u,
+l0r,g6w,m,Muntala's House Mosque
+lcs,g23,u,
+ee6,j7v,u,
+rlg,10qr,m,
+s53,11cw,m,

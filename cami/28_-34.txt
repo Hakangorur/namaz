@@ -1,0 +1,108 @@
+w5a,1pc,m,Mosquée
+5tq,mx5,m,Mosquée de ndagane village
+3kt,or3,m,Mosquée
+49v,rp3,m,Mosquée
+660,o3m,m,Mosquée
+wtv,2jd,u,
+vkj,24q,m,
+dch,ho6,u,
+ehu,gev,u,
+j45,h4c,u,
+j32,sdt,u,
+j7v,s5x,u,
+jcl,sac,u,
+epl,qij,u,
+ekq,qki,u,
+eyh,q7o,u,
+d1t,bu3,u,
+d1x,boh,u,
+e26,bd7,u,
+nr2,bro,u,
+5xw,o1v,u,
+3ap,orn,m,Grande mosquée de Mar Lothi
+zlt,2bi,m,Mosquée Imam Doucouré
+zly,2fy,u,
+bl8,sa9,m,Mosquée de Mbélane
+bdb,s7u,m,Mosquée de Gouyewayou
+waj,3pv,u,
+m63,8j7,u,
+1sv,ozm,u,
+bw6,s0a,m,Grande Mosquee 2 de Simal
+s4r,10ss,m,
+s50,10s3,u,
+a3i,l1m,u,
+bki,dxi,u,
+bsf,dnv,u,
+uin,gl1,u,
+e23,bd8,u,
+xma,t,m,Grande Mosquée de Saly Niakhniakhal
+vmw,2eo,u,
+3qj,hrn,u,
+l5t,jhe,u,
+h7n,eae,u,Diaka Boubou Ndao
+he9,edx,m,Grande Mosquée de Ndandia
+gv9,dzb,m,Mosquée Gousse Ndiaye
+he1,e9y,m,Mosquée Moussa Ndour
+enf,qlz,m,Grande Mosquée
+es4,qev,m,Mosquée Lamine Senghor
+eso,qj7,u,
+vtv,2n5,m,Grande Mosquée|المسجد العظيم
+wqi,26g,m,Mosquée Ndiareme
+vuy,2os,m,Mosquée Serigne Saliou
+ws2,38x,m,Mosquée Pa Souare
+wxg,3cu,u,
+wz2,363,m,Mosquée Pa Djiby Sy
+wmq,3a4,u,
+wku,31y,u,
+whg,3ha,u,Diouma Oncad
+wjz,3cd,m,Mosquée Tableau d'Excellence
+f50,qqp,u,
+3qy,103s,u,
+55t,wu5,u,
+m8j,6f5,m,Mosquee de pointe sarene
+vsw,2dg,m,zawiya|مسجد الزاوية
+vr3,2ce,u,Keur Thierno Mansour Baro
+xoe,fz5,m,
+8ec,ls6,m,
+60f,o13,u,
+wb0,3dc,m,
+v9f,302,m,
+xep,2xr,m,
+w0c,3gc,m,
+vx8,3mv,m,
+w4l,2r5,m,
+wf1,1zk,m,
+wqg,1wm,m,
+wyq,qk,m,
+wst,yu,m,Mosquée de Mbour 3|مسجد امبور ٣
+wib,18k,m,
+wtn,1hw,m,
+wq0,1sl,m,
+xav,3mg,m,
+v2l,3im,m,
+v7o,48g,m,
+wi4,4f0,m,
+xiz,35a,m,
+xei,3dd,m,
+yir,1d7,m,
+y4y,1w3,m,
+wlx,1ol,m,
+x2s,15v,m,
+wos,1fp,m,
+wfe,1ha,m,
+wcd,1ru,m,
+vwt,3ql,m,
+xl4,3pd,m,
+wuu,3ok,m,
+zlu,2bn,m,
+x6y,3ah,m,
+xwb,1g8,m,
+yrt,d5,m,
+crh,hyt,m,
+10jm,vx,u,
+iqj,acl,m,
+x9z,1a1,u,
+bjq,s4p,m,Grande Mosquée
+ben,s2o,m,Mosquée de Ngalagne
+bo3,rvv,m,Mosquée de Darou Salam
+c33,ct4,m,Mosquée de Diamaguène

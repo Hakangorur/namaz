@@ -1,0 +1,82 @@
+7kp,ux1,m,مسجد عباد الرحمان
+ee9,dre,m,مسجد كوم النص
+ebh,dnn,m,مسجد صحبة الخير
+e97,dtj,m,مسجد عمرو بن العاص
+7h6,ded,m,مسجد هيفاء الخيرى
+9w5,udk,u,
+ap3,v4e,m,مسجد الرحمه||Al-Rahma Mousque
+av0,uyo,m,الجامع الكبير
+aya,uuy,m,مسجد الشراكي
+b22,ur5,m,مسجد المزينين
+aru,ut2,m,مسجد الطرابية
+qrh,ngu,u,
+5yk,oi8,m,مسجد الكردي||Al Kurdi mousque
+sf,q9b,m,مسجد الايمان
+3u8,q9b,m,الجامع الكبير
+rz,qey,m,مسجد الشهيد الغنامي
+3sp,qax,u,الزمالك
+1qz,qq4,u,
+1hw,qrb,u,
+1f8,qi2,u,عباد الرحمن
+3on,qai,u,
+y0,q9x,u,عتمان
+3mg,qui,m,مسجد الشافعي
+3u6,q0p,u,
+lz,qey,u,الرحمة
+7vt,y7n,u,
+6s6,ptc,m,
+7h0,uuy,m,مسجد سيدي موسى
+7h8,uyp,m,مسجد الرحمة
+7r7,uur,m,مسجد خُطى الحبيب
+75j,uv0,u,
+7nw,v89,m,جامع التربية
+8cj,usl,m,المسجد الصغير
+9ws,bbc,m,مسجد إبراهيم الدسوقي||Ibrahim El-Desouky Mosque
+apv,c3n,m,مسجد المجبري||Al-Megbary Mosque
+aks,bqy,u,
+a70,arl,m,مسجد المدينة المنورة||Al-Madina Al-Munawara Mosque
+7kh,dd2,m,مسجد سيدى عبد العزيز ابو المجد
+78t,ddg,m,مسجد النور
+7nb,cs0,m,المسجد البحرى
+7hx,d0v,m,مسجد فجر الإسلام
+7f1,dm9,m,مسجد الرحمة
+7b3,dfm,m,مسجد النصر
+7d2,dum,m,المسجد القبلى
+adn,b7i,u,
+agn,bkt,m,مسجد السيدة خديجة
+9lm,bhv,u,
+afb,9cg,u,
+a07,bb8,m,مسجد الشيخ أحمد ربيع
+aux,up9,m,مسجد السلام
+3u9,q9b,m,الجامع الكبير
+3u3,q0r,u,
+3oh,r13,u,
+3nu,r5u,u,
+2ur,qdn,u,
+1qz,qq6,u,
+1hv,qra,u,التقوى||altakwa
+1fb,qhz,u,
+s0,qep,u,الشهيد الغنامي
+ly,qez,u,
+sg,q9c,u,الإيمان
+y2,q9s,m,مسجد عتمان
+1wm,s5n,u,
+28t,sar,u,
+1c1,q7h,u,عزيزة
+3ds,q84,u,
+3ss,qax,m,مسجد الزمالك
+3on,qaj,u,الرحمة
+ahz,n06,m,مسجد
+247,qnv,u,
+1je,qyl,u,
+1k6,rs5,u,
+4l8,so2,u,
+8hu,ymw,m,مسجد الاستاد
+797,v43,m,
+5eq,u2k,m,
+e5r,gwe,m,The Grand Mosque
+eaq,gtq,u,
+ec1,gp9,u,
+e8f,h0v,u,
+e70,h0d,u,
+rvy,n9j,u,

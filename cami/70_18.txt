@@ -1,0 +1,38 @@
+829,wxw,m,Mosquée Sidi Issa||Mosque
+6db,wxl,m,Mosquée Kouka||Mosque
+4xk,wit,m,Mosquée Sidi Mansour||Mosque
+6ta,sv7,m,Mosquée El Islah||Mosque
+844,p35,m,مسجد عبد الله بن عمر بالبريج
+6hy,ktj,m,Mosquée El Guesasmia||Mosque
+6ia,j5g,m,جامع الهداية||Mosque
+5sn,gxq,m,مسجد النور قرية الرخمات
+5xb,d3h,m,جامع المزارة||Mosque
+jfj,1ye,m,Mosquée Echrayaa
+2jg,116j,u,
+2k8,115w,u,
+44z,ylx,u,
+2gg,11i8,m,مسجد عمر بن الخطاب
+2yz,11pj,m,مسجد الرحمة
+3eh,10xc,m,مسجد أبو بكر الصديق
+1u5,11fk,m,جامع التوحيد||Mosque
+cbw,pbn,m,Mosquée Chraa||Mosque
+g12,h31,m,Mosquée Oued Maiou||Mosque
+jzr,v73,m,جامع الهداية
+2j9,pbu,m,Mosquée Ezzaafria||Mosque
+za,w8z,u,
+7m8,z5m,m,مسجد قمودة
+cf0,qm2,m,مسجد عبد الله بن الزبير
+39p,l99,m,Mosquée Slatnia||Mosque
+mi5,lxr,m,Mosquée Mghila||Mosque
+ld9,wel,m,Mosquée El Baraka||Mosque
+kuz,wkg,m,Mosquée Errahma Jelma||Mosque
+hoo,9ng,m,Mosquée El Abedla||Mosque
+g5l,xor,m,مسجد الفالتة
+102x,hdb,m,جامع النور بالحسناوي||Mosque
+ibv,8s4,u,
+hgt,a3j,u,
+2po,10oh,m,
+bix,tyq,m,جامع النصر||Mosque
+2pp,10o9,m,مسجد أسد بن الفرات
+2qd,10ot,m,
+2os,10ng,m,

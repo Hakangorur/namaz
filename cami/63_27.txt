@@ -1,0 +1,84 @@
+eoz,12ap,m,مسجد
+htx,117x,s,مصلي
+i51,1297,m,مسجد شيوخ الصلح و المصالحة
+laz,121q,u,
+il2,11xh,m,Um Qura Mosque|مسجد أم القرى
+jyg,125b,m,مسجد الصيعان
+jca,1202,m,جامع السكبة||masjid Al Sikba
+j3q,119f,m,مسجد الشهيد||Al shaheed Mosque
+jmv,10o7,m,مسجد الزبيدات||Mosque Zibaidat
+jem,117m,m,مسجد الصيعان||AlSeehan mosque
+jh9,11ye,m,مسجد عقبة بن نافع||masjid
+iyy,10ul,m,مسجد بدر الكبرى||Mosque Badr Al kobra
+jc1,10z3,m,مسجد طارق بن زياد||Tariq bin ziyad
+jrv,11pp,m,مسجد الزملة||masjid
+jwh,11e9,m,مسجد الثائب||masjid
+ip0,10gh,m,مسجد|مسجد عبادة بن الصامت|masjid
+koz,11pc,m,مسجد العمور||Umour Mosque
+ksm,11mn,m,مسجد علي بن ابي طالب||masjid
+eza,11j2,m,مسجد||masjid
+jix,10zy,m,مسجد التخاخة||Mosque AL TAKHAKHA
+jcz,zz4,m,مسجد اليرموك||Al yarmouk
+hrl,122v,m,مسجد صهيب الرومي||Suhaib Al romy
+irg,11nv,m,مسجد الصحابة||masjid
+hh0,10nw,m,مسجد النعيم||AL NAEEM Mosque
+iik,10xs,m,مسجد القدس||Al Quds mosque
+i5p,10f4,m,مسجد فاطمة الزهراء||Fatima Al zahra
+kkd,12cf,m,مسجد الدوايرة||Addwaira mosque
+jo3,117m,m,مسجد الفقهاء||Fogha Mosque
+lzc,123c,m,مسجد||Masjid
+i7p,11pz,m,مسجد عباد الرحمن||Mosque
+iku,zch,u,
+k3v,za7,m,مسجد النورة||Al Noura Mosque
+k2y,122m,u,
+kcd,zy0,m,مسجد ظافر||Zafir Mosque
+kj7,11ef,u,
+j60,10l0,m,مسجد صلاح الدين الايوبي||Sala Adden Mosque
+iw9,zid,u,
+jjh,10d6,u,
+m79,1195,m,مسجد الحي الجديد||New district Mosque
+m5b,11t8,u,
+jxx,y8g,u,
+ogp,109a,u,
+k6q,112h,u,
+ipt,100x,u,
+ipv,100w,u,
+j4j,1234,m,
+eox,12aq,u,
+i54,129c,m,
+jyo,1258,u,
+k3y,za5,m,
+jiy,10zy,m,
+kjc,11ek,m,
+kp5,11pe,m,
+ksp,11ml,m,
+hsq,12fv,u,
+iz0,10ug,m,
+iku,zci,m,
+iz0,10u0,m,
+ip0,10gf,m,
+il7,11xl,m,
+kkd,12cc,m,
+hh1,10ny,m,
+i5o,10fc,m,
+hrg,122x,m,
+jxx,y8g,m,
+jcx,zyv,m,
+iwa,zid,m,مسجد عائشة رضي الله عنها ( حي الرزقة المطار )
+jmr,10o1,m,مسجد الزبيدات
+jc0,10z3,m,
+iim,10xs,m,
+i7x,11ps,m,
+j5w,10l2,m,
+kcb,zy1,m,
+k6q,112i,m,
+jek,117s,m,
+jo4,117j,m,
+ogm,1092,m,
+m77,1192,m,
+m5a,11t1,m,
+lz8,1238,m,
+jrs,11pn,m,
+eza,11j5,m,
+d3b,11io,m,
+jwk,11ee,u,

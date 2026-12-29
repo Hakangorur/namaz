@@ -1,0 +1,7 @@
+vbj,xdc,m,Masjid Darul Hijrah
+9g,dlc,m,Masjid Baiturrahman
+gri,124,m,Masjid Darul Hikmah
+mx4,fou,s,Langgar Al-Muttaqin
+k7f,ikt,m,Masjid Nurul Huda
+icg,9d2,m,Masjid Istiqamah
+wkq,6p7,m,Masjid Jami Ahmad Bakrie

@@ -1,0 +1,10 @@
+99p,jzm,m,瓦窑村清真寺
+37x,gen,m,迤西公清真寺||Yixigong Mosque
+3dc,gm1,m,金牛街清真寺||Jinniu Street Mosque
+30q,fpk,m,朝真殿
+33t,g1i,m,
+2om,fzq,m,崇德清真寺||Chongde Mosque
+347,g1y,m,南城清真寺||Nancheng Mosque
+b8a,hz7,u,茨坝清真寺
+30q,fpy,m,顺城街清真寺||Shuncheng Street Mosque
+2rh,fz2,m,永宁清真寺||Yongning Mosque

@@ -1,0 +1,105 @@
+enl,iat,m,Masjid Darul Ulum
+vn,htc,u,
+b2m,oex,u,
+2uy,i6j,u,
+2sv,hzk,u,
+1jt,i5q,u,
+125,iab,u,
+p7,hj3,u,
+ok,i91,u,
+jk,hg5,u,
+e0,i63,u,
+iw6,rkw,m,Al fatah
+xrb,1ge,m,Masjid Babussalam
+xr2,pn,m,Masjid Nurul Hidayah
+xr1,26p,m,Masjid Darussalam
+xr2,ul,s,Mushola Tengah Negara Nabung
+y6u,2ca,m,Masjid As-Salam
+xps,3x,s,Musholla Al-Ikhlas
+z9l,1yw,s,Mushola Al Mujahadah
+wxn,1zl,m,Masjid Al-Jidayah
+vpa,mb,m,MasjidAl Hidayah
+zhp,1q8,s,Mushola Matlaul Anwar
+zjj,1yu,m,Masjid Jami Al-Falah
+vnk,sm,m,Masjid Mushola
+vgj,yw,m,Masjid An Nur Misbahul Anwar
+wo5,1zr,m,Masjid Al Jihad
+unu,o6,s,Mushola Al Mukri
+wjd,1ex,m,MasjidAl Huda
+uip,jb,s,Mushola Wasiatul Jannah
+v30,qp,s,Mushola Al Ikhlas Rohimi
+uuz,ph,m,Masjid Lempuyang Wangi
+111h,2ru,u,
+p29,frq,m,Masjid Baiturrohiem
+p06,hka,m,Masjid Igoh
+p7a,hi8,m,Masjid Al Barokah
+oup,i4b,m,Masjid Al Muslimin Braja Indah
+owh,j1i,m,Majid Baiturrohman
+pki,gad,s,Musholla Al Mutaqin
+pq1,g60,m,Masjid LDII Mafatikhul Huda
+pw3,jb9,s,Musholla Nurul Iman
+qfz,jkr,m,Masjid Al Munawaroh
+pu1,jyl,m,Masjid Darul Mukaromah
+psx,khg,m,Masjid Braja Yekti 3 Banyumas
+ou4,kbd,m,Masjid Al- Jamiatul Muslimin
+o8s,k6f,m,Masjid Al Jamiah
+nqe,jjo,m,Masjid Al Mujahidin Braja Harjosari
+o64,lop,m,Masjid Al Huda
+owg,id0,m,
+vn,hte,u,
+bfp,nvh,u,
+b4j,mqi,u,
+b2n,of7,u,
+bz1,nmf,u,
+124,iac,u,
+2sv,hzl,u,
+p7,hj2,u,
+e0,i64,u,
+1jt,i5r,u,
+2uy,i6j,u,
+jl,hg5,u,
+oj,i93,u,
+bit,n08,u,
+bt9,n17,u,
+bp7,ndj,u,
+bze,n2b,u,
+cct,n5a,u,
+cps,niq,u,
+267,hy,u,
+nfe,e12,m,masjid al khoriyah
+ntd,e33,s,Mushola
+jgy,mj8,m,
+j4x,m8n,m,
+o5i,fhi,m,masjid mambaul huda
+hen,ml3,m,
+hk2,m50,m,
+jne,mrt,m,
+j4f,oh6,m,masjid jami
+j1y,qo2,m,
+hvx,nfg,m,
+o35,es1,m,Nurul Iman
+nxh,ek5,s,mushola
+o6i,evm,m,musola baitul
+o26,evw,s,mushola
+ins,rye,m,Pondok Baroka Ilahi
+hef,maz,s,mushola
+iw4,rkz,m,Al fatah
+2zr,24s,u,
+yxm,20a,u,
+6fs,ltc,m,Masjid
+hx,8od,m,masjid / mushola
+ou,8li,m,Masjid Al-Fallah
+c9,8q2,s,Musholah Rohul Ulum
+22,8tb,m,masjid Nurussyafa'ah sinar pasmah
+1pz,7wl,m,Masjid Al Islah
+22w,86j,m,Masjid DARUSSALAMAH
+21i,7y3,m,masjid / mushola
+33h,8tp,m,Masjid Babussalam
+35l,9a3,s,Mushola Baitul jannah
+343,93a,s,Musholla Miftahul Hidayah
+2hq,bfx,u,Madrasah Diniyah I'ANATUS SIBYAN
+26p,b1r,m,masjid / mushola
+2aw,ato,m,masjid / mushola
+1sy,ajr,m,Masjid Agung Baiturrohim
+22j,act,m,masjid / mushola
+2c3,hq,u,

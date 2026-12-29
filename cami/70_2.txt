@@ -1,0 +1,77 @@
+qba,o7y,m,MOSQUEE saad ibn abi el ouakas
+sqs,on2,m,مسجد سيدي عدة
+700,10pz,m,مسجد جعفر بن ابي طالب
+6us,10vq,m,مشروع مسجد أحمد بن حنبل
+ta8,pk5,m,مسجد التقوى
+ebu,12cp,u,
+sj5,o7a,m,مسجد أبوبكر|مسجد ابو بكر
+e98,127p,m,MOSQUEE AMAR IBN YASSER
+ec7,1277,m,المسجد العتيق
+1bh,52o,u,
+tjc,ofj,u,
+pwa,hlh,u,
+scp,pbb,u,
+5ah,3g7,m,
+t06,q6p,u,
+qub,o6e,m,مسجد حسين ابن ابي علي
+w17,10b2,u,Masdjid A/Allah Ben Zoubeir
+jfd,i75,m,مسجد أسامة بن زيد
+rcq,nor,u,
+t46,nwq,u,
+4gg,3yc,u,
+qz4,q4n,m,مسجد عبد الحميد ابن باديس
+50k,5aq,u,
+w3i,1186,u,
+ud3,4kg,m,مسجد بلال بن رباح
+514,5ar,m,
+rcs,nov,m,
+d3g,12fp,m,مسجد الخلفاء الراشدين
+e1r,11iy,u,
+w17,10b2,u,
+txc,oej,u,
+rwk,pqz,m,مسجد الإمام النووي
+shd,qi9,m,مسجد عثمان بن عفان ذي النوريين
+svt,oj1,m,مسجد صلاح الدين الايوبي
+t4t,ovv,m,Mosquée Émir Abdelkader|مسجد الامير عبد القادر
+sfq,opt,m,El Qods|مسجد القدس
+qzb,q4y,m,Mosquée Abdelhamid Ibn Badis|مسجد عبد الحميد ابن باديس
+qtz,pnb,m,مسجد السلام
+sou,ohw,m,مسجد المدرسة
+w0l,10sb,u,
+w8u,10kt,m,مسجد الدحموني
+4yp,4gc,m,Mosquée Al Hidaya wa Arrahma
+4sv,3al,m,Mosquée Ibn Khaldoun|مسجد ابن خلدون
+4ut,3rx,u,
+sw2,ois,m,
+t2d,np1,u,
+ug8,jm6,m,مسجد الحبيب
+t4f,pu9,m,مسجد ابراهيم الخليل
+skk,o2y,u,
+s6p,o02,m,مسجد عبد الله بن عمر
+rv4,oba,m,مسجد فاطمة الزهراء
+r1m,nh5,u,
+raj,nh9,u,
+qy6,p12,u,
+roi,pyz,m,مسجد الرحمة||Al-Rahma Mosque
+r5d,peh,u,
+rg7,pkm,u,
+ra5,owc,u,
+rbf,odf,m,مسجد أحمد بن حنبل
+ql9,ogm,m,Ibrahim Khalil|مسجد إبراهيم الخليل
+rw5,p3i,u,
+qf5,fp,u,
+jjk,i0c,u,
+roc,ou9,m,مسجد الإمام الشافعي
+jxl,qfd,u,
+u58,jqu,m,مسجد حي الشهداء
+us2,4es,m,مسجد المحطة
+tlr,425,m,مسجد السلام
+tpv,4pz,m,مسجد دالاس
+si7,pgz,u,
+rzp,qby,u,
+sem,q0h,u,
+rox,nrx,u,
+tth,sld,u,
+tec,nwq,u,
+tty,oof,u,
+sv6,nyj,m,مسجد عمر ابن الخطاب

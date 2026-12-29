@@ -1,0 +1,105 @@
+1f,2pb,m,مسجد حصن الذاهبي
+5p,2q8,m,مسجد الكريف حصن الذاهبي
+4jq,tpx,m,Al-Hamza Mosque
+46f,uqy,m,جامع الرحمة||Jami` ar Rahmah
+3bl,v1j,m,Alsaeed Mosque
+ml7,mpm,m,جامع النور||al nour mosque
+gb1,pr3,m,جامع الرحمن
+3vd,v2y,m,مسجد دادية|مسجد زيد علي المنقذي|Masjid Zayd `Ali al Manqadhi
+53c,ugw,m,جامع السلف
+aeb,12q,m,مسجد وحمامات
+3nv,ufg,m,مسجد الصوفي||Jami` as Sufi
+6a2,tpg,m,مسجد الشامي
+4ht,u1m,m,مسجد الفتح
+4qw,u2w,m,جامع صوال||Jami` Suwal
+i0e,1rm,m,جامع الحرف الصغير
+361,v8s,m,جامع المنزل
+3ct,unx,m,جامع بئر خابوط|جامع بير خابوط|Jami` Bir Khabut
+79u,ssi,u,
+bcz,r7m,u,
+gep,ps3,u,
+1ms,109m,u,
+110w,k1s,u,
+db1,psx,m,جامع الجبوب
+ctl,ptv,m,مسجد الجرافة
+cte,ptz,m,جامع الجرافة
+cqw,q2n,m,جامع القرية
+d2f,prg,m,جامع الخير
+byp,qzx,m,المسجد
+ddl,q54,m,مسجد النهمي
+au2,r5k,m,مسجد المحطة الوسطى للبحوث الزراعية
+csx,r9x,m,المسجد
+czm,qoz,m,جامع قعوان
+dv4,qvi,u,
+by7,otq,m,مسجد قباتل
+d6d,q4p,m,مسجد قرع
+dbq,t89,m,مسجد الهجرة
+f1m,qf1,m,جامع جار الله
+gkn,1193,m,جامع الدمنة الجديد
+gm1,118p,m,مسجد الدمنة القديم
+gy7,118v,m,جامع الدور
+h9f,11bg,m,مسجد الجرين
+h1r,1142,m,جامع القرية الأعلى
+h4y,113p,m,جامع القرية الأسفل
+ha2,10xz,m,جامع الروميه
+gpu,11au,s,مصلى العيد
+ciz,q4n,m,مسجد الجبايب
+35,vcu,u,
+27p,uva,m,جامع النجحي||Jami` an Najhi
+33n,usv,m,جامع بجاح||Jami` Bajah
+362,uoc,m,مسجد النور
+ius,o6t,u,
+1oh,vh0,u,
+410,w5h,m,جامع فتشه|مسجد عثمان بن عفان|Masjid `Uthman Bin `Affan
+2h6,uu4,m,المسجد
+3ly,urg,m,جامع لقمان||Jami` Luqman
+4dq,uy1,m,جامع راحة||Jami` Rahah
+3sm,utl,m,مسجد زيد||Masjid Zayd
+3fl,vdh,m,مسجد السليماني||Masjid as Sulaymani
+3az,wae,m,جامع العرامي||Jami` al `Arami
+495,v2r,m,جامع هاجر||Jami` Hajir
+3p2,uut,m,جامع عمر||Jami` `Umar
+3us,vu4,m,مسجد التعز||Masjid at Ta`izz
+1e7,v4u,m,جامع العبسي||Jami` al `Absi
+2tl,vjm,m,مسجد المنزل||Masjid al Manzal
+2f6,umd,m,جامع الهدى||Jami` al Huda
+36y,uj9,m,جامع أبو يابس||Jami` Abu Yabis
+3di,ukz,m,جامع التوحيد||Jami` at Tawhid
+3mx,tyz,m,جامع الأزرق||Jami` al Azraq
+3uw,ttr,m,جامع الشوكاني||Jami` ash Shawkani
+4p3,uv6,m,جامع الحسن بن علي||Jami` al Hasan Bin `Ali
+4gl,v5c,m,جامع الفرقان||Jami` al Furqan
+4eg,ujs,m,جامع التوفيق||Jami` at Tawfiq
+3uj,uf0,m,مسجد عمران||Masjid `Amran
+41z,vda,m,جامع الصلاحي||Jami` as Salahi
+3ux,uwd,m,جامع الشمسية||Jami` ash Shamsiyah
+3rh,uvg,m,مسجد الطعام||Masjid at Ta`am
+3t7,va5,m,المسجد الكبير||Al Masjid al Kabir
+3h0,vr2,m,مسجد حمزة||Masjid Hamzah
+3kb,vj4,m,مسجد المجاهد||Masjid al Mujahid
+3fg,vm9,m,مسجد الصديق||Masjid as Siddiq
+3iu,uyv,m,مسجد فرح||Masjid Farh
+371,v1a,m,جامع الزهراء||Jami` az Zahra'
+2wq,x7l,m,مسجد الفرزة||Masjid al Farzah
+2zz,wxu,m,مسجد الصاعدي||Masjid as Sa`idi
+3dk,w4j,m,جامع صوال||Jami` Suwal
+2vc,v3g,m,جامع النور||Jami` an Nur
+2t5,va7,m,جامع الصباري||Jami` as Subari
+44g,ts4,m,جامع الضوراني||Jami` ad Durani
+4gm,uo4,m,جامع النور||Jami` an Nur
+4fl,usv,m,جامع الإمام علي بن أبي طالب||Jami` al Imam `Ali Bin Abi Talib
+3sq,vju,m,جامع التقوى||Jami` at Taqwa
+3i5,u2v,m,جامع الإيمان||Jami` al Iman
+3lv,u4h,m,جامع الفوز||Jami` al Fawz
+381,vdn,m,جامع إسحاق||Jami` Ishaq
+3bl,v1x,m,جامع هائل سعيد أنعم||Jami` Ha'il Sa`id An`am
+3uf,w0w,m,مسجد قبة الرحمن||Masjid Qubbat ar Rahman
+3ys,uqu,m,مسجد الويس||Masjid al Ways
+3hx,udq,m,جامع التيسية||Jami` at Taysiyah
+2hc,uu9,m,مسجد الصباري||Masjid as Sabari
+dbd,pst,m,مسجد الجبوب
+4oz,snq,m,
+349,wnp,m,مسجد الرحمة
+3fp,vm5,m,
+1of,vh1,m,
+3gx,vqz,m,

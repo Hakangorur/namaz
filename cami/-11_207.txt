@@ -1,0 +1,24 @@
+m8j,wlq,m,Masjid Jami Darul Muchsinin
+kit,ykz,m,Masjid Al Kabariah
+krr,y6q,m,Masjid As Sholihin
+kw5,wdd,m,Masjid Jami Pekon Lintik
+ktn,wkx,m,Masjid Lintik
+poo,y2h,m,Masjid Al Mansyuriah
+kh1,ywz,m,Masjid At Tohir
+n1s,wxu,m,Masjid Nurul
+o1r,xi0,m,Masjid Baitulrahman
+kts,xi3,m,Masjid Darul Mutaqin
+k1s,zem,s,Mushola
+k5o,zbo,m,Masjid Al Hidayah
+kx0,x3e,m,Masjid
+pmg,xze,m,Masjid Al Wustho
+l6s,w82,m,Masjid Jami Sukajadi
+mq0,won,m,Masjid Riadhotusolihin
+mw5,wqp,m,Masjid Al Musyawarah
+nr6,xj8,m,Masjid As Sobriah
+peh,xw9,s,Mushola
+nhi,xax,m,Masjid Kampung jawa
+o6k,xg0,m,Masjid Al Mukodirin
+oy3,xr8,m,Masjid Jami
+p9d,xvm,m,Masjid Khusnul Khotimah
+t76,qs4,u,

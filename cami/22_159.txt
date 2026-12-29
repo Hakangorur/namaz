@@ -1,0 +1,21 @@
+m86,gp8,m,Jamia Masjid Puthur
+7xy,bmj,m,Masjid e Khadariya
+124n,k0u,m,Meerapalli Mosque
+127c,jt5,u,Ghouse Palli
+125e,k6d,u,Marqus
+oe4,ghn,u,
+l6a,3ky,m,MASJID-E-MAHMOOD MOSQUE
+ts,ncz,u,
+n83,4tn,u,
+5ui,fgx,m,Mosque
+5yd,fl1,u,
+3ac,duu,m,
+27p,r7u,m,Tranquebar Mosque
+n3t,3xf,u,thowheed markash(தொவ்ஹீத் மர்கஸ்)
+n35,4je,m,Noorul Mubarak MAsjid
+n9b,3z6,m,Main Road Masjid
+n2p,48s,m,Mubarak Masjid
+ndl,428,u,Eid Prayer Ground
+niv,48k,m,Jamiya Masjid
+12dp,jwp,u,Gummathu Palli
+mds,3z3,u,Ramzan thaikkal majid

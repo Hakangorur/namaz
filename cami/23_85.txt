@@ -1,0 +1,23 @@
+6j,rta,m,Mosquée de Ouéa|مسجد وع
+m0l,tjm,m,Masdjid du Vendredi مسجد الجمعة|مسجد الجمعة
+m04,tg6,m,Mosquée Cheikh Isaac مسجد الشيخ إسحاق|مسجد الشيخ إسحاق
+m65,t7c,u,
+ljg,avo,u,
+ykt,6m4,u,
+pfo,j9u,u,
+6h,rtc,m,
+lzo,tnr,m,Mosquée de Tadjourah|مسجد تجرة
+pyw,g09,m,Masdjid مسجد|مسجد|Masjid
+r7z,ece,m,
+d8p,i0n,m,Mosquée de Sagallou مسجد ساغلو‎|مسجد ساغلو‎
+maf,ti3,m,Grande Mosquée de Tadjourah مسجد تاجورة المركزي|مسجد تجرة المركزي
+ghr,7yg,u,
+k7s,9ui,u,
+k7w,mjm,u,
+k2i,mdb,u,
+k0d,mhs,u,
+ld1,mos,u,
+m10,nl4,u,
+o9t,v8j,u,
+oa7,v8s,u,
+s45,w8a,m,Masdjid Ribta مسجد ربتا|مسجد ربتا

@@ -1,0 +1,77 @@
+vb5,4j,m,Hasanbey Mahalle Yunus Emre Camii
+pvm,mb5,m,Esenyamaç Mahalle Nenehatun Camii
+nii,j24,m,Esenyamaç Mahalle Onikidere Camii
+rwu,830,m,Poyrazalan Mahalle Camii
+py8,acn,m,Ilıcak Mahalle Camii
+yqq,8fx,m,Tandoğan Mahalle Camii
+129t,b33,m,Açıkağıl Mahalle Camii
+v8t,5m2,m,Ömerova Mahalle Camii
+igj,7mc,m,Çaldıran Mahalle Brifkan Camii
+i5q,77o,m,Çaldıran Mahalle Rezuk Camii
+x5q,fft,m,Erenler Mahalle Camii
+o2f,5gb,m,Uludurak Mahalle Camii
+kjf,cjf,m,Yukarı Darıca Mahalle Aşağı Darıca Camii
+10yi,9dt,m,Sallıdere Mahalle Camii
+z9s,6in,m,Y.Dikmen Mahalle Çamlık Camii
+jip,drn,m,Yukarı Darıca Mahalle Camii
+y27,cuh,m,Yukarı Dikmen Mahalle Camii
+xws,us,m,Yukarı Küme Mahalle Camii
+lqd,hso,m,Oğulveren Mahalle Camii
+uaq,9uf,m,Öncüler Mahalle Camii
+pok,7wh,m,Örmetaş Mahalle Camii
+v8e,5li,m,Sinova Mahalle Camii
+nvm,g5j,m,Oğulveren Mahalle Avdu Camii
+119r,drc,m,Mahmutabat Mahalle Camii
+k41,grj,m,Mazılı Mahalle Camii
+p6x,3pz,m,Kovalıpınar Mahalle Camii
+v4o,2lf,m,Ekecek Mahalle Camii
+ogw,p4e,m,Esenyamaç Mahalle Dereboyu Camii
+o2o,5fp,m,Kovalıpınar Mahalle Yamaç Camii
+np0,ul8,m,Esenyamaç Mahalle Sualtı Camii
+mh1,9ni,m,Çaldıran Mahalle Camii
+olh,8sx,m,Belliyurt Mahalle Camii
+tri,1tl,m,Belencik Mahalle Camii
+wpi,9i9,m,Aşağı Dikmen Mahalle Camii
+xcb,44r,m,Aşağı Küme Mahalle Camii
+53a,kjc,m,
+8ie,r2r,m,
+7do,mae,m,
+c7y,jgw,m,
+c2s,sqc,m,
+eh0,sy5,m,
+ftd,11tc,m,
+h1j,37d,m,
+46t,max,m,
+4h9,mxe,m,
+2wy,j3e,m,Cami
+67y,mnj,m,
+wgm,5xt,m,Ekecek Mahalle Hatibova Hz.Veysel Karani Camii
+59x,m7e,m,Eski Merkez Cami
+5jt,lt9,m,İhsaniye Cami
+5c3,k8f,m,Şehit İsmail Öztürkçü Cami
+4q1,mof,m,
+5uq,mbo,m,Hacı Abdullah Cami
+2v9,iy6,m,Dilekli Cami
+5c6,l08,m,
+5jg,hz8,m,
+6ay,m81,m,
+t35,au4,m,Budak Mahalle Camii
+wlx,5tb,m,
+5id,m38,m,H. İskender Cami
+54j,lxx,m,Merkez H. Ubeyt Cami
+53n,ldh,m,Güngör Camii
+ekn,c9r,m,
+5zg,klh,m,
+5pg,jti,m,
+88m,ecq,m,
+5b2,jyh,m,İmam Şafi Cami
+8xt,nbt,m,Bölük Köyü Cami
+88r,mu1,m,Bulgurlu Köyü Cami
+3qp,h99,m,Aksu Köyü Cami
+4y7,ixw,m,Akalın Köyü Cami
+3zf,lv4,m,
+4gc,mew,m,
+5aw,mks,m,
+4uz,k0u,m,
+ojh,l65,m,
+lq1,hu7,m,

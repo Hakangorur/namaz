@@ -1,0 +1,52 @@
+b8a,vby,m,Masjid Al-Ikhlas
+cff,uwt,m,Masjid Al Ikhlas
+c5v,siw,u,Islamic Centre Kotabumi
+d5g,txi,u,
+c7u,txg,u,
+d65,urx,m,Masjid Baiturrahman
+lu7,mxg,m,Masjid Agung
+lzr,n55,m,Masjid Sabil AlMuttaqin
+n9n,2la,m,Masjid Jami' Al-Muttaqin
+a2v,bje,m,Masjid Baiturrahim
+8n7,nwb,m,Masjid Syuhada
+7br,o8h,m,Masjid Nurul Iman
+5ua,mmw,m,Masjid Baitul Muslimin
+4ru,mre,m,Masjid Al Awwabiin
+rdg,3gp,m,Masjid Jami' Al ummi Saadah
+ac6,6rl,m,Masjid Asyuhada
+ay8,842,m,Masjid Jami' Nurul Huda
+akx,d3z,m,Masjid Baiturrahman
+8wq,maj,m,Masjid Desa Beringin
+74b,nc3,m,Masjid Al Anshor
+ghc,60t,m,Masjid Muslimin
+67m,mwc,m,Masjid Al Ikhlas
+1up,ogg,m,Masjid Alfalah
+9c5,114o,m,Masjid Al Hikmah
+dck,tn8,s,Mushola Al Hikmah
+dhc,tje,m,MAsjid
+dbp,ttf,s,Mushola
+czn,u8o,m,Masjid An Nur
+c2z,vb7,m,Masjid Al-Amanah
+bnk,vsz,m,Masjid Syahmin
+c9b,v1h,m,Masjid Baiturrohim
+cr6,ue7,u,Majid Nurul Ikhsan
+cnq,uhn,m,Masjid Al Manar
+dys,tah,m,Masjid Agung Kotabumi
+dyq,tea,s,Mushola Al Amin
+92v,11f5,m,Masjid Nurul Iman
+9of,zyr,m,Masjid Besar Al Ikhlas
+a2j,zfu,m,Masjid Baitul Mutaqin
+cso,upa,m,Masjid Ijtimaiyah
+epk,rdd,m,
+edo,rb5,m,
+drg,te4,m,
+bne,vsz,m,
+ine,4dm,m,Masjid Al-Ikhlas
+iuo,352,m,Masjid Al-Ikhlas
+l0e,38v,m,Masjid Agung At Taqwa Baradatu
+mp,rhu,m,Masjid Al-Iklas
+ft,rc8,s,Prayer Room Darusalam
+dei,tqm,u,
+twx,aw6,m,Masjid Ar-rahmah
+dn1,t93,u,
+dp8,tbl,m,Masjid Jami'

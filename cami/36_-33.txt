@@ -1,0 +1,18 @@
+7v1,1157,m,مسجد ومحظرة عمر بن الخطاب||Oumar Ibn El Khattab Mosq
+538,12ds,u,
+5gp,12f5,u,
+64f,11oa,u,
+4gp,12id,m,Mosquée de Sebkha 2
+4pf,12ca,u,
+8jr,1248,m,
+4a7,12ch,m,Masjid Neteg
+7iz,11gq,u,
+5s2,11rs,u,
+5z6,11ll,u,
+7v2,1156,u,
+5vi,11hi,u,
+98b,1284,u,
+7dy,11nm,u,
+5bq,127o,u,
+73n,11e6,m,Mosquée Imam Malick
+756,11ss,m,

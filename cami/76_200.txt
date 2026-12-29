@@ -1,0 +1,12 @@
+gi6,4bi,m,鸽子洞清真寺||Gezidong Mosque
+d6j,j8v,m,上庄清真大寺||Shangzhuang Mosque
+fb1,j64,m,白杨沟清真寺||Baiyanggou Mosque
+d78,qb4,m,白土垭豁清真寺||Baituyahuo Mosque
+d73,fta,m,菥芨口清真大寺||Xijikou Mosque
+cmx,ezj,m,冰沟清真寺||Binggou Mosque
+dea,myl,m,拉洞清真寺||Ladong Mosque
+cva,jyk,m,拱北湾清真寺||Gongbeiwan Mosque
+ed6,i2f,m,东措台下清真寺||Dongcuotaixia Mosque
+gy5,evx,u,
+dq1,nyz,m,卡力岗清真寺||Kaligang Mosque
+dwm,n2v,u,

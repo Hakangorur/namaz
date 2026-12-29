@@ -1,0 +1,23 @@
+rsu,prs,u,
+pn6,p09,m,Ishraq School Mosque
+s3z,pxf,m,Al Bahriya Mosque
+pfg,p71,u,Pasarichenai Bathriya mosqe
+s3s,pwz,u,BAHRIYA MOSQE BUILDING
+srr,pgn,m,Town Mosque
+u0b,omm,u,
+sye,pua,m,Meera Masjid
+sva,qnd,m,Shahul Hameed Masjth
+swg,qnv,m,Kodimaraththadi pottuvil
+skt,q3j,m,Al Aksha Masjidh
+thk,kez,u,
+wjl,o9w,u,Aauisha Masjith
+pqv,pqs,m,An Noor Mosque
+qql,phr,u,Al-Aqsha masjeed
+s0d,pqc,u,Pottuvil Muslim markas
+sye,puh,m,
+t1j,pl1,m,Grand Jummah Mosque Pottuvil
+t1l,pl2,m,
+t7c,q5w,m,Al Muneera Masjid
+swd,qkn,m,Al-Masjithul Munawwara
+sqm,qab,u,Masjithul Fathah
+shi,q2v,u,masjithul Muslimeen

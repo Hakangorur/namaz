@@ -1,0 +1,124 @@
+11cv,9gx,m,Mosquée de vendredi kirkissoye
+11cw,9gv,m,Mosquée de Vendredi Kirkissoye
+11fo,9dr,u,
+123b,5h3,u,
+111a,7fi,m,Mosquée
+a4k,117t,m,Mosquee de Gombewa
+9v1,11g4,u,Koira Tegui Jingarey
+a17,11cy,m,Mosquee de Gombewa
+9us,11jt,u,Koira Tegui Jingarey
+12kd,7iw,m,Mosquée M
+12i1,7l4,m,Ancienne grande mosquée
+z6p,gc3,m,Mosquée Soniloga
+z07,fde,u,URHC Aéroport
+11u6,9tx,m,Mosquée Qatar Charity 54
+1282,9my,m,Mosquées
+12ch,9rx,m,Mosquée
+123q,9vb,m,Mosquée
+11vt,9w3,u,
+127w,9vg,m,Mosquée
+12ay,9u0,m,Mosquée
+1276,a13,m,Grande Mosquée
+126l,74f,u,
+yyu,8js,m,Mosquée
+12c0,9zq,m,Mosquée CFPT Gamkalley
+f8p,ovg,m,Mosquée
+xu5,jdh,m,Mosquée
+yu9,dew,m,mosquée sekiré peulh
+11ai,8le,m,Mosquée
+103w,alx,m,Mosquée
+xdx,ja8,m,Mosquée
+12i2,7m6,u,
+12k7,7j4,u,
+11rk,7nx,m,Mosquée Premier Virage
+11ly,7a4,u,Association Alkitab Wa Suna
+11ac,7cn,u,Chafta Banga Bana
+11ee,7fr,u,
+116x,8p2,u,
+11ao,8eo,u,
+11bl,8r6,u,
+11cg,8am,u,
+127u,6pp,u,
+11xe,7e3,u,
+1204,6w0,u,
+122z,6x2,u,
+124d,75z,u,
+10w0,7mv,m,Mosquée Musaadah
+1112,7m0,m,Mosquée Musaadah
+114k,7lp,m,Mosquée Cheick Nassirou Alhazami
+11w6,7c7,u,
+11wg,7iq,u,
+1204,7d1,u,
+121j,77q,u,
+1224,72v,u,
+1225,78m,u,
+122m,7cw,u,
+11sc,806,u,
+11ad,bpa,u,
+11tu,6t3,u,
+11v1,6wx,m,Mosquée Bangabana
+11vz,6rw,m,Mosquée Sheikh Khalid Oumar
+1126,7as,m,Grande Mosquée
+10e1,6zf,u,
+11v4,79r,u,
+11vb,6p4,u,
+11xg,6ih,m,Mosquée Autogare Route Torodi
+11md,749,u,
+11nc,752,u,
+11p3,7gy,u,
+120c,9um,m,Mosquée Gamkalé II|مسجد قامكالي 2
+10hc,ara,m,Mosquée Oumar Iboun Alkatab de Saga
+1003,b13,u,
+101c,b0l,u,
+105t,ay7,m,|مسجد
+107a,ax8,u,
+10qc,an1,u,
+xt0,ijb,u,
+11qd,bvp,u,
+127c,5fu,u,
+127v,5dr,u,
+12h1,7hp,m,Mosquée N
+xff,jjx,u,
+zzr,e86,u,
+za8,e3s,u,
+zcq,ekt,u,
+x4h,d4r,u,
+10tk,8i6,u,
+119g,8fr,m,Mosquée Kirkisouye
+zk8,7u6,u,
+11zq,6ow,u,
+1059,b66,u,
+qp4,nra,u,
+xow,cq2,m,Mosquée
+7sc,s8w,m,Grande Mosquée de Say|الجامع الكبير في ساي
+qp4,nrb,m,
+12j8,f1d,m,
+9us,11jt,m,
+a18,11cx,m,
+a4k,117t,m,
+9v1,11g4,m,
+z6p,gc1,m,
+11we,7ip,m,
+122d,72d,m,
+11v3,5ju,m,Mosquée
+120a,5e6,m,Mosquée
+7s4,sgu,u,
+7m6,sh5,u,
+7iw,sej,u,
+124y,atj,m,Amir Sultan|مسجد
+122q,71j,u,Place de lPrière Iyd de Karadjé
+124d,75z,m,
+10w1,7mw,m,
+11a4,7ea,u,
+11xe,778,m,Mosquée Bonkano
+1016,dq5,m,Mosque Amir Sultan
+qae,o99,u,
+12k7,7j3,m,
+11jk,84b,m,
+1277,a1d,m,Grande Mosquée de Gamkalé|مسجد قامكالي الكبير
+12fx,4mq,m,grand mosque de Diamyowé
+1299,57z,m,Petite Mosquée Nordiré
+12gu,7h7,m,
+x4h,d4r,m,
+xfg,jjx,m,
+10bz,dv1,u,

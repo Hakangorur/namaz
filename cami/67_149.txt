@@ -1,0 +1,63 @@
+wh6,y9w,m,Jamia Masjid Ratnipora
+w8i,y6d,m,Masjid Malik Yarbal
+wcr,y7w,m,Mir Ismail Masjid
+z0h,1176,u,
+zw8,ztc,u,
+1071,11zq,m,Jamia Masjid, Lethpora
+zcb,10om,u,
+sn1,v7c,m,Astan Masjid
+snq,v3d,m,Alamdar Masjid
+jqg,sy1,m,Herpora Masjid
+11wl,w8n,m,Masjid
+swc,utq,m,Wani Masjid Dalipora
+t5f,ynj,m,Jamia Masjid, Koil
+ukv,10tb,m,Masjid-e-Umar, Malangpora
+syj,uuy,m,Jamia Masjid, Malikpora
+ri8,ucc,m,DPL Masjid, Pulwama
+spm,uo4,m,Jamia Masjid, Chatapora Pulwama
+12aq,o0i,m,Qadeem Jamia Masjid, Kralpora
+u8d,1133,m,Jamia Masjid, Malangpora
+sv3,uko,m,Masjid Gousia
+t1p,uy7,m,Masjid e Arif Hanafi
+aai,pni,u,
+yhx,x6f,u,
+zd3,wfd,m,Baba Naseeb Jamia Masjid
+10hl,u0d,m,Masjid Noor, Nehama
+yv0,11ss,m,Jamia Masjid Barsoo
+yv6,11zj,m,Masjid Shareef
+z7n,117c,m,Masjid Shareef
+z9s,113f,m,Masjid Iqra
+10zr,yv4,m,Madeena Masjid
+sn2,wkn,m,Shiekhul Alam Masjid
+skx,wq1,m,Masjid Shareef, Sheikhpora
+soq,wrm,m,Jamia Masjid Al-Noor
+stj,xj3,m,Masjid Abu Bakr
+u5k,10pt,m,Sheikhul Alam Masjid
+gt9,pu9,m,Nav Masjid
+10qn,v5m,m,Masjid Abu Bakr
+10na,v3v,m,Jamia Masjid, Marval
+10k9,uyo,m,Dar Masjid
+c1y,q62,m,Mohamadiyya Masjid
+11j9,z3i,m,Masjid
+11nb,yfv,u,
+xho,12j0,m,Masjid Umar
+gty,pp0,m,Jamia Masjid Sjopian
+a8n,ov3,u,
+rx5,kf3,m,Masjid Talab-i-Kalan
+10im,txr,u,Eidgah
+v7d,wq5,u,JAMIA MASJID PINGLENA
+11ge,ynr,m,Jamia Masjid Chandhara
+10fk,tv6,m,Jamia Masjid Noor ul Huda
+rxn,kjb,u,
+wa6,yau,m,Jamia Masjid Umar
+c2r,11m6,m,Jamia Masjid Chansar
+bw7,qa5,m,Jamia Masjid
+d8u,xqv,m,Jamia Masjid Odura
+bym,q6d,u,Majid Noor
+gq4,poj,m,Taak Masjid
+ctk,qrd,m,Jamia Masjid
+d9y,xnj,m,masjid herpora
+d6f,xpd,m,Azadpora Masjid
+eeh,yxv,u,
+gqn,pu5,u,
+rmq,jux,m,Masjid Sharief

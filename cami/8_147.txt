@@ -1,0 +1,60 @@
+hfz,1jn,u,
+ejd,23f,s,||Muslim Prayer Room
+ehp,22e,u,
+hlb,3on,m,މަސްޖިދު ހަސަން އާދަމް||Masjid Hassan Adam
+dik,5k,u,
+dcl,ms,u,
+dik,nv,m,Masjidhul Zikra
+dqu,jt,u,Faifuhey Miskiy
+dhm,by,u,Eedhu Miskiy
+ehn,2r3,u,
+6i8,xx,u,
+y6l,gid,m,||Mosque
+nx9,5ir,u,
+qzl,95z,m,Mosque
+drq,tc,m,
+d9s,16g,m,Masjid Shaheed Ali
+dl1,1cs,m,||Noor Mosque
+dax,7e,m,Masjidh al Sultan Mohamed Bin Abdullah
+dkk,tj,m,ބިހުރޯޒު ކަމަނާ މިސްކިތް||Bihuroazu Kamanaa Mosque
+syl,bph,u,
+sx1,buf,m,
+g11,35r,m,||Masjid
+glb,37r,m,Masjid Rasheed
+h3g,33c,m,Masjid Muhammad
+gec,2up,m,Masjid Al Asdiqaa
+i0u,3sv,m,Masjid Al-Iman
+dtc,pe,u,Bandaara Miskiy
+dpr,16z,m,Masjid Al-Iskandar
+dl8,13b,m,Masjid Al Taqwa
+di5,sf,m,Masjid Yusuf Al Barbaree
+dpj,sf,m,ކަޅުވަކަރު މިސްކިތް
+dqj,yf,m,ހުކުރު މިސްކިތް|مسجد الجمعة في ماليه|Malé Friday Mosque
+dmv,10w,u,މަސްޖިދް ސުލްޠާނު މުޙައްމަދު އިމާދުއްދީން
+hv6,3om,m,
+drq,tc,m,Masjid-al-Sultan Muhammad Thakurufaanu Al Auzam|مسجد السلطان محمد تكرفان الأعظم
+dax,7e,u,މަސްޖިދުއް ސުލްޠާނު މުޙައްމަދު ބިން އަބްދުއްﷲ
+df0,hs,m,Masjid Ali Hussain
+ds9,mg,u,Ziyaaraiy Miskiy
+gtj,3dm,m,Masjid al Sheikh Qasim bin Al-Thani
+dl5,il,m,Fandiyaaru Mosque
+yxe,gqw,m,
+d6n,lx,m,Masjid Al Ta'aawun
+d6s,mg,m,
+dbq,8e,u,
+h23,3fv,m,އުމަރު މިސްކަތް||Masjid Umar
+g0c,30d,m,Saharaa Miskiy
+dg5,17d,m,Masjid Al Afeefudhdhdeen
+d77,w1,m,Masjidhul Furugaan
+dmm,aj,m,Masjid Al Sultan Hassan Izzudhdhdeen
+dbx,me,m,Masjidhul Jalaaluhdheen
+lvk,46y,u,
+dh7,w6,m,Masjidhul Salaahuhdheen
+po6,7sh,u,
+plu,7qt,m,Dhonbandaraa Misky
+nuv,5eh,m,
+ge5,39i,m,||Masjid Azeeza Miskiy
+dgt,149,m,އިބްރާހީމް މިސްކިތް|مسجد إبراهيم|Ibrahim Mosque
+dou,wi,u,
+dk7,1ff,m,ސަލްމާން ރަސްގެފާނުގެ މިސްކިތް|جامع الملك سلمان|King Salman Mosque
+hbt,3kt,m,މަސްޖިދުލް އަމީލް ޖަލީލް||Masjid Amyl Jalyl

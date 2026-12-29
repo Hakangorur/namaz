@@ -1,0 +1,174 @@
+s7z,vd0,u,
+s4e,w0h,u,
+s6w,w1f,u,
+11wy,hqd,u,
+11gt,jxi,u,
+11no,l91,u,
+10h4,nir,u,
+10iq,nt3,u,
+11ui,lme,m,KUDUS MOSQUE MOO WHALF
+115z,llo,m,MOUNT AUREOL TERRACE MOSQUE
+112z,llv,m,METZEGER LANE MOSQUE
+zlb,oq9,m,SAVAGE STREET MOSQUE
+znj,oir,m,JALLOH TERRACE MOSQUE
+zo0,od4,m,MOSQUE BACK OF CONGESS
+zpj,nqs,m,MOSQUE LOOKING TOWN
+zm1,nda,m,LOOKING TOWN MOSQUE
+yxs,pbs,m,KULAFAO RASHIDI MOSQUE
+108r,nun,m,MOSQUE MASJID
+tzx,trz,m,Yams Farm Community Mosque
+u69,ruz,m,Masjid Nasrulah
+tb4,jx9,m,Peninsular Road Mambo Mosque
+t6f,uqq,m,Anzaru Mosque
+uo9,rpe,m,Blue Mosque
+vbk,s7m,m,Soso Quiter Mosque
+sgl,krm,m,Mile 13 Community Mosque
+src,kfw,m,Salt Pond Community Mosque
+rnv,vtn,m,Anzaru Mosque
+sz6,umo,m,Anzaru Mosque
+szq,usw,m,Fullah Mosque
+szk,ui7,m,Kuba Mosque
+rxr,vh7,m,Mohagiren mosque
+rzk,vv6,m,Anwar Mosque
+s3g,vql,m,Adawohade Salam mosque
+ruw,wj6,m,Yoruba Mosque
+rqi,wm2,m,Abu Bakar Mosque
+s1u,wgo,u,Africa Muslim Agency Kuwait
+q0p,ws4,m,Yellow mosque, firemambo community, water loo
+11yi,kmi,u,
+snv,v9y,u,
+11h2,k8t,m,temporal mosque
+zoi,p92,m,CENTRAL MOSQUE
+sjj,vdb,u,
+11m7,k3b,u,
+11ln,k3k,u,
+11mx,jxo,m,AMADIYYA MOSQUE
+11ln,jxx,m,JAMIRU AMIN MOSQUE
+11mx,k0t,m,Mubarak Mosque
+11fn,jbp,u,
+vk8,pal,u,
+109m,jd5,u,
+wiv,hek,m,Masjid Ahmed
+113s,jgq,m,
+10yj,lfr,m,FBC Mosque
+pyw,127f,m,Ahmadiya Muslim Mosque
+ncn,wyh,m,Samuel Town Community Mosque
+o6a,wwf,m,Masjid Taqwaa
+o2o,wgu,m,Benguema Mosque
+vou,sir,m,Central Mosque
+10ng,ira,m,Jamatu Muklicina Central Mosque
+yn8,k00,m,Maruf Mosque
+yqy,jn7,u,
+1081,ibh,m,Masjid Mubara Mosque
+10l7,jjw,u,Amadiyya Muslim Jammat Headquarters
+10do,j0g,m,Mutation Mosque
+10e5,iy6,m,Masjid Tawihid Mosque
+11lb,hiu,m,Masjid Ansurula
+10w8,kid,m,Mende Mosque
+127e,gg3,m,To complete by Hajar
+10iq,jaq,m,Nasurulah Mosque
+11hw,kyo,m,Hausa Mosque
+10k1,j05,m,Ibadu Rahman Jamba Central Mosque
+11k0,m2s,m,JAMIUL BAITULLAH MOSQUE
+11nj,l8y,m,
+11gq,l05,m,
+11ly,lee,m,Bombay Street Temne Mosque
+11ls,ll3,m,Temne Central Mosque
+11q5,m17,m,Jamiul Atique Fourah Bay Mosque
+mcs,wrc,m,Sukuma Town Community Mosque
+mem,vfj,m,Koba Water Community Mosque
+ycw,l5f,m,Community Mosque
+ycx,l53,m,Community Mosque
+yo0,knz,m,Young Light of Islam Mosque
+nze,y6f,m,Masjid Imman Mosque
+o85,yty,m,Masjid Cawba
+ntj,zbf,m,Rahim Mosque
+ooc,yoc,m,Magbureh Mosque
+ork,xby,m,Masjid Rahman Central Mosque
+onc,ybw,m,Jamat Munir Muslim Mosque
+olt,ygx,m,Masjid Arahfat Mosque
+om6,wx6,m,Hanifa Drive Mosque
+11qs,l0w,m,Basalia Mosque
+pb0,xax,m,Central Mosque
+ovt,wlj,m,Sesay Street Mosque
+oh7,z6i,m,Columbus Mosque
+omi,z3p,m,Masjid Madinatu Munawa
+oma,yzl,m,Higibullah Mosque
+oxp,y3v,m,Masjid Surrah Muslim Mosque
+oxw,ye3,m,Anthony Street Mosque
+qx5,ysf,m,Community Mosque
+lxe,oqk,m,Masjid Amin
+q33,xwf,m,Masjid Thahara Mosque
+maa,qfd,m,Jammat Baithula Mosque
+djm,q7h,m,Baitil Atiq Mosque
+xjj,p5v,m,KAMARA TOWN MOSQUE
+fpr,qol,m,Masjid Rhaman Mosque
+pou,x19,m,Islag Community Mosque
+p3e,y1p,m,Amadiyah Mosque
+pu5,x5u,m,Masjid Q'uba Mosque
+1180,m9d,m,Iamuil Mosque
+pbj,yan,m,Community Mosque
+pa3,y4u,m,Yellow Mosque
+p4m,xvy,m,Water Street Mosque
+p49,xr3,m,Bangura Street Mosque
+poc,xm7,m,Community Mosque
+p9x,xqi,m,Masjid Rahman Mosque
+pfz,xjc,m,Community Mosque
+p8f,yka,m,Kamara Street Mosque
+pfm,y77,m,Cole Street White Mosque
+h4o,vot,m,Mumi Mosque
+h2t,v7b,m,Masjid Eman Mosque
+ouo,yty,m,Masjid Thawuba Mosque
+orn,102g,m,Africa Muslim Agency Mosque
+qcq,ym6,m,Banga Farm Community Mosque
+h9l,vdj,m,Taoba Mosque
+tkz,ini,m,Hamilton Village Mosque
+upe,vsz,m,Revival of Islamic Heritage Mosque
+p1v,yvq,m,Masjid Hunur Mosque
+gn2,vbp,m,Batila Mosque
+p1w,xi9,m,Bassa Town Community Mosque
+pjg,yln,m,Kankalay Islamic Mission Mosque
+pjo,yq5,m,Ahmadiyya Muslim Jama'at Mosque
+pgr,z52,m,Ansarul Islamic Mosque
+v6q,tqd,m,Rogbangba Community Mosque
+hit,vkn,m,Boryor Mosque
+py0,ysz,m,Banga Farm Community Mosque
+pw5,z64,m,International Call Organisation Centre Mosque
+or5,z5g,m,Masjid Thawuba Mosque
+p5z,z0g,m,Adams Drive Mosque
+p9e,yu3,m,Hidia Mosque
+prr,y2k,m,Community Mosque
+tdy,u6e,m,Bettanis Community Mosque
+pu5,yds,m,Community Mosque
+q3n,yi0,m,Mosque of AmirulMumineen
+qk7,y5p,m,Community Mosque
+osn,x59,m,Masjid Rahman Mosque
+gy2,uyb,m,Revival of Islamic Heritage Mosque
+gpv,v73,m,Central Mosque
+gii,v3t,m,Shabro Town Mosque
+gig,v3n,m,Shabro Town Mosque
+xvs,pnh,m,CONSIDER MOSQUE
+xs6,pgw,m,TALOYER ST MOSQUE
+sce,vnx,m,Fullah Mosque
+gg3,uqi,m,Light of Islam Mosque
+xi0,gsd,u,Central Mosuqe
+pg1,xpg,m,Masjid Nahaja
+tvc,qc3,m,Maahad Aali Islamic Mosque
+xki,gsx,m,Amadia Mosque
+zo6,p8k,u,
+11bw,jd0,u,Ahmadiyya Muslim Jama'at
+s9q,zd0,m,Masjid Bilal Mosque Matemkay
+s2t,11jn,m,Makonkonday Community Central Mosque
+s3t,12ho,m,Madonkeh Jamat Central Mosque
+r30,1165,u,
+pt6,10xy,m,Masjid Emman Mosque
+ogk,1285,m,Magbafti Mosque
+n2n,11q8,m,Ma-mange Mosque
+mva,10h1,m,Kulafai Mosque
+mpp,11vv,m,Masine Mosque
+m7b,12hm,m,Ma-koi Lunga Community Mosque
+m50,11ky,m,Ma-konte Mosque
+pkf,w6p,m,Africa Mission Agency Mosque
+pvy,wrm,m,Community Mosque
+p3f,11jc,m,Jamatul Thaqua Mosque
+oj3,10gx,m,Yamba Town Mosque

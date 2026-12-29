@@ -1,0 +1,38 @@
+26w,xrw,m,Grand Mosque Pirabai
+37g,xib,m,Jumma Masjid
+349,xnc,u,
+kg9,so2,u,
+k8n,sun,u,
+ko8,smb,u,
+kgx,sdb,m,فاروق اعظم مسجد||Farooq Azam Masjid
+kwq,s4h,u,
+l18,ry5,u,
+ksl,rcs,u,
+kaz,rnr,u,
+kgj,srv,u,
+khk,rqq,u,
+k19,rdz,u,
+jv7,rkn,m,اللہ اکبر مسجد||Allahu Akbar Masjid
+kwi,rpi,m,Star Market Mosque
+ku6,sbl,u,
+ljc,rzi,u,
+lc1,rzw,u,
+kgi,s93,m,ملک مسجد||Malak Masjid
+6r4,yoq,m,مسجد بلال||Bilal Masjid
+6n1,ymu,u,
+l5b,rtr,m,Muslim Worship Mosque
+m45,r57,u,
+kf4,s4s,u,
+fye,z8j,m,Chinar Bagh Masjid
+kln,rmw,u,Preaching Centre/Tabligh
+kti,o2u,u,Dawat Wo Tabligh Markaz||Islamic Center(Sunni Preaching)
+4f,ver,m,Landai Masjid
+go,uru,m,Faisal Masjid
+6qw,yp4,m,مسجد بلال||Bilal Masjid
+7ts,z2h,m,Pirbaba Masjid
+7e5,yv9,m,Allah Akbar Mosque
+8ke,ly8,m,Abu Bakr Masjid
+73r,yst,u,Shaheedano baba Janazgah
+72c,ysz,m,Abubakr Sadiq Mosque
+7im,yvs,m,Madinah Mosque
+5oi,wd4,m,

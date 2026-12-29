@@ -1,0 +1,4 @@
+s1s,10v5,m,Βελή Πασά Τζαμί||Veli Pasha Mosque
+10q0,4re,m,Τζαμί στα Τσικαλαριά||Tsikalario Mosque
+sc9,10n6,m,Τζαμί Βαλιδέ Σουλτάνας||Valide Sultana Mosque
+sa8,10y9,m,Kara Moussa Pascha

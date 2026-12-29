@@ -1,0 +1,5 @@
+scf,g5g,u,
+p89,85o,u,清真寺
+vb0,6ps,m,清净寺||Qingjing Mosque
+vbt,6p7,m,明善堂
+van,6qk,m,新礼拜堂||Qingjing Mosque

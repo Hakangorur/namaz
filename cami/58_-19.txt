@@ -1,0 +1,10 @@
+irg,o3f,u,
+o1l,m0b,m,مسجد تاركى القديم||Old Targa Mosque
+ydn,oy4,u,
+y5d,kh8,u,
+trn,kbj,u,
+qm3,amd,u,
+qwp,g2a,u,
+o15,lz7,m,مسجد تاركى الجديد||New Targa Mosque
+o15,lz7,m,
+nzm,lwa,s,مصلى العيد

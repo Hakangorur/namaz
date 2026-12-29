@@ -1,0 +1,23 @@
+tfu,7ss,u,Association Culturelle Musulmane Marocaine
+sjn,5bo,m,Mosquée de Douai|مسجد دووي
+ofe,11o8,m,Mosquée El Nour
+tfm,7tf,m,Mosquée Bilal|مسجد بلال
+uvc,6rh,m,Mosquée At-Tawba|مسجد التوبة
+vat,7q3,m,Mosquée En-Nour|مسجد النور
+w51,51h,m,Mosquée d'Auby
+wx5,lr,m,Mosquée Essalam|مسجد السلام
+q2q,ek5,m,Mosquée Masny|مسجد ماسني
+cld,jd9,m,Mosquée An'Nour
+rhf,aac,m,Mosquée Es-Sounna
+p9q,tvj,m,Mosquée AlQuds|مسجد القدس
+pvc,r27,m,Mosquée Al Mohssinine
+ti5,wc5,m,Mosquée de Wallers
+ylc,xbr,m,Mosquée de Saint-Amand-les-Eaux
+rfg,ve1,m,Mosquée d'Haveluy
+ds9,hx6,m,Mosquée An Nour|مسجد النور
+dkl,j38,m,Mosquée de Ar Rahma
+zqz,or,m,Mosquée de Oignies
+pca,u07,m,Mosquée Arrahma
+zg0,2rd,m,Mosquée Khalid Ibn Walid
+sxj,dgz,m,Mosquée Nour|مسجد النور
+rgc,8ht,m,Mosquée de l'Union

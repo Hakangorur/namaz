@@ -1,0 +1,14 @@
+f35,fuw,m,مسجد
+4xk,h7o,m,Jamia Mosque
+4mw,h21,u,Bargah Qamar Bani Hashim
+4o2,gzp,m,Sultania Masjid
+4h0,gyd,m,Madina Masjid
+4o2,gsl,m,Mujahid Masjid
+45n,gvy,u,Jaffri Imam Bargah Larkana
+3z7,gu8,u,Khichi Imam Bargah & Eid Gah
+40u,g54,m,مسجد||Masjid
+461,gie,m,Qamiya Jamia Mosque
+4j3,h9d,m,
+dk1,rkj,u,IMAM BARGAH SITE
+6p1,6n,m,Gopang Masjid
+3ei,ft5,m,

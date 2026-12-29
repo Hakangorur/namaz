@@ -1,0 +1,7 @@
+zi,12b9,m,Mesjid Taqwa Salahuddin Al Ayubi 234
+drt,p3t,m,
+idc,lhj,m,Masjid Agung Sibolga
+v3l,74d,m,Masjid Al-Azhar
+v6j,6w9,m,Masjid Taqwa
+v8q,6yg,m,Masjid Asy Syuhada
+gad,ox1,u,

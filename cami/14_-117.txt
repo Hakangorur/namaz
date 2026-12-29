@@ -1,0 +1,6 @@
+md,s6,m,Aurora Masjid
+k25,1bb,m,Anna Regina Masjid
+gzm,144,u,Affiance Sunnatul Jamaah
+3u5,16h,m,Huidt Dieren Masjid
+f8o,m2,m,Queenstown Masjid Darul Haqq
+8zt,1s3,m,Johanna Cecilia Masjid

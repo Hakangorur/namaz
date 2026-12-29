@@ -1,0 +1,16 @@
+bxv,dji,m,Bonorupa Jame Masjid
+2d,gez,m,Notun Bazar Jame Masjid নতুন বাজার জামে মসজিদ
+3iv,e6,m,PSTS Mosque
+5h1,34r,m,Ranir Hut Jame Masjid রাণীর হাট জামে মসজিদ Chittagong - Rangamati Rd
+5y0,3gm,u,Ranirhat Mosjid
+6d6,45l,u,Jamee Mosjid
+8ez,7hs,u,ঘাগড়া জামে মসজিদ গাগড়া জামে মসজিদ
+bj7,am9,u,Manikchari Jame Mosjid
+cg7,cu5,m,Baitul Aman Jamee Mosque
+8b,aur,m,Kaptai Upazila Jame Masjid কাপ্তাই উপজেলা জামে মসজিদ Chittagong - Kaptai Rd
+hf,b2g,m,BGB Mosque বিজিবি মসজিদ
+8k,g9v,m,Log Gate Jame Masjid লগ গেইট জামে মসজিদ
+bxu,djj,u,
+bz7,djm,m,Rangamati Collectorate Mosque
+btt,drr,m,
+bfj,e88,u,

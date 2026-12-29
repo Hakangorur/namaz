@@ -1,0 +1,146 @@
+osj,y0l,m,
+fci,53z,m,
+feh,5dt,m,
+o0d,y24,m,
+mmd,yb7,m,Yunus Emre Camii
+nj8,ykl,m,
+lp9,zb2,m,
+mzq,128f,m,
+bp5,usm,m,
+h9h,mry,m,
+uis,3vo,m,
+vcj,339,m,
+sy3,f9y,m,
+p96,p1v,m,
+pfz,olm,m,
+omd,jj4,m,
+jzr,6xr,m,
+79t,4gx,m,
+rpe,u3e,m,
+fnb,hf,m,
+ben,z6g,m,
+isn,kz5,m,
+11g0,aav,m,
+wa2,pi0,m,
+d16,49,m,Osmaniye Mahallesi Camii
+b2,eod,m,
+1ju,fmx,m,Doğluşah Camii
+4o4,ej5,m,Sabuncupınar Camii
+2la,4yi,m,
+k78,sao,m,
+121g,tq1,m,
+xd0,yms,m,
+ve0,2gn,m,
+n79,zgj,m,
+m51,yf9,m,
+k37,zee,m,
+liy,yr8,m,
+v1x,3uz,m,Sanayi Camii
+i51,xka,m,
+ac3,s08,m,
+996,o2j,m,
+jx9,11tm,m,Recep Bey Camii
+k2z,x78,m,
+uhg,3hu,m,
+10t2,2q,m,
+vi9,2te,m,
+mcn,ybq,m,
+mcr,yav,m,
+mc5,11ec,m,Uluönder Camii
+mg6,zx8,m,
+mem,yuz,m,Eyüp Sultan Camii
+lxn,ysd,m,
+m6z,11z6,m,Fatih Camii
+lil,wfv,m,
+lx5,10ag,m,
+jmx,121o,m,Anadolu Nasrettin Hoca Camii
+msb,10is,m,H. Halil Alkan Yeni Cami
+kl0,11kj,m,Sümer Camii
+l01,123e,m,Osman Gazi Yeraltı Camii
+s9l,yk8,m,Alınca köyü camii
+ja1,100y,m,
+jld,107o,m,
+jqh,10bi,m,
+kyl,111y,m,Ertuğrulgazi Camii
+l9e,10ob,m,Altınevler Cami
+lke,118g,m,Hacı Mehmet Özel Cami
+m2z,11d2,m,
+mm5,10j3,m,Şirinyer Cami
+mhr,118k,m,Şirintepe Camisi
+mev,11nt,m,Park Cami
+n7b,11wu,m,
+ne5,12c3,m,
+kkz,1034,m,Sazova Cami
+sdp,107c,m,
+o8h,awh,m,Sultan Alaaddin Camii
+oba,a95,m,Mescit Cami
+obl,agv,m,Yenice Mahallesi Çarşı Cami
+o92,anr,m,Orta Mahallesi Cami
+o7l,b3q,m,Şeyh Kuddusi Cami
+o54,bc2,m,
+oee,bc1,m,Yeşil Camii
+mkt,5do,m,
+j5r,1z3,m,
+gkz,9a2,m,
+eh0,anr,m,
+la8,zlx,m,
+len,zdd,m,
+l9d,z3x,m,Kutlu Doğum Cami
+m41,zmx,m,Fatih Cami
+fi8,ltd,m,
+mtu,11l5,m,Yayla Cami
+uhv,7k5,m,
+v53,4j5,m,
+vg2,42d,m,
+vc3,3jr,m,
+vyj,2vj,m,
+vlm,269,m,
+uyn,235,m,
+ulz,1wv,m,
+y8c,3yw,m,
+smn,7xq,m,
+uj5,2u0,m,
+u8w,35t,m,
+vti,2ec,m,
+koc,115z,m,Basma Fabrikası Camii
+ljz,11s2,m,Beşveler Camii
+my4,10yc,m,Hayır Tepe Camii
+op1,yck,m,Yavuz Sultan SElim camii
+keg,12dp,m,Mihrimah Hanım Camii
+jjy,11gb,m,
+6nv,lp6,m,
+k27,11wy,m,Abdurrahman Özlü Camii
+wpv,iff,m,
+11hx,dtf,m,
+ygg,ei9,m,
+z4y,dqj,m,
+czc,12cw,m,
+ucw,vf6,m,
+w5j,pnv,s,Şeyh Süleyman Türbesi mescidi
+n8w,11gw,m,
+n2z,11e6,m,
+u5k,4zq,m,
+v4w,539,m,
+j06,yo0,m,
+p1t,wpv,m,
+j6t,zlc,m,
+75g,3z8,m,
+8ln,3p4,m,
+hkc,hbk,m,
+307,9oz,m,Seydi Camii
+sux,1213,m,
+otv,p7w,m,
+nsn,qpp,m,
+vuu,hro,m,Aşağı mahalle Camii
+vbr,2v9,m,Kasımpaşa Camii
+uvf,3d8,m,
+st2,f55,m,
+mj3,xw0,m,
+u7m,5gd,m,
+uff,azq,m,
+sb7,kpl,m,
+uyn,2kr,m,
+uis,28e,m,
+ugl,1ga,m,
+oh3,iyp,m,
+obf,ibf,m,

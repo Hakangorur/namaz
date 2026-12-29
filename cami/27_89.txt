@@ -1,0 +1,20 @@
+flc,igw,m,مسجد الخير
+fc0,hrv,m,مسجد
+fqf,hxz,m,مسجد الولي
+g10,hoy,m,مسجد الفرقان
+rwq,b0b,u,
+sb8,8nz,u,
+sjf,88g,u,
+s8h,6ud,u,
+cnl,px2,u,
+e0v,ijr,u,
+sgm,52k,u,
+saq,923,u,
+ref,cyz,u,
+rbn,fj2,u,
+19u,qfh,u,
+hzg,ale,m,مسجد الشعبتين
+rkg,mtd,u,
+rap,oo9,u,
+ong,rwk,u,
+fn3,hx7,m,مسجد الجامع الكبير

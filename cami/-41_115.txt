@@ -1,0 +1,64 @@
+7dg,853,m,Rose Belle Mosque
+fwg,1d1,u,Shaikh Syed Abdul Qadir Jilani Musjid
+xlj,e48,u,
+62b,3lm,m,Grand Bois Mosque
+tzf,5dh,m,Masjid Taibah
+584,cln,m,Plaine Magnien Sunnee Masjid
+x68,58c,u,
+ls9,2au,m,Rizwan Mosque
+lez,1d4,m,Tariq Mosque
+pio,3a,m,Hospital Masjid
+q8i,13f,m,Al Aqsa Masjid
+qfy,q3,m,Sunni Razvi Awliya Masjid
+jmw,bp4,u,
+6wz,fxt,m,Mosque
+hev,6x,m,Noor-Ul-Haram Masjid
+pd0,67,m,Abdul Qadir Jilani Masjid
+ggv,1ic,u,An Noor
+ge2,1he,u,
+pm0,1ej,m,Masjid al Waadi
+pqd,18k,m,Masjid Al Meezaan
+q1h,y5,m,Masjid As Salaam
+q62,a7,m,Queen Masjid
+q3b,19n,m,Shawkat-E-Islaam Mosque
+q2t,1fz,m,Masjid Markaz Musjid-E-Noor
+qhn,1e5,m,Masjid Dar ul Islah
+qjx,1c4,m,Masjid Emarate (Al HUDA WAN NOOR)
+qhz,14x,m,Masjid Bilal
+qp7,z8,m,Masjid Al Badr
+qfs,10v,m,Masjid Sayyiduna Ghausul Azam
+q6o,137,m,Masjid Jamat ul Muslimeen
+pe0,1cy,m,Masjid Zayd ibn Thaabit
+p77,1ir,m,QADRI RAZVI CENTRAL MOSQUE- EID GAH
+pda,1p2,m,Masjid al Jabal
+6wu,fxx,u,
+qsv,2or,m,
+qlq,1zy,m,Masjid
+ewu,1r3,m,Abbe Laval Mosque
+ha5,2v2,u,
+fr5,2g2,m,DOHA MOSQUE
+qbk,16y,u,ZamZam
+pzu,gr,m,Markazi Mosque
+ph6,c0r,u,
+hem,cjz,u,
+f0g,2cp,m,Din E Muhamad Mosque
+ggp,cb0,u,
+q9d,e3,m,Jummah Mosque|مسجد جمعة
+11bg,656,m,Ronaq-Ul-Islam Sunnee Mosque
+115v,5lp,u,Ashaab-Us-Suffah Jamaat Khanna
+qgi,p1,u,Sunni Razvi Centre
+ql4,qd,m,Noor -E-Islam Mosque
+rst,19p,m,Riche Terre Sunnee Surtee Mosque
+s9z,2ap,u,
+ssf,2lh,u,Bawa Jahangeer Shah
+qbx,1im,m,Madinatul Munawarra Masjid
+ps5,1bf,m,Sayyedema Aby Bakr Siddique Masjid
+plo,h1,u,Masdjid Shan-e-Islam
+pmj,6j,m,Masjid Cader Wali Shah Nagori
+gdp,nh,m,Fazl Mosque
+g4v,104,u,
+fwh,1d3,m,
+mkj,ksi,m,
+qn7,28v,m,Masjid Bait-ul-Noor
+ql1,20t,u,Abdul Qadir Jilani
+l97,2w2,m,Aftaab-e-Islam Masjid

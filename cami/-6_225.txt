@@ -1,0 +1,65 @@
+zn7,yf1,m,Masjid Baiturrahim
+zlt,ymu,m,Masjid Al Muhajirin
+zll,yy5,m,Masjid Al Falah
+x7p,z7n,s,Mushola Riyadhus Shalihin
+yge,zm5,s,Langgar
+yc1,zln,m,Masjid At-Taqwa
+zul,vqw,m,Masjid Agung Wahyu Al Hadi
+10i5,zwt,s,Langgar Nurul Hikam
+yaj,xzc,s,Langgar
+y7y,xu9,m,Mesjid
+zm7,zlk,m,Mesjid Pondok
+z1q,y31,m,Masjid Nurul Ikram
+z19,zly,s,Musholla Nurul Hikmah
+buc,10b1,s,Musholla SMP
+cmc,zlt,s,Musholla An Nur
+c3z,zwh,m,Masjid Kubah Mas
+c9t,102z,s,Musholla Biru
+cfq,zk4,s,Mushola Mts
+c2o,1085,s,Langgar Pink
+bzx,10e4,s,Musholla Pinggir sungai
+c5t,1052,m,Masjid Al-Mujahiddin
+11l0,wrk,m,
+z8f,usu,m,
+10bv,vkr,m,
+zr9,xk6,s,Mushola BKK Sampit
+10mg,xd5,m,Masjid
+zqd,xlx,u,
+x7p,z7m,s,Mushola Riyadhus Shalihin
+x43,z6j,u,
+zlq,ymx,m,Masjid Perguruan Muhammadiyah
+yri,yiq,m,Masjid Nurul Fallah
+ytq,ylv,u,
+zan,ynq,m,
+z15,yt9,u,
+z6a,ylj,u,
+zn6,yf0,u,Baiturrahim
+zmf,ys5,u,
+zlj,yy7,m,Masjid Agung Al Falah
+ys6,ywj,u,
+zgb,zgn,u,
+yc5,yua,u,
+10jb,ycz,u,
+10ll,ydb,u,
+yke,yja,u,
+yw4,z54,m,Masjid Nurul Iman
+xhe,ygj,u,
+yfn,z8e,m,Masjid Nurul Hidayah
+y07,zo9,m,Assasut Taqwa
+zuc,vqx,m,Masjid islamic center wahyu alhadi
+108r,z55,s,Mushola STKIP
+zo5,y27,u,ATM Bank Kalteng
+11zx,10j5,u,
+10ft,zxr,s,Langgar Darul khair
+zw4,zj5,m,Masjid Sayyidul Ikhsan
+zva,ztg,m,Istiqlal
+10py,100e,m,Mesjid Syuhada
+zdg,zb6,s,Mushola
+zmd,zlm,u,
+zik,zt6,m,Mesjid
+xvu,ynb,s,Musholla Dinas PU
+bvh,10f6,m,Masjid Al ikhlas
+cgg,1045,m,Masjid Nurul Islam
+10ba,z7r,u,
+zjc,urs,m,
+zvn,xdm,m,Masjid Jami Nur Qolbu

@@ -1,0 +1,54 @@
+y3w,7ey,m,Masjid Al-jul
+c11,ba1,m,Masjid Arrahman Nawasa
+czm,bbu,u,
+zs5,a1w,m,Sadik Grand Mosque
+v50,6ab,m,Masjid Santa Barbara
+w26,3ho,m,
+vuw,3op,m,
+bw1,ih5,m,
+x4e,6qd,m,
+25,96l,m,
+6,dh4,m,
+39c,fms,m,
+2mk,fhx,m,
+3am,dsq,m,
+4y1,dcb,m,
+4t1,d9n,m,
+w79,45v,m,
+uwf,6k7,m,Masjid Campo Muslim
+z0r,68a,m,
+109s,9wn,m,
+7a3,km2,m,
+769,mo4,m,
+7y0,of6,m,
+a2s,ozx,m,
+arf,o3e,m,
+aix,olm,m,
+cle,gvf,m,
+u27,czq,m,
+wdu,by7,m,
+wc4,btt,m,
+wgr,bpu,m,
+w2w,37g,m,
+v51,6a0,m,
+v3p,5tz,m,Masjid Zambagura
+cfm,aic,u,
+x7e,627,m,Al Zahra Mosque
+ys0,e09,m,Taluksangay Mosque
+vmp,81t,m,Masjid Jamiat
+10w6,lnz,m,
+xmh,6h4,m,HB Homes Masjid
+y06,78h,m,Dar Al-Heedaya Heider "Green" Mosque
+se7,597,m,Masjid Hidaya
+ccl,al3,m,Patikul Mosque
+b0a,l26,m,
+xke,5pm,m,Masjid Al Janna
+w2e,3lo,m,Masjid Al-Imam Al-Mahdi
+vzt,3on,m,Masjid Kasalamatan
+cmk,f3e,m,
+8kn,e9d,m,
+8nx,fg0,m,
+8y4,hl9,m,
+24m,f0f,m,
+8tw,d5b,m,
+vlr,6zn,u,

@@ -1,0 +1,163 @@
+1m9,o1q,m,Adventure Land Masjid
+2c4,ns3,m,Masjid e Sarwar
+2bv,ns7,m,Midway Mosque
+1od,5lc,u,فیضان بغدادی||Faizan-e-Baghdadi
+1v7,5l4,u,Farooq-e-Azam
+1xz,5hu,u,صديق اكبر||Siddiq-e-Akbar (Ahle Hadees)
+9i,6he,u,بلال||Bilal
+99,693,m,مسجدوامام بارگاہ پنجتنی||Masjid o Imambargah-e-Panjatani
+99,628,u,درود و سلام||Durood-o-Salam
+eo,638,u,خضراء||Khizra
+eu,6d9,u,صابری||Sabri
+ae,5qn,u,Rabia Siddique
+5m,5si,u,Bilal
+4a,5po,u,فلاح دارین||Falah-e-Darain
+74,5l7,u,Imam Ahmed Raza
+b6,4p3,u,باب الاسلام||Bab-ul-Islam
+e6,4tw,u,Qadriya
+pc,4qy,u,غوثیہ||Ghousia
+sp,4da,u,Saad Bin Abi Waqas
+qi,47e,u,Quba
+p5,2i4,u,خالد بن ولید
+ps,2dk,u,محمودیہ
+ux,2j6,u,Imam Shah Ahmed Noorani
+5na,7k9,u,Ar-Rehman
+4zj,7y7,u,بلال
+577,7xi,u,امام ابو حنیفہ
+589,848,u,نور مصطفی
+5bh,8ax,u,خالد ابن ولید
+5e1,7wl,u,بيت المعمو
+5gq,7z3,u,Muhammad Arbi
+4lv,87k,u,بيت المقدس
+4rx,8ec,u,Usman-e-Ghani
+4ja,893,u,Hudal lil Aalmeen
+4g2,8a9,u,Madni Taiser Town 50 C
+46o,8bi,u,بيت المعمور
+467,7xs,u,Muhammadi
+3yc,8fr,u,بيت المكر
+3uz,7vb,u,احمد رضا
+3rp,82g,u,Al-Furqan
+3rq,87i,u,Ameer Hamza
+3jb,8d2,u,Khulfa e Rashdeen
+3nv,7zl,u,د عثمان غنی
+2gb,714,u,Aqsa
+2h2,7aq,u,Gulzar-e-Mustafa
+2gg,7h7,u,As'hab-e-Suffa
+2ok,7gz,u,Al-Muhaimin
+23x,73e,u,عمر بن خطاب
+1zi,7dp,u,خالد بن ولید
+219,7mb,u,فاطمہ
+1sk,7es,u,Shamim
+21b,c71,u,
+2ev,bb1,u,
+1m8,9h5,u,
+et,as9,u,
+dx,b02,u,
+rw,b54,u,
+33,a6u,u,
+2ub,75i,u,
+2hn,b2c,u,Batool
+1xf,9qi,u,Tawabeen
+1sk,9wa,u,Gulshan-e-Maymar
+1ma,am0,m,Mosque Sector T-I
+1km,ag2,m,Masjid e Amna
+11w,9y7,u,Mamoor
+zl,abr,m,Jamal Masjid
+l3,ata,u,Ashraf
+3g,5fi,m,Farooq Azam Jama Masjid
+74,5eh,m,Jama Masjid O Imam Bargah e Jafaria
+9f,5c4,u,نورانی||Noorani
+3h,4ys,m,Jama Masjid Aziziya
+11b,4ic,m,Jama Masjid Fatah
+r4,4jg,u,حسنیہ حنفیہ||Hussainia Hanfia
+ci,9i5,u,Al Hamd
+19l,a4t,m,Masjid-e-Ayesha
+7l,aso,u,Majid e Yaseen
+1ci,9ks,m,Jamia Masjid Abu Huzefa
+14s,9n4,u,Dar us Salam
+xe,961,m,Masjid Imam Hussain Mujtaba - Maymar
+196,92x,m,Masjid Quba
+1mf,a5h,m,Masjid Mohammad PBUH
+1lu,9pl,u,Imam Bargah Muhibban e Mustafa
+1eh,9du,m,Masjid Abu Hurayraa
+u7,9na,u,Imam Bargah
+fc,54z,u,Al-Toheed
+fq,581,u,Khizra
+98,51s,u,Muslim
+43,4ms,u,Tayaba
+4x,4oz,u,Imam Bargah Babul Hawaij
+ae,4am,u,Qayyum
+bm,4be,u,Eid Gaah Ground
+6v,45y,m,Jaama Masjid Noor e Haram
+fo,44u,m,masjid Ashat Ul Quran
+d8,4g5,u,Usman Ghani
+3x6,7ie,u,Ayesha
+4f4,7xu,u,مکی||Makki
+1ag,9r1,u,Gulshan e Maymar Sector Z 5
+239,aj9,m,Masjid Abdul Aziz Noor
+29r,ah1,u,Farooq e Azam
+2en,att,u,Noor Hamza
+lv,49i,u,Uloom-e-Sharia
+146,4ph,m,Masjid O Imambargha Ammer Ul Momineen
+38y,5jc,m,Marium Masjid
+1cu,4pg,u,Diyar e Habbib
+178,45z,u,Khanqah Jalilia
+18r,4dr,u,Faizan Mustafa
+1ch,5d3,u,Siddiq e Akbar
+1d7,57k,u,Hara Gunbad
+1on,53i,m,Jamia Masjid Bilal
+1o0,5dd,m,Masjid E Aehle Sunnat
+1vn,5sd,u,گلزار محمدی||Gulzar-e-Muhammadi
+bj,r7i,m,Masjid Bilal RA
+1k7,sfp,m,Shah Gazi Mosque
+1q7,sp9,m,Saqib Mosque
+2kn,4ht,m,Abdullahbad Masjid
+2ep,4ex,m,Jamia Masjid Mujadid Alf Sani R.a And Al Nisar Intitute Of Islamic Studies
+3f1,4eb,u,2Khatam-ul-Ambia
+1jm,47h,m,Momin Masjid
+1dr,47v,u,Dayar-e-Mustafa
+2a0,5nd,m,Ameer Hamza Masjid
+25k,5av,m,Jamia Masjid Qasim
+1wd,4xl,m,Jamia Masjid Anwaar-e-Madina
+3pp,p14,m,بحریہ عظیم الشان مسجد||Bahria Grande Masjid
+44p,oiw,u,
+3gv,o6s,m,Babri Masjid
+3sk,n9g,u,
+4aw,7m1,m,Jama Masjid Zikria
+vk,65l,u,Khatoon-e-Jannat
+pi,67d,u,Noorani
+6cv,1h9,m,جامع مسجد الطاہریہ
+6qi,103,m,Jama Masjid Abu Hussein
+13,e21,m,Minhas Masjid
+4ni,158,m,Al Sufa Masjid
+3j8,75,m,Madina Mosque
+2l3,5b,u,خیر النساء مریم
+ba,1hb,m,Masjid Bahauddin Zakariya
+gj,1ms,u,Imam Bargha Salman farsi
+173,2y2,m,Jamia Masjid Mohi ud Din
+11p,38v,m,Jamia Masjid Usman Bin Affan
+qi,20d,m,Masjid Khizrah
+ks,2m9,u,Badarya
+h7c,uqs,u,
+92t,rms,m,Masjid e Usman R.A
+8p3,r5d,m,Masjid Imam Ali A.S
+76k,oxc,m,Masjid e Shuhada
+4md,117k,u,
+54s,12eh,m,Jamia Noor Masjid
+3yq,505,m,Jamia Masjid Basharat e Mustafa
+1k5,5qq,m,Azeemia Jama Masjid
+hau,68l,u,
+ahs,23z,u,
+a9g,26f,m,Masjid e Qurtaba
+7wb,1tq,m,Masjid umer-e-farooq
+7vk,1zw,m,Madrsa usman bin afhan
+7gx,15k,u,
+3h0,z1u,m,Jama Masjid
+3,2xt,u,
+1e5,oqj,u,
+1sy,ppe,u,
+3pu,p0z,m,جامع مسجد||Jamia Masjid
+919,lbf,u,AASTAN JALLAN BABA
+7ty,jrd,u,MUSJID
+4gt,nvy,m,Precinct 10-A Masjid
+41o,1134,m,

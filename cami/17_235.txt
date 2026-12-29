@@ -1,0 +1,10 @@
+ypc,122x,m,Pulot Mosque
+tod,10r3,m,Mohammad Jasim Badastor Mosque
+sgr,qiv,m,Masjid Al Ansar
+obp,rfr,m,Masjid Al-akbar
+np6,p51,m,Masjid Abunayyan
+u7x,zu4,m,Masjid Oopang
+vi8,3yo,m,Ransang Mosque
+lgn,nmc,m,Masjid At-ta'awun
+kwc,q44,m,Masjid Baytul Karim
+lgo,nma,m,

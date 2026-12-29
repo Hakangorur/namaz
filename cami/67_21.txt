@@ -1,0 +1,251 @@
+nbj,tlb,m,Jamaa Ami Torkiya|جامع أمي تركية
+uk2,p88,u,Sidi Salem
+hnk,tk4,u,Jamaa Ben Yahyaten
+oyk,xor,m,جامع بوليمان||Jamaa Boulimen
+ian,xq3,m,Mosquée Sidi Satouri
+kam,1067,m,جامع ودران||Jamaa Ouedrane
+ov6,125b,m,Sidi Sofiane Mosque
+rct,v1y,m,جامع مزلين||Jamaa Ben Mazlin
+qgu,qih,u,Jamaa Sidi Mbarek
+qx5,wd5,u,Jamaa El Ababssa - El Jedid
+lyq,12kc,m,Sidi Azmouni Mosquée
+o8c,wo7,u,Jamma Said Ben Salah
+i0i,k0n,m,جامع ليمس
+i7a,izp,u,El Faqia Amor
+jvj,p5b,m,جامع تيواجن
+j4g,lwh,m,جامع الهداية||Jamaa El Hedaya
+hnr,jzm,m,مسجد بن ويران
+i7q,qji,m,مسجد المجلس||Mosquée el Majlis
+gjb,rws,u,Tadbousit Fadma
+gm0,k2b,u,Jamaa Bou Barnous
+l43,oj4,m,Ben Moumen mosquée
+osh,q1y,u,Jamaa Majjin
+jsi,jlc,m,جامع النور||Jamaa Ennour
+n1i,ubl,m,جامع التقوى||Jamaa Tagoua
+kdb,zhb,m,Toghrouit mosquée
+gpq,xnk,m,جامع الفتح||Jamaa El Fatah
+krg,u9d,m,جامع التوبة||Jamaa Ettaouba
+jwp,mgu,m,Fakia Belkassem mosquée
+o44,qnz,u,Sidi Khalifa Ezzenkri
+php,slx,m,جامع الجديد||El Jedid mosquée
+psl,p86,m,جامع التقوى||Ettakoua mosquée
+ipp,vv5,m,Boussetta El Chargui mosquée
+e0f,dwj,u,
+30h,dps,u,
+and,fgz,u,
+hcc,j3z,m,جامع الجديد||Mosque
+98n,zru,m,Mosquée Alhidaya
+i7h,j3r,u,Jamaa Ettouil
+9fn,gs6,m,Mosquée El Imen||Mosque
+ajc,h00,m,مسجد الطوايشة
+dnt,i5u,m,Mosquée El Houda||Mosque
+f5x,hxe,m,Mosquée El Jorf||Mosque
+eg1,fn9,m,جامع تماسنت||Mosque
+c18,9cc,m,Mosquée Maghraouia||Mosque
+t3f,rrx,m,مسجد إبراهيم جمني
+ouu,124y,m,سيدي سفيان||Mosque Sidi Sofiane
+mpz,mks,m,Jamaa Boulimen|جامع بوليمان - جعبيرة
+qk4,11du,u,عثمان بن عفان
+pbf,10v7,m,مسجد تغرغار
+nr3,u3y,m,جامع النور
+mq9,v20,m,El Mahri Mosquee
+n9k,11dm,m,جامع حاضر باش
+kak,106f,m,جامع ودران||Jamaa Ouedrane
+kd5,zhr,m,Toghrouit mosquée
+ia9,xps,m,Mosquée Sidi Satouri
+n1a,ubk,m,جامع التقوى||Jamaa Tagoua
+jcg,w63,u,
+jfh,wp9,m,جامع الريحية
+jfo,wq3,m,
+j0c,wgf,m,Bouregba Mosquée
+gpw,xnp,m,جامع الفتح||Jamaa El Fatah
+hwk,txu,u,بوستة الغربي
+hne,tka,m,Ben Yahyaten mosquee
+f85,toe,m,جامع ورسيغن
+uk4,p8f,m,Sidi Salem
+koy,mzv,m,Ellhiani mosquée
+md0,nlb,m,جامع ولحي||Ouelhi Mosque
+qb1,zcx,m,جامع بن معزوزين||Jamaa Ben Maazouzin
+jwk,mgp,m,Fakia Belkassem mosquée
+l53,kzu,m,Sidi Abdallah El Mazrani mosquée
+jhr,nhy,m,Mechmech mosquée
+r2v,z26,m,جامع مدراجن
+r3d,z2u,m,
+heo,je7,m,Mosquée El Fguira
+hl0,kkr,m,Mosquée Mthanya
+lye,se4,m,سيدي غريب||Sidi Ghrib
+q5b,vna,m,Sidi Hadad Mosquée
+jfm,y47,m,Ibrahim el Kalil Dhira
+jyz,l70,m,جامع غندري||Jamaa Ghandri
+rm0,xu5,m,El Haj Amor Mosquée
+sf5,u1z,u,شهبان
+qwx,wd6,m,جامع العبابسة - جديد
+o85,wo7,m,Jamma Said Ben Salah
+mbk,xb8,m,جامع العيّاطي||Jamaa Ayyati
+i0c,k0a,m,Jamaa Limes|جامع ليمس
+i7a,j3l,m,Jamaa Ettouil
+lws,ozk,m,Dahman Ben Ali mosquée
+j46,lwe,m,جامع الهداية||Jamaa El Hedaya
+hne,jzm,m,مسجد بن ويران||Ben Ouiren Mosquée
+ift,uu3,m,Sidi El Adoui
+j8c,q5z,m,Iminej mosquée
+lg2,obd,m,Ejjmia mosquée|مسجد الجميع
+oc3,10rp,m,Ouled Helal - ancienne mosquée
+kjv,10cj,u,القبب||El Qabab
+lbp,umi,m,مسجد الشوارف||El Chouaref mosquée
+o47,qoc,m,Sidi Khalifa Ezzenkri
+l4l,l00,m,Sidi Abdallah El Mazrani mosquée
+lph,kl3,m,جامع الفقيرة||Jamaa Fqira
+o1c,uo6,m,مسجد باب الحاج||Mosque Bab El Hadj
+lqc,tev,m,Sidi Amor - Beni Merzouisen
+mk3,up5,m,El Majouji Mosquée
+j28,vzh,m,Oueghlani Mosquée
+q82,w6t,m,جدي يوسف الباروني
+r0f,zh7,u,إيرجي عبباس
+t1i,sh0,m,Sidi Ahmed El Jebliani Mosquée
+kgr,z5r,m,جامع بن جدّي
+olu,pai,u,لبيض
+niq,phf,u,سيدي بشير غندور
+hci,rkz,u,التوحيد
+i22,qbh,u,الخواي
+pkr,j55,m,جامع سيدي جمور||Sidi Jmour Mosque
+h5p,qkg,m,مسجد قلالة||Mosquée Guellala
+mv6,zty,m,مسجد الكاتب
+t21,rug,m,مسجد الغربة
+t52,rjd,m,جامع الشيخ
+fyl,rwo,m,مسجد سيدي يأتي||Sidi Yati mosquée
+r2m,102x,m,جامع الهواري||Jamaa El Haouari
+30b,dpt,u,
+8xo,178,m,مسجد القرين
+h3r,vs9,m,Jamaa Louta (Sedouikech)
+sw1,sa6,m,سيدي غمراسن
+ofi,rmr,m,جامع بن يعلا
+paw,r5x,m,جامع العاقل
+pan,vlj,m,مسجد الرحمن
+opt,uu7,m,جامع سيدي ناصير||Jamaa Sidi Nasir
+pq1,vbk,u,اليونسي
+q5j,vbm,u,El Guechai
+t6c,rzv,u,سيدي عباس
+nn3,11wv,m,جامع ميدون
+iu1,wdy,m,جامع بن عمران
+nza,11vv,m,جامع الرحمان|جامع|Mosque
+se1,zs5,m,جامع سيدي محرز||Jamaa Sidi Mehrez
+rn1,xdh,m,جامع تلاكين||Jamaa Tlakine
+rn9,xck,m,جامع تلاكين||Mosquée Tlakine
+rxd,nne,u,الطيب
+rt7,r48,m,جامع بلعيز
+qlz,108x,m,جامع السلاوتي
+opm,ye9,m,جامع القايد
+hly,rk4,u,القرعونية
+g7g,s1b,m,Jamaa Boumesour (qadima)
+g89,s1u,u,Jamaa Boumasour (jedida)
+jv9,p50,m,جامع تيواجن
+h5x,tvn,m,El Mouhechi Mosquée
+f51,v3w,m,Jamaa el Hâra|جامع الحارة|Mosque
+gff,wsl,u,الوفاء
+sqx,vki,m,جامع سيدي سماعل
+stj,vk2,m,Mosquée Sidi Smain
+si0,udv,m,Jamaa Ben Younes|جامع بن يونس
+ocm,10t0,u,Ouled Helal
+oya,xof,m,جامع بوليمان||Jamaa Boulimen
+ovy,sbe,m,جامع المدينة||Jamaa El Medina mosquée
+oqx,z0j,m,جامع الجديد||Mosquée El Jedid
+p24,zfx,m,Mosquée Fadhloun||Mosque
+p7n,th3,m,جامع الملاق||Jamaa El Malleg
+ptk,u51,u,Jamaa Bou Mokhil
+qqk,uf9,m,جامع الشيخ||Jamaa El Cheikh
+qhk,tyk,m,جامع الباسي||Jamaa El Bessi
+nwc,smv,m,Jamaa Goujel|جامع قوجيل
+o02,xnu,u,Jaber Ben Zayed
+mie,yt6,m,جامع برا||Jamaa Braa
+osf,rg0,m,جامع الرياض||Mosquée Erriadh
+i6j,vii,u,عمي عيسى
+k0m,yx2,u,سيدي حوسين
+lzz,1058,m,Mosque el Ghofrane
+sl2,tkk,m,Jamaa Ben Salah|جامع بن صالح
+t6k,tby,m,جامع سيدي زايد||Jamaa Sidi Zayed
+sim,syu,m,جامع بوشذاخ||Mosque
+pvi,s3v,u,Jamaa Bou Kthir
+pyh,r6p,u,سيدي نور||Sidi Nour
+q82,t4y,u,Jamaa El Guellal
+n6l,ux8,u,Sidi Abdelssalam
+n35,vzp,m,جامع الجافلين||Jamaa Ejjafline
+mhl,woy,m,جامع الحزم||El Hazem mosquée
+mv2,y43,u,Jamaa El Mahrab
+oay,zv2,m,جامع خزرون
+t08,qws,u,
+ss9,qn7,u,سيدي عبد اللطيف
+tan,qa2,m,جامع سيدي مساهل
+teh,rbo,m,جامع سىدى البحرى||Mosque
+tfn,qsi,u,سيدي بو سعيد
+s52,w6l,m,جامع ارواي
+mpv,1274,m,جامع بن عمارة
+s6w,s7i,m,جامع الرحمة
+sqo,rjs,m,جامع بوعكازين||Bou Okkazine mosquée
+qzx,p2n,u,سيدي حسن
+ryw,qlq,m,Bouzid Mosquée
+qxq,re1,u,سيدي داود
+ski,x3z,m,جامع المستيري
+krd,u9h,m,جامع التوبة||Jamaa Ettaouba
+lq5,u2k,m,جامع الشهود
+t6d,rps,m,جامع الترك||Mosque
+pup,1115,m,جامع مصلح||Jamaa Moslah
+hay,j65,u,الحوانيت
+kgp,tcr,m,مسجد الكراشوة - سيدي ياسين
+mi0,p1k,m,جامع الطويل||Jamaa Touil
+lz7,pud,m,Moslah mosquée
+nnd,qvv,u,القبلي
+h4z,rqm,m,جامع القبليين||Gablyne Mosque
+lxa,qgv,u,الليل
+mte,smd,m,جامع عمر ابن الخطاب
+h88,ts4,m,Attouchi Mosquée
+lpg,svk,m,Sidi Amhammed Ben Aissa
+jkd,qok,m,Sidi Daoud mosquée|مسجد سيدي داود
+o08,yly,u,Ben Arous
+krs,uwx,m,جامع البلبالي
+rr1,ull,u,Tejdit
+r2n,ye6,m,جامع آمي زايد||Ammi Zayed Ellough mosquée
+rlw,xu2,m,El Haj Amor
+ry2,os9,m,جامع الكبير
+v1,1bp,m,مسجد الهداية أولاد موسى
+p3h,nh3,m,جامع بازيم||Jamaa Bazim
+saf,xx6,m,جامع عمي عمر|جامع عمي عمور|Jamaa Ommi Amor
+6ux,fiq,m,مسجد الفتح
+nfe,10pn,m,Al Hidaya
+i7k,qj9,m,مسجد المجلس||Mosquée el Majlis
+n47,zir,m,مسجد ذو النورين
+kzd,tm3,m,Jamaa Jeddi Issa
+ma7,la8,m,جامع التقوى||Mosque Taqwa
+nxm,1277,m,El Taieb (El Jeridi)
+q3j,wbd,u,تكربعين - اورير
+krm,u99,m,
+kkb,11dz,m,Jamaa El Chbebia
+pg5,r9t,m,جامع تغديمس||Jamaa Taghdimes
+lrl,xky,m,جامع بدوين||Jamaa Bedouine
+p10,l9a,u,الأمة
+l3v,oj8,m,Ben Moumen mosquée
+o83,w1q,u,Jamaa el Hallem
+o22,ri9,m,Sidi Salama El Jenaouni
+rct,v1j,m,جامع مزلين||Jamaa Ben Mazlin
+he5,jeo,m,Mosquée El Fguira
+inz,v18,m,Mosquée Ben Harzallah
+msk,10v7,m,مسجد الرحمة
+i7k,izh,m,El Faqia Amor
+m77,l63,m,El Rahma mosquée
+glv,k1x,m,Mosquée Bou Barnous
+pfz,mwb,u,Sidi Bou Said
+h5n,sem,m,جامع جددي ترجو
+n4t,ojp,u,الزيات
+oyz,vy1,m,جامع الهداية
+gft,s97,m,مسجد الواد - السوف
+lqg,y68,m,Sidi Mostafa Mosquée
+kv7,uhz,m,Henchir Mosque
+lyq,12k7,m,Sidi Azmouni Mosquée
+j4k,zm9,m,Mogzel mosquée
+r0h,syw,m,Sidi Saleh mosquée
+qgr,qi6,m,جامع سيدي مبارك
+psj,p86,m,جامع التقوى||Ettakoua mosquée
+nc3,n5u,m,جامع الحجاجمة
+nbp,tlp,m,Jamaa Omi Torkiya|جامع أمي تركية
+pvw,11w4,m,عمر ابن الخططاب
+o2p,m9w,m,جامع||Mosque

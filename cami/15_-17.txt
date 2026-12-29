@@ -1,0 +1,4 @@
+seg,uoc,m,Grande Mosquée de Sipilou
+s08,uj7,u,
+s23,uo8,u,
+dul,eia,m,Mosquée de N'Zoo

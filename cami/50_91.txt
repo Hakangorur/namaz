@@ -1,0 +1,31 @@
+ezx,rjq,m,جامع الرويضة القديم
+e95,m54,m,مسجد
+m65,rv7,m,مسجد
+ltl,s5o,u,
+lf8,s83,m,مسجد الهاجري
+kcn,scp,u,
+lik,rug,m,مسجد
+lob,rv9,m,مسجد
+lmh,ro3,m,مسجد
+lni,ri5,m,مسجد
+ltw,rnz,m,مسجد
+lxr,rk6,m,مسجد
+m0p,rro,m,مسجد
+lnm,sbj,m,مسجد
+jf3,skp,u,
+l8j,s66,u,
+lbm,rzh,m,مسجد
+ljl,s31,u,
+m1h,rxe,m,مسجد
+m76,s24,m,مسجد
+dii,n5w,u,
+d9m,nb1,u,
+mx1,1mf,u,
+z9g,11fk,u,AlFutaimaniah
+cj7,nt9,m,جامع الجريسي
+8u5,joq,m,مسجد الحسين
+63i,p2,u,
+5o6,pg,u,
+ckz,mxr,m,جامع عبدالرحمن بن علي الجريسي
+m05,s8s,m,مسجد الفارس
+m0f,s4q,m,مسجد الجارالله

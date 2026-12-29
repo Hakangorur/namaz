@@ -1,0 +1,11 @@
+qsc,hs4,m,Mosque
+11sq,l4l,m,Shahi Jamiya Masjid Raibag
+11oc,l7f,m,Madina Masjid
+zse,6gc,m,Bilal Masjid
+xrf,6ke,m,Hazrat Qadir Badshah Masjid
+i6r,k6g,m,Hazrat Bilal Masjid
+gsw,st2,u,Eidgah
+d9d,p28,m,Aqsa Masjid
+7dk,ebo,m,Aqsa Masjid
+4ik,bkm,m,Jamiya Masjid Basapur
+1qj,en9,m,Dargah Masjid

@@ -1,0 +1,32 @@
+271,1035,m,SHAYX GADOY SELKIN jom`e masjidi||Cathedral Mosque SHEIKH GADOY SELKIN
+6cp,107i,m,BADIR OTA jom`e masjidi||Cathedral Mosque BADIR ATA
+512,x5b,m,IMOM A`ZAM jom`e masjidi||Cathedral Mosque IMAM AZAM
+4ed,t3d,m,MULLA MAXMUD jom`e masjidi||Cathedral Mosque MULLA MAHMUD
+5s8,11x8,m,MAXALLIY AZIZ jom`e masjidi||Cathedral Mosque MAHALLI AZIZ
+79r,xev,m,CHANGIR jom`e masjidi||Cathedral Mosque CHANGIR
+48b,ypd,m,IMOM AL-BUXORIY jom`e masjidi||Cathedral Mosque IMAM AL-BUKHARI
+394,10zo,m,RAIM DEVONA jom`e masjidi||Cathedral Mosque RAIM DEVONA
+32o,12ib,m,MULLA XIYOL BOBO jom`e masjidi||Cathedral Mosque MULLA KHIYOL BABA
+87u,vk3,m,SAROY jom`e masjidi||Cathedral Mosque SARAY
+7sb,rfg,m,SHOMUROD OTA jom`e masjidi||Cathedral Mosque SHAMURAD ATA
+516,xqf,m,AHMAD YASSAVIY jom`e masjidi||Cathedral Mosque AHMAD YASSAVI
+3fo,z1z,m,ISLOM NURI jom`e masjidi||Cathedral Mosque ISLAM NURI
+hew,xf1,m,XO'JA XOLMUXAMMAD jom`e masjidi||Cathedral Mosque KHOJA KHOLMUHAMMAD
+2h8,ren,m,XOJI MAXMUDJON VALIXON O'G'LI jom`e masjidi||Cathedral Mosque KHOZHI MAHMUDKHAN VALIKHAN UGLI
+6ud,i32,m,OLLOXDO'ST jom`e masjidi||Cathedral Mosque ALLAHDUST
+8ai,ji3,m,POLVON OTA jom`e masjidi||Cathedral Mosque PALVAN ATA
+aw0,7aw,m,XO'JA AXMAD YASSAVIY jom`e masjidi||Cathedral Mosque of KHUZHA AHMAD YASSAVI
+ddw,5vw,m,Xo'jaibo'g'dod jom`e masjidi||Xo'jaibo'g'dod Mosque
+25o,e8v,u,BOLG'ALI jom`e
+8z2,2b9,m,G'OYIB OTA jom`e masjidi||Cathedral Mosque GOYIB ATA
+69w,611,m,jom'e masjid
+37z,bja,m,TOSHKO'PRIK jom`e masjidi
+7ss,2es,m,jom'e masjid
+27j,ccp,m,XO'JA ZIYOVUDDIN jom`e masjidi
+5a2,a4p,u,5 mahalla
+23r,kbs,u,Imam Bahra ota Mausoleum
+7rv,gk0,m,Oq Masjid jom`e masjidi||White Mosque
+65p,vho,m,Galabek jom`e masjidi||Galabek Mosque
+7sb,my8,m,Xo'jaqul Eshon jom`e masjidi||Khudjakul Eshon Mosque
+7h8,ncm,m,Novja jom`e masjidi||Novja Mosque
+6xu,qd7,m,Sufi Olloyor jom`e masjidi||Sufi Olloyor Mosque

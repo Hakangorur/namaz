@@ -1,0 +1,25 @@
+b2g,6t4,m,مسجد غوبير
+515,5z8,m,مسجد قرين
+50q,c7c,u,
+khw,d47,u,
+js5,bq7,u,
+kux,db7,u,
+jop,cw3,u,
+hnb,dxh,u,
+g63,dp9,u,
+9o1,vap,u,
+85v,lr4,u,
+5oc,g7t,u,
+7n3,im0,u,
+79e,ijb,u,
+816,lar,u,
+833,leu,u,
+72v,ny6,u,
+98f,t24,u,
+a5b,wh7,u,
+9tf,vy5,u,
+ys6,zr0,m,
+4wc,65w,m,مسجد النور
+4xl,61a,m,جامع رخميت||Rakhmit Mosque
+50y,5z6,m,مسجد قرين
+532,5ti,m,مسجد الرحمن

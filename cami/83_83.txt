@@ -1,0 +1,22 @@
+ui0,tiz,u,ლაითურის VI რაიონის მეჩეთი
+lpz,qou,u,ჯამე (Jame)||Jame
+6xw,tag,u,
+68s,7e0,u,
+56c,9ls,u,
+6mc,clb,u,
+9dw,822,m,ადლიის მეჩეთი||Adlia Mosque
+toq,s5w,u,თიკერის მეჩეთი
+7va,yxk,u,ქედის მეჩეთი
+3vk,olf,u,ჯამე||Jame
+2vh,nq7,u,ჯამე||Jame
+1b9,3gv,m,||Cami
+5qq,g63,u,
+vy3,uph,u,ლაითურის მეჩეთი
+86v,yon,m,Gulebi mosque
+1il,3tc,m,Sarp Köyü Eski Camii
+t92,tpv,m,
+fw6,mxs,m,ხალა ჯამე
+kj6,q3y,m,კვირიკეს ჯამე||Kvirike mosque
+bh7,b3b,m,ბათუმის ცენტრალური მეჩეთი ორთა ჯამე||Batumi Cental Mosque Orta Djame
+4q8,5gi,u,
+a0c,9fz,m,ბათუმის ახალი მეჩეთი||Batumi New Mosque

@@ -1,0 +1,5 @@
+lqy,bik,m,Gusl-Khana-Shia Masjid
+lpr,bia,m,Chowk Masjid
+lll,c5e,u,Imambada Gulab Bari
+l21,b8b,m,Masjid Fatehganj Chauraha
+lr8,bg2,m,Masjid Sarai

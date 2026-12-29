@@ -1,0 +1,33 @@
+zti,p4b,u,
+ysc,re0,m,مسجد ال اليوسفي
+ytb,rmb,m,مسجد الخسيف
+yhr,ut5,m,مسجد الحزمة
+ypx,uq1,s,مصلى العيد
+xod,sk8,u,
+zow,wjs,u,
+zjh,wqv,u,
+10by,xdp,u,
+zfx,p0d,u,
+zh3,ojz,u,
+wu9,tkz,u,
+vhs,rjg,u,
+a27,k92,u,
+wix,syu,u,
+11gh,r35,m,مسجد ال نديلان||The Nadilan Mosque
+z4q,o67,m,
+ylu,nck,m,
+11k0,ns7,m,
+122a,n8m,m,
+c5w,iu3,m,
+ufr,odp,m,
+w5r,nyg,m,مسجد الدعوة والتبليغ
+yut,peb,m,
+vaz,oro,m,
+2em,n1d,m,
+5fv,mx7,m,
+zuw,vlc,s,مصلى العيد بالرمسة
+zpu,w3h,m,مسجد الرمسة
+zqe,reh,m,مسجد رميلة
+a25,k92,m,
+11qu,ngl,m,
+11lf,nbw,m,

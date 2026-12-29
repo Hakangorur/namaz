@@ -1,0 +1,5 @@
+uuf,4jk,m,Perth Mosque
+ujx,4yc,m,Perth Central Mosque
+5gc,319,m,Green Dome Mosque
+a3l,p2i,m,Kirkcaldy Central Mosque
+5ee,4yv,u,Dunfermline Islamic Centre

@@ -1,0 +1,65 @@
+44n,2o0,m,Town Jumma Mosque
+4x1,3jt,m,Mallanda Mosque
+d6v,5se,m,Kahapitiya Jummah Masjid
+mvd,4fh,u,Rawahiya Arabic collage
+obn,m26,m,Udispattuwa Jumma Mosque
+sbc,9ck,u,Azhariya jumma masid
+487,2gm,m,Mohideen Jumma Masjid
+3so,2dn,u,Al Jamiyathul Islamiyyah
+3sd,25h,m,Masjid Al Noor
+103r,9l2,m,Gongawela Jumma Masjid
+10at,9td,m,Raheemiya Jumma Masjid
+cpj,59x,m,Town Jumma Masjid
+d12,5n9,m,Jummah Masjid
+lfx,abt,u,
+sj6,8w1,m,Grand Mosque
+p9u,cyz,m,Jamiul Khairath Jumma Masjid
+ofw,fhj,m,Jumma Mosque
+piw,d5a,m,Akbar Mosque
+omk,9ze,m,Al Zamil Mosque
+opn,a2f,u,Al Hamrah
+oub,a2q,m,Siyambalagastenna Jumma Masjid
+mqn,ak1,u,
+4g8,573,m,Masjidhul Hijra
+mgv,a3m,u,
+kpt,9dz,m,Heerassagala Jummah Mosque
+ox2,9mk,m,Katugastota Grand Mosque
+66q,d99,u,
+4c9,5hv,m,Masjidhul Minhaj (Jumma Masjidh)
+4qv,5a3,m,Masjidhul Noor (Jumma Masjidh);Al Hamidhiyyah Arabic College
+fy1,6oc,m,Masjidur Rahman Jummah Masjid
+m3h,cd9,u,
+k4g,34a,u,
+11u,cxo,m,Masjidhun Nooraniyyah Thaikkah
+f80,d1p,m,Masjidul Akram - Jumma Mosque
+msn,4qw,m,Masjidussulh
+mu8,4c1,m,Dehianga Jumma Mosque
+n2l,4af,m,Nikakolla Masjid
+dbd,hc,m,Jameul Hairath Jumma Masjid
+dfm,7,m,Town Masjid
+mqo,4kd,m,Ismathenna Old Jumma Mosque
+10qc,9gw,u,
+10ht,9ki,u,
+3ff,25g,m,Selam Bridge Jumma Masjid
+4g9,571,m,Masjidhul Hijra
+v8v,bt1,m,masjidul Hudha Jumma Mosque
+vs5,b3m,m,Masjidul Noor Jummah Mosque
+wa9,az0,m,Maberiya Jummah Masjidh
+wia,aez,m,Ukuwela Town Masjidh
+3zl,2gq,m,Masjid Yousuffiyah
+453,2f5,m,Zaviyyah Mosque
+47p,2he,u,Dharul Uloom Hashimiyyah
+h1v,58z,u,
+obn,m27,m,Udispattuwa Jumma Mosque
+nam,4c0,m,Masjid-ul Hudha
+sbc,9ck,u,
+10at,9tf,m,Raheemiya Jumma Masjid
+myt,r5g,m,Jumma Mosque
+drk,2b,m,Hemmathagama Grand Mosque
+m2j,9j7,m,Katukele Jumma Masjid
+mhs,ai3,m,Malay Military Mosque
+nhg,aam,m,Jamiul Khairath Jummah Masjid Mahaiyawa
+jmy,7sr,m,Peradeniya University Mosque
+sjf,8w1,m,
+sug,7pn,m,Masjidul Huda Jumma Mosque
+h1j,6su,m,Al Hudha Jummah Masjid

@@ -1,0 +1,78 @@
+hwh,p25,u,
+y4c,vzv,s,Surau Al-Firdaus
+119r,oii,s,Surau Al-Hidayah
+10ko,tmy,m,Masjid Taman Sri Semantan
+ysp,wju,m,Masjid Abu Bakar
+1150,uhh,m,Masjid Kampung Raja
+ztu,xp1,m,
+11d7,p2t,u,
+w98,y3z,u,
+725,5nf,m,Masjid Kariah Chennah
+wfp,3mk,s,Surau An-Nawawi
+xff,y5t,u,
+xfu,z07,m,Masjid Kampung Tok Mahadi
+12he,ku3,m,
+103p,s2m,s,Surau Taman Bukit Cermin
+7rf,h19,u,
+8c1,iub,u,
+1006,ua9,m,
+al7,sk6,m,Masjid Ubudiyah Kemayan
+frw,nl9,u,
+k8j,z3w,u,
+om5,z5x,m,
+10k8,rw8,m,Masjid Chatin
+11yn,g8q,u,
+128f,izg,u,
+11vc,hzv,u,
+6og,7m1,s,Surau Kampung Telekong
+5w4,88f,m,Masjid Kariah Kampung Puom
+fyt,c13,m,Masjid Qariah Kampung Shafie
+9qs,j13,m,
+ye2,1bb,s,Surau Kampung Cinta Manis
+11bs,p35,m,Masjid Nurul Ittifaq
+10xf,ozd,s,Surau Al-Muqarrabin
+10n6,p4s,s,Surau Al-Ikhwan
+u1t,xk0,m,
+wmb,wvk,m,
+ysq,wjw,m,
+z14,vdz,m,
+yvq,uc3,m,
+yg2,u4m,s,Surau Al-Mukhlisin
+zdn,zco,m,Masjid Al-Mukhlisin, Taman Jaya 6 (MAMTJ6)
+zpn,10ck,m,Masjid Al-Wosto Kampung Padang Besar
+105q,11px,m,Masjid Nurul Iman
+10tp,12hl,m,
+1242,ca0,m,Masjid Al-Ikhsan
+10c7,9om,m,
+1085,92c,m,Masjid As-Shobirin
+110j,6tm,s,Surau
+zur,7cf,m,
+zur,7cp,u,
+xbq,48k,m,Masjid Kg Karak Setia||Kg Karak Setia Mosque
+vu3,2qh,m,
+vu4,2qd,m,Masjid Jamek Bandar Karak
+10yn,ats,m,Masjid Kampung Kuala Kaung
+10yw,atn,m,
+12at,eqn,m,
+w5p,2fi,m,Masjid Baru Bandar Karak||Baru Bandar Karak Mosque
+11mx,w0e,m,
+kll,yvi,u,
+ksl,z0c,m,
+ksh,z08,m,Masjid Daerah Bera
+y5n,wld,m,Masjid Sultan Haji Ahmad Shah
+q35,1138,m,Masjid Kampung Guai
+y5m,wqu,s,Surau Bukit Angin
+yyf,v3z,u,
+xwx,vz0,s,Surau
+yo9,zc3,m,Masjid Paya Luas||Paya Luas Mosque
+z6b,vge,m,
+znj,upw,m,
+12f5,p73,m,
+ydk,rs0,m,Masjid Taman Tualang Indah
+10hw,q6s,m,Masjid Bukit Bendera
+11dx,qoi,m,Masjid Abu Bakar||Abu Bakar Mosque
+zgn,sz2,s,Surau Al-Makmur
+yh0,x88,s,Surau
+ye2,x62,m,Masjid Kampung Tebal
+z3f,x1a,s,Surau
+11zy,rbl,m,

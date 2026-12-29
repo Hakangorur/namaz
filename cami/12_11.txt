@@ -1,0 +1,6 @@
+ok9,9zh,m,Mosque
+ok7,9zn,m,Mosque
+oa4,8d8,m,Mosque
+q5h,9gr,m,Central Mosque
+v2e,8lb,m,
+pv5,9dp,u,

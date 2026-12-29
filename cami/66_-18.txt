@@ -1,0 +1,38 @@
+j1j,12jp,m,Mosquée Fqih Ettaleb El Aouni
+j8d,12ki,u,
+i4z,1143,m,Mosquée Hay Al Matar|مسجد حي المطار (المصلى)
+hwf,12dg,m,Mosquée Abou Chouaib Doukkali
+hfg,12hc,m,Mosquée 614
+h4m,12gu,u,Nadia
+i1k,11y2,u,Al Ghazwa
+i86,123m,u,
+ia6,12am,u,Sikakiyin
+ifv,10je,m,Mosque Saad ibn abi Waqas (Foremally Omar Ibn Al Khatab)|مس س ابن ابي وقاص (سابقا مسجد عمر ابن الخطاب)
+j1h,12ii,u,
+j4e,129v,u,
+ijl,11bi,m,Mosquée Al Fath
+jt4,12cq,u,Borj Rebate
+jss,12bz,m,Grande Mosquée
+jt1,129x,u,Zaouia Al Kadiria
+jtj,12bj,u,Zaouia Alaïssaouia
+f95,vq2,u,
+f9k,vp9,m,Mosquée Moulay Abdellah Amghar
+f1r,vtv,u,Tit Ribat
+feq,w30,m,Mosquée Tit
+jxn,126x,m,Mosquée Et-Twaza
+jq0,124p,m,Grande Mosquée Belhamdounia
+hi1,125v,m,Mosquée Mahassine
+hnm,10ym,u,Ibn Zin
+hh1,10uy,u,Lalla Ghita
+h90,10zc,u,
+h8o,10e7,m,Mosquée Arafat
+ibx,10ub,u,
+hyn,103s,u,
+hp7,1025,u,
+jcd,124q,u,Belkhadir
+jkm,11uq,m,Mosquée Hammou Bel Abass
+hpa,10fk,m,Mosquée Dyar Al Mansour
+j3c,120r,u,
+jx2,11jv,m,Mosquée Masjid Hassan II
+i8m,zyv,m,Mosquée Masjid Al Khalil
+j3d,120m,m,Mosquée Imam Ali

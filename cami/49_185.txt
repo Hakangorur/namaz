@@ -1,0 +1,6 @@
+eci,5ss,m,Lakshmirbond Jamme Masjid
+n72,mj7,m,Meherpur Puraton Jama Masjid
+mkq,10p5,m,Papal Masjid
+mm4,10hb,m,Tolengram Masjid
+oa0,v4c,m,Lambabasti Kontha Masjid
+sob,4pe,m,College Sanglagna Masjid

@@ -1,0 +1,26 @@
+8kr,ljg,m,Yeni Camii Breda
+ryo,1p2,u,Islamitisch Centrum Barendrecht
+mbs,e3d,u,Fazilet
+ong,eva,m,Ayasofya Moskee
+ny5,dxy,u,Stichting Seda
+zsp,5fx,m,Moskee & Multicultureel centrum Zevenkamp||Mosque MCC Zevenkamp
+n2h,daa,m,Aksa Moskee
+9at,rzu,m,Moskee Almohsnin
+usc,6b,m,Kocatepe Cami
+trb,81n,u,Bait Al-Rahmaan
+7o8,lv5,u,Rahman|عبد الرحمن
+osv,alu,m,Yavuz Sultan Selim
+6vt,2or,m,Barbaros Moskee
+lw4,bpu,m,Al-Fath Moskee
+o27,dby,m,Arrahman Moskee
+qtz,108t,m,Suleyman Celebi Moskee
+urh,11y,m,Essalam
+vd5,oe,m,Anadolu
+qnr,zvk,m,Moskee Anassr
+x5o,dx,m,ULU Moskee Rotterdam
+ytu,qjg,m,El Hoeda
+b1g,s28,m,Ahmet Yesevi Moskee
+b1y,s21,m,Ahmet Yesevi Moskee
+71s,wjk,m,Imam-ı Azam Moskee
+a54,wpm,m,Isra Moskee
+tiu,1pa,u,Stichting Islamitisch Centrum Rotterdam-IJsselmonde

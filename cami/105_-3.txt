@@ -1,0 +1,116 @@
+yux,o9s,s,Prayer Room
+yul,o9s,s,Prayer Room
+bud,xc8,u,The Hamilton Hub
+a4n,upi,u,Tawakul
+xt4,nl3,s,UoN Prayer Room Portland Building
+zbl,qha,s,NTU Prayer Room
+bul,v42,m,Masjid Al Ansar|مسجد الأنصار
+atg,xax,u,Darul Ihsaan
+bft,xws,u,Al Ma’rifah Academy
+zq9,pgh,u,Shah Jalal Masjiid
+uy2,h6t,m,Long Eaton Masjid
+acl,tu5,u,Gulzar e Madina
+109m,pr6,m,Karimia Masjid & Institute
+11ra,r29,u,
+9v5,uyj,u,Madani
+9rr,ubm,m,Masjid Fatima Zahra|مسجد فاطمة الزهراء
+yta,swa,m,Jamia Masjid Sultania
+11sn,qjp,s,Muslim Prayer Room
+11sl,qjh,s,Muslim Prayer Room
+zxc,pm1,m,Shah Jahan Mosque
+y9r,o9r,s,QMC Prayer Room Level 3
+ap9,t6x,m,Masjid al Quba
+cgu,qtm,u,Beaumont Leys Muslims
+z2e,pbo,u,Lenton Muslim Centre
+zou,opb,m,Masjid Noor
+asw,tai,u,Madani
+bg4,wau,u,Darul Arqam
+a2j,rqc,s,DMU Prayer room
+8p3,sz4,u,Knighton Education Centre
+b5p,u9q,u,Muhaddith e Azam Community Centre
+ac6,tsy,u,Islamic Da'wah Academy
+aty,td1,u,Faizan-e-Madina
+a4l,tyv,m,Masjid Al Khaleel|مسجد الخليل
+9ra,ube,u,Al Furqan Islamic Da'wah Association (FIDA)
+wbn,mrm,m,Masjid Taybah
+8u3,tdj,m,Baitul Ikram Mosque
+yvk,pbn,m,Abu Bakr As-Saddique Mosque
+yit,p4m,m,Masjid-E-Bilaal
+ay2,uhv,m,Masjid At-Taqwa
+axp,u9n,u,Faiz e Raza
+7ha,wbh,m,Masjid Adam
+80q,rsb,m,Masjid E Abdullah ibn Mas'ud
+b0k,srt,m,Masjid Al Huda
+ccy,xee,u,Baytul Ihsaan
+avy,srl,m,Masjid Salahuddin
+lgi,mpk,m,Shah jalal Mosque & Centre
+10be,pwm,m,Jameah Fatimiah Mosque
+asy,u7z,u,Baytul 'Ilm
+ksq,nah,m,Loughborough Mosque and Islamic Cultural Association
+9x6,ter,u,Markaz Quba
+arj,vb7,m,Masjid Ali
+av4,svm,m,Masjid Al-Furqan
+yvj,sv2,m,Jamia Masjid Sultania And Education Centre
+x09,mrz,u,Beeston Muslim Centre
+ztr,ou2,m,Masjid Umar
+10c5,p61,m,Jami Masjid
+yic,p6w,u,Al Zahra Foundation
+awz,vbp,u,Abu Huraira
+brt,v7o,u,Northfields Education Centre
+z6j,tjk,m,Baitul Hafeez Mosque
+10dp,q4m,m,Madni Masjid
+11j5,ood,m,Masjid Al-Kharza
+z86,nma,u,Muslim Cultural Centre Wollaton
+zb5,rke,m,Nottingham Islamic Centre
+90p,sum,m,Masjid us Sunnah
+9l3,uq1,m,Masjid Umar|مسجد عمر
+1ed,257,m,
+zr0,phe,u,Jamia Islamia Education Centre
+akd,ugm,m,Jame||Jame'ah Uloom ul Qur'an
+9ve,qss,m,Masjid Abu Bakr
+a56,ue1,u,Furqan
+a3r,u47,m,Masjid e Aisha
+9hb,un1,m,Masjid Tabuk & Evington Muslim Centre
+acy,u2y,m,Masjid an Noor|مسجد النور
+afk,tpf,m,Masjid al Falah & Islamic Educational Trust
+ahr,tk9,u,Tajdaar e Madina
+ak9,tu5,m,Masjid e Usman
+a7h,t76,m,Leicester Central Mosque
+a79,tl8,m,Masjid Ar-Rahman|مسجد الرحمن
+aw7,sit,m,Masjid an-Noor
+vn6,1tg,m,Jamia Mosque Derby
+vxa,1i0,m,Masjid Al-Farooq
+w70,1tt,m,Islamic Centre Derby
+vh1,1oa,m,Masjid Salaam
+9z8,tw2,m,Leicester Mosque
+ac0,ux9,m,Masjid e Usmani
+avg,uvw,m,Masjid-Al-Husayn Mosque
+9s6,uq7,m,Jamia Masjid-e-Bilal
+ca0,wk6,u,Ismaili Jamaat Khana
+7ou,w1y,m,Masjid al Ameen
+ay3,ug4,m,Masjid at-Taqwa Islamic Education Centre
+a5w,va9,u,Taybah Islamic Centre
+aof,ufa,u,Hafsah Islamic Centre
+9xn,ttj,m,Masjid-e-Baitul Mukaram
+a2b,tiv,m,Madrasa-e-Anjuman-e-Ghousia Mosque
+aez,u4u,u,Madressah-e-Rahimiyah
+9y7,tgd,u,Jamia Sufiya
+any,y77,u,The Peace Centre
+a1g,u12,m,Majles-e-Dawat Ul Haq
+9w6,tjw,u,Darus Salam
+bz1,sw6,u,Al Bayaan Arabic Foundation
+a9f,x0q,m,Masjid Mu'adh ibn Jabal
+doy,hk1,m,The Markfield Mosque
+ahk,rpa,m,Hamidiye Camii
+aq8,t80,m,Hajra Masjid|مسجد حجره
+a5u,uwv,u,Noor ul Islam
+a57,uj9,u,UKIM - Leicester Islamic Centre
+81w,tv3,u,Anjuman-e-Saifee
+usf,132,m,Derby Jamia Mosque
+xr0,rgx,u,Meadows Muslim Centre
+vet,zy,m,DJM Porter Road Mosque
+cnb,vo6,m,Masjid Muhammed
+2tc,9g8,m,Madinah Masjid
+ved,ub,u,Jamiat Ahl-e-Hadith & Al-Furquan Education Centre
+veu,27w,m,Derby Jamia Mosque
+c6i,t6i,m,Masjid Ul Imam Il Bukhari|مسجد الإمام البخاري

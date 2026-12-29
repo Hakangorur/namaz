@@ -1,0 +1,38 @@
+6lb,gl6,m,Masjed ElRahma|مسجد الرحمة
+78y,h41,m,مسجد حمزة
+7qc,h3x,u,
+115w,jn,u,
+6uc,gqw,m,Ali Ibn Abi Taleb Mosque
+7f2,hb4,m,El Hay El Qayoom|مسجد الحى القيوم
+6uh,gdb,m,مسجد المستشفى||Masjed El Mostashfa
+12e3,10,u,
+77e,m6z,u,
+11px,a1,u,الصحابة
+6xg,mc8,u,
+12e8,14,m,
+10ck,10w,m,مسجد
+zcd,31a,m,
+2iz,i2a,u,
+11m4,1tv,m,Almokhtar Mosque|مسجد المختار
+6mc,ged,u,
+6l8,gkw,m,Al Masjed Al Kabeer|المسجد الكبير
+6x2,h12,m,الله يفرجها|مسجد الحسن الشاذلى|Allah Yefregha
+7hl,gmm,m,مسجد قباء||Masjed Qeba'a
+7l2,gab,u,
+5oh,go2,u,
+zzh,4jk,m,مسجد سيدى الغريب
+10c5,48s,m,مسجد النبي موسى
+10jk,3xe,m,مسجد عمر بن الخطاب
+10pq,3v2,m,مسجد جليدان
+10mp,3qf,m,مسجد الاربعين
+10l9,3lv,u,
+11r3,4ln,m,مسجد السيدة حليمة السعدية
+11dj,44k,m,مسجد الامامين
+y06,5ei,m,مسجد بدر
+y7e,5a2,m,مسجد بشاير النصر
+y36,54c,m,مسجد العباس
+6ue,gqt,m,Ali EBen Abi Taleb
+7iq,mnh,m,
+4ey,jzn,u,
+1094,b5z,u,
+dmn,g8j,u,

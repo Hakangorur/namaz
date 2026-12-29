@@ -1,0 +1,16 @@
+10k2,nsy,m,Bilal Masjid
+yq5,vgl,m,Jamia Masjid
+rzr,cip,m,Jamiya Masjid
+qk7,ayc,m,Masjid E Bilal
+qj9,9zt,m,Madina Masjid
+q18,aot,m,Makka Masjid
+pvf,9wb,m,Aqsa Masjid
+prm,aq5,m,Masjid E Abubakar
+pqt,ac2,m,Quba Masjid
+k2i,m1h,m,Makka Masjid
+j8r,mgm,m,Bilal Masjid
+7v9,nzu,m,Madina Masjid
+4xx,4kf,m,Jamiya Masjid
+3n9,5bg,m,Noorani Masjid
+1c3,w5c,u,Eidgah
+qd,y9g,m,Mohammedia Masjid (markaz)

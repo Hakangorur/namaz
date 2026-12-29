@@ -1,0 +1,528 @@
+so7,73n,m,Elias Ahmed Chowdhury College Mosque
+v01,jpb,u,
+vuk,gi4,m,Bangla Bazar Jame Masjid, Padma Brg Rd, Kindergarten
+v4x,kds,m,Haji Taher Dhali Jame Masjid, Unnamed Road, Naodoba
+vcu,k5a,m,Central Grand Mosque, Naodoba
+v8i,lcd,u,Padma Setu Purnobashon Jame Mosjid-2, Unnamed Road, Naodoba
+vel,kt8,m,Padma Setu Renovation RS 6 Jame Masjid-1, Mosque, Unnamed Road, Naodoba
+vdx,lg7,u,Baitul Omor Mosjid, Majhirghat-Kazirhat Rd, Zajira
+vch,l40,u,
+utn,guu,m,Masjid, Padma Brg Rd, Shibchar
+utg,lm9,m,Howladar Bari Jame Masjid, Naodoba
+utx,ltc,m,Haji Mumin Ali Farazi Kandi Jame Masjid, House of Kashem Farazi, Naodoba
+uto,l0h,u,
+uss,lro,u,Morol Bari Jame Mosjid, Naodoba
+uq9,lh5,m,Mridha bari jame mosque, Shariatpur Road, Shibchar
+uua,kq8,u,East Navodaba Darul Uloom Fazlia Qawmia Madrasah, Education center, Shariatpur R
+uwh,i4p,m,Toster Bari Jame Masjid, Padma Brg Rd, Kathalbari
+uub,ijv,m,Gofur Munshir Kandi Jame Masjid, Naodoba, Zajira
+w8t,h4w,m,Osman Bepari Jame Masjid, Kathalbari
+vce,j5g,m,Bepari Bari Mosque, Padma Brg Rd, Zajira
+w3r,l9m,m,Majhi Kandi Jame Masjid, Unnamed Road, Mawa, Zazira
+vc0,lmn,m,Jame Masjid, Majhirghat-Kazirhat Rd, Zajira
+uq0,g8u,m,Karim Howladar Kandi Jame Masjid, Shibchar
+vd9,lq7,m,Baitul Falah Jame Mosque, Ferry Ghat Rd, Naodoba
+10vg,jkq,m,Old Feri ghat Mosque, Kandi Para Rd, Mawa
+10om,jkq,m,Dokkhinbari Ferry Ghat Jame Masjid, Mawa Kandipara Road, Mawa
+10jx,k3s,m,Mawa Bazar Masjid, Dhaka - Mawa Hwy, Mawa
+10jg,l16,m,Al-Majidul Aksa Jame Masjid, Mawa - Munshiganj Hwy, Mawa
+10iq,kre,u,
+122y,kry,m,North Medini Mandal Minar Mosque, Dhaka - Mawa Hwy, Mawa, Dhaka
+12k4,kx4,m,Dogachi Bazar Jame Masjid, Dhaka-Mawa Highway, Mawa
+125g,l1m,u,Uttar Kazirpagla Jame Mosjid, Dhaka - Mawa Hwy, Mawa
+10tw,ktn,m,Kumarbhog Project Mosque, Dhaka - Mawa Hwy, Mawa
+10sj,js3,m,South Medinimandal Central Jame Masjid, Dhaka - Barisal Highway, Mawa
+vfe,icr,u,PADMA BRIDGE RESETTLEMENT SITE-4 ZAME MASZID, Shariatpur Road, Zajira, Naodoba
+vbt,j7r,m,Molla Bari Mosque, Padma Brg Rd, Zajira
+uls,h2f,m,Gaher Ali Madbar Kandi Jame Masjid, Padma Brg Rd, Shibchar
+uso,ltu,u,Tuhin Farazi Jame Mosjid, Naodoba
+uny,ilw,m,Monnab Hawladar Mosque, Shariatpur Road, Zajira
+uzv,lb3,m,Shin Kandi Mosque, Shariatpur Road, Shibchar
+10zr,kjn,m,North Medini Mandal Baitur Rayan Jame Masjid, Padma Brg Rd, Mawa
+ujv,gcm,m,Delwar Members House, Masjid, Shibchar
+x2p,7hk,u,Morhum Dengur Beparir Barir Jamer Mosjid, Unnamed Road, Shibchar
+wyp,6sh,m,Shikdar bari jame mosque shikdar bari jame mosjid, Shibchar
+tpo,95f,m,Sardar Bari Mosque, Shibchar
+x2i,77h,m,Beparibari Baitun Nur Jame Masjid, Shibchar
+urx,8df,m,Sanyasir Char Jame Masjid, Shibchar
+vkk,73g,m,Baitul Mamur Jame Masjid, Jazeera Kandi, Charmanair, Sadarpur, Faridpur, Shibcha
+rbv,70p,m,Dhuati Matubbar Bari Mosque, Dhuati, Daopara, Chandra
+qf1,8vm,m,Nayabazar Jame Masjid, Nayabazar
+siv,6u3,m,Khorshad Khan Masjid, Chandra
+s0h,708,m,Bepari Kandi Jame Masjid, Arza Dattapara, Chandra
+rte,6ap,u,South Brakshanpara Jame, Chandra
+ski,7ik,m,Mridha Bari Mosquee, Dattapara Chowdhury Kandi
+qvi,8wy,u,Tajpur Akon Bari Jame Mosjid, Akon Bari Road, Shibchar
+spv,75q,m,Surjonagar mosque, Dhaka - Barisal Highway, Chandra
+r7b,8j8,m,Baitul Mamur jame Mosque, Shibchar
+pqh,8qj,u,Utrail howlader bari jame mosjid, Noyabazar
+nua,7f7,m,Sardar Mamud Char Jame Masjid, Unnamed Road, Shiruail
+t04,9ef,m,Madbor Bari Mosque, Shibchar
+qdi,a1c,u,
+svx,9sv,u,
+rht,alz,m,Howladar Bari Masjid, Shibchar
+u9e,amc,m,Md. Jalal Madbar Jame Masjid, Bandarkhola-Bachmara Road, Shibchar
+ru7,az6,u,
+thm,bcg,m,Baitul Aman Shahi Jame Masjid., Unnamed Road, Shibchar
+qeb,clc,m,Baitul Aman Jame Masjid, Shibchar Road, Shibchar
+swe,bdg,m,Baitul Aman Jame Masjid, Unnamed Road, Shibchar
+q15,cgr,m,AL - COBA James mosque, Islampur, Zaduyarchor, Shibchar
+lcm,9gs,m,Baitul Falah Jame Masjid, Masterpara, Nilkhi, Nilokhi, Shibchar
+jko,bfj,m,Chairman Bari Jame Mosque, Shibchar
+jo4,ai3,m,Mridha Bari Jame Masjid, Shibchar
+kz7,9fl,m,South kandi jame mosque, Shibchar
+n9g,c46,m,Abdul Malik Jame Mosque, Shibchar
+g0l,d1o,u,Housdi Bazar Jame Mosjid, Madaripur - Srinodi Rd
+lq6,bxw,m,Munsi Bari Mosque, Chalanama
+jap,e9o,u,
+jtl,cpl,m,Molla Kandi Jame Mosque, Itkhola Bajitpur
+m4o,dpi,u,Munsikandi Jame Mosjid, Munsi Kandi Jame Mosjid, Shibchar
+gk2,fba,u,
+gto,gp5,m,Nautana Sharif Bari Jame Masjid, Gourabordi
+gsx,ikv,m,Saeem Matobbor Bari Jame Mosjid, Matobbor Bari Jame Mosque.
+u03,hef,m,Maulvi Bari Mosque, Kutubpur
+tdm,h3p,m,Haji Danesh Mulla Jame Masjid, Shibchar
+tqs,hjq,m,Kutubpur Bazar Mosque, Shariatpur Road, Shibchar
+g88,iy8,m,Baherchar Katla Independent Jame Masjid, Madaripur Road
+gch,i8p,m,Mollah bari jame masjid, Charkalikapur Uttor landfill road, Shibchar
+ibr,ggl,u,Al Amin Jame Mosjid, Madaripur Road
+ixa,hor,m,Chilarchar majkandi mosque, Chilarchar majkandi mosque
+jhz,hii,m,Baitul Mamur Jame Mosque,Fakir Bari, Madaripur Road
+j7y,hxf,m,Chilarchar Faraji Bari Jame Mosque, Faraji Bari, Purbo
+jjp,hzc,m,Armush Floor Bepari Bari Jame Masjid, Madaripur Road
+k17,i3v,m,Khan Bari Jame Masjid, Santoshpur
+k4h,kbd,m,Miya Bari Jame Masjid, Ronkhola miya bari, Dorikandi
+jwr,l9y,m,West Bagadi Khan Bari Jame Mosque, Shibchar
+h22,i0c,m,Talukdar Bari jamee masjid Madaripur Road, Madaripur Road
+tr8,ge0,m,Moralbari Panjegana Mosque, Protapnagar
+ovv,ho2,m,Rakib Bhadrasan Bazar Jame Masjid, Shibchar
+jhg,qx6,u,Bhaskardi Jame Mosjid, Shariatpur
+ofr,hof,m,Bapari bari mosque.bhadrasan, Shibchar
+ohm,huu,u,Riyazuddin mollah jame mosjid
+ocl,hie,m,Khan Bari Masjid, Shibchar
+ns1,fxg,u,Alipur Mia Bari Jame Mosjid, Shibchar
+mt9,tgi,u,
+nvv,fyv,u,Alepur Bepari Bari Jame Mosjid, Shibchar
+mjv,gt0,m,Sikdarkandi Baitul Aman Jame Masjid, Shibchar
+oe7,tlm,u,
+l05,fnr,m,Tengramari Bazar Mosque, Bazar, Tengramari
+kkd,ruu,m,Madbar Bari Mosque, Japsa, Dogree
+iv4,rc4,u,Gagrizora Kenrio Boro Jame mosjid, Naria Shariatpur, Shariatpur
+oua,ujb,u,Ishwarkathi Khalasi Bari Jame E Mosjid, Naria
+km6,suf,u,
+p15,tcr,m,Sarengkandi chokdarbari jame mosque, Zajira
+jwt,rhg,u,
+nvw,u9s,m,Dhali Bari Jame Masjid, Dogree
+leo,tui,m,Japsa Lakshipur Baitun Noor Jame Masjid, Shariatpur
+oul,u7v,u,
+jx3,sh5,u,
+n43,tpw,u,
+ndq,rz2,m,Molla Bari Jame Masjid, Unnamed Road, Dogree
+nax,rak,u,
+nnp,t15,u,
+pte,oba,m,Fakir Kandi Jame Masjid, Unnamed Road, Zajira
+liz,sc5,u,
+qr8,ru2,u,
+l7i,ri7,m,Nashasan Hospital Jame Masjid, Dogree
+ls4,rc3,u,
+p5x,pb6,m,Khan Bari Jame Masjid, Zajira
+plo,q31,u,
+phs,pc6,m,Chowkidars House Jame Masjid, Zajira
+p5j,r31,u,
+pgg,ooh,u,
+mxm,sgj,m,Boyra Kandi Jame Masjid, Mosquel Boyra Ka, Mahishkhola, Dogree
+dgh,fo0,m,Al-Fatah Jam-e Mosque
+ui4,ojk,m,Palerchar Bazar Jame Masjid, Zajira
+sbl,qxw,m,Khalifa kandi jame mosque, Khalifa kandi Road, Zajira
+p5v,nrg,m,Ras Mor Baitul Noor Jame Masjid, Road, Zajira
+q3z,nt6,m,Mridha bari jame mosque, Zajira
+pbi,nnt,u,
+qqo,pgr,u,
+qv3,p5s,u,
+rb6,oxa,u,
+rkh,r60,m,Abdul Bepari Kandi Jame Masjid, Unnamed Road, Zajira
+rr9,q1q,m,Moral Kandi Baitun Noor Jame Masjid, Zajira
+typ,pea,u,Samad Madbor Kandi Jame Mosjid, Shibchar, Zajira
+ugq,mqn,m,Mullah Bari Jame Masjid, Zajira
+usg,nq1,m,Kathuria Faraji Kandi, Mosque, Zajira
+uxd,lyb,m,Moshahed Faraji Bari Jame Masjid, Majhirghat-Kazirhat Rd, Zajira
+u72,jw2,m,Balia Kandi Baitul Aman Jame Masjid, Naodoba
+ug7,lrc,m,Haji Mumin Ali Farazi Kandi Jame Masjid, Zajira
+pnm,lzy,u,Baliyakandi Purbo para Jame Moshjid, Shibchar
+tr2,mw0,m,Roopbabur Hat Bazar Central Jame Masjid, Zajira
+r3f,k03,m,Haji Nur Mohammad Baparir Barir Panjagana Masjid, Jazeera
+uhc,m3j,m,Nuruzzaman Jame Masjid, Zajira
+qug,n2f,u,
+upl,m7m,m,Baitul Aman Jame Masjid, Morol Kandi, Zajira
+oh9,lh6,m,Madbor bari Jame mosque, Shibchar
+qtq,kqb,m,Taltala Jame Masjid, Shibchar
+q0p,ji3,m,Sen Char Jame Masjid, Shibchar
+tha,m65,m,Majid Bepari jame masjid, Shibchar
+thf,jy6,m,Mithu Hajir Kandi Baitul Noor Jame Masjid, Naodoba
+rx9,lg7,m,Senerchar Howladar Kandi Mosque, Unnamed Road
+s1r,lxl,u,
+svi,ky7,m,BK Nagar Khan Kandi Mosque, Shibchar
+qzz,km8,m,Hawladar Bari Jame Masjid, Shibchar
+see,mmg,m,Mangal Khan Kandi Baitun Noor Jame Masjid, Shibchar
+ovv,jak,u,Boro gopalpur stan jame moasjid, Unnamed Road, Shibchar
+fsd,o91,m,Bepari Bari Jame Masjid, Zajira
+oyp,iy3,u,Kobiraj Bari jame mosjid, kobiraj bari, Zajira
+o57,k9i,u,
+iga,jip,u,
+ms2,mx5,u,Baitul Mamur Jame Mosjid, Zajira
+nkq,jm5,m,Baytunnur jame masjid, Shibchar
+n7v,jkt,m,Kalay rari kandi jame mosque, Kalay rari kandi road, Shibchar
+hjd,me9,m,Madbor bari jamak masjid, Moulovi kandi
+ixz,qvv,u,
+lhy,i6k,m,Munshi Bari Jame Masjid, Unnamed Road, Shibchar
+lvh,kzk,m,Chargajipur Jame Masjid, Unnamed Road, Shariatpur
+glx,nmh,m,Sordar Bari jama mosque, Zajira
+ibh,lva,m,Basarkandi, Dighir Par Jame Masjid, Basarkandi, Zajira
+nag,lcc,u,
+m6x,pqa,u,
+mik,lr6,u,Uttar Kebal Nagar Akabboria Kendriya Jame Mosjid Koborsthan
+kco,ndi,u,Purbo Atpara Madbar Bari Jame Mosjid, Shariatpur
+ll8,msv,u,
+lwu,m4k,m,D. Kebal Nagar Chaber Ahmad Jame Masjid, Shibchar
+meh,qbu,u,
+mua,pri,m,Sardar Bari Jame Masjid, Unnamed Road
+ozj,mm7,u,Lawkhola Bazar Central Jame Mosjid, Kawadi
+ogo,ngy,m,Rayer Kandi Shikder Bari Jame Mosque, Unnamed Road
+nxj,nxf,u,
+fnr,q1v,m,Shariatpur Government College Masjid, College Road, Shariatpur
+f71,pv2,m,Police Line Masjid, Shariatpur
+kqq,q1m,m,Mullah Kandi Jame Masjid, Zajira
+gba,quf,u,Shariatpur Sadar Hospital Mosjid
+gj7,quv,m,Dakbanglo Central Masjid
+h36,qxp,u,
+du5,qxz,m,Rudrokor Bazar Jame Mosque, Vedorgonj - Shariatpur Rd
+e4v,say,m,Madhya Maksahar Jame Masjid, Vedorgonj - Shariatpur Rd
+e0a,qa2,u,
+e5f,qli,m,Rudrakar Eidgah Jame Masjid, Vedorgonj - Shariatpur Rd
+ezx,yhn,m,Bhedarganj Central Mosque, Bhedarganj
+dg7,sui,u,East Sonamukhi Darji Kandi Government Primary School, Vedorgonj - Shariatpur Rd
+dxi,rff,u,
+eh4,vue,m,Mirzapur Munsibari Jame Masjid, Bhedarganj Road
+dx6,qoh,m,Rudrakar High School Jame Masjid, Vedorgonj - Shariatpur Rd
+el8,x2d,m,Sajanpur Mollabari Jame Masjid, Bhedarganj Road
+eih,th1,u,Deobhog Madrasa Jame Mosjid, Vedorgonj - Shariatpur Rd
+efk,uft,u,ঢালী বাড়ি জামে মসজিদ
+ey3,yox,m,Talukdar Bari Jame Masjid, Bhedarganj
+f0v,xrl,u,Nure Mohammadia Jame Mosjid & Eidgah, Bhedarganj
+elu,vy5,u,
+eev,wu2,m,Pom Khan Bari Jame Masjid, Bhedarganj Road
+era,yt3,m,1 No Word Jame Masjid, Bhedarganj Road, Bhedarganj
+e9x,yib,m,Big Talukdars house Jame Masjid, Putia
+dlz,yzu,u,
+emb,z16,m,Chhota Talukdar Bari Jame Masjid, 1 No Word Road, Vedarganj Road
+dmg,zhc,m,Baitul Aman Jame Masjid, Hasan Khan Sahib Masjid, Vasudev Pur, Shariatpur-Bhedar
+di6,zqy,u,
+cs9,124w,u,
+cu9,10v4,u,
+dp9,lo1,m,Sardar Bari Jame Masjid, Vedorgonj - Shariatpur Rd, Madaripur
+dli,k4n,m,Bapari Bari Mosque, Madaripur - Shariatpur Hwy, Madaripur
+dfr,m1r,u,
+d7b,i4g,u,
+e1x,lkp,m,Khwajpur Howladar Bari Baitun Noor Masjid, Unnamed Road, Madaripur
+cua,ikr,m,Pokhira kazi bari jame mosque Pokhira kazi bari jame mosque, Shariatpur Hwy, Mad
+e5x,ijm,m,Ferighat Jame Masjid, Madaripur
+d3q,f9d,u,
+cu6,f1z,u,
+cto,ep8,m,Jute Mills Jame Mosque, Madaripur
+cky,e5z,m,Madaripur District Markaz Masjid, Madaripur - Dhaka Highway, Madaripur
+cb9,d1b,m,Khagdi Bus stand jame Mosque), Khagdi Bus stand, Madaripur
+bxv,bi1,m,Chokderbari Jame Masjid, Dhaka Highway, Madaripur
+bwo,apl,m,Mostafapur Bus Stand Jame Masjid, Madaripur
+btf,akr,m,Howladerbari Jame Mosque, Mostafapur, Madaripur
+d1l,9uv,m,Purbo Ghatakchar Jame mosque, Bhanga - Barisal Hwy, Madaripur
+dbl,9kf,u,Ghotokchor Bazar Jam e Mosjid, Ghatakacar Bus Stop, Bhanga - Barisal Hwy, Madari
+d42,9ou,m,Molla Bari Jame Mosque, Madaripur
+eas,72b,m,Nayakandi Eidgah Ground Jame Masjid, Bhanga - Barisal Hwy
+fl6,3cg,m,Alamdastar Dakhin Para Jame Masjid, Bhanga - Barisal Hwy, Rajoir
+fhn,58d,m,Narar Kandi North Par Jame Masjid, Dhaka - Barisal Highway
+exg,635,m,Kamaldi Jame Masjid, Kamaldi Bus Stop, Bhanga - Barisal Hwy
+eoq,6ef,m,Darul Jannat Jame Masjid, Bhanga - Barisal Hwy
+f8x,4mo,m,Haji bari jame mosque, Dhaka - Barisal Hwy
+fjy,444,m,Sanerpar Baitul Mamur Jame Masjid, Bhanga - Barisal Hwy
+flj,4ee,m,Mollakandi North Para Khan Bari Jame Masjid, Rajoir, Bhanga - Barisal Hwy, Rajoi
+fso,2u3,u,Jamia Arabia Darul Uloom Rajoir Madrasa, Madrasha, Bhanga - Barisal Hwy, Rajoir
+fww,2si,m,Jame Masjid West Para of Alamdasta, Bhanga - Barisal Hwy, Rajoir
+g8n,27s,m,Mach Rong Mosque, Bhanga - Barisal Hwy, Rajoir
+gjq,27n,m,Macharang Madhyapara Jame Masjid, Macharanj, Bhanga - Barisal Hwy, Rajoir
+fvr,2oh,u,Poschim Rajoir Puber Akon Bari Jame Moszid, Bhanga - Barisal Hwy, Rajoir
+ixd,17r,u,Raghdi Union Porishad Jame Mosjid, union road, Barisal Hwy, Tekerhat
+hh8,1i0,m,Takerhat Bus Stand Jame Masjid, Dhaka - Barisal Highway, Takerhat
+had,1ep,m,Ghoshalkandi Fakirbari Jame Masjid, Bhanga - Barisal Hwy, Tekerhat
+h5p,1ho,m,Al Salam Jame Masjid, Dhaka-Barisal Highway, Tekerhat
+gyv,1y0,u,Bagha Bari Jame Mosjid, Bhanga - Barisal Hwy, Tekerhat
+hg4,1j1,m,Tekerhat Bus Stand Shahi Jame Mosque, Dhaka - Barisal Highway, Tekerhat
+h8p,1pr,m,East Swarmangal Bepari Bari Jame Masjid, Bhanga - Barisal Hwy, Tekerhat
+hj3,1cv,m,Takerhat Ghoshalkandi masjid, Tekerhat - Gopalganj Rd, Tekerhat
+n8a,rn5,u,
+lwh,t8j,u,
+m6r,tau,u,
+mhc,tc2,u,
+mo1,sl,m,Fokir para Mosque
+lt6,1jm,m,Tapar Kandi School Ground Jame Masjid
+lv6,1fd,m,Taparkandi Dakshinpara Jame Masjid
+n9d,hu,m,Bagmara Jame Masjid
+rky,5z,m,Bhuiyan Bari Jame Masjid
+rwd,7v,m,East Sadradi Sheikhpara Jame Masjid
+raf,6e,m,Word no. 3, Jame Masjid
+s81,2pm,u,Goaldi Khondokar bari Jame Mosjid
+10lz,mre,m,East Shimulia Jannatul Aman Jame Masjid
+10so,m15,m,Mowcha Minar Mosque
+11as,u34,m,East Burdia Bus Stand Jame Masjid
+10g9,o2g,m,Baitul Ijjat Jame Masjid
+104z,oq4,m,Paikara Jame Masjid
+11h1,uwd,m,Bepari Bari Jame Masjid
+126i,v66,m,Al Madina Jame Masjid
+114p,tbu,m,Jorpool Bazar Jame Mosque
+10di,qir,m,Malir Anko Jame Mosque
+10ym,rkl,m,Kolikata Minar Jame Masjid
+10jy,r1b,u,Louhajang Markaj Mosjid
+109r,ptz,m,Bhojgao Baitul Falah Jame Masjid
+zzn,pmq,m,Lohajang Thana Jame Masjid
+106s,p4b,u,Kath potti tana briz mosjid
+10ax,q32,m,Baranowpara Eid-Gah Math, Mosque
+gjo,r23,m,পালং-শান্তিনগর জামে মসজিদ||Palong-Shantinagar Jame Masjid
+7ni,113h,u,
+dkv,fu9,m,ডা. সালাহউদ্দিন খান জামে মসজিদ Dr. Salahuddin Khan Jame Mosque
+el4,uyk,u,বায়তুল আমান জামে মসজিদ
+f9y,vej,u,বায়তুস শরিফ জামে মসজিদ
+et2,xzn,u,বাইতুল খালেক জামে মসজিদ
+p6z,o89,u,
+pvy,nel,u,
+qga,n9j,u,
+qsf,nao,u,
+cjj,fsp,m,Al Amin Jame masjid
+10bl,11fy,m,Dighirpar Masjid
+pmy,eum,u,Vokto_Bari_Mosque(ভক্তবাড়ি মসজিদ)
+g68,qwc,u,Shariatpur Central Eidgah
+zzd,pme,u,
+10q0,mfx,u,
+10nq,nqq,u,
+10jn,l3s,u,
+122n,krs,m,Uttar medeni Mondal Minar Masjid
+3lj,hlb,m,Kamalapur Mosque
+w66,gwo,m,শিবচর জামে মসজিদ||shibchar jame masjid
+3yf,fbd,m,Umadali Jame Masjid
+34u,e3w,u,ভালুকসী বাজার জামে মসজিদ
+342,dct,u,দঃ ভালুকসী বাইতুন নূর জামে মসজিদ
+rc,gbl,u,Bezgati Aminia Eidgah Jame Mosjid
+1sj,cmf,u,Sikderbari jame Mosjid
+xo,ch8,u,মোল্লা জামে মসজিদ
+zxz,mbu,m,Raniganj Jame Masjid
+gaj,qno,m,Aminbag Mosque
+i94,rcd,m,Premtola Jame Masjid
+im5,r9n,m,Kotapara Bazar Jame Masjid
+jys,tsr,m,Bhojeswar Bazar Jame Mosque
+6bc,d0z,u,Renditola Mosjid
+qcy,6va,u,দিঘিরপাড় আউলিয়া মসজিদ
+t1z,7mj,m,Gupter Kandi Jame Mosque
+d9l,fua,m,United Islamia School Jame Mosque ইউ আই স্কুল জামে মসজিদ
+dg0,fu3,m,Amirabad Nuria Jame Mosque আমিরাবাদ নূরিয়া জামে মসজিদ
+div,fxn,m,Bhuiyan Bari Jame Mosque ভূঁইয়া বাড়ি জামে মসজিদ
+bk7,yr9,m,খান বাড়ি জামে মসজিদ, উত্তর ডামুড্যা||Khan Bari Jame Mosque, North Damudya
+siq,6ue,u,
+bk5,yr1,m,
+ew1,ood,u,নদীর পাড় জামে মসজিদ
+dys,tw9,u,বুড়িরহাট ঐতিহাসিক জামে মসজিদ
+erp,oy5,m,Angaria Bazar Mosque
+nnc,vg7,u,
+v4y,kdp,m,
+utx,ltc,m,Haji Mumin Ali Farazi Kandi Jame Masjid, House of Kashem Farazi, Naodoba
+usr,lro,m,Morol Bari Jame Mosjid, Naodoba
+uti,lmb,m,Howladar Bari Jame Masjid, Naodoba
+uuh,ijv,m,Gofur Munshir Kandi Jame Masjid, Naodoba, Zajira
+vcf,j5g,m,Bepari Bari Mosque, Padma Brg Rd, Zajira
+w3s,l9i,m,Majhi Kandi Jame Masjid, Unnamed Road, Mawa, Zazira
+ckq,e5z,m,
+skh,7ii,u,
+nua,7f7,u,
+t05,9ef,u,
+qdf,a1e,u,Char Shamailkendrio jame Mosjid, Char Shamil, Shibchar
+sw0,9ss,m,Shoukat Mollah Bari mosque, Shibchar
+thn,bce,m,Baitul Aman Shahi Jame Masjid., Unnamed Road, Shibchar
+swe,bdg,m,Baitul Aman Jame Masjid, Unnamed Road, Shibchar
+q17,cgp,u,
+qek,cld,u,
+kz6,9f5,m,South kandi jame mosque, Shibchar
+g0k,d1p,u,Housdi Bazar Jame Mosjid, Madaripur - Srinodi Rd
+gk4,fb7,m,Yusuf Madbar House Jame Masjid, Unnamed Road, Gourabordi
+gtp,gp5,m,Nautana Sharif Bari Jame Masjid, Gourabordi
+jtl,cpi,u,
+jaw,e9q,m,Baler Char Jame Masjid, Unnamed Road, Shibchar
+ult,h2k,m,Gaher Ali Madbar Kandi Jame Masjid, Shariatpur Rd
+tqv,hjo,u,
+tdo,h3o,m,Haji Danesh Mulla Jame Masjid, Shibchar
+ovt,hnx,u,
+ocm,hi6,m,
+lu5,haa,m,South Corokchor Altaf Hossain mosque, Unnamed Road, Shibchar
+kzx,fno,u,
+iv3,rby,m,
+p16,tct,m,
+oe7,tlm,m,Pachukhar Kandi Baitul Mamur Jame Masjid, Unnamed Road, Zajira
+leq,tub,u,
+jws,rhe,m,Nashasan Madrasah Mosque, Naria
+jx2,sh3,u,Boyatykandi Jame Mosjid, Naria
+km4,su9,m,Char Bhojeshwar Mollah Kandi Baitul Noor Jame Masjid, Shariatpur
+oun,u7s,m,Howlader Bari Jame Masjid, Issorkhathe, Naria
+n44,tpw,m,Hawladar Bari Jame Masjid, Dogree
+mt7,tgh,m,Mridhakandi Al Noor Jame Masjid, Dogree
+nnr,t15,m,Goliapara Jame Masjid, Zajira
+ndr,rz3,m,
+nay,ras,m,Hazi Bari Jame Masjid, Dogree
+l7f,ri6,m,
+ls4,rc2,m,Mirkandapara Beparikandi Jamemsjid, Mirkandapara, Nosarson, Naria
+liz,sc4,m,Japsa Kobbach Madbar Kandi Jame Masjid, Dogree
+qr9,ru0,m,Durbadanga Madrasa Jame Masjid, Zajira
+plo,q2z,m,Majhi Bari Jame Masjid, Unnamed Road, Zajira
+p5j,r31,m,Jankhar Kandi Jame Masjid, Zajira
+pgg,ooj,m,Jajira Upazila Model Mosque, Zajira
+mxm,sgi,m,
+pbm,nnx,m,Arachandi Jannatun Naeem Jame Masjid, Mosque, Road, Zajira
+quz,p5o,m,Haji Mohr Ali Bepari Jame Masjid, Zajira
+rb6,ox8,m,South Mal Kandi Jame Masjid, Zajira
+qqq,pgl,m,Lakay Kazir Kandi Jame Masjid, Zajira
+thl,jy0,u,
+qug,n29,m,Kajirhat Jame Masjid, Zajira Road, Zajira
+s21,lxn,m,East Senercor Mollakandi Jame Masjid, Shibchar
+oyp,iy1,u,
+ow3,jaa,u,
+o54,k9k,m,Hawladar Kandi Darussalam Jame Masjid, Zajira
+nki,jly,u,
+n7l,jkk,m,Kalay rari kandi jame mosque, Kalay rari kandi road, Shibchar
+lhy,i6l,u,
+ige,jir,m,Baitul Al-Aqsa (Baitul Al-Aqsa Mosque), Unnamed Road, Chandrapur
+jlt,qdb,u,Domsar Bazar Jame Mosjid, bajer jame moshjid dokkhin pas, Shariatpur
+ixz,qvq,m,Talukdar Bari Jame Masjid, Chor Domsar Domsar, Domshar
+fse,o90,u,
+ms2,mww,u,
+nae,lc7,m,West Chhabishpara Char Minare Jame Masjid, Zajira
+mig,lrb,u,
+ll7,msx,m,Munshi Bari Umme Kulsum Masjid, Shariatpur
+m6w,pqc,m,Mollabari Jame Masjid, Unnamed Road
+mee,qbs,m,Chowkidar Kandi Jame Masjid, Shariatpur
+lvg,kzi,u,
+ogl,ngu,m,
+nxl,nxf,m,Boro Mulna Madbar Bari Eid Gah Jame Masjid, Zajira
+kqp,q1k,m,
+i8r,rch,m,Premtola Jame Masjid, Shariatpur - Naria Rd, Shariatpur
+h3a,qxs,m,Palong Bazar Jame Masjid, Shariatpur - Naria Rd, Shariatpur
+e0e,qa2,m,Pukurpar Jame Mosque, Bangladesh, Vedorgonj - Shariatpur Rd
+e5k,qlh,m,
+dx7,qog,m,
+dxc,rfg,m,Hogla, Rudrakar Noorani Madrasah and Mosque, Vedorgonj - Shariatpur Rd
+e4w,sas,m,
+dg6,sue,m,
+eil,th6,m,
+efj,ufr,m,
+elv,vy7,m,Mirzapur Jame Masjid, Bhedarganj Road
+f0u,xrx,m,
+ey1,yol,m,
+ea0,yic,m,
+emj,z1f,m,
+dly,yzr,m,Haji Abdulhai hawladar bari jame mosque, Shariatpur-Bhedarganj Hwy
+di2,zqv,m,Madhya Vasudevpur Baitun Noor Jame Masjid, Shariatpur-Bhedarganj Hwy
+cua,10v2,m,ABDUS SAMAD KHAN BARI JAME MOSQUE, Shariatpur-Bhedarganj Hwy
+csc,124r,m,Baitun-Noor Jame Masjid, Unnamed Road, Shakhipur
+dfr,m1p,m,Baitunnur Jame Mosque, Vedorgonj - Shariatpur Rd, Madaripur
+cu9,iku,u,
+d79,i4k,m,Masjidul Aqsa (Ha: Bari) Jame Masjid, Madaripur - Shariatpur Hwy, Madaripur
+d3s,f9d,u,Pathokkandi Zame Masque, Madaripur
+cua,f1w,u,Wapda Jame Mosjid, Madaripur
+cts,ep6,m,
+bxl,bi1,m,
+bwj,apj,m,
+dbl,9kf,u,
+jsf,u0b,u,
+n57,rw7,u,
+na5,re8,u,
+nfe,vc0,m,Naria Upazila Model Mosque
+np0,v8v,u,
+jlh,u8y,u,
+jys,tsv,u,
+k4m,ttg,u,
+k8i,tmk,u,
+ncj,qup,u,
+lt4,1jl,u,
+lv8,1fa,m,
+mp0,sx,m,
+moi,sy,m,
+rwk,7j,m,
+k51,tk4,u,
+kqp,w4d,u,
+10g9,o29,u,
+104x,oq9,m,
+126f,v61,m,
+11gx,uw5,u,
+10jt,r1b,u,
+oo7,r2y,u,
+glg,qyh,m,শরীয়তপুর মডেল মসজিদ||Shariatpur Model Mosque
+z52,za5,m,Uttor Kholagaon Mosque
+mq6,xwn,u,
+lh5,zm9,u,
+lwh,t89,u,
+li9,t9a,m,
+nim,x2v,m,
+uny,im2,m,
+r0q,cpo,m,
+udn,cnl,m,
+m6n,tar,u,
+mhb,tc3,u,
+isb,10ha,m,
+im7,10rk,u,
+mst,10op,m,
+f41,yog,m,
+hjd,zcd,m,Mosque (probably)
+cjp,82o,u,
+rsb,j99,u,
+fw0,11jl,u,
+5zd,x5q,m,
+97l,10nj,u,
+c6v,y7t,u,
+5h7,xa3,m,
+ljl,wir,u,
+122n,ks4,m,Minar Masjid Area
+vq8,86q,u,Minara mosjid
+3lg,hlf,m,Kamalapur Mosque
+10vt,mxd,m,Satgharia Graveyard Mosque
+17e,gma,m,Mosque কটকস্থল কেন্দ্রীয় জামে মসজিদ
+spi,348,u,Khalasi Bari Jame Mosjid
+sh1,5fe,m,Patrail Shahi Mosque
+sog,7bx,m,সূর্য্যনগন জামে মসজিদ||SurjoNagor Jame Mosque
+vmb,de4,u,বেইলী ব্রীজ জামে মসজিদ
+vun,du0,m,Kawrakandi Jame Masjid কাওরাকান্দি জামে মসজিদ
+10k6,k3m,u,মাওয়া বাজার মসজিদ
+10i9,kip,m,Poschim Kumarvogh Nurani Jame Masjid পশ্চিম কুমারভোগ নুরানী জামে মসজিদ
+11fa,kd3,u,Medini Mondol Quaraniya Madrasa
+12k7,kx1,m,Dogachi Bazar Jame Masjid দোগাছি বাজার জামে মসজিদ
+qk,g5y,m,Baitul Mamur Jame Masjid
+18u,cp5,u,Bashail Eidgah
+fwv,qwd,m,Shariatpur Court Jame Masjid
+v01,jpa,m,Service area-2 Mosque, Unnamed Road, Naodoba
+uto,l0h,m,Jahaji Bari Jame Masjid, Shariatpur Road, Shibchar
+uu8,kq8,m,East Navodaba Darul Uloom Fazlia Qawmia Madrasah, Education center, Shariatpur R
+vdz,lg9,m,
+vdc,lq8,m,Baitul Falah Jame Mosque, Ferry Ghat Rd, Naodoba
+vc3,lmo,m,Jame Masjid, Majhirghat-Kazirhat Rd, Zajira
+g14,qvk,m,Pouroshova Masjid
+6jb,d59,u,Boro Bari Mosjid
+10sj,wti,m,Fazu Shah Mazar Jame Masjid
+cjj,fsq,m,Al Amin Jame Masjid
+qcs,6vp,u,
+z80,1xd,u,আটরশি দরবার শরীফ
+z3z,1qn,m,
+ny5,pn5,m,বটতলা বাজার জামে মসজিদ
+n03,pug,u,রাজনগর মাদ্রাসা মসজিদ
+s9r,8bp,m,চৌধুরী বাড়ী জামে মসজিদ||Chowdhury Bari jame Mosque
+uto,gux,m,Masjid, Padma Brg Rd, Shibchar
+uqd,lh6,m,Mridha bari jame mosque, Shariatpur Road, Shibchar
+vej,kth,m,Padma Setu Renovation RS 6 Jame Masjid-1, Mosque, Unnamed Road, Naodoba
+vue,ghu,m,Bangla Bazar Jame Masjid, Padma Brg Rd, Kindergarten
+10ip,kr3,m,Kumarbhog Project Mosque, Munshiganj Highway, Mawa
+vck,l43,m,Mirdha Bari Jame Masjid, Unnamed Road, Naodoba
+vct,k5e,m,Central Grand Mosque, Naodoba
+10vi,jkr,m,Old Feri ghat Mosque, Kandi Para Rd, Mawa
+v8e,lcl,m,Padma Setu Purnobashon Jame Mosjid-2, Unnamed Road, Naodoba

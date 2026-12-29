@@ -1,0 +1,4 @@
+392,d64,m,白石モスク||Shiroishi Mosque
+120n,rz2,m,大衡モスク||Ohira Mosque
+jia,t6y,s,仙台セントラルプレーヤールーム||Sendai Central Prayer Room
+ko0,p95,u,仙台イスラム文化センター|المركز الثقافي الإسلامي في سنداي|Islamic Cultural Centre of Sendai

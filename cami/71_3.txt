@@ -1,0 +1,34 @@
+81b,omc,u,
+zn1,2lx,u,
+8e9,o0k,m,مسجد بلال بن رباح||Masdjid Bilal ibn Rabah
+f8o,12dm,u,
+d5z,zpu,u,
+ct9,zr0,m,Mosquée El Fath
+dnj,102s,u,
+83n,ndl,m,Mosquée El Amir Abdelkader|مسجد الأمير عبد القادر
+7ky,o6z,m,Mosquée Ennasr|مسجد النصر
+vys,qfa,u,
+xtc,4mo,u,
+r2g,8vf,m,مسجد القدس
+3vj,10d4,u,
+ec4,s16,u,
+eeh,sgu,u,
+7iu,omo,m,|مسجد البشير الابراهيمي
+7hc,nfv,m,مسجد سلمان الفارسي
+r40,94v,u,
+f0n,12es,u,
+64e,cb3,u,
+coc,z6s,u,
+sie,8or,u,
+nwo,9hp,u,
+7qh,ncd,m,Mosquée Khaled Ibn Walid
+jsj,3ax,m,Mosquée Omar Ibn Khattab|مسجد عمر ابن خطاب
+j61,3p2,m,Mosquée Abou Dhar El Ghifari|مسجد أبي ذر الغفاري
+eq1,11j9,u,
+c8d,415,m,
+axq,xmy,u,
+82m,nvr,m,مسجد أبو بكر الصديق
+82w,nuy,m,
+rth,dx6,m,
+u0e,947,m,مسجد عمر بن عبد العزيز
+7zp,n1l,m,مسجد حي سوناطراك

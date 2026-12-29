@@ -1,0 +1,41 @@
+zrn,zil,u,
+exi,rez,u,
+zv7,zr8,m,Mosquée Al-Houda
+cmt,qio,u,
+f21,qrt,m,Masjid al-Kissariya al-Jadida
+d1s,t7x,s,Salle de prière - Aire de service Larache
+bf2,rj0,u,
+zyw,zpw,m,||Mosquée Molay Driss
+zz5,zqb,m,||Mosquée Molay Driss
+3d4,xuw,u,
+1vd,xir,u,
+1ux,xin,u,
+2is,xqs,u,
+zz9,zn8,u,Lalla Saida
+f1h,qav,m,Masjid Mohamed VI
+f0c,qgm,m,Masjid Al Qods
+eto,qh9,m,Masjid Hassan II
+f7r,qyh,m,Grande Mosquée المسجد الأعظم|المسجد الأعظم
+eng,r5p,m,Masjid Al Bir Wa L'ihssane
+ztc,103f,m,Masjid Al Quds
+zx9,105g,m,Masjid Hassan II
+1023,10cy,u,
+f51,r29,m,La Grande Mosquée
+fam,r3d,m,Mosquée Nassiria
+fb4,qw2,m,Mosquée Mesbahia
+cuw,r3u,u,
+cyk,rsj,u,
+d8f,rvr,m,Masjid Abdul-Rahman مسجد عبد الرحمان|مسجد عبد الرحمان
+dkd,r8r,m,Masjid al-Ouafa
+dm0,qhr,m,Masjid al-Furqan
+dzy,rl3,m,Masjid as-Salam
+zpo,zme,u,
+zew,zrr,m,Masjid Moulay Abdesalam مسجل مولاي عبد السلام
+zxg,10ni,u,
+fa4,r1h,u,
+ect,rh5,u,
+d6z,qrw,m,Masjid Quba مسجد قباء|مسجد قباء
+l23,wrz,m,mosquee tayeb
+l0j,x7c,u,
+jm5,wc1,u,
+ct8,s0j,u,

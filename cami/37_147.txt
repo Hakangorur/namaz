@@ -1,0 +1,34 @@
+162,rwq,m,Madar Chala Masjid
+10e,rvd,m,Bagbban Masjid
+eq,ryv,m,Makkah Masjid
+9vj,lnl,u,
+6yg,k53,m,Alamgheer Masjid
+h3v,12kg,m,Jama Masjid
+29n,p1s,m,Janwaadi Masjid
+27l,sv0,u,
+3de,t6o,u,Sadal Baba
+kh8,48h,u,
+k5o,4cg,u,
+56p,tkg,u,
+13c,qes,u,
+er,ryt,m,Makkah Masjid
+hr,rza,m,Farog E Nabavi Masjid
+e4,s2n,m,Mominpura Kabrastan Masjid
+23o,spi,m,Station Masjid
+18x,rrj,m,Tamboli Masjid
+3yp,tlr,m,Noorani Masjid
+1el,lgy,m,Masjid Hazarat Bilal
+3x0,pfi,m,Masjid
+4t9,kkc,m,Balewadi Masjid
+5v2,ud9,m,Anjuman Faizul Islam Masjid
+1u0,8ts,m,Sunehri Masjid
+23q,spe,m,
+31o,v6l,m,Zakariya Masjid
+163,rwq,m,Madar Chala Masjid
+cu,r9k,m,Adambag Masjid
+zz,t8u,m,Burhani Masjid
+e0m,h73,m,
+4ye,o42,u,
+2tk,m6u,m,Ahele-Sunnat-wal-Jamat Masjid
+3uv,yls,u,
+10e,rve,m,Bagban Masjid

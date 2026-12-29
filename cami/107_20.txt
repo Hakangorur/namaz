@@ -1,0 +1,25 @@
+3be,fin,u,Islamische Gemeinde Glinde
+3tw,52n,m,Rayyan Moschee|مسجد الريان|Rayyan Mosque
+np5,tst,m,Mevlana Moschee Bad Oldesloe
+31y,7vi,m,Ibrahim-Khalil-Moschee
+3rk,10w,u,Islamischer Verein Tawba
+6r1,4xl,m,Nasr-ul-Faida-Moschee
+2yd,9ha,m,Sultan Ahmed Moschee
+6mu,3xc,m,Selimiye Camii Moschee
+5sa,6go,m,Belal-Moschee
+7ff,3dc,m,Assahaba Moschee|مسجد الصحابة
+xe9,np4,u,DITIB Türkisch Islamische Kultur Verein e.V.
+1vy,1ge,m,Islamische Gemeinde - Veddel Moschee
+63q,307,m,Ali Paşa Camii||Ali Pasha Mosque
+4ac,kh,m,MuhajJirien Moschee - Der islamische Bund e.v.
+48v,13f,m,Pak-Alem Moschee
+48t,14p,m,Vahdet Moschee
+63t,30e,m,
+40v,453,m,Türkisch-Islamische Gemeinde
+did,ipl,u,Ditib
+4cc,69l,m,Al-Nour-Moschee
+my5,and,u,
+5re,nu,m,Imam-Ali-Moschee|مسجد الإمام علي
+3jv,6np,u,IKC der Bosniaken Hamburg
+46o,1a0,m,Centrum Moschee
+mx7,ann,m,Bait-ul-Baseer Moschee|بيت البصير

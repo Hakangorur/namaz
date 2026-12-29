@@ -1,0 +1,15 @@
+ui8,nvd,m,Masjid Agung Islamic Centre Rokan Hulu
+u6v,nfd,m,Masjid Muhajirin
+tiu,mx1,m,Masjid Al Hikmah
+u2p,nku,s,Musholla Istiqomah
+rgn,yho,m,Masjid Darul Istiqomah
+tis,mi9,m,Masjid Ar Rahman
+tvw,nfj,m,Masjid Daru Jannah
+1096,jl8,m,Masjid Al Wustho
+tzs,nj0,m,Masjid Istiqomah Pasir Pengaraian
+5qz,kw4,m,Masjid Raya Darul Hikmah
+3vv,1wm,u,
+uj7,nt1,m,Masjid Agung Islamic Centre Rokan Hulu
+4f6,1rm,m,Masjid Muhajirin
+3x1,1xo,m,Masjid Nurul Huda
+4jt,1fg,m,Masjid Taqwa

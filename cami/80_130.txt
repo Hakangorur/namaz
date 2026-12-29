@@ -1,0 +1,18 @@
+akn,jrp,m,DO'RMON jom`e masjidi||Cathedral mosque DURMAN
+5h6,vif,m,Oqtosh jom`e masjidi||Cathedral mosque AKHTASH
+bw8,1147,m,JALOYIR jom`e masjidi||Cathedral mosque JALOYIR
+bos,nmz,m,XO'JA SABR OTA jom`e masjidi||Cathedral mosque KHOJA SABR OTA
+lca,aay,m,MIX OTA jom`e masjidi||Cathedral mosque MIKH OTA
+evr,e7d,m,ARABXONA KATTA jom`e masjidi||Cathedral Mosque of ARABKHON KATTA
+ebd,d01,m,G'OYIB OTA jom`e masjidi||Cathedral Mosque GOYIB OTA
+f2b,10dd,m,Uchtut jom`e masjidi||Uchtut Mosque
+hr5,m0q,m,XON XO'JA ESHON BOBO jom`e masjidi||Cathedral Mosque KHON KHUZHA ESHON BOBO
+es0,i54,m,AXTAM SAXOBA jom`e masjidi||Cathedral Mosque AKHTAM SAHOBA
+88r,12j6,m,ABDUKARIM BOBO jom`e masjidi||Cathedral Mosque ABDUKARIM BABA
+gs8,tm3,u,
+aam,sd2,m,QOSIM SHAYX jom`e masjidi||Cathedral mosque KHOSIM SHEIKH
+6up,twr,m,HAZRATI ALISHER NAVOIY jom`e masjidi||Cathedral mosque KHAZRAT ALISHER NAVOI
+bz1,u5,m,MAVLONO ORIF DEGARRONIY jom`e masjidi|مسجد الكاتدرائية مافلونو اوريف دغروني|Cathedral mosque MAVLANA ORIF DEGARRONI
+dna,8xj,m,Armiijon jom`e masjidi||Armijon Mosque
+gpo,tzw,m,Shayx Abul Hasan Xarakoniy jom`e masjidi||Shayx Abul Hasan Xarakoniy Mosque
+b95,nt3,m,XO'JA SABR OTA jom`e masjidi||Cathedral Mosque KHUZHA SABR ATA

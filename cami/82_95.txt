@@ -1,0 +1,27 @@
+4hr,mqj,u,Məscid Qəmərvan
+3fe,tq1,u,Dünya Ana Məscidi
+ld,l6f,u,Məscid
+1h5,jmt,u,Cümə Məscidi
+2kl,ip4,u,Fatimə Zəhraxanım Məscidi
+8yl,7am,u,Vəzir Məscidi
+3hg,88g,u,Oğuz Cümə məscidi
+wi5,qlz,m,
+wpi,l86,u,
+zh0,htp,m,Джума-мечеть
+rnu,nnp,u,Мир Сулейман
+wb3,zhj,u,
+11dl,ebx,m,Мечеть
+123t,4q1,m,Мечеть
+m8a,4y5,u,
+ugr,ayj,u,
+s3z,vp0,m,Мечеть
+wdy,qrr,m,Мечеть
+wcu,qqm,m,Медресе имени Имама Садыка
+wg9,qsy,m,Мечеть имени Имама Саджада
+svb,tkq,m,Мечеть им. Абу-Муслима
+wla,w2q,m,
+lyb,px5,m,
+qdd,tsy,m,имени Пир-Гасан
+125y,2l6,u,Мольельня
+128j,2mb,m,мечеть
+ze8,htc,u,

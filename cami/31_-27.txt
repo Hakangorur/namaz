@@ -1,0 +1,43 @@
+mo1,g7w,u,
+pkt,3v8,u,
+1a7,u7v,m,Grande Mosquée de Thialy
+40d,frr,u,
+77t,sr7,u,
+g1c,gb2,u,
+g1h,gg0,u,
+143,mts,u,
+55m,uup,u,
+t8s,5z9,u,
+c9x,7rq,m,Grande mosquée de Mogo Tafsir Balla/Fété Niébé
+pq,imz,u,
+7vp,dq6,u,
+fbx,mlt,u,
+t18,1q2,u,
+l5o,2nt,m,
+l3m,2wp,m,
+log,idv,u,
+qdq,f1z,u,
+plh,3rf,m,mosquée
+855,dqn,u,
+84r,dk5,u,
+8mw,dwf,u,
+7yb,dmj,u,
+7uq,e1w,u,
+4kf,urg,u,
+4uq,us5,u,
+xxb,bdy,u,
+22r,7xm,m,Mosquée de Dantiady
+1k0,cxu,u,
+nq,i8w,u,
+371,jd8,m,Mosquée de Diandioli
+cic,ixg,m,Grande Mosquée|الجامع الكبير
+62s,vjq,u,
+fi2,me3,m,Mosquée El-Mahdi|مسجد سيفي
+c9n,jee,u,
+xqy,bs3,m,Grande Mosquée
+lq,cx5,m,
+bp2,c0c,m,Grande de Mosquée de Boynadji
+7nd,dqj,u,
+8dn,dpw,m,
+m5,htz,m,Diouma Falbe
+dwz,k88,m,

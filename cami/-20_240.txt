@@ -1,0 +1,5 @@
+rew,k7k,m,Masjid Al Mujahirin Pakamburung
+rpn,jus,m,Masjid An-Nur
+rdy,jvt,m,Masjid Al Jihad
+r9k,kav,m,Masjid Al Anwar
+qvt,kgw,m,Masjid At Taqwa

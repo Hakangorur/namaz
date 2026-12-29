@@ -1,0 +1,158 @@
+s3g,2a7,u,Darul Arqam
+66r,1i,m,Masjid Babbuljannah
+5r6,du,m,Masjid Atakka
+mrc,74m,m,Masjid Nurul Huda
+txa,274,u,
+mrb,74j,u,
+p5u,j9,u,
+udz,1re,u,
+tg5,1oj,m,Masjid Al Wahyu Cappawengeng
+swa,1q2,m,Masjid Al Manar Tempe
+sdj,2q5,u,
+42q,qvt,m,
+5gp,qdf,u,
+3v6,ojz,u,
+3q0,nxo,u,
+3sb,oj9,u,
+4vd,nhm,u,
+4hh,o8i,u,
+2zw,q4c,u,
+39x,re6,u,
+347,rho,u,
+3kv,ox1,u,
+3j6,p3z,u,
+3gt,p7c,u,
+56l,qiq,u,
+t49,21s,u,
+t90,228,u,
+swr,21w,u,
+tqq,2d6,u,
+tnt,207,u,
+g9y,ius,m,Masjid Riyadhul Muttaqin
+grj,j2g,u,
+cnu,r56,u,
+spw,2io,m,
+si8,1ob,m,Mesjid Nurur Rahma
+skg,1di,m,Mesjid Nurur Rahim
+lnn,f9e,m,
+tbp,93m,m,
+y0l,a3u,m,
+rrm,2el,m,Masjid Agung Ummul Qura Sengkang
+sfa,25p,u,
+snx,1jp,m,Mesjid Taufik Baru Alau
+sq0,27i,m,
+sz2,2jt,u,MASJID LAILATUL QADRI
+nyg,c6u,u,MASJID KAMPUNG 1
+t3o,1tq,u,
+mb7,pn,u,
+lpf,9di,u,
+lt9,95g,u,
+or5,2xv,u,
+10to,bjn,u,
+10qs,b6l,m,
+u2z,1zn,u,
+tp7,35e,u,
+t2z,2dd,u,
+v67,1v7,m,Masjid Darussalam
+114v,dtm,m,mesjid
+rx9,2at,m,Mesjid Jami
+te0,2fi,u,MESJID BABUSSALAM
+tiq,2l4,m,Mesjid Musdalifah nurdin
+t93,1qh,u,
+tt8,1oi,m,Masjid Tae
+o86,wy,u,MESJID
+114i,345,u,
+och,1d8,u,
+isf,uo,m,mesjid
+lpk,tu,m,mesjid
+xzy,20q,u,
+ycc,24u,u,
+ynq,28s,u,
+wmx,1mh,u,
+yik,3l9,u,
+wq8,1r3,u,
+wse,1tv,u,
+tey,4av,u,MESJID BABUSSALAM
+yhl,26r,u,
+ujr,4co,u,
+ya7,6r1,m,mesjid
+ykh,6vn,m,mesjid
+o5h,5vh,m,
+o2a,5ym,m,
+wz3,k9d,m,
+xre,fk4,m,
+dm0,bq2,u,
+evk,dqd,m,
+f6k,d3y,m,
+elz,e6a,m,
+f9c,c0x,m,
+78h,eii,m,
+86b,dfn,m,
+8fr,d9z,m,
+ilg,cyl,m,
+gsg,eed,m,
+1043,9kw,m,
+11ui,ane,m,
+7oz,ao0,m,Masjid Jami Darussalam
+fpk,j0i,m,
+fxo,iud,m,Masjid Besar Jamiul Ihsan
+kso,b0g,m,Masjid Nurul Hidayah Syekh Abdullah Bafaddal
+b1e,44s,m,
+ky7,hgu,m,
+mt,16u,m,Bangunan Masjid
+3tp,us,m,Masjid Maccope
+4y3,nk,m,mesjid
+3w3,u5,m,mesjid
+j2w,dd6,m,
+ism,brv,m,
+hm8,j6z,m,
+h7a,jfv,m,
+g74,kv0,m,
+fs8,i7w,m,
+k8z,c12,m,
+h0u,6qw,u,
+hua,cd9,m,
+a4f,6o,m,
+l0u,dfm,m,
+l0t,c62,m,
+kmg,e8x,u,
+kze,cpo,u,
+kmo,edm,m,
+l95,bvf,u,
+knc,edt,m,
+l6n,czd,u,
+kut,e00,m,
+kjo,ej9,m,
+l5u,c8s,u,
+l54,bnd,m,Masjid Besar Nururrahmah
+ljb,a92,m,
+l7o,b8p,m,
+l5t,b0t,m,
+gag,jos,u,
+fvq,nc,u,
+p1u,eqk,m,
+2cc,pz9,u,
+2xq,qmv,u,
+33f,qi7,u,
+3ya,q08,u,
+50e,ptg,u,
+5h4,ppu,u,
+494,mjh,u,
+bxf,n06,u,
+854,bs,u,
+7ua,wb,u,
+vyx,mta,m,
+uyw,a8c,u,
+fop,3zi,u,MASJID KAMPUNG
+tet,23p,u,
+103j,bw,u,
+118k,x7,u,
+ml1,arh,u,
+v4a,nrw,u,MASJID
+yqq,nwg,m,mesjid
+x2f,p0u,u,MASJID KAMPUNG
+yr5,pu0,u,MASJID KAMPUNG 1
+12ae,ofd,u,MASJID KAMPUNG 2
+103g,hne,u,Masjd ampung
+cgy,rnl,u,
+4zq,4od,u,

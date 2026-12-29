@@ -1,0 +1,39 @@
+mto,3yc,m,Masjid Al-Huda
+m3o,47h,m,Masjid Al-Mukarramah
+n8a,52b,m,Masjid Al-Falah
+pxm,37f,m,Masjid Baiturrohim
+pkl,2tn,m,Masjid Ar-Rahmat
+wg5,2mf,s,Surau
+n0y,409,m,Masjid Al-Fatah
+l9q,42s,m,Masjid Raya Mempura
+mpa,3lt,m,Masjid Raya Syahbuddin
+mdd,4mt,m,Masjid Sultan Ismail Abdul Jalil Jalaluddinsyah
+n6k,3ny,m,
+y7s,10nw,m,Masjid Taqwa
+zv7,1034,m,Masjid As-Syuhada
+11jk,ytk,m,Masjid Nurul Kamaliah
+11j8,zi6,m,Masjid Aryadzoh
+10bm,z2k,m,Masjid Miftahul Jannah
+104s,qjc,m,Masjid Nurul Huda
+o2m,27x,m,Masjid Sultan Syarif Hasyim
+nt2,2x4,m,
+nso,2wz,m,
+nt8,2xy,m,Masjid Al-Alim
+wra,30k,m,Masjid Al-Muhajirin
+zop,2lt,m,Masjid Babussalam
+njj,1fw,m,Masjid Ash-Shomad
+n3o,ns,m,Masjid Al-Muhajirin
+odc,2kl,s,Mushola Al-Hasnah
+olj,1g1,m,Masjid Al-Kautsar
+obo,1o7,u,
+kk8,4nn,s,Mushola Al-Hasan
+l1n,45u,m,Masjid Nurul Falah
+l3q,3xd,u,
+mkk,3te,m,Masjid Mujahidin
+zng,5og,m,Masjid Raya Muhajirin
+mpe,47g,u,Mushalla Darul Hikmah
+ybj,1ju,m,Masjid Al-Huda
+yhi,4jx,m,Masjid Nurul Huda
+mur,4lr,m,Mesjid Suhada
+ncs,4rt,m,Masjid Salamatul Ummah
+meh,4ka,s,Mushola Nurul jihad

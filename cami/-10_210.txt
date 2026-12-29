@@ -1,0 +1,94 @@
+we,pc0,u,
+u0,pdq,u,
+r54,90w,m,Masjid Fatkhul Iman
+j5e,346,m,Masjid Nurul Iman
+t6n,89j,u,
+7rw,ewv,u,
+85n,fdl,u,
+8e6,fqd,u,
+ypm,63a,u,
+yer,5zn,u,
+y5i,5rs,u,
+ygw,61a,u,
+5lc,egx,u,
+4zq,gbl,u,Istiqlal Bandar Jaya
+bsf,ocn,u,
+z8v,71l,u,islamic Center Tubaba
+35p,gmx,m,Masjid Jami Babusallam
+2u0,goe,m,Masjid Babusalam
+d5,gd8,m,Masjid Baitulrahim
+7sc,4gl,m,Masjid Al Jihad
+7zz,1y7,m,Masjid Al-Ikhlas
+7vp,30n,m,Masjid Darusalam
+8mv,a,s,Mushola Nurul Huda
+rhb,fsz,m,Masjid Al Abroor
+rnt,fuz,m,Masjid Baiturrohman
+sna,go6,m,Masjid Jami Ar Ridho
+rhg,fww,m,Masjid Baitur Nur
+wqf,i96,s,Mushola Al Hikmah
+swr,gsp,s,Mushola At Taqwa
+108e,h17,m,Masjid Al Hata Rajasa
+7g,ohl,m,Masjid Baitulrahman
+au,ofl,s,Mushola Baitulrohim
+2q0,pg8,m,Masjid Al-Furqon
+2qn,pju,m,Masjid Nurul Iman
+338,ogv,s,Mushola
+2zc,ow4,m,Masjid Nurul Hidayah
+hd,oll,u,Warung Mbak Anna
+w9,oo3,m,Masjid Agung Misbahut Taqwa
+9cy,gti,m,Masjid Jami Al Karim
+7vv,gdh,m,Masjid Darul Tahmid
+6yy,gdz,m,MAsjid Nurul Iman
+7pf,gcr,m,Masjid Al Azis
+89p,gk8,m,Masjid Baitul Jannah
+7w6,gfq,m,Masjid Al Hidayah
+8op,gx9,m,Masjid Baitul ALimin
+6m0,ggr,m,Masjid Miftanul Jannah
+6qe,gai,s,Mushola KSM
+5vk,gkp,m,Masjid Ays Shifa
+cnr,hev,m,Masjid
+5ew,ghj,m,Masjid Al Ittihad
+59p,gh2,m,Masjid Ar Rahman
+c4g,hap,m,MAsjid Al Barokah
+en5,he9,m,Masjid Baitul Maqdis
+ht7,ioh,m,Masjid
+qpb,fy7,m,Masjid Syuhada
+hkp,hz1,m,Masjid Miftanul Jannah
+hbg,hbr,m,Masjid Amantubillah
+i00,h2d,m,Masjid Al Mujahirin
+gc7,hcj,m,Masjid Al Hidayah
+mxo,fuc,m,Masjid Darusalam
+px9,g9u,s,Mushola
+hpl,ifd,s,Mushola Babul Jannah
+if6,gsz,m,Masjid Baitunnur
+jg9,gad,m,Masjid Nurhidayah
+n9t,fyz,m,Masjid Nurul Hidayah
+ukw,e0j,m,Masjid al-Hikmah
+oku,esx,m,Masjid al-Hikmah
+z9k,70k,m,Masjid As-Shobur
+t6g,89i,u,
+vlf,7yr,u,
+xzg,7vi,u,
+2v9,gu3,m,Masjid Al-Muhairjin
+200,giv,m,Masjid Syuhada
+1rk,gc2,m,Masjid Agung Al-Ikhlas
+1it,gbk,m,Masjid Jabal Rahmah
+1dc,g5s,s,Mushola At-Thohir
+7z2,3vs,m,Masjid Baitul Mukmin
+7uk,3cn,m,Masjid Al Manar
+rs3,fwb,m,Masjid Baitulnaim
+yvg,h0a,u,
+tr9,i72,u,
+wc,pbz,m,
+u2,pds,m,
+w9,oo3,m,
+wyr,evw,m,Masjid Jamiatul Muttaqin
+18t,pjh,m,Masjid Purwosari
+5j1,gnr,u,
+skz,bzk,u,
+xop,5ht,m,
+dcp,kv8,m,Masjid Al Muhajirin
+doi,hhx,m,Masjid Mujahidin
+lao,vr3,u,
+d50,v2g,u,
+2bb,ot5,m,

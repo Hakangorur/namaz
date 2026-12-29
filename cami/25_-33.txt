@@ -1,0 +1,67 @@
+45p,hmm,m,Mosqué nema2
+5jm,gqs,m,Mosquée Niafoulène
+3pw,ga7,m,Mosquée AMA
+5qc,hmg,m,Mosquée Belfort
+5q3,hr7,m,Mosquée Belfort
+5or,hgz,u,
+528,h0m,m,Mosquée Boucotte centre
+4dn,fp7,m,Mosquée de Lyndiane
+5qi,ih1,m,Mosquée Kande Baneto
+5l2,gcb,u,
+5sr,iu6,u,Hamza Ben A Moutalib
+5ut,i29,u,El Hadj Bassirou Diouf
+5df,j39,u,Ahmed Diassim Al Hachaach
+5ab,it5,u,
+54l,gdm,u,
+564,goe,u,
+5tf,g4z,m,Mosquée Abdou Aziz
+5yd,gje,u,
+4vs,ifk,u,keur seringne fallou
+5s4,gzb,m,Mosquée Boucotte Ouest
+7b,95f,u,
+134,9m4,u,
+5ao,pim,u,
+5c3,pp5,u,
+5kc,mcf,u,
+s2u,2er,u,
+w5v,4yj,m,mosqué de Badiana
+d2x,be4,u,
+hnu,89m,u,
+nzp,l78,m,Grande Mosquée de Basséne
+ncx,kxg,u,
+mwp,kmp,u,
+4ss,guu,m,Mosquée HLM Néma
+52a,h0m,m,
+59c,gbj,m,
+4oz,g1e,m,Mosquée Thierno Moulé Diallo
+4jf,g79,m,Mosquée Grand Yoff
+5je,frp,m,Mosquée Colobane
+52i,hs5,u,
+69a,htg,m,Mosquée de Santhiaba
+6bx,hr9,m,Mosquée de Santhiaba Apicaz
+4pr,gge,m,Mosquée Grand Dakar
+5m3,ixa,u,
+4lb,hz8,u,
+4ka,fzg,m,Mosquée Lydiane II
+5ez,hc5,m,Mosquée Kadior
+51c,j4l,u,Arfan Moussa Sané
+5ib,ia4,u,
+4z2,gm4,m,Mosquée Yoro Keita
+5q6,gix,u,
+5yi,gcf,m,Mosquée Souleymane Aly Abdoulah
+j4s,9bi,u,
+lfn,bcu,m,Mosquée de Balinghore
+kyl,fc0,u,
+klj,ezr,u,
+dbc,vj3,u,
+10mc,kxr,u,
+qso,ngh,u,
+ulo,btv,u,
+5ys,gur,m,Mosquée Boucotte Ouest
+65e,gy7,m,Mosquée Boucotte Sindiang
+bvg,9ro,m,Mosquée de Yamir
+miv,l69,u,
+j4s,9bi,u,
+wcb,gxs,m,Grande mosquée
+w2k,gvo,m,Petite mosquée
+wq8,h0s,u,

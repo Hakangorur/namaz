@@ -1,0 +1,54 @@
+l0j,adt,u,
+jge,5o4,u,
+abn,ol1,m,مسجد الحسن بن علي بن ابي طالب
+aoc,ofd,u,ZAOUIAT SIDI ABDESSELAM BENMACHICH
+aom,oi7,m,مسجد سيدي عبد الله
+jhi,g0k,u,
+ngl,l01,m,مسجد التوحيد
+n86,kd6,m,مسجد الإحسان
+mok,llw,u,
+92f,hzd,m,Mosquée AMMARI
+jp3,rn5,u,
+11gj,jcd,u,
+kuy,uq9,u,
+kys,wv0,u,
+11po,jao,u,
+10rg,k3q,m,
+114o,kdq,m,
+1231,j9o,u,
+709,gj2,u,
+7qi,hgf,m,
+7sq,hg2,u,
+7it,i24,m,مسجد سي أولاد أحمد
+f8y,xwn,m,مسجد عباسة كيمل||Mosque of Abbassa Kimmel
+a1j,x4p,m,مسجد خالد بن الوليد الوسطية كيمل||Mosque of Khaled Ibn elWalid Ouestia Kimmel
+kfc,7ug,m,مسجد عمر بن الخطاب
+929,hzq,m,
+3tq,aca,u,
+uoy,poe,u,
+mg1,l6h,u,
+o4w,nbt,u,
+myw,lg0,m,Mosquée Ibrahim el Khalil
+jxb,shw,m,مسجد الرحمة
+jio,shi,m,مسجد حي التخصيص
+11zh,10bm,u,
+122q,101a,u,
+k97,qt9,u,
+k5n,qg9,u,
+k2b,qxq,u,
+jvx,qnp,m,Mosquée Ben Boulaïd
+k65,q4s,m,Mosquée Bouhdid
+zsi,25u,u,
+1233,1017,u,
+f5,3g2,m,مسجد عمر بن الخطاب
+xs,3e8,m,مسجد عثمان بن عفان
+15s,2qz,m,مسجد حمزة بن عبد المطلب
+hhj,a1p,m,
+abd,iss,m,
+ase,iqp,m,
+5qi,1nt,m,مسجد ايقلفن
+11km,kku,m,Mosqué Ouled Aouf مسجد أولاد عوف|مسجد أولاد عوف
+kb1,77p,m,مسجد الوحدة أيت زراري
+11nj,10h5,u,
+117m,k0n,m,
+117m,k0q,m,الجامع العتيق

@@ -1,0 +1,76 @@
+und,il,m,Masjid Al Huda Kampung Sidojasa
+uxm,7dr,m,Masjid Al Muqaddimah
+usz,622,s,Surau Fastabiqul Khairat
+r8a,825,m,Masjid Al Hikmah
+v44,o5,m,Masjid Nurul Azam
+x87,164,m,Masjid Jami Attaqwa
+rgg,70r,m,Masjid Babussalam
+qu4,89u,m,Masjid Al Jariyah
+q10,7kh,m,Masjid Fastabiqul Khairat
+rfm,7rf,s,Surau Al Fajar
+tl7,60d,m,Masjid Nurul Huda
+qtn,7s1,s,Surau Al Falah
+rhj,7e3,s,Surau Khaira Ummah
+rl7,7si,s,Surau Raudhatul Ukhuwah
+qt0,7dk,m,Masjid Nurul Mubin
+upf,5j3,m,Masjid Ikhwanul Mu'minin
+vfy,4to,m,Masjid Ikhwanul Muslimin
+vmt,3az,m,Masjid Darul Hikmah
+qm7,80s,m,Mesjid Besar Nurul Iman
+r24,7qu,m,Masjid Istiqomah
+qth,7s4,m,
+rmm,7ez,m,Masjid Jamiatul Mukminin
+qme,80p,m,
+r50,7or,s,Surau Jamiatul Muslimin
+rkz,7st,m,
+rky,8fw,s,Mushola Al Ashar
+rlo,81p,s,Surau Amalun Shalihen
+slg,7wi,m,Masjid Al Jihad
+peq,89v,m,Masjid Al-Muhajirin
+r32,8gu,s,Surau Al-Ikhlas
+pbv,6oi,m,Masjid Baitullah
+suq,7on,m,Masjid Al Isra
+rf3,87t,m,Masjid Al-Hasanah
+qsz,7dl,m,
+q1p,8c8,m,Mesjid An Nur
+poq,8cp,s,Surau Al Ikhsan
+qu0,89y,m,
+xsi,ad0,m,
+tiz,6pw,m,
+tl3,60c,m,
+1228,ahv,m,
+vy2,7vw,u,
+122c,894,m,Masjid Raya An-Nur Kawal
+vfx,4tn,m,
+mrk,h5,m,
+s5e,bsf,m,
+12iq,8x6,m,
+uni,ih,m,Masjid Al Huda Kampung Sidojasa
+tv9,128,m,Masjid
+thk,bh,m,Masjid
+u3d,2g,u,
+txi,wd,s,Musholla
+ve2,v1,u,
+v40,23q,m,Masjid
+vlf,3ep,s,Mushola
+rub,lr,s,Mushola
+u6d,4r1,u,
+u5o,4qf,u,
+u9u,4ml,s,Mushola
+v81,4e2,s,Mushola
+uxe,3aq,s,Mushola
+zob,1yh,m,
+rhj,7e3,m,
+k4h,hxn,m,
+kd1,h4t,m,
+11qt,21m,m,
+o71,7aw,m,Masjid At-Taqwa
+q5t,7fe,s,Surau Nurul Iman
+rim,6bg,s,Surau Al-Muttaqin
+poj,812,m,Masjid Al-Mauidzoh
+pgb,806,s,Surau Al Hidayah
+q79,7vw,s,Surau Baeturrachman
+q01,83o,s,Surau At Taqwa
+yqk,10s,u,
+iph,a9d,m,
+w8m,1xk,m,

@@ -1,0 +1,79 @@
+fn0,57t,m,مسجد أسامة بن زيد||Osama bin Zaid Mosque
+frj,5j2,m,مسجد الزبير بن العوام||Al-Zubair bin Al-Awwam Mosque
+ft0,5m8,m,مسجد كانو||Kanoo Mosque
+g8f,5j8,m,مسجد جمرك ميناء رأس تنورة
+60h,68p,m,مسجد الإمام علي||Imam Ali Mosque
+437,5rn,m,
+418,5xa,u,
+60e,3br,m,مسجد المصطفى
+g3y,486,m,مسجد صهيب الرومي||Suhaib Alromi Mosque
+h2z,33m,m,مسجد ابو حنيفه||abu hanifa mosque
+gcu,53r,m,
+gp5,4w6,m,
+g4f,4h2,m,جامع عثمان بن عفان||Othman bin Affan Grand Mosque
+g6j,4qn,m,
+g60,4v5,m,
+fwj,5ek,m,
+gbu,3rc,m,مسجد خباب بن الارت||Khbab bin Al-Aart Mosque
+g2f,4mb,m,
+fti,4qu,m,
+fpw,4u0,m,
+g0l,4xw,m,
+fme,5bp,m,
+fy3,562,m,
+fto,50z,m,
+gbx,40f,m,
+ggw,4ev,m,
+giq,4xe,m,
+gk8,4ou,m,
+5gp,42r,m,مسجد الإمام الحسين
+3pz,1gl,m,مسجد الحداد
+1tm,1ts,m,
+ql,2ff,m,
+6sz,yy,m,
+g67,41b,m,
+gea,36u,m,مسجد عائشة رضي الله عنها
+gkq,3lu,m,
+fk4,3q5,m,
+fm1,3g0,m,
+fx2,49b,m,
+gc6,4ok,m,
+gag,4vf,m,
+gbi,5at,m,
+gpw,6af,u,
+gey,46i,m,مسجد النووي||Al-Nawawi Mosque
+5dx,52a,m,Imam Hassan Mosque
+5k4,4u4,m,sheikh fayez mosque in Tarout
+4w4,63w,m,مسجد الخضر||Al Khidr Mosque
+5bp,5gl,m,Imam Ali Mosque مسجد الامام علي
+5tr,65u,m,مسجد الامام علي||Imam Ali mosque
+5jb,67g,m,مسجد الفتح||Alfath Mosque
+5l6,3v0,m,مسجد الرسول الأعظم||Arrasool Alazam Mosque
+4f0,8g,m,مسجد الشيخ فرج العمران
+4iq,da,m,مسجد القلعة
+gev,5s1,m,
+gtk,5j1,m,
+fxl,3rw,m,مسجد أبو أيوب الانصاري||Abo Ayob Alansari - Mosque
+5ir,2wd,m,
+5eu,3ui,m,
+58y,2fp,m,
+4op,371,m,مسجد المحروس
+4z6,df,u,مجلس المبارك
+4x3,j3,m,مسجد الامام علي
+2a9,2al,m,
+16e,2lx,m,
+1uc,252,m,
+251,24a,m,
+1xf,2ej,m,
+3h2,1uv,m,
+g4b,5d7,m,
+g0l,5br,m,الجامع الكبير||The Grand Mosque
+fob,4fr,m,مسجد سارة بنت راشد السبيعي||Sarah bint Rashid Al-Subaie Mosque
+gfp,58o,s,Eed Musalla (Unused)
+g9v,3gv,m,جامع الصحابة||Al Sahaba Grand Mosque
+fcm,4is,m,
+fm0,43x,m,جامع الرحمة||Al-Rahmah Grand Mosque
+fpc,3wb,m,مسجد طارق بن زياد||Tariq ibn Ziyad mosque
+fa7,3ri,m,مسجد التقوى||Al-Taqwa Mosque
+ff0,3ds,m,
+ffz,55d,m,

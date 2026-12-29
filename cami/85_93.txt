@@ -1,0 +1,201 @@
+66b,cip,m,
+ef5,s8o,u,
+6aw,erb,m,Танусинская мечеть
+c5n,34b,u,Кладбище
+c6w,2vu,u,кладбище
+cb3,2z0,u,кладбище
+c97,2y4,u,кладбище
+kvu,hmx,u,1 мечет
+kuc,hk2,u,
+11wu,5ky,m,мечеть
+11hq,60q,u,медресе
+k1m,q7d,u,Квартальная
+8gm,11wc,u,
+89k,11s3,u,
+2sz,vpl,u,
+4qt,w42,m,Мечеть села
+4r2,w45,u,
+6xl,sh1,m,Мечеть села
+gee,mkq,m,
+86w,5fy,u,
+udn,wsi,m,Строящаяся мечеть
+itq,pge,u,Умар бин Хаттаб
+jyj,qbo,u,Ат-Тауба
+k0z,q12,u,Центральная
+jy2,pji,u,Мавзолей шейха Абдулла Хаджи
+jqm,qm8,u,Квартальная
+ihf,ugh,u,
+j4a,ste,u,Сангар
+egp,sna,m,Джума Мечеть
+3l7,fxq,m,Красная мечеть
+qt0,zss,m,Мечеть
+qqk,10cp,m,Мечеть
+pbu,ve4,u,
+p8i,ve4,u,
+qz4,yxg,u,
+p4v,v2h,m,Мечеть имени Адбул-Джалил Афанди
+p5t,v7z,u,
+p1t,v22,u,
+p07,ux0,u,
+p9i,v9r,u,
+qnb,yaw,u,
+yvs,1170,u,
+zfb,11ft,u,
+zxr,11ar,u,
+107l,10zl,u,
+z5x,10y6,u,
+z5i,10xy,m,
+z6j,10yf,u,
+yz5,11kn,u,
+nsz,11sl,u,
+mto,2ds,u,
+nmj,11cg,u,
+1017,1115,u,
+zmt,10s3,u,
+zvw,10lw,u,
+bwi,nl4,u,
+no1,116z,u,
+ncw,107z,m,
+108f,10rl,u,
+6m8,6hm,m,
+10ec,11lo,u,
+zsf,11u8,u,
+ygc,120k,u,
+y1j,12dj,u,
+1ol,td9,u,
+avq,bey,u,
+znj,108d,u,
+69s,5wz,m,
+3hj,nq5,u,
+3ov,nze,u,
+dth,frn,u,
+nl1,10tm,m,
+cco,33g,u,Османова
+4cl,md8,u,
+cfx,2wm,u,медресе
+89k,11s3,m,
+5io,gai,m,
+cfo,2mp,u,
+98i,21w,m,Джума Мечеть с.Тлайлух
+1j4,tpj,u,
+qe3,9xp,m,мечеть
+d63,80j,m,МЕЧЕТЬ
+aau,u5o,m,Джума-мечеть
+awy,xhl,m,
+au5,xdc,u,Медресе
+at5,xel,u,
+a4c,uch,m,Квартальная мечеть
+qin,9u6,u,
+qh6,9r8,u,
+30x,fsv,u,
+352,fsr,u,
+l0b,hrm,u,Медресе
+l3e,hgr,m,Авальная мечеть
+l10,i8w,m,Авальная Мечеть 2
+kvs,hec,m,Авальная Мечеть -1
+8in,1237,u,
+fzj,9r,u,
+fwj,cq,u,
+a1h,1mh,m,
+234,fym,u,
+aey,tow,m,квартальная мечеть
+l7w,ivk,u,Аш
+l8g,itc,u,Аш-1
+l92,ipb,u,имени Имама Шамиля
+o5r,a4f,u,
+3lo,dio,u,
+h4e,6i,u,
+8d0,120k,u,
+c4w,5nw,u,
+5wq,d1k,u,
+5rc,cnp,u,
+5rg,cn5,u,
+5ve,cqa,u,
+cd9,5m9,u,
+c5b,53x,u,
+48n,jul,u,
+45m,jhi,u,
+45h,jgs,u,
+ruc,d1u,m,Мечеть
+cx4,h90,u,
+5ey,8mx,u,
+a72,56e,u,
+7cc,a5r,u,
+apn,xgj,u,
+lyb,gr4,m,Мечеть
+126n,iuw,u,
+ill,g16,u,
+6au,er9,u,
+4rw,ei2,u,
+5vb,nuw,u,
+7c6,86c,u,
+68y,876,u,
+6x1,93i,u,
+8y,txo,u,
+84,u2g,u,
+942,5o8,u,
+8gn,11wd,u,
+1b2,7v0,m,
+kvo,hmq,u,
+6ev,etd,u,
+bey,vrk,u,
+bby,vmw,u,
+b3z,x0y,u,
+b9k,x7s,u,
+ibx,fq3,u,
+ibx,fqk,u,
+73x,bpe,u,
+73u,bjm,u,
+ds7,ovi,u,
+9cu,355,m,
+11z6,izv,u,
+lpb,8es,m,Квартальная мечеть
+lu9,863,u,женское медресе
+7it,zji,u,
+8jg,123r,u,
+748,cr1,u,
+74c,cs8,u,
+lvq,7s0,m,Джума мечеть
+lt9,7w0,u,Медресе мужской
+h8q,i3a,u,
+1a6,78y,u,
+z,5p6,m,
+10vp,9k2,m,Мечеть
+lm2,877,m,Мечеть
+gra,695,u,
+m3o,7xx,m,квартальная мечеть
+le9,7vd,m,квартальная мечеть
+ki7,9bo,m,квартальная мечеть
+7l9,zym,u,
+1i3,a41,m,
+pu,8m1,m,
+q0,8mm,m,
+6pc,zf5,u,
+7q4,z2k,u,
+gpq,6r8,u,
+nwy,62u,m,квартальная мечеть
+6wf,kmw,u,
+nwu,6dq,m,Квартальная мечеть
+155,tkr,u,
+19d,tov,u,
+1bf,tiy,u,
+m17,gku,u,
+lsc,fow,u,
+ls8,gt5,u,
+31y,wqg,m,Квартальная мечеть
+314,wgu,m,
+gp6,6h3,u,
+4pf,vuv,m,Здание Медресе
+gsw,6g6,u,
+goq,6a2,u,
+gpq,660,u,
+gme,68t,u,
+4jc,h2b,u,
+j8u,cgo,u,
+gzd,9fz,u,
+kda,bgr,u,
+k7x,b88,u,
+gt1,63o,u,
+nyu,69l,m,Джума мечеть
+122z,56o,m,Джума-мечеть
+11hb,604,u,

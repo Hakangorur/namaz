@@ -1,0 +1,21 @@
+chg,brv,m,Masjid
+c0n,ccy,m,Masjid Raya Ende
+cai,b7e,u,
+c6p,b1w,u,
+fa2,3qr,u,
+hqi,pqr,s,Mushollah
+8yu,qr,u,
+buc,ckz,u,
+byv,d0t,u,
+c0o,ccy,u,
+bwv,b4s,u,
+b6q,avy,u,
+c6p,b20,u,
+bss,co8,u,
+cah,b7n,u,
+f4q,m7,u,
+exe,2cz,u,
+ew4,2gz,u,
+ft9,51i,u,
+fl7,727,u,
+11so,nh7,m,Masjid Nurullah

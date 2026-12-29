@@ -1,0 +1,15 @@
+10c6,11zf,m,مسجد امام سجاد
+1053,12gt,u,حسینیه بهشت کاظم
+m51,zdb,u,
+106n,11ih,u,
+zr7,11kn,m,مسجد بین راهی
+10gt,11f4,m,مسجد نبی
+1172,9wr,u,حسینیه خان||hoseyniyeh khan
+116l,9vs,u,حسینیه شهداء||hoseyniyeh shohada
+116t,a4v,u,حسینیه احمدی
+1186,a3k,m,مسجد جامع
+11rn,9ir,u,حسینیه امام جعفر صادق (ع)||hoseyniyeh emam jafar sadegh
+10kv,127l,u,
+10de,129o,u,حسینیه ولیعصر
+10cn,12a3,m,مسجد جامع امام خمینی||Imam Khomeini Grand Mosque
+l1r,s3t,u,

@@ -1,0 +1,18 @@
+bxf,109e,m,Masjid Ligayan
+cb5,10od,m,
+h0n,12e3,m,
+d0k,10y1,m,
+h28,b9y,m,
+dlu,w3a,m,
+l0s,ix7,m,
+cis,ui4,m,
+q6j,z9p,m,Masjid Awwal Bidin
+qvw,z2t,m,
+cjq,ucu,u,
+hdn,12ep,m,Sheik Makhdum Mosque
+fyd,120y,m,Taungoh Mosque
+iq7,u6y,u,
+fct,ui7,m,
+awh,z9k,m,Masjid Tandu-Owak
+rsj,yxl,m,
+cg5,ucd,m,

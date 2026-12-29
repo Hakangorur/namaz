@@ -1,0 +1,5 @@
+zfn,22i,u,
+ygf,266,m,Rajiv Chowk Mosque
+p9h,pf0,m,Madrsa Makhzun-ul-uloom Jama Masjid
+12au,j5p,m,Gharib Nawaz Masjid
+12am,j64,m,Gharib Nawaz Masjid

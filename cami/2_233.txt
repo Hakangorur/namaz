@@ -1,0 +1,40 @@
+74p,wfm,m,Masjid
+755,w6w,m,Masjid Jami' Imaduddin
+8z3,xo6,m,Masjid Al-Muhajirin
+9o2,xme,u,
+8sn,xd2,m,Masjid Bad'Ussalim
+6qr,10e1,m,Masjid Baiturrohman
+6y5,zre,m,Masjid Darulsalam
+6p5,10vp,s,Mushola
+73w,uqp,m,Masjid Al Falah
+79u,uyf,s,Mushola
+46b,12dj,m,Masjid Al Muhajirin
+4mc,1284,m,Masjid Babulkhoir
+46p,104v,s,Langgar
+46x,zu4,m,Masjid
+3qe,1008,s,Mushola
+3rq,zdu,m,Masjid Fastabiqul Khoirot
+515,y6l,s,Mushola Nurul Hikmah
+4gc,yh7,s,Mushola Al Mukhlis
+4gp,xxz,s,Mushola Al Mubarok
+4au,y4q,s,Langgar
+45o,ydv,s,Mushola Nur Hidayah
+3y2,xxu,s,Mushola An Nur
+ezl,y0d,m,
+6px,uua,m,Masjid Al Amin
+6zr,v3b,s,Langgar
+6uk,v2b,s,Mushola
+898,uzn,s,Mushola Fathul Khoir
+7xd,usn,s,Mushola
+829,v0b,s,Mushola Al Irsyadiyah
+7gu,urp,s,Mushola Al Huda
+8ug,ybv,s,Mushola Al Ikhsan
+95u,xas,s,Mushola Baitul Muttaqin
+4bx,t3q,u,
+4fk,ty0,u,
+5a1,t5k,m,Masjid An Nabawi
+5dy,thv,s,Mushollah Nurul Hidayah
+3nz,rm2,m,Masjid Al-Jihad
+3eu,odm,s,Musholla Darusshalihin
+718,wp4,m,Masjid Jami Miftahul Huda
+4vs,y95,m,

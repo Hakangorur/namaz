@@ -1,0 +1,6 @@
+s30,p03,m,
+s4a,pgu,m,Masjide Akra
+sak,q16,m,masjid e hera
+r0m,o3g,m,
+s8h,ozo,u,
+rst,p4s,m,Iqra Masjid

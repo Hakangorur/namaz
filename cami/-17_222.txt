@@ -1,0 +1,123 @@
+mgr,9el,s,Musholla Al-Ikhlas
+uic,12fl,m,Masjid Pandan Wangi
+x8u,1073,m,Masjid Al-Ikhlas Jati Cepoko
+pu7,1mu,m,Masjid Subulussalam
+nla,7tz,m,Masjid Agung Pacitan
+l3r,ymb,u,
+105e,vz9,m,Masjid Jami' Slahung
+p12,5pl,u,
+o0t,apt,u,
+oaf,9ky,u,
+nzy,9j2,u,
+ons,8qy,u,
+omw,8ol,u,
+o9i,8mi,u,
+o3o,8zp,u,
+o8k,7xr,u,
+o6b,7hj,u,
+nyy,7nr,u,
+o9c,a5m,u,
+osr,8zk,u,
+p0l,8sb,u,
+p2s,8kc,u,
+pa3,8gl,u,
+ps0,7we,u,
+pko,7aw,u,
+pfc,7rk,u,
+ojb,7mg,u,
+ot3,7f3,u,
+pmc,9fo,u,
+p3x,98s,m,Masjid Baitul Millah
+r5i,8li,u,
+qfp,8w9,u,
+pxo,8ym,u,
+qt2,8cc,u,
+rak,82t,u,
+qzg,7ge,u,
+r8n,98a,u,
+raw,afw,u,
+r41,ad9,u,
+qzi,acp,u,
+pq5,9z0,u,
+r3i,9m5,u,
+m4b,a8l,u,
+m6a,a7c,u,
+mqv,9ly,u,
+mnb,a6x,u,
+mox,aiq,u,
+ms9,a0f,u,
+nwq,9te,u,
+luf,9rm,u,
+lrx,9w6,u,
+lv7,9xo,u,
+m0k,a3o,u,
+mjp,933,u,
+m4c,8tt,u,
+mef,97r,u,
+m79,9l5,u,
+m0q,9fg,u,
+lv6,9i8,u,
+ko7,agj,u,
+knc,a5v,u,
+lc3,acu,u,
+mw2,91z,u,
+mvo,8qp,u,
+mtq,8p2,u,
+mt8,8lu,u,
+mp7,8ue,u,
+mgu,8v3,u,
+nmb,92v,u,
+niy,98z,u,
+ndr,8we,u,
+n4e,91r,u,
+nmj,9hd,u,
+mw5,7n8,u,
+mxg,7k7,u,
+mkz,7d6,u,
+mpg,7g9,u,
+m9p,7as,u,
+m2c,7mv,u,
+lwj,7i7,u,
+m03,7ag,u,
+mo2,84j,m,Masjid Al Furqon
+mpa,73q,m,Masjid Nur Salaam Kodim 0801
+mri,804,s,Musholla Sabilil Muttaqin
+qp7,a5r,u,
+m1z,blo,m,Masjid Al Huda
+w7a,480,m,Masjid
+wgb,3sh,m,Masjid
+m54,10o0,m,Masjid Darussalam
+m7m,10ta,s,Musholla
+jvi,z28,u,MASJID AL HILAL
+jx9,zjh,m,masjid baitul mukain
+jkf,z3x,u,MASJID AL KUSORAH
+gze,10if,u,
+hwe,z8c,u,
+j85,yzy,m,Masjid Al Husna
+i9b,ywu,s,MUSHOLA MIFTAHUL HUDA
+iu6,yzb,u,MASJID ISTIQOMAH
+ir2,y5m,u,MASJID BUSTANUSSOLAH
+i55,10wh,u,MASJID AL HIKMAH
+hr0,111n,u,MASJID AL MUAWAROH
+hy7,10df,u,MASJID DARUSSALAM
+hxs,106m,s,MUSHOLA THORIKUL HUDA
+jbm,zdb,u,MASJID BAITURROHIM
+izr,z7y,s,MUSHOLA NURUL HUDA
+kau,z9s,u,MASJID AL RAHMAT
+knr,z4g,u,MASJID BAITURROHIM
+k64,zbj,u,MASJID MIFTHUL HUDA
+jej,yas,m,Masjid Darul Huda
+j9v,ya0,s,MUSHOLA NURUL HUDA
+l3r,ymb,u,
+ohj,903,m,Masjid Muttaqin
+nc7,6ai,m,
+mje,7st,m,Masjid Al-Huda
+mhg,8aj,m,Masjid Nurul Ikhlas
+nh2,8o4,m,
+moj,7ya,u,
+ls8,bvz,u,
+11t6,wh5,u,
+tjv,b3x,m,Masjid Pondok Tremas
+12ix,jey,u,
+k8j,sfe,u,
+11e2,hom,u,

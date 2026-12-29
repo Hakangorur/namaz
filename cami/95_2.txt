@@ -1,0 +1,4 @@
+6vc,ng1,m,Mosquée Bilal
+750,ovp,m,Mosquée Sunna de Blois||Sunna Mosque of Blois
+6q1,oak,m,Grande Mosquée
+nqq,5au,m,Mosquée

@@ -1,0 +1,79 @@
+l22,xx6,m,Masjid Al Liqa
+l9n,wdi,m,Al-Muhibbin Mosque
+lql,vus,m,Masjid Al Husna
+mjp,w5h,u,
+krc,u3o,m,Masjid IAIN Palangka Raya
+joc,ubd,m,Masjid AL Farid
+ouh,soh,m,Masjid Darul Istiqomah
+l9n,wdi,m,Al-Muhibbin Mosque
+lql,vus,m,
+mc2,vjw,m,
+lzq,vaz,u,
+jqg,x6r,m,Masjid Al Makmur
+fr4,va9,s,Musholah Nurul Jannah
+mps,wbg,u,
+lnx,w3w,u,
+gsj,vj5,m,Masjid Darul Syifa
+wii,ytf,u,
+mup,wuc,u,
+n4y,xut,u,
+mtk,y1f,u,
+lhf,uww,m,Masjid Al-Azhar
+sqp,t4u,m,
+mkd,xeq,u,
+rmc,z2m,m,Masjid Raudathun Nazirah
+md1,xis,u,
+ks1,x6w,m,Masjid Al-Ukhuwah
+mpc,vn8,m,Masjid Darul Qudsi
+mte,vcj,m,Masjid Nurul Iman
+r2a,r9a,m,Masjid Nurul Iman
+m6n,vcz,m,Masjid Shalahuddin UPR
+l11,wss,u,
+kxr,wgw,u,
+kqn,wfy,u,
+kmt,wq4,m,Masjid Baiturrahman
+kch,vq6,u,
+kwm,wc3,u,
+kit,w5r,u,
+ktu,vf6,m,Masjid Al Robbani
+n0p,w23,m,Masjid Jami Annur
+o41,uo1,m,Masjid Ittihad
+luj,wly,m,
+nr2,vve,m,Masjid Shillahul Mu'minin
+pcx,sgc,m,Masjid Al Muhajirin
+lwj,vg4,u,
+m0t,vig,u,
+j4e,w7e,m,Masjid Al Huda
+mnr,vzl,m,Masjid Mini Al-Mubarak
+mbs,w3k,m,Masjid Ar-Rahman
+jbn,yxm,m,
+ln6,wgz,m,Masjid Darul Arqam PW Muhammadiyah||Darul Arqam Muhammadiyah Grand Mosque
+oip,t1q,m,Masjid Al-Hakam
+lu3,upb,s,Musholla Baitul Haq
+lc8,w7o,u,
+lr0,w9p,m,Masjid Al-Amanah
+m2q,wb9,m,Masjid Al-Irfan
+mgb,wnc,m,Masjid Aqidah||Aqidah Mosque
+mbp,wk6,m,Masjid Al-Qona'ah RSUD dr. Doris Sylvanus
+m2u,wvo,m,Masjid Baitul Ihsan
+l5r,xma,m,
+kly,xta,m,Masjid Al-Intisyar
+kel,xhl,m,Masjid Darussaadah
+lgs,ybq,s,Mushola Raudhatul Jannah
+mj5,x2t,u,
+n1n,y1h,u,
+n1o,xm5,u,Musola
+ndq,y7a,u,
+n03,xc4,u,
+mlr,xc6,u,
+mv8,xgi,u,
+mw5,xml,u,
+mdl,xmc,m,Masjid Raya Nurul Islam
+ks0,u3y,m,Masjid Raya Darussalam Palangkaraya
+mvb,whm,m,Masjid Terapung Pasuk Kameluh
+jg4,wak,m,Masjid Agung Kubah Kecubung
+jh9,wa9,m,
+jgp,wbk,m,
+jez,wav,m,
+jfk,w9i,m,
+jg6,waj,m,

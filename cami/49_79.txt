@@ -1,0 +1,51 @@
+6p8,o5w,m,Mosque
+6c,3do,u,
+18j,5d5,u,
+1sh,5lb,u,
+3jd,78f,u,
+781,5ae,u,
+3uc,inf,u,
+rs,8pi,m,مسجد الفسح التاريخي
+yq,gbq,m,
+2fs,c75,m,
+2nc,aqf,m,
+2fe,agm,m,
+3ju,82t,m,
+38k,73u,m,
+31g,5sz,m,
+2ou,4tl,m,
+1z5,455,m,
+1ej,5a6,m,
+8t,bsd,u,
+3qx,7m0,u,
+zt,4b6,u,
+1us,c4m,u,
+2m,57a,u,
+13z,5gp,u,
+9n,8p7,m,مسجد سيد الشهداء||Masjid Sayed Al Shuhada
+14x,36b,u,
+nz,3k2,m,Masjid King Fahad
+1hc,2g9,u,
+oz,3tk,u,
+f7,8rn,m,مسجد سطيحي||Masjid Styahi
+46z,gpo,m,مسجد مطار المدينة||Masjid Madinah Airport
+1k,6pk,m,مسجد أحمد عبدالله الحسن||Masjid Ahmed Abdullah Al-Hassan
+dz,6hh,m,مسجد الشريف عثمان||Masjid Sharif Osman
+ja,8r4,m,مسجد عويض العوفي||Masjid Awed Aoufi
+lw,8mn,m,مسجد عبدالله مفوز||Masjid Abdullah Mvuz
+p4,8nw,m,مسجد جود الرحيلي
+rr,8jh,m,مسجد أبو بكر الصديق||Masjid Abu BakrAs-Sideek
+ns,8io,m,مسجد عمر بن الخطاب||Masjid Omar ibn Al-Khattab
+4a,9ks,m,مسجد هليبان الجابري
+cn,94v,u,
+1io,5j7,u,
+1qy,enz,m,مسجد الزيتوني||Masjid al-Zeitouni
+1lp,ep2,m,مسجد مبروك سليمان الردادي||Masjid Mubarak Suleiman al-Raddadi
+pe,f5v,m,
+1k4,e7u,m,Masjid
+19t,dwg,m,جامع الصبيحي||Masjid as-Subaihi
+4u,6ek,u,
+1d7,1pn,u,
+286,33h,u,
+ba,6rn,u,
+2j9,7e6,u,

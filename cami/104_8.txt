@@ -1,0 +1,50 @@
+55y,n3k,m,Moskee el Islam
+5q6,lpf,u,Moslim Informatie Centrum
+4tc,pza,m,ISN Molenwijk Moskee
+5ff,nqf,u,Minhaj-ul-Quran
+4rx,mnk,u,Rukun Islam Den Haag
+5g3,m1d,u,Al Qiblatain
+5g1,m1h,u,Ahmadiyya Anjuman Isha 'at Islam Nederland
+5ap,mcg,u,Jamiat Ahl Al Hadith
+5dc,m65,m,Ayasofya Moskee
+5kj,ljj,m,Moskee At-Tahweed
+4vm,noy,m,Moskee El Fath
+4wr,nk8,m,On Dort Masumlar Cami
+5gz,nv1,m,Jamaat Al-Imaan moskee
+5b1,ng8,m,Seyh Said Camii
+5ks,m6w,u,Djaam-e-Masdjied Qadri
+5d6,n09,u,Islamitisch Centrum
+5lq,mm8,m,Moskee Al Ichlaas
+52n,mgp,u,Medressye Nuriye
+4vy,mab,m,Moskee Ehl-i-beyt
+5it,lxa,u,Dar Ul Islam
+5lo,l29,u,Jamia Madinatul-Islam
+5nj,lfn,m,Moskee Anware Mustafa
+5jl,lvp,m,Moskee Quba
+5gs,miy,u,Al-Kawthar Cultural Foundation|مؤسسة الكوثر
+5ef,lkj,m,Al Madinah Moskee
+4dy,10ia,u,El Kibla
+4xi,pfr,u,El Mouahidin
+44p,ogk,m,ISN Mescid-i Kuba Moskee
+453,og3,m,Moskee el Oemma
+3zv,nh0,m,Masjid Al-Hikmah
+7bq,txq,u,Stichting Eenheid
+5l5,omx,m,Moskee El Mouhsinin||El Mouhsinin Mosque
+5b6,nji,m,Mimar Sinan Camii Moskee
+52s,mtw,m,Moskee El Ferdous
+4nk,npx,m,As-Soennah moskee|مسجد السنة
+568,m8a,m,Noeroel Islam
+5d5,m61,m,
+233,kxm,m,Essounnah Moskee
+5jm,lvp,m,
+5it,lx6,m,
+5g6,km7,u,Mehfil-e-Ali
+2yt,kus,m,Moskee Annour
+dly,vup,m,Moskee Abu Hurairah
+d0i,12fr,m,Islamitisch Centrum Imam Malik
+i61,yax,m,Arrahman
+c2w,10jr,m,Moskee Al Hijra
+4f3,kzf,m,Ahmadiyya Anjuman Isha'at Islam Lahore
+3fq,jps,m,Isn Ahi Evran Camii Moskee
+5s5,o62,m,HDV Mescid-I Aksa Camii
+7cp,o5r,m,Mobarak Moskee||Mubarak Mosque

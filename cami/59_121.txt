@@ -1,0 +1,55 @@
+kn,udt,u,
+ne,tte,u,
+1a7,u6k,u,
+uq,u5b,u,
+auq,gvs,u,
+5bu,9g3,u,
+1wh,jhn,u,
+gr,e2h,u,
+2k,sgt,m,مسجد عثمانی
+36,sgj,m,مسجد سجادیه
+t,s67,u,حسینیه رضویه
+14v,qm7,m,مسجد ابوالفضل||Abolfazl mosque
+81,qus,u,
+ocz,wgx,u,
+1hu,tpi,m,مسجد امام هادی||Imam Hadi mosque
+1bs,tga,m,مسجد امام ابوحنیفه||Imam Abu-Hanifa Mosque
+1wi,fqc,u,
+2ln,f64,u,
+816,bpn,u,
+5rz,rxn,u,
+6l,uqk,u,
+ael,9dx,u,
+8w2,202,u,
+7fc,b17,u,
+9xl,2or,u,
+7e7,a1s,u,
+8q4,5gy,u,
+8yx,33o,u,
+wb,re2,u,
+24,t8j,u,
+p4c,12jb,m,
+1a9,u6l,m,
+7t,pj5,m,مسجد چهارده معصوم
+1fd,pjs,u,
+1fl,pk1,m,مسجد توحیدی
+3v,p6b,m,مسجد الزهرا||alzahra Mosque
+tm,qnh,u,
+la,qa4,m,مرکز جماعت و تبلیغ اسلامی اهل سنت (مسجد توحید)
+16f,q2a,m,مسجد جامع عثمانی
+1hp,qu5,m,مسجد رحمانی
+1ak,qvs,m,مسجد
+je,s7v,m,مسجد امام جواد||Imam Javad Mosque
+3o,shq,u,حسینیه سیستانی ها
+2n,sgy,m,
+iz,qxk,m,
+32t,q2m,m,مسجد چهارده معصوم
+b8,szq,u,مصلی قدس
+2dd,qsc,m,مسجد
+1o9,r00,m,مسجد حضرت رضا
+1lj,ri5,m,مسجد
+py,rxi,m,مسجد سیدالشهدا
+1ar,r5l,m,مسجد
+155,po2,m,مسجد قبا
+fr,rlp,m,مسجد امام جعفر صادق
+2w,s4w,m,هیئت متحده رضوی

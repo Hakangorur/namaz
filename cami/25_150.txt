@@ -1,0 +1,81 @@
+2hz,byq,m,Bukhariyya Masjid
+1yv,6c,m,Juma Masjid, Parakatta
+f5,633,m,lbs mosque
+r2,63m,m,masjid
+11w,63e,m,povval juma masjid
+17m,1qw,m,Badar Juma Masjid Naimarmoola
+y8,km,m,Badar Juma Masjid
+1a8,np,m,Masjid Un Noor
+1fa,18t,m,Noor Masjid
+1ak,v0,m,Vidyanagar Juma Masjid
+162,1ir,u,IRFANIYYA MASJID
+1ad,1ei,m,Saadiya Juma Masjid
+1kb,1ox,m,Thayal Naimarmoola Masjid
+xe,2fu,m,Muhiyuddeen Juma Masjid
+q2,2qn,m,Masjid
+qp,3i6,m,Mubarak Masjid
+u5,38j,m,salafi masjid
+o5,48h,m,Cherkala Badar Town Masjid
+2lz,5vb,m,Badar Masjid
+24v,5l4,u,Noorul Huda Madrasa -korikarmoola (edneer)
+39q,56g,m,Fathima Juma Masjid Amoos nagar
+2kx,5hf,m,Ethirthod Jumma Masjid
+3gn,5fi,m,Nellikatta Juma Masjid
+4yu,5pr,m,Thayal Nekraje Juma Masjid
+4ak,5ba,m,Charladka Juma Masjid
+5qd,5mp,m,Beejanthadka Juma Masjid
+7ad,79o,m,Vidyagiri Badar Juma Masjid
+8tn,65n,m,Pallathaduka Masjid
+9yg,7er,m,Badriya Juma Masjid
+6b6,czk,m,Masjid
+60w,cty,m,Juma masjid
+ais,7n7,m,Thaha Juma Masjid , Madeena Nagar, Amekkala
+ad4,7tm,m,Noor Masjid , Idyadka , Perla
+uz,1ke,m,Umar Juma Masjid Chalakunnu
+15f,43h,m,Rifahiya Masjid
+ywt,1pk,m,Muhiyudeen Jumma Masjid Arala
+su8,swl,m,Jumma Masjid Pattur
+r0k,voy,m,Rifhayiyya Sunni Juma Masjid
+pa7,gl6,m,Badriya Juma Masjid Samsul Ulema Nagara Karvel
+ojy,k5d,m,Qilriyya Masjid Kollejal
+nx1,mw8,m,Gandibagilu Kuthbiya Juma Masjid
+j7o,12iu,m,Masjid Al Moula Mardala
+ivm,lyz,m,Juma Masjid
+ca0,scj,m,Masjid Aboobakkar Siddiq
+bqr,l10,m,Badriya Juma Masjid
+9m9,hpw,m,Badriya Juma Masjid Kukkaje
+12av,of6,m,Muhiyuddeen Juma Masjid
+jjz,1sb,m,Thwaha Masjid Kabbinamoole
+379,74k,u,PAIKAM MANAVATTI MAKHAM ,PAIKA
+ok,488,m,Thekkil Juma Masjid
+2sh,1w3,m,
+37z,79d,m,Paika Juma Masjid
+33n,5iu,m,ethirthod mosque
+6si,5p9,m,badiadka mosque
+2l1,5hg,m,Ethirthod jumma masjid
+33n,5it,m,
+3gs,5fe,m,
+s1,5nq,m,Juma Masjid
+44x,78o,m,Farook Juma Masjid
+44c,78l,u,Quwathul islam Madrasa
+92s,ry,u,Farooq Majid
+9q3,pm,m,Puthige juma masjid
+h5t,1g,m,Rifayiya Juma Masjid
+dm,gim,m,Parakkunnu Masjid
+2la,fz9,m,Pandy Masjid
+40c,fhl,u,
+8x0,1ot,m,Ponnangala Mosque
+m5l,bxd,u,
+q9,4dt,m,Cherkala Mohammadiya Juma Masjid
+b7j,8i6,m,Town Juma Masjid
+bmh,8pw,m,Marthya Juma Masjid
+dei,8yk,m,Badariyya Juma Masjid Adkasthala
+y2,3q3,m,Podipallam Juma Masjid
+1ao,3s0,m,Juma Masjid
+mv,7hc,m,Bovikanam Jumma Masjid
+e3,6v4,m,Jumma Masjid
+tm,2wy,m,Jumma Masjid
+im,37s,m,Jumma Masjid
+1w,3am,m,Menamgod Jumma Masjid
+6tu,8k3,m,
+2o9,2d5,u,BADAR JUMA MASJID

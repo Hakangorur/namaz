@@ -1,0 +1,40 @@
+w61,gop,u,Deutsch-Arabischet Kulturverein Horrem
+wb1,zpq,m,Veysel-Karani-Moschee
+s0u,wyf,m,Ayasofya-Moschee
+xxm,12km,m,Kuba Camii Moschee
+xco,12am,m,Taqiyyu'd-Din al-Hilali Moschee
+10w1,xfq,m,Weidenpesch Mescidi (Moschee)
+xij,10hf,m,Moschee Deutz
+ya6,388,u,
+cdj,mkd,m,Islamischer Bildungsverein und As-Salâm-Moschee Euskirchen
+btm,nf1,u,Deutsch-Arabischer Verein Euskirchen e. V.
+s0r,wow,u,Afghanischer Kulturverein Köln Meschenich e.V.
+xx5,ebx,m,Ehl-i Beyt Moschee
+vmx,nh3,m,Türkisch-Islamische Gemeinde zu Frechen e.V.
+zob,yzb,m,Neue Nippeser Moschee
+ye5,x1q,m,DITIB-Zentralmoschee
+yqy,vsc,m,Bosnische Moschee
+ywf,v06,m,VIKZ-Zentralmoschee
+1050,yzs,m,Fatih-Moschee
+wgp,y1e,m,Abubakr Moschee
+wny,z48,m,Hoca Ahmet Yesevi Moschee
+xl7,f5q,m,Bergheimer Moschee
+zed,7s2,m,Al-Fath Moschee
+xtn,5g3,m,Mimar Sinan Moschee
+npi,3l,m,Hicret Moschee
+sxp,eug,m,Mevlana Moschee
+1110,yif,u,ATIB Weidenpesch Zentralmoschee
+z3n,ui5,u,Kurdistan Islam Zentrum e.V.
+stf,s3s,m,Hürther Moschee
+1038,yf7,u,IGMG Regionalverband Köln e.V.
+rt2,wuj,m,El-Aksa Moschee
+shn,ewh,m,Emir Sultan Moschee
+z8b,vpc,m,Aliyyül-Murteza-Moschee
+10mk,zx7,m,Bait-un-Nasr Moschee||Baitun Nasr Mosque
+10jh,uhd,u,Sufi-Zentrum Divan e.V. (Tekke)
+uxt,e48,u,DITIB Türkisch Islamische Gemeinde zu Sindorf e.V.
+1rl,4bx,u,Sufi-Zentrum Osmanische Herberge
+cc5,lp8,m,Türkisch-Islamische Gemeinde zu Euskirchen
+pqm,wgk,m,Islamisches Gemeindezentrum Brühl e.V. (Brühler Moschee)
+ps9,wg5,u,Islamisches Gemeindezentrum Brühl e.V.
+pgs,zxj,m,Mimar Sinan Moschee

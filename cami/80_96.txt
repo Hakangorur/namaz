@@ -1,0 +1,23 @@
+kzt,qqq,u,Ərşəli kənd Məscidi
+nj5,jba,u,Məscid
+pku,c13,u,Kəhkəşan Məscidi
+p6f,m5n,u,Adəm Məscidi
+jj9,w40,u,Sığırlı Məscidi
+z0w,d6m,u,Havvaxanım Məscidi
+11z8,jqj,u,Yurd Məscidi 13-cü əsr
+125g,mwn,u,Mülkabad Məscidi
+11v8,cnk,u,Cümə Məscidi
+11a0,a9f,u,Kərpicli Məscid
+z12,le5,u,Allahabad Məscidi
+xnd,kb9,u,İmam Həsən Məscidi
+tsg,azr,u,Zühur Məscidi
+pyl,bdx,u,Ağa İmam Rza Məscidi
+rux,qlh,u,Əhli-Beyt Məscidi
+qeo,t5p,u,Cənnətməkan Məscidi
+oj1,oxb,u,Hacı Zeynalabidin Məscidi
+v7d,xzw,u,Qızıl Məscid \ Kəndoba
+v52,yw3,u,Məhəmməd Məscidi
+rnr,w92,u,Şirvanabad Məscidi
+sg2,yd7,u,İstiqlal Məscid
+shs,10gr,u,İmam Zaman Ağa Məscidi
+11xu,xzf,u,Kiçikminarəli Məscid

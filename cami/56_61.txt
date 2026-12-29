@@ -1,0 +1,29 @@
+6a7,nrk,u,
+70b,og0,u,
+6gu,k4x,m,مسجد الجمعية الشرعية||Legal Assembly Mosque
+7ey,k7a,m,مسجد الفولى||Al-Fouly Mosque
+79p,kbf,m,مسجد اللمطى||Al-Lamty Mosque
+6zi,kd5,m,مسجد الوداع||Al-Wadaa Mosque
+6yp,kbn,m,مسجد المصرى||Al-Masry Mosque
+7uj,jog,u,الشبان المسلمين||Al-Shabab Al-Muslimeen Moesque
+8il,j97,u,
+8ey,j7r,u,
+6ky,kda,m,Al Rahman|مسجد الرحمن
+7f2,nxg,m,Masjid Riyad Aljannah مسجد رياض الجنة
+741,npr,m,Masjid Alwahd Alahd
+9jy,hp7,u,
+72e,n1p,u,
+oy3,ba9,m,مسجد الشيخ عوده العرادي البلوي||Masjed Sheikh Awdah Al-Arady Al-Belawy
+6zd,n81,m,Mohamed Al-Taweel Mosque
+8ct,ixi,m,The college mosque|مسجد الكلية
+2h,q0u,m,مسجد محفوظ اسلام
+nvy,g0f,m,جامع الخضري
+96g,krq,m,الجامع الكبير
+ci4,kqj,m,مسجد المصليه
+cc1,k5b,m,المسجد الغربي
+9qt,j3y,m,DAMRIS OLD MOSQUE
+8t5,j2p,m,Salah Al-Din Mosque|مسجد صلاح الدين
+t1p,lyn,u,
+9dg,i6t,m,مسجد الجامعة
+10ii,hje,m,المسجد البحري
+10cm,hhd,m,المسجد القبلي

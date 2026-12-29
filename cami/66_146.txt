@@ -1,0 +1,60 @@
+tpq,1ar,m,Gandian Masjid
+8uo,ch8,u,
+11tv,7kp,m,Hub Commercial Masjid
+12fi,70c,m,Lakeview Masjid
+11wp,87v,u,
+11k5,610,m,Jamia Masjid D-Block
+11j8,5jp,u,Imam Bargah Sector I
+12i2,7yd,u,
+11fr,7e4,u,Janazagah
+kn8,5nc,u,
+muc,6i1,u,
+qcp,10zc,u,
+jpz,nhs,m,Markzi Jamia Masjid Fizan-e-Madina
+js2,nti,m,Jamia Masjid Molvi Mohd. Ismahail
+y1d,hkv,u,
+md7,l44,m,Jamia Masjid Noor
+f0p,11w2,u,Darbar Sultan Shahab-ud-Din Muhammad Ghori
+g1k,8u3,u,
+mj2,ygx,m,Muhammadi Masjid
+5y4,2fu,m,Jamia Masjid Kalas
+kyk,c5h,u,
+117t,700,m,Sector E Masjid
+zio,wdv,m,مسجد بھلاکھر
+12fn,ey8,m,Rawat Killa Masjid
+qbk,w60,m,Masjid Noor Muhammad
+8nh,wdb,m,Village Mosque
+12hk,b4n,m,DHA 3 - Sector A Mosque (under construction)
+10q7,qhy,m,Bilal Masjid
+10nn,qkr,m,Masjid Nai Abadi
+10d0,qhg,m,Jamia Masjid Pindori
+10fk,q63,m,Talha Masjid
+8th,f5y,u,
+11n6,7n2,m,Masjid Talha
+11gt,987,m,Jamia Masjid Sector P
+11h8,8l3,m,Masjid Sector G
+10mc,eqm,m,Jamia Masjid Grid Station
+10k2,eq6,u,
+12gi,f69,m,Jamia Masjid Noor Ul Huda||NLC Masjid
+kr,93t,m,JinazaGah
+r08,kbg,m,جامع مسجد|مسجد جامع|Jamia Masjid
+qwt,jhl,m,جامع مسجد|مسجد جامع|Jamia Masjid
+rdj,hu9,m,جامع مسجد|مسجد جامع|Jamia Masjid
+sgv,if1,m,جامع مسجد|مسجد جامع|Jamia Masjid
+ziy,kan,m,Moti Masjid
+qjj,ixf,u,
+f0f,11wm,u,Darbar Shahab-ud-Din Ghori
+fr0,89z,m,Masjid Hanfia
+x39,hks,m,Masjid Lateefabad
+fny,63k,u,
+g78,87x,u,Eid Gah Jatli
+fai,851,u,Masjad Akbar
+12jl,8cx,m,Jamia Masjid Bilal Habshi
+11q0,74o,m,Usman Block Mosque
+12f1,7ji,m,Jamia Masjid Abubakar block
+q9w,128t,m,Jamia Masjid Anwar e Madina
+o5f,11nx,u,
+gh6,lql,m,
+11kk,7z0,m,Jamia Masjid Umer
+osy,tdp,m,جامع مسجد||Jamia Masjid
+p0n,sm2,m,

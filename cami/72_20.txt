@@ -1,0 +1,50 @@
+60o,bac,m,جامع التوبة بالقفي
+5vq,aw4,m,جامع الرحمة بالقفي
+ag0,97r,m,Mosquée Zouagha
+g8s,80y,m,جامع أبو بكر الصديق بالعبادلية
+grm,9yy,u,
+vrz,ah1,m,جامع الغفران||Mosque
+b99,j0s,m,Mosquée Ain Garci||Mosque
+v71,b32,m,جامع التوبة||Mosque
+863,3jv,m,جامع الحمد||Mosque
+z84,20j,m,جامع النور سمنجة||Mosque
+l6y,1lf,u,
+2kv,exs,m,جامع التوبة بدار الجمعية||Mosque
+e0y,g90,m,جامع الحميرة||Mosque
+hjk,d8f,m,Mosquée Souaf||Mosque
+q4b,yq9,m,جامع الرحمة بسيدي سعيد||Mosque
+85q,olq,m,Mosquée Khaled Ibn El Walid||Mosque
+2l1,ug6,m,Mosquée Essouayah||Mosque
+4a2,hkx,m,Mosquée Sidi Saidane||Mosque
+5i1,hct,m,Mosquée Ouled Bellil||Mosque
+6eo,iyw,u,
+62b,jol,m,Mosquée Grimit Ouest||Mosque
+jon,urq,m,Mosquée Sidi Khalifa||Mosque
+3m1,mk3,m,جامع التوبة بالغويلات||Mosque
+3tx,kh8,m,Mosquée Ouled Tlil||Mosque
+572,jzc,m,Mosquée Ouled Mhammed||Mosque
+lt9,10mw,u,
+r9k,gcq,m,جامع الهدى||Mosque
+o8c,g9w,m,
+pu0,6t0,u,
+a4w,smy,u,
+mqd,yys,m,El Ghofran Mosque
+qgt,fj0,m,Mosquée El Hammam||Mosque
+q90,j8l,m,جامع السلام||Mosque
+q4s,jes,m,مسجد السلام
+urk,bpo,m,Mosquée||Mosque
+24x,12kl,m,جامع الحمد||Mosque
+n6h,kms,m,جامع الرضوان||Mosque
+q2m,q0a,m,جامع الرحمة||Mosque
+kqa,k82,m,جامع النور||Mosque
+kwv,p97,m,جامع الفتح||Mosque
+a7x,tay,m,Mosquée Enfidha||Mosque
+kzx,p53,m,مسجد الغفران
+od8,cwq,m,جامع الخليل||Mosque
+put,bpi,m,جامع الهداية||Mosque
+o3t,85a,m,جامع الإحسان||Mosque
+n0o,afn,m,جامع التوفيق||Mosque
+aoh,n2l,m,جامع الرحمة||Mosque
+v4p,at0,u,
+qze,fdy,u,zaouia
+qyr,fec,u,zaouia

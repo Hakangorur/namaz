@@ -1,0 +1,21 @@
+j8t,b4,m,مسجد مجتمع رفاهی امام رضا
+hen,zzj,m,مسجد
+jmd,zst,m,مسجد بلال
+gbs,bie,m,مسجد جامع
+10nk,zfy,m,مسجد صاحب زمان
+h7l,111f,m,مسجد فاطمه زهرا
+e1a,pgs,m,مسجد جامع روستای میرآباد
+dyr,pk8,u,زینبیه روستای میرآباد
+dz2,pp3,m,||Sahib Al-zaman Mosque
+i24,zjn,m,مسجد حاجی جلال||Haji Jalal Mosque
+k37,zv2,m,مسجد امام علی (ع)
+dz5,plt,u,تکیه حسینی شهید اسماعیلی روستای میرآباد
+k9g,z2y,m,مسجد چهارده معصوم||Chahardah Ma'sum Mosque
+k2r,m9r,u,گلزار شهدا
+jpd,m57,u,حسینیه علی اصغری
+jvy,m9g,u,حسینیه ابوالفضلی
+iyc,10w2,m,مسجد و حسنیه حضرت ولی عصر(عج)
+i9x,10ir,u,تکیه (حسینه) حیدری
+i7r,10o5,m,مسجد
+hwb,10jr,m,مسجد مسلم بن عقیل
+hwx,zoh,m,مسجد جامع کاشمر||Jameh Mosque of Kashmar

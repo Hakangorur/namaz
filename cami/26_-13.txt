@@ -1,0 +1,84 @@
+w0j,dsy,m,Mosquée du rompoint de Sebougou
+tm1,h7j,m,Mosquée
+tpg,gz2,m,Mosquée de Zogofina
+x0t,h9w,u,
+xaa,k20,u,Alkoudous Cherif
+x01,jog,u,
+xo5,jjy,u,
+xww,k1r,u,
+x9u,lpi,u,
+xky,jvj,m,Mosquée de Fouty
+uqp,gxq,m,Mosqué
+uui,h5d,m,Mosqué
+v35,h2l,m,Mosqué
+y49,kzg,m,Mosquée
+w3l,g3m,u,ATT Bougou
+ddx,imj,u,
+dzi,orv,m,Mosquée de Tesserla
+xto,mba,u,
+v5t,eun,u,
+wf3,i4v,u,
+34,8lt,u,
+wws,fi6,u,
+y7m,hcu,m,Mosquée
+xdm,icg,m,Mosquée Gneleni
+wqd,l5u,m,Mosquée de Pelengana Sud
+117f,ny7,m,Mosquée
+6eu,mu1,m,Mosquée
+upz,bgn,u,
+yhc,hv6,m,Mosquée Sininyesigi
+wpo,gcj,m,Alimamy Guidio
+whb,fme,u,
+xat,g0a,u,
+sdu,rdr,m,
+x1y,hs3,u,
+l6n,4mr,m,Mosquée Siribougou||Siribougou Mosque
+yf6,jkn,m,Mosquée Magni
+wjk,foa,u,
+qv8,8vo,u,
+xe3,iyj,u,
+1282,pda,u,
+y3o,jol,m,LA GRANDE MOSQUEE DE SEGOU
+w7o,kz0,m,Mosquée de Were
+yew,in9,u,
+vxc,e62,u,
+x5d,opy,u,
+u75,p95,u,
+sub,odl,u,
+t2m,r8v,u,
+scj,rew,u,
+r4q,rx3,u,
+vp4,e2z,u,
+wiu,h50,m,la Mosquée Fahrettin et Hacer Ozkul
+xny,k8i,u,
+wtt,lsg,m,Mosquée de Pelengana Dougoukoro
+who,lji,u,
+w5h,lom,u,
+wds,lzq,m,Mosquée d'Ibrahima Nite
+w6w,em2,u,
+whn,f5o,m,Mosquée de Thiame
+w8v,enb,u,
+xoo,ht4,m,Mosquée zawiya
+vl2,egi,u,
+vhh,dmz,u,
+vqx,don,u,
+x8d,li1,u,
+xnz,i70,u,
+x9q,jri,m,Mosquée Al-ISHAN
+ud9,bx1,u,
+x8j,li0,u,
+vro,jjx,u,
+wh0,jnr,u,
+wd8,e2k,u,
+xhe,hkk,m,mosquée
+wym,i9a,u,
+wga,jb9,m,
+tsf,ni3,u,
+pm3,xp8,u,
+y2u,jnm,m,Grande Mosquée du vendredi de Ségou
+xdg,i95,m,mosquée de Kouréissi
+y13,in1,u,
+wlf,j8o,m,
+wge,j7x,m,Mosquée de Sido Racasement
+wfx,jbq,m,
+117f,ny8,u,

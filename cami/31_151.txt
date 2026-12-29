@@ -1,0 +1,11 @@
+whp,e4i,u,
+wbd,e7l,m,Jamia Masjid
+vyr,daw,m,Khadeeja Masjid
+pdy,2zm,m,Bilal Masjid
+p2x,b89,m,Jamia Masjid
+okq,b9s,m,Masjid E Quba
+fbp,hzt,m,Madina Masjid
+eyf,i3v,m,Makka Masjid
+b5o,d6j,m,Madina Masjid
+977,lzq,m,Jamiya Masjid
+5mr,ntl,m,Jumma Masjid

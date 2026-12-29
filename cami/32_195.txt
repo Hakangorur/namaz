@@ -1,0 +1,34 @@
+11y3,9fb,u,
+12io,a8n,m,Aukkyin Mosque
+11zc,a5m,u,
+11oh,aeo,u,ဗလီ
+1287,a37,m,အိုးဘိုဗလီ(ခ)ရေကန်စွန္နီဂျာမေဗလီ||Oe Bo Mosque
+11m0,9hk,u,ဆရက်ဒ် ရှာဟူလ်ဟမီနာဂူရီဆ်ဂါဟ်
+11gr,9ko,u,ဗလီ
+11he,9ce,m,ဘင်္ဂါလီဗလီ||Bingali Mosque
+10of,9rf,m,ရုံးကြီး ဘုရားကျောင်း||Yone Gyi Mosque
+11bx,99r,u,ကျူလီယာစွန္နီဂျာမေဗလီ
+v8f,av5,u,ဂျာမေအတ်​အိစလာမီယာတ်ခွဒ္ဒါမွလ်အိုလူးမ်အရဗီ အထက်တန်းကျောင်း
+vdc,b75,m,ဒါဒါဘိုင်စွန္နီဂျာမေဗလီ||Dar Dar Bai Mosque
+ywi,a6k,u,အလ်ဟဂျ်မောင်လာနာဆူဖီရိုက်ဆူလ်တန်းအဟမဒ်ရှား
+z48,a0u,u,အစ္စလာမ့်အခြေခံဘာသာရေးစာသင်ကျောင်း
+y2s,90y,u,မူဆလင် ဗလီ
+106z,ap7,u,မြေနီကုန်းစန္နီဂျာဗလီကျောင်း
+oqc,2qi,u,
+ojv,2im,m,ဖံဖဗလီ||Hpan Hpa Mosque
+u4u,2cy,u,
+ukt,2mv,m,ပိုင်ကဒါးရှမ်းစု ဗလီ||Paing Ka Dar Shan Su Mosque
+12gh,973,m,ဗလီကြီး ဖက်တန်းရပ်||Bali Gyi Mosque
+12g3,9ew,m,ဗလီ
+11y5,9f9,m,မဒ်ရာဆာတဆွဟီဟူလ်ကုရ်အာန်
+11wf,94q,m,စုရတီစ္စန္ဒဂျာမေဗလီ||Surtee Sunni Jamae Masjid
+11ih,9cb,m,ဘဂါလိီစန္နီဂျာမေဗလီကြီး
+12b6,95x,m,မဂို​ဗလီ||Mago Mosque
+zp9,cd4,m,အနောက်စန္နီဂျာမေဗလီ||Anauk Sunni Jarmay Mosque
+11xu,a6i,m,ဗလီ
+11zs,a4z,m,စန္နီ​ဂျာမေအ်အလယ်ဗလီ
+yvh,a09,m,မိုးရီးစန္နီဂျာမေဗလီ
+yw4,9ro,m,ကွင်းထဲစွန္နီဂျာမေဗလီ ကွင်းရပ်
+11on,9a9,m,ဗလီ
+yxv,af0,m,စျေးကြိုဗလီ||Zaykyo Mosque
+z4n,9u7,u,ရှာဗန်ဒရ်ဗလီ||Maungan-Kwinyat Jarmay

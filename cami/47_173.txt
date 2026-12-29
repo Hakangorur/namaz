@@ -1,0 +1,11 @@
+gpk,tk1,m,Jama Masjid
+go2,tnn,m,Baitul Aman Masjid
+gun,tl4,u,Old Eidgah
+gmo,tms,u,Madarsa Hanfih Tajwid ul Quran
+gj6,tli,u,New Eidgah
+gqy,tm8,u,Imam Bada
+ggn,twn,m,Gousia Masjid
+gg5,u1g,m,Gharib Nawaz masjid
+e9d,10na,m,Choti Masjid
+ebi,10hb,m,Jama Masjid
+eb2,10hb,m,Badi Masjid

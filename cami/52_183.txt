@@ -1,0 +1,14 @@
+bgw,dad,m,Sundarbari Mosque
+dxo,j70,m,Paltan Masjid
+dn9,jmn,m,Ulubari Mosque
+dxz,jzz,m,islampur masjid and madrassa
+e01,k1v,u,Islampur majid,guwahati club
+e26,ikp,m,Masjid Lane
+di5,k1r,u,MASJID E SHAYKH
+ax2,m39,m,Rajdhani Masjid
+dt4,o6j,m,Mathghoria Masjid
+awx,m3d,m,Rajdhani Masjid
+axh,m2z,m,Rajdhani Masjid
+a71,kab,u,||Dakhingaon Eidgah
+a8x,o4j,m,Dwaranda Masjid
+awp,oow,m,Nuapara Masjid

@@ -1,0 +1,19 @@
+pm6,uuu,u,
+r64,tn3,u,
+r79,tir,u,
+r2u,toj,u,
+saz,rgx,u,
+4j2,xni,m,PSO Pump Masjid
+4zl,xsa,m,Masjid Amir Hamza
+77t,y5u,m,Bilal Masjid Deoband
+7fe,y6v,m,Madina Masjid
+7lf,ye0,m,Shah Warayo Mosque
+7kp,yh2,m,Afzal Shah Waari Masjid
+7i0,yen,m,Jamia Masjid Matiari
+7h7,yhd,m,Hafiz Noor Muhammad Masjid
+7f8,yex,m,Memon Masjid Matiari
+7b8,ym9,m,Haji Hashim Masjid
+6ow,xpy,m,Siddique Akbar Masjid
+6m5,xrh,m,جامع مسجد|مسجد جامع|Jamia Masjid
+w4,yk2,m,Masjid & Imam Bargah
+7gx,yfb,m,Qazi Masjid(Mosque)

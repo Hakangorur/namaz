@@ -1,0 +1,44 @@
+1oa,8he,m,Masjid Agung Al Faruq||Islamic Center Sangatta
+11ox,11e5,m,Masjid Ar-Rahmah
+u3i,yky,m,Mushalla Al-Firdaus
+pzo,109z,m,Mushalla Babul Khairat
+12k7,t2z,m,Masjid Al-Muhajirin
+2ez,50t,u,
+4if,6kq,s,Musollah
+w5l,116y,m,Masjid Al-Muttaqin
+yw9,yv6,u,
+8p,2np,m,Masjid Al-Furqon
+iz,2v2,m,Masjid Al-Amin
+ta,2xd,m,Masjid Ulul Albaab
+ry,34i,m,Masjid At-Taaibiin
+oc,3e6,s,Musholla Jamiul Muhtadin
+xj,3gb,m,Masjid Al-Huda
+178,365,m,Masjid Al-Khoir
+254,25q,m,Masjid Nurul Huda
+33f,26m,m,Masjid Raudhatul Jannah
+24q,2vj,m,Masjid Ulil Albab
+21c,31y,u,
+2q2,2pr,m,Masjid Abu Bakar Ash-Shiddiq
+21g,2ls,m,Masjid As-Sunnah
+1oc,8hq,m,Masjid Agung Sangatta
+14o,7sc,m,Masjid Nurul Iman Al-Qubaiyah
+wf,2kw,m,Masjid Nurul Iman
+157,2qc,m,Masjid Al-Munawwar
+1cx,2i2,m,Masjid At-Taqwa
+1sv,22v,m,Masjid Al-Ijtihad
+1xs,20q,u,
+3cl,26i,s,Musholla Ar-Rohman
+24m,1o3,m,Masjid Al-Falah
+2kp,17w,m,Masjid Al-Munawwaroh
+hn,2fu,m,Masjid Babul Jannah
+2u5,a5,u,
+11p2,11e8,u,
+11js,11by,m,Masjid
+11f8,11h5,m,Masjid Al-Ihsan
+11mn,115b,s,Langgar Al-Fidaus
+fb,2aa,m,
+1oe,8hq,u,
+37m,10w,m,
+31m,yu,m,
+188,2ua,m,Masjid Baiturrahim
+1f1,2ou,m,Masjid Al-Ikhwan

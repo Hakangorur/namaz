@@ -1,0 +1,142 @@
+ptb,sql,m,مسجد محمد محسنین
+ojh,ump,m,مسجد حضرت صاحب الزمان(عج)||Mosque of Hazrat Sahib al-Zaman
+sdz,r5p,u,
+w9c,qbw,m,مسجد حضرت مهدی
+ot9,tpe,u,
+r34,pii,u,گالری خوشنویسی استاد حسین خواجه پور
+3j,50e,m,مسجد محله مشعله زار
+usk,q3k,m,مسجد و حسینیه جوادالائمه
+23w,uxx,m,مسجد
+t78,qro,u,حسینیه
+w39,ql5,u,حسینیه سادات کسنویه
+sdw,n9m,u,حسینیه اعظم باب الحوائج حضرت موسی بن جعفر(ع) آزادشهر یزد
+rlx,ntm,m,مسجد خیرآباد
+wpq,pmy,u,حسینیه بزرگ محمود آباد
+8io,e5a,u,
+2qk,yde,u,حسینیه کاج
+3hd,xz0,m,مسجد جامع
+70j,yhr,m,مسجد امام حسین
+4br,xvh,u,
+uy0,sj6,u,بقعه سید رکن الدین||Seyed Rokn Addin Mausoleum
+uf2,t1i,m,مسجد فاطمیه||Fatemiyeh Mosque
+u1q,tdm,u,حسینیه سلسبیل
+oms,64e,u,
+s6o,onj,m,حسینیه خیرآباد||Kheyrabad Mosque
+s2n,mk5,u,
+si9,mbw,m,مسجد دوازده امام
+pg9,u7n,u,
+nbj,v17,m,مسجد امام حسین
+qtn,shc,m,مسجد حضرت رقیه||Hazrat Roghayeh mosque
+ulg,qo0,m,
+pr0,o8o,u,
+v5w,se0,u,حسینیه دولت آباد||Hosseinieh dowlat abad
+uvz,qjk,m,مسجد امام حسین
+vk9,q2t,m,مسجد بلوری زاده
+w6f,pig,m,مسجد قبا
+vn6,r9u,m,مسجد امام حسین||Imam Hossein Mosque
+vzt,qqe,m,حسینیه بزرگ کسنویه
+11xb,hux,u,حسینیه بزرگ زارچ
+11uz,hqc,m,مسجد جامع زارچ
+11zp,hst,m,مسجد صاحب الزمان
+11sh,hvs,m,مسجد دارالشفا
+11uy,hz1,m,مسجد امیرالمومنین
+129q,h4w,m,مسجد امام حسن مجتبی
+11hb,hgo,m,مسجد امام حسین
+12j1,hei,m,مسجد فاطمه الزهرا
+10yn,kpj,u,
+yku,k5g,u,زیارت گاه شیخ محمد سلطان
+tj2,sia,m,مسجد فاطمیه||Fatemiyeh Mosque
+s7u,o0c,m,مسجد قمر بنی هاشم
+bbr,c8b,u,حسینیه ابوالفضل آشنایی
+b2g,cl9,m,مسجد کشمون
+u0z,s7y,m,مسجد برخوردار||Barkhordar Mosque
+tjt,rx6,m,مسجد رسولیان||Rasuliyan
+uwe,rxo,m,مسجد شاه طهماسب||Shah Tahmasb Mosque
+pg5,snx,m,مسجد جواد الائمه||Javad Al Aeme Mosqe
+nqd,scl,m,مسجد امام هادی||Emam Hadi Mosque
+qws,pgi,u,
+r6e,pxd,m,مسجد ابوذر||Abozar Mosque
+6aj,wj6,u,حسینیه باغ بهار||Baghe - Bahar Hosseinieh
+unh,sdc,m,مسجد فُرط
+ush,rkc,u,حسینیه بزرگ چهار منار
+v2x,sfw,m,مسجد کرباسی
+v50,sjg,m,مسجد علاقه بند
+66h,10hi,m,مسجد باب الحوایج مهریز
+6ta,vpw,m,مسجد علی ابن ابی طالب
+uld,s2e,m,مسجد ملااسماییل - نماز جمعه
+u6d,s83,u,
+u6w,ss8,u,حسینیه کربلائیهای یزد||Hosseiniye Karbala'eeha Yazd
+6pt,xii,m,مسجد النبی
+3d0,xkf,m,مسجد امام سجاد
+u54,ufq,m,مسجد مصطفی خمینی
+s7j,v3m,m,مسجد حضرت ابوالفضل ع
+r3k,upb,m,مسجد المهدی||Al Mahdi Mosque
+rgo,uja,m,مسجد امام کاظم (ع)||Emam Hasan mojtaba Mosque
+tb7,t62,m,مسجد مکتب امام||Maktab Emam Mosque
+k13,gzy,m,مسجد قدس
+i48,dk5,m,مسجد ابوالفضل||Abolfazl Mosque
+ip8,fbu,m,مسجد جامع شاه ولی
+uj2,u1g,m,مسجد حضرت حجت عج
+102y,l7o,m,مسجد الرسول
+7e0,x94,m,مسجد امام رضا
+tdd,ulq,m,مسجد امام سجاد||Imam Sajjad Mosque
+vei,rch,m,مسجد سجادیه
+o0j,5iu,u,
+6xj,91i,m,مسجد شیخ صدوقی
+htm,8ci,u,
+htp,807,u,قدمگاه امام رضا
+t08,p7u,u,
+90a,zwg,u,
+12fz,fyn,u,مهدیه
+uvr,sh0,u,مدرسه اسلامی امام خمینی||Imam Khomeini Islamic School
+ugo,jfr,m,مسجد النبی
+12jj,fzg,m,مسجد الرضا
+11ip,ez2,m,مسجد
+114r,jdi,u,حسینیه اعظم
+ygq,kk9,m,مسجد صاحب الزمان
+kgt,hpk,u,
+ukc,sdw,m,مسجد بیاق خان بازار
+uz4,sfq,m,مسجد جامع یزد||Jameh Mosque
+uh1,pgy,u,
+vj0,pmv,m,مسجد یزدباف
+ujj,s0p,m,مسجد ملّا اسماعیل||Mola Esmail Mosque
+pgb,tm5,m,مسجد شهید ساداتی||Shahid Sadati mosque
+upb,snb,m,مسجد حظیره||Hazireh Mosque
+ue4,su9,u,حسینه گازرگاه||Gazorgah
+u2k,plu,m,مسجد الرسول
+qhb,jgb,u,B۱۷||B17
+q0e,k61,u,B۲||B2
+qh8,q96,m,مسجد دانشگاه علوم پزشکی
+ptb,rku,m,مسجد دانشگاه یزد
+p7j,s8y,m,مسجد ولایت
+q8a,r37,u,
+u1a,qlb,u,
+uup,tjq,u,
+wni,plz,u,
+v13,tm4,u,
+uph,ppx,m,مسجد خمینی
+psp,sai,m,مسجد امام حسن عسکری||Imam Hassan Askari Mosque
+qzo,rgh,m,مسجد ابوالفضل ع||Abolfazl Mosque
+qdl,rmg,m,مسجد امام صادق ع||Imam Sadegh mosque
+o52,ujx,m,مسجد امام حسین (ع)||Imam Hossein Mosque
+olb,v04,m,مسجد جامع رحمت اباد||Rahmatabad central Mosque
+pa5,xdx,u,سلطان
+udh,sfx,m,مسجد امیر چخماق||Amir Chakhmaq Mosque
+uh5,sbb,u,مصلی یزد
+und,otb,m,مسجد امام سجاد -علقمه
+uhe,s0t,u,حسینیه کوی میرقطب
+uy2,sj8,m,
+qqa,tce,m,مسجد الرضا||Al-Reza mosque
+oms,s2b,m,مسجد
+tp6,qq8,m,مسجد صاحب الامر||Saheb Al-Amr Mosque
+qm7,p19,m,مسجد و مجتمع فرهمگی مذهبی امام علی
+utg,v9j,m,حسینیه شهدا حسن آبادمشیر
+uvs,v6q,m,مسجد امام حسین
+uoi,uu2,m,مسجد مهدی
+uf6,va4,m,مدرسه
+uly,v0c,m,مسجد امیرالمومنین
+3sd,iqe,m,مسجد جامع گل افشان||Golafshan mosque
+4me,wiv,m,مسجد دانشگاه
+ruq,kiw,u,
+in1,cx1,u,
+in2,cwq,m,

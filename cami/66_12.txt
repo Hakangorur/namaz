@@ -1,0 +1,46 @@
+89b,31x,u,
+1r0,1oe,u,
+1bk,1hz,u,
+br,vv,u,الزاوية التجانية تماسين
+7vm,50s,u,
+9va,rb6,u,
+bpo,wl9,m,Mosquée Ibrahim Al Khalil|مسجد سيدنا ابراهيم الخليل حي بوسبسي|Mosq Ibrahim Al Khalil
+8f9,5r7,m,مسجد بن باديس سيدي بوعزيز
+9zi,6hq,m,مسجد سيدي الأخضر
+a0g,6fb,m,مسجد سيدي عبيد
+a0u,6it,m,مسجد سيدي العابد
+7sk,3o5,m,مسجد إبراهيم الخليل _ حي الرمال
+6ph,3ln,m,
+6rh,v72,m,Mosquée Salah Eddine Al Ayoubi|مسجد صلاح الدين الأيوبي
+6qx,uis,m,Mosquée Sidi Mohamed Essayeh|مسجد سيدي محمد السايح
+6h9,3y6,u,
+etk,qco,u,
+7ge,591,m,مسجد الإمام علي(طالب تونسي)
+8el,4cw,m,مسجد النور
+7n5,5c1,m,مسجد الإمام علي
+7rp,5as,m,مسجد سيدي مبارك الشيخ
+7xd,vsb,u,
+88u,57a,m,المسجد العتيق لتقرت
+maq,79w,m,Mosquée Othman Ibn Affan|مسجد عثمان بن عفان
+wf,1ke,u,
+9eq,64q,u,
+fu3,7w7,u,
+eq2,791,u,
+f5n,7mx,u,
+ajg,6b9,m,مسجد الإمام مالك
+9qg,6dh,u,
+8j1,6gk,u,
+706,4yy,u,
+713,4dk,u,
+64s,3yd,m,
+7mw,4lc,m,
+85l,4tm,m,Mosquée Ahmed Djari|مسجد احمد جاري
+77n,51f,u,
+6ab,v0k,m,Mosquée Abou Bakr Essedik
+8r6,4xw,m,مسجد احمد مقنين||Ahmed Meknin Mosque
+89b,5cn,m,مسجد الطالب بابا ساسي
+ak5,6jc,m,مسجد الكوثر
+a7t,6il,m,مسجد سيدي النبي
+9qy,5xs,m,مسجد الإمام علي
+etj,qcp,m,
+109,jn,m,Mosquée Othman bin Affan

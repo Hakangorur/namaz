@@ -1,0 +1,22 @@
+cng,20k,m,Bosnisches Kulturzentrum Sahwa Wels - مسجد
+c96,1m1,u,Dzemat AID Wels
+c9f,166,m,Yunus Emre Camii - Moschee - مسجد
+mzj,msa,m,ATF Avrasya Camii - Moschee - مسجد
+mue,mun,m,ATIB Linz Camii - Moschee - مسجد
+lmm,lq5,m,Geylani Hizmet Vakfı Camii - Moschee - مسجد
+la4,o2x,m,Afrikanische Moschee - مسجد
+kkx,og5,u,Albanischer Kulturverein Bujaria
+kiy,oh2,m,Selimiye Camii - Moschee - مسجد
+jl3,nsf,m,Afghanische Moschee
+iw5,pep,m,Al-Huda Moschee -مسجد الهدى
+mjh,n6v,m,مسجد وجمعية السلام Alsalam Kulturverein
+me5,nrd,m,Xhamia Bashkimi - Moschee Bashkimi
+mdc,nsc,m,Linz Merkez Camii - - Moschee (Mosque, مسجد)
+jqj,lee,u,Dzemat-Linz
+cpo,3o3,m,ALIF Wels Blaue Moschee - Moschee - مسجد
+gua,ihb,m,Mevlana Camii - Moschee - مسجد
+ejr,2e1,u,Bosnisch-österreichisches Kulturzentrum Dzemat Wels
+h72,jcb,m,Yeni Camii - Moschee - مسجد
+gpn,z2t,u,ATIB Enns
+l9m,o0p,m,Moschee NUR
+d60,21p,u,Verein Albanischer Muslime in Wels Mesxhid el Resul

@@ -1,0 +1,20 @@
+nqi,gkf,m,Hazrat-e- Hosein
+nnn,han,m,Masjed Jame
+nnm,hsd,u,Abobakr Sedigh
+nb4,h1j,u,Fateme zahra
+nwi,gi9,u,Noor
+nsb,gs2,u,zeynolabedin
+npy,hua,u,Osman zennoreyn
+ncm,hik,u,balal
+o6s,hk7,u,eidghah
+w7m,42t,u,تیل
+ykz,jyd,u,عیدگاه آواز
+yet,k8r,m,مسجد جامع آواز
+w00,24z,m,مسجد جامع حضرت ابوبکر صدیق (رض)
+w65,3ta,m,مسجد قبا
+w6a,3tw,m,سالن غذاخوری
+w8s,3ml,m,مسجد جامع تاغان
+z05,jrd,m,مسجد خلفای راشدین (رض)||Rashidin Caliphs Mosque
+yq3,k2i,m,مسجد حضرت محمد رسول الله
+yew,k1m,m,مسجد سیدالشهدا (رض)
+nkw,gt9,m,Ali ebn Abitateb

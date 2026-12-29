@@ -1,0 +1,138 @@
+x7g,po5,m,Grande Mosquée de Villeneuve-La-Garenne
+ynn,tq4,m,Grande Mosquée de Stains
+ykl,t14,s,Salle de prière
+huk,nf4,m,Mosquée Hal Houda
+rqr,yfe,u,Association de la communauté musulmane de Montreuil
+rip,wmc,m,Mosquée El-Forqane
+bjw,vql,m,Mosquée de la Miséricorde
+ute,r63,m,Mosque - Sociocultural Institute of Muslims|مسجد - المعهد الاجتماعي والثقافي للمسلمين
+vxf,tyy,m,Mosquée Al Ansar
+5qe,fof,u,
+va3,tgu,m,Masjîd de la Fraternité
+sdw,vaf,u,Anwaar e Madina
+xxy,2a6,m,Mosquée de l'Union des Musulmans de Carrières
+svx,rhk,u,Association Culturelle Islamique Kurdes
+vov,tru,m,Mosquée Jamé Bangladesh
+i65,ypg,u,
+x4v,v5v,u,Union des Organisations Islamiques de France
+twq,rtt,u,Abdoulmajid
+tw8,sjc,m,Mosquée A Daawa
+nqh,muq,s,Salle de prière de Châtillon
+l0c,veq,m,Mosquée de Choisy-le-Roi
+th0,11jv,m,Mosquée de Rosny-sous-Bois
+uh3,n3j,m,Mosquée des Abeilles
+pbk,t1q,m,Masjid Alrahmen
+rqm,tbz,u,Association Islamique en France
+ynj,vv5,m,Mosquée Sidna Nuh
+kb6,pg6,m,Mosquée de Fresnes
+ro2,wuu,m,Mosquée El-Islah|مسجد الإصلاح
+m1r,3c7,u,
+u7z,xgq,m,Mosquée Niya
+o2n,f0w,m,Mosquée de Chaville
+sz3,hk3,m,Mosquée Salam|مسجد السلام
+o4a,o5v,m,Association mosquée de Montrouge
+tvn,rbk,u,Khalid Ibn Walid
+12af,bnz,m,Salle de Prière (mosquée)
+tz0,rho,s,Salle de Prière
+fjv,tuc,s,Salle de prière ABPE
+w7y,nhf,u,Safa
+t1q,yc2,m,Mosquée de l'Association pour la Fraternité et la Tolérance
+stk,rde,m,Mosquée 'Ali Ibn Al Khattab
+qnj,lt7,m,Mosquée de Paris 15ème
+rd7,11ac,m,Mosquée de l'Association cultuelle musulmane fontenaysienne
+122q,j1a,m,Mosquée Arrahma
+slr,r7o,u,Centre Culturel Islamique
+oo7,jvc,u,
+rfl,10dh,m,Mosquée Essalam
+pfa,ibq,u,Centre Culturel et Cultuel Musulman
+zxl,4et,m,Mosquée de la Paix|مسجد السلام
+v82,fy4,m,Mosquée Émir-Abdelkader
+uy7,i54,u,Association Cultuelle des Musulmans de Courbevoie
+9q0,wjm,m,mosquée d'Évry|مسجد إفري
+q6n,tgu,m,Mosquée Nour
+97r,zoa,m,Mosquée de la Paix
+duq,cmo,m,Mosquée des Ulis
+ypa,f8v,m,Mosquée Ennour
+ypr,f69,m,Mosquée Ennour
+zzj,q21,u,
+o2q,f0u,m,
+idn,m7e,m,
+ad7,qny,m,Mosquée
+jym,12bf,m,Mosquée El Nour|مسجد النور
+ukq,55j,m,Mosquée de Saint Germain en Laye
+lxu,v7i,m,Mosquée Rahma|مسجد الرحمة
+jd5,vvu,m,Mosquée d'Orly
+fv1,vls,m,Mosquée de Vigneux sur Seine
+fve,vmf,m,
+fup,vl2,m,
+mur,ofw,m,
+mty,of0,m,Mosquée Omar Ibn Khattab à Bagneux
+bnt,u59,m,
+tg8,ik0,m,Mosquée de Puteaux
+6ek,i57,m,Mosquée d'Égly
+10bp,27q,u,
+9hj,o05,m,
+s38,f2t,m,Mosquée de Rueil Malmaison|مسجد رويل مالميزون|Mosque of Rueil Malmaison
+vfo,p45,m,
+hg4,kzp,m,Mosquée de Massy
+10ed,u5f,u,
+10u4,vpg,u,
+10gd,ucm,u,
+10ze,ung,m,Mosquée Hamza
+10ao,ugg,u,
+zyd,u48,m,Mosquée El-Irshad
+yep,so3,m,Grande Mosquée Imam Malik
+10qn,tlu,m,Mosquée
+tt5,gqb,m,Institut Ibn Badis
+shf,zlr,m,Mosquée Masjid al-Oumma
+v44,uh9,u,Ass Culturelle Fraternité De Pantin
+sks,vya,m,Mosquée de Bagnolet|مسجد باينوليه
+v25,yfh,m,Mosquée de Bobigny
+uvv,ue0,m,Mosquée du foyer
+qe7,reg,m,Grande Mosquée de Paris|المسجد الكبير بباريس|Grand Mosque of Paris
+ypu,12bp,u,
+bng,u59,m,Mosquée de Grigny
+lpo,yf1,m,Mosquée Sahaba
+dss,cvl,m,Mosquée El Andalous
+vfd,p4z,m,Grande Mosquée de Saint-Ouen Al Hashimi
+nqz,qbx,m,Mosquée d'Arcueil
+nra,qc6,m,
+xhh,pkz,u,Association d'Unification Islamique
+tov,tm8,s,Salle de Prière La Villette
+1108,idn,u,Centre Culturel Musulman
+se5,t40,m,Mosquée Omar bn El Khattab
+mqv,q6h,m,Mosquée Falah|مسجد الفلاح
+vw8,mxb,m,
+lqu,rk5,u,
+lqm,rk8,u,
+yw4,i49,m,Mosquée Al Ihsan d'Argenteuil
+wu2,ljt,m,Mosquée d'Asnières
+gb7,k3k,m,Mosquée de Palaiseau
+m1o,jdh,m,Mosquée de Clamart
+ywz,1239,m,Mosquée Masjid Assalam
+v65,uhd,u,Assoc Ligue amicale des cultures et de recherche scientifique
+mtz,arn,u,Centre socio-culturel des Musulmans de Versailles
+fpb,sh6,m,
+of2,mk4,u,
+vle,gpu,m,Mosquée Okba
+yro,u91,u,
+fe4,suc,m,|مسجد التقوى
+fp9,si5,m,
+x7j,kqt,u,
+x7y,kq9,m,
+ohd,udd,m,Mosquée An Nour
+xgq,hta,m,Mosquée Assalam
+103d,qjm,m,Mosquée de Villetaneuse
+txo,zl5,u,
+twq,rte,m,
+vii,10h8,u,
+yca,yx6,u,
+wkw,10j6,u,
+wem,wte,m,Mosquée de Drancy
+idu,m75,u,El Asr
+vrs,w0s,m,Mosquée Islah
+tcs,115e,m,Mosquée de Rosny
+ymy,ycb,m,
+z9u,vr9,m,
+wnw,i9k,m,Mosquée Dignité
+wdh,nej,m,Grande Mosquée de Gennevilliers

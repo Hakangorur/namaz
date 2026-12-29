@@ -1,0 +1,7 @@
+vca,vaf,m,Masjid Al-Ikhlas
+98j,pgy,m,Masjid Nurul Huda
+8el,ohx,m,Masjid Nurul Islam
+7l1,haz,m,Masjid An-Nur
+9iz,8td,u,
+9d6,oql,m,Masjid Besar Al-Amanah
+v5z,2rq,m,Masjid Muhajirin

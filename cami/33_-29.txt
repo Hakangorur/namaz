@@ -1,0 +1,21 @@
+5xk,fkj,m,Grande mosquee du village de Bakaw
+5yq,ftj,m,Mosquee 1 de Bakaw
+634,ff4,m,Mosquee 3 de Bakaw
+63a,fpz,m,Mosquee 2 de Bakaw
+5wl,cf3,u,
+7wd,cuq,u,
+9dm,3q2,u,
+a4e,78y,u,
+buf,6my,m,Mosquée Al-Falah|مسجد
+c0w,dqj,u,
+9w8,27c,m,Mosquée Al-Tawba|مسجد
+6j4,hh8,m,Mosquée Secondaire مسجد الثانوي|مسجد الثانوي
+6ez,htg,m,Mosquée de Cintchane مسجد سنت شان|مسجد سنت شان
+6ct,hmx,m,Mosquée de Liberté مسجد الحرية|مسجد الحرية
+6hx,his,m,La Grande Mosquée de Boghé جامع بوغي الكبير|جامع بوغي الكبير
+7kt,iu8,m,
+qs,mxu,u,
+6zh,j3q,u,
+6vl,hau,u,
+58p,h68,m,مسجد ديمت
+75u,inz,m,Mosquée de la Fraternité مسجد الإخوة المسلمين بوغي تولدي|مسجد الإخوة المسلمين بوغي تولدي

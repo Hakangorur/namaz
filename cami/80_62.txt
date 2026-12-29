@@ -1,0 +1,40 @@
+u5t,6sm,m,
+usu,cps,m,
+upb,d7f,m,
+es9,r30,m,Hacı Bey Mahallesi Camii
+enx,nnv,m,
+d58,pxs,m,Şehit Barış Akın Camii
+106i,g5z,m,Ağaçlarbaşı Camii
+sa,ei9,m,
+7vq,2ou,m,
+8bq,60j,m,
+6fr,5cf,m,
+6vk,2we,m,
+ybt,l80,m,
+lz6,10md,m,
+pih,vsu,m,
+dlj,q32,m,Akbaba Cami
+o5l,rxf,m,
+zdw,gjq,m,Asilbey Camii
+12ft,c33,m,
+jwx,ray,m,
+3cp,xeb,m,Sarıyar Mahallesi Camii
+ot8,krt,m,
+txr,7ft,m,
+e7h,r7p,m,
+er2,rxb,m,Emirtos Camii
+e8h,rx8,m,
+n9o,ig5,m,
+n45,j9l,m,
+nc2,m09,m,
+esx,ria,m,
+ech,rhq,m,Kubbeli Camii
+dm6,108e,m,
+pls,101d,m,
+10ix,fwg,m,
+11wj,fk2,m,
+z22,fwb,m,
+ztl,gcp,m,Yıldırım Beyazıt Camii
+zsh,g9b,m,Kanuni Sultan Süleyman Camii
+e9n,qxl,m,Nasuhpaşa Camii
+eiw,r3z,m,Nallıhan Merkez Yeni Camii

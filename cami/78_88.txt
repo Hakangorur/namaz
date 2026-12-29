@@ -1,0 +1,68 @@
+318,wwo,m,مسجد جامع
+mk2,10yq,m,مسجد نبی اکرم
+mhx,zim,u,
+2na,8qg,m,Yukarı Gülderen Mahalle Tekevler Camii
+dly,37v,m,Burçakalan Mahalle Tepeli Camii
+4j2,1dq,m,Yeniyaka Mahalle Camii
+er,3go,m,Yaykılıç Mahalle Camii
+481,6c0,u,Sungur Mahallecamii
+by2,8f0,m,Sarıçimen Mahalle Camii
+b5m,11y,m,Aşağı Kuyucak Mahalle Camii
+5i6,3km,m,Güngören Mahalle Camii
+jbw,2y9,m,Soğuksu Mahalle Beyda 3. Camii
+2z6,2ga,m,Alikelle Mahalle Aşağı Kümeevleri Camii
+9q2,4vl,m,Umuttepe Mahalle Camii
+bpk,276,m,Yukarı Kuyucak Mahalle Atyoran Camii
+ber,2uq,m,Yukarı Kuyucak Mahalle Camii
+4qc,9z9,m,Temirelli Mahalle Camii
+559,27l,u,Zülfobulak Mahallecamii
+fcw,2xu,u,Toprakseven Mahallecamii
+6rd,a1r,m,Üçgözeler Mahalle Camii
+yg,97e,u,Yukarı Dikme Mahallecamii
+2u8,8iy,m,Yukarı Gülderen Mahalle Camii
+e0c,4vg,m,Hangedik Mahalle Konutlar Camii
+a7h,6v9,m,Osmanlı Mahalle Camii
+dyb,2hu,m,Burçakalan Mahalle Camii
+bwh,80u,m,Sarıçimen Mahalle Dere Camii
+bzo,80m,m,Sarıçimen Mahalle Gündoğdu Camii
+jay,343,m,Soğuksu Mahalle Camii
+j2i,391,m,Soğuksu Mahalle Gülüzar Camii
+jbd,3ik,m,Soğuksu Mahalle Uzunyol Camii
+3ao,9kb,m,Aşağı Gülderen Mahalle Doğuvan Camii
+e0r,4nl,m,Hangedik Mahalle Camii
+6ii,798,m,Çubuklu Mahalle Camii
+e1h,4z,m,Demircik Mahalle Camii
+ee5,4e8,m,Hangedik Mahalle Toki Camii
+262,7yh,m,İsmailbaba Mahalle Camii
+330,9ut,m,Aşağı Gülderen Mahalle Camii
+221,bj5,m,Beydoğan Mahalle Camii
+bog,2b6,m,Başeğmez Mahalle Camii
+2cd,b9s,m,Beydoğan Mahalle 2. Camii
+7r7,ys,m,Bezirhane Mahalle Camii
+7wj,5qs,m,Çubuklu Mahalle Çoraklı Camii
+gyc,30q,m,Alakaya Mahalle Camii
+mw1,yaa,m,مسجد الزهرا
+mfr,x8h,u,فاطمه زهرا
+dtk,2lz,m,
+j84,33j,m,Soğuksu Mahalle Hüseyniler Camii
+gvz,307,m,
+w9u,r5y,m,
+1199,jb0,m,
+ft,q,m,
+2et,24z,m,Alikelle Mahallecamii
+519,22d,m,
+5i1,3p4,m,
+9kn,4qh,m,
+xh1,872,m,
+zp6,do,m,
+xur,1sc,m,
+jau,31a,m,
+v0d,tp5,m,مسجد
+mk6,ytt,u,مصلی ماکو
+me2,z7q,m,مسجد علی ابن ابی طالب (ع)
+mhw,y53,m,مسجد علی اصغر
+off,xmy,u,
+mfr,x8l,u,فاطمه زهرا
+lwc,10b1,u,
+u09,tpt,m,مسجد بازرگان
+y6g,ho4,u,

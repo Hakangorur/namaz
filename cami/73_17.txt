@@ -1,0 +1,30 @@
+vi7,uoj,m,Mosquée Hmaidia||Mosque
+kg,k7y,m,
+17k,jix,m,Mosquée El Ferdaous||Mosque
+z4l,w7m,u,
+593,rfi,m,مسجد الامام ابن عرفة
+l4c,e3h,m,جامع السوق||Mosque
+u7l,iy3,m,Mosquée Abou Bakr Essedik||Mosque
+k8g,71q,m,جامع البراء بن مالك||Mosque
+4gf,jui,m,Mosquée Bulla Regia||Mosque
+8mv,sy8,m,Mosquée El Brahmi||Mosque
+pdc,8ge,u,
+pog,7qe,u,
+p4v,7pb,u,
+z39,jp6,u,
+z6k,j1x,m,
+wei,im0,m,
+ymd,g3s,m,
+tge,4zo,m,مسجد الزمخشري||Masjid Zamakhchari
+8n8,egp,m,|مسجد
+c19,f03,m,جامع||Mosque
+lhs,eo5,m,مسجد الفاتح||Masdjid Al Fath
+8bh,109p,m,جامع بوسالم||Mosque
+z28,jr7,m,جامع الرحمة||Mosque
+ybm,moi,m,جامع الأمانة||Mosque
+ncc,dpr,m,جامع الغزالي||Mosque
+x37,sxc,u,
+vi8,uoa,u,
+x2x,ul7,u,
+8kc,zip,m,
+m3t,2kx,m,مسجد الإمام الغزالي

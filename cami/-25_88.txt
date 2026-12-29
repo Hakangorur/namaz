@@ -1,0 +1,10 @@
+png,udj,m,Mosquée Shababi Dine
+pxs,uom,m,Mosquée Lybie
+n4o,l3e,m,المسجد الكبير الجمعة سيما
+nbv,koj,m,مسجد مكيري وهاري
+n8k,l43,m,مسجد زوياني
+go4,vgb,m,Mosquée de Pomoni مسجد بوموني|مسجد بوموني
+ijr,w5f,m,مسجد لينكني
+nap,l4i,u,
+s8u,wr1,m,Mosquée du Vendredi
+pq9,ui7,m,Grande Mosquée de Mutsamudu المسجد الكبير في موتسامودو|المسجد الكبير في موتسامودو

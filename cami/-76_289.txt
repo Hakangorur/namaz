@@ -1,0 +1,30 @@
+idd,zqj,u,ICMG Brunswick
+s92,w58,m,Mosque
+mrl,10fm,m,Fawkner Mosque
+jxu,mkm,u,Panjtan Centre
+f3d,10rr,m,Bediuzzaman Said Nursi Cultural Foundation Central Mosque
+jhy,lge,m,Deer Park Mosque
+lsa,z8p,u,Muslim chapel
+hjd,nx6,m,Khalid Bin Waleed Mosque
+t7s,ymd,m,Quba Mosque
+bd9,h4t,u,
+ebh,atn,m,Hararian Organization Inc. Mosque
+g1u,b0i,u,Oromo Resource Centre
+mpr,51c,s,Al Iman College Musallah
+f62,ccl,m,Golden Wattle Masjid
+ggm,10ao,m,Albanian Mosque
+iw9,10no,u,
+mro,10fk,m,Fawkner Mosque
+p9w,101g,m,Campbellfield Mosque
+n04,zv3,m,Masjid Ar-Rahman
+iw3,10nm,m,Coburg Mosque
+qus,wgd,m,Meadow Heights Mosque
+pks,y2n,m,Broadmeadows Mosque (Cami)
+nay,zvt,u,Imam Ali Islamic Centre
+hmh,n8t,m,Sunshine Mosque
+bvi,rwa,u,Australian Islamic Centre
+k4u,1221,m,Umar bin Al-Khattab Mosque
+gdf,t9t,m,Maidstone Mosque
+mm0,119h,m,Ahlulbait Mosque
+fln,qad,m,Australia Light Foundation Mosque and Community Centre
+b76,cg9,m,Melbourne Grand Mosque

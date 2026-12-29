@@ -1,0 +1,4 @@
+s1a,1i6,m,L'ancienne mosquée|المسجد العتيق
+s0y,1h9,u,La Zaouia Tidjaniya|الزاوية التيجانية
+sj9,24x,m,Mosquée Abdallah ibn Omar|مسجد عبد الله بن عمر
+s5d,1rf,m,Mosquée Omar Ibn Elkhattab|مسجد عمر بن الخطاب

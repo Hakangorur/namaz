@@ -1,0 +1,56 @@
+3a5,126z,m,مسجد تمكرط اوصياد
+39w,127b,m,mosquée Tameguert oussiad
+jeu,2b6,u,مـدرسـة قـرآنـيـة ( المسيد )||Qur’an School
+m7l,3me,m,مسجد الأمل
+o8q,1h4,m,مسجد الوفاء - لزيب
+p4i,1ho,m,Mosque of iqama مسجد الإقامة
+s20,6r0,u,
+8x9,ycw,u,
+5lj,qzo,u,
+ud9,m3r,m,mosquée mohammed 5
+tpk,4rm,u,
+1zn,2o,u,
+ebu,m96,m,Masjid Sidi Boumezguid
+es7,ms5,m,Masjid Ighiran
+ekn,n7u,m,Masjid Bouwado
+fwk,ket,m,Masjid Bougrba
+10r2,10vz,m,mosquée baakila
+r0x,15g,m,
+mkt,3bd,m,
+thg,dlu,m,
+uxk,lz8,m,Mosque Badr Hay Bn Jdi
+uu7,lm0,m,Mosque Salam
+ulk,m1t,m,Mosque Takadoum
+j5i,2dn,m,مسجد أدوز
+je6,2bt,m,مسجد تدارت المركزي
+jc0,2i0,m,مسجد القصبات
+jad,31o,m,مسجد القبلة
+iwp,20u,m,مسجد
+ud9,m3d,m,Grande Mosquée
+dqd,t5,m,مسجد الإمام مالك
+ge9,aj9,u,
+ha5,a67,u,
+grv,a4z,m,Mosquée Anour المسجد النور|المسجد النور
+gyh,9ko,u,
+eh5,78a,u,
+i2c,aox,u,
+gze,9pw,m,Mosquée Muhammad ibn Sulayman al-Jazuli المسجد محمد إبن سليمان لجزولي|المسجد محمد إبن سليمان لجزولي
+ha0,9et,m,Mosquée Sunna مسجد السنة|مسجد السنة
+h0j,aar,m,Mosquée Al Ghoufran مسجد الغفران|مسجد الغفران
+tmd,1iq,m,مسجد الامام مالك
+tdf,15v,m,مسجد الرحمة
+tpk,4rn,m,
+nc6,2mb,m,مسجد الغفران
+mkt,3bd,u,
+qkn,xv,u,
+qjn,49,m,مسجد الصحابة
+quv,dg,m,مسجد المستقبل
+qvz,nn,m,مسجد الشهداء
+qwk,eay,u,
+nm4,254,u,
+mbw,1vx,m,مسجد بلال بن رباح
+mdg,2rc,u,
+p3q,33,m,
+r0x,15g,m,
+q4a,h37,u,
+vwl,euz,u,

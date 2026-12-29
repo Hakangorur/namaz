@@ -1,0 +1,27 @@
+ut1,4zn,u,إمام سيف||Imam Sayf
+udu,h57,u,إمام عبد الله||Imam Abd Allah
+o0o,421,u,إمام حبيب||Imam Habib
+q8v,w60,u,إمام العسكري||Imam al Askari
+sxs,hxo,u,إمام عباس الزور||Imam Abbas
+u7x,mkb,u,إمام آل بو عربيد||Imam Albu Arbid
+s0i,9ph,u,إمام حمزة لطيف||Imam Hamzat Latif
+uwm,94x,u,إمام حولي||Imam Hawli
+kr5,bkt,u,إمام معين||Imam Muin
+ns5,bzx,u,إمام سعيد بن الجاد||Imam Said Bin al Jad
+ppk,a8c,u,إمام سيد إسماعيل||Imam Sayyid Ismail
+nuq,by1,u,إمام سيد محمد||Imam Sayyid Muhammad
+ufs,f67,u,إمام العلاف|الامام العلاق|Imam al Allaq
+n8k,c1l,u,إمام الخضر||Imam al Khidr
+prn,a8p,u,إمام السيد إسماعيل||Imam as Sayyid Ismail
+zy3,5x9,u,وقف إمام زناد||Waqf Imam Zinad
+fgd,lxn,u,مرقد عون بن علي عليهما السلام
+1a9,3mx,m,جامع الصلاحية
+6h,v0j,m,جامع إبراهيم الخليل
+15q,wif,m,جامع الرحمان
+tl,x1s,m,جامع الجوادين
+s5,w9c,m,جامع ولي الله الاعظم
+v1q,33a,u,مرقد العلويه مريم عمران
+uk,vb1,m,جامع الامام المهدي(ع)|جامع الامام المهدي "ع"
+mz2,e82,u,مرقد الامام القاسم ع
+vb5,1244,u,موكب الامام القاسم
+dn,w2h,u,مقام زيد النار

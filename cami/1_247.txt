@@ -1,0 +1,37 @@
+q7u,phw,m,masjid An Nuur
+pbv,jv8,m,Masjid Domisili
+19v,zi3,m,Masjid Al Fath Ikhwan
+p8a,qj5,m,Masjid Al Fattah Bolangat
+nv7,ura,m,Masjit
+5cx,11il,m,MASJID AL-MUHAJIRIN
+5t9,11fr,m,
+5ru,11ak,m,
+51r,11qc,m,
+5ab,117p,m,
+5jn,11in,m,
+5nr,11om,m,
+55r,11n2,m,
+4hf,z4b,u,
+40t,y0k,m,
+3uq,xwf,u,
+4v0,10jo,u,
+3va,12ce,u,
+59q,11ra,u,
+4t1,11u1,u,
+5ej,11rl,u,MUSOLAH NURUL HUDA
+54w,11ws,u,
+3ql,y5y,u,
+59r,117x,u,
+2rw,12jt,u,MASJID KOSIO
+5gh,11dy,u,
+52g,11sg,u,
+4z0,11vg,u,
+5ek,11oo,u,
+50e,11ns,u,
+5c6,11hn,u,
+q7q,phx,m,Masjid An Nuur Maelang
+51f,11kd,u,
+57w,1191,u,
+52s,11ab,u,
+pbt,jv8,m,masjid
+tk3,4i8,u,

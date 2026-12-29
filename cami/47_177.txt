@@ -1,0 +1,50 @@
+juo,8ym,m,বারাকপুর জামে মসজিদ||Barakpur Jame Masjid
+8xm,rn8,u,গাড়াবাড়িয়া উত্তরপাড়া জামে মসজিদ
+8hg,rqa,m,Garabaria Jame Mosque
+ozm,rtf,u,হাটবোয়ালিয়া জামে মসজিদ
+5sg,g5m,u,কার্পাসডাঙ্গা ঈদগাহ||Karpashdanga Eidgah
+6w4,xpq,m,Sorojgonj High School Jame Mosque
+6jq,xh7,m,Madrasah Mosque
+6xc,y6n,m,Boalia Paschim Para Jame Mosque
+77w,yex,m,Boalia Majher Para Jame Mosque
+7bz,ytc,m,Boalia Purbo para Jame Mosque
+7e4,zqu,m,Mohammad Juma Math para Jame Mosque
+7i5,yk0,m,Shaheb Nagar Jame Mosque
+o7f,9nk,m,Ujalpur Uttor Para Jame Mosque
+ko8,avz,m,Meherpur Govt. College Mosque
+bkf,7jg,m,Mujibnagar Mosque
+nuk,9mx,m,Ujalpur Mollah Para Jame Mosque
+nli,9kr,m,Ujalpur Kuthipara Jame Mosque
+o3c,9yo,m,Ujalpur Baganpara Jame Mosque
+o5v,a7p,m,Ujalpur Sahajipara Jame Mosque
+zl8,kk4,m,Baitun Nur Jame Mosque
+zk5,kn3,m,Tekala Bajar Mosque
+txo,xog,u,
+jdy,dx0,m,Sheikhpara Jam-E Mosque
+jhc,e3v,m,Joarderpara Jam-E Mosque
+aqj,quo,m,Govt Collage Mosque
+b2b,rd8,m,Boro Mosque
+jhd,e3t,u,
+jdv,dwy,u,
+ayt,qw2,u,
+or7,iqy,u,
+jxu,yei,m,দারুস সালাম মসজিদ||Darus Salam Mosque
+6s6,xp8,m,Sorojgonj Jame Mosque
+6jq,xh2,u,
+6xh,y6i,u,
+77w,yet,u,
+7dj,y5i,u,Boalia Paschim Para Eidgah Maidan
+7e2,zqr,u,
+7by,yt8,u,
+7ib,yk0,u,
+kev,xyd,u,
+lb2,a7d,m,Meherpur Gor Mosque
+lhx,b23,m,
+ko7,avy,m,
+bkc,7jg,m,Mujibnagar Mosque
+ang,pdu,m,C & B Jame Masjid
+ap6,pps,m,Kedargonj Jame Masjid
+k4f,xo5,m,
+ajm,qkl,u,
+ksi,aam,m,Hotel Bazar Jame Mosque হোটেল বাজার জামে মসজিদ
+asi,r8z,u,জান্নাতুল মাওয়া মসজিদ

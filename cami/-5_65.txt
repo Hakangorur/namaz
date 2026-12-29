@@ -1,0 +1,35 @@
+1nv,uym,m,
+3lk,w0o,m,Istiqama Mosque
+35w,vv8,m,Masjid Rahma
+3a8,w6t,u,Maslim
+2hu,vof,m,Masjid Shafii
+1s5,wf7,m,Masjidul Furqaan
+1rn,wf4,m,Masjidul Furqaan
+1th,w7o,m,Taqwa Mosque
+pk,urz,u,Mas-Jidul H'idaay - Kitangiri
+ep,v8g,u,
+2y,u12,u,
+h6,110i,u,Wilayani
+kt,w38,m,Masjid Kiloleli
+1o3,uyu,m,
+1nu,uyo,m,
+1nh,uyq,m,
+1ex,tet,m,Masjid Kauthar
+3a8,w6t,m,
+36c,vuz,m,Masjid Rahma
+3lm,w0o,m,
+2kv,vw8,m,
+2hw,vog,m,
+3lj,w1t,m,
+1th,w7n,m,
+1s5,wf8,m,
+1rm,wf4,m,
+2v,vnc,m,
+p4,us8,m,Mas-jidul H'idaay - Kitangiri
+7o,v6g,m,
+e3,v8c,m,
+7n,v66,m,
+pi,usa,m,Mas-jidul H'idaay - Kitangiri
+em,v8f,m,
+pe,ury,m,Mas-jidul H'idaay - Kitangiri
+2z,u13,m,

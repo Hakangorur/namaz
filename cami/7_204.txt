@@ -1,0 +1,56 @@
+yig,sb3,s,Surau Alhadiyah
+xd1,rkd,m,Masjid Tengku Ahmad||Tengku Ahmad Mosque
+lje,11jv,u,
+6rw,f3w,s,Surau Kampung Jergoh
+el5,ci,m,Masjid Rahmat Kampung (F) Lembah Klau
+6n0,tfm,u,
+5al,tog,m,Masjid
+35p,999,m,Masjid FELDA Bukit Damar
+12eu,9do,s,Surau Kampung Sempadan
+10lx,c9g,u,
+yn0,ghf,u,
+ypk,i46,m,Masjid Kampung Som
+rob,tf5,s,Surau Kg. Sri Kool
+zgy,wp1,u,
+but,tcl,u,
+a02,tcs,u,
+vjq,yhi,u,
+zzx,ud6,u,
+10ea,t0g,u,
+105o,r2r,u,
+2j1,b4i,s,Surau
+24w,cvq,m,
+t09,f9g,s,Surau Kampung Jelai
+uar,fyw,m,Masjid Baharu Kariah Mukim Ulu Cheka
+s19,gob,m,Masjid Kampung Perlok
+hoi,n5v,s,Surau Darul Tarbiah
+h6x,pjq,m,Masjid Al-Musta'in Billah
+hen,qye,m,Masjid Ar-Rahman
+fs0,uyq,s,Surau Kampung Gunung Senyum
+xdu,tbb,m,
+xcj,tbo,m,Masjid Tengku Mahkota Abdullah
+u3,y2i,s,Surau
+u2,y22,s,Surau
+1ix,d9c,m,
+23a,x6c,s,Surau
+24z,wop,m,
+24x,wo7,m,Masjid Saidina Abu Bakar As-Siddiq
+bgr,tej,u,
+47m,u9z,m,
+o84,srd,m,
+o7t,srf,m,Masjid Kg Bukit Dinding
+dfr,t4r,s,Surau
+uav,tsy,m,
+uam,tt9,m,Masjid Talhah Ubaidillah
+vl3,tyz,s,Surau Al-Hidayah
+t2w,u4b,m,Masjid ADTEC
+250,cvv,u,
+h4v,u76,m,Masjid Gunung Senyum
+5c7,t3l,m,
+5cn,t42,m,
+81b,uhe,m,Masjid Kampung Bukit Lada
+81f,uhi,m,
+hra,xd3,m,Masjid Jengka 25
+hob,tev,m,Masjid Rumpun Makmur
+hoa,ter,m,
+4o6,u3e,s,Surau

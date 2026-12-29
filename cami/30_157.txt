@@ -1,0 +1,4 @@
+ls0,j2,m,Masjid-E-Aqsa
+lu3,tk,m,Masjid-E-Marqsa
+ls0,j2,m,Masjid-E-Aqsa
+lu3,tk,m,Masjid-E-Marqsa

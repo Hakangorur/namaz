@@ -1,0 +1,73 @@
+bb1,ijl,m,مسجد طارق بن زياد
+6hy,4dw,m,مسجد بوراوي
+cgk,n02,m,مسجد عمر بن عبدالعزيز رحمه الله
+gr7,wvw,m,مسجد الأقصى
+c1f,jg8,m,مسجد
+gff,jgj,m,مسجد باب الريان
+10v3,ant,m,مسجد زهبر بن عثمان الصُقعبي
+bm6,i1i,m,مسجد الإمام ناصر الدين الأالباني رحمه الله
+cdr,jmk,m,مسجد عمر بن الخطاب رضي الله عنه
+db8,ipy,m,مسجد عمر المختار
+cax,ie5,m,مسجد سقيفة بني ساعده
+11am,9xc,u,
+coo,j3a,m,مسجد أم القرى
+d3o,jgu,m,الجامع العتيق
+con,jwb,m,مسجد صهيب بن سنان
+db7,jmx,m,مسجد بلال بن الحارث
+c7a,wc,m,جامع السوق
+ecz,108,m,مسجد سعد بن عبادة قمينس
+cv1,ijp,m,مسجد رياض الصالحين
+dnn,jnb,m,مسجد القعقاع سلوق.
+yuj,bj4,m,مسجد ريحانتي رسول ﷺ
+cz5,k56,m,مسجد معاوية بن ابي سفيان||Suluk Municipal Council
+ejk,m5l,m,مسجد عبدالله بن مسعود رضي الله عنه
+mu2,fqv,m,مسجد جردينة
+bz6,i9m,m,مسجد المقداد ابن الأسود
+wz9,cz7,m,مسجد سعد بن معاذ
+cox,j22,s,مصلى نساء
+bfm,hnx,m,مسجد عباس بن عباده الخزرجي||مسجد عباس الخزرجي
+10gy,d0u,m,|مسجد|Mosque
+11f4,cd7,u,
+dcb,1x6,m,مسجد
+6tv,df9,m,مسجد الإمام مسلم|مسجد الامام مسلم
+bhr,iha,m,مسجد
+m5w,frk,m,مسجد عائشة رضى الله عنها
+113z,65n,u,
+skd,3s1,u,
+12i6,7z8,u,
+bvp,1ey,u,
+c7i,130,u,
+lzd,10h,u,
+vpy,7m,u,
+yau,23t,u,
+aot,22b,m,مسجد||Mosque
+ci9,1bz,m,مسجد سعد بن ابي وقاص||Mosque
+cir,217,m,مسجد لطيرش||Mosque
+ib1,u9,m,مسجد||Mosque
+wwv,qms,m,مسجد||Mosque
+11q9,p2b,m,مسجد السلام||Mosque
+zxg,4zu,u,
+jm3,nkt,m,مسجد
+c1p,kjb,m,مسجد الخلفاء الراشدون
+cou,jwa,m,
+lzb,10f,u,
+10cs,a77,u,
+127z,gfu,u,
+bs3,zf,u,
+11f4,cd7,u,
+ugg,83a,m,
+1143,65n,u,
+3x5,3bc,u,
+tl,590,u,
+6i1,4du,u,
+iaz,u5,u,
+yuf,bj3,u,
+110u,4jy,u,
+12bs,5gu,u,
+bsw,1sz,u,
+jvq,28z,u,
+zx9,2gv,u,
+uad,d6,m,|مسجد
+11zp,65t,m,مسجد أمنة بنت وهب||Amina Bint Wahib Mosque
+yhy,6xz,m,مسجد أويس بن عامر القرني||Auys Bin Amer Al-Qarni Mosque
+col,j36,m,

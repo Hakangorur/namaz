@@ -1,0 +1,171 @@
+c8s,k9d,u,
+cdw,imo,m,Mosquée de Azouza|مسجد عزوزة
+bz8,h4d,m,مسجد البدر
+c0h,iyl,u,Ath Lhamel
+c91,jbj,u,Ath Al Hadj
+kak,qc4,u,
+pv6,eqq,m,مسجد أولاد غنيم
+7j1,mzq,m,مسجد إباندثن
+5k8,w8d,m,Mosquée de Boumahni
+ho0,3jr,m,مسجد الفرقان
+h9t,4ce,m,مسجد الفتح
+gbi,xfi,m,Mosquée de Bouyadif مسجد بويديف|مسجد بويديف
+wb3,tw6,m,Mosquée Laqhaoui
+gov,g23,u,
+6k9,wus,u,El Djama3 Guighile
+ix1,uzo,m,مسجد تادمايت
+gee,mq1,u,Omar bin Khattab
+d1d,71t,m,Mosquée Hamza ibn Abd al Muttalib|مسجد حمزة بن عبد المطلب
+4q3,8sq,u,
+pcd,vhm,u,
+nal,52d,u,
+u16,mir,u,
+oif,csq,u,
+99,y1o,m,Mosquée Aourir|مسجد أورير
+hkc,zws,u,
+qdr,y9y,u,
+w14,vwt,u,
+kik,8ck,u,
+h60,9ax,m,مسجد النخلتين
+dfi,z0w,u,
+d0b,zu0,u,
+c7d,zw2,u,
+c5l,105p,u,
+ktc,z5r,u,
+44e,74h,u,
+4l8,5wk,u,
+76d,lao,m,مسجد عمر بن الخطاب
+6up,kvw,m,مسجد تيزي غنيف
+ccs,qbv,u,
+2my,e5j,m,Mosque larbi tbessi|المسجد الكبير
+2nw,eal,m,المسجد العتيق
+i1o,gbh,s,مصلى الشيخ محمد بن يحي
+gvx,d4h,m,Al Falah Mosque|مسجد الفلاح
+pzz,ye4,u,
+6nc,p9r,u,
+4ip,307,u,
+9oi,ml4,m,مسجد بلال رحمه الله
+cdt,11ed,u,
+8er,fnl,u,
+3xl,11tm,u,
+rh0,rqi,u,
+rge,ym1,u,
+tsc,ia9,u,
+ugd,oo1,u,
+hsn,hjc,u,
+3ch,cq2,u,
+fos,uc,m,Mosquée El Rahmane
+1wc,fem,m,مسجد أبي أيوب الأنصاري
+lit,d3j,u,
+koz,e4m,u,
+mkn,86q,u,
+lxd,7fs,m,El Houda الهدى|الهدى
+hak,8uj,m,Mosquée at-Tawba
+hhm,9hw,m,Mosquée Abou Bakr as Siddiq
+ejt,6qe,m,Mosquée Abi Dharr al Ghifari|مسجد أبي ذر الغفاري
+hnx,3jt,m,
+n0s,e4b,m,Beni Kthir mosque|مسجد بني كثير
+ng3,cx9,m,Mosquée Ali ibn Abi Talib
+n8z,b97,u,Al Nasr
+hxd,dc6,u,
+g4x,cb6,m,Mosquée Al Taqwa
+fjt,ebe,m,Mosquée Zaid ibn Thabit|مسجد زيد بن ثابت
+fkd,d1e,u,Bilal ibn Rabah
+icp,i70,u,
+hz8,fgt,m,Mosquée al Quba
+j1s,eaa,m,Mosquée Abou Bakr as-Siddiq
+ryh,nwu,m,Mosquée Sariea مسجد سريعة|مسجد سريعة|Sariea Mosque
+rd6,nac,u,
+ajf,1sn,u,
+9yk,8zw,u,
+g05,9gp,u,
+dal,7hs,m,Mosquée el Nour|مسجد النور
+9ou,bwo,u,
+945,co6,u,
+bzf,ay4,u,
+efq,9zi,u,
+k30,wh7,u,
+579,5vz,u,
+2zn,7i1,u,
+4jk,6yc,u,
+a5x,lcr,u,
+gqg,og8,u,
+ezl,jru,u,
+cav,nnl,u,Omar ibn al Khattab
+c0z,o1q,u,
+elc,ih0,m,Mosquée Ennasr
+d9w,g4s,u,
+cs5,jtt,m,Mosquée Abi Bakr as Siddiq
+o36,h89,u,
+nyp,ini,u,An Nasr
+las,kyf,u,
+2t9,do3,m,Mosquée Elwafa
+2p9,f49,m,مسجد أبي بكر الصديق
+rs2,ggu,u,
+pv2,eqw,m,
+qeb,fcr,m,مسجد الرحمان
+bv6,lfk,u,
+q3b,hxj,u,
+isw,g0u,u,
+j4d,j7k,u,
+lyt,886,u,Muadh ibn Jabal معاذ ابن جبل|معاذ ابن جبل
+h3m,526,m,مسجد النصر
+vc1,qkw,m,
+lgy,1qw,m,Mosqué Aboubakr Elsedik|مسجد ابو بكر الصديق
+ios,gv9,m,Mosquée Mansouri Mohamed
+j0a,h6v,m,Mosquée El Kawthar
+1yx,jlf,u,
+1ij,ixo,u,
+qo0,t9i,u,
+qce,wt7,u,
+nzp,s37,u,
+1h,xiv,u,
+37o,z8h,u,
+1l,xcl,u,
+9m,y1m,u,
+5c,z0w,u,Sidi Hmed (Chikh El Badaoui)
+3j,xqz,u,
+5z,xlg,u,
+15l,yod,u,
+ww,x1j,u,
+rb,wzf,u,Taqwa
+ly,x1y,u,
+jc,x32,u,
+g0,x24,u,
+czp,6xq,m,
+hg3,cu2,m,Mosquée de Isser
+pf8,ma6,u,
+w53,v4i,m,Mosquée La cité (AL ARQAM)
+51c,6uk,m,Mosquée Malik Ben Nabi
+4p9,7k6,u,
+l18,14a,m,
+m39,7wb,u,Nour al Islam نور الإسلام|نور الإسلام
+jxr,1177,m,Mosquée Sidi Naamane
+2rb,pcy,m,Mosquée Ali Mellah
+jy2,117a,m,Place de la mosquée
+w28,ta4,m,Mosquée Al Rahman
+gds,khe,u,
+a0b,ghn,u,
+ao3,ex7,m,Mosquée Centrale
+eza,73r,m,Mosquée An-Nasr|مسجد النصر|An-Nasr Mosque
+a,fj0,u,
+i6o,gq0,m,Mosquée El Rahma
+m0l,4f0,m,Mosquée Ben Younes
+m2j,716,m,
+j0g,plu,m,
+nqe,o9i,m,
+j4j,q4g,m,
+pth,pzj,m,
+i57,zmq,m,La Grande mosquée|الجامع الكبير
+t1p,h9a,m,مسجد عقبة بن نافع
+i9q,h1j,u,Al Taqwa
+u1f,j71,u,
+4zu,7ot,u,
+50i,6fp,u,
+5bw,7bf,u,
+524,6yx,u,
+afr,6ys,m,Mosquée al Fath Ammal
+i5b,zcs,m,La Mosquée de Ville
+j04,lv9,m,
+tdv,tmq,m,مسجد الثوابت
+iwv,uzx,m,Tadmaït's Mosque|مسجد تادمايت

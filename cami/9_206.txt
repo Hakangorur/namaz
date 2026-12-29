@@ -1,0 +1,121 @@
+bem,qj0,s,Surau R&R Paka Arah Kuala Lumpur
+3ap,z9m,m,Masjid Kg Labohan
+pm5,vu9,m,Masjid Kg Kuala Abang
+lda,qef,m,Masjid Kampung Serdang
+n5c,nrv,s,Surau Kg Bukit Tok Bilal
+by4,vhw,m,Masjid Pinang Merah
+op1,nvi,m,Masjid Kg Delong
+hbm,w4s,s,Surau Nur Hidayah
+9m3,xym,s,Surau Darus Salam
+tf3,2c3,u,
+xov,qze,m,Masjid Kampung Jambu Bongkok||Kampung Jambu Bongkok Mosque
+jxy,w9m,s,Surau
+kxt,w4w,s,Surau Kubur
+e85,rf3,u,
+ncu,kpo,s,Surau Kampung Bukit Merah
+k68,tbp,s,Surau Markas
+ddh,3z0,u,
+n7l,f55,s,Surau
+l2q,ve9,u,
+l2w,veb,m,
+kyk,vm1,s,Surau
+mhu,ut0,m,Masjid Al-Mustaqim||Al-Mustaqim Mosque
+hyf,wjq,s,Surau As-Solihin
+10ks,pli,u,
+ovk,w6z,s,Surau Kertau Pulas
+n11,vao,s,Surau Haji Jusoh
+iml,pbj,u,
+6zt,yi5,s,Surau
+dde,3yz,m,
+de0,3yv,m,
+ddm,3zj,m,
+dcu,3z5,m,
+dg2,3vx,m,
+dgh,3w5,m,
+olx,dw7,m,
+i4c,f6m,m,
+u1g,3mv,m,Masjid Kampung Lubuk Periuk
+vm6,vh,m,Masjid Kampung Betong||Kampung Betong Mosque
+zpj,34m,m,Masjid Felda Tersat
+y7q,4pc,m,
+xiv,47f,m,Masjid Kampung Baru Gunung
+11wl,53x,m,Masjid Kampung Pengkalan Ajal
+nyh,wd3,s,Surau
+3q,xyy,m,Masjid Tengku Mizan Zainal Abidin
+44,xxv,m,
+md,xrv,s,Surau Taman Wan Adnan
+12v,ybe,m,
+jl5,efr,m,Masjid Bukit Besi
+ao3,xre,m,Masjid Jamek Paka
+e8i,r94,m,Masjid Kg Durian Mentangau
+e8j,r92,m,
+583,uob,m,Masjid Kampung Batu Putih
+586,uni,m,
+as,xka,s,Surau Taman Perumahan Panalex
+87x,y5u,m,Masjid Hadhari||Hadhari Mosque
+8jr,xlj,u,
+892,y5e,m,
+sll,tzz,u,
+oud,v7j,u,
+sls,tzq,m,Masjid Rantau Abang||Rantau Abang Mosque
+ouf,v77,m,
+7uv,xgx,s,Surau
+nmj,jug,m,Masjid Kampung Padang Pulut
+qu7,e9g,s,Surau
+qum,e9d,s,Surau
+qts,ed5,s,Surau
+nm6,juc,m,
+919,fs4,u,
+ags,xcm,m,
+9qb,x8e,s,Surau
+a1x,x84,m,
+9c5,gdy,m,
+9mp,wuj,s,Surau
+12w,ybk,m,Masjid Jamek Kerteh
+106,ykw,s,Surau Kampung Tengah
+1cp,ya8,s,Surau
+j7d,ex4,m,
+9kh,tz4,m,Masjid Santong
+q6w,ull,s,Surau
+wg4,96q,u,
+wg3,96a,m,
+opc,dwx,m,
+opc,dx1,m,Masjid Kampung Dendang
+uxz,ety,m,
+uyj,eue,u,
+j7m,vsu,s,Surau Saidina Abu Bakar
+l6q,we6,u,
+l9v,whm,s,Surau
+k54,tr0,m,
+jim,v5s,m,
+i3s,vli,u,
+i3u,vkl,m,
+jci,vhq,s,Surau Kubur Gong Pasir
+j0l,vbz,s,Surau
+n8p,v4r,m,masjid batu tiong
+ie4,wxl,m,Masjid Lama Kampung Sura
+hux,wr7,m,
+i1u,woi,s,Surau
+jn9,wgc,m,
+jmx,wgl,m,Masjid Biru||Blue Mosque
+km4,w0i,m,
+kmi,w02,m,Masjid Tengku Ampuan Intan Zaharah||Tengku Ampuan Intan Zaharah Mosque
+mhs,uso,m,
+72v,qqs,s,Surau
+5wg,nlj,m,
+4x9,nvo,m,
+4mn,ogj,s,Surau
+5qy,or1,m,
+5qt,orj,u,
+62u,p4s,s,Surau
+5cs,out,m,
+5dr,ouv,u,
+cxv,vaw,m,
+cy1,van,m,Masjid Kampung Nyior||Kampung Nyior Mosque
+939,f99,s,surau block e taman abadi
+95h,f9i,u,
+5yl,yru,s,Surau
+1e2,ykv,s,Surau At Taqwa
+al9,vw4,s,Surau
+l77,wcx,m,
+lcz,uv8,s,Surau Ashabul Kahfi (Sufi)

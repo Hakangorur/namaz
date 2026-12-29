@@ -1,0 +1,75 @@
+n07,12jx,u,
+vih,wi5,u,
+pg1,hys,u,
+p9c,gwa,u,
+j11,tad,u,
+rty,pwy,m,Sheikh Bin Din Mosque
+sqq,sy2,u,
+oo1,d4l,m,Mosquée Jamel Edine El Afghani مسجد جمال الدين الأفغاني|مسجد جمال الدين الأفغاني
+9k0,isn,u,
+j1x,wnz,u,
+ew4,xb1,u,
+dce,wit,u,
+eex,x51,u,
+clo,wnw,u,
+ez7,ygf,u,
+jug,wv3,u,
+n43,e8b,m,مسجد الرحمة
+jmr,5ts,m,Mosquee Imam Malek|مسجد الامام مالك
+jp7,7vd,u,
+le1,93j,u,
+ks2,9zc,u,
+loi,9m4,u,
+jzy,i5u,u,
+ln4,esh,u,
+lr9,b5u,m,
+ob2,cgt,m,Mosquee Ibrahim El Khalil مسجد ابراهيم الخليل
+o7g,dh3,u,
+p9q,iwg,u,
+qqs,m9q,u,
+3k9,uea,u,
+2qf,t0k,u,
+7ap,3pe,u,
+8g4,rfm,u,
+9za,mhn,m,Mosquéé el maaziz
+ah3,llk,m,Mosquée de sidi ahmed
+apy,n10,m,Mosquée el Bechayria
+aps,m1m,m,Mosquée HANAFI KANACHE
+baa,nci,m,Mosquée douar el hadj ben zekri
+9t5,jyj,u,
+8r2,mjr,m,Mosquée Moussa Bouloufa
+8xh,max,m,Mosquée Sidi Abdelkader
+aqd,lip,u,sid ahmed
+a0s,kez,m,مسجد أولاد منعة
+aib,rxl,m,mosquée chaib draa
+adv,n11,m,مسجد أولاد عيسى
+b31,qpo,u,
+ygb,zwl,u,
+uum,w1b,u,
+yc3,zwd,m,|مسجد
+g68,8h9,u,
+j8o,k0s,u,
+ixi,akv,m,Mosquee Hedaya مسجد الهداية
+iwb,a06,u,
+g6,6ub,m,مسجد سلمان الفارسي رضي الله عنه
+m6,8sd,u,
+o6,aqy,u,
+il,7ou,u,
+5n,4ok,u,
+3kz,ule,m,المدرسة القرآنية الشيخ بن عزوز
+ckt,10gb,u,
+hn6,tkc,u,
+edp,ylv,u,
+7in,l75,u,Zaouïa Sidi Abdelkader
+cu1,1072,u,
+cql,10yf,u,
+cfq,10a8,u,
+82i,t8h,u,
+oo1,d53,m,
+oo6,d4g,m,
+b6u,q9l,m,mosquée de sidi m'hamed benali
+a0r,kf6,m,
+ba0,nco,u,
+b08,mof,m,mosquée ouled lagraa
+ai8,rxg,m,mosquée chaib draa
+adp,n1i,u,

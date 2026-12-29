@@ -1,0 +1,22 @@
+aq1,7qs,m,المسجد الكبير
+93d,2is,m,جامع طويبية||Mosque
+er0,ef8,m,Mosquée Alrahma
+eof,e0h,u,
+er1,e5x,u,
+7tu,7ad,m,|مسجد
+j93,58h,m,مسجد رأس زبيب
+4pd,9br,m,مسجد الفضان
+4kr,8lp,m,جامع قرطبة||Mosque
+4ve,95v,m,جامع الحاج علي||Mosque
+1bn,5q7,u,
+jmf,4ck,m,مسجد سيدي بوشوشة
+cx2,2w6,m,جامع الليلي||Mosque
+cv1,2zs,u,
+d5n,2rv,m,الجامع القديم||Mosque
+d8e,2td,m,مسجد سيدي بن عيسى
+db3,1uq,m,جامع الهداية||Mosque
+d3n,2ce,m,جامع يوسف||Mosque
+d2w,2lf,m,جامع الرحمة||Mosque
+bwj,m8,m,مسجد سيدي أحمد الشرقي
+9wu,4fv,m,مسجد الزواوين
+45d,4i4,m,

@@ -1,0 +1,23 @@
+qn4,3jb,m,مسجد زيد بن ثابث||Zaid bin Thabit Mosque
+z6t,100d,u,
+s50,f6y,u,
+pn0,2v5,m,مسجد المصطفى||Al-Mustafa Mosque
+qxu,34j,u,
+xlt,11fe,u,
+whq,110f,u,
+z5o,1208,m,جامع النور
+yak,12bp,u,
+zcy,1232,m,جامع البصراوي
+z7i,12iv,m,جامع الامام النووي
+yr9,11af,u,
+zgf,12bk,u,
+zi1,11er,u,
+os8,2ry,u,
+pr8,3ge,u,
+qys,46h,m,مسجد مصعب بن عمير||Mus'ab ibn 'Umair Mosque
+omi,34b,u,
+q1t,h47,u,
+ow2,2xz,u,
+pma,3kc,u,
+uvc,h2g,u,
+yvf,10sj,u,

@@ -1,0 +1,24 @@
+2ll,lh9,m,Masjid Timbul
+2nu,ldk,s,musholla timbul
+1k5,12hf,m,Masjid Al-Ikhlas
+2r8,la5,s,Mushola Timbul
+3em,n4u,s,mushola al Hidayah
+1bg,h1h,m,Masjid Al Yaqin
+2m1,i52,m,Masjid Jami' Baitussalam
+62,ltj,m,Masjid Al Muttaqin
+72,lim,m,Masjid Al Iman
+2bz,ix6,m,Masjid Baitul Huda
+2kq,ir6,u,Mushalla Al Falah
+1xc,olw,m,Masjid At Taqwa
+1yn,oke,u,
+3s,gid,m,Masjid Darussalam
+1d,v6y,m,Masjid Jami' Al Ishlah
+7z,uz0,m,Masjid Al Falah
+15w,u68,m,Masjid Al Amin
+295,trb,u,
+2i7,tto,u,
+2kj,tu7,u,
+1f1,s5s,m,Masjid Jami' Baitul Makmur
+4q2,z7b,u,
+12m,w0a,u,
+1jq,wmx,u,

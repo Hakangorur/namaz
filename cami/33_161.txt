@@ -1,0 +1,29 @@
+sgf,htb,u,
+12jr,1kd,m,Masjid
+6d,aol,u,
+20a,79o,u,Masid
+119,fz4,m,Masjid-E-Mohamadia
+2v8,ajo,u,
+9d,dno,m,Masjid-e-raheemiya
+8x,dl9,m,Masjid-e-raheemiya
+2c9,9hk,u,
+18h,fzs,u,Maside
+1ds,b91,u,
+q6,h67,u,
+q6,h67,m,Masjide-tayyaiba
+2by,6y7,m,Dargha Hazrat Galib Shaheed Rahmatullah ALei & Masjid E Galib Shaheed
+14n,gfw,u,MASJID-E-YOUSUF
+2u3,axe,m,Noor-e-Islam Mohalla Masjid
+2xw,aty,m,Rizwan Masjid
+1gr,8we,m,Masjid
+3b7,aqc,m,Masjid
+158,a4u,m,Masjid E Mehroon r
+l2s,arb,u,Hazarath Shabukari Baba Darga
+8at,379,m,
+5fq,3de,m,
+1vc,c81,m,Masjid (mosque)
+1a1,coe,m,Noorani Masjid
+104,8vn,m,
+z0,874,u,
+14p,gfw,m,
+1ys,ark,m,Baitunnoor Masjid

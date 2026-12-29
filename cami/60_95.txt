@@ -1,0 +1,81 @@
+wl9,lzu,m,جامع الذكر الحكيم
+10k8,tai,m,حسينية داود العاشور||Dawood Al-Ashour Mosque
+10ya,s2r,u,حسينية اولاد عامر
+105r,tfp,u,حسينية الصنكور
+10ez,bfp,m,مسجد سيد جابر لفته الغالبي
+10kq,bl7,m,جامع الشعيبة||Mosque shuaiba
+12k4,ot3,m,جامع الفقير||Al-Faqeer Mosque
+8v7,gv7,m,جامع سفوان||Safwan Mosque
+syt,h8q,m,جامع الإمام الباقر عليه السلام
+zsp,y25,m,جامع السصنكر|جامع الصنكر|جامع الصنكر
+ytm,11i3,m,مسجد ابو الخصيب|مسجد ابي خفيف
+yqt,11qw,m,مسجد جلاب
+12j2,n90,m,
+uay,f0y,m,جامع الزهراء/حجي طوينة||Mosque of Zahra
+12eh,oui,m,جامع الفيلي
+u5n,fbp,m,مسجد ديم خزام
+10ee,no4,m,جامع الرحمن
+ypf,11iv,m,جامع آل إبراهيم
+u6c,ef0,m,جامع البراك||Al Barak Mosque
+123v,omh,m,جامع الكواز
+11tr,kwp,m,جامع الرسول الأعظم
+11oe,nse,m,جامع عبدالحسين ابوالجت
+us2,eg8,m,جامع علي ابن الحسين
+ukr,f19,m,جامع السلايط
+u8c,fgc,m,جامع المزروع
+11ob,odb,m,جامع علي بن موسى الرضا
+u1f,g27,u,مركز الشافعي
+11rc,qzo,m,جامع السراجي
+3tb,ugn,u,
+ig,epq,m,مرضي عقل الشمري
+1xg,iva,m,مبارك جبر الشريف
+60l,fib,m,عبدالعزيز عبدالله السند||Abdulaziz Abdullah Al-Sanad
+3s3,fb2,m,عمر عبدالرحمن العوضي
+26k,gwd,m,محمد الفاتح
+3mh,o39,m,فهد بنية متعب الخرينج
+2c9,ncl,m,هزاع صالح القريني وحصة فهد البحا
+29g,l4v,m,التابعي القاسم بن محمد
+21o,ksk,m,نصار مطلق الشريعان
+ni,mim,m,طلاع الديحاني
+whi,my9,m,
+xxk,wkl,u,
+wcv,mcd,m,
+wld,lzu,m,
+10zf,s3i,u,حسينية البقيع
+10y7,s2n,u,حسينية اولاد عامر
+128z,rir,m,جامع ميتان
+103b,ter,m,جامع الجمعة
+106p,tp8,m,جامع بلد سلامة
+ygc,lk9,m,حسينية حي القضاة
+uop,fjs,m,جامع المزروع
+uhi,fll,m,جامع الذكير
+u5r,g3b,m,جامع الحنيف
+u7e,gaj,m,جامع الزهيرية
+x8g,n39,m,مسجد مدينة الدرة السكنية
+2sh,wdh,u,
+2qs,wfz,m,جامع أم قصر||Umm Qasr Mosque
+3f7,vsu,m,مسجد الزهراء||Al-Zahra Mosque
+2gq,wgy,m,مسجد الصادقين||Al-Sadiqeen Mosque
+21u,xbi,m,مسجد الايمان||Al-Iman Mosque
+e98,pah,m,جامع الغدير||Al-Ghadir Mosque
+hej,lj6,u,
+2za,vis,m,مسجد الأمام موسى الكاظم علية السلام
+121k,mkb,m,جامع المناصير
+8kf,h3e,u,
+12iy,ot8,u,
+11j7,m5d,m,جامع سيد حيدر الحلو
+11tk,lyh,m,جامع سيد نعمة||Syed Ne'mah Al Shawky Mosque
+109i,n9r,m,جامع المصطفى||Al-Mustafa Mosque
+123v,ome,u,
+12gi,nf7,u,
+zhz,vwl,m,جامع الشهيد
+zaq,1091,m,جامع نهر حوز الكبير
+12b2,o7t,m,جامع العرب
+1245,ome,m,جامع الكواز
+uqu,eld,m,جامع الرسول
+urq,eg8,u,
+ukz,f12,u,
+11f4,qie,u,
+40z,v0r,m,جامع
+4dg,iqa,m,راشد علي المري
+zot,nt6,m,جامع القبلة الكبير

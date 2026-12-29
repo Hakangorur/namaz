@@ -1,0 +1,4 @@
+ijb,r50,m,Mosque
+iwd,pcc,m,Majengo mosque
+jfx,ps8,u,
+jid,prb,u,

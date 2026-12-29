@@ -1,0 +1,8 @@
+r78,i4y,m,Masjid Pasar Baru
+pt3,k25,m,Masjid Baiturrahim Kamser
+q1i,kgh,m,Masjid At-Taqwa
+qtq,jzw,m,Masjid Al-Falah
+ptv,kgb,m,Mesjid Sabilillah Kaimana
+qau,k6r,m,Masjid An-Nur
+rfx,j8j,m,Masjid At Taqwa Krooy
+rfp,j8l,m,Masjid At-Taqwa

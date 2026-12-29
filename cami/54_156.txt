@@ -1,0 +1,19 @@
+b3a,p7,m,masjid
+c9y,2td,m,Minar wali Masjid
+fzz,2ct,m,Lal Masjid
+g11,3di,u,4 Shayad
+dlp,x9,m,Purani Masjid
+ebk,3m,m,Masjid, Nagar Pracharni
+dq8,dr,u,
+hs3,3rl,u,
+dwa,bc,u,
+elj,2dt,m,masjid
+dnl,bq,u,
+gda,e0,u,mazaar-e-muqaddas shaheed-e-saalis
+gds,dc,u,Qazi Nurullah Shustari
+dwy,1ob,m,Moti Masjid
+due,1qr,m,Nagina Masjid
+cy8,178,m,||Mosque
+di5,352,m,Taj Mahal Masjid|مسجد تاج محل
+gdt,d1,u,Mazaar Shaheed-E-Salis
+e1o,18v,m,Jama Masjid

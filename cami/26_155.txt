@@ -1,0 +1,53 @@
+3w0,a36,u,
+2p0,1xk,u,
+3d6,11y,u,
+3sb,ba3,u,
+1p1,4rd,m,Mosque
+42y,7tn,u,MASJID-E-AL QUBA
+1ol,4rv,m,Masjid E Moiniya
+6ai,3o1,m,Noorani Masjid
+7fy,6q6,m,Jamia Masjid
+23u,62a,m,Madeena Masjid
+8b0,5ny,m,Billal-E-Masjid
+3pw,ant,m,Masjid Al-Salf Al-Salah
+3lz,7cf,m,Masjid e Usman e Ghani
+1jv,a2a,m,Masjid-E-Noorani
+1kx,95h,m,Masjid Noor ur Rahman
+267,a5f,m,Masjid-e-Yusuf
+2us,4ff,m,Mathikere Masjid
+368,6yc,u,
+5su,11zu,m,Masjid E Sulaiman
+94,9hj,u,
+my6,357,m,Jamia Masjid
+55v,ad2,m,Jamia Muhammadiyah Masjid
+67x,42y,m,Jama Masjid MS Palya
+6zs,4h0,m,Tawheed Masjid
+7i6,aif,u,
+1hp,49k,m,Jamia Masjid Yeshwanthpur
+6u2,4ab,m,Jamia Masjid Chikkabettahalli
+1q3,aq7,m,Masjid-E-Jafar
+2c5,77w,m,
+7up,aad,m,Masjid-e-Salar
+tu,f0g,m,Madina Masjid
+3gp,9zz,m,Masjid e Tuba
+3j0,9z3,m,Masjid Usman e Ghani
+3dg,6an,m,Jamia Masjid
+3f5,677,m,Madrasa Madeenatul Uloom Noorulhuda Masjid
+1h3,dvz,m,Makkha Masjid Trust
+2q,8wt,m,Haji Sir Ismail Sait Masjid
+2o,8x5,m,
+8,jkt,m,Noorani Masjid
+oj,g2k,m,Masjid-e-Mahmoodiya
+7t,7cz,m,
+bs,8cg,m,Masjid I Taqwa
+io,9o6,m,
+9c,9hj,m,
+5ih,xx,m,Masjid Al Jabbar
+81a,7ai,u,
+gp,7d9,m,
+bh,79i,m,
+7g,7ag,m,
+6v,7am,m,
+xi0,ha7,m,
+hm,8ln,u,Eidgah-e-Jadeed
+6xz,aiz,u,New Haj Bhavan

@@ -1,0 +1,40 @@
+n80,seq,m,مسجد عائشة أم المؤمنين
+j9d,lx1,u,
+n44,t2w,m,Masjid El Emir Abdelkader
+naj,rao,u,الزاوية
+iye,mlo,u,
+ork,usa,m,مسجد سيدنا إبراهيم
+obc,s4h,m,مسجد أسامة بن زيد
+u2d,sbg,u,
+m9x,srg,u,
+lyc,s3u,u,
+tit,1ik,u,
+mbg,qm8,s,مصلى الاقامة
+o38,rhn,m,مسجد الريان
+odg,r7p,m,مسجد مبروك كويسي
+pe9,1294,u,
+pe3,128p,m,مسجد القعقاع
+noz,r4t,m,مسجد حذيفة بن اليمان
+o1d,qxj,m,المدرسة القرآنية أبو بكر الحاج عيسى
+mhx,qgf,m,مسجد الأمام احمد بن حنبل
+tdx,dd2,u,
+njl,qui,m,مسجد فاطمة الزهراء
+oog,roc,u,
+ogf,sht,m,Mosquée Tayeb El hayrech
+obe,s4d,m,مسجد اسامة بن زيد
+otu,sb3,u,
+ro4,ogx,s,Mossala Hamda مصلى حمدة
+mql,tjw,m,Mosquée مسجد الشهداء
+mzo,rkd,m,
+o3c,rhv,m,مسجد الريان
+npr,sef,m,Mosquée Billal Ben Rabah
+oyx,11my,m,مسجد إبراهيم الخليل
+mql,sbm,m,مسجد الامام الحسين
+nia,sow,u,Moquée Imam Malik
+nhz,th0,m,Mosquée Essaffah
+nka,ta3,m,Mosquée Taouti
+npj,tpm,u,Sidi Abdelkader
+ogm,svp,u,عقبة ابن نافع
+odi,t7w,m,Mosquée Abou Bakr Assiddik
+m78,rc4,m,Mosquée kawthar مسجد الكوثر|مسجد
+nx0,t3h,m,مسجد أحمد شطة

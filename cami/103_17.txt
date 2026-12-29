@@ -1,0 +1,15 @@
+frr,i6f,m,Hicret Cami-i
+frf,ict,u,Islamisches Zentrum Paderborn
+12h6,l,u,Türkisch-Aserbaidschanischer-Kulturverein e.V.
+120g,7z,m,Ulu Camii Brackwede
+hkv,k2i,u,Begegnungsstätte Arrahma
+g5w,isc,u,Diyanet Türkisch-Islamischer Kulturverein e.V.
+lc6,nlt,m,Mimar Sinan Camii
+sr7,yl8,u,
+hl0,k2s,m,
+vtd,ij4,m,Ulu Camii - Augustdorf
+11q5,n3r,m,IGMG Moschee Lage
+11e3,nk7,m,DITIB Moschee Lage
+yeq,tag,m,Merkez Camii
+y6o,s9q,u,Islamisches Kommunikationszentrum Detmold e.V.
+111o,1bt,m,Vatan-Moschee

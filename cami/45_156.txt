@@ -1,0 +1,3 @@
+ju3,rfx,m,Jama Masjid
+jg3,rih,m,Irani Shia Masjid
+jgs,rk6,m,Madina Masjid

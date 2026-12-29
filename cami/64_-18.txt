@@ -1,0 +1,4 @@
+k05,10ah,m,Mosquée Niwar مسجد النيور|مسجد النيور
+rvs,hp1,m,mosqué ouled sghir مسجد أولاد الصغير|مسجد أولاد الصغير
+loq,1bk,u,
+q4a,tnq,u,

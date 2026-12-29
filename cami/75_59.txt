@@ -1,0 +1,70 @@
+ok9,7pz,m,Eski Cami
+omv,81h,m,Hamidiye Cami
+onh,8ss,m,Muhammed Şahin Cami
+oyl,8cp,m,Çarşı Cami
+dbt,5hf,m,
+h3,t4a,m,
+1b1,r39,m,
+a5v,kg0,m,
+1u3,248,m,
+6sl,4i5,m,
+d9w,5a3,m,
+brz,bfc,m,
+10r9,8fh,m,
+omv,81f,m,Hamidiye Cami
+t6h,taj,u,
+ong,8st,m,Muhammed Şahin Cami
+x28,sav,m,TOKİ Şüheda Cami
+odi,92i,u,
+112p,vyf,m,
+w1m,s1m,m,Yeşilyurt Camii
+vkj,qvz,m,
+wc8,run,m,Halil İbrahim Sönmez Cami
+umw,87n,m,
+t5o,t9v,m,
+was,rkx,m,
+v5p,fj7,m,
+pje,8ir,m,Tutluca Mahallesi Asfalt Camii
+p2y,d7n,m,
+pbq,dc2,m,
+pij,czl,m,
+ov7,drh,m,
+rjc,94x,m,
+10ri,87h,m,
+oyj,8cr,m,Çarşı Cami
+ok8,7q1,m,Eski Cami
+24j,a2x,m,
+2fw,9oh,m,
+wev,9uk,m,Mecidiye Camisi
+ucb,c4h,m,
+uas,36k,m,Baklankuyucak Camii
+10zp,8jl,m,Tekke
+xbe,2lv,m,
+x74,2ka,m,
+u6e,bzd,m,
+ow9,d4u,m,
+xkw,3sk,m,Boğaziçi Yeni Camii
+xl2,3t5,m,Boğaziçi Eski Cami
+10xc,8e3,m,
+ppa,3s7,m,
+yik,c4w,m,
+10y4,8jo,m,
+ckq,j7m,m,
+k8b,1dx,m,
+jau,4qc,m,
+ixg,hav,m,
+gla,5h9,m,Yeni Cami
+gcw,5zz,m,Merkez Cami
+h53,lw2,m,
+zy9,10rb,m,
+f8n,az2,m,
+k1j,1218,m,Ulupınar Camii
+l1v,p17,m,
+fi1,bad,m,
+104j,xtm,m,
+7fj,c07,m,Cami
+d3,jy5,m,
+if,jkt,m,Yeşilova Merkez Camii
+13d,k8q,m,
+1kt,m04,m,
+6by,v1a,m,

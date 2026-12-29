@@ -1,0 +1,15 @@
+10k6,12hy,m,Quba Masjid
+10hs,12fe,m,Al Qasim Masjid
+x51,ilg,m,Quba Masjid
+wzq,i9a,m,Madani Masjid Alnavar
+wze,126b,m,Imamuddin Masjid
+wxh,io6,m,Jamia Masjid Alnavar
+vpx,ye9,m,Jamia Masjid
+pf6,kbp,m,Kakar Masjid
+pdj,k7z,m,Masjid E Umar
+p6e,kaz,m,Masjid E Quba
+oxe,kqe,m,Masjid E Yousuf
+jvt,8kz,m,Rehmania Masjid
+i8x,924,m,Jamia Masjid
+d11,g8m,m,Bommanahalli Farooq Masjid
+pvc,jim,u,

@@ -1,0 +1,14 @@
+viw,q4n,m,Ağızboğaz Mahallesi Camii
+yy3,qf6,m,Böğecik Mahallesi Camii
+k1t,sve,m,Ulu Camii
+swm,ers,m,Ulu Mahallesi Camii
+10od,9yu,m,Ambar Mahallesi Camii
+11t1,sk2,m,Adabağ Mahallesi Cami
+11cw,wo5,m,Taşağıl Mahallesi Yaburlar Camii
+zcn,xlh,m,Karaburun Mahallesi Camii
+zef,10qu,m,Melicek Mahallesi Camii
+rt3,eov,m,Ayrancı Merkez Camii
+rxt,b1i,m,Hüyükburun Mahallesi Camii
+rhe,eq3,m,Ayrandede Camii
+115j,11zj,m,Burhaniye Mahallesi Camii
+jtr,fqi,m,Yarıkkuyu Mahallesi Camii

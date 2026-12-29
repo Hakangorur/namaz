@@ -1,0 +1,5 @@
+pry,nkh,m,Masjid Al-Istiqomah
+qi8,new,m,Masjid Annur
+4lu,289,s,Mushola Nurul Huda
+4w7,2ar,m,masjid darul aulia
+qng,o4c,m,Masjid Nurul Huda

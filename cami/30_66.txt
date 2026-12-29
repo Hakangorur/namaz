@@ -1,0 +1,49 @@
+2rm,5fo,u,
+2gg,5bo,u,
+2db,5ea,u,
+5k4,e6n,u,
+5nh,eev,u,
+799,e5f,u,
+c9n,adm,u,
+ixd,2n9,u,
+h1e,495,u,
+f2h,12af,m,
+8mv,c8h,m,
+83v,cu7,m,
+844,d4b,m,
+66y,ei4,m,
+4us,dqm,m,
+4wt,dwj,m,
+625,djt,m,
+xv3,mnq,m,
+geh,4sx,m,مسجد مدثر ابو شامة
+g79,5aq,m,مسجد و خلاوي التكينة
+h4l,4e0,m,مسجد التكينة العتيق
+gx0,410,m,مسجد جيلي
+10k,7c1,u,
+bf,cv5,u,
+j35,hph,u,
+hop,ifh,u,
+f9g,ksa,u,
+gnr,knn,u,
+2ft,5u3,u,
+2co,5m4,u,
+11f5,ka6,u,
+xxk,k0j,u,
+z2m,kgv,u,
+ydn,jwh,u,
+yqk,j1z,u,
+z95,jgv,m,مسجد الشيخ محمد احمد ابو صالح
+12dc,gm2,u,
+17v,6rv,m,emtidad mosque
+8mo,c8h,m,
+8hw,c5s,m,
+eyo,9kr,m,مسجد العيدج
+1ee,7bz,m,
+749,hc4,m,مسجد الهدى
+17d,75j,m,جامع الشيخ بابكر
+10i,7j8,m,
+17g,75v,m,
+18c,6rs,m,
+10k,7c1,m,
+b9,cv0,u,

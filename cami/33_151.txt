@@ -1,0 +1,46 @@
+nfu,h4j,m,Madina Masjid
+ow5,hfz,m,Baitullah Khan Mosque
+pg4,jin,m,Yogapur mosque
+tyv,88x,u,Hazrat Khawja Rajebaxar Darga
+qzw,fgs,m,Momin Jamat Chand Masjid
+qk5,15v,m,Noorani Masjid
+qf6,1sg,m,Jamiya Masjid
+q5z,1pd,m,Aqsa Masjid
+q3a,g2s,m,Mulla Masjid
+q3a,fjx,m,Rahamat Mosque
+pvf,1la,u,Eidgah
+pu3,e6r,m,Saad Masjid
+psb,1p5,u,Hazrat Hajimastan Darga
+prc,fvc,m,Hazrat Nizamuddin Masjid
+p8l,flb,m,Ibrahim Rauza Masjid
+p3g,gz1,m,Makka Masjid
+oz0,gw9,m,Suleman Masjid
+owm,11cb,m,Jamia Masjid
+ov1,1114,m,Makka Masjid
+ov0,gao,m,Usmaniya Masjid
+ot9,1157,m,Noorani Masjid
+os5,gd4,m,Masjid E Fatima
+orh,h2g,m,Anjuman Masjid
+op4,ehw,m,Masjid -e- Abu Hurera Ahle Hadees Masjid
+oor,hii,m,Jamiya Masjid
+oo9,hdt,m,Abubakar Masjid
+omk,h37,m,Al Aksa Masjid
+omd,1110,m,Madina Mosque
+o5a,g0b,m,Madina Masjid
+n66,h3n,m,Seerat Masjid (masjid E Mustafa)
+mvc,ha4,m,Masjid E Bilal
+kga,dju,m,Masjid At Katijapur
+hbv,tsv,m,Shahi Masjid
+fp5,250,m,Abubakar Masjid
+bwo,o53,u,Maheboob Subhani Darga
+9sm,1tv,u,Khwajameen Darga
+7v7,aq0,m,Jamiya Masjid
+7bv,ho2,m,Madeena Masjid
+73v,i97,m,Aqsa Masjid
+735,i1c,m,Jamiya Masjid
+6nw,ezm,m,Jamiya Masjid
+5r6,10jw,m,Madina Masjid
+3qo,vel,m,Jamiya Masjid
+psr,kpc,u,
+pke,gdd,u,Idgah
+ou6,hno,m,Jama Masjid

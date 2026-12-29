@@ -1,0 +1,74 @@
+4xn,enq,m,GRANDE MOSQUEE
+4a3,fqb,m,GRAND MOSQUEE DE MBOLO ALY
+6xy,11fm,u,
+39u,ksm,m,Mosquée
+3qu,l4s,u,Zawiya
+3gl,l3k,u,Daara Thierno Ibrahima
+3cc,l06,m,Mosquée
+3cn,l9y,m,Grande mosquée de Oronfonde
+39d,lay,m,Mosquée
+3cb,lai,u,Rawdou Dialagnole
+32u,ktx,m,Mosquée
+xn,dr2,m,Mosquée
+3k7,la0,m,Mosquée
+7os,ntu,m,Mosquée
+x4,dqj,m,Mosquée
+9nt,m1g,m,Mosquée
+80p,nbd,m,Mosquée
+19s,mfn,m,Mosquée Hodio
+yd,mpt,m,Mosquée Ndiakir
+7aq,pco,m,Mosquée Tiaski
+15u,mbk,m,Mosquée Ibadou Hodio
+q0,n9b,m,Grande Mosquée Ouro Malé
+1ip,mms,m,Mosquée
+blp,124l,m,Mosquée Kouba مسجد قباء|مسجد قباء
+gm4,ok3,u,
+o83,6c9,m,Grande mosquée de Fondé Elimane|مسجد
+ocq,68b,m,Mosquée fondé Elimane
+3oj,l72,m,Grande Mosquée d'Orefonde
+8bt,40l,u,
+b25,wx6,u,
+b87,m2z,m,Mosquée Cheikh Ould Mbarek|مسجد
+bcv,lkm,u,
+cm9,kbf,m,Mosquée Nour Al-Islam|مسجد
+ewc,jha,u,
+lf4,iwh,u,
+glf,63b,u,
+gzv,2cw,u,
+l2x,15w,u,
+pau,1pf,u,
+b8l,gjz,m,Mosquée Al-Hikma|مسجد
+dzf,fus,u,
+b8x,gjn,m,Joumaa Dakango
+b8q,gbx,m,Joumma Sawadiaw
+bfh,gaj,m,Joumma Medina Gounass
+bfm,h07,m,Jamma leguel
+gh4,p15,m,
+o7z,6c8,m,
+ocs,689,m,
+lx,nvu,m,Grande Mosquée|المسجد الكبير
+cii,9ab,u,
+ei7,7pd,u,
+mzc,l4,u,
+o4j,1lc,u,
+98m,u20,u,
+evl,jga,u,
+j2i,iiz,u,
+5nq,bal,u,
+49z,ip9,u,
+804,sbe,u,
+qb9,4gf,m,Mosquée de Bababé-Est مسج دبابابى|مسجد بابابى
+qdm,3sm,m,
+mc8,r6m,u,
+qmy,ph8,u,
+b9k,12h4,m,Mosquée El-Atik مسجد كيهيدي|مسجد كيهيدي
+bft,12g6,m,La grande mosquée de Kaédi|مسجد قباء
+hwe,blh,u,
+hzs,bi8,m,Mosquée As-Sahaba|مسجد
+izi,b77,u,
+kcn,a77,u,
+e71,fuq,u,
+bd4,ghy,m,Joumaa Dow wourro|مسجد
+qc9,3zt,m,La Grande Mosquée de Bababé المسجد الكبير بابابى|المسجد الكبير بابابى
+bin,125t,m,Mosquée centrale de Kaédi المسجد المركزي في كيهيدي|المسجد المركزي في كيهيدي
+j4c,lvh,u,

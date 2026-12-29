@@ -1,0 +1,9 @@
+j2g,ep5,u,Thánh Đường Hồi Giáo Jamiul Anwar
+mqm,fr8,m,Thánh Đường Masjid Nurul Islam
+p04,klq,m,Thánh Đường Masjid Jamiul Muwahidin
+ik0,b04,m,Thánh đường Jamia Al Sa'adah
+jj5,cl0,u,Thánh đường Jamial Chợ Lớn
+lbc,frf,m,Masjid Jamia al-Muslimin||Jamia al-Muslimin Mosque
+jwz,efo,m,Thánh Đường Jamiul Islamiyah||Jamiul Islamiyah Mosque
+ktz,fj6,m,Masjid Al Rahim|مسجد الرحيم|Al Rahim Mosque
+edk,3eo,m,Thánh đường Jami’ul Muslimin||Jamiul Muslimin Mosque

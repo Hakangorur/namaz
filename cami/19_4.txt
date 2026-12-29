@@ -1,0 +1,4 @@
+j51,xrt,m,Mosquée
+im1,1it,m,Mosquée centrale
+j51,xrt,m,
+j6o,xvc,u,

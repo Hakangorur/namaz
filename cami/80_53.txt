@@ -1,0 +1,69 @@
+vlf,cdp,m,Piri Reis Cami
+vka,dmm,m,Yazıcızade Camii
+sxj,gnm,m,
+tei,lgm,m,
+no2,122b,m,
+k6e,uj6,m,
+fs5,vii,m,
+dvo,vgy,m,
+d0y,sxn,m,
+d1a,q7k,m,
+dy1,hk1,m,
+f5n,lam,m,
+rsc,xrc,m,
+r5j,tyd,m,
+rtq,qm8,m,
+t8i,otp,m,
+vfa,cxk,m,Kadı İskele Camiİ
+via,d37,m,Sofuca Halil Camiİ
+vvc,dkx,m,Hallaç Hüseyin Camii
+en7,68s,m,
+yv,sy8,m,
+49y,7ck,m,
+ft,11w0,m,
+3ys,zm8,m,
+649,yah,m,
+6y6,11d0,m,
+qqh,e2v,m,
+q1h,dfx,m,
+lur,q8p,m,Çamyurt Köyü Camii
+vve,c63,m,Sanayi Sitesi Camii
+qjg,ebp,m,
+ufu,mhv,m,
+hvi,10o2,m,
+jnl,wz7,m,
+joy,q0v,m,
+2i1,w02,m,
+6uf,11x2,m,
+126w,ec6,m,Güneyli Köyü Cami
+mxl,e28,m,
+gfr,cjx,m,
+8hv,b3t,m,
+rwv,f2g,m,Cami
+p3t,cb0,m,
+who,dmt,m,Hamzaköy Camii
+i3v,8dq,m,
+qke,dur,m,
+uhn,sil,m,
+w1d,dkc,u,Gelibolu Mevlevihanesi
+i7x,skf,m,
+w2j,cyu,m,Hacızadeler Cami
+2yq,fm0,m,
+4t9,g5k,m,
+4gf,4aq,m,
+50k,suo,m,
+5r6,k4q,m,
+6y3,37j,m,
+7bl,xw,m,
+eu6,r6a,m,
+j7k,m2c,m,Karaömerler Köyü Camii
+vjf,d9l,m,Gazi Süleyman Paşa Cami
+g46,3lf,m,
+qcp,egr,m,
+q9j,dqw,m,
+mjt,9f4,m,
+1ug,znn,m,
+lpk,8c7,m,
+qk7,7pi,m,Sütlüce Camii
+shc,6fb,m,Cevizli Camii
+xjn,3qj,m,Fındıklı Camii

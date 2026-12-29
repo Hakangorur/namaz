@@ -1,0 +1,16 @@
+4cc,kw1,m,Doniyor bin Ozod jome’ masjidi
+5g3,lrn,m,Olimjon ota jome’ masjidi
+3xk,dtw,m,Mulla Po‘lat ota jome’ masjidi
+3iz,eb6,m,Sidqiy Xondaliqiy jome’ masjidi
+dk2,z9m,m,Sayitboy o‘g‘li vali Xalfa jome’ masjidi
+309,d9p,m,Sori eshon Abduali jome’ masjidi
+2wq,gdt,m,Sari qangli jome’ masjidi
+8mb,h9b,m,Sulton xo‘ja eshtoy bobo jome’ masjidi
+8q9,spf,m,Jomboy jome’ masjidi
+55,80h,m,Jalayer O‘rta mahalla jome' masjidi||Urta Mahalla
+62b,c5g,u,Акбулак||Akbulak
+54t,h10,m,Imomi A’zam jome’ masjidi
+2lk,bnz,m,Xamza jome’ masjidi
+aeq,xr0,m,Xo‘jakent jome’ masjidi||Khojikent
+7is,sxz,m,Xo‘jaxonto‘ra jome’ masjidi
+8ll,kx4,m,Xovuzlik jome’ masjidi

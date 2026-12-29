@@ -1,0 +1,16 @@
+45,ogo,m,Mosquée Sidi Maïza, مسجد سيدي معيزة|مسجد سيدي معيزة|Sidi Maaiza Mosque
+1u0,12cg,u,
+qe,o3m,m,Mosquée Abou Bakr As-Siddiq, مسجد أبوبكر الصديق|مسجد أبوبكر الصديق رضي الله عنه
+s2,ohr,u,
+16j,ofi,m,Mosquée Okba Ibn Nafaa, مسجد عقبة بن نافع|مسجد عقبة بن نافع
+2b2,y1v,u,
+jm,n8u,m,Mosquée Imam Malik|مسجد الإمام مالك بن انس
+qu,nr0,m,Mosquée Es-Salam, مسجد السلام|مسجد الحق المبين|Masjid Essalem
+45,cdl,m,Mosquée Dramla مسجد دراملة|مسجد دراملة
+8w,l90,m,Mosquée chaarir مسجد الشعارير|مسجد الشعارير
+9g,hsj,m,Mosque Mainis مسجد ماينيس|مسجد ماينيس
+wp,nr0,m,Mosquée El Hakk El Moubine|مسجد الحق المبين
+1ob,thr,u,
+6p,n54,s,Musalla, مصلى
+n5,nse,m,Mosquée de la Place des Martyrs, مسجد ساحة الشهداء
+51,jla,m,مسجد عبد الحميد بن باديس

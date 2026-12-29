@@ -1,0 +1,27 @@
+92v,12h2,m,Mosque
+zq7,da3,m,Jamiya Masjid
+t4i,cfn,m,Jamiya Mosque Othagi
+sfv,ruv,m,Jamia Masjid
+rhu,mm9,m,Masjid Atival
+r4b,49m,m,Jamia Masjid Rajola
+qor,whf,m,Jamia Masjid
+qli,cw7,m,Jama Masjid Warwatti
+pfe,dgo,m,Jamia Masjid
+o1z,sah,m,Sirsi a Masjid E Fatima
+nby,14p,m,Madina Masjid
+myy,3e9,m,Hussaini Masjid
+m1k,f4o,m,Jamia Masjid
+l35,ad1,m,Madina Masjid
+kyz,a2u,m,Jamia Masjid
+kby,dry,m,Jamia Masjid
+je8,uj2,m,Hussaini Masjid
+jbn,uq4,m,Jamia Masjid
+j3o,us5,m,Makkah Masjid
+hit,sgb,m,Masjid-e- Yousuf Aziz
+hb4,sg0,m,Jamia Masjid
+g4l,w50,m,Jamia Masjid
+fyg,vq4,m,Eidga Masjid
+9zy,tot,m,Jamia Masjid
+1f8,drn,m,Jamia Masjid
+92v,12h2,m,Mosque
+5j8,48n,u,Masjis E Mazhar

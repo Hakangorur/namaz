@@ -1,0 +1,58 @@
+od3,12i3,m,Bakhsakhola Paschim Para Jame Masjid
+r1h,12it,m,Chumurdi Bus Stand Jame Masjid
+qi3,12i2,m,Chumurdi Auramath Jamer Masjid
+tms,115n,m,Bhanga Eidgah Central Jame Masjid
+tph,11bz,m,Food Warehouse Jame Masjid
+tx7,10yh,m,Bhanga Bazar Court Mosque
+tzq,1143,m,Bhanga Upazilla Jame Masjid
+mz3,xd9,u,উত্তর নাওড়া জামে মসজিদ
+30j,a6u,m,Kalia Sub Registrar Office Mosque
+2sh,9wr,u,Chandpur Sitarampur Eidgah Maidan
+dce,hj,m,Upazilla Parishad Jame Masjid
+dee,a8,u,Adalatpur Jame Mosjid
+muu,eht,m,Nagorkanda Mosque
+n6b,f2a,m,Buraich Jame Mosque
+46w,bs1,u,Bilbyaoch Koborsthan||Bilbyaoch Kendrio Koborsthan
+43g,btg,u,Eidgah Moydan
+3pu,bpj,m,Bilbyaoch Dakshinpara Masjid
+12f,pxt,m,Gopalganj Powro Jame Masjid
+ub1,e5g,m,Satoir Mosque
+3dx,bud,m,Baka Pashchimpara Jame Masjid
+l5a,qa2,u,শ্রীনিবাসকাঠী দক্ষিণ পাড়া জামে মসজিদ
+3ad,a57,m,Kalia Upazila Central Mosque
+ocv,12hp,u,
+kh9,cda,u,
+35p,ach,m,Upazilla Mosque
+34n,aj6,m,Hospital Mosque
+3cr,a71,u,Kalia Madrasha
+3au,a4w,m,Kalia Bazar Jame Masjid
+44g,bap,m,Bilbyaoch Pashchimpara Madina Jame Masjid
+35n,b5n,m,South Haridanga Masjid
+2wp,a7v,m,Kalia College Masjid
+321,a20,u,Baitun Nur Jame Mosjid
+2yp,a99,m,Mercus Masjid
+3xc,b9y,m,Haridanga Uttarpara Masjid
+3wf,b9p,m,Haridanga Uttarpara Masjid
+45t,bh5,m,Hanafi Masjid
+3ep,b8g,m,Haridanga Dakkhinpara Masjid
+gg6,fdv,m,Bhatiapara Railway Mosque
+gky,gag,m,Madrasa Mosque
+grf,fhx,m,Barashur Poschimpara Jame Masjid
+h0m,fpo,u,
+gdp,gcd,u,Madrasa Mosjid
+46h,bq2,m,Bilbyaoch Modhya Para Mosjid
+46j,brd,u,Bilbyaoch Madrasa
+124b,ufh,m,Moshaujan Jame Mosque
+11jx,uwe,u,সংকরপাসা জামে মসজিদ
+zj5,x6y,u,রাজকান্দা জামে মসজিদ
+zmr,xty,u,গোয়ালডাংগী জামে মসজিদ
+zxm,xlj,u,রামচন্দ্রপুর দক্ষিনপাড়া জামে মসজিদ
+10b9,xfh,u,রামচন্দ্রপুর মধ্যপাড়া জামে মসজিদ।
+xm9,z4e,u,Jodurdia Nura Jame Mosjid
+xkk,z8s,u,Pukhuria Jame Mosjid
+w55,zoh,m,Hamirdi Bus Stand Masjid
+vbk,10br,u,নওপাড়া জামে মসজিদ
+2t5,9wn,m,Chandpur Mosque
+3xn,ba7,m,
+3x8,b9o,m,
+3xl,b9g,m,

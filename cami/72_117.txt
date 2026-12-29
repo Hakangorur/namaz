@@ -1,0 +1,70 @@
+f75,mrk,u,
+ggq,nwe,m,مسجد شهدای گمنام
+ecs,q5o,u,حسینیه سید الشهداء
+i25,mct,m,مسجد صاحب الزمان
+fi3,o31,m,مسجد انصار المهدی (نجف آباد)||Ansar-Al-Mahdi Mosque
+h4b,mlc,m,مسجد قمر بنی هاشم||Qamar Bani Hashem Mosque
+geg,m54,m,هیئت پیروان قرآن||Peyrovan E Quran Mosque
+1276,fsp,u,
+11nx,gix,m,مسجد امام رضا شهر بار
+fce,nr0,m,مسجد امام حسین
+gma,o7h,u,نمازخانه
+6w0,10en,u,
+fsp,mt0,u,مجمع انصار الحسین
+epd,o8c,u,
+flq,mv2,m,مسجد جامع نیشابور||Jameh Mosque of Neyshabur
+fjl,n2b,u,
+fh1,msn,m,مسجد امام صادق||Imam Sadiq mosque
+gzy,mqr,m,مسجد خاتم پیامبران و حضرت زهرا||Khatam Payambaran va Hazrat Zahra mosque
+fcu,m7a,m,
+ejv,lyi,m,مسجد جواد الائمه||Javadol A'emeh mosque
+fcf,oey,m,مسجد بعثت||Be'sat mosque
+fg9,n50,m,مسجد مرتضوی||Mortazavi mosque
+gy2,myp,m,مسجد جامع الرضا||Jame'-Ar-Reza mosque
+edn,nko,u,
+8f6,soj,m,مسجد چوبی||Wooden Mosque
+dnp,o70,s,نمازخانه||Prayer hall
+c71,qy2,u,آرامگاه فضل ابن شاذان||Fazl Ebne Shazan Tomb
+fhg,mu5,m,هیئت شاهزاده علی اکبر||Shahzadeh Ali Akbar mosque
+for,mss,u,تکیه ابوالفضلی
+ft7,mov,u,مهدیه نیشابور
+h3d,m32,m,مسجد فاطمه الزهرا||Fatematozzahra mosque
+f0g,m36,m,مسحد ایستگاه راه‌آهن نیشابور||Neyshabur railway station mosque
+h89,nnm,m,مسجد الهادی||AlHaadi Mosque
+ief,o42,m,مسجد قدس||Qods Mosque
+hsj,nk1,m,مسجد نبی اکرم||Nabi Akram Mosque
+hjb,n6r,m,مسجد چهارده معصوم||14 Ma'soom mosque
+11n2,10lf,m,حسینیه فریزی
+g14,kv6,m,مسجد امام حسن عسکری||Imam Hassan Askari mosque
+hc9,mpa,m,مسجد محمد رسول الله||Mohammad Rasoolollah mosque
+f38,nj9,m,مسجدد باقر العلوم||Bagherol Oloom mosque
+giq,k3x,m,مسجد النبی رسالت
+9z2,3dp,m,مسجد بهروزیه
+k5q,n5s,m,مسجد دانشگاه
+jdx,pir,m,مسجد دانشگاه||Mosque of the university
+3dq,dze,u,بقعه متبرکه حمزه موسی بن جعفر
+1275,fsp,u,
+g77,o5o,m,مسجد سیدالشهدا||Seyyed Alshohada mosque
+hrf,z6f,u,تیغ مزار
+g9q,mbz,m,مسجد صاحب الزمان||Saheb Al- Zaman mosque
+f52,oj6,m,
+fkp,mt9,s,شبستان امام خمینی||Imam Khomeini prayer hall
+guq,lfb,m,آرامگاه بی بی شطیطه||Bi Bi Shatiteh tomb
+gtv,lj4,m,مسجد امام سجاد||Imam Sajjad mosque
+cra,osf,m,امام زاده محروق||Mohammad Mahrooq mosque
+h7b,nx4,m,
+gr8,luy,m,مسجد امیرالمؤمنین||Amir Almo'menin mosque
+jre,o2d,m,مسجد امام حسن مجتبی علیه السلام
+j79,nvp,m,مسجد امام حسین||Imam Hossein mosque
+i9f,nj7,m,
+ghj,mzm,m,مسجد امیر المؤمنین||Amir Al Mo'menin mosque
+hh9,m6a,m,مسجد صاحب الزمان||Saheb Azzaman mosque
+fea,ni1,m,مسجد الرضا||Al-Reza mosque
+fd6,jhd,m,
+fh9,muh,m,
+glf,mwe,m,مسجد رضوی||Razavi mosque
+ekr,nwe,u,
+gra,lgl,m,مسجد نینوا||Neynava mosque
+fqq,mwg,m,مسجد خاتم النبیین||Khatam Al Nabieen mosque
+fxw,n30,m,مسجد آب||Aab mosque
+fv0,nke,m,مسجد شاهزاده قاسم||Shahzadeh Qasem mosque

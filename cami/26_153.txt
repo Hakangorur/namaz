@@ -1,0 +1,5 @@
+ns8,xwt,m,Mosque Masjid Azam
+nv0,xsa,m,Azam Masjid
+fsp,x1m,m,Madeena Masjid
+fhj,wsc,m,Jamia Masjid
+vbi,9mx,u,

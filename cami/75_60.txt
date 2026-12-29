@@ -1,0 +1,132 @@
+3bd,qqs,m,
+5z0,szo,m,
+zgk,gei,m,
+9jp,qxh,m,
+v1e,dgd,m,Gülköy Camisi
+bne,11v1,m,
+bwd,1269,m,
+2ii,11c2,m,
+107f,u3l,m,
+56q,10aw,m,
+5fb,10ah,m,
+6ey,10ll,m,
+6yf,yig,m,
+9aq,ror,m,
+7gf,9gz,m,
+ay,ps2,m,
+3mx,ltd,m,
+a9r,7hq,m,
+aok,6hu,m,
+9fd,4w5,m,
+94y,16n,m,
+3hw,y1v,m,
+5w6,y60,m,
+gmc,lyc,m,Kasaboglu Camii
+g1k,laj,m,
+f31,4x9,m,
+lwm,9gc,m,
+n5t,fjk,m,
+oru,ndn,m,
+p44,nii,m,
+11a2,zir,m,
+pzv,i3u,m,
+qn0,jwb,m,Kuyucak Köyü Camii
+103n,iqa,m,
+108h,iug,m,
+11nt,dpz,m,
+p88,buv,m,
+r9q,f3f,m,
+t5k,h7e,m,
+sv0,ifj,m,
+w4h,ina,m,
+hoy,n2l,m,
+um7,ng,m,
+gru,m3s,m,Ulu Cami
+gp6,lb8,m,
+gwp,ke0,m,Civlazderesi Cami
+gva,k2y,m,Emek Güvenevler Cami
+gtq,jik,m,
+gol,j0d,m,Topraksu Evleri Cami
+gsh,i6i,m,149 Evler Camii
+gbd,j42,m,Cami
+h38,iky,m,
+gao,hs1,m,Burkent Camii
+gm6,kq7,m,Örnekevler Cami
+gdn,llo,m,Nurullah Camii
+gtd,mlx,m,Tasdemir Camii
+gvm,mox,m,Cakmakci Camii
+he0,nb4,m,
+i8n,nqd,m,Toki Cami
+i5b,mw2,m,
+hik,m44,m,Kızılilyas Cami
+ill,nps,m,Mahrukatçılar Cami
+iei,nkh,m,Özeren Cami
+iqe,o5j,m,Et Kombinası Cami
+jjb,pew,m,Kışla Mahallesi Cami
+i6j,nb4,m,Katrancı Cami
+hw1,nh1,m,Depremevleri Cami
+ilf,mwg,m,Secaat Cami
+hxb,mi1,m,Ortayol Cami
+h53,mei,m,Kameriye Cami
+h43,m1n,m,Pazar Cami
+gyq,lzh,m,Kazancıoğlu Cami
+goj,mbs,m,Çınaraltı Abdülkerim Cami
+gkw,mbx,m,Saden Hatipoğlu Camii
+gfj,mbk,m,Hacı Abdullah Camii
+g9s,mdp,m,Necatibey Camii
+giq,lva,m,Şeyhsinan Cami
+glw,m3m,m,Eskiyeni Cami
+gom,lra,m,Nur Cami
+co6,d93,m,
+ays,ct2,m,
+7va,9ly,m,Cami
+hdw,kds,m,
+i78,lvy,m,
+k0z,qqy,m,Cami
+k8m,qyw,m,Cami
+eh5,tw5,m,
+dzj,q5c,m,Üniversite Camii
+10cg,ult,m,
+10dn,utj,m,Güneykent Camii
+10dd,u9k,m,
+y8x,ndk,m,Ulu Camii
+hpv,npp,m,
+uwu,lp,m,Yunus Emre Camii
+gy9,jac,m,Mehtap Yuva Camii
+hgm,lmb,m,Yukari Havaalani Camii
+990,lpy,m,Cami
+8vb,llu,m,Cami
+ai3,p52,m,
+g8k,lvz,m,Hilal Camii
+27i,112z,m,
+heg,mqd,m,Sanayi Site Camii
+s20,z7l,m,
+tyw,vjl,m,
+wys,xpv,m,
+yfp,nhw,m,
+xfh,n1n,m,30 Evler Camii
+omu,12do,m,Cami
+lof,tec,m,Cami
+ri4,wdb,m,Cami
+ume,vp0,m,Cami
+gx5,llm,m,Bahçelievler Yeni Cami
+j0p,o5i,m,Yeni Sanayi Cami
+1aw,5lf,m,
+st3,o89,m,
+sxc,ody,m,
+t0b,o62,m,
+ma,vvy,m,
+mf,w0f,m,
+m8,w86,m,
+g3h,umu,m,Cami
+d9z,w5q,m,Cami
+x9s,ace,m,
+lgy,p3,m,
+l6g,uu,m,Başmakçı Cami
+uy9,ttr,m,Cami
+125z,d8e,m,
+1058,6rc,m,
+kzk,11oy,m,
+od8,42t,m,
+6jz,7eb,m,
+7ni,9eu,m,

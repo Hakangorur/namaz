@@ -1,0 +1,12 @@
+evb,gzh,m,مسجد الأنصار||Al Ansar Mosque
+ezd,i0a,u,
+ee0,fqp,u,
+f1f,hae,m,مسجد الصالحين||Al Saliheen Mosque
+g82,i83,u,
+fqs,i9o,u,
+gmn,i9o,u,
+fa9,i4d,m,مسجد معان الكبير||Ma'an Grand Mosque
+frs,gw5,m,مسجد الغمامة||Al-Ghamama Mosque
+fr5,h77,m,مسجد اليماحي||Al-Yamahi Mosque
+fu1,hx0,m,مسجد طيبة||Tayba Mosque
+eh7,itv,u,

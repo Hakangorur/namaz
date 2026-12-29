@@ -1,0 +1,15 @@
+axm,yam,m,Riketi Mosque რიყეთის მეჩეთი
+bw4,4f8,u,მეჩეთი
+bfs,5yt,u,გეგელიძეების მეჩეთი ( ჯამე)
+axe,3rp,u,ცხმორისის ჯამე (მეჩეთი)
+uf3,ypc,m,ზოტის ჯამე||Zoti Mosque
+dga,nrd,u,
+auf,vm2,u,ბეღლეთის ჯამე
+dnh,cg8,u,
+dyi,o9t,u,
+6z7,ypi,u,სამსმელოს მეჩეთი
+169,hqn,m,
+9jh,o7v,m,
+udt,ypi,m,ზოტის ახალი მეჩეთი||Zoti New Mosque
+zu0,yn,m,
+b3p,snp,u,

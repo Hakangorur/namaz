@@ -1,0 +1,70 @@
+ho,2vu,u,
+4su,1nt,u,
+7cb,quv,m,Mosquée Biyadate
+11r,1j1,m,جيل الي مسجد الشرايبي
+4bd,qx,m,White Mosque
+4sm,1b3,m,mosquée al lazaz
+av,88,m,Moquée Rida|مسجد الرضا
+4vm,2ga,m,Mosquée Al Andalous مسجد الأندلسيين|مسجد الأندلسيين|Mosque of the Andalusians
+49j,s1,u,
+4df,ft,m,Mosquée Moulay Abdellah مسجد مولاي عبد الله|مسجد مولاي عبد الله|Moulay Abdallah Mosque
+4fn,ne,m,Grand Mosque of Fes el-Jdid|المسجد الأعظم لفاس الجديد
+54c,225,u,Mausolée Sidi Ahmed Tijani زاوية سيدي أحمد التيجاني|زاوية سيدي أحمد التيجاني|Mausoleum of Sidi Ahmed al Tijani
+504,1y1,u,Mausolée Moulay Idriss II زاوية مولاي إدريس الثاني|زاوية مولاي إدريس الثاني|Mausoleum of Moulay Idriss II
+509,1pz,m,Mosquée Sharabliyyin
+4pr,16u,m,Mosquée Abi al Jonoud مسجد أبي الجنود|مسجد أبي الجنود|Abi al Junud Mosque
+50x,21f,u,Madrasa al-Attarine مدرسة العطارين|مدرسة العطارين|Al-Attarine Madrasa
+4xy,20q,u,Médersa Cherratine مدرسة الشراطين|مدرسة الشراطين|Cherratine Madrasa
+4xs,24d,u,Médersa Seffarine مدرسة الصفارين|مدرسة الصفارين|Saffarin Madrasa
+4tp,22i,m,Mosquée R'cif مسجد الرصيف|مسجد الرصيف|R'cif Mosque
+s25,rao,u,
+hp,2vu,m,
+ks,2c9,u,
+4ur,23e,m,Mosque El Bestounia مسجد البستونية|مسجد البستونية|Mosque El Bestounia
+m7r,q3w,u,
+m5w,pt2,u,
+31u,af,m,Mosquée de Tunis مسجد تونس|مسجد تونس
+2f2,85,m,مسجد يوسف بن تاشفين
+11n,pc,u,Jamaï Hafssa
+c6,15j,m,Mosquée Saad Ibn Abi Wakkas مسجد سعد بن أبي وقاص|مسجد سعد بن أبي وقاص
+142,7g,m,Masjid Moulay Idriss I
+8zn,102q,u,
+3le,cd,u,Dar Al Qoran
+1m0,ih,m,Mosquée Bouramana
+ul,2kd,m,Masjid Al Nour
+13x,2sa,m,Masjid Al Iman مسجد الإيمان|مسجد الإيمان
+ux,277,m,Masjid Salman Al Farisi مسجد سلمان الفارسي|مسجد سلمان الفارسي
+1j5,2jc,m,Mosquée Meriem Borkaoui
+1mi,2je,u,
+1tm,299,u,
+2ly,1ab,m,Mosquée Riad مسجد الرياض|مسجد الرياض
+5af,1v5,m,Masjid Bab Guissa مسجد باب عجيسة|مسجد باب عجيسة|Bab Guissa Mosque
+4sq,1c1,m,Mosquée Bou Inania
+1rt,929,u,
+4hj,1uw,u,
+4p5,1ho,u,
+4zw,1nz,u,
+49j,s1,m,Jamaa Alhambra جامع الحمراء|جامع الحمراء|Red Mosque
+4zw,229,m,Mosquée al-Quaraouiyine جامعة القرويين|جامعة القرويين|Al-Qarawiyyin Mosque
+5gs,2ko,m,Ansar mosque
+571,2r4,u,
+517,6i,u,
+19x,284,m,Rahma الرحمة|الرحمة
+1l6,1tq,m,
+1u3,3v,u,
+tb,1wf,m,Mosquée El Abawayne|مسجد الابوين
+48i,s1,u,
+44k,u1,u,
+4ce,yb,u,
+48o,x4,u,
+4ek,vm,u,
+4qx,1by,u,
+4s6,1as,u,
+4uc,1ab,u,
+4ve,1dv,m,Mosquée sidi Ala
+49f,ny,u,
+4by,os,u,
+4ym,1lw,u,
+4zg,1tf,u,
+3m3,34f,u,
+178,1r3,u,

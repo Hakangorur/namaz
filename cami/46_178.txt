@@ -1,0 +1,90 @@
+xxf,ddh,u,Naldanga Central EidGah Field
+mc9,2p,u,হাজরাখানা নূরবাগ জামে মসজিদ
+m7p,90,u,হাজরাখানা কেন্দ্রীয় জামে মসজিদ
+m9z,ck,u,হাজরাখানা ঈদগাহ ময়দান
+m9f,mk,u,হাজরাখানা পূর্বপাড়া জামে মসজিদ
+bie,fns,m,Dalmil Mosque
+c2f,fty,m,Rail Gate Mosque
+cdt,fah,m,Kharki Mosque
+o2d,wja,u,
+dfm,g89,m,Government Quarter Mosque
+dkl,g6m,m,Koborshtan Mosque
+dou,gp3,m,Marcus Mosque
+czf,g6w,m,Jessore Sadar Hospital Mosque যশোর সদর হাসপাতালে মসজিদ
+uxb,aip,u,দক্ষিন আড়পাড়া জামে মসজিদ
+aqm,j98,m,Rajarhut Truck Jame Mosque
+d4d,h12,u,জামিয়া কাসিমিয়া আরবিয়া মাদ্রাসা
+10ze,mq4,u,
+116g,nhu,u,
+dpn,f16,u,
+uxu,40d,m,Elangi Bazar Jame Mosque
+btf,ge6,u,MHIT FIRM
+20n,v2u,m,Nowapara Shahi Mosque/Nowapara Pirbari Mosque
+nlg,ape,m,গলাকাটা মসজিদ||Golakata Masjid
+nli,aj2,m,জোড়বাংলা মসজিদ||Jor Bangla Masjid
+co2,fzr,u,Jessore Eidgah
+cva,h4a,m,Baitul Mamun Masjid
+10nu,azr,m,Bishaykhaly Madrasa Mosque
+5ea,2hs,m,Charatala Jame Masjid চারাতলা জামে মসজিদ
+7gp,6wg,m,Hazarali Centeral Mosque
+7r7,7em,m,Baitil Huda, Par Bazar Jame Masjid
+7p8,7nv,m,Boro Jame Masjid
+7uq,7re,m,Jhikargacha Bus Stand Jame Masjid
+81c,82a,m,Madrasa Mosque মাদ্রাসা মসজিদ
+94k,9ha,u,Laujani Bajar Jame Mashjid
+99e,9wi,u,KIOC Mashjid
+9eh,a2j,u,Dorgah Mashjid
+9d7,adm,u,Sotomeghla Uttor Para Jame Mashjid
+9r7,auz,u,Natunhat bazar zamemashzid
+ay1,dtw,m,Jama Masjid krncabati কৃঞ্চবাটি জামে মসজিদ
+cb3,fuq,m,Jessore Zilla School Mosque
+cs2,g1y,m,Jessore Collectorate Mosque
+cv1,g9g,m,Daratana Jame Masjid
+ci6,h45,m,Bus Stand Jame Masjid বাস্ট্যান্ড জামে মসজিদ
+y5z,am2,u,Jame Mosjid জামে মসজিদ
+wr6,am8,m,Bakulia Madrasah & Mosque
+wel,amh,m,Livestock Office Mosque
+vht,ae7,u,
+lpn,c1f,m,Muradgor Bazar Jame Masjid মুরাদগড় বাজার জামে মসজিদ
+fdi,dn5,u,
+f9m,dth,m,Signal Mosque সংকেত মসজিদ
+d9i,ghy,u,জেল রোড জামে মসজিদ, যশোর।
+dog,ghl,u,New Market Mashjid
+e3p,ghz,m,Kismat Nawapara Jama Masjid কিসমত নওয়াপাড়া জামে মসজিদ
+gqi,hgh,m,Panchbaria Mollapara Jam E Masjid
+kd0,ih6,m,Kudaliya Market Jama Masjid কুদালিয়া বাজার জামে মসজিদ
+l1m,ith,m,Khajura Atimkhana Jame Masjid খাজুরা এতিমখানা জামে মসজিদ
+l8d,jen,m,Khajura Bus Stand Jame Masjid খাজুরা বাস স্টাণ্ড জামে মসজিদ
+p0y,ocj,m,Vobanipur Jame Mosque
+p3l,oi0,u,সীমাখালী বাজার কেন্দ্রীয় জামে মসজিদ
+p3f,ojs,u,সীমাখালী বাজার কেন্দ্রীয় জামে মসজিদ & ঈদগাহ
+rre,ryo,m,Gopal Gram Mosque
+say,rba,u,কৃষ্ণপুর জামে মসজিদ
+dzn,es7,u,Nuton Khairtola Jame Mosjid
+11uy,x4p,m,Bepari Para Jame Masjid বেপারী পাড়া জামে মসজিদ
+11zz,x7m,u,Sheikh Para Jame Moshjid শেখ পাড়া জামে মসজিদ
+126s,x91,u,বিত্তিপাড়া-শেখপাড়া জামে মসজিদ
+12dk,xcu,m,Magura Bus Terminal Jame Mosque মাগুরা বাস টার্মিনাল জামে মসজিদ
+19z,vp4,m,SAF Jamea Masjid
+284,uu1,m,High School Gate Jamea Mosque
+2da,urk,u,Noapara Bazar Jame Mosjid
+38c,twl,u,Nowapara Jame Mosjide
+3w8,trw,m,Noapara Jute Mill Mosque নওয়াপাড়া জুটমিল জামে মসজিদ
+4e7,t94,m,Vangagate bazar jame mosque
+4mw,t43,m,Raz Textile Mills Mosque রাজ টেক্সটাইল মিলস মসজিদ
+5sf,ses,m,Chengutiya Bazar Mosque Mosque
+9wf,mxz,m,Rupdia Petrol Pump Mosque
+9rj,mdi,m,Bus Stand Mosque
+9tl,m0d,m,Bottola Mosque বটতলা মসজিদ
+9t4,luo,m,Chaulia Masjid
+9wk,kxb,u,
+c1y,h8x,m,Siddikia Jame Masjid
+c2j,fsx,u,
+k8w,1qv,m,
+mc9,2p,u,হাজরাখানা নূরবাগ জামে মসজিদ
+dl6,gyj,m,BADC Mosque
+coc,ext,u,বাইতুল আরাফাত জামে মসজিদ
+cmd,fwr,u,
+cmo,fh3,u,স্টেডিয়ামপাড়া জামে মসজিদ
+cfy,fk5,u,
+d9x,g28,m,Ghop Nowapara Road Mosque

@@ -1,0 +1,44 @@
+as6,8if,u,Qədim Məscid
+6sv,hya,u,Mərzəndiyə kənd Məscidi
+9w0,b9n,u,İmamzadə Məscidi
+9as,agx,u,Yeddi Kümbəz Məqbərəsi
+l1k,6go,u,Yaddaş lövhəsi
+hg3,73,u,Dilman Məscidi
+1tq,xhj,u,Heydər Məscidi
+2l9,x4n,u,Qobustan Mərəzə Cümə məscidi
+586,tj1,u,Məscid
+ly6,7iv,u,Şəms məscidi
+mql,5oq,u,Gözəl Kainat məscidi
+8f8,axi,u,Məscid
+44j,be0,u,Yaşıl Məscid
+5js,9di,u,Adnalı Məscidi
+73l,89g,u,İmam Hüseyn Məscidi
+29d,ad2,u,Seyidxanım Məscidi \ Nüydi
+2y1,eox,u,Əbülfəzl Ağa Məscidi
+76,cyu,u,İmam Həsən Məscidi
+mm,o06,u,
+jh,nvb,u,Həzrəti Əli Məscidi \ Bədəlli
+acq,3sn,u,Cümə Məscidi \ Qaravəlli
+b9f,39y,u,Azadlıq Məscidi
+6fk,4li,u,İmam Zaman Ağa Məscidi \ Kərkənc
+8ns,4p7,u,Qardaşlıq Məscidi
+bmm,12d,u,Ata Yurd Məscidi
+cp9,22r,u,Hacılar Məscidi \ Muğanlı
+95d,aae,u,
+2bo,m2j,u,Şeyx Eyyub Baba Piri
+q2u,4q0,u,Məscid \ Dəmirçi
+9au,ait,m,
+9ak,ahy,m,
+9ao,ahg,m,
+79h,fmy,u,Pirsaat Piri||Pirsaat Sanctuary
+9au,afh,m,
+9ah,agq,m,
+9al,agc,m,
+9ar,ag5,m,
+9se,b3f,m,Şamaxı Cümə Məscidi||Juma Masjid of Shamakhi
+msh,4qo,u,Məmləkət məscidi
+gl3,a88,u,Çəhrayı Məscid
+eo1,a3l,u,Xanzadə Məscidi
+d8d,blk,u,Haqq Məscidi
+pw,4dy,u,Şəfayət Məscidi
+2mc,7,u,Havvaxanım Məscidi

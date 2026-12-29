@@ -1,0 +1,37 @@
+qxy,qal,m,
+azr,vjm,m,جامع شقيق شمران
+rs4,4kd,m,مسجد الصفا الأثري
+6xe,27o,m,مسجد صغير
+5l6,21q,m,مسجد حمادة
+4il,2uj,m,مسجد
+4kc,39h,m,مسجد الصلعة
+7d4,1ok,m,مسجد
+4oq,3hl,m,مسجد عنقة
+9qw,11dr,u,
+9u6,11u6,u,
+9tk,1128,u,
+9p5,10ig,u,
+950,10ic,u,
+e8v,x7p,u,
+dsw,wem,u,
+628,zon,u,
+61r,101r,u,
+5th,zhb,u,
+684,z4p,u,
+6c9,zb2,u,
+71d,yzm,u,
+58l,z9u,u,
+5kj,zd1,u,
+4n9,yv9,u,
+4w2,z63,u,
+4hj,ysj,u,
+2jc,yxi,m,مسجد التوحيد
+1wk,yur,u,
+1um,y3q,u,
+fq,yv6,u,
+522,zjl,m,السدرة الأثري||Sidrah Historical Mosque
+4g1,z75,u,
+1us,y3m,m,
+5lu,11qn,m,مسجد السلام
+50f,yz9,s,مصلى العيد وسط سبت العلاية
+562,zln,m,جامع السوق الشعبي||Old Market Mosque

@@ -1,0 +1,20 @@
+4u8,11rs,u,Centerville Islamic Center
+ndo,gko,m,As-Salam Mosque
+xdw,dt3,u,Bay Area Islamic Center
+xlo,aeb,m,Muhammad Mosque 72
+a71,yu2,m,Masjid Abu Bakr Al-Siddiq
+7f2,wib,m,Masjid Al-Huda
+7e3,wib,m,
+68h,ycu,m,Al Masjid Al Jamea
+m6f,64j,m,Al Tawheed Mosque
+rxd,j2z,m,Berkeley Masjid
+i41,6fg,u,Islamic Center of San Francisco
+pl6,hxd,m,Lighthouse Mosque
+nbu,i7c,u,Islamic Cultural Center of Northern California
+lps,6sz,u,Islamic Society of San Francisco
+ooc,hx4,u,Oakland Islamic Center
+l3e,hqb,u,Islamic Center of Alameda
+qq1,h71,m,Masjid Abu Bakar
+yor,cwx,m,Masjid Al-Rahman
+1qz,hee,m,Yaseen Foundation
+lsk,6s9,m,Alsabeel Masjid Noor Al Islam

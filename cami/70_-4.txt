@@ -1,0 +1,58 @@
+3mg,fpm,m,مسجد دار بن فارس||Masdjid Dar Benfares
+l7,jba,m,Mosquée Imam Ali
+uq,jen,u,Sidi Yahia|سيدي يحيى
+5ud,gy4,m,Mosquée Dar-Bentata
+2ml,eu5,m,Mosquée Sidi-Daoued
+38w,f0h,m,Mosquée Tahar
+499,fw2,m,mosquée Khendek-Elfoul
+3sb,gjq,m,mosquée Ouled-Mhamed
+2wu,h8i,u,
+pv,jfe,u,Haddadine|حدادين
+91m,h1h,m,مسجد سيدنا يوشع||Sidna Youchaa Mosque
+em,j6o,m,
+2r8,qm3,u,
+2ou,uyv,m,Mosquée Moad Ben Djabal
+qs,10ic,u,
+2ou,udn,m,Mosquée Malek Ben Anas
+2rj,uq7,m,Mosquée Asaad Ben Zrara
+32y,gto,m,Mosquée Imam Elghazeli|مسجد الامام الغزالي
+2i0,hwe,m,Mosquée Salem
+3g5,i5l,m,Mosquée Khouriba
+hto,zc0,m,مسجد عمر الحق
+6bk,yg1,u,
+8oh,g8l,u,
+3bk,8op,m,مسجد الإمام الباجي
+hxx,12e4,m,مسجد موسى بن نصير
+i29,123x,m,Mosquée Hassen Ben Tabeth|مسجد زيد بن ثابت
+jl2,1077,m,Mosquée Abi Hamed Al Ghazali|مسجد أبى حامد الغزالي
+joc,zu3,u,
+drc,qr9,u,
+18n,inl,u,Abd El Moumen Ben Ali|عبد المومن بن علي
+e9v,11s2,m,Mosquée Okba Ibn Nafaa|مسجد عقبة بن نافع
+fkd,10s2,m,مسجد أولاد عزوز|مسجد عمر ابن الخطاب
+ek4,125a,m,مسجد الإمام أشهب
+g60,11lg,m,مسجد سيدي الغزولي
+g8s,10yd,u,
+6tu,apw,m,
+4fs,dys,u,
+6d4,au3,u,
+ku0,12eb,m,Mosquée Zouanif|مسجد زوانيف
+2mm,v5t,m,Mosquée Djaber Benabdallah
+hk5,zlk,m,مسجد البوحميدي
+hjn,zxq,m,مسجد البوحميدي
+3mg,fpo,m,
+12q,j7q,m,Mosquée Ibnou Badis
+mo,jio,m,الجامع الكبير|المسجد الكبير|Great Mosque
+516,b94,m,mosquée Byayat
+7p2,asq,m,مسجد البشير الإبراهيمي
+32m,htl,u,
+5l2,hl9,m,Mosquée de Melala
+49c,fw2,u,
+3yi,cfl,u,
+743,a6n,u,
+4tq,dx0,u,
+6t1,f2y,m,
+7ux,fnl,m,Mosquée de Ouled Ali
+7vr,f8v,m,
+129,ig4,u,
+6os,bbw,u,

@@ -1,0 +1,10 @@
+32f,vx7,m,مسجد||Mosque
+8fc,w6o,u,مقام الشيخ عبد الرحمن الدجاني||Maqam sheikh ‘Abd ar-Rahman al-Mujarmi
+nch,104v,s,مُصلى السيّاح||Siah Musalla
+7jo,z4e,m,مسجد الفردوس
+7wy,z10,m,مسجد التقوى||Al-Taqwa Mosque
+7gb,ysx,u,
+75f,z1f,u,
+njc,1094,m,جامع سيدنا محمود||Mahmood Mosque
+2hf,vv4,m,مسجد عثمان بن الخطاب
+2uv,vsu,m,مسجد عمر بن الخطاب||Omar Bin Al-Khattab Mosque

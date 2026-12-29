@@ -1,0 +1,30 @@
+jfm,s72,m,Molla Mustafa Camisi||Molla Mustafa Jami
+jdh,scr,m,İsmi Han Camisi (XVII-XVIII)||Ismi Khan Jamisi (XVII-XVIII)
+qit,waz,m,Мечеть
+ah5,ym6,u,
+nrn,10q7,m,Мечеть
+j7b,tio,m,Большая Ханская мечеть||Great Khan Mosque
+ijy,shn,m,Махмуд-ефенді Джамі (Mahmud-Efendi Cami)
+e2r,q9g,m,Мечеть села Сююр-Таш (Süyür Taş Camisi)
+mhc,nfx,m,Кючук-Яшлав Джамісі (Küçük Yaşlav Camisi)
+mfm,vwu,m,Улакли Джамісі (Ulaqlı Camisi)
+mfl,vwm,u,
+qng,cr8,u,Алма-Тархан (Alma Tarhan)
+j6p,t0e,m,Sırlı Çeşme Camisi||Syrli Cheshme Mosque
+jfl,s73,m,Molla Mustafa Camisi||Molla Mustafa Jami
+o2c,8ik,u,
+3uv,zgn,m,Мечеть Коккоз Джамиси
+y0h,mhc,m,Булганак Джамісі (Bulğanaq Camisi)
+43v,zi4,m,Мечеть Али-Бея Булгакова
+3va,yix,m,Куртлер-Маале Джами (Кутлеровская)
+ah5,ym7,m,
+j9x,t3t,m,Орта Джами
+nri,10q1,u,
+ccm,ju4,m,Заланкой Джамісі (Zalanköy Camisi)
+gv4,3xs,m,Мамашай Джамісі (Mamaşay Camisi)
+jdg,scr,m,İsmi Han Cami||Ismi Khan Jami
+izk,t9t,m,Asma Quyu Camisi
+j8n,qrp,m,Дервиш-Джами Мечеть
+86w,1gv,m,Соборная мечеть Акъяр Джами
+j65,tty,m,Тахталы Джами
+pbb,6wv,u,

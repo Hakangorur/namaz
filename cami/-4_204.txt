@@ -1,0 +1,40 @@
+i3c,v3n,s,Musholla
+121b,6ij,m,Masjid Jihadul Ihsan
+i57,vs2,m,Masjid Baitur Rahim
+hj5,106m,m,Masjid Muhajirin
+6wd,n4e,m,Masjid Miftahul Jannah
+1r9,tbf,m,Masjid Raya Asy-Syuhada
+eyx,jr6,s,Musholla Nurul Huda
+ou5,w8c,m,Al-Mubarok
+w98,pkx,m,Al-Hidayah
+jwm,aje,m,Baitul Khairat
+rto,alm,m,Al-Muhajirin
+r8l,aoc,m,
+o5t,bvy,m,
+1tl,tab,m,
+3pw,d9r,m,
+z8p,dry,u,
+hrw,v0p,m,Masjid Baiturrahman
+hrr,v0o,m,
+nm8,zqk,m,
+y0j,e4m,m,Masjid Almuhajirin
+uyn,od5,u,
+122l,4p2,m,Masjid Istiqomah
+tfb,gjl,u,
+116o,9pg,u,
+127o,7xo,s,Musholla
+10wv,3dw,m,
+10jl,48i,u,
+11dt,9v6,u,
+12eg,3tp,u,
+12fw,5cn,s,Musholla
+u7l,h0d,s,Musholla
+11ck,9f3,m,
+t2q,euj,m,Nurul Ihsan
+xyk,e59,m,
+xp1,brn,s,Mushola AN - Nur
+wdu,c5,u,
+vlc,mm,s,Musholla
+wjh,1iz,m,Masjid An Nur
+lf8,12ie,m,Masjid Al-Mutaqin
+12jn,qns,m,Masjid Nurussaadah

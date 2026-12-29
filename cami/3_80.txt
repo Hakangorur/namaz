@@ -1,0 +1,72 @@
+jko,57z,m,Hudheifa Mosque
+jkm,69u,m,Mosque
+jac,6iz,m,Salahudiin
+in7,4xd,m,Akhuda Mosque
+i0t,5d0,m,Guguf Mosque
+j9c,5jb,m,Orahey Mosque
+jg4,60x,m,Mosque
+ka4,9q5,m,Afarshanle Mosque
+ipx,api,m,Lanbib Mosque
+l8s,muk,m,Arbaqerasow Mosque
+l9b,mr8,m,Arbaqerasow Mosque 2
+j7m,4mt,m,Prison Mosque
+idd,4fj,m,Hodan Mosque
+hez,4ir,m,Mosque
+hq5,50b,u,
+i3g,55n,m,Mosque
+iry,5bs,m,Mosque
+jhl,494,m,AP Mosque
+iyd,4de,m,Jamia Mosque
+j6q,4d0,m,Masjidul Noor/ Wajir Oldd Mosque
+iq6,4td,m,Mosque
+j7l,5gi,m,Mosque
+j8q,5qg,m,Mosque
+igo,3ii,m,Al Rahim Mosque
+j4h,3u1,m,Masjidul Sunni
+jvi,45i,m,Masjidull Rowdha
+irp,2r6,m,Mosque
+i8h,3we,m,Al Najat Mosque
+hij,3fo,u,
+i8m,31g,m,Mosque
+jmt,3rv,m,Masjidul Al Rahman
+irk,364,u,
+j2a,31e,m,Mosque
+kux,3o0,m,Mosque
+l18,34u,m,Mosque
+jjb,57c,m,Al Hidaya Mosque
+jsq,6j7,m,Mosque
+jun,5o2,u,
+k2d,60g,m,Mosque
+k2r,56n,m,Mosque
+k8y,4n2,m,Mosque
+kbf,5lt,m,Mosque
+kvv,4m6,m,Mosque
+l33,5ht,m,Mosque
+lm7,5yk,m,Mosque
+jl9,4jq,m,Orahey Mosque
+k37,2ic,m,Mosque
+kdb,35x,m,
+khr,2qx,m,
+v01,tv,m,Katote Moasque 2
+v6h,x3,m,Katote Moasque
+t13,jtq,m,Dasheq Mosque
+m03,892,m,Johar Mosque
+9nj,bc,m,Masjidul Noor Lehele
+cxc,5zn,m,El-Adow Mosque
+f8h,1u,m,Wachir Mosque
+k00,26z,u,
+jme,2g8,m,
+i8g,31k,u,
+iy3,4de,m,
+34a,f3a,u,
+qnn,7em,m,Rahman Mosque
+q9q,7i3,m,Rahma Mosque
+q9n,7id,u,
+qm5,7g0,u,Madarasa
+qnh,7ex,u,
+jtg,21o,m,
+jg3,369,u,
+ka9,9q6,m,
+k46,3zy,u,
+ke7,3pk,u,
+tf5,k8i,u,

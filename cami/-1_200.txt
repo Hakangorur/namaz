@@ -1,0 +1,240 @@
+em7,u8z,u,
+h07,wlk,m,Mesjid Jami'k Koto Marapak
+egg,u3o,s,Surau Balai Banyak
+e71,ua3,m,Masjid Jami' Tigo Baleh
+ei6,sx4,u,
+qy5,9a7,m,Masjid Nurul Huda
+ell,tkf,m,Masjid Ahmad Karim
+4g0,uuv,m,Masjid Al-Hidayah Bintungan Panyalaian
+4tp,uyl,m,Masjid Nur Ilahi Pincuran Tinggi
+foa,r3m,u,
+ey0,tbk,u,mushala asyabirin
+dul,2bn,m,Masjid Al Hikmah
+hc2,h12,m,Mesjid Raya Bayur
+cik,tj7,m,Mesjid Safinatullah
+f7l,sf8,u,
+g87,tah,u,
+858,v4g,m,Mesjid Jami' Darrussalam Koto Baru
+jb3,ynf,m,Masjid Al-Muslimin
+jfn,yht,u,Mushalla
+ic7,za0,u,
+els,y9x,u,Nurul Ikhlas
+dzd,yow,u,Lasi Tuo
+g0r,vlk,m,masjid Nurul Huda, Tanjung Alam
+f26,u3z,m,Masjid Jamiak Gunjo
+gt7,z11,u,Nurul Islam Bonjo
+580,v53,u,
+5vq,vub,u,
+4u1,wg7,u,
+4oy,uy9,u,
+3wu,vfx,u,
+e0q,t2n,u,jamik
+e09,rkn,m,Masjid Raya Koto Gadang
+fd2,scr,m,
+fdq,sk7,m,
+etq,s91,s,musholla Taman Panorama Lobang jepang
+fh1,sl7,m,Masjid Darul Ikhlas
+i0w,l4k,m,Masjid Jami' Lawang Tigo Balai
+eai,tt6,m,Masjid Al-Ijtihad
+dkw,t8m,m,Masjid Al-Falah Jambu Air
+fjc,rb8,u,Mushalla Al Hidayah
+p8j,11n1,m,Masjid Istiqlal
+otb,11de,m,Masjid Nurul Hidayah
+oxw,11ao,m,Masjid Nurul Falah
+p1a,10hu,m,Masjid Agung Sawah Baruah
+oge,10dn,m,Masjid Taqwa Soriak
+3xm,12az,u,
+f1u,sqh,m,Mesjid Agung
+dsa,tqy,m,Mesjid Jamiak Aur Kuning
+g0r,tl6,u,MESJID IHSAN INKORBA
+f5a,sri,s,Surau Inyiak Djambek
+jle,fqo,m,Mesjid Syuhada Koto Baru
+k6z,fu0,s,Surau Nurul Iman Hulumambu
+k4w,fif,s,Surau Taban
+jpa,fow,s,Surau Guguak
+jpk,fnh,s,Surau Kapeh
+jp1,fmk,s,Surau Tinggi
+jpb,flq,s,Surau Bancah
+jnx,fpb,s,Surau Aua
+jkt,fr4,s,Surau Tangah
+jkt,fsl,s,Surau Gadang Usang
+jj7,fr6,s,Surau Pincuran Tujuah
+jb3,fpb,s,Surau Pincuran Ruyuang
+jau,fax,m,Mesjid Istiqomah
+je3,f50,u,Mushala Tj. Batuang
+jzk,f50,s,Surau Inyiak
+kb1,f5o,m,Mesjid Nurul Iman Koto Tinggi
+jsm,g50,s,Surau Situpo
+jle,fv6,s,Surau Asahan
+78t,tnu,m,Masjid Nurul Ihsan
+i1u,tt8,u,Mushalla Al Hijrah
+ym0,rn4,m,Masjid Raya Koto Tinggi
+64v,6tr,m,Masjid Taqwa Sungai Geringging||Taqwa Mosque
+jzk,f50,s,Surau Inyiak
+7b4,uex,m,Masjid Haji Miskin
+78p,tnu,m,
+2wp,v8l,m,Masjid Nurul Amri
+8ek,uwg,m,
+ei5,sx2,m,
+303,u4j,m,Mushalla Al-Iman
+2wt,u93,m,Masjid Nurul Iman
+2sz,u4w,m,
+2r4,u27,m,
+2oz,tqm,m,Masjid Jami' Nurul Huda
+2hl,tkf,m,Mushalla Al-Muhajirin
+2m0,tho,m,Mushalla Al Istiqomah
+27b,sre,m,Mushalla Ihsan
+2bl,t15,m,Masjid Nurul Hidayah
+2ho,t3k,m,
+2ke,t8b,m,Masjid Al-Muttaqin
+2e1,uaa,m,Mushalla Fitrah
+211,ua8,m,Mushalla Nurul Falah
+297,v7k,m,Masjid Ilham
+2f9,vam,m,Masjid Nurul Furqan
+2as,umm,m,Masjid Uswatun Hasanah
+2al,uxu,m,Masjid Al-Ikhlas
+26l,uad,m,Mushalla Nur Hidayah
+26t,vdj,m,Masjid Nurul Yaqin
+1xm,v89,m,
+25w,w2x,m,Masjid At-Taqwa Ngalau Gunuang
+22f,wo2,m,
+25e,wt2,m,Masjid Nurul Islam Ekor Lubuk
+21r,vqe,m,Mushalla Husnul Khatimah
+1xq,xdn,m,Mushalla Fajar Islam
+1rc,wd1,m,Mushalla Thariqatul Islam Sago
+1py,vuu,m,Masjid Aufu Bil Uqud
+2ge,wx5,m,
+2gc,wxb,m,Masjid Asasi Nagari Gunuang
+36n,wg5,m,
+2xb,wlj,m,Mushalla Nurul Hidayah
+2wj,wg7,m,
+2f6,wxy,m,
+2i6,wof,m,
+2qb,wn5,m,Masjid Nurul Huda Gunuang
+2zj,vo0,m,Mushalla Fajar Huda
+3qx,utk,m,
+3hr,uv6,m,
+3cq,ull,m,
+1sh,vnq,u,Islamic Center Padang Panjang
+16j,qaw,m,Masjid Hidayatullah Lembah Anai
+2po,v8v,m,Masjid Taqwa Muhammadiyah
+fea,str,u,
+gjf,sob,m,
+104u,h07,m,
+zi5,hxx,m,
+yi0,g6h,u,
+y3m,g2l,m,Masjid Taqwa
+xr9,g44,m,Masjid Baiturrahman
+u8e,h3a,m,
+tbn,hp1,m,
+jic,qs8,m,
+g0m,s5o,m,Masjid Muslimin
+fte,rs7,m,
+fvi,rpc,m,
+fn5,sx4,m,Masjid Syukra
+g88,tai,m,
+foj,u90,m,Masjid Tablighiyah
+fpp,tsg,m,
+fma,tfz,m,
+fjk,t3w,m,
+dzv,u55,m,
+dxs,tra,u,Darul Wustha
+7vq,v9t,m,
+6ma,vdd,u,
+5xj,v4p,u,
+61o,v6l,m,
+62e,v8l,m,
+5m3,v1t,m,
+5m5,v97,m,
+57w,v98,m,
+361,uqx,m,
+3gv,v32,m,
+3aj,v1m,m,
+39k,uxn,m,
+3wc,uyh,m,
+3gj,vba,m,
+3mb,ve7,m,Mushalla Al Mujahadah
+3hz,v7q,m,
+2zx,uox,m,
+2pb,uok,m,
+2wv,usz,m,
+2kk,v7u,m,
+2cb,vjg,m,
+2ge,vmo,m,
+ygt,ezf,u,
+ds6,trn,m,Mesjid Jamiak Aur Kuning
+f6v,sts,m,Masjid Al-Akram SMAN 1 Bukittinggi
+4iz,v03,s,Surau Tahfidz Jorong Bintungan
+4tq,uym,m,Masjid Nur Ilahi Pincuran Tinggi
+43b,20g,m,Masjid Nurul Iman
+ayg,u60,u,
+3en,1nq,s,Surau Ambacang
+3om,21b,s,Surau Jariang Padang Jambu
+fqv,rwv,m,
+f1z,t3o,m,mesjid darusalam
+f7e,siz,m,Masjid Raya Bukittinggi
+gfh,s7c,m,Masjid Baburrahmah
+eq5,sj5,m,Mesjid Nurul Yaqin
+evi,s4f,u,Al-Ikhwan
+g2a,rzs,m,
+dja,tdr,m,Masjid An-Nur
+fnm,sd0,m,
+ejn,sni,u,
+2nu,v0l,u,Jihad
+2o5,ujz,u,
+hbm,sdl,m,
+e9p,2d9,m,Masjid Nurul Falah
+78v,vg5,u,Mushalla Ikhsan
+72g,vs9,m,
+751,vdx,m,
+ehf,ye2,s,Musholla Nurul Ikhlas
+ejg,y2s,s,Musholla Katimbuang
+e7j,xuh,m,Masjid Baiturrahman
+gl0,uvw,m,Mesjid Mujtahidin
+ggq,v5q,u,Mushala Mujtahidin
+gsn,uzm,u,Mushala Barkah
+gxj,vkk,m,Masjid Jami', Lungguk Muto
+g61,v4c,u,
+frq,uwo,m,
+5cp,uwl,m,Masjid Jami'
+4g1,uuv,m,
+fww,rj4,u,
+1pw,vuw,u,
+bhx,vpz,u,
+h4o,s7c,m,
+3nr,v4o,m,masjid baiturrahman
+eru,1ox,u,
+eni,2sj,m,
+eg6,318,u,
+dwq,1ix,u,
+e8k,40r,u,
+dtu,2b6,u,
+dtq,24a,u,
+dve,4dy,u,
+dyo,3pq,u,
+dqf,2xs,m,
+drd,4kg,u,
+dqq,4i2,u,
+dn9,4dq,u,
+d96,4gr,u,
+dj9,439,u,
+1rg,zdw,s,Surau Lubuk Ngarai
+223,yp0,m,Masjid Qura
+fjc,rb8,u,mushalla al hidayah
+fao,2mw,m,
+2v2,va5,u,Misbahul 'Ulum
+2oe,vdb,u,
+2th,vg5,u,
+2yl,ux9,u,Jihaadu Walidaina
+feb,rlq,m,Baiturrahman
+jgf,qpe,m,
+jts,qe3,s,Surau An-Nas
+bag,ttu,u,
+ikj,u6b,m,Masjid Al-Munawwarah
+dhs,4rn,m,
+bb4,ub9,u,
+bco,t5k,u,
+f8e,qxk,m,
+atf,tio,u,
+a9h,tj3,u,
+cow,rt7,m,

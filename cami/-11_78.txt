@@ -1,0 +1,61 @@
+wx5,8he,u,Shi'a Imami Isma'ili Jamatkhana
+wz7,82x,u,Msikiti Wa Imam Ali
+vbl,7j7,u,
+wij,7q6,m,Mosque Street no. 9
+wyy,7qw,m,Al Kheir masjid
+xm3,93i,u,Boraska
+x56,88w,u,Msikiti wa toyota
+wb2,7wu,u,Sera ndogo madrasa
+wbu,7v4,m,Masjid Noor
+w1y,7uu,u,Madrasa
+w1y,7y5,u,
+w22,7y5,u,Abulfadhil Abbas
+w3y,7ul,m,Masjid haifu
+w0r,7j6,u,TAG TABEMIC
+wpc,7r6,u,Burhani
+wh7,7n4,u,Msikiti wa asad
+w45,7oo,u,
+wh7,7xk,m,masjid riyadha
+wgk,7ym,u,madrasatul madina
+whr,7xp,m,masjid_
+wha,85b,m,masjid munira
+wg3,81g,u,madrasa
+weg,7pc,u,Mosquito
+wo4,7yh,u,Muslim
+wou,81l,u,Mwinyi pembe
+wa5,815,u,
+wn4,7s7,m,Answar mosque
+w8l,7w4,u,Sera madrasa
+w8k,858,m,Quwait mosque
+w6e,7aj,u,
+w00,7gd,u,
+w7k,7i5,u,Muslim
+w4i,755,m,Masjid Al- ihsaan
+wo7,7g1,u,Msikiti wa rahaleo
+wb0,7ai,m,Masjidu Qubaa
+w2g,7dy,u,
+wla,769,u,Madrassa
+w2h,7er,u,
+wax,7ab,u,Msikiti
+wo6,8a5,u,madrasa
+wf4,8hq,u,
+w5z,8e8,u,
+wei,8lc,u,madrsa irishad
+wf6,6bq,m,Mwamboni mosque
+wq7,6oo,m,Masjid nnajaah
+w9p,645,u,
+wmo,6dh,u,Madrasa
+x2j,71g,u,MASJID HIDAYA
+wys,6ws,m,Masjid saada
+wom,6dz,m,Masjid seif
+xmj,6nk,m,Masjid Taqwa
+w2l,5wy,u,Msikiti
+wpu,6wa,u,Mskiti
+wx4,6an,u,msikiti
+via,8o5,u,muslim kibla
+vi5,8o9,u,Msikiti wa mananzil al_abraar
+voy,8pz,u,Msikiti wa kwa mwalim ally
+vlx,8j6,u,MSIKITI WA SOKONI
+vwi,8on,u,MSIKITI MAMA
+vd1,8tr,u,msikiti wa mtakuja kwa mwalim kasim
+wyb,7iq,m,Masjid Ihsan

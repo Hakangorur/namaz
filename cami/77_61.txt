@@ -1,0 +1,260 @@
+mkb,cw,m,Hacı Mehmet Sayın Cami
+78l,11l4,m,
+ele,73g,m,
+hy3,4tu,m,
+m3i,t2,m,
+dwg,7fv,m,
+pp,3su,m,
+85,3q3,m,
+5sd,wv8,m,
+swb,8g3,m,Çıkrık Merkez Camii
+pp9,75y,m,Yunus Emre Camii
+prt,6qi,m,Merkez Eski Cami
+q4y,6p5,m,Beyazıd Camii
+so2,8xa,m,Yunus Emre Camii
+sot,8ya,m,
+rb0,2c9,m,Alibaba Camii
+rrt,23m,m,Ebu Bekir Sıddık Camii
+r3i,2r5,m,Ali Osman Dede Camii
+qv2,2mp,m,Bilal-i Habeşi Camii
+rba,lr,m,Yavuz Selim Camii
+ni6,8gz,m,Susuz Merkez Camii
+nnu,8dh,m,Susuz Yeni Cami
+nvr,90f,m,Güzelim Sarıkız Camii
+p6j,6ir,m,Fatih Camii
+rb2,a8,m,
+ofe,30b,m,
+l3f,1ry,m,
+jfy,7aw,m,Gümüşkent Cami
+2nf,387,m,
+2nj,344,m,
+251,321,m,
+12e9,ix1,m,
+rmo,k09,m,Tepecik Camii
+u1c,hxt,m,
+rss,j81,m,
+u2a,hq6,m,
+ubk,hwr,m,
+s16,jbk,m,
+wcl,fcu,m,
+l6g,ig2,m,
+xxo,12c8,m,
+y1w,11zb,m,
+yew,1165,m,
+10r8,wm9,m,
+u6y,v9u,m,
+u12,vl2,m,
+tvp,pet,m,
+tq7,pow,m,
+12fj,m9p,m,
+11lk,n3j,m,
+rfn,ez8,m,
+zsp,90,m,
+ly1,rme,m,
+o3u,up9,m,
+nxg,p85,m,
+qlt,trt,m,
+qfj,xp0,m,
+rnb,rmr,m,
+rrp,rkf,m,
+rnc,xv1,m,
+4uo,pm,m,
+4nz,hu,m,
+21n,88,m,
+1l0,u9c,m,
+43c,wc5,m,
+48m,wds,m,
+4mc,wfs,m,
+5pg,x3e,m,
+kdf,2pi,m,Sarıkız Camii
+li9,2nm,m,
+arl,wgd,m,
+8bu,vqr,m,
+3o8,b9r,m,
+7on,9wy,m,
+7kj,9ug,m,
+6gx,4pd,m,
+ama,4uj,m,
+k1t,2ow,m,
+kax,397,m,Hastane Cami
+3lo,b0j,m,
+jls,58q,m,Eşrefpaşa Cami
+l05,7o3,m,2. Küçük Sanayi Sitesi Cami
+i4n,57y,m,Kocatepe Cami
+lw1,184,m,Yeni Hastane Camii
+ns4,am4,m,
+jo1,2ms,m,Adeyze Camii
+ji8,37m,m,Aynıoğlu Camii
+jo7,2rm,m,Arasta Camii, Afyonkarahisar
+jsj,2qd,m,Arap Mescit Camii
+hj2,5hk,m,
+hjd,5is,m,
+hjq,5im,m,
+kve,it0,m,
+lit,3j0,m,Bedir Cami
+kig,26z,m,Tatbikat Cami
+jkc,2hp,u,
+jk6,2jd,u,
+lka,15c,m,
+k4k,2zh,m,Mısri Cami
+jxw,4kr,m,Selimiye Cami
+l1d,37h,m,
+jky,3e6,m,
+j6j,3pf,m,
+jzk,5yv,m,Prof. Kamil Miras Cami
+k6x,6m0,m,Telsiz Cami
+jt9,78z,m,Hoca Ahmet Yesevi Cami
+k7i,76x,m,Mimar Sinan Camii
+jyw,6ep,m,Hacı Cemal Eğretli Cami
+k9s,66y,m,Veysel Karani Cami
+k9j,5g2,m,Hacı Ali Cami
+jks,3z9,m,
+jk8,34c,m,İmaret Cami
+jjv,2la,m,Mevlevi Camii
+jk2,2cb,m,Tac-ı Ahmet Camii
+jm7,1yb,m,
+j08,40s,m,Ördek(Zafer) Camii
+lsc,20m,m,Osmangazi Cami
+jod,4dq,m,Eski Otogar Camii
+l56,5we,m,
+i78,4sf,m,Gültepe Camii
+gw9,5ca,m,Şht. Yılmaz Çınar Cami
+jmx,2ux,m,Ot Pazarı Cami
+izo,5zw,m,Şükrü Çelikalay Camii
+jbp,5wj,m,Mehmet Akif Ersoy Cami
+jdw,6bk,m,Et Balık Cami
+iv8,5ed,m,Kadınana Camii
+ir3,5n5,m,Dikilitaş Camii
+ic5,5dx,m,Harbiş Cami
+hwo,598,m,Mevlana Cami
+hj6,5i5,m,A. İhsan Paşa Camii
+ht2,4wk,m,Mustafa Fevzi Çakmak Camii
+hi8,4el,m,Yeşiltepe Cami
+hl9,3yc,m,Hacı Ahmet Cami
+i2e,41j,m,
+ij4,4wz,m,Arafat Cami
+im3,59v,m,Mina Cami
+j42,5j4,m,Fatih Cami
+k1f,5h4,m,Şehitler Cami
+l3r,277,m,
+lvv,188,m,
+lya,1m0,m,
+lqr,2tu,m,
+lus,3jo,m,
+joy,24o,s,Doğancı Mescidi (Kabe Mescidi)
+jsx,3tj,m,İmam Hatip Cami
+jau,4f8,m,
+ixt,4f8,m,
+k1r,503,m,Ali Çetinkaya Cami
+jmn,307,m,Yonca Altı Cami
+jog,2q4,m,Yeni Cami
+jj8,2ot,m,Akmescid Cami
+jfy,2w3,m,Sütdede Camii
+jog,2a5,m,Ulu Cami
+jx8,1xr,m,Olucak Cami
+ju5,224,m,Çavuş Baş Cami
+jtw,25c,s,Kabe Mescid
+k0c,253,m,Esentepe Cami
+jwx,2mu,m,Başçeşme Cami
+k0i,304,m,Karaman Cami
+jrk,2x8,m,Zülali Cami
+jtn,3az,m,Yeşil Cami
+k04,3iv,m,Dumlupınar Cami
+kcd,3w8,m,Gar Cami
+jlh,4ps,m,Çimento Cami
+jdi,53g,m,Ertuğrul Gazi Cami
+jv5,5mn,m,500. Ana Tamir Fabrikasi Cami
+k61,5w5,m,Sahipata Cami
+jb3,5gr,m,Beyazıt Cami
+ho4,44u,m,Yavuz Selim Cami
+hpv,1tk,m,Kışlacık Köyü Yeni Cami
+hj0,1h7,m,
+hfd,36q,m,Ataköy Deper Sultan Cami
+hgb,3m8,m,Ataköy Merkez Büyük Cami
+2tj,46i,m,
+2od,3wf,m,
+2ci,3gc,m,
+2il,3cu,m,Şuhut Ulu Cami
+23x,3f6,m,
+2g2,3ek,m,
+33d,39q,m,
+33m,3zc,m,
+23u,4n8,m,
+hu8,4ei,m,
+ikx,3mp,m,
+j95,3ut,m,
+kbx,2eu,m,
+fsg,6f5,m,
+f6h,53u,m,
+o58,30i,m,Afyon Kocatepe Üniversitesi Camisi
+or3,361,m,
+zdi,67m,m,
+grf,hf6,m,
+gsq,hpw,m,
+h0d,hh1,m,
+h64,gz1,m,
+g7l,hef,m,
+sb1,k31,m,
+rvj,jjz,m,
+rxt,jpi,m,
+s18,jjw,m,
+uia,ntq,m,
+rzq,iph,m,
+xwm,11yz,u,
+k6h,2l1,m,
+ii9,4c0,m,52 Evler Cami
+mgp,1cy,m,
+mce,26z,m,
+j5m,8kl,m,
+lb1,3jh,m,
+fue,ucr,m,
+24l,3p8,m,
+rwz,kdl,m,
+1vw,uel,m,
+fkh,lrg,m,
+f5c,mfm,m,
+fna,lyi,m,
+fs8,lw9,m,
+feq,l99,m,
+fq3,lkg,m,
+g0v,l0t,m,
+el3,ien,m,
+hb8,57h,m,
+b74,fxk,m,
+cv3,i8h,m,
+cro,iih,m,
+d0s,iwl,m,
+dih,i89,m,
+d3x,iib,m,
+ime,3tz,m,
+id0,3y4,m,
+mjx,4qx,m,Oranizee Sanayi Camii
+osn,2uf,m,
+f7b,5f4,m,
+dzr,8p8,m,
+dit,95i,m,
+d4q,9l5,m,
+dl5,9i2,m,
+ee8,6av,m,
+csp,809,m,
+dw3,bs1,m,
+a89,mi5,m,
+2f7,4tu,m,
+1a2,mc1,m,
+1eu,ma1,m,
+1gy,m4p,m,
+118z,w49,m,
+10zi,wzm,m,
+rwk,j3q,m,
+guw,qe7,m,
+ho0,qmz,m,
+htm,qr6,m,
+que,2ew,m,
+r52,2g4,m,
+xvi,z0,m,
+10k1,2xx,m,
+10o6,330,m,
+jbq,4vf,m,
+lkc,372,m,
+lly,o1,m,
+l2r,il,m,Paşa Camii

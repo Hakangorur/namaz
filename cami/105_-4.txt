@@ -1,0 +1,37 @@
+p7,8ex,u,Madrassa-tul-Madina Aston
+198,b3d,m,Ghausia Mosque Trust
+6f7,2a3,m,Central Mosque
+67q,1bk,m,Baitul Muqeet Mosque
+16g,28,m,Madinatul Uloom Al Islam Mosque
+6rc,n8,u,Syeda Fatima Zahra Centre
+nm9,ubq,m,Baitul Saboor Mosque
+1ko,14,m,Sandwell Grand Masjid
+4g,6xk,m,Bangladeshi Islamic Centre & Jami Mosque
+3i,6sy,m,Jamia Mosque and Islamic Welfare Association Lozells
+9i,802,m,Jalalabad Sunni Jame Masjid & Islamic Community Centre
+ch,7qs,m,Aston Masjid
+d9,88k,m,Shahjalal (R:) Sunnia Mosque & Islamic Community Centre
+ru,8hp,m,Masjid Faizal Islam
+n4,7nh,m,Masjid-Al-Falaah, Kokni Muslim Association
+91,6no,u,
+eb,5am,u,Makii Marjid & Madrassa
+1k,2mn,u,Bangladeshi Islamic Association Centre
+5l,2hd,m,Masjid-e-Baitul Amaan
+5x2,15m,m,Aisha Mosque & Islamic Centre
+5w3,pd,m,Masjid Abu Bakr
+61y,1by,m,Masjid Ghausia Qasmia & Community Hub
+5u8,t6,m,Masjid Al-Farooq
+6rp,np,u,Syeda Fatima Zahra Centre
+5zn,1j8,m,Jalalia Sunni Jami Masjid & Islamic Education Centre
+61t,1av,m,Shah Jalal Jami Masjid & Madrasah
+60f,18q,m,Masjid-E-Usman
+n7,7ho,m,Jame Masjid
+mwx,rhv,m,Central Jamia Masjid Rizvia
+6qs,op,m,Jamia Masjid Ghausia & Community Centre
+b3,4b8,m,Handsworth Mosque & IslamicCentre
+mj,97g,m,Raza Mosque
+td,8ni,u,Witton Islamic Centre
+84,8ne,m,Aston Mosque & Community Centre
+4k,8tl,m,Masjid E Noor
+768,15n,m,Al Aqsa Walsall Masjid
+1kw,7m0,m,

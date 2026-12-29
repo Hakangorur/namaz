@@ -1,0 +1,13 @@
+bid,9yv,m,Masjid E Inaam
+bam,9ua,m,Aqsa Masjid
+apm,55,m,Noorani Masjid
+ag7,ab5,m,Masjid E Latifa Banu
+a7c,a8d,m,Masjid E Husani Makan
+a6r,9tn,m,Masjid-e-Quba
+a5q,cl4,m,Noorani Masjid
+a2h,9bq,m,Madeena Masjid
+9v8,8e1,m,Ghousiya Masjid
+1em,4ib,m,Mecca Masjid
+va,ozm,m,Masjid E Bilal
+a7h,9p8,u,Tomb of Haidarali father
+a9j,9q0,u,

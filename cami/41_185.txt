@@ -1,0 +1,8 @@
+sun,2he,m,Jamae Mosque
+t8x,253,m,အနောက်ရပ်ကွက်၊ အနောက်ဗလီ||Ah Nauk Ward, Ah Nauk Mosque
+sp7,1pu,m,Ward (5) East Mosque
+sny,1fq,m,Lakkara Gonar Mosque
+ssy,183,m,Sawmowtor Gona Mosque
+su1,1en,m,Ywar Thit Alel Mosque
+k2t,10ji,m,Jamia Masjid
+juv,10k6,m,Foeida Jameh Masjid

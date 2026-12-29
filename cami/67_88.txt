@@ -1,0 +1,24 @@
+ass,wm7,u,
+cdr,t2u,m,جامع الشهيد عدنان
+jzi,12f9,m,جامع خديجة الكبرى||Great Khadija Mosque
+3oj,umj,m,جامع زينب الكبرى||Zainab Al-Kubra Mosque
+48k,w2l,m,Al-Shahid Raid Mosque||جامع الشهيد رائد
+36i,v3f,m,جامع النور||Al-Noor Mosque
+37k,u19,u,
+4cz,tyv,m,جامع نور المصطفى||Noor Al-Mustafa Mosque
+4bq,u94,m,جامع الامام الحسين||Al-Imam Al-Husain Mosque
+12kf,ehr,u,حسينية الزهراء ع
+dxj,wqn,m,جامع وحسينية اهل البيت (ع)
+ekr,whb,m,جامع وحسينية فاطمة الزهراء (ع)
+kfj,jag,u,مرقد ابراهيم بن مالك الاشتر النخعي
+3mq,vya,m,جامع الامام علي||Al-Imam Ali Mosque
+it6,12db,u,
+mk,tfj,m,جامع الرزاق||Masjed Alrazaq
+b40,w5p,m,جامع الامام الحسن
+129f,ew8,u,مرقد السيد محمد بن الامام الهادي سبع الدجيل
+cf0,sok,m,جامع ابو بكر الصديق
+122z,pzm,u,
+11zf,sl1,u,
+12bz,s89,u,
+12ip,f0r,u,حسينية الامام المهدي المنتظر
+kfk,jal,u,ابراهيم بن مالك الاشتر

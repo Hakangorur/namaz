@@ -1,0 +1,97 @@
+m3k,u6b,u,مقام السلطان أحمد الديلمي
+f0d,vbc,u,مقام الشيخ محمد السائح
+cth,vl8,u,مقام الشيخ محمد الرياحي
+m6r,u9g,u,مقام الشيخ يعقوب الحسن
+jwm,rju,u,مقام الشيخ سقا سليمان
+e2i,uto,u,مقام الشيخ محمد الدردار
+lgw,x7o,u,
+109v,4ca,u,
+zep,2i5,u,
+zk7,254,u,
+oga,80s,m,جامع المجتبى||Al-Mujtaba mosque
+l9i,wx4,u,
+bko,uv4,u,الشيخ علي||Ash Shaykh `Ali
+2s8,10pa,u,سيدي النبي صالح||Sidi an Nabi Salih
+kz7,prx,u,هوك عبود
+9a6,kxz,m,مسجد رماح
+9kq,oy0,m,مسجد مشتى حسن
+9xr,7m5,m,
+9f7,4je,m,
+7g1,315,m,
+749,46g,m,
+320,8ud,m,
+4k5,84l,m,
+2i9,ra,m,
+16r,2c1,m,
+lgx,x7p,m,
+2ia,edc,m,
+6qy,rbg,m,
+75k,q0p,m,
+9jt,8ho,m,
+3n3,65a,m,
+8to,t57,m,
+6r1,75m,m,
+4pr,7vt,m,
+ap1,5q,m,
+bid,ps5,m,مسجد عمر بن الخطاب
+ckw,p4k,m,مسجد المقاصد
+ckh,pvv,m,مسجد البقيعة
+cny,nvx,m,مسجد بني صخر
+clb,qot,m,مسجد بر الوالدين
+f87,dhr,u,
+d40,jhx,m,مسجد عثمان بن عفان
+b55,r8s,m,
+9p3,tat,m,
+a53,szh,m,
+7nq,m6e,m,مسجد عيدمون الكبير
+7kc,m36,m,المسجد القديم
+abx,p9i,m,
+a36,pcs,m,
+a1n,omp,m,
+5p2,16s,m,
+6h1,9au,m,
+y5,26w,m,
+a43,bw,m,
+1v,87b,m,
+3eo,5j,m,
+51v,82y,m,
+1uw,tf,m,
+6er,7v2,m,
+g,2v5,m,
+7lc,2wy,m,Grand Tall Maayan Mosque
+86w,3sa,m,
+8li,5sv,m,
+38w,60t,m,
+69j,3ne,m,
+6db,1a2,m,
+7h6,73j,m,
+2bh,40f,m,
+3nt,a14,m,
+7w2,y20,m,
+8z1,mpo,m,
+8u9,x30,m,
+3cv,rzb,m,
+akj,s60,m,
+ag8,rzp,m,Takwa Mosque
+e92,qq6,m,
+985,t7g,m,
+btn,nwp,m,
+a2p,stx,m,
+8pq,rsv,m,
+93y,c0v,m,
+6n3,h6n,m,
+6n4,e9k,m,
+8sa,hxf,m,
+171,f50,m,
+1it,fbf,m,
+3n7,iom,m,
+2q9,fa5,m,
+269,dio,m,
+1i2,c2p,m,
+6vi,i78,m,
+2z5,gcv,m,
+7sa,gnu,m,
+5yy,itj,m,
+1f7,c9z,m,
+2ci,hd9,m,
+2ew,ela,m,

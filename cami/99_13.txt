@@ -1,0 +1,7 @@
+ki3,beq,u,Imam Husain Verein e.V.|جمعية الإمام الحسين
+jal,9mh,m,Islamisches Kulturzentrum Trier e.V.
+105l,1v8,m,Bitburger Moschee
+10ly,ygl,m,Hamd Moschee||Baitul Hamd Mosque
+fpp,64w,m,Haci Bayram Camii
+11a7,u74,m,DITIB Eyüp Sultan Camii
+g2h,6rc,m,Albukhary Moschee

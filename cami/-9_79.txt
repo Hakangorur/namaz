@@ -1,0 +1,67 @@
+1177,8e1,m,Masjid ummu kulthum bokole
+10n6,9lx,m,masjid noor
+10ld,8u6,m,masjid lilah bomu
+104y,9tb,m,masjid fat'hi chaani
+10b3,87i,m,masjid salmichai
+10pm,9g4,m,masjid saada
+10e0,93f,m,masjid taqwa
+10ae,8zd,m,masjid Raudhwa
+m5n,6ho,u,
+omp,7lm,u,
+1104,8z8,m,Masjid Mubarak
+hw6,56w,m,Tawfiq Mosque
+i0d,5l5,u,
+fzu,4x8,u,Msikiti Nuru
+h81,58j,u,Markaz
+ii0,7kl,m,Kongo Mosque
+f4r,43m,u,
+xqz,dhq,m,Mbaruk Mosque
+xye,day,u,
+x1v,dlm,m,Umm Kulthum Mosque
+mpo,5tl,m,Chidzumu mosque
+mwy,4o5,m,Magodzoni Mosque
+nfw,3ra,m,Magomani Mosque
+jpl,5r8,m,Masjid in Tiwi
+kii,6dt,m,Masjid Aqswa
+lnu,54l,m,Mnawara Mosque
+koc,5z6,m,RahmaTbai Mosque
+njg,4sq,m,Voroni Mosque
+l5e,64b,m,Masjid Abdallah
+yls,dh2,m,Masjid Kilifi
+yi3,dfe,m,Masjid Mswalani
+y7s,d2t,m,Masjid Shibu||Shibu Mosque
+9to,2iw,m,kinondo masjid
+yb9,db8,m,Masjid Nur||Masjid Noor - Bondeni
+yc7,co5,m,Masjid Azhar
+xx6,csi,m,Masjid TSS
+z4p,c54,m,Rahman Mosque
+yiq,c5w,m,masjid noor
+ygy,ecn,m,Fat-hi Mosque
+7oy,1bw,u,Huda
+7ow,1c7,u,Masd-uL-Hud (New)
+x5o,d0z,u,
+y1k,ds8,m,Bohra Mosque
+121d,a0x,m,
+10pn,9g4,m,
+11uw,g8m,m,Masjid Abdi Rahman
+z0s,cyl,m,Loutah Mosque
+zz1,g6h,m,Masjid Omar Al - Farouq
+10wn,hiu,m,Masjid Sheikh Taib
+xxl,dur,m,Mandhry Mosque
+y0z,do1,m,Basheikh Mosque
+xqy,dhm,u,
+ygb,ci4,m,Masjid Musa
+yaa,ddn,u,
+ybd,db2,m,Masjid Nur||Masjid Noor - Bondeni
+y0m,diu,u,
+y1p,dkl,u,
+xxc,css,m,TSS Mosque
+yvg,cea,m,Masjid Qubaa Mosque
+wiu,d5e,m,Light House mosque
+b82,2wk,m,
+7ov,1by,u,MASJID UL HUDA
+7pl,1s1,m,Markaz Lulu mosque
+7xu,2v0,m,Masjid-ul-Fauzi
+9k6,22d,m,Masjid Kinondo
+7tx,ty,u,
+xfu,d23,u,Jaffery Islamic Centre

@@ -1,0 +1,44 @@
+fdn,mb5,u,
+111s,3ti,u,
+1d2,wnx,m,Džamija Brezova Kosa
+2a8,umm,m,Džamija Gornja Barska
+34l,vo3,m,Džamija Krakača
+me,z5f,u,
+mk,z7b,u,
+5w,10i7,u,
+4di,ne8,u,Mesdžid Debeljak
+etp,tq9,m,Džamija Rajnovac
+7ys,n02,u,
+4a9,m4f,u,
+3mn,oje,u,Džemat Šturlićka Platnica
+48r,ulg,m,
+2g0,10q1,u,
+exe,o6f,m,Džamija Drmaljevo
+758,12af,u,
+cmc,z0t,m,Džamija Vrnograč
+3xa,10d6,u,
+3oa,122t,u,
+588,j5g,u,Džemat Bogovolja
+e2z,mwt,m,Stara džamija Zagrad
+e60,nnr,m,Gradska džamija
+e7f,pgd,u,
+e02,sqq,m,Džamija Podzvizd
+e76,moe,m,Džamija Brdo
+cp8,pdi,u,
+c8t,ovw,m,Džamija Trn-Polje
+cag,oww,u,
+a2k,ry7,u,
+9h9,szi,u,
+axt,qle,m,
+dg1,svb,u,
+893,xnw,u,
+a3g,nsb,u,
+8gq,oor,u,
+4rc,ltm,u,Džemat Šturić
+7db,ui2,u,
+6pk,x8v,m,Džamija Todorovo
+7kx,rll,m,Džamija Šumatac
+9ap,vts,u,
+cd,q1i,u,
+221,o6p,u,
+5y3,t4t,u,

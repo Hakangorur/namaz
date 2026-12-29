@@ -1,0 +1,14 @@
+tbp,zpr,m,Masjid Perpaduan Gua Musang
+toj,zxn,m,Masjid Razaleigh||Razaleigh Mosque
+uoa,1073,m,Masjid At-Taqwa
+k9w,kq8,u,
+duz,3wq,u,
+o7w,zy5,u,
+v35,mj6,u,
+v2q,mje,u,
+v2t,mjx,u,
+so4,zry,u,
+p7p,zpj,s,Surau Ismail
+p51,zs1,m,Masjid Mutiara
+z2o,zmb,m,Masjid Mukim Ladang Sungai Terah
+s76,zm9,m,Masjid Tengku Muhammad Fa-iz Petra

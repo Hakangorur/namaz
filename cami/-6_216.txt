@@ -1,0 +1,9 @@
+93t,lcs,m,Masjid As-Saadah
+9bg,l45,m,Masjid Nuruh Ihza
+b5r,m3v,m,Masjid Agung Darussalam
+bbh,mr3,m,Masjid Assalam I
+99m,lqb,u,Islamic Centre Desa Lalang
+9bo,lsa,m,Masjid Nurul Iman
+9ed,lbi,m,Masjid Nurul Qomar
+fo8,he4,u,
+for,hdz,u,

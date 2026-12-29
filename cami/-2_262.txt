@@ -1,0 +1,101 @@
+cp,qoy,m,Mesjid Nurul Huda
+9bz,nwa,m,
+97r,ofp,m,
+93n,lrd,m,Masjid Raya Al_Akbar
+8vh,kt7,u,Miftahul Rahmah
+94z,kou,m,Masjid Al Jihad
+9a2,n1v,m,Masjid Miftahul Jannah
+7vl,quh,u,
+83n,pk3,u,
+8yg,fmz,m,Masjid Al Jihad
+cfr,gtt,m,Masjid Al Akbar
+8zk,kdz,u,Al Muhajirin
+8il,i2q,m,Masjid Jami Dum
+8oy,ij7,m,Masjid Mistahuljana/Tk Alhairat Doom
+6i3,pj4,m,Masjid Jabal Nur
+6pe,ppd,m,Masjid Baitturahman
+ecw,k2s,u,Gereja GKI Paulus Saoka
+dry,iyd,s,Mushola
+b9n,iza,m,Masjid Jabal Nur
+bfq,je6,s,Mushola Kokoda
+buw,jsm,s,Mushola Kampung Salak
+buq,je3,m,Masjid Nurul Hikmah
+9df,m1x,s,Mushola Almunawarah
+8ec,n9g,u,Babuh Jannah
+aj2,jag,u,Mujtahidin
+a5s,j87,m,Masjid Nurul Yakim
+9ui,j4w,m,Masjid Nurul Bahar
+a5c,jl0,m,Masjid Al Falah
+9cr,jzm,u,Alfatah
+9ee,joc,m,Masjid Haqqul Yaqin
+9du,k9a,s,Mushola SUPM
+9lx,k0b,m,Masjid Albitrul
+ewk,m9r,s,Mushola
+eey,kj3,u,GKI Paulus
+8ql,kk6,u,
+99f,llk,s,Mushola
+8t9,lwe,m,Masjid AT-Taqwa
+8wy,ltm,s,Mushola Nurul Itihad
+901,lyq,m,Masjid Al Asar
+8zk,lmj,u,
+8me,lqz,m,Masjid Al Azhar
+8jr,lfz,m,Masjid Kejaksaan
+8g5,lfd,m,Masjid Al Iklas
+8me,m3p,m,Masjid Quba
+9b4,m1k,u,
+971,nk3,u,
+9gw,pov,m,Masjid Al-Ashar
+9k9,pv4,m,Masjid Daarul Atsar Al Islamy
+7jy,pdg,m,Masjid Azzikra
+7bz,p42,u,
+6xj,p2a,m,Masjid Baldatun Toyiba
+9h4,n1j,m,Masjid AT-TAUBAH
+9h9,n37,u,
+9cx,mq4,m,Masjid Al Huriah
+8ob,ma6,m,Masjid Al Hikma
+9ee,os6,m,Masjid Lailatul Qadar
+9p0,o1u,u,
+95k,mel,m,Masjid Al- Amin
+8mg,ocj,m,
+7r7,omz,m,Masjid Al Ihsan
+9s5,nwx,s,Mushola
+93a,mn2,u,
+992,n9s,m,Masjid Baitussalam
+85y,ol3,m,Masjid Al-Ikhlas Perumnas
+8vb,ooh,m,Masjid An Nuur
+8pc,o0k,m,Masjid Al Ma'arif
+8rr,oks,m,
+8eu,p8i,m,Masjid Baitusalam
+8az,n74,u,Ar Rahman
+88c,noj,u,Baitu Assaadah
+8bp,nk0,u,Daruussalam
+8m9,ni8,m,Masjid Al Fatah
+99i,pd9,m,Masjid Rahmatullah
+98r,oop,m,Masjid Fasta Baikulkhairat
+94t,ozj,u,Mushallah Raodatul Jannah
+8nw,ovh,m,Masjid Baituhrahman
+94o,ow5,m,Masjid Miftahul Jannah
+8db,op9,s,Mushola Baitul Hikmah KPR PDAM
+8jz,o79,m,
+83y,p2w,m,Masjid Al-Ikhlas Harapan Indah
+7ni,p7y,m,Masjid Al Hakim
+81d,pb6,m,Masjid Al-Fitrah KPR Mahkota
+7z8,pfs,m,Masjid Masmansyur
+7zm,pfk,m,Masjid Masmansyur
+82k,p1e,s,Mushola Harapan Indah
+7vt,p98,s,Mushola Al-Kausar Harapan Indah
+96l,ovl,m,
+8j4,n5w,u,Istiqomah
+6kd,otx,s,Mushola
+6rg,p2f,m,Masjid Jabal Rahma
+992,nnf,u,
+8md,msz,m,Masjid Raudah
+7no,prq,u,
+93o,nlx,s,Mushola Yayasan
+9j7,muk,m,Masjid Al Huriah
+7jl,nf1,m,
+2im,5js,u,
+5uj,92p,u,
+1ms,nj3,u,
+1jn,nsg,u,
+8it,mag,m,

@@ -1,0 +1,93 @@
+1224,47l,m,Rasol Akram Mosque
+1298,3xn,m,Zainulabidin mosque
+12eb,4pr,m,Emam Zaman Mosque
+12jj,29o,m,Teflan muslim mosque
+11ws,3df,m,Qala Now Mosque
+12j5,47p,u,
+12gl,4xr,m,Batorian Mosque
+12jr,5a7,u,Etefaq
+12di,6hr,u,
+11qg,8rg,u,
+12du,6ps,u,Sayed Ali Yakhsoz
+11qn,74t,m,مسجد امام حسین
+121r,6oc,m,Etifaq Mosque
+125x,366,s,Aba Salih Almahdi (Musala)
+12jr,5oy,u,
+122n,5ni,u,
+1276,6rg,u,
+11vm,6qg,m,مسجد
+11uv,6rm,m,مسجد امام حسن العسکری
+11hf,8sq,u,Bagher-al-olom
+v9v,9a0,u,
+u1f,b13,u,
+u5c,akg,u,
+de4,3mj,m,مسجدشکارقلعه
+c2a,4r9,u,حسن خیل جومات
+11vk,ut0,u,
+1210,ud4,u,
+128m,opp,u,
+4or,27o,u,تکیه خانه
+11xo,548,m,مسجد جامع قمر بنی هاشم||Mosque of Qamar Bani Hashem
+12iz,59m,u,Baqhiyatullah Azam
+12bf,csp,u,
+129q,cou,u,
+xvn,9w8,m,Masjid Naw
+nvt,j9w,u,
+100h,9ze,m,مسجد بابای زنگی||Babaye Zangi Mosque
+126k,lim,u,
+10tf,6tl,u,
+11uh,1mj,m,||Aba Saleh Al Mahdi Grand mosque
+10fd,9sq,u,د حضرت محمد ص جومات
+ws,zd,u,
+111f,jo4,u,
+10qz,kof,u,د خوستي شهرک جمعی جومات
+10z9,535,m,مسجد قهرمان کربلا||Qahraman Karbala Mosque
+10w7,58w,m,مسجد امام مهدی||Imam Mahdi Mosque
+113u,5k1,m,مسجد سیدالشهدا||Masjed Saidushuhada
+11gw,5ja,m,مسجد باقرالعلوم||Masjed Baqerul Olum
+127d,i5z,u,خالد بن ولید جومات
+125z,70o,m,Amam Hussain Mosque
+12bd,34q,u,
+9w,ed2,u,
+ob,fcw,u,
+12de,3q4,m,Imam Ali Mosque
+cie,4ra,m,دمغل خیلوجامع جومات
+fw,19l,m,دلوګرولایت جامع جومات
+fmc,6k3,m,مسجد ولسوالی محمدآغه
+cdm,4nr,u,دمغل خیلوهدیره
+bu7,4pa,u,
+bzg,4qn,u,
+11fc,qsu,u,
+12gl,frr,u,
+12bn,fma,u,
+122o,gc4,u,
+11zp,gcl,u,
+ylk,k5m,m,
+zge,j10,m,
+1227,6f2,m,مسجد حسینیه جاغوریها
+12di,78m,m,مسجد سجادیه ده قابل||Sajjadia Mosque
+12cb,754,m,مسجد امام رضا نوآباد ده قابل
+10jq,68w,m,Muslim Mosque
+mkd,a88,u,
+xcg,aoj,u,
+bkg,40y,u,دمغل خیلومدرسه
+cii,4qm,u,
+fm,17u,m,مسجد جامع لوګر
+oxw,akg,u,
+1068,4ef,u,
+10cl,fr1,m,
+10at,ezn,u,
+xd3,b1i,u,
+xfl,be7,u,
+1117,5n4,u,مصلی اباصالح||Aba Salih Worship Place
+11wm,ev6,u,
+122h,mdx,m,
+10cd,oeo,u,
+109c,gwa,m,
+11hk,lm9,u,
+zdp,hq7,u,
+zcs,htp,u,
+101i,o6s,u,
+11gt,gtp,u,
+111k,jo4,m,
+10hk,bs7,m,مسجد ابوبکرصدیق

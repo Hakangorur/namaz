@@ -1,0 +1,16 @@
+u7d,dny,m,مسجد فاطمیه||Fatemieh Mosque
+v1y,e8o,m,مسجد حسینیه
+u6n,dh2,m,مسجد حضرت ابوالفضل||Abolfazl Mosque
+2ki,12g7,m,مسجد جامع نیر
+xz2,hjm,m,مسجد امیر المومنین
+y0l,hll,m,مسجد امام رضا (ع)
+xv1,hk2,m,مسجد جامع آلنی
+xsz,hph,u,
+u0w,dys,m,مسجد موسی بن جعفر علیه السلام
+uqj,dos,m,مسجد امیرالمؤمنین||Amir al Momenin Mosque
+u7p,co6,m,مسجد رسول الله
+u97,dta,m,مسجد رسول الله
+uz1,ecn,m,مسجد امام حسین||Imam Hossein Mosque
+2q8,11bf,u,
+scg,6mt,m,مسجد حضرت ابوالفضل
+tob,3gd,m,مسجد حضرت صاحب الزمان

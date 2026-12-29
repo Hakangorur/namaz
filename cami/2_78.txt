@@ -1,0 +1,11 @@
+15x,11nx,m,Mubarak Mosque
+14k,128n,m,Taqwa Mosque
+wx,11im,m,Alhuda Mosque
+1f4,12a6,u,Jaamia
+10t4,lci,m,Lolakuta North Mosque
+k5n,sm2,m,Loll Kuta South Mosque
+23w,11yo,m,Masjidul Aqsa
+1bu,11qy,m,Masjidul Noor
+9h,120t,m,Mosque
+10v,12e2,m,Tauba Mosque
+431,ybh,m,LMD Mosque

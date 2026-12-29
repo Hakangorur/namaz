@@ -1,0 +1,25 @@
+5ot,vwr,m,Coowatool Islam Mosque
+5sw,w5v,m,Palm Tree Mosque
+5k1,vyn,m,Jumu'a Mosque of Cape Town
+5dv,xe4,m,Al-Azilar Mosque
+57t,x6t,u,Masjiedu Galeelier Rahmaan
+5av,zvb,u,Tennyson Street Masjied
+5c9,zix,m,Nurul Islam Mosque
+4os,100j,m,Masjid IbaaDur-Ragmaan
+3yi,10fs,m,Masjid Ar-Rashideen
+6b2,w5n,m,Jameah Masjid
+5he,xco,m,Zeenatul Islam Masjid
+xai,11mj,m,Atlantis Mosque
+13t,12dj,m,Islamia Mosque Masjid Al-Furqaan
+1p8,zup,m,Claremont Main Road Mosque
+61e,vwm,u,Nurul Houda Masjied
+65h,w01,m,Mosque Shafie
+1mh,103s,u,
+6ou,1132,m,Brooklyn Masjied
+50o,y41,m,Azzawiya Masjid
+5vl,w7i,m,Noor El Hamedia Mosque
+5zr,w0n,m,Auwal Masjid
+66f,w3g,m,Masjid Boorhaanol Islam
+60y,w1r,m,Nurul Islam Mosque
+6eq,w70,u,Nurul Mogammadiah Masjied
+5mj,yd2,m,Sulaimania Masjied

@@ -1,0 +1,55 @@
+7d6,9w1,m,Masjid Eidgah
+7mi,a7q,m,Makkah Masjid
+8j6,b1u,m,Masjid Aqsa, Ghaghwari
+8ks,b4p,m,Masjid Badhiya Wali. Ghaghwari
+8gx,ak9,m,Masjid Noor, Ghaghwari
+7bd,a38,m,Masjid Abubakar
+8s0,adw,m,Masjid
+7ec,ad4,m,Masjid Raziya
+87d,95a,m,Masjid Tibara Wali
+7a3,aek,m,Masjid Bus Stand
+7oq,8bo,m,Masjid Ali
+75u,a0b,m,Masjid Dargah
+76i,a7h,m,Masjid Meenar Wali
+74o,ary,m,Madina Mewat Masjid
+8g2,ap4,m,Masjid
+7ii,a6c,m,Masjid Bagh Wali
+7ww,9xo,m,Masjid Naumi
+6an,agj,m,Masjid Dondri
+7a7,a8s,m,Masjid Market
+7c9,9tx,u,Eidgah
+6ub,anh,m,Masjid Khadri Baas
+6vq,a4k,m,Masjid Chhallawas
+6ia,9x9,m,Masjid Kheravas
+8mv,4xf,u,
+8m2,4tc,m,Masjid Meel Madarsa
+7rj,501,m,Masjid Bus Stand, Jhantli
+8jd,6we,m,Masjid, Peepal Khera
+a2b,5lt,m,Masjid, Piproli
+7l3,arm,m,Masjid salma
+6pv,bsw,m,Masjid
+7xa,ag1,m,Masjid Madarsa Faruque
+6nr,aaw,m,
+2vj,dcx,m,Masjid Bhagmal Ki Baithak
+7mj,a7q,m,
+8j3,b1z,m,
+87d,95a,m,Masjid Tibara Wali
+7oq,8bo,m,
+75u,a0b,m,
+76h,a7h,m,
+7aa,aef,m,
+8g1,ap4,m,
+8ik,asy,m,
+8gw,ak8,m,Masjid Noor, Ghaghwari
+8s1,ads,m,
+74l,arx,m,Madina Mewat Masjid
+7bd,a39,m,
+7ww,9xn,m,
+6ak,agp,m,
+7e6,acv,m,
+7d6,9vz,m,Masjid Eadgah
+6pv,bsw,m,
+7xa,ag2,m,Masjid, Madarsa Farooque
+63t,5tb,m,Masjid Meo Boarding (Tablighi Markaz), Sikri
+5ut,5r1,m,Masjid Jaildar Wali
+7l3,arm,m,

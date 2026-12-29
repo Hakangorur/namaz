@@ -1,0 +1,9 @@
+3wa,2n7,u,
+3bs,488,m,مسجد أبو بكر الصديق
+3l2,4xh,m,مسجد الفقيه امحمد||Mosque
+3gw,4cd,m,مسجد القارة||Mosque
+4ly,3au,m,مسجد
+3l0,4xf,u,
+4ot,2dn,u,
+3sw,3t3,u,
+3tp,3or,m,المسجد العتيق||Old Mosque

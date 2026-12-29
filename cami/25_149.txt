@@ -1,0 +1,78 @@
+sox,qmq,m,Idgah Mosque
+c5c,zro,m,Juma Masjid, Kokkachal
+5ci,yvp,m,Salafi Masjid
+s5c,tj4,u,
+qtm,q9d,m,Bolar Mosque
+sa5,qlq,u,
+1212,q3s,m,MJ Masjid
+1135,ogg,u,Kana
+zof,qlo,m,New Juma Masjid, Pudiyo Palli
+zm6,osb,m,Masjid
+1ck,121d,m,masjid
+4k,11up,m,Mubarak Masjid
+j6,1280,m,Ansar Masjid
+oc,125u,m,Juma Masjid
+kw,122m,m,Masjid Sunni Centre
+u3,12ck,m,Nullipadi Masjid
+49x,1016,m,Muhiyudheen Juma Masjid
+7lb,xuk,m,Arikady Kadavath juma masjid
+12g1,obe,m,Asthal Jamia masjid
+12gm,o94,m,Thwaiba Masjid
+12bs,ojf,m,Al Badriya Jumma Masjid
+11sb,mxk,m,Mohiyuddin Juma Masjid
+119s,z7u,m,Hayathul Islam Masjid Gandhinagar
+10jc,uku,m,Masjidurrahman Juma Masjid Souharda Nagar Kolambe Bajpe
+zjy,y6r,m,Masjid Ayesha Gurukambla
+y75,xc5,m,Jumma Masjid
+xau,yz1,m,Baba Fakrudding Juma Masjid Polali & Baba Fakruddin Kadeem Maqbara
+wwy,rnz,m,Kavoor Jumma Masjid
+vv5,uvk,m,Hayatul Islam Badriya Masjid Kattapuni
+vpt,101v,m,Madeena Jumma Masjid Kalai
+v7i,pse,m,Masjid Al Amin
+stn,pij,m,Muhyuddin Juma Masjid
+snh,tug,m,Rahman Masjid Padil Alape
+oz6,uhb,m,Badriya Juma Masjid Belma Dota
+orh,rp3,m,Masjid Al Hidaya Juma
+omu,zq1,m,Tjm Masjid Madyanadka
+ocb,sn3,m,Badriya Juma Masjid
+n7d,11vk,m,Juma Masjid Parappu
+1281,tq8,m,Minara Masjid
+1d,10yi,u,NELLIKUNNU JUMA MASJID
+p3,10es,m,Aboobacker Siddeque Juma Masjid
+sdg,vj0,m,Manala masjid
+s91,vfz,m,badriya juma masjid
+sja,vdf,u,badriya hayatul islam madrasa
+r6l,rfj,m,Jeppu Kuppadi Mosque
+c5c,zrp,m,
+sg0,vew,m,Salafi masjid
+hbc,wn9,m,Kadambar Juma Masjid
+ntf,xgo,m,Campus Mosque
+rwi,ot6,m,Masjid
+1es,11v7,m,Hydrose Juma Masjid
+1gi,123r,m,Masjidul Huda|مسجد الهدى
+t59,pet,m,Jamma Masjid
+nqw,t7e,m,Yenepoya Masjid
+nvt,t84,m,Zulekha Girls Masjid
+efv,11gr,m,paivalike masjid
+e7m,11ev,m,paivalike Juma masjid
+dgu,11op,m,kondalakkad
+dl7,11q0,m,ahdal nagar masjid
+eba,10z9,m,Kodiadka salafi masjid
+ag8,xa1,m,
+elf,10rz,u,
+u6,12co,m,nullipadi masjid
+sir,106r,m,Badria Jama Masjid
+ssv,1078,m,Masjidul Qiler Perimar
+jf4,tie,m,Kukkaja Jumma Masjid
+j71,tha,m,Masjidunnoor
+k8m,spt,m,Bilal Sunni Muslims Juma Masjid
+kxr,scz,m,Juma Masjid
+l3w,sy6,m,Falah Masjid
+182,10ww,m,Adkathabail Juma Masjid
+11yz,o74,m,Eidgah Jumma Masjid
+129k,np6,m,Panambur Sunni Masjid
+12g3,obd,m,
+12cu,o56,m,Salafi Masjid
+soy,qmo,m,Idgah Mosque
+t0x,pft,m,Nadupalli Jumma Masjid
+sky,plz,m,Kandath Palli Jumma Masjid

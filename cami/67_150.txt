@@ -1,0 +1,133 @@
+wfg,5oe,m,Jamia Masjid Shahabad
+y2p,91w,m,Masjid Sharif, Paribal
+xvp,9lb,m,Masjid Ibrahim
+xuu,91a,m,Masjid Sharif Kanterbagh
+ws8,rl,m,Astaan Masjid
+xil,8i0,m,Masjid Noor
+v9g,6n2,m,Jamia Masjid Bait_ul_Muazam
+y2y,8ot,m,Masjid
+icu,cmg,m,Masjid Qasim
+zob,bhe,m,Jamia Masjid Lalpora Kahlil
+xh0,8n0,m,Masjid Hyder
+xtt,8gm,m,Masjid
+ict,bfe,m,Masjid Usman--i-Gani
+w2y,1bu,m,Jamia Masjid Iqbal
+xjx,94p,m,Masjid Al-Huda
+wbc,68m,m,Jamia Masjid, Nowdal
+wcp,6f8,u,
+wnm,6yt,m,Jamia Masjid, Sherabad
+wkf,6y1,m,Masjid Abu Bakar
+wk4,6xl,u,
+10pl,6w1,m,Masjid
+xni,97x,m,Masjid
+vuk,35d,m,Masjid Al Quds
+x2j,d2w,u,
+v95,6er,m,Masjid
+w91,16s,m,Masjid Iqra
+waz,198,m,Masjid Ibraheem
+uzb,2yt,m,Masjid
+yfe,8hj,m,Shahi Masjid, Diwer
+yeg,8gq,m,Masjid Lateef
+z1q,647,m,Markazi Jamia Masjid Gulshanpora
+z01,50y,m,Pathar Masjid Gulshanpora
+12em,69e,m,Jamia Masjid, Wagad
+10dj,66d,m,Jamia Masjid Seer Jagir
+10ca,69i,m,Masjid Ahle Hadith Seer Jagir
+vnq,9qd,m,Masjid Umar
+xno,dx0,u,
+z6t,97w,u,
+z6h,92u,u,
+v6r,6j0,m,Masjid Umar, Dadsara
+v7p,2tq,u,
+z6t,97w,u,
+z6h,92u,u,
+v6r,6j0,m,Masjid Umar, Dadsara
+v7p,2tq,u,
+hsm,u4,u,
+h70,183,u,
+cu0,lvj,u,
+yan,8lv,m,Masjid Sharif Bait-ul-Muqarram
+ykh,mmg,m,Markazi Jamia Masjid Veersiran
+33r,j4x,m,Jamia mosque
+wwm,8b7,m,Masjid Ehsaan Salafiya
+wro,9a0,m,Hospital Masjid
+wq8,8vk,m,Khaar Masjid, Tablighi Markaz Shura
+wo2,8pr,m,Shahi Hamdan Masjid
+vpl,1dv,m,Masjid near Police Station
+xv6,bev,m,Jamia Masjid, Chewa Ullar
+xjr,bse,m,Jamia Masjid, Mandoora
+x22,cx8,m,Jamia Masjid, Panner Jagir
+g28,na4,m,Jamia Masjid Qadeem Uttersoo
+g1f,n27,u,EiDgah Uttersoo
+x1m,4s,m,Jamia Masjid Jamiat Ahl-e-Hadith
+x3u,7a,m,Masjid Shareef Hanfia
+wcr,zj,m,Masjid Umar
+wqz,1gr,m,Jamia Masjid University
+wxw,1ar,m,Masjid Maaz Bin Jabal
+wmw,14b,m,Masjid Bilal
+vrh,21u,m,Masjid
+v4f,6kv,m,Astan Masjid
+v5n,74v,m,Masjid Aaisha
+wi7,4o5,m,Masjid Sharif, Khankah Herpora
+xbt,4s3,m,Jalali Jamia Masjid Hergam, Midoora
+g6b,n7t,m,Jamia Masjid Shareef (Ahl-e-Hadees)
+t12,5c1,m,Markazi Jamia Masjid, Hari Parigam
+sih,477,m,Hanfia Masjid
+sl3,40a,m,مرکزی جامع مسجد کیگام
+d14,2ya,u,
+x2i,8mq,m,Masjid Davood
+x3k,9ap,m,Kantroo Masjid
+wsm,8yw,u,Khanqah Ameeri Kabeer
+wux,8v1,m,Bazar Masjid
+i35,bbn,m,Hanfia Masjid Shareef
+x70,8n3,m,Gole Masjid
+wu4,8zi,m,Hamam Masjid, Khanqah Ameeri Kabir
+x38,8r1,m,Wani Masjid
+xad,8lg,m,Darululoom Masjid
+xd7,8uv,m,Adda Masjid
+wxa,8od,m,Kounserbal Masjid
+wzn,8qi,m,Gofabal Masjid
+v0t,33t,m,Jamia Masjid
+vut,3uu,m,Hanafia Jamia Masjid
+xhe,8sw,m,Masjid e Umar
+xa3,9j4,m,Masjid Gousia
+xli,7ri,m,Pathar Masjid
+xjd,7np,m,Peer Masjid
+xii,805,m,Masjid Abu Bakr
+wzi,8wd,m,Kaadi Masjid
+xgx,86g,m,Masjid Nakshband
+uw4,396,m,Dangarpora Masjid
+v56,6ms,m,Masjid Bait-ul-Muqarram
+xb0,94i,m,Masjid Abuzar
+ww7,96g,m,Masjid Bagh-i-Islam (Khan Masjid)
+wze,8pl,m,Masjid Davood (Hamam Masjid)
+wue,8sq,m,Kounjbal Masjid
+vs0,1bz,m,Masjid Ubai bin Kaab, Salafia
+ur2,593,m,Markazi Jamia Masjid
+vwx,1wc,m,Masjid Hanfiya
+xei,aow,m,Jamia Masjid Nazneenpora
+3ba,k42,m,مسجد شریف
+5lq,px1,m,جامع مسجد شریف
+z0i,7jm,m,Masjid
+z2w,7kk,m,Markazi Jamia Masjid
+heu,bri,m,Masjid Abu Bakr
+wyf,fw,m,Masjid Zin Noorain
+wxq,e7,u,Eidgah/ Janazgah
+yio,7ay,m,Masjid
+yjz,ngg,m,Mosque
+g94,e21,m,jamia masjid
+3uz,pyk,m,مسجد نور
+stq,589,u,
+dl3,1x2,m,Masjid Abu Bakr
+doe,1t7,m,Khose Masjid
+dl9,1ov,u,Kani Masheed
+dmy,1oj,m,Jamia Masjid Paniwah
+dnm,1o3,u,Syed Afzal Saebni
+zfd,ner,u,Eid Gaah veersiran عید گاہ ویرسرن
+e48,gw0,m,Jamia Masjid Achabal
+e4d,gxt,m,Khankah Mosque
+851,i7a,m,
+83x,m3n,m,
+v0r,33r,m,
+wp6,y0,m,Jamia Masjid
+g2v,nl4,u,Majid Sharief Moomin Abad Uttersoo

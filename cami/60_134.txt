@@ -1,0 +1,14 @@
+dtb,kx,u,Markazi Jamia Tajweed-Ul-Quran
+e0d,bg,u,Arbab Jan M Kasi MASJID
+efv,ic,u,Siddiqia Markaz, Quetta
+cde,62,m,Masjid, Satellite Town Block 4
+do1,o0,m,جامعہ مسجد عِنداللہ
+fc1,x4,m,Baldia Masjid Qta
+g9s,2th,m,Bolan Mosque
+ga0,30u,m,Chiltan Mosque
+fk1,14i,m,جامعہ مسجد زھری
+g78,5e,u,
+cxh,jt,m,Gol Masjid
+et6,15u,m,Sunehri Masjid
+ew7,1rf,u,Imam Bargah Punjabi
+ewa,1u0,u,Imam Bargah Qandhari

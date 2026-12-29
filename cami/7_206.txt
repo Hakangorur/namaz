@@ -1,0 +1,272 @@
+mkg,ns8,u,
+m1r,mj0,m,Masjid Al Fatah
+mqb,lbk,m,Masjid Sultan Ahmad Shah
+3bd,7ej,s,Surau Al-Hidayah, KOA Menchupu
+s8,unh,u,
+ki0,nr9,s,Surau Ar-Raudhah
+lr2,p0j,m,Masjid Maahad Tahfiz
+iak,jo1,s,Surau Ar Raudhah
+wq2,ryr,m,Masjid Tengku Abdullah Al-Haj
+vy1,7fs,m,Masjid Batu Enam
+q5z,s6z,m,Masjid Pelindung Utama
+qur,sih,s,Surau Al-Hidayah
+rdv,san,s,Surau At-Taqwa Kampung Bugis
+rq0,se2,s,Surau Al-Fateh Kampung Pantai Beserah
+rv6,s7k,m,Masjid Ghairil Jamek Tuan Haji Senik
+sdr,s65,s,Surau Kg. Alor Ladang
+sa6,s85,s,Surau Ayah Nik Kampung Baharu Beserah
+s6f,s0i,s,Surau Taman Beserah
+thj,s4u,s,Surau Kg. Darat Batu Hitam
+tnv,s4f,s,Surau Batu Hitam Pantai
+t1a,s36,m,Masjid Jamek Baiturrahman RRM Batu Hitam
+rxc,s59,s,Surau Kampung Tuan
+ffo,3it,s,Surau As-Sobirin
+846,p8j,s,Surau Kg. Ubai Pekan
+8rf,ptf,m,Masjid Al-Junusi Qariah Kampung Ubai
+8kd,plo,s,Surau Kampung Ubai
+8m5,t84,m,Masjid Kg. Cherok Paloh
+bz9,rit,m,Masjid Jamek Kampung Kuala Penor
+a1p,oec,s,Surau Alludin
+p0m,qyc,m,Masjid Al-Hidayah
+odn,p8v,m,Masjid Tepian Putra
+x05,3h9,s,Surau Ad-Dhuha
+m56,lw4,s,Surau Kampung Sungai Isap
+m8o,llt,s,Surau Al-Mawaddah
+mdb,lip,s,Surau Al-Mustaqim
+n7i,ke1,m,Masjid Saidina Othman Ibnu Affan
+no7,qkv,m,Masjid Tanjung Api
+bf8,96f,s,Surau Kampung Pulau Manis
+m5l,hvi,m,Masjid Kariah Kampung Pandan Dua
+gbp,81o,s,Surau An-Nur
+fyd,8tp,m,Masjid Gambang
+8rj,qbv,s,Surau Kampung Ubai
+xxj,rx7,m,Masjid Al-Khairiah Balok Baru
+xh9,sgk,m,Masjid Qariah Balok
+z8r,sh3,s,Surau As-Syakirin
+zb8,su2,s,Surau Al-Amin
+zhz,sus,s,Surau Al-Hidayah
+w7c,nkt,m,Masjid Al-Hidayah
+2cv,zkb,m,Masjid Sultan Haji Ahmad Shah
+3nu,x93,m,Masjid Al-Jazari UMPSA||Al-Jazari Mosque
+rwc,o14,u,
+oow,my3,s,Surau Al-Fateh
+bd2,r68,s,Surau Kampung Tebing Tinggi Penor
+eeg,qgz,s,Surau Kampung Sepat
+fga,q02,m,Masjid Kampung Sepat
+grd,p0c,s,Surau Kampung Cempaka
+hrt,os1,s,Surau Al-Basyarah
+6xf,r52,u,
+low,lu8,u,
+odu,l69,u,
+kux,iqm,u,
+mg4,n5z,m,Masjid Al-Mutaqqim
+l05,k67,m,مسجد تڠکو مهکوتا تڠکو حسنال إبراهيم عالم شاه||Tengku Mahkota Tengku Hassanal Ibrahim Alam Shah Mosque
+rqw,s5e,m,Masjid Jamek Beserah
+6hm,vv5,m,Masjid As-Syakirin, Pekan
+i76,o97,u,
+l1k,ku1,u,
+pwh,c90,u,
+o0s,oya,s,Surau
+yqw,euo,u,
+jhy,gdp,m,Masjid Kampung Jaya Gading
+pfp,lz2,u,
+oyr,nj5,m,
+kgf,hql,m,
+10do,mbr,m,
+10dd,mcl,u,
+jey,h43,m,Masjid Al-Amin Sri Damai
+jyc,hbz,s,Surau Al Muttaqin SMK Seri Damai
+kzc,hyp,s,Surau At-Taqwa
+jj4,fsq,s,Surau Al-Muhajirin
+oni,l6z,s,Surau Taman Sri Perdana
+p2p,ko0,m,
+pv6,lpw,m,
+oou,my1,m,
+z6t,tre,m,
+zdj,u07,m,
+iva,dof,s,Surau Saidina Umar Al Khattab
+rdr,san,m,
+hin,4xl,m,CFS Mosque
+2ku,rof,u,
+o5v,qok,u,
+m56,lw4,m,
+m8p,llq,m,
+m7c,lca,m,Masjid Al-Falah
+w79,nkl,m,
+y9a,ptx,m,Masjid Al-Ameen Aspa Cottage
+y92,ptx,m,
+lta,oyl,s,Surau Al-Huda Kampung Peramu
+sp0,lgq,m,Masjid Imam As-Shafie KotaSAS
+phh,l6m,s,Surau Al-Muttaqin
+ozd,q9e,u,
+1068,vyd,m,Masjid Pelabuhan Kuantan
+sp9,lgs,m,
+wgy,2so,m,Masjid Jamek Kg. Melayu Sg. Lembing
+wgw,2ss,m,
+wgv,2sc,m,
+kid,nr0,m,
+lr6,p0a,m,
+lqu,ozt,m,
+lq5,oyr,m,
+lq6,ozw,m,
+y7k,rxr,s,Surau Nur Hidayah
+xh7,sgo,m,
+xf0,snd,s,Surau Al-Amin
+xjm,s6c,s,Surau Perumahan Balok Permai
+xoz,sud,s,Surau Al-Hidayah
+xqy,t04,s,Surau Ar Raudah
+tc8,pw0,m,
+vhl,816,s,Surau Al-Ikhlas
+uu1,aio,m,Masjid Kampung Panching
+usd,ame,u,
+use,b0z,m,Masjid Lama Kg Panching
+5fh,t14,s,Surau Al-Firdaus
+a6e,rzv,s,Surau Al-Hijrah
+bd0,r66,m,
+rqs,s5o,m,
+re1,s5p,s,Surau Taman Pelindung Bayu
+neb,oon,m,
+ne8,oou,m,Masjid Madrasatur Rahmania||Madrasatur Rahmania Mosque
+pvr,lcr,m,
+q5s,s6y,m,
+q6a,s6i,m,
+rq4,se0,m,
+rv7,s7o,m,
+sds,s66,m,
+sa4,s89,m,
+s6f,s0f,m,
+thn,s4p,m,
+tnw,s4f,m,
+t16,s39,m,
+rxc,s58,m,
+848,p8k,m,
+mpr,lbr,m,
+m71,lc0,m,
+8rc,ptk,m,
+8kb,plp,m,
+8m4,t83,m,
+8ln,t7z,m,
+8l2,t81,m,
+bz8,rj1,m,
+a1o,oe8,m,
+p0i,qye,m,
+x05,3ha,m,
+mdd,lir,m,
+kzz,k6k,m,
+bf4,96d,m,
+m5l,hvh,m,
+luk,hqv,u,
+gbn,81p,m,
+fy8,8tn,m,
+8rk,qbg,m,
+z8p,sh3,m,
+3nl,x9r,m,
+rwa,o15,m,
+pv2,lpu,m,Masjid Tajul Akbar Indera Mahkota 14||Tajul Akbar Mosque
+p2j,ko4,m,Masjid Ar-Rayyan
+opj,my1,m,
+ogl,mtl,m,Masjid Al-Makmur Indera Mahkota 2
+o4v,mdh,s,Surau Ar-Raudhah
+pvk,ld4,s,Surau Ar-Raudhah Indera Mahkota 13
+eef,qh2,m,
+gr7,p0i,m,
+gr6,ozt,m,
+hff,oye,m,
+hrs,os1,m,
+i62,kjv,m,
+i5x,kk4,m,Masjid Indera Sempurna
+qos,mih,s,Surau Bukit Istana
+qqu,mkq,s,Surau Astana Permai
+ouj,n4y,s,Surau Al-Hidayah
+glm,msn,s,Surau Al-Amin
+hf0,mya,m,Masjid Kampung Sungai Soi
+hey,my7,m,
+1062,vcm,s,Surau Kampung Selamat Pelabuhan Kuantan
+i7d,nnd,s,Surau Muhammad bin Abdullah
+opp,rgg,m,Masjid Sultan Ahmad Shah Tok Sira
+opl,rgh,m,
+m81,lfm,m,Old Mosque Al-Falah
+mwa,n38,m,Masjid Saidina Umar
+lcv,ia9,u,
+n7h,ke5,m,
+q4t,nfo,m,Masjid Sultan Haji Ahmad Shah||Sultan Haji Ahmad Shah Mosque
+rc8,jwv,m,
+lgq,l0r,m,Masjid Al-Hidayah Permatang Badak
+3ng,tfb,m,Masjid At Taqwa
+8o,teq,m,
+4f9,tbi,s,Surau
+39j,ua0,s,Surau
+3s3,tl1,s,Surau
+4xx,tf1,m,Masjid Pulau Serai, Pekan
+3n3,tfe,m,
+rb0,psy,m,
+jur,fog,m,al-Makmur Mosque
+kk0,f99,u,
+ln4,gv5,m,
+lvs,gki,m,Masjid Pandan Satu
+10mr,tgl,s,Surau As-Syakirin
+nrf,pb0,m,
+sb9,ja2,s,Surau Al-Mukmin
+jk5,k9b,m,Masjid Ittifaqiyyah Taman Seri Inderapura
+oyw,njs,m,Masjid Tengku Ampuan Afzan||Tengku Ampuan Afzan Mosque
+ogv,mt9,m,
+o9x,o77,s,Surau Kampung Bukit Bay Route
+odd,p8p,m,
+nyh,nm6,m,Masjid Bukit Setongkol
+ndt,ngm,s,Surau Al-Ikhwan
+nss,ok6,s,Surau Kampung Makbar
+oyw,mg9,m,Masjid Al-Muhajirin
+oyv,mfv,m,
+p8p,mzt,s,Surau Al-Kauthar
+pg8,mjx,s,Surau Kompleks Tun Razak
+pav,m5o,m,
+ozb,lxm,m,
+pgw,ko8,m,
+pgw,ko3,m,Masjid Salahuddin Al-Ayubi
+pf8,nf9,s,Surau Taman Mahkota Putra
+n73,owo,s,Surau Kecemasan
+o6m,mrk,s,Surau SMK Cenderawasih
+oaw,mzy,s,Surau Al-Amin Indera Mahkota 2
+nr0,paw,m,Masjid Negeri Sultan Ahmad 1||Sultan Ahmad I State Mosque
+no4,ql0,m,
+kqw,i4v,m,Masjid Jamek Batu 8
+km2,hzn,m,
+nck,o3c,s,Surau Kg. Jawa
+m8s,kq3,u,
+lgm,l0a,m,
+ukz,s1l,m,Masjid Tengku Panglima Perang Tengku Muhammad||Tengku Panglima Perang Tengku Muhammad Mosque
+v1p,rq9,m,Masjid Jamek Sungai Karang Darat
+zb3,su2,m,
+zbc,tyf,m,
+zrk,tkk,m,
+ohx,fjs,m,
+oi0,fk9,u,
+34y,hfa,m,Masjid Kg Temai
+ngy,qa0,m,
+jbm,erg,s,Surau
+ggg,a2e,m,
+ucz,rkh,s,Surau Al Furqan
+fzd,9bs,s,Surau Hentian Gambang
+k2s,gmf,s,Surau Padang Geroda
+m9b,i9r,u,
+fg5,q04,m,
+wqx,rym,m,
+ffq,3ix,m,
+lmd,lql,u,
+ry4,isx,u,
+ogc,s6c,u,
+qrq,rza,m,
+quo,sig,m,
+qv2,si3,m,
+og2,lup,s,Surau Al-Imtiyaz
+qaw,soe,s,Musalla Kg. Pelindung Tasik Beserah
+ot6,r5f,m,
+h09,5sa,s,Surau Al-Muttaqin
+sp3,lg9,m,
+2ig,zmw,s,Surau
+2cr,zke,m,
+ucx,rka,m,
+mem,pgs,m,
+jhq,gdz,u,
+xxh,rx9,m,
+zhy,sur,m,

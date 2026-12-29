@@ -1,0 +1,27 @@
+ne6,cjs,m,central mosque
+mmb,elp,m,Mal adamu mosque
+mny,eeg,m,Alh Nahabu Masjid
+meq,emk,m,Izala jumat masjid
+mky,elj,m,Nasrul Islam juma at masjid
+mhn,e64,m,Bappa jauro mosque
+g7c,tus,u,Deba
+nl9,djn,m,male old hostel Mosques
+m88,cd5,m,Alhaji Baba Mosque
+m84,cf8,m,Bello Doma Mosque
+lcw,m37,m,Kwadom Central Mosque
+m18,e8w,m,Late. Alh. Mamman Muri Mosque.
+nlf,dj1,m,female mosque
+mp0,cyy,m,Central Mosque Emir Palace
+lq2,dq5,u,
+ncz,de0,u,
+npg,d97,m,GSU Central Mosque
+dmu,10fu,u,
+num,ded,u,
+nx8,d4x,u,
+nz4,d65,u,
+nxf,dd6,m,Izala Mosque No. 4
+gk6,tu3,u,IZALAH 2 MASJID
+dc2,10fp,u,
+dda,10bj,u,Izalah
+nef,d5v,u,
+nld,dj9,m,

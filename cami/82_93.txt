@@ -1,0 +1,44 @@
+ggo,xnb,u,Məscid \ Cumakənd
+loh,rwa,u,Hacı Tapdıq Məscidi \ Oncallı
+rsb,rzs,u,Yaddaş Məscidi \ İbaxlı
+pmv,l9w,u,Yaşıl Məscid \ Dəymədağlı
+oom,n5c,u,Yardıməli Məscidi \ Cəlayir
+mzk,qcf,u,Cümə Məscidi \ Qaysarlı
+wzg,k3e,u,İmam Hüseyn Məscidi
+vzj,ebn,u,Sirac Yolu Məscidi
+yqw,lm0,u,Məscid \ Çüdüllü
+112a,g98,u,Cümə Məscidi \ Yeni Suvagil
+vdw,gom,u,Ya Mehdi Məscidi \ Qarabaldır
+wya,sej,u,Məscid \ Əmircan Qax
+ze0,ard,u,Bəhmətli Məscidi
+y63,5t5,u,Mosul Məscidi
+10bz,1du,u,İmam Həsən Məscidi \ Faldarlı
+nb8,11dx,u,Abbas kənd Məscidi
+t2k,y0y,u,Əmbərçay kənd Məscidi
+w6s,vlz,u,Kübə Məscidi
+w12,wps,u,Cümə Məscidi
+z7x,128n,u,Məscid Ağçay Qax
+xgz,109c,u,Qalaqapı Məscidi
+wzi,v5w,u,Zümrüd Məscidi
+11b8,qvc,u,Qədim Ləkit Məscidi
+zcu,vsr,u,Həzrəti İsa Məscidi 1750-ci il \ Qum
+100r,w77,u,Sarablı Məscid 1910-cu il
+y7q,net,u,Fıstıqlı Məscidi
+12hw,klo,u,Amin Məscidi Güllük
+104m,5xu,u,Yengiyan Kənd Məscidi
+w22,900,u,Cümə Məscidi
+wzb,v5k,u,
+w35,wnk,u,Qara Pir Zirayətqahı
+w6k,vme,u,Yeni Məscid
+10c4,1dw,u,İmam Həsən Məscidi
+10kw,36o,u,Mövlud Məscidi
+10vp,a4c,u,Bəylik Məscidi
+x66,bt1,u,Camaat Məscidi
+wul,fmh,u,İmam Mehdi Məscidi
+w0r,l1a,u,İmam Həsən Məscidi
+y0p,h7v,u,Lələ Ağa Məscidi
+wza,k3x,u,İmam Hüseyn Məscidi
+rs3,rzm,u,Yaddaş Məscidi
+psq,jde,u,Ataxaqan Məscidi
+ngl,pr1,u,Mömünəxanım Məscidi
+cau,11z6,u,Təfəkkür Məscidi

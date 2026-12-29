@@ -1,0 +1,9 @@
+sns,57,m,Seyit Ybraym Metjidi||Seyit Ybraym Mosque
+cik,102r,m,Saparmyrat Hajy Metjidi||Saparmurat Hajji Mosque
+ovu,a7r,u,
+da1,101h,u,
+935,11z2,u,Muhammet Hanafiyan
+8bo,10vl,u,
+9wg,yph,u,
+iao,104z,m,Abdyrahim Pir Mesjidi
+sns,55,u,Seýit Ybrayym

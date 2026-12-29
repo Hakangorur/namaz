@@ -1,0 +1,93 @@
+nha,12i8,u,
+ltl,11iv,s,SURAU HAJJAH ZUBAIDAH
+ltj,11a9,s,SURAU HAJI HASSAN
+mcm,12hw,s,SURAU DARUL IKRAM (SURAU JUMAAT)
+v7j,100w,m,Masjid Al-Hidayah
+ny9,11yd,m,Masjid At Taqwa
+vxh,11wk,m,Masjid Nurul Iman
+jd4,yb4,m,Masjid Jamek Jamaiyah
+yk4,z54,s,Surau Haji Manaf
+ykf,zx3,s,Surau Al-Muhsin
+xdr,1207,m,Masjid Al-Amin
+vt0,11c1,s,Surau Al-Hidayah
+10x5,11ei,u,
+o2e,z3z,u,
+oqd,y2w,u,
+117t,v1n,s,Surau Al-Kautsar
+mfg,11e0,m,Masjid Jamek As-Solihin
+wpq,nlw,u,
+12kp,y9y,m,
+hyy,1097,u,
+mzj,y50,u,
+qrf,zky,u,
+s14,xxr,m,Masjid Diraja Sultan Alaeddin||Sultan Alaeddin Mosque
+q1h,x5l,u,
+10ns,12h0,u,
+10ng,117f,u,
+10x2,11eo,m,
+125y,utb,u,
+11ej,vmx,u,
+11e8,v8e,u,
+10ao,zda,u,
+11sj,ty7,u,
+y3a,rd7,u,
+zwj,ttd,m,
+y2r,t4c,m,Masjid Al-Ubudiah
+m9t,vs7,m,
+msz,x1y,m,
+msx,x20,u,
+oh6,ymb,m,Masjid Sultan Abdul Samad
+uj5,zix,s,Surau Darul Islam
+s5x,z9e,u,
+rpi,ybt,u,
+v8z,q5l,m,
+wsu,sfr,s,Surau Al-Maunnah
+xcr,xup,s,Surau Al-Ikhlas
+xw7,xtl,u,
+yck,yc4,s,Surau Kariah Haji Sarbini
+xcw,z5m,s,Surau Haji Mansor
+xxt,yzs,s,Surau Kiyai Haji Husin
+12km,u7d,m,
+yqd,y30,s,Surau Haji Saliman
+wo2,yru,s,Musolla Hj Razman
+wzn,xrg,s,Surau Tasmin
+x0n,z5k,s,Surau Unwanul Saadah
+x0t,zq7,s,Surau Al-Ahmadi
+ykw,z6o,s,Surau Al-Falah
+xzj,10a0,s,Surau Haji Hassan
+mff,11dy,m,Masjid Jamek As-Solihin Kanchong Darat
+mcn,12hx,s,SURAU DARUL IKRAM (SURAU JUMAAT)
+tt0,11wc,m,Masjid Al-Firdaus
+x6n,10h3,m,Masjid Al-Jamiyah Al-Islamiyah
+xzo,10lq,s,Surau Fatimah Sheikh Soltan
+xvt,yeb,m,Masjid Jamiul Ehsani
+w4j,10o9,m,
+vja,10lx,u,
+xm0,10o1,s,Surau Al-Ansar
+12gj,zt1,m,Masjid Al-Baraqah
+yay,10hx,s,Surau
+11k7,12bt,m,
+p92,yb5,s,Surau Al-Fateh
+op6,yxm,u,
+oom,10a4,s,Surau IKBN
+orw,z6o,s,Surau
+vk5,10yo,u,
+10zc,qkw,m,
+10zf,qkt,m,Masjid Al-Qayyum||Al-Qayyum Mosque
+11h1,wjs,s,Surau Sabilulhuda
+118j,wrx,m,
+10yu,xav,m,Masjid Kampung Pendamar
+129k,10pu,u,
+11tc,100w,s,Surau An-Nur
+12kb,u7k,s,Surau
+12ey,uy5,u,
+125x,vlm,s,Surau As Sajidin
+11w3,vud,s,Surau Al Shuhada
+126b,wjy,s,Surau WIT
+12jw,x4u,s,Surau Al Insyirah
+122j,wrm,m,Masjid Al Falah
+125s,wsx,s,Surau
+11r4,wta,s,Surau
+11e9,wtf,s,Surau
+11jr,wt4,s,Surau
+12kq,yaa,m,Masjid Jamek Cina Muslim Klang||Klang Chinese Muslim Jamek Mosque

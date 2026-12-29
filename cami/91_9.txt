@@ -1,0 +1,46 @@
+ma8,rbm,u,As Sakina
+ey3,xco,m,Mosquée Ennour|مسجد النور
+gj6,u2s,m,Mosquée Ottoman (ACCTL)
+3a8,rtx,m,Mosquée Tawba
+ln9,vb8,u,
+t4b,qk4,m,Mosquée Bilal
+kxl,pob,m,Mosquée Koba
+ji6,qm4,m,Mosquée Mosaab Ibn Umaïr|مسجد مصعب ابن عمير|Mosque Mosaab Ibn Umaïr
+k4d,x4d,u,Amicale des Algériens de France
+f4l,t4i,u,A.U.M.I "Nour"
+f8o,usv,u,Es-Sunna
+d37,k1d,u,Association Islamique de Brignais Abou Bakr
+eqq,sus,u,Bilal
+hsd,t2n,m,Mosquée Ahl Al Hadith
+kx8,vir,m,Mosquée Bendida
+kxv,10r0,m,Mosquée de Décines Charpieu
+gcs,u3x,m,Mosquée Eyüp Sultan
+o4z,upo,m,Mosquée de Rillieux-la-Pape
+hlt,vzx,m,Mosquée Omar
+jrt,o38,m,Mosquée El Houda
+27w,svs,m,Mosquee Hamza
+10rv,j2n,m,La Mosquée Bleue
+113g,iq3,u,At-Taqwa
+11rs,hd4,m,Mosquée El-Houda
+l8v,ww1,m,mosquée
+lir,u1c,m,Mosquée Othmane
+m8t,ml9,m,Mosquée Et-Tawba
+j2z,wlg,m,Mosquée de Bron
+d5q,ryy,u,
+jp1,sb0,m,Mosquée Es-salem
+i9w,u3p,m,Mosquée Badr Eddine
+hss,t33,m,
+hlb,ts9,m,Mosquée El-Houda
+iyq,r0s,m,Mosquée El Oulfa
+kxl,10r8,u,Centre interculturel de Décines
+kxl,10r2,u,
+7cg,l4e,m,Mosquée Khaled ibn El Walid
+ff5,p1r,u,Association Musulmane de Pierre Bénite
+llm,vpf,m,Grande mosquée de Vaulx-en-Velin
+pez,108n,m,Mosquée de Miribel
+g3x,rqg,m,Mosquée de Saint-Fons
+f75,ux2,m,Mosquée Sunna
+fe2,spc,u,
+fj8,s1p,m,Mosquée Al Forqane
+kqt,sy7,m,Mosquée Errahma
+edy,xno,m,Grande Mosquée de Saint-Priest

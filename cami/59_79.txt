@@ -1,0 +1,41 @@
+h51,v2m,u,
+n55,r2w,u,
+ndf,rzg,u,
+nf5,qv7,u,
+n8l,rle,u,
+nef,rax,u,
+n3w,rn6,u,
+n3b,rtn,u,
+n52,qxh,u,
+ndk,qnk,u,
+o8c,r8v,m,جامع عمر بن عبدالعزيز
+on4,rja,m,جامع الزارع
+nut,rgy,u,
+n55,qxi,u,
+o8n,p7j,u,
+o0s,plb,u,
+nty,q9q,u,
+nhn,ejn,u,
+nvq,s7g,u,
+muv,wjy,u,
+nva,bav,u,
+nfu,dgr,m,مسجد الأمام مالك
+nzy,v9t,m,مسجد
+p8o,rkx,m,مسجد
+p8b,rwc,m,مسجد
+pdk,s0e,m,مسجد
+q11,r1m,m,مسجد
+qti,qvx,u,
+prx,r5b,m,مسجد
+qta,ril,u,
+o0m,rkz,m,جامع
+phb,5ni,u,
+o0u,qo2,u,
+nyt,q7n,u,
+o4r,rto,m,جامع
+o7o,r27,m,جامع
+nkz,qac,m,جامع
+n40,qjm,m,مسجد
+p8u,5p2,u,
+cna,d1u,s,مصلى العيد||Eid Musalla
+cx8,d2b,m,جامع أصفان

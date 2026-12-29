@@ -1,0 +1,42 @@
+r4s,a0,u,Hazrat Sayyed Sadat
+rgj,by,m,Badi Masjid
+vwg,9tw,u,Jamiya Masjeed Khanagav
+utr,1fp,m,Hazrat Shahwali Ullah Masjid
+twu,t4,m,Rehmaniya Masjid
+tka,20b,m,Amina Masjid
+tcy,a70,m,Qadriya Masjid
+tas,j2,m,Noor Ul Huda Masjid
+ssg,2yp,m,Ahmadiyya Masjid
+spe,ye,m,Noorani Masjid
+sko,1sh,m,Bilal Masjid
+sk9,aa7,m,Jamia Masjid
+ryc,1a8,m,Fatima Masjid
+rwe,17i,m,Jamiya Masjid
+rvn,c0,m,Madina Masjid
+rre,vk,m,Shahi Masjid
+ovx,2u,m,Rehmat Masjid
+ol3,gf,m,Ansar Masjid Angol
+lec,aok,m,Rahmat Masjid
+l6y,b1k,m,Noorani Masjid
+l4s,b57,u,Rahmat Sha Wali Dargha
+l40,b8n,m,Jamiya Masjid
+j9q,ljs,m,Madina Masjid
+h6u,f7x,m,Aqsa Masjid
+gmf,f3c,m,Noorani Masjid
+g3z,9h7,m,Quba Masjid
+dl5,707,m,Jama Masjid
+avm,v8,m,Jamia Masjid
+at3,12g,u,Gajbarsab Sab Darga
+8st,11g2,m,Jammiay Masjid Kallur
+7a1,mgq,m,Makka Masjid
+63k,xbb,m,Jamia Masjid
+5sl,x2s,m,Madina Masjid Garag
+4am,tta,m,Jumma Masjid
+48v,p0k,m,Masjid-e-abubakar Mulla Dhaba Tegur
+37v,78c,m,Jamiya Masjid Halashi
+2z9,vly,m,Bilal Masjid
+2qx,783,m,Masjid Ahle Hadis
+27m,m72,m,Jamiya Masjid Kulavalli
+z8,10il,m,Abubakar (r.a) Masjid
+r10,q1,u,Hazrat Sayyad Muradullah Shah Quadri
+rkj,1vi,m,Safa Masjid

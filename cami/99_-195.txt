@@ -1,0 +1,8 @@
+ucl,pvx,m,Winnipeg Central Mosque
+ubk,psk,u,Yaseen Centre of Manitoba
+ubp,pmi,m,Abu Bakr Al-Siddiq Community Centre and Masjid
+sds,u26,u,Faizan-E-Makkah
+ugx,r35,u,Manitoba Dawah Centre
+rze,s2k,u,Ahmadiyya Muslim Center
+pql,vnm,u,
+mhe,p2s,u,Manitoba Islamic Association Community Center

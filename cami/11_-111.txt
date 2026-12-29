@@ -1,0 +1,33 @@
+nt5,luz,m,Moskee Qamrul Islam
+96k,vei,u,Masdjid Djamiatul Islamiyah
+e1b,m7r,m,Masdjid Rukun Muljo Islam
+fcv,ohr,u,Masdjid Gaytul Islam
+fsv,opt,u,
+8o2,r5d,u,
+pd5,q8x,m,Moskee
+n0f,sta,u,AAI Islam Meerzorg
+pr5,la5,u,
+o6l,p23,u,Surinaamse Moeslim Associatie
+npp,p07,u,Vereniging Sadar Anjuman Akaidul Isla
+o74,rvt,u,
+o8n,s22,u,Noeroel Islam
+niv,thr,u,
+okx,uh3,u,Alanaam
+mr9,o5o,u,
+pq9,r9m,u,Masdjid Nabawi
+s2j,oog,u,
+qz1,qqb,u,Masdjid Al Haq
+iu9,6yx,u,
+jdq,700,u,Masdjid Baitur Rochmaan
+jsq,m1l,u,Himayatul Islam
+sbn,tqm,u,Hidayat Islam
+s5r,u11,u,Al-Istiqomah
+s6i,ufc,u,Al-Ichlaas
+rxr,ubt,u,Baitoer Rochim
+rkt,rdp,u,Djama'ah Anshorullah
+nxm,koi,u,Bangun Rukun Islam
+m83,p9b,u,
+k3h,5sf,u,
+mr0,nf9,m,Nasir Moskee||Nasir Mosque
+png,10ij,m,Masdjid Muhadjirin
+ga3,qd7,u,Masdjid Aboe Bakr Siddiek

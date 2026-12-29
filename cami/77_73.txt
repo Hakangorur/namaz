@@ -1,0 +1,41 @@
+e9j,yic,m,
+e6u,yhs,m,
+ijl,wsn,m,
+n2k,x7z,m,
+3mf,34b,m,Çağlaksu Mezrası Camii
+5du,47g,m,Tekneli Mahallesi Camii
+10d5,upz,m,Uzunpınar Camii
+yz,adl,m,Büyüksöbeçimen Mahallesi Camii
+37u,j0y,m,Akoluk Mahallesi Camii
+9y6,jmu,m,Gerdekmağara Mahallesi Camii
+93f,765,m,Karapınar Mahallesi Camii
+6nx,50n,m,Cesurlar Mezrası Camii
+tct,otm,m,Karahalka Camii
+req,g6n,m,Olukkaya Camii
+iev,9ib,m,Kütüklü Mezrası Camii
+z62,l9m,m,Kırkpınar Camii
+11xd,jie,m,Saçayağı Camii
+117i,go1,m,Kurbağalık Camii
+12gy,blo,m,Örenşehir Camii
+11rj,7nk,m,Üçpınar Camii
+vdp,hzx,m,Küçük Karakuyu Camii
+yc5,ddd,m,Şerefiye Camii
+wcu,8ar,m,Erikçiler Mezrası Camii
+y53,3n7,m,Hilmiye Camii
+u50,4sz,m,Taşoluk Camii
+pt0,6u8,m,Yukarıkızılçevlik Camii
+s46,4g7,m,Alamescit Camii
+18l,vm,m,Yaylacı Mahallesi Yukarı Camii
+1bc,185,m,Yaylacı Mahallesi Aşağı Camii
+vrb,i0x,m,Karakuyu Camii
+pus,3kq,m,Aşağıkızılçevlik Camii
+13v,of9,m,
+8nc,fgi,m,Damızlık Mahallesi Camii
+otq,rb8,m,Cami
+qex,b9q,m,Kayaaltı Camii
+c6u,ciu,m,Şarlak Mezrası Camii
+cv7,eep,m,Çavdar Mahallesi Camii
+e0f,3tg,m,Kırkgeçit Camii
+fz3,5si,m,Hanyeri Mezrası Camii
+jyb,2x7,m,Yukarıborandere Camii
+lb2,ty,m,Aşağıborandere Camii

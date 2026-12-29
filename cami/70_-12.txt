@@ -1,0 +1,41 @@
+wic,u3s,m,
+174,6sv,u,
+cw8,lsr,m,مسجد النور دار الراطي||Masjid Alnor DarRati
+ddl,lxh,m,مسجد الحجار||Masjid Alhjar DarRati
+nmx,soj,u,
+2s,7ae,u,
+sbn,202,u,
+11xc,e5o,m,Mosquee Al Gor
+114i,5x6,u,
+qf1,9am,m,
+1k,7fr,m,Masjid Hassan II
+d1,6v8,m,Masjid Al Qods
+6w,6hx,m,Masjid Omar ibn al khattab
+64,8pk,m,Masjid Yosr
+p,8b2,m,Masjid Aruah مسجد اروافة العليا|مسجد اروافة العليا
+k4,8ck,m,Masjid Takemouti
+jg,87b,m,Masjid Al-Taqwa
+se,7uy,m,Al Salama Mosque|مسجد السلامة
+1j7,6gm,m,Masjid Al Nour
+1hl,68i,u,
+op,6xy,m,Masjid Dar Doukhan
+5y,8bd,u,
+dg,860,u,
+hd,80r,u,
+ga,7i1,u,
+a0,7u9,m,Masjid an-Nour مسجد النور|مسجد النور
+ze,80n,u,
+12c,7fp,u,
+1oe,7aq,u,
+1yi,7a4,u,
+1yb,6io,u,
+1qe,6nn,u,
+1gs,607,u,
+18s,631,u,
+183,6ed,u,
+c4,75e,u,
+cc,6cl,u,
+48,6m6,u,
+z4b,72x,u,
+10cl,urw,u,
+12e8,x71,u,

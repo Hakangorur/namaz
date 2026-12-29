@@ -1,0 +1,13 @@
+t7i,un4,u,Pakistanischer Kulturverein|الجمعية الثقافية الباكستانية
+sa5,v4w,m,Bilal-Moschee|مسجد بلال
+qn3,vue,m,Schia-Gemeinde Imambaragah Leipzig|المسجد الشيعي والحسينية لايبزغ
+pw3,q2g,m,Islamisches Al-Sahra Center e. V.|مسجد مركز الصحراء الإسلامي
+qmx,vm1,u,Ahmadiyya-Gemeinde|الجماعة الأحمدية
+pzw,pco,u,Islamisches Kulturzentrum der Bosniaken|المركز الثقافي الإسلامي البوسني
+qm7,vc2,m,Eyüp-Sultan-Moschee|مسجد أيوب سلطان
+r9p,uhp,m,Al-Rahman-Moschee|مسجد الرحمن
+pzs,pcw,m,
+qu9,upp,m,
+pzw,pcp,m,
+rpv,tk7,m,Pakistanische Moschee
+pzv,pd5,m,

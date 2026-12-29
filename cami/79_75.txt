@@ -1,0 +1,35 @@
+s3c,v1u,m,
+ja0,dxc,m,
+hke,rmo,m,
+n7k,12ie,m,
+rvu,yra,m,
+yf7,v9y,m,
+oz5,u95,m,Nasır Camii
+rvn,oso,m,
+krx,bp9,m,
+r6w,1a2,m,
+z4x,2uf,m,
+yxb,7up,m,
+10rt,avl,m,
+115g,hie,m,
+10pp,em2,m,
+12c9,cyr,m,
+y2e,h3s,m,
+wmh,i5e,m,Ahmet Ağa Camii
+wwu,eic,m,
+1159,61l,m,
+uf8,jxj,m,
+uf1,jh8,m,
+sha,4tg,m,
+rqw,dsy,m,Ekinli Köyü Cami
+txg,in6,m,140 Evler Cami
+u44,j2y,m,
+up2,jtd,m,Zaralızâde Mehmet Paşa Camii
+rrv,jg2,m,
+xqq,94y,m,
+uvf,k2d,m,Zara Merkez Yeni Cami
+v9r,1274,m,
+rif,cuu,m,Aşağı Ekinli Köyü Camii
+zob,3nx,m,
+r9s,8kq,m,
+xen,61f,m,

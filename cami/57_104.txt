@@ -1,0 +1,4 @@
+ltl,10r9,m,مسجد ابوالفضل العباس||Abolfazl Al-Abbas Mosque
+lly,10lo,u,حسینیه||Hazrat Abolfazl Husseinieh
+szw,65q,u,
+slg,6ys,m,مسجد جامع

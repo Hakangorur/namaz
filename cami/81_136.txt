@@ -1,0 +1,61 @@
+o6w,d8b,u,
+7cs,44x,m,Navro'z jome masjidi
+lpx,no8,m,Центральная мечеть им. Нугмана ибн Сабита
+kge,o9m,u,Нур-Жетысай
+j6g,kq6,m,мечеть Қаныбек қажы
+j6g,kre,u,
+n30,qo3,u,Құрбан-Ата мешіті
+jxu,d4x,m,мечеть им мода Сарсенбай
+hrt,fjv,m,мечеть Аль Малик
+oml,ke0,m,Сатбаев мечеть
+kht,pnx,u,Жастар мешіт
+mk2,ozo,m,Мечеть Откелбай
+msm,r45,m,Абиболла мечеть
+h5h,m7l,m,Мечеть им Абдигаппар Есентемир
+ri9,mzk,u,
+gmj,p8s,u,
+t1y,p4d,u,
+lqf,u9g,m,мечеть им Бейсенбай Ата
+jjd,v2k,u,
+jsk,usy,u,
+lx0,ww2,u,
+icm,mki,m,мечеть им Балғабайұлы Қосжан
+lu6,psn,u,Аль-Худус
+s6p,ejp,u,Сианбай-Ата мешіті
+has,jb7,u,
+kcx,n8n,u,Қалдыбай Қажы мешіті
+kc4,wi8,m,Айша-ана мешіті
+10f2,7gx,u,
+o2x,rqv,u,Найманбай ата
+pp8,t1e,u,Нағанай-Ата
+yhe,cj7,u,
+vaf,gjw,u,Қалдыбек қажы мешіті
+qwm,v2t,m,мечеть Абылбек Адилхан
+rwa,x3n,u,Ырыс
+v21,rmy,u,
+y6o,rbb,u,Атақұл Ата мешіті
+efk,m09,u,Базарбай-ата мешіті
+oan,d5y,u,
+r5b,9pq,u,
+sof,asq,u,Иманқұл Қалпе атындағы мешіт
+av0,xrp,u,
+cjl,ubq,u,Мәлік ата мешіті
+eah,ufq,u,Қожа Исмайл мешіті
+cyv,xxf,u,
+daj,1138,u,
+dam,1120,u,АР-РАХМАН мешіті
+fjj,whk,u,Атабек-Ата
+hrb,1046,u,
+dhj,d8t,m,Tojiddin o'g'li Abdulahad ota jome masjidi
+m9t,obp,m,Мечеть Калдыкыз ана
+8iu,irm,m,Abu Mansur Moturudiy jome masjidi
+6kf,pcw,m,Ahmad Yassaviy jome masjidi
+21f,fsm,m,Shayxuddinxo'ja jome masjidi
+1ii,2bs,m,Yangi qishloq jome masjidi
+2xz,87m,m,Boymirza ota jome masjidi
+qjh,122x,m,Ибраева Канаевский
+frk,ruz,u,додо Кыдир
+ma5,od9,m,Мечеть Калдыкыз ана
+lvm,pr3,u,
+v2c,rn1,u,Асық-Ата мешіті
+361,wkr,m,Hazrati Ali jome masjidi

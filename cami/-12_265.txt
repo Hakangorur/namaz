@@ -1,0 +1,53 @@
+u1a,dzp,u,Al Anshor
+ufn,e9l,u,Nurun Nubua
+iwf,k81,m,Masjid Al Furqon Bandara Ibra
+81z,mhj,u,
+a9c,dfc,u,Gereja
+9y2,k18,u,Gereja
+7nw,dqd,u,Gereja
+6mz,f7n,u,Gereja
+53z,g3e,u,Gereja
+qz1,i9r,m,Masjid Al-Muhajirin Tual
+r23,i0z,u,
+u05,j5l,m,
+u9l,jjy,m,
+u6l,jmp,m,
+rgy,i4t,m,
+rft,i5x,m,
+x72,k1w,m,
+x3s,k38,m,
+zl8,lml,m,
+xqe,kji,u,
+tlc,n4c,u,An'Nur
+hfi,d4w,u,
+h3k,d3u,u,
+sii,csp,u,
+rji,iv1,m,Masjid Al Jihad Wearhir
+jfx,e9b,m,Masjid Al-Manafi
+jr2,ecx,u,
+rqy,iun,m,Masjid Islamic Centre
+rdh,il5,u,
+rur,ivz,u,
+s43,iqu,u,Majid Raya Tual
+rv7,iov,m,Masjid An-Namira Vidfafot
+rjv,it8,m,Masjid Kampung Pelangi
+shl,iux,u,
+f4p,vkv,m,Masjid AR_Rachman
+mta,bh5,u,
+ilo,dh0,u,
+hzl,kxq,m,Masjid Al-Manafi
+j2h,dep,u,
+ss9,jte,m,Masjid BTN
+sft,jp6,m,Masjid BTN Koperasi
+t8i,g72,m,Masjid Al Muqorrobin
+7j2,mga,m,
+5hd,ls4,m,
+40n,ixr,m,
+471,j6w,u,
+a4w,mv7,m,
+s8w,jew,m,Masjid Al Mahmud
+zwe,j7a,m,Masjid Al-Qudrat
+zrz,j6r,m,Masjid Al-Muklisin
+10aq,mpb,m,Masjid Al-Ikhlas PONPES
+10il,mmu,m,Masjid Al-Jihad
+10e1,mg4,m,Masjid Al-Ahdi

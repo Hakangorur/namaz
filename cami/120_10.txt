@@ -1,0 +1,3 @@
+rw4,r0h,u,
+u1p,o91,u,Bergen Moské
+pao,qni,u,

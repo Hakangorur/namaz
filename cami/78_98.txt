@@ -1,0 +1,22 @@
+w6k,j46,u,Bankə Yaşıl Məscidi
+12ib,lz,u,Yaşıl Məscid \ Pirəbbə
+xb2,27v,u,
+ztr,2c8,u,Yuxarı Qaramanlı kənd Məscidi
+za8,26b,u,İkinci Qaralı kənd Məscidi
+zw2,1d6,u,Kür Qarabucaq Məscidi
+x8y,4cn,u,Astanlı kənd Məscidi
+x86,8wn,u,Tatarməhlə Məscidi
+wu7,8a8,u,Xıllı qəsəbə Məscidi
+wdh,d7m,u,Mirqurbanlı Məscidi
+wlh,ixl,u,Bankə Həzrət Əli Məscidi
+v3f,iya,u,Bankə Əbdulmətin Hoca Məscidi
+vgq,iz8,u,Bankə İmam Həsən Məscidi
+uo3,iqj,u,Məscid Neftçala
+rm3,j28,u,Qoltuq Məscidi Neftçala
+t93,j63,u,Neftçala İmam Sahibzaman Məscidi
+qwd,iyo,u,İmam Hüseyn Məscidi
+pqx,gcd,u,İmam Sadiq Məscidi
+l4y,bcf,u,Haqverdilər Məscidi
+kx0,gdb,u,Yeniqışlaq Məscidi
+tai,oa7,u,Qırmızı Şəfəq kənd Məscidi
+si1,qeu,u,Birinci Mayak kənd Məscidi

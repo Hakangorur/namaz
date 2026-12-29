@@ -1,0 +1,29 @@
+psq,dwf,u,
+tu7,sga,m,Mosquée Sidi Bena Aïssa
+ukb,rvs,m,mosquée Zaouiat sidi ben Aissa
+12gj,1bw,m,مسجد زيد بن الحارثة
+5j3,9qa,u,
+x7t,196,s,Salle de prière قاعة للصلاة|قاعة للصلاة|Prayer Area
+otu,dhj,m,Mosqué Rfaif
+o5y,d0t,m,
+1i2,z2b,u,
+zex,kz,u,
+121i,su,m,Masjid Ibn Taymiyyah
+yxy,fh,u,
+mty,ox,u,
+pft,ckm,u,
+pes,cg7,m,Mosquée Nass AAdloun
+pfd,cnm,u,Jamaa Lakbir
+pg1,cie,u,
+poa,cg0,u,
+pck,cfw,m,Mosquée Sidi Massaoud
+p9l,cu5,m,Mosquée Hassan II
+pfy,d1p,m,Mosquée Slaoui مسجد السلاوي|مسجد السلاوي
+pb3,cic,u,
+pce,che,u,Zawiya Tijaniya
+pcd,ckn,u,Zawiya
+phm,co7,u,Zawiya
+oxy,c1k,u,
+pb0,c21,u,
+oo0,cq8,u,
+11tk,p2,m,

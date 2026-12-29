@@ -1,0 +1,27 @@
+7za,dqa,m,Abduxoliq G'ijduvoniy jom`e masjidi|مسجد الكاتدرائية عبد الخالق جيزدوفاني|Cathedral mosque Abdukhalik Gizhduvani
+1ic,1g3,m,Abdulazizxon jom`e masjidi|مسجد الكاتدرائية عبد العزيز|Cathedral mosque Abdulazizkhan
+4dq,ook,m,jom`e masjidi
+4jp,67e,m,Imom al-Buxoriy jom`e masjid
+5bo,3xf,m,TOSHMASJID jom`e masjidi||Cathedral Mosque of TOSHMASJID
+m23,11v9,m,QILICH OTA jom`e masjidi||Cathedral mosque KHILICH OTA
+586,ocw,m,BOYAZID BASTOMIY jom`e masjidi||Cathedral Mosque BOYAZID BASTOMI
+22s,k8u,m,TOSH MASJID jom`e masjidi||Cathedral Mosque TASH MASJID
+9o6,pva,m,MAYTA jom`e masjidi||Cathedral Mosque MAITA
+czs,yoq,m,XO'JA XASAN ANDOKIY jom`e masjidi||Cathedral Mosque KHUJA HASAN ANDOKI
+fk,fg9,m,XO'JA SA`DI VAQQOS jom`e masjidi||Cathedral Mosque of KHUDJA SADI VAKKOS
+e1j,xou,m,jom'e masjid
+4h,il3,m,Xo'ja Jalol jom`e masjidi
+8ue,pb1,m,QIZILBIBI jom`e masjidi||Cathedral Mosque KYZYLBIBI
+1pw,cln,m,Sariosiyo jom`e masjidi|مسجد الكاتدرائية السراسية|Cathedral mosque Sariasia
+1ae,9oa,m,Kumushkent jom`e masjidi||Cathedral mosque Kumushkent
+294,59f,m,Xo'ja Abduraxmon Avf jom`e masjidi|جامع الكاتدرائية خوجة عبد الرحمن عفاف|Cathedral mosque Khuzha Abdurahman Avf
+23w,19w,m,Qassoblik jom`e masjidi||Cathedral mosque Kassoblik
+3wl,e4i,m,Frishkent jom`e masjidi|مسجد كاتدرائية فريشكنت|Cathedral mosque Frishkent
+905,6vc,m,Xo'ja Badarg'a jom`e masjidi|مسجد خوجة بدارج|Cathedral mosque of Khoja Badarg
+caa,3ar,m,Sayyid Ato jom`e masjidi|مسجد كاتدرائية سيد أتو|Sayyid Ato Cathedral Mosque
+88p,2ak,m,Mirzaqul jom`e masjidi||Cathedral Mosque Mirzakul
+b4p,8pj,m,Ahad hoji Qilich o'g'li jom`e masjidi|مسجد الكاتدرائية احد خوجي كليش قبيح|Cathedral mosque Ahad Khoji Kilich ugli
+2oz,q7f,m,Qal'ayi Azizon jom`e masjidi||Kalai Azizon Mosque
+mlo,107j,u,
+6fd,l8e,m,Soktari jom`e masjidi|مسجد كاتدرائية سوكتاري|Soktari Cathedral Mosque
+arx,n9n,m,|مسجد الكاتدرائية خوزلار|Cathedral mosque Khuzhalar

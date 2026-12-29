@@ -1,0 +1,70 @@
+ru8,bny,m,Masjid Bao Desa
+q77,dey,m,Masjid Agung Tangkam Pulit
+12fk,w54,u,
+12bu,x6s,u,
+127n,x5u,s,Mushola Al Ikhlas
+kji,s3g,u,Mushalla
+quy,shd,u,
+nia,pw6,u,Mushalla
+oz6,ci6,u,Mushalla
+pfl,a3o,u,Mushalla
+omy,b21,u,
+sn9,3a9,u,
+hae,d8p,u,
+j8n,9sl,u,
+fam,9a3,u,
+s5o,9xu,u,
+ypt,s4x,u,
+80c,104s,u,
+elx,y7z,u,
+q0q,119p,u,
+ru4,bny,m,Masjid Bao Desa
+uil,1065,m,Mesjid
+128o,wwo,u,
+12d7,xht,u,Al Munawarah
+z0f,t52,m,
+zsz,vvg,m,Masjid Al-Amin
+wis,sot,u,
+10z6,w37,m,Mesjid Al-Mutmainnah
+wiq,sou,u,
+tdn,xbt,m,
+key,s6u,m,masjid
+fkw,qts,m,Mesjid
+ilm,eed,m,
+12hp,xbo,u,Al Mutaqin
+yc3,yks,m,Masjid Al-Falah Desa Boak
+y8d,yk6,s,Mushola Nurul Rahman
+zrw,znf,u,
+ycu,znd,m,Masjid Al Iksan Boak Dalam
+wmm,zzu,m,Masjid Dusun Talwa A
+wy5,zt5,m,Masjid Talwa B
+zox,z8a,u,
+1286,vjo,m,Masjid Al Ihklas
+12e7,wb6,s,Musholah
+1254,vl3,m,
+12gt,w05,m,
+jmk,mix,m,
+gbi,ldh,u,
+qmb,s02,m,
+qnq,dvq,m,
+nk7,f3t,m,
+pty,b8o,m,Masjid Agung Baturotok
+omx,b22,u,
+vfy,ign,m,
+v6w,xc4,m,
+usv,yww,u,
+gdk,gyh,m,
+l6s,96j,m,
+pri,8jv,m,
+s58,ati,m,
+rje,xua,m,
+ylp,q0b,m,
+x1k,on7,m,
+aqj,102p,u,
+awj,103c,m,
+8nc,11al,m,
+e3k,xkw,m,
+ps7,10zi,m,
+q45,11pr,m,
+pzv,11p4,m,
+rg6,11xm,m,

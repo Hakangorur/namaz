@@ -1,0 +1,19 @@
+afl,o3c,m,मस्जिद, बर्गदवा||Mosque Bargadwa
+9s7,od4,m,मस्जिद, बर्गदवा||Mosque Bargadwa
+9xc,oq7,m,मस्जिद, बर्गदवा||Mosque Bargadwa
+9ft,oug,m,मस्जिद||Mosque
+btg,mom,m,Mosque
+bi5,lul,m,Mosque Mahuwadhar
+vjv,qd7,m,नुरे मस्जिद||Nure Masjid
+1i,11x7,u,मदरसा सिहोखोर||Madarsa Sihokhor
+3pk,111u,m,मस्जिद||Masjid
+3cl,1169,m,मस्जिद||Masjid
+2a3,119n,m,मस्जिद||Masjid
+40u,yxr,m,मस्जिद||Masjid
+2ge,zfr,u,मस्जिद
+1j3,zn6,u,मस्जिद
+1rv,10vu,u,मस्जिद
+q,z6b,u,गौसिया अहिले सुन्नत मस्जिद सिग्राहा
+bp,xrt,u,मस्जिद
+57u,119c,u,मस्जिद
+5iz,11h1,u,बला मजार

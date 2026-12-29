@@ -1,0 +1,160 @@
+cqn,mep,m,جامع جبرين
+7px,jhn,m,مسجد التوبة
+c1q,lq5,m,جامع علي بن أبي طالب
+869,iry,m,جامع أمهات المؤمنين
+9rc,ngu,m,مسجد سعيد بن زيد
+ad0,ngo,m,جامع الكرنازي
+91c,i9o,m,مسجد صالح النعمان
+9jy,n3t,m,مسجد القعقاع بن عمرو التميمي
+8ia,ivf,m,جامع التتان
+8e9,ilc,m,جامع الإمام الشافعي
+8uo,j00,m,مسجد مصعب بن عمير
+93v,iqw,m,جامع بر الوالدين
+8my,n6l,m,مسجد عاصم بن عنر بن الخطاب
+82z,n67,m,مسجد سريحين
+905,jen,m,جامع النعسان
+bp1,hgn,m,مسجد خديجة الكبرى
+9cz,jnq,m,مسجد جعفر بن أبي طالب
+98u,jma,m,مسجد النصر
+af5,m24,m,مسجد الصحابي الجليل حذيفة بن اليمان
+bru,jtq,m,مسجد الخيرات
+bg7,kq4,m,جامع معاذ بن جبل
+ai1,l1p,m,جامع الشيخ بشر الحافي
+bo8,k4v,m,مسجد حمزة بن عبد المطلب
+bln,jew,m,مسجد فاطمة الزهراء
+bi4,ke2,m,مسجد الزبير بن العوام
+awj,lci,m,جامع الرحمة
+b0b,kwn,m,جامع طلحة الخير
+be9,jsh,m,جامع الصحابة
+b7h,l8e,m,جامع عبد الرحمن بن عوف
+bcf,kyq,m,Abbas Mosque مسجد العباس
+bbr,kgz,m,مسجد الرضوان
+bbo,jz4,m,مسجد عثمان بن عثمان
+are,ibs,m,مسجد أبو إسحاق دابق
+b4k,jsb,m,جامع التوحيد
+bk7,lbl,m,Talha mosque goodness جامع طلحة الخير
+bp0,kvd,m,مسجد الصفا
+ayb,ki3,m,جامع الشفاء
+ahz,jvj,m,جامع الأفندي
+aqe,jx7,m,جامع المناخ
+akz,kgv,m,جامع الحميدية
+aku,k39,m,جامع أبو بكر
+8nq,k6l,m,جامع محمود عثمان آغا
+aot,ji2,m,جامع الحراكي
+avk,jza,u,التكية الهدائية
+7po,k75,m,جامع سلمان الفارسي
+7xu,jua,m,مسجد الشيخ مهران
+a7y,jx2,m,جامع العبيسي||Al-Ubayyisi Mosque
+8ru,kz9,m,مسجد المؤمنين
+ae1,jvj,m,جامع الأمير
+acf,k58,m,المسجد الشرقي||Eastern Mosque
+8o3,ki9,m,Salah Addin Mosque مسجد صلاح الدين
+m5z,iv4,m,جامع الرحمان||Al-Rahman Mosque
+ara,joq,m,مسجد عمر بن الخطاب||Omar ibn Al-Khattab Mosque
+bdt,jbp,m,جامع مصطفى جابر||Mostafa Jabeer Mosque
+lf0,izl,m,جامع أبي هريرة||Abo Horira Mosque
+aoa,jd1,m,جامع النوري||Al-Nouri Mosque
+57x,uar,u,
+aa5,ihc,m,جامع السرجاوي
+apu,jfj,m,مسجد العزي
+abw,jjq,m,جامع المصلى
+a41,ipd,m,مسجد إبراهيم الحافظ
+a0c,j39,m,مسجد الدلوك
+acb,jc8,m,مسجد النبي حام
+a54,isq,m,مسجد عبد الله بن سلام
+99z,ifn,m,مسجد الصحابي بلال الحبشي
+ye8,bd1,m,مسجد خالد بن الوليد
+ym0,b8v,m,مسجد الحمزة
+xu1,bra,m,مسجد الروضة
+xxw,bep,m,مسجد التكية الآثري
+8og,j6l,m,جامع المصري
+910,j1w,m,جامع السلام
+agt,k9p,m,جامع مهنا
+4gj,jdp,m,جامع الصالحين
+ase,hpd,u,
+f45,d1g,u,
+9zc,jdl,m,مسجد الأشقر
+lez,izk,m,جامع أبي هريرة||Abo Horira Mosque
+9yz,ify,u,
+a53,isq,u,
+at7,ij5,u,
+a4q,jeu,m,جامع السلطان||Sultan Mosque
+a2b,je1,m,مسجد الشيخ ابراهيم الكيلاني
+9uy,jgu,m,مسجد الجديد
+9yu,j0c,m,مسجد الحوراني
+a1t,jcs,m,مسجد محمد علي القادري||Muhammad Ali al-Qadri Mosque
+9v6,j69,m,مسجد علي بن أبي طالب
+9yn,jf4,u,
+9mz,iwk,m,مسجد المحسنين
+9ya,jwl,m,مسجد المحبة
+9it,jde,m,مسجد سعد بن معاذ
+a3q,jlr,m,جامع المدفن
+a21,kjx,m,جامع الشريعة
+aci,k5g,m,جامع الشرقية
+9nz,kqx,m,جامع الإيمان||Al-Iman
+9im,l3j,m,مسجد مصعب بن عمير
+ahv,l1k,u,
+9qn,k6x,u,
+9lv,k4h,m,جامع الفلاح||Al-Falah Mosque
+9cd,k5q,m,جامع الشهداء
+8du,ilf,m,مسجد الإمام الشافعي
+8oa,j6q,u,
+93t,iqy,u,
+8i4,ivp,u,
+8o1,ki6,m,مسجد صلاح الدين
+8bh,knn,u,
+8rs,kz7,m,جامع المؤمنين
+9yf,i9f,m,مسجد خالد ابن الوليد
+aff,i90,m,جامع الصحن
+axj,i5v,m,مسجد القصباشي
+bhb,h8y,m,مسجد الصحابي عمار بن ياسر رضي الله عنه
+b13,j9i,m,مسجد زيد بن ثابت
+be1,jbq,m,جامع مصطفى جابر
+boa,k4v,u,
+be5,jse,u,
+bfr,k34,u,
+bj2,j42,m,مسجد البراق
+bll,jev,u,
+aqn,jx8,m,جامع المناخ||Al-Manakh Mosuqe
+ar8,jop,m,مسجد عمر بن الخطاب
+arr,j81,m,جامع أبي الفداء||Abu al-Fida Mosque
+ay6,ki3,u,
+azo,kwe,u,
+awf,lch,u,
+bg6,kq4,u,
+bi4,ke4,u,
+b7e,l8h,u,
+7eh,j2j,u,
+chd,hwk,u,
+c1n,lq5,u,
+avx,jzh,m,جامع التكية||At-Taqyah Mousqe
+spj,7vj,m,مسجد ابو بكر الصديق
+sj0,7h8,m,مسجد امنة بنت وهب
+kmg,fv1,u,
+k4c,gcc,u,
+jyt,7fa,u,
+kdg,87g,u,
+ad7,hpn,m,جامع الفرقان
+akx,k38,m,مسجد أبو بكر الصديق
+adg,ix9,m,الجامع الكبير||Great Mosque
+82i,k2g,m,جامع آل قيطاز
+8nz,k6t,m,جامع الشيخ محمود عثمان آغا
+add,j6r,m,جامع الحسنين
+af7,jhj,m,جامع النوري||Nur al-Din Mosque
+ffv,d0t,u,
+90m,j1n,m,مسجد السلام
+900,j1m,u,
+9uo,jip,m,مسجد المرابط
+ytj,v1a,u,
+m5z,iv5,m,جامع الرحمان||Al-Rahman Mosque
+mbe,j9x,u,
+mhc,j5v,u,
+xzk,cre,u,
+xkw,bud,u,
+xu0,bqy,u,
+y9r,c88,u,
+7xu,ju9,u,
+9ko,idt,m,جامع أبي عبيدة بن الجراح
+99z,ifo,u,
+agr,k9r,m,Muhanna Mosque
+7y5,nbw,m,

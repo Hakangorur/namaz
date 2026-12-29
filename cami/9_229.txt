@@ -1,0 +1,111 @@
+v12,x38,s,Surau
+n2p,pam,m,Kampong Pengkalan Batu Mosque
+lqb,12f3,s,Surau Syurfatul Jannah
+7k0,gyj,m,Kampong Masjid Benutan Mosque
+nnb,ci7,m,Hassanal Bolkiah Mosque
+new,nws,m,Masjid Kampong Panchor Murai||Kampong Panchor Murai Mosque
+xze,xvr,u,
+evm,h8f,m,Masjid Kampong Lamunin
+h3o,cwi,m,Masjid Kampong Penapar
+10to,ujx,m,Masjid Universiti Brunei Darussalam||Universiti Brunei Darussalam Mosque
+ofc,ck6,u,
+ogi,c1o,u,
+icy,8ea,u,
+hy5,brs,m,Masjid Kampong Bukit Udal||Kampong Bukit Udal Mosque
+inp,925,m,Masjid Lama Bukit Beruang
+k6d,6oh,m,Masjid Kampong Danau||Kampong Danau Mosque
+wyf,xks,m,
+ur6,qw2,m,Balai Ibadat Perumahan Baitul Mal
+n9o,12df,s,Surau Itqan RPR Ranggau
+lq7,12f7,m,
+lzj,12aa,m,
+jfu,ieq,u,
+xgy,ut3,m,Masjid Raja Isteri Pengiran Anak Hajah Saleha||Raja Isteri Pengiran Anak Hajah Saleha Mosque
+upi,wjz,m,Jame'Asr Hassanil Bolkiah Mosque
+u6x,xb1,u,
+xsc,qfm,m,
+xvt,qg2,m,Masjid Al-Ameerah Al-Hajjah Maryam
+xau,xbo,m,Masjid Sufri Bolkiah
+r7j,ttp,m,Masjid Kampong Bunut|مسجد کمڤوڠ بونوت
+qt3,smk,m,Masjid Kampong Bengkurong
+tfm,szk,m,Masjid Jubli Perak Sultan Haji Hassanal Bolkiah
+skl,rzx,m,Masjid Kampong Kilanas
+sdq,o8t,m,Masjid Paduka Seri Begawan Sultan Omar Ali Saifuddien
+xfl,yuj,m,Masjid Kampong Pulaie||Kampong Pulaie Mosque
+w9d,xn5,m,Masjid Ash-Shaliheen||Ash-Shaliheen Mosque
+n2q,paj,m,Masjid Kampung Pengkalan Batu
+pfb,qne,m,Masjid Kampong Masin
+r80,z57,m,Masjid Yayasan Sultan Haji Hassanal Bolkiah
+10ci,1000,m,Masjid Perpindahan Lambak Kanan
+uyc,uyw,u,Balai Ibadat Persekutuan Pengakap
+sqx,z25,m,
+i2t,843,m,Masjid Kampong Perpindahan Bukit Beruang||Kampong Perpindahan Bukit Beruang Mosque
+yc8,ybs,m,Masjid Mohammed Bolkiah||Mohammed Bolkiah Mosque
+kr7,p12,m,Masjid Kampong Limau Manis||Kampong Limau Manis Mosque
+vej,v5a,s,Surau Polis Gadong
+tse,10i9,m,Masjid Kampong Pelambayan||Kampong Pelambayan Mosque
+vih,12i4,m,Masjid Serdang||Serdang Mosque
+ksm,xmk,m,Masjid Kg.Gadong
+mt1,vmv,m,Masjid Al-kurnia
+zv1,10ri,m,Masjid Kampong Sungai Hanching||Kampong Sungai Hanching Mosque
+tb3,y9r,m,Masjid Al-Muhtadee Billah||Al-Muhtadee Billah Mosque
+tj6,xe3,m,Masjid Duli Pengiran Muda Mahkota Pengiran Muda Haji Al-Muhtadee Billah||Duli Pengiran Muda Mahkota Pengiran Muda Haji Al-Muhtadee Billah Mosque
+u1q,xw0,m,Masjid Omar 'Ali Saifuddien||Sultan Omar 'Ali Saifuddien Mosque
+uyr,vwf,s,Surau Asrama Putera
+uyo,vz1,s,Surau Asrama Puteri
+wje,u2j,m,Masjid Pengiran Muda 'Abdul Malik||Pengiran Muda 'Abdul Malik Mosque
+oyf,vfd,m,Masjid Kampong Lumapas||Kampong Lumapas Mosque
+oxu,yjt,m,Masjid Kampong Kasat
+ps2,10o4,m,
+prr,10o2,m,
+prt,10og,m,Masjid Kampong Putat
+ps0,10p5,m,
+tyq,qe1,m,Masjid Sultan Sharif Ali
+ooq,cnb,u,
+oke,exb,m,Masjid Kampong Keriam||Kampong Keriam Mosque
+105v,ybf,m,Masjid Lambak
+njd,b76,m,بالي عبادة كمفوڠ سڠكاري
+mef,96e,m,Masjid Kampong Penabai
+o7i,bjb,m,
+ock,j6c,m,Masjid Kampong Sinaut||Kampong Sinaut Mosque
+ods,hgl,m,Masjid Haji Abdul Azim
+qh7,moi,m,
+nj0,kex,m,Masjid Pengiran Anak Isteri Pengiran Anak Sarah
+nn8,ci9,m,
+ruz,rzx,m,Masjid Duli Raja Isteri Pengiran Anak Damit||Duli Raja Isteri Pengiran Anak Damit Mosque
+nyo,rc9,m,Masjid As-Salaam
+s2o,qn2,m,Masjid Pengiran Muda Abdul Mateen
+11mv,y91,m,
+y98,xh6,s,Surau Lapangan Terbang Antarabangsa Brunei Darussalam||Brunei Darussalam International Airport Surau
+10oi,1125,m,Masjid Kampong Salambigar||Kampong Salambigar Mosque
+uwe,ty2,m,Masjid Kampong Perpindahan Mata-Mata||Kampong Perpindahan Mata-Mata Gadong Mosque
+ke3,cib,m,Masjid Kg. Lubok Pulau||Kampong Lubok Pulau Mosque
+xl4,101l,m,Masjid Rashidah Sa'adatul Bolkiah||Rashidah Sa'adatul Bolkiah Mosque
+tut,yao,s,Musholla Haji Abas Sulaiman
+v9y,1109,m,Masjid Kampong Belimbing
+twz,ux0,m,Masjid Kampong Beribi
+klj,nwx,s,Surau
+ssf,yc6,m,Masjid Perdana Wangsa Haji Mohammad||Perdana Wangsa Haji Mohammad Mosque
+yq1,piy,u,
+xpm,pr5,s,Surau
+v85,wb6,s,Surau Pasar Pelbagai Barangan Gadong
+c5b,het,m,Masjid Kampong Menengah||Kampong Menengah Mosque
+r4u,oxx,m,Masjid Pehin Khatib Abdullah|مسجد ڤيهين خطيب عبدالله
+z1m,z43,m,Masjid Suri Seri Begawan Raja Pengiran Anak Damit||Suri Seri Begawan Raja Pengiran Anak Damit Mosque
+uat,rau,m,Masjid Ar-Rahman|مسجد الرحمن
+dmr,117q,m,
+c8y,z0v,m,Masjid Darul Taqwa
+d4q,o25,s,Surau Darul Hikmah
+idi,nxw,s,Surau
+i5d,4xx,m,Masjid Kampong Telisai||Telisai Village Mosque
+lgt,bt6,u,
+bfo,r85,u,
+f2d,1192,m,دايڠ حاجه راويه
+h3s,11w7,u,
+xzt,pxq,u,
+xli,pzg,u,
+10zs,v2l,u,
+pvq,def,m,Masjid Kampong Penanjong||Kampong Penanjong Mosque
+pd1,hjw,u,
+uvm,uj0,u,Balai Ibadat Kampong Mata-Mata
+op2,od7,m,Masjid Jefri Bolkiah||Jefri Bolkiah Mosque

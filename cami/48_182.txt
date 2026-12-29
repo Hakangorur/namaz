@@ -1,0 +1,50 @@
+u3t,vxc,u,Chowdhury Bazar Jame mosjid
+tuf,wed,u,Islamnagar Jame Mosjid and Madrasa
+h6q,1097,m,শাকির মোহাম্মদ মাদ্রাসা মসজিদ||Shakir Mohammad Madrasa Mosque
+s4r,w8h,u,Boro Bohula Keramot Mosjid
+5ea,8ae,m,Ariphail Masjid
+lxx,121e,m,Hafizpur Jame Masjid
+9v3,ooh,m,High School Masjid
+8je,ncs,m,College Masjid
+84h,myf,u,Madhabpur Central Eidgah
+3ty,deg,u,জামে মসজিদ, শাহবাজপুর
+3xw,d96,m,Zamadar Para Mosque
+44q,bkg,u,বারিউড়া দক্ষিণ পাড়া জামে মসজিদ
+469,8rr,u,মাঠেরপাড় জামে মসজিদ
+3w7,8sn,m,Jame Masjid জামে মসজিদ
+3ia,5s6,m,Bertola Jame Masjid
+33z,2rw,u,Shohagpur Mohila Madrasha
+33s,2pg,u,Baitul Mamur Jame Mosjid
+2rg,ma,m,Jamia Islamia Madinatul Uloom Masjid
+31r,2p,u,দারুস সালাম জামে মসজিদ||Darus Salam Jame Mosjid
+2yj,4l,u,রেলওয়ে জামে মসজিদ, আশুগঞ্জ
+uru,8za,u,Chagra Bazar Jame Mosjid
+vau,8in,u,Dhubajura Jame Mosjid
+37k,vw,m,Apscl মসজিদ||Apscl Mosque
+31n,yy,m,আশুগঞ্জ বিদ্যুৎ কেন্দ্র মসজিদ||APSCL Mosque
+aq,863,u,হরিনাদি জামে মসজিদ
+7e,88y,u,হরিনাদী পুর্বপাড়া বায়তুল ফালাহ জামে মসজিদ
+3kl,1is,u,
+1co,rc,u,Jehadi Jame Masque
+nbs,rot,m,Shankarpasha Mosque
+guk,zrc,m,শ্রীবাউর জামে মসজিদ||Sreebaur Jame Masjid
+fpg,10rv,m,ফুলপুর জামে মসজিদ||Phulpur Jame Masjid
+fei,z1v,m,বাইতুন নূর জামে মসজিদ||Baitun Noor Jame Mosque
+ue7,vuy,u,কাজী আছিয়া জামে মসজিদ, উমেদনগর আলগাবাড়ি, ২ নং ওয়ার্ড
+ucy,w44,u,
+s6w,wbg,u,হবিগঞ্জ কেন্দ্রীয় ঈদগাহ||Habiganj Central Eidgah
+auq,el9,m,Syed Para Jame Mosque
+lj0,8k9,m,Kutub Shahi Mosque
+u3p,vxm,m,Choudhury Bazar Jame Mosque
+le3,1155,u,Laskarpur Eidgah
+kkf,10sf,u,শায়েস্তাগঞ্জ নতুন ব্রীজ মসজিদ
+gc9,rju,u,Shahjibazar Power Company Limited Mosjid
+eps,r08,m,Al-Belal Mosque
+7ik,mdg,m,Upazila Parishad Jame Masjid
+7ct,met,m,Dak Bangla Jame Masjid
+5we,kdi,m,Jame Mosque
+urp,8z9,m,
+vau,8im,m,
+sgx,w8q,m,Shayestanagar Town Masjid
+31p,zt,u,Apscl ঈদগাহ মাঠ||Apscl Eid- Gah Field
+4o,8ac,u,Ghatura Molla Bari Jame Mosjid

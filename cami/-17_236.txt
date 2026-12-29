@@ -1,0 +1,82 @@
+2b3,pwk,m,Mesjid
+b2p,jku,m,
+a4b,law,m,
+7ju,ofa,m,
+9vq,owd,m,
+epz,tys,m,
+eu2,ulf,m,
+fcq,v2j,m,
+fk0,vga,m,
+c2s,ru5,m,
+cln,sg3,m,
+er9,uf5,m,Masid
+8tv,otu,m,
+28a,o0b,m,
+2d8,ng3,m,Mesjid
+2ic,nuu,m,
+2ie,10vj,m,Mesjid
+yz,118e,m,
+gix,x1g,m,
+gyo,xxo,m,BABURAHIM
+1gt,ykd,s,Musollah
+ei,wl3,m,MAsjid Raba Baka
+23w,yn5,m,Mesjid
+2en,yr2,s,Musollah
+2h1,npy,s,Mushola Nurul Ikhsan
+6hd,qfu,m,
+536,pug,m,
+2cd,qnk,s,MUSHOLLAH
+5q,n1p,m,Mesjid
+1qg,ymp,m,Mesjid
+u83,4rw,u,
+1c2,n3m,u,
+108,n2z,u,
+zt,n2x,s,Musholah
+23d,pwy,u,
+13t,ltz,m,Masjid Nurul Iman
+82,m6z,m,Mesjid At-Taqwa
+f0,luy,m,Mesjid
+1hf,m1u,m,Mesjid
+291,qwv,u,
+s5,n1y,m,
+u82,4rw,u,
+r4d,9su,m,
+cxo,u1a,m,Mesjid Sulaiman
+d69,u2x,s,Musholah Jala
+gyn,xxu,u,
+da9,ujv,u,MASJID KRAMAT
+e96,uwt,m,Masjid Patula
+662,qfn,u,
+4xu,n56,m,Mesjid
+2ic,nuu,m,Mesjid
+eiz,uc6,m,
+1j5,nj0,m,Mesjid At-Taqwa
+1qg,ymp,u,
+30i,yrf,m,Mesjid
+1gt,ykd,u,
+16v,o1y,m,Mesjid Nurul-Iman
+2em,yr4,u,
+1qt,nb5,s,Musholah
+t0,oho,s,MUSHOLAH
+17g,oa1,m,Baiturrahman
+1rs,ne9,m,Mesjid Baitul Makmur
+1r2,n8h,s,Musholah
+1j,m98,s,Mushollah Nurul Huda
+mf,ogt,m,Masjid Babul Jannah
+wk,ndh,m,Mesjid
+1nv,nx1,m,Mesjid Al-Muhajirin
+57,of6,m,Masjid Lanci 1
+11r,o5y,u,
+23u,yn6,u,
+ek8,ui5,m,
+i9,lnp,m,Mesjid
+hs,oe6,s,MUSHOLLA DUSUN PATUH KARYA
+9q,oig,s,Musollah Lanci I
+9ps,mw1,m,
+c9r,iff,m,
+9jh,nmd,u,
+9rp,mkj,m,
+9ps,mw4,u,
+9om,mpe,u,
+9h5,nba,m,Masjid Ar Raudatul Janah
+9h7,nbb,u,

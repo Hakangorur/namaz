@@ -1,0 +1,20 @@
+rnx,zyr,u,
+pag,10hj,u,
+p05,zn4,u,
+spt,zn7,u,
+siz,zjq,u,
+r01,xvk,u,
+qcq,zql,m,
+snr,z5o,m,
+s8v,yvl,m,Masjid Al Falah
+po0,zuq,m,Masjid Al Mujahirin
+ral,y97,m,Masjid Darul Arifin
+ozm,10bc,m,Masjid Darussalam
+p53,1011,m,Masjid Musyaahadah
+sbf,zjr,m,Masjid Suhada
+o85,11vd,u,
+t4n,yhg,u,
+sf6,z5i,u,
+vxq,yh2,s,Surau Nurul Jannah
+tic,yl8,s,Surau Nurul Yaqin
+s8w,yvk,u,Al Falah

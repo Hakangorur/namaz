@@ -1,0 +1,16 @@
+1283,qsi,m,Mosquée de Wingles
+wzh,xyv,m,Mosquée Ennasr
+w42,tmi,m,Mosquée Errahma
+win,kl9,m,Mosquée Omar|مسجد عمر
+xjs,lr4,m,Mosquée
+wkq,q46,m,Mosquée Al Fath|مسجد الفتح
+uot,pzn,m,Mosquée Badr
+xi7,ohl,m,Mosquée Abou Bakr|مسجد أبي بكر
+wzv,vkr,m,Mosquée Errahma|مسجد الرحمة
+mz9,ik2,m,Mosquée Annour|مسجد النور
+mvq,j7n,s,Salle de prière
+myp,ig5,m,Mosquée El-Feth|مسجد الفتح
+wqm,r07,m,Mosquée Bilal|مسجد بلال
+10qg,v3r,m,Mosquée Er-Rahma|مسجد الرحمة
+yhe,tuu,m,Mosquée En-Nour|مسجد النور
+x9u,jok,m,Grande Mosquée de Liévin

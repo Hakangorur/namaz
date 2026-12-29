@@ -1,0 +1,20 @@
+11xo,pfc,m,አንቢያእ መስጅድ||Anbiya Mosque
+11br,mx5,s,Prayer Room For Females
+11bt,mxd,s,Prayer Room for Males
+10lf,hwd,m,Huda Masjid
+v5x,khr,m,Kality-Hamza Mosque
+ujq,l2v,m,Nesir Mosque
+11pv,euq,m,||Mosque
+yvd,f2f,m,ሰዒድ ያሲን መስጂድ||Seid Yasim Mosque
+tnq,llb,m,Harun Arashid Mosque
+mul,uxh,u,
+sdj,n5o,m,Oumer Ibn Al-Khattab Mosque (ኡመር ኢብኑል ኸጣብ መስጂድ)
+jcr,11qm,u,abubakir mousque
+11xt,o0w,m,
+10xc,lah,m,Hacheva Mosque
+11nd,j87,m,Kera Mosque||Kera mosque
+11zv,l9v,m,Welo Sefer Mosque
+lp1,vku,u,
+za4,js5,m,Hewfelah mosque
+z9x,jsj,u,behretsege
+11ww,o1c,u,

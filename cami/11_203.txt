@@ -1,0 +1,38 @@
+3jf,tvg,m,Masjid Kampung Jabir
+ejz,r7l,s,Surau At-Taqwa
+iyy,s0r,u,
+pbx,weg,m,
+10mi,t5t,u,
+10od,sl8,u,
+nw1,12iz,u,
+qeg,sym,u,
+scz,tam,u,
+kpr,10as,u,
+10bw,sda,u,
+11u7,sg7,u,
+4ye,tj3,m,Masjid Kampung Lubuk Bongor
+jc1,us3,m,Masjid Mukim Legeh
+xen,m4b,u,
+y1k,snv,u,
+xhc,r2u,u,
+fz9,kjc,m,
+hcy,rr5,m,Masjid Mukim Lakota
+j3r,rvw,m,
+k0c,s2y,m,
+lrf,tgv,s,Musolla
+lly,sva,m,Masjid Darul Salam
+ot9,uit,m,
+pvk,uyc,m,
+pke,uqu,m,Masjid Al-Wadud Mukim Bukit Bunga
+q0e,viz,m,Masjid Iktikaf Nur Hidayah
+o5u,111f,m,
+gq5,ixs,m,Masjid Gunung Reng
+10u,u53,m,Masjid Kubor Datu
+e61,r23,u,
+dho,r0x,m,Masjid Al-Mukhlisin Mukim Berdang
+87d,38h,m,
+ezt,qpw,m,Masjid Sultan Muhammad 1
+ot2,106q,m,Masjid Mukim Panglima Bayu
+p24,yrw,m,Masjid اَلسَّلَام
+sw5,yoa,m,Masjid Mukim Lalang
+k60,s7k,m,Masjid Al-Khaliq

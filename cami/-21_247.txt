@@ -1,0 +1,37 @@
+pos,647,m,Masjid Airmata
+ove,54x,m,Masjid Al-Hikmah
+ngo,9l9,m,Masjid Darul Hijrah Kolhua
+pvs,649,m,Masjid Raya Nurussa'adah Kota Kupang
+qrz,9gk,m,Masjid Al Muttaqin
+nbz,847,m,Masjid Darusalam Sikumana
+rsb,cyn,m,Masjid Lasiana
+nj9,3zy,m,Mesjid Al Alaq
+orp,7lw,m,Mesjid Tagwa
+q1l,99h,m,Masjid Muhammadyah
+om9,9gr,m,Masjid Almujahirin Maulafa
+o1v,860,m,
+nia,2a8,u,
+ri3,95s,m,Masjid Nuruh Hidayah
+pgu,7wz,m,Masjid Nurul Iman Oebobo
+r9e,bit,m,Masjid Al-Fitrah
+oto,cd3,m,Masjid Al-Mujahidin
+11qd,jmf,u,
+o7c,43g,m,
+q7c,6e1,u,MASJID AL FATTAH KELURAHAN SOLOR
+nss,29p,u,
+q4a,a5s,m,
+oz2,517,m,Masjid Al-Haramain
+ojp,527,m,Masjid Al-Ijtihad
+oyb,48r,m,Masjid Al-Mahdi
+ip6,80h,u,
+pvs,76f,m,
+qfg,81i,m,Masjid Perumnas
+q38,8w5,m,Masjid Baburahman Nusa Bunga
+o7a,6ox,m,Masjid
+tq4,umb,m,Masjid Raknamo||Raknamo Mosque
+vik,rfg,m,Masjid Kipan A||Kipan A Mosque
+vph,rxf,m,Masjid Nur Ikhlas||Nur Ikhlas Mosque
+vr8,rz9,m,Masjid Agung Darul Hidayat Naibonat||Darul Hidayah Great Mosque, Naibonat
+w8f,sh4,m,Masjid Al Khair BRSAMPK, Naibonat||Al Khair Mosque
+p74,79o,u,MASJID NURUL WATHAN
+nat,86w,m,Masjid Rhoudhotul Jannah (LDII)

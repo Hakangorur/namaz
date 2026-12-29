@@ -1,0 +1,34 @@
+qij,pz9,m,Mosque
+acj,jeo,u,
+cqe,mnv,m,Jumma Masjid
+bu2,ydq,m,Makkah Masjid
+ai9,y4b,m,Madina Masjid
+yzi,qp3,m,Jama Masjid
+v1e,ms6,m,Jamia Masjid
+r7c,qz6,m,Masjid E Bilal
+r1f,n51,m,Noorani Masjid
+qtn,rlv,m,Noorani Masjid
+q80,p00,m,Lalgiri Masjid
+q7k,rqf,m,Masjid E Usman
+q7i,q7l,m,Jamiya Masjid Gazipura Jamiyat -e- Ahelehadees
+q2u,qyt,m,Peer Buqari Masjid
+pq7,rnk,m,Masjid-e-quba (ahle Hadees)
+poc,obk,m,Jamia Masjid Ahle -sunnatul-jamat
+pnz,qu7,m,Masjid -e- Abdul Hameed (ahle Hadees)
+p7y,oom,m,Madina Masjid
+oi1,p4s,m,Jamia Masjid
+8t5,y3z,m,Bilal Masjid
+4uj,12jn,m,Masjid E Syediya
+42h,11un,m,Jama Masjid
+3tx,11tv,m,Jamia Masjid
+16x,l2t,m,Jamiya Masjid
+wg,kxt,m,Makka Masjid
+qjd,r4s,u,
+o4d,oyg,u,دارالذکر
+qav,pik,m,Jama Masjid
+9i9,wzj,u,Edhga Maidhan
+9zd,xmb,u,
+b79,xlu,u,Darga
+9k9,y2c,u,
+944,xv4,u,
+9uj,xk2,u,

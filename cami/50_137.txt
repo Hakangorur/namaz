@@ -1,0 +1,22 @@
+101i,h51,u,Central Eid Gah
+zpx,h70,u,Faizan-e-Madina
+ypi,grf,u,Samadia Eidgah
+1016,gmw,m,Gol Masjid
+y9e,glk,m,Shah Latif Colony Masjid
+yy5,h8u,m,Farooqi Masjid
+z26,gxa,m,Mohammadi Masjid
+zar,gyb,m,Qibla Masjid
+zfn,gyk,m,Moj Darya Masjid
+zhl,gsw,m,Farooqi Masjid Tando Allahyar
+zx1,hwq,m,Al Khalil Masjid, Tandoallahyar
+amd,2kq,m,DC-Masjid
+9hz,2kk,m,Aqsa Masjid
+9h7,2s4,m,Qadri Masjid
+9h8,37u,m,Masjid Nazr E Mustafa
+9rp,2vk,u,AIK MINAR WALI MASJID
+aya,249,m,Masjid Tnado Saindad
+533,plx,u,
+vx4,uja,m,Village Qazi Noor Muhhammad's main Masjid
+f7y,50q,m,Ahle Hadith
+f2z,51f,m,Jam-e-Masjid
+105j,hdy,m,Central Jamia Mosque

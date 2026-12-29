@@ -1,0 +1,8 @@
+11ny,yth,m,Masjid Al-Ihsan
+11he,z0x,m,Masjid Padang Tengah
+11xl,ywr,m,Masjid Rawa Bangun
+12bo,10a2,m,Masjid Al-Furqon
+1279,z45,m,Masjid Teladan Tengah
+12gx,117v,m,Masjid Al-Hidayah
+120h,1221,m,Masjid Al Muqtamar
+1223,12ft,s,Mushola

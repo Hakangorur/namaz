@@ -1,0 +1,30 @@
+du3,pc7,m,Mesjid
+ar1,gmk,m,Mesjid
+iej,x4r,s,Langgar Al-Muttahidah
+d3m,oen,u,Jamiatul Muslimin
+124r,5qj,m,Masjid Bukit Batu
+w65,6el,m,
+10ym,avm,m,
+h56,v9a,m,Masjid Besar Raudhatul Jannah
+ach,fz7,m,Masjid Besar Al Ikhlas
+a3f,fsa,s,Langgar Miftahul Khair
+buc,nkw,m,Masjid Baiturrahim
+br9,miw,s,Musholla
+ce9,ptp,m,Masjid Muhajirin
+doe,qq6,s,Musholla
+dn8,qoy,m,Masjid Nurul Hikmah
+7w5,77k,m,Masjid Ash-Shadiqin
+7gt,75s,s,Musholla Miftahul Jannah
+82o,7lj,s,Musholla Al Hidayah
+7h2,6pm,m,Masjid Al Muhajirin
+7zm,6yz,s,Musholla At Taqwa
+cpp,q2a,u,
+7al,iss,u,
+d0v,oz6,u,Mushalla Rt 12
+au0,g2o,s,Mushola Al Kautsar
+anz,g06,m,Masjid Soghir At Taqwa
+864,7u9,m,Masjid An nur
+6ia,7rk,s,Musholla Darul Ansor
+65d,7yv,m,Masjid Al Ikhlas
+10wv,nn,u,
+jh4,10ry,m,Masjid Al kautsar

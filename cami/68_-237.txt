@@ -1,0 +1,11 @@
+uf,it5,m,Masjid Bilal
+w1,6xb,m,King Fahad Mosque
+54h,g3w,u,Islamic Center of Southern California
+ue,it5,m,
+1fl,g0k,m,Masjid Omar ibn Al-Khattab
+5ao,ew7,m,Masjid Al-Falah
+hlc,1ya,m,Imam Bukhari Mosque
+ghl,atl,u,Islamic Center of Burbank
+vz,6xg,m,
+ape,jyb,u,Islamic Center of Glendale
+znl,191,u,Islamic Center of Santa Clarita Valley

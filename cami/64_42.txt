@@ -1,0 +1,15 @@
+fmc,11s0,m,مسجد الرحمن
+2ae,bwf,m,مسجد
+9uj,gmb,m,مسجد
+yp5,ld6,u,
+11jc,vlf,u,
+dll,f5d,m,مسجد نور الهدى
+110j,vmc,m,مسجد||Mosque
+10v5,9lc,u,
+e0r,gsr,u,
+w0l,950,u,
+10fe,3s3,u,
+11jg,vlh,u,
+12cg,v4q,u,
+11gn,9sp,u,
+113s,9rm,u,

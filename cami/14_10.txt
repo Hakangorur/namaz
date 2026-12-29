@@ -1,0 +1,9 @@
+mf5,bim,m,Little Tokyo Mosque||Muslim_Mosque
+mop,bmm,m,Rescue Mosque
+miy,bdo,m,Daru Salam Mosque
+mnd,bvc,m,Embassy Mosque
+nn5,aag,u,Religious Ground
+nhd,az3,m,Abiola Mosque
+zvj,wn7,m,Muslim Mosque
+11v0,iit,u,
+jki,f45,m,Akure Central Mosque

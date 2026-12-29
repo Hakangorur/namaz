@@ -1,0 +1,34 @@
+h9i,akj,m,Mesjid Darul Aman
+oe,y64,m,Masjid Mujahidin
+xsm,976,s,Langgar Miftahul Jannah
+d3e,dp1,s,Langgar Nurul Muslimin
+4jx,9kc,s,Langgar At-Tainah
+ffp,914,s,Langgar Nurul Ibadah
+3pu,d3v,s,Musholla Al-Ikhlas
+fg6,2l0,m,Masjid Darul Falah
+11cj,xgd,u,
+zhb,45g,m,Masjid At-Taubah
+12c6,5ii,m,Masjid As-Sa'adah
+wyl,1va,u,
+wti,8vm,m,Masjid Darussa'adah
+11tg,xs,u,Babul Ilmi
+tuq,3q6,m,Masjid Al-Mujahidin
+uik,4cr,u,
+uxs,3o9,m,Masjid Al-Mujahadah
+w26,wio,u,
+npi,ce6,u,
+fgz,hof,m,Masjid Darul Hasanah
+gki,d2m,m,Masjid Al-Muhajirin
+ene,dod,u,
+jnu,dbt,u,
+ihx,bwu,m,Masjid Nurul Jannah
+l4g,c4c,m,Masjid Jami Nurul Hidayah
+l1l,6tf,m,Masjid Jami Urwatul Wutsqo
+ixo,85u,m,Masjid Raya Ar-Raudhah
+nq9,9w1,s,Langgar Nurul Hidayah
+nxt,9w7,m,Masjid Misbahul Munir
+9gp,pg,s,Langgar Nurul Yaqin
+5uk,tv,m,Masjid Darul Mubarak
+6nh,2fc,m,Masjid Nurul Huda
+h9i,akj,m,Mesjid Darul Aman
+11bg,s0,u,Miftahul Khair

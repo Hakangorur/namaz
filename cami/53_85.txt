@@ -1,0 +1,5 @@
+l85,zk1,m,|مسجد|Mosque
+nml,12c4,m,|مسجد|Mosque
+p5f,12hk,m,|مسجد|Mosque
+qhn,12cu,m,مسجد مزعل ابن مشلوط||Mosque
+qf9,12ds,s,مصلى العيد بالبسيتين||Musalla Aleed

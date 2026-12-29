@@ -1,0 +1,115 @@
+ndx,dtd,u,
+123p,4sn,u,
+nea,eex,u,
+n5s,buy,u,
+10e7,5qd,u,
+10dd,590,u,
+o69,hs2,u,
+ou6,iyy,u,
+otf,l9k,u,
+oew,l2i,u,
+lpa,e5a,m,مسجد امام رضا
+lms,fqs,m,مسجد سیدالشهدا
+itl,ut0,u,
+unu,ec5,u,
+p2d,j8e,u,
+lmi,ge0,u,
+mu1,edc,m,مسجد امام حسن مجتبی (ع)
+m0t,ci7,u,||Korsar
+mjw,bix,m,مسجد قباه||Ghobah Mosque
+me3,b9q,m,مسجد امیر حمزه||Amir Hamzeh Mosque
+mww,cbh,m,مسجد بسم الله
+l6t,l9q,m,
+jo2,pmh,m,
+m9e,ejb,m,مسجد خاتم الانبیا||Khatam Al-Anbia Mosque
+mek,avb,m,مسجد نور
+n89,ajg,m,مسجد حیدری
+ncz,b2q,u,
+md9,fno,m,مسجد مکی
+m0f,ep7,m,مسجد عثمان ابن علی
+ove,9ya,m,مسجد امام جعفر صادق
+n0a,9wv,u,
+m7i,g0d,m,مسجد النبی
+nnp,ahn,u,
+nsb,9qx,m,مسجد نبی اکرم
+m6b,ayu,m,مسجد خاتم الانبیا
+mjq,9oi,m,مسجد خضرا اهل سنت
+n5t,bhg,m,مسجد ابوحنیفه
+mnj,akx,m,مسجد محمدی
+mcu,fbz,m,مسجد حقانی
+nht,b14,u,
+n9q,ar5,u,
+lo4,f9h,u,
+n2w,bag,m,مسجد حضرت علی
+nim,b8k,m,مسجد امام حسین
+m7i,fln,m,مسجد امیر المومنین
+lx0,fok,m,مسجد حضرت علی
+lyr,g9e,m,مسجد حضرت علی
+mbr,es8,m,مسجد زین‌العابدین||Zein Al-Abedin Mosque
+lvi,g0e,m,مسجد فاطمه الزهرا
+mk9,f1a,m,مسجد نبی
+lrl,g5v,m,مسجد آل رسول
+mjh,eq2,m,مسجد فاروق اعظم
+mcz,eww,m,مسجد چهاریار
+mmo,cd2,u,
+vpu,vct,u,
+zmu,yma,u,
+xgl,p8h,u,
+10d0,y2i,u,
+vmj,lpb,u,
+t7u,t36,u,
+ztm,yic,u,
+lov,hfd,u,
+lih,ht9,u,
+mwy,em7,u,
+o3e,hx5,u,
+n0s,dmx,m,مسجد امام شافعی
+lzw,fiu,u,
+ldl,hj1,u,
+ltd,h9x,u,
+l7f,jki,u,
+vyo,vq0,u,
+uza,vfo,u,
+y7f,vdj,u,
+102e,y9s,u,
+r9f,8wx,u,
+qvc,9kq,u,
+r52,ful,u,
+n9u,9zd,u,
+n1l,c30,u,
+nb8,a8k,u,
+mz1,bqs,u,
+rfq,9at,u,
+ryr,aft,u,
+ls6,e8r,m,مسجد حضرت رسول (ص)
+lzh,d13,m,مسجد محمدی کورسر
+lwr,dlj,u,
+mtp,cw9,u,
+osz,jlg,u,
+o6i,k0l,u,
+n2x,lny,u,
+v3e,thy,m,mosque
+rvx,aep,u,
+rhf,a6t,u,
+roo,9lq,u,
+mmo,cdh,m,مسجد جامع اهل سنت چابهار
+mnj,al7,m,مسجد محمدی
+mz3,bqu,u,
+nnp,ahs,m,
+nmu,ai4,m,
+n5h,ax3,m,مسجد سیداشهدا امیر حمزه
+n88,ajl,m,
+mz4,9xu,m,مسجد حضرت ابوبکر صدیق رض
+n0j,9ub,m,مسجد جامع قدیم
+nsg,9rb,u,
+roy,97e,m,مسجد جامع تیس
+mlz,bop,u,
+n2r,bah,m,مسجد حضرت علی
+lul,f8d,u,
+m0c,epa,m,
+lri,g5z,m,
+lqr,g7l,m,
+lou,hfe,m,
+lig,ht9,m,
+mcu,fc0,m,
+mbs,es8,m,

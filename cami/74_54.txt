@@ -1,0 +1,58 @@
+viz,rrd,m,Denizköy Cami
+11wm,kjp,m,Akköy Camii
+vuo,hgf,m,Mehmet Akif Ersoy Camii
+wll,hnl,m,Yalıköy Camii
+2t3,wfm,m,
+36g,umv,u,
+rk4,y6x,m,
+6j3,li6,m,
+xr,ldv,m,
+2j9,ja4,m,Peksimet Kadıkale Camii
+99j,m16,m,
+8fe,og4,m,
+85c,p3v,m,
+2yk,wps,m,
+2ly,xm3,m,
+svs,l94,m,
+126e,ncf,m,
+38g,lx5,m,
+39f,plv,m,
+tr8,kpv,m,Didim Berat Camisi
+3ax,tb4,m,Bitez Merkez Cami
+5ql,ivf,m,
+2nd,x7g,m,Adliye Camii
+2sh,wu4,m,Tepecik Cami
+2fe,x34,m,Kale Camii||Chapel
+849,mno,m,Yalıkavak Merkez Camii
+rij,kmg,m,Esentepe Cami
+t4m,klu,m,Didim Merkez Camii
+303,xln,m,
+2a3,mqh,m,İslamhaneleri Köyü Cami
+7mz,lbh,m,
+33s,vrn,m,
+39g,vcg,m,
+3pd,up1,m,
+2jg,x5l,m,Kızılhisarlı Mustafa Paşa Cami||Kizilhisarli Mustafa Pasha Mosque
+7zx,oku,m,
+sst,krt,m,Nur Camii
+uhu,gzo,m,Cami
+ti8,y2j,m,Yavuz Selim Camii
+v63,sg0,m,Cami
+9ve,qpt,m,Cami
+5ln,zes,m,Torba Cami
+7ot,njz,m,Sülüklü Camii
+2wx,ow0,m,Cami
+4a5,uv5,m,
+3o3,ti6,m,
+4f5,tmk,m,
+6nl,qh4,m,Cami
+261,t3v,m,Bitez Yalı Cami
+23x,o4r,m,Yukarı İslamhaneleri Köyü Cami
+43i,qwn,m,
+44j,iw1,m,
+try,jr6,m,Eski Mahalle Hisar Camii
+j4,ju0,m,Turgutreis Merkez Camii
+ubt,xn9,m,Akbük Camii
+zb6,rqi,m,Abdülhamid Han Camii
+vl7,x38,m,Seyirtepe Ulu Camii
+so4,121a,m,

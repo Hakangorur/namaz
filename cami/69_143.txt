@@ -1,0 +1,26 @@
+8zi,v6j,u,Cham Jomat
+8uu,zkm,m,Yakh Kohy Masjid
+pes,q79,u,Tableeghi Markaz
+76e,fuz,u,Landai Jummat
+pej,q77,u,Tableghi Markaz
+v9s,ox3,m,Sherkhany Mosque
+vfh,pjy,m,Bahrain Mosque
+vfk,muy,m,Madani Masjid
+vc3,n1o,u,Madrasa Tafheem-ul-Quran Hundak
+w9y,pgn,m,جامع مسجد اسد کلے
+w8b,p6b,m,Jamia Masjid Hayaseri
+wqu,pz0,m,Bar Kaly Masjid
+wpg,pn7,m,Masjid Tawheed Nagar
+w3d,pht,m,Chinargharai Mosque
+wfk,ptg,m,Ahli-Hadith Masjid
+wkp,oys,m,مسجد الله اكبر
+wj7,p3x,m,Kandaro Mosque
+wgq,phn,m,مسجد عثمان بن عفان||Usman Bin Affan Mosque
+vsn,mvh,m,Hundak Payeen Mosque
+wzy,p33,m,Masjid Abdullah Bin Masood
+wcm,poc,m,Mosque
+oux,q3i,m,Adda Masjid
+uwq,q1y,u,
+vtb,pea,m,Bilal Masjid
+wnm,p9w,m,Kandaro Masjid
+wt1,p3l,m,Madrasa

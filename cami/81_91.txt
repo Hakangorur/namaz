@@ -1,0 +1,18 @@
+qg5,wu2,u,Paşa Məscidi
+qxs,v4a,u,İrmaşlı Məscidi
+wi0,s5m,u,Mərdanxan Məscidi
+yki,mzs,u,Düz Qırıqlı Məscidi
+tz4,qki,u,Zəyəm Cırdaxan Məscidi
+pyp,dl7,u,Şah Abbas Məscidi \ Yanıqlı
+f3g,c25,u,Məscid
+yoz,76e,u,Təpəgöz Ləzgi Məscidi
+wcm,4xt,u,Yuxarı Ocaqlı Məscidi \ Ağdam Tovuz
+yo8,ere,u,7 Şəhid Qəbirstanlığı
+5tj,o1g,u,Gədəbəy Məscidi
+54q,oem,u,Məscid
+er2,4pt,u,Məşədivəlilər Məscidi
+k69,k1h,s,Həzrət Əli məscidi \ Qoşabulaq
+e15,esq,u,Haçaqaya Ziyarətgahı
+122o,9pf,u,Tovuz Şəhər Hüseyniyyə Məscidi
+52j,6mw,u,
+4kz,n07,u,İmam Hüseyn məscidi \ Yenikənd

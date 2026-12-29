@@ -1,0 +1,108 @@
+9cp,5t0,m,Mosquée Laachech||Mosque
+86c,bba,m,Mosquée El Ghofran El Ghatatsa||Mosque
+c6o,bnv,m,مسجد الغفران
+koj,jn0,m,Mosquée Oued Hammouda||Mosque
+ks3,nzh,m,Mosquée Ouled Arjoun||Mosque
+n1q,kws,m,جامع التقوى||Mosque
+nfl,mbl,m,جامع العشابه||Mosque
+ox3,n4s,m,جامع النصيرات||Mosque
+q6u,n2o,m,جامعة الحمدات||Mosque
+r7o,mfk,m,Mosquée Telelsa||Mosque
+ub0,u1x,u,
+tgh,usk,m,Mosquée Ouled Bellil||Mosque
+tvs,vub,m,Mosquée Ouled Missaoui||Mosque
+ty3,wfn,m,Mosquée||Mosque
+sg9,xwj,m,Mosquée El Hideya||Mosque
+rzf,1020,m,Mosquée||Mosque
+m41,124c,m,Mosquée||Mosque
+8hg,104l,m,Mosquée||Mosque
+cp6,10ql,m,Mosquée El Argoub||Mosque
+dg6,xe1,m,Mosquée El Mansoura||Mosque
+fsm,wao,m,Mosquée Ouled Jaballah||Mosque
+gd6,xa7,m,جامع المشارة اولاد جاء بالله||Mosque
+xhv,ktv,m,Mosquée Echouaria||Mosque
+zwb,kig,m,مسجد بوغرارة الأخضر
+z6t,j85,m,Mosquée||Mosque
+10zx,kf0,m,Mosquée Amira Touazra||Mosque
+10bt,kxk,m,Mosquée Ettawba||Mosque
+11o0,k6g,m,Mosquée Bilel||Mosque
+11za,jku,m,Mosquée Ouled Saad||Mosque
+di6,86g,u,
+fbs,7ss,u,
+jq9,6tx,u,
+kbp,6n7,u,
+t5p,auh,m,جامع الكساسبة||Mosque
+tzz,9vm,m,جامع السواهلية||Mosque
+vp8,94s,m,جامع أولاد عبد الله||Mosque
+yge,902,m,جامع الملاهمة||Mosque
+22m,c1y,m,جامع بوجربوع||Mosque
+8vy,9q2,m,Mosquée El Ghatatsa||Mosque
+auq,7pm,u,
+2mc,vkm,m,جامع العش||Mosque Elleuch
+2q1,mjl,m,جامع الخشارمة||Mosque
+2ya,kyt,m,جامع الرقيات||Mosque
+y6g,p3z,m,Mosquée Amirat El Fehoul||Mosque
+zsx,q1x,m,Mosquée Ouled Bousif||Mosque
+wmu,nvz,m,Mosquée Menzel Hamza
+10ul,njb,u,
+12c2,w81,m,جامع الكرارشة||Mosque
+3j1,go3,m,جامع الغيب||Mosque
+gp8,jaq,m,جامع الحلالفة||Mosque
+9cs,ini,m,جامع التقوى||Mosque
+twd,t9y,m,الجامع الكبير ساقية الخادم||Great Mosque
+qo3,t38,m,جامع البركة||Mosque
+ri9,sc8,m,جامع الفردوس||Mosque
+s7n,tsl,m,جامع الغفران||Mosque
+spa,uc5,m,جامع سيدي غدير||Mosque
+26d,zke,m,الجامع القديم حزق||Mosque
+gif,3nv,m,جامع أولاد أحمد||Mosque
+ib7,g1r,m,جامع النور||Mosque
+qqz,11wu,u,
+w47,12j7,m,مسجد الرمادي
+27m,vol,m,جامع الحي الجديد||Mosque
+3as,w78,m,جامع التوبة||Mosque
+v4i,rei,m,جامع الشواش||Mosque
+pv4,omm,m,مسجد التوبة قرية الزوازي
+l5f,q5a,m,جامع الشياب||Mosque
+gef,g7v,m,Mosquée Bir Salah||Mosque
+mvb,gee,u,
+vff,d7x,m,Mosquée El Ihsen||Mosque
+x6s,bo5,m,Mosquée Bouhlel Ali Nord||Mosque
+5fz,6zm,m,جامع الغفران بالعوادنة||Mosque
+jj,uzr,m,جامع المساترية||Mosque
+2t8,vn3,m,جامع أبو اسحاق||Mosque
+64p,xsv,m,Mosquée El Galelja||Mosque
+6fl,10d6,m,Mosquée Ouled Bousmir||Mosque
+65r,al2,m,جامع الرّحمان||Mosque
+8hg,v2i,m,مسجد الجبارنة
+qdx,3kp,m,Mosquée Assad Ibn El Forat||Mosque
+rjd,cbn,u,
+6d9,chy,m,جامع الغفران (العسايلة)||Mosque
+71v,ez6,u,
+4qg,rjs,m,جامع أولاد يوسف||Mosque
+5fp,1183,m,Mosquée Merkez El Ajmi||Mosque
+c6g,uox,m,جامع اولاد حميدة||Mosque
+g7y,dyu,m,مسجد اولاد عمر
+h3k,cpu,m,جامع الهدى||Mosque
+euo,eco,m,جامع العوامرية||Mosque
+5gi,e1j,m,جامع مركز مصباح||Mosque
+12bo,f4v,m,جامع الرحمة||Mosque
+dia,n4,m,جامع الخيور||Mosque
+mj4,fx6,m,
+qdn,3kh,m,
+mvl,g1m,m,Al Qsar Mosque
+qdn,3kh,u,
+2cf,zs2,m,الجامع الكبير حزق||Great Mosque
+2sc,uve,u,
+3a8,hq0,m,جامع الغيب 2 الصديق||Mosque
+ed0,11nj,m,جامع أولاد عبد الله||Mosque
+fqj,qy2,m,جامع زالبة||Mosque
+ly1,w2l,m,جامع زردة الجنوبية||Mosque
+nmp,x5q,m,جامع زردة الشمالية||Mosque
+xkj,w71,u,
+116k,aul,m,جامع كركر||Mosque
+am9,v7w,m,جامع العجانقة||Mosque
+43k,zyr,m,جامع عقاقش||Mosque
+n8a,114a,m,Mosquée Ettawba Errachercha||Mosque
+kk7,z6s,u,
+s5k,p2x,m,جامع الحسن بالسعادة||Mosque

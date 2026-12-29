@@ -1,0 +1,80 @@
+ui,t4e,m,مسجد
+1ba,t24,m,مسجد
+krb,okr,m,جامع بلبل||Bulbul Mosque
+dr8,coe,m,جامع علي بن أبي طالب
+ja9,e66,m,جامع بلالية
+ppj,2kj,m,Ashab-ı Kehf Camii
+riv,4i2,m,Yavuz Sultan Süleyman Camii
+r9w,4f9,m,Yolçatı Yeni Camii
+udr,52t,m,
+10b2,7ag,m,Ağabey Mahallesi Camisi
+r8v,bed,m,
+9pl,2ib,m,
+9wh,2ta,m,Köseler Camii
+cjs,36k,m,Çevlik Camii
+cm9,1z7,m,Mazmanlı Mahallesi Camii
+11nk,zie,m,Yunus Emre Camii
+11xd,11um,m,Çınar Mahallesi Camii
+12eu,j3r,m,
+11f9,8v7,m,
+x8q,n0k,m,
+104m,i98,m,
+11fu,bmw,m,
+10zo,wkj,m,
+10da,zlm,m,Delifakı Karadut Camii
+125v,4cj,m,
+116m,1070,m,Yatağan Mahallesi Camii
+11bk,10z8,m,Kocalar Mahallesi Camii
+nbu,qpp,m,Mağarcık Mahallesi Camii
+189,rum,u,
+16u,qx9,m,
+1x3,vpp,u,
+re,por,u,
+1ep,z1x,m,
+1a5,z39,m,
+vd1,xe0,m,Balıklı Mahallesi Camii
+reu,wv0,m,Fırlaklı Mahallesi Camii
+vuq,10vk,m,Zeytinbağı Mahallesi Camii
+tph,ob9,m,Hasancalı Mahallesi Camii
+tpi,ojm,m,Hasancalı Mahallesi Yeni Camii
+mvh,10i,m,İncesu Camii
+zw7,10ez,m,Ağcakent Mahallesi Camii
+z3y,zct,m,Yukarıbademli Mahallesi Camii
+sq,spi,u,
+qyv,wdp,m,Seydi Reyhanlı Camii
+v7a,iqh,m,
+ko,s68,u,
+rhw,1f1,m,Salmanuşağı Mahallesi Camii
+wsr,11h,m,Gülpınar Camii
+118g,4r0,m,
+tec,31a,m,Esenler Mahallesi Camii
+123j,990,m,
+lio,4cp,m,Aşağıkarafakılı Mahallesi Camii
+rf,s3a,m,مسجد
+xjs,57v,m,
+xar,5v6,m,
+y5i,bqa,m,
+n50,1b3,m,Hassa Ulu Camii
+mo3,1wh,m,Fatih Camii
+11na,94p,m,
+r5b,49z,m,Yolçatı Mahallesi Merkez Camii
+qy0,4mx,m,Halil İbrahim Camii
+n2a,1vs,m,Seyid-i Salih Camii
+hha,1ds,m,Mevlana Camii
+hss,1ov,m,Ardıçlı Mahallesi Camii
+sc0,y63,m,Üçpınar Mahallesi Camii
+ui4,ugc,m,Hacılar Mahallesi Camii
+ry1,10oy,m,Yuvabaşı Mahallesi Camii
+11se,pk9,m,
+pnb,mrp,m,Gülbaba Köyü Camii
+oav,oc2,m,Bulamaçlı Köyü Camii
+niw,1bf,m,Beyazıd-ı Bestami Camii
+1au,qoe,m,|مسجد
+w0f,5e1,m,
+tnd,wi6,m,Hz. Aişe Camii
+x17,5ch,m,
+y25,4bq,m,
+xy0,11ul,m,Çayıraltı Mahallesi Camii
+xrn,wp8,m,Münevverhatun Camii
+zg5,vhc,m,
+11t7,xnb,m,

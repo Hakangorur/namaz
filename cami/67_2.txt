@@ -1,0 +1,16 @@
+ctl,18r,u,
+dsx,2k4,m,Meczet
+ds3,1xl,m,مسجد عثمان إبن عفان
+diu,1qs,m,Saad Bnou Abi Wakkas|مسجد سعد إبن أبي وقاص
+ewm,mb,m,|مسحد الأمير عبد القادر
+e6a,14p,m,مسجد النور
+e8k,yb,m,Mosquè Bilal Ibn Rabah|مسجد بلال إبن رباح
+dja,2bo,m,مسجد عباس إبن عبد المطلب
+d8b,1hu,m,أبي ذر الغفاري|مسجد أبي ذر الغفاري
+d1p,103,u,
+c9w,3kd,u,
+3i4,bwe,u,
+ebr,we,m,Mosquée El Atiq
+dod,1ac,m,مسجد عبد الله إبن الزبير
+el7,sg,m,مسجد مالك بن أنس
+ecl,1yz,m,مسجد الهدى

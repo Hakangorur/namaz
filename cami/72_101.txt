@@ -1,0 +1,18 @@
+1ha,asg,m,مسجد علی ابن ابی طالب
+10n,b28,m,مسجد سید الشهدا
+d1y,kj3,m,مسجد امام رضا
+gr2,a8y,m,مسجد روستای کش||Kash village mosque
+2xi,2le,m,مسجد حضرت ولی عصر (عج)
+g8i,g9t,m,مسجد
+99h,29m,m,مسجد ولی عصر||Vali-Asr mosque
+9pr,2aa,m,مسجد رضوی||Razavi mosque
+arj,jd0,m,مسجد امام حسین||Imam Hussein Mosque
+3l6,37v,m,مسجد شهرک بعثت
+eq4,d82,u,
+hk4,zn0,m,مسجد شیخ مرتضی دیزانی
+hh3,zm3,u,حسینیه دیزان||Hosseiniyeh Dizan
+a6b,t1t,u,امامزادگان سید علاء الدین و سید شرف‌ الدین
+a4l,t1p,m,مسجد سادات اورازان
+b1h,psz,m,مسجد سیدالشهدا
+3by,4a4,m,مسجد و حسینیه شهدا
+xgs,nfw,u,

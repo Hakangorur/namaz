@@ -1,0 +1,120 @@
+10vu,3tu,m,Günyüzü Mahallesi Camii
+iyw,yha,m,
+9tu,n2r,m,
+krw,jsi,m,
+mpe,pqs,m,
+w1,tg9,m,Esentepe Mahallesi Camii
+5hx,t4p,m,
+k0a,nsc,m,
+lpj,mgl,m,
+lqe,met,m,
+mq2,huu,m,
+qoy,ibo,m,
+lpy,p0w,m,
+op8,p4v,m,
+p66,rrv,m,
+uey,p20,m,
+up6,org,m,
+wr8,lrl,m,
+50k,hm0,m,Ağaçkuyu Camii
+4be,jz3,m,Göktuzla Camii
+6l1,kqn,m,Büyükburnak Mahallesi Camii
+6zh,ly5,m,Büyükburnak Mahallesi Küçükburnak Camii
+47f,129y,m,
+o0g,12d4,m,
+8qu,rv4,m,
+a3q,s8c,m,
+cq7,r0l,m,
+dl7,u31,m,
+fs1,ton,m,
+fsk,py5,m,
+g7b,ls9,m,
+e6i,dq3,m,Obruk Mahallesi Camii
+f2r,eh5,m,Harmançukuru Camii
+fta,bz5,m,Pirikuyu Camii
+i43,crz,m,Kameri Kolca Mahallesi Camii
+jar,97u,m,Yavşankuyu Mahallesi Camii
+j6u,6ob,m,Karahallı Camii
+jbz,4eo,m,Yenikuyu Mahallesi Cami
+l6u,288,m,Kızboğan Camii
+m1f,ys,m,Mantar Mahallesi Camii
+peh,213,m,Mantar Mahallesi İkizler Camii
+dl5,3me,m,Hacınuman Mahallesi Giymir Camii
+fss,59t,m,Yenikuyu Mahallesi Kardüşen Camii
+tbr,vbg,m,
+u0i,fnh,m,Oğuzeli Mahallesi Tömek Camii
+sbf,g4z,m,
+r62,e0j,m,Oğuzeli Mahallesi Kemer Camii
+gxe,119m,m,
+cog,1284,m,
+bw6,vv6,m,
+c4j,u8g,m,
+aam,un0,m,
+ir0,r3l,m,
+npk,kss,m,
+dis,e4y,m,Obruk Mahallesi Camii
+9bw,s85,m,
+i81,k8t,m,Köseali Mahallesi Camii
+8ms,65d,m,Katrancı Mahallesi Han Camii
+bab,55w,m,İpekler Mahallesi Camii
+ezd,7w,m,Asmaköy Camii
+hau,fp2,m,Sürüç Mahallesi Camii
+12fk,37f,m,Günyüzü Mahallesi Sivri Camii
+wvj,cah,m,Taşpınar Mahallesi Camii
+qn5,8i0,m,Oğuzeli Mahallesi Küçük Camii
+o98,alh,m,Oğuzeli Mahallesi Hasyayla Camii
+15u,dqg,m,Yağlıbayat Mahallesi Toscu Cami
+29h,ocl,m,Şirinler Camii
+m02,5pb,m,Topraklık Mahallesi Dere Camii
+na9,4i7,m,Topraklık Mahallesi Arifler Camii
+pbi,4w5,m,Oğuzeli Mahallesi Gezkuyu Camii
+vvl,4rt,m,Taşpınar Mahallesi Esentepe Camii
+xev,61m,m,Taşpınar Mahallesi Yeniyayla Camii
+xld,4y5,m,Polatoğlu Cami
+wi9,2up,m,Taşpınar Mahallesi Aydınlık Camii
+yve,4s9,m,Taşğınar Mahallesi Kavaklı Camii
+jyw,yc7,m,
+ch5,7a9,m,Burunkuyu Mahallesi Camii
+9w6,5fn,m,Katrancı Mahallesi Camii
+vde,u6e,m,TOKİ Camisi
+ux6,v5e,m,Muzaffer Meral Cami
+uuw,vfg,m,
+uy9,vo3,m,Yeşil Cami
+uq7,vx0,m,Sarı Cami
+ug7,w6d,m,Yavuz Selim Cami
+upb,w7n,m,H. Gazi Mutlu Cami
+v6t,vqk,m,
+v76,w32,m,Hacı Muratlı Cami
+uzh,w6e,m,H. Mürselli Cami
+uuo,wlh,m,Ravza Cami
+q68,i99,m,
+qwa,89u,m,Oğuzeli Mahallesi Büyük Camii
+qop,28w,m,Mantar Mahallesi Güvercinlik Camii
+hqh,50,m,Borukkuyu Mahallesi Büyük Camii
+ht2,um,m,Borukkuyu Mahallesi Küçük Camii
+eop,134,m,Hacınuman Mahallesi Camii
+ag2,dro,m,Kızören Mahallesi Camii
+76j,9ss,m,Akören Kışla Mahallesi Topraklık Camii
+2tb,5qq,m,Karadona Mahallesi Camii
+s95,1ft,m,Oğuzeli Mahallesi Nasuhkuyu Camii
+red,4hh,m,Oğuzeli Mahallesi Azabağlı Camii
+nub,czf,m,Oğuzeli Mahallesi Danakuyu Camii
+m2o,ejz,m,
+lj6,ckp,m,Oğuzeli Mahallesi Soyhan Camii
+kjc,fwi,m,
+fuc,hws,m,Sürüç Mahallesi Yamaçkuyu Camii
+efp,jn8,m,Sürüç Mahallesi Acıkuyu Camii
+c9k,jq3,m,Başgötüren Mahallesi Camii
+dpo,m28,m,Yenice Camii
+9id,h0s,m,Akörenkışla Mahallesi Kızboğan Cami
+6dq,dso,m,Akörenkışla Mahallesi Camii
+o7p,vyo,m,
+omo,yyk,m,Böğet Köyü Camii
+ow3,z3k,m,
+rjz,r8n,m,
+v9t,use,m,
+u3o,wgx,m,
+fwv,rt8,m,
+ft6,sad,m,
+ftw,oaj,m,
+fo2,nhp,m,

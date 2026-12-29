@@ -1,0 +1,4 @@
+psf,iy6,m,Mosquée de Saraya
+fx9,1km,u,
+nb7,a49,u,
+kz8,pn7,u,

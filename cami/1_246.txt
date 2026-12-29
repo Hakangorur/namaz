@@ -1,0 +1,400 @@
+vtq,lds,s,Musholla SPBU Pertamina Boroko 7495710
+3zq,6pc,s,Mushola Perumahan Alya Residence 2
+4zz,6tw,m,Masjid Al Hikmah Pengadilan Tinggi Agama Gorontalo
+4xe,6t5,s,Musala Al Hakam Pengadilan Tinggi Gorontalo
+4xj,6y5,m,Masjid Al Mizaan Kejaksaan Tinggi Gorontalo
+4uq,6w4,s,Musala Al Ikhlas Kantor Wilayah Kementerian Hukum Gorontalo
+53t,64g,m,Masjid Al Ikhlas
+512,5nb,m,Masjid Darul Istiqamah
+56s,5c0,m,Masjid Besar Nuurul Jannah
+4ih,4fs,m,Masjid Al Furqaan Pengadilan Agama Gorontalo
+38k,78d,m,Masjid Al Mutaqaddir
+5pz,8r4,m,Masjid Al Misbah
+58w,8za,m,Masjid Ar Redha
+4u6,9gg,m,Masjid Ar-Rahman
+52x,94x,m,Masjid Al Hasaniyah
+4ag,9ng,m,
+5fd,8wf,m,Al-Kahfi
+3ea,79u,m,
+3u6,8xr,m,Masjid Al Ikhlas
+4sh,7mo,m,Masjid Al Azhar
+5rl,8fu,m,
+6pg,88s,m,
+5xp,8o1,m,
+6ff,8hm,m,
+6k1,8y3,m,Masjid At-Taubah
+75l,9au,m,
+5ka,9ln,m,
+5kh,ads,m,
+4mi,9hv,m,
+45s,9v6,m,
+3x4,9x9,m,
+2yh,8zu,m,
+2d0,cj0,m,
+2tq,daj,m,
+3di,dns,m,
+4eg,98g,m,
+5cf,4td,m,
+5j7,4a3,m,
+5pp,41n,m,
+672,47u,m,
+5r7,3sd,m,
+5uo,3ps,m,
+6c3,4hu,m,
+61o,3xa,m,
+84w,67g,m,
+6uy,5nz,m,
+7bc,5ga,m,
+7qk,5q6,m,
+7ig,5l4,m,
+5ze,51z,m,
+76k,5te,m,
+47i,874,m,
+48u,80w,m,
+478,7cg,m,
+3vr,7i0,m,
+4jx,7gl,m,
+4pe,6rh,m,
+31w,5s1,m,
+325,5yu,m,
+2yb,5bz,m,Masjid At-Taqwa
+3pa,67c,m,Masjid Al Maghfirah
+3aw,5zd,m,Masjid An-Nida
+3kp,8vl,m,
+5qr,8nt,m,
+34d,7s5,m,
+1ri,917,m,
+1pc,98c,m,
+24l,7vs,m,
+1r2,9tv,m,
+1qs,4qo,m,
+1tv,4jy,m,
+2f1,544,m,
+2qx,5lw,m,
+2qm,5b3,m,
+32l,573,m,
+34w,52g,m,
+2ys,5pt,m,
+5ph,3jx,m,Masjid Al-Ikhlas
+vfv,kgh,m,Masjid Agung Baitul Rahman
+vfc,njy,m,Masjid Al-Multazam
+8p7,1fo,m,Masjid
+93m,ls,m,Masjid
+vfv,ntf,m,Masjid An Nur
+vl9,ntd,m,Masjid Al Amin
+2vh,8hc,m,Masjid Nurull Ihksan Tanggilingo
+2ig,8pd,s,Surau hasan ma'shum
+1qu,9tw,m,Mesjid Al Furqan, Desa Bulontala
+1sm,abb,m,Masjid
+2uz,82q,m,Masjid Al-Mukminin
+2v5,86e,m,Mesjid Nurul Hikmah Padengo
+2b5,7cv,m,Masjid
+2b4,71d,m,Masjid
+3ea,79z,m,Masjid Darul Muhajirin
+33j,751,u,Mushalla Babul Hawa
+2zr,6xw,u,MESJID SITI KHADIJAH
+316,72p,m,Masjid
+3l0,8aj,m,Masjid
+3kr,8vn,m,Masjid Darussalam
+3ew,7xi,m,Masjid
+3j1,7ya,m,Masjid
+css,5v3,m,Masjid
+9uw,6cn,m,Masjid
+cqk,6c0,m,Masjid
+28t,6gt,u,
+1xu,8h3,m,Masjid
+250,b05,m,Masjid Al Islah
+1kx,5h9,m,Masjid
+c2,3zq,m,Masjid Baitul Amin
+fg,44g,m,Masjid
+8yd,6tj,m,Masjid
+9ku,7ew,m,Masjid
+89z,6t1,m,Masjid
+8ea,6kk,m,Masjid
+8lf,6g7,m,Masjid
+8sg,6fl,m,Masjid
+43i,7q7,m,Masjid
+3yd,7aj,m,Masjid
+417,70a,m,Masjid
+8ej,6az,m,Masjid
+83n,5ti,m,Masjid
+7yd,628,m,Masjid
+888,672,m,Masjid
+84n,6it,m,Masjid
+85u,7lt,s,Musholla
+7ym,75w,m,Masjid
+84g,70e,m,Masjid
+2vn,3z9,m,Masjid Al-Adha X
+3bg,3cp,m,Mesjid Darussalam
+909,6cw,s,Musholla
+8cr,52o,m,Masjid
+85h,4or,m,Masjid
+8vt,5fz,s,Musholla
+8cp,5xm,m,Masjid
+8no,682,s,Musholla
+89f,2ip,m,Masjid
+8ab,3cr,m,Masjid
+8cg,3rf,m,Masjid
+8d8,45h,s,Musholla
+8dg,4if,m,Masjid
+1o4,501,m,Masjid Besar Al Ihklas
+5vf,5zy,m,Masjid
+334,87z,m,Masjid Al Mukhlishin
+34l,7s9,m,Masjid Al-Istiqomah
+35f,7nt,m,Masjid Al Mawaddah
+2qk,6jt,m,Masjid Al Kamal Kelurahan Pauwo
+25u,7q6,u,
+311,6s9,m,Masjid
+2zv,6mc,m,Masjid Al Ikhlas
+963,zq,m,Masjid
+6c6,4hx,m,Masjid
+2vt,3d4,m,Mesjid Darul-Muhlishin
+7lg,5zm,u,
+69v,5az,m,Masjid
+6os,58i,m,Masjid
+3cr,52s,m,Masjid
+7oq,7jx,m,Masjid
+6px,7s2,m,Masjid
+75n,9ay,m,Masjid
+6fg,8hq,m,Masjid
+6n3,8bt,m,Masjid
+6pg,88w,m,Masjid
+5xr,8o5,m,Masjid
+360,4op,m,Mesjid Darul Arqam Gorontalo
+4me,9hu,m,Masjid
+3ua,8xu,m,Masjid
+5fg,8wi,m,Masjid
+5q0,8r4,m,Masjid
+58v,8za,m,Masjid
+52v,94w,m,Masjid
+2sn,6c8,m,Masjid Umar Bin Khattab
+2iv,56b,m,Masjid Fastabiqul Khairat
+2lu,53a,m,Masjid Al-Khairaat
+7ih,5lb,m,Masjid
+2oa,56j,u,SMA Prasetya Gorontalo
+2lw,57u,m,Masjid Al-Munawar
+31w,5yy,m,Mesjid Sabililhuda Boki Uwotango
+2sn,5yy,s,Musholla Baitul Ihsan
+3n8,4cr,m,Masjid Ar-ridho Limba U2
+297,45z,u,MASJID AL-FURQON
+3lz,8j3,m,Masjid
+ccb,ad9,m,Masjid Mongilo
+2jn,c6f,u,
+1m4,cg6,u,
+1q5,cut,u,
+1ne,bku,u,
+1yc,d1w,u,
+41q,6ml,u,
+2ai,613,u,
+ob,vr9,u,
+s3,wj4,u,
+3z,jxz,u,
+l5,iq7,u,
+hv,jzo,u,
+ol,jaj,u,
+12i,i6l,u,
+17d,h96,u,
+ue,grj,u,
+us,fvc,u,
+s8,gcu,u,
+146,ejy,u,
+10k,f04,u,
+1bb,eek,u,
+1fe,ajt,u,
+1kl,fb3,u,
+2j2,ew2,u,
+2h5,fkv,u,
+2va,e7h,u,
+2ev,ecq,u,
+33p,do0,u,
+2ed,cuk,u,
+1yj,85w,u,
+2xk,9c1,u,
+316,8up,u,
+31e,8fq,u,
+2h6,bgf,u,
+2i5,bb8,u,
+2of,at5,u,
+2oi,afm,u,
+2ts,9qi,u,
+3xe,ark,u,
+42b,b5z,u,
+4al,bad,u,
+2xb,4nj,m,Masjid Agung Baiturrahim
+3xi,3n6,m,
+43l,4ri,m,Masjid Sabiilurrasyaad UNG
+38m,475,m,Masjid
+3ca,4ca,m,Masjid BABURAHMAH
+3ei,49s,m,Masjid Al-Azhar
+381,3zw,m,Masjid An_nida
+3i9,434,m,Masjid Al-Ittihad
+30g,3zd,m,Masjid At - Taufiq
+376,4hd,m,Masjid Al-Baroqah
+3b3,4h0,m,Masjid Al Mukminin
+3fb,4np,m,Masjid Darul-Islam
+2yx,4dm,m,Masjid
+dg,4zk,m,Masjid Babussalam
+3x,584,m,Mesjid Al Muhajirin
+3oo,1oz,m,Masjid
+3pm,1ch,m,Masjid
+3od,1kc,m,Masjid
+3qj,171,m,Masjid
+3qo,2mf,m,Masjid Al-Isra
+315,3ma,m,Masjid Al-Ikhlas
+3fi,35b,m,Masjid AT-TAQWA
+3ku,2xd,m,Masjid
+35a,36c,m,Masjid Jami Alhidayah
+36s,2wn,m,Masjid AL Anshar
+38q,3xn,m,Masjid An-Nabil
+38e,5d5,m,Masjid Al-Falah
+2yd,5gh,m,Masjid
+3i5,5yp,m,Masjid
+393,5nj,m,Masjid An Nasrulloh (LDII)
+38o,5nu,u,Dewan Pimpinan Wilayah (DPW) LDII Provinsi Gorontalo
+32m,5oj,m,Masjid Nurul Ilmi
+73o,1nk,m,Masjid
+6se,1iu,m,Masjid
+3pm,6q3,m,Mesjid
+390,6rg,m,Masjid Al Fath
+349,6kd,m,Masjid
+38f,6ms,m,Masjid Darul Hikmad
+34y,6xi,u,
+376,70f,m,Masjid An-Nur
+8sd,1lm,s,Musholla
+8v4,1c7,m,Masjid
+5yr,3g0,m,Masjid
+2x0,6oq,m,Masjid Nidaul Khairat
+28b,6vc,m,Masjid Az Zikra
+207,514,m,Masjid Arrahman
+1oz,59m,m,Masjid Al Muhajirien
+1mo,50c,m,Masjid Besar Al Ihklas
+1ip,4qd,m,Masjid Nurul Abduh
+1hi,4qm,m,Masjid ARRAYYAN
+1mz,4q5,m,Masjid Babur Rizky
+1f5,4wn,u,
+1pi,4wi,m,Masjid Darul Jalal
+1sf,4w7,m,Masjid
+61m,zo,m,Masjid
+601,173,m,Masjid
+5yl,12c,m,Masjid
+1qm,4qx,m,Masjid
+217,4rp,m,Masjid Ar Radhiyah
+23b,4xv,u,
+8ia,1zj,m,Masjid
+7yp,1ec,m,Masjid
+76x,17i,m,Masjid
+1w4,4eu,m,Masjid
+22k,4cw,m,Masjid Annaba
+85x,281,m,Masjid
+2i1,4tn,m,Masjid Al Mukhlisin
+8hu,5zj,m,Masjid
+6bx,4vp,u,
+nk,4xo,m,Masjid Babussa'adah
+8y8,r0,m,Masjid
+2sd,4f5,m,Masjid An-Nur
+2u4,49p,m,Masjid Qornul Manazil
+9ag,ug,m,Masjid
+91b,183,m,Masjid
+2mo,47r,m,Masjid Hunto Sultan Amai
+990,9p,m,Masjid
+2ad,4bw,m,Masjid Al-Anshar
+2di,4bv,m,Masjid Ar Rahmah
+2pi,3w5,m,Masjid
+292,49d,m,Masjid An-Nushrah
+2ve,3vi,m,Masjid
+46q,1d9,m,
+2df,41o,m,Mesjid Al - Qamar
+2c1,3ys,m,Mesjid Al - Hijrah
+9bs,16m,m,Masjid Yusuf Polapa
+2oi,3l5,m,Masjid Nur Muhammad Kel Donggala
+g6,496,m,Mesjid Al - Multazam
+ja,3yk,m,Masjid AL AMANAH
+4al,6jk,u,
+2ug,4xy,m,Masjid Ibnu Taimiyah
+67s,7s8,m,Masjid
+6h4,5ee,u,Majid
+6v0,5o8,m,masjid
+3oi,48t,m,Masjid AL-GAZALI
+396,4xl,m,Masjid Imam Syafi'i
+3vk,h5,m,Masjid
+3wv,u7,m,Masjid
+3yn,df,u,
+9my,5ku,m,Masjid
+b4g,6c7,m,Masjid
+alv,6v1,m,Masjid
+abc,6ji,m,Masjid
+8yt,6be,s,Musholla
+dod,5fq,m,Masjid
+2cp,54r,m,Masjid AL-Anshor
+2bs,4yr,m,Mesjid Ar-raudhah
+2f0,547,m,Masjid Al Hidayah
+2ey,5e2,m,Masjid
+291,5rt,u,
+25s,5ee,u,
+25a,5i2,u,
+2l7,5mc,m,Masjid
+2lk,54t,m,Masjid Al-Amanah
+2mb,54o,m,Masjid Marhamah
+2on,542,m,Masjid
+61u,3xe,m,Masjid
+3w5,637,m,Masjid Nurul Ain
+3xs,2g,m,Masjid
+5zh,524,m,Masjid
+60x,4va,m,Masjid
+76g,4ac,m,Masjid
+70p,3vy,m,Masjid
+746,3zb,u,Musolah
+76o,5th,m,Masjid
+671,4lk,u,
+7c6,388,m,Masjid
+6np,4wu,m,
+6xu,555,m,Masjid
+3l4,4iz,m,Masjid Al-Jama'ah
+3pb,4n0,m,Masjid Nurul Ilahi
+3fv,54j,m,Masjid Nurul Haq
+3bk,57y,m,masjid Sultan Amai
+34v,52p,m,Masjid Al Adha
+310,45x,m,Masjid Al-adha V
+797,4i2,m,Masjid
+8l6,5bj,m,Masjid
+8e4,4cz,m,Masjid
+7be,5gg,m,Masjid
+803,2at,m,Masjid
+7e6,2ky,m,Masjid
+8pa,2qw,m,Masjid
+8in,273,m,Masjid
+8c5,1s8,m,Masjid
+85w,2q3,m,Masjid
+84w,67j,m,Masjid
+7v8,5ht,m,Masjid
+7ql,5qb,m,Masjid
+28u,4sz,m,Masjid Jami Al Jauhar Kel Bugis
+240,4gv,s,Mushollah "AL-IKHLAS"
+276,4nr,m,Masjid Darut Taqwa
+26o,4h6,m,Masjid Ar-rahim
+3lk,6le,m,Mesjid Assholihin
+c6e,5zn,s,Musholla
+3fi,2wh,m,mesjid al adha
+3nn,2hj,m,Masjid
+7wk,32q,m,Masjid
+71q,3ly,m,Masjid
+8hl,32q,m,Masjid
+8qt,1u6,m,Masjid
+bie,6d1,m,Masjid
+c7z,6wr,m,Masjid
+7l4,4jg,m,masjid
+7i9,6a7,m,Masjid
+7dj,5w0,m,Masjid
+tvo,t2a,u,
+uy0,rg4,u,
+ukj,rx9,u,
+tr8,oir,u,
+th4,opr,u,
+u8z,o40,u,
+v0b,ppx,u,
+upj,ofv,u,
+tzi,odn,u,
+36r,aa2,u,
+2un,a54,u,
+vfb,njy,m,Masjid Multazam Bolaang Mongondow Utara
+vg4,nf6,m,Masjid Jami Bolangitang I

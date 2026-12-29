@@ -1,0 +1,19 @@
+d4p,vnh,m,Dawatul Iman Masjid
+crw,vhh,u,Idgah
+b41,uqe,m,Bukhari Masjid
+bre,ufm,m,Abu Hanifa Masjid
+b77,uk7,u,Madina Munawwara
+biy,u8p,m,Masjid Madina Munnawara
+c8t,u4f,u,ARAFAT MASJID
+deo,uls,u,Eidgah
+drb,usm,u,
+9cv,xa3,m,Nurun Islam Arbi Madarsa, Masjid
+99s,xss,m,Hajrat Masjid
+agk,woc,m,Sahara Nagar Masjid
+age,wpd,m,Jumma Masjid
+aht,wl9,m,Maulana Shahabuddin Salfi Masjid-ul-Salam
+c4z,vs2,m,Masjid
+c7w,uzs,m,Modi Masjid
+d5u,vau,u,
+e91,ydr,m,Baitullah Masjid
+dob,vn3,m,Jaama Masjid Solapur

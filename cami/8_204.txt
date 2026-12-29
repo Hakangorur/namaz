@@ -1,0 +1,30 @@
+esb,3cv,s,Surau An-Nur
+6kc,d7,u,
+9nr,rp,u,
+1hi,3pz,u,
+2mq,tid,u,
+9lf,qlh,u,
+cbh,rzh,u,
+57z,oh9,u,
+5va,l25,m,Masjid Mela||Mela Mosque
+6xp,j5i,u,
+8x5,fh6,u,
+edt,aum,u,
+d6z,21q,u,
+bt0,2ar,s,Surau Kg Binjai
+tqx,uvu,u,
+tj6,v72,m,Masjid Kuala Tahan||Kuala Tahan Mosque
+qvg,urx,u,
+yj7,1192,m,
+sab,uga,s,Surau Ar-Rahmah Kampung Tekah
+oen,u2w,m,Masjid Baru Kampung Gol
+xyh,4hn,s,Surau Kampung Dada Kering
+v72,4oa,m,Masjid Kampung Petola
+t67,4jg,m,Masjid Al-Taqwa Kampung Pagar Sasak
+rz5,3qy,m,Masjid Kampung Sungai Mun
+tjh,v6z,m,
+ede,41j,m,Masjid Sultan Mahmud||Sultan Mahmud Mosque
+ejo,45a,m,Masjid Negeri (Madrasatul Firdaus)
+a5o,tsj,m,Masjid
+yj8,1192,m,Masjid Tun Sina Puteh
+d72,21p,m,

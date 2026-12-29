@@ -1,0 +1,100 @@
+4id,zrc,m,
+bkk,rky,m,Mesjid Isimu
+884,10xd,m,Masjid
+3zu,128o,m,Masjid
+5e4,yhl,m,Masjid
+8fi,1195,m,Masjid
+65k,xng,m,Masjid
+636,xs4,m,Masjid
+4sf,ysg,m,Masjid
+46s,10ia,m,Masjid
+41n,11or,m,Masjid
+41a,11eh,m,Masjid
+b42,tve,m,Masjid At-Taubah
+bio,u1y,m,Masjid Al-Fazri
+btn,u4f,m,Masjid Al-Ikhlas
+b0v,ufc,m,Masjid An-Nuryaqin
+7g5,x7d,m,Masjid
+63b,xir,m,Masjid
+6fd,wvd,m,Masjid
+7g8,x29,m,Masjid
+8gk,x0z,m,Masjid
+81a,x2m,m,Masjid
+82f,xb0,m,Masjid
+8dl,w1h,u,
+881,110l,m,Masjid
+81e,10yc,m,Masjid
+9jx,yee,m,Masjid
+8ul,10gd,m,Masjid
+8pa,1106,m,Masjid
+8kq,10sd,m,Masjid
+5qu,t8y,u,
+94q,10cd,m,Masjid
+992,10hj,m,Masjid
+98p,10qv,m,
+99a,zu0,m,Masjid
+7v2,vi9,u,
+7s2,v9b,u,
+9wk,xmr,m,masjid
+4cv,1153,m,Masjid
+77t,u14,u,
+fej,8o1,u,
+bkp,rkw,u,
+fd4,anc,u,
+fg3,b22,u,
+e8u,aw8,u,
+9fd,12c6,m,Masjid
+871,top,u,
+83d,tmw,u,
+9hi,124u,m,
+egz,70l,u,
+f5t,9mu,u,
+91x,11ve,m,Masjid
+dda,a4s,u,
+et5,79w,u,
+ers,70q,m,Masjid Jami' Al-Ikhlas
+epl,6nc,u,
+exw,6u5,u,
+fc1,54n,u,
+fbr,4xi,u,
+djj,7tc,u,
+d8j,7yz,u,
+e9s,4wx,u,
+cpk,722,u,
+f5u,85m,u,
+cc1,2jg,u,
+dij,2bl,u,
+d00,2an,u,
+dx7,3ed,u,
+e2m,321,m,Masjid Al-Ikhlas
+dkj,2ge,u,
+dth,3nh,m,Masjid Al-Munawarah
+ep2,2au,u,
+ct6,48w,u,
+cxm,482,u,
+cxy,45e,u,
+csw,44n,u,
+fd9,272,u,
+fez,1ij,m,Masjid Ar-Nur Diloato
+fnm,4nl,u,
+fg4,4jn,m,Masjid Al-Muhajirin
+exp,4ag,u,
+fik,4vs,u,
+9gl,7wl,u,
+99l,85t,u,
+9uk,70q,u,
+9wy,6mu,u,
+9yt,6i1,u,
+a6e,5p8,m,Masjid Besar An-Nur Paguyaman
+aao,52r,u,
+ach,5dy,u,
+9x2,5cl,u,
+9mp,62o,u,
+3tv,12gv,m,Masjid
+3xe,11si,m,Masjid
+3vy,113s,m,Masjid
+9l7,y3c,m,Masjid
+98j,10ym,m,Masjid
+908,11f8,m,Masjid
+9h5,12ho,m,Masjid
+9hl,1226,s,Musholla

@@ -1,0 +1,65 @@
+26f,zw4,m,مسجد معاذ بن جبل||masjid mueadh bin jabal
+4q1,11i7,u,
+bu,10hb,u,
+1fl,z07,m,مسجد الناصريه الجامع العسكري
+1mu,10r0,m,مسجد شركه الاشغال
+47l,vz3,m,مسجد
+4ip,wdd,m,مسجد
+43m,wzr,m,مسجد نور القرآن
+471,wju,m,مسجد المدينة المنورة
+28r,x7f,s,مصلى العيدين
+1lw,vrw,m,مسجد المحاميد
+585,xbr,s,مصلى
+3we,wgv,m,مسجد السلام
+11bz,1g3,u,
+11w2,1xn,u,
+1207,1kj,u,
+300,vm1,u,
+2m8,wmr,u,
+471,wjw,m,
+4in,wdf,m,
+2vx,ysx,m,
+41b,yf5,m,
+1sg,v9m,u,
+25b,uey,u,
+2u9,umq,u,
+33j,w6o,u,
+43t,wzw,u,
+42o,wzx,u,مناره تحفيظ قران
+1jw,z7z,m,مسجد مصعب بن عمير
+1mv,10qx,u,
+27g,y6b,m,مسجد عمر بن الخطاب
+3rm,wx1,m,مسجد بلال بن رباح
+305,wz8,m,مسجد اقعيد
+3ez,w69,m,مسجد أهل الحديث||Ahl Alhadeeth Mosque
+3pq,vwe,m,جامع الميدان
+3qe,w5r,m,مسجد التركي||Al-Turki Mosque
+3ln,wh9,m,مسجد ابوبكر الصديق
+3nl,wpy,u,
+3v5,vty,m,المسجد العتيق|الجامع الكبير|Al-Kabir Mosque
+3a7,wrs,u,
+2vb,xme,m,مسجد بردي
+2lp,xzp,m,مسجد
+42y,vs6,m,مسجد المصلى
+44r,w5f,m,مسجد عمر بن عبدالعزيز
+1t0,zx5,u,
+2ab,zfn,u,
+22k,wn5,m,المسجد الاخضر||Green Mosque
+1uu,wuj,m,جامع الأبرار
+22i,xh9,m,مسجد ابودر الغفاري|مسجد
+25j,x5q,m,جامع الخلفاء
+2eh,x42,m,جامع الغفران
+2a7,xak,m,مسجد
+2vj,wq9,m,المسجد العتيق||Old Mosque
+2kq,vwl,m,مسجد الشهداء
+2iy,weg,m,MUSQ|مسجد
+1nr,xar,m,مسجد زيد بن ثابت
+3ud,wc3,m,مسجد محمد بن عثمان||Muhammad bin Othman Mosque
+18p,y7d,m,مسجد حي الكرامة
+31w,wgm,m,مسجد خالد بن الوليد
+3ek,xgt,m,مسجد التوحيد
+441,vvx,m,
+4d7,vkf,m,
+5wu,11pi,u,
+4d6,xi5,u,
+7m,zq3,m,

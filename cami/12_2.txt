@@ -1,0 +1,124 @@
+l2x,a1s,u,
+lmd,ank,u,
+llz,a62,u,
+m3y,9jx,u,
+kwi,h73,m,Mosquée HADJIYA
+l7i,gkg,m,Mosquée IMAANI
+hvs,h5w,m,Mosquée
+etb,baw,m,Mosquée
+d0i,i0z,m,Mosquée Mariam
+cl5,hon,m,Mosquée
+km5,h43,m,Mosquée
+cdf,hpy,m,Mosquée EL HADJ AHMAD
+fdb,jfv,m,Mosquée Habiboullah
+fb5,j58,m,Mosquée barana
+pd1,gyn,m,Mosquée Arabie saoudite
+pfu,h12,m,Mosquée
+pfk,h56,m,Mosquée
+pgy,hc6,m,Mosquée
+p4k,h47,m,Mosquée
+ows,gxp,m,Mosquée
+oot,h3f,m,Mosquée
+oou,h3i,m,Mosquée
+p7c,hh8,m,Mosquée
+cex,he7,m,Mosquée
+ace,fwe,m,Mosquée Boka
+kqx,aj5,u,
+lh6,al7,m,Mosquée
+dw7,cpn,m,Mosquée Agbèrè
+kh0,ggt,m,Mosquée
+edg,d4y,u,
+e3s,d34,m,Mosquée d'Adidogomé
+g3o,bx7,m,Mosque Ibrahim
+dnd,f49,m,Mosquée AL-AMINE de Djidjolé
+k8i,g1k,u,
+88b,buk,u,
+d87,f0y,u,
+ddy,epo,u,
+9rb,h6g,m,Mosquée Alhouda
+iol,faw,u,ALIDOU ABOUBAKAR
+iew,f0n,u,
+9r7,ggk,u,
+bfh,g6t,u,EL ADJ Roufai
+c6h,jpy,u,Oumar Bint Hatab
+cqj,gc5,m,
+ci3,gi4,u,
+cdh,gis,u,
+cbo,gdy,u,
+c6h,gme,u,
+cl2,gzo,u,
+c56,gz2,u,
+ghx,duv,m,
+coo,gqt,m,
+bsb,kf1,u,
+ftv,el5,u,
+1246,f9u,m,
+b4s,hur,u,
+aeh,gzb,u,
+fyx,ic7,u,
+e9g,fre,u,
+g2l,10sl,m,Mosqué d'Agbodrafo
+he3,ev1,m,
+auq,iua,u,
+e27,e2i,u,
+ieb,ebw,u,
+dqd,d0t,u,
+im2,4r9,u,
+co0,gw1,u,Association du Saint Coran de Lomé
+jn2,fwf,m,Mosquée de Zongo
+wa5,gad,u,
+wi3,ggw,u,
+wln,gnl,u,
+dhe,dey,u,
+daa,iqz,u,
+kdk,ds8,m,Mosquée Dar-Salam
+fk1,ba1,u,
+p1r,hss,u,
+pk0,haq,m,Mosquee
+epw,f1c,u,
+acs,hap,u,
+az7,g0k,m,Mosquée Oluwa Sanum
+f7u,ekd,u,
+jh4,gxl,u,
+et8,b9k,u,
+esv,b9u,u,
+dru,flq,u,
+ibk,d6v,m,Mosquée Albayane
+i8g,egl,u,
+ilf,fax,u,
+lb5,c2m,u,
+p74,hhe,u,
+dke,fxk,u,
+q0g,8nw,u,
+ez1,jtk,u,
+c1h,ihs,u,
+c1r,i5k,u,
+cc4,i9r,u,
+bpw,i0o,m,Mosquée albaraka
+c2f,i1z,u,
+c3s,i0j,u,
+pw4,zgc,u,
+xlz,6w4,u,
+y8e,6hp,u,
+buc,geo,u,
+fzg,dll,m,Mosquée Al Hamd
+prw,6jn,m,Mosquée de Tsivé
+q3l,95q,m,Mosquée de kovié Netimé
+gcs,del,u,
+gsg,f12,u,
+jvk,b0x,m,Mosquée Hassan
+cbl,k7p,m,Mosquée de Bè-Kpota
+fnd,ewg,m,Mosquée
+dv8,tzu,u,
+d96,gbq,m,Mosquée Campus UL
+dr9,f4s,u,
+dpa,koa,u,
+ee2,e7c,m,Mosquée Oumar Bno Abdoul Aziz
+e4p,fdv,u,
+e2e,fdv,u,
+f7d,ekk,m,Mosquée de Totsi
+h6k,eoh,m,Mosquée de la Paix
+ipj,eew,m,
+g2k,10sl,m,
+efp,ga9,u,
+ipm,ef6,m,

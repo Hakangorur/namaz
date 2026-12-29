@@ -1,0 +1,55 @@
+5d1,uf5,m,Masjid Nurul Islam
+m3j,90z,m,Masjid Al-Muhajirin
+mdt,8mk,m,Masjid al-basih
+n9v,8di,u,
+n35,7t6,u,
+4l6,uht,u,
+3k4,vv9,u,
+3op,vof,u,
+cy,y7m,m,Masjid Syuhada
+88,yhw,m,Masjid Nurul Iman
+32k,10v5,m,Masjid Baitul Amal
+785,xzm,m,Masjid Al- Hasanah
+2ak,xkn,m,Masjid Muslim
+22l,xqh,m,
+3be,y87,m,
+3b9,y8g,m,Masjid Al Ikhlas
+1is,wtq,m,
+jo,x06,m,Masjid Mujahidin
+2p1,uwm,m,Masjid Nurul Huda
+2mp,vsj,m,Masjid Al Falah
+2e5,wsv,m,Masjid Al-Iman
+2ad,v7y,m,
+282,v1r,m,Masjid Ash Shodiqin
+2g1,vvz,m,Masjid Muttaqin
+4cg,x05,m,Masjid Al-Muttaqin 1
+8nm,rp7,m,Masjid Darussalam
+86o,qzj,m,Masjid Al-Muhajirin
+a35,oo5,m,Masjid Baiturrahmah
+h5d,qks,m,Masjid Al-Ikhlas
+j9h,o0h,m,Masjid Al-Hidayah
+2jv,vj0,m,Masjid Nurul Ikhlas
+efb,jlr,m,Masjid Alhuda
+ev6,k86,m,Masjid Al-Ikhlas
+ozg,fdr,m,Muhajirin
+aby,pca,m,Masjid Al-Iman
+n9z,hlb,m,Masjid Nurul Iman
+tih,8p5,m,Masjid Al-Fattah
+tjo,8pj,m,Masjid Nurul Fallah
+ta7,9k5,m,Masjid Al-Muhajirin
+1m0,uuq,m,
+3ep,vcf,m,Al Muwatagah
+2we,vdf,m,Maria Affan
+msi,cid,m,
+whr,5yr,m,Masjid Baitus Salam
+wsy,5oi,m,Masjid Baitul Falihin
+wbw,5uk,m,Masjid Tanah Lupis
+rx8,1di,u,
+stj,2l6,m,Masjid Desa Sukarami
+x2c,5ji,m,Masjid Talang Saling
+x35,5w5,m,Masjid Lubuk Lintang
+wt8,6lk,m,Masjid Nasrullah
+nld,70a,u,
+uyi,88b,m,Masjid Kota Agung
+bc1,mqj,s,Mushola
+bn0,mr1,u,

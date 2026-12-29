@@ -1,0 +1,41 @@
+41l,sg6,u,
+412,sga,u,
+42f,sgj,u,
+1k2,10a4,m,Baytus Shifa Chest Clinic Jame Masjid
+2aq,124t,m,Dokkhin Salondor Herar Kafela Jame Mosque
+2a4,11mp,m,Jameet Ahle Hadith Jame Masjid
+18d,zz6,m,Masterpara Baitun Noor Jame Masjid
+aq,11id,u,Belbari Jame Mosjid
+28r,11ds,m,Police Line Jame Masjid
+2by,10hm,m,Public Works Department Jame Mosque
+6em,m91,u,দুওসুও জামে মসজিদ
+3hb,v7a,m,Mathurapur Central Jame Mosque মথুরাপুর কেন্দ্রীয় জামে মসজিদ
+jq9,esz,m,Darul Uloom Hussainia Masjid
+jtn,eoi,m,Noori Masjid
+kag,eb4,m,Chhoti Jama Masjid
+k7c,eu1,u,
+hlh,9za,u,Eid Gah
+kh2,en3,u,Eid Gah
+kh3,eco,u,Islampur Basti Madjid
+2ex,1011,u,
+gbe,9pp,m,Masjid Aaesha
+2ie,znv,u,Thakurgaon Boro Mosjid
+28d,10ww,m,Bus Stand Jami Mosque
+25p,zrb,m,Shahi Mosque
+277,10dc,m,Baitun-Nur Jame Mosque
+2jd,za8,m,Art-Gallery Jame Mosque
+13w,10px,u,
+5zk,l7x,u,ইজাব জামে মসজিদ
+6md,lcg,u,বালিয়াডাঙ্গী উপজেলা কেন্দ্রীয় মসজিদ
+6qt,lac,m,Upazila Parishad mosque উপজেলা পরিষদ মসজিদ
+702,leb,u,Thana Mosjid থানা মসজিদ
+b2n,mo7,u,লাহিড়ী পশ্চিম মসজিদ
+3l6,ucm,m,Polli Bidyutt Bazar Jame Masjid পল্লী বিদ্যুৎ বাজার জামে মসজিদ
+3ar,w4i,m,Mothurapur Public High School Mosque
+3eo,wul,m,Thakurgaon Road Mosque
+356,xbc,u,Khilafatee Mosjid খিলাফাতী মাসজিদ
+2xe,yqf,m,Baitul Najat Jame Mosque বায়তুল নাজাত জামে মসজিদ
+2em,zs0,m,Ahli-Hadees Jame Masjid আহলে হাদিস জামে মসজিদ
+2i7,zvy,m,Thakurgaon Government Boys' High School Central Mosque
+28i,10oi,m,Pirsthan Jami Mosque পীরস্থান জামে মসজিদ
+2rs,11ht,m,Technical Training Center Jame Mosque

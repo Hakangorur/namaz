@@ -1,0 +1,50 @@
+inq,wg5,m,Ак Мечеть
+76,8l0,u,
+wnl,yt7,u,
+wa,v52,u,
+zy,q2y,u,
+2zu,yvw,u,
+4br,xly,u,
+4kz,h9e,u,
+5nv,von,u,
+61w,n47,u,
+7c6,kyb,u,
+8o6,m9t,u,
+9bg,ath,u,
+ld1,hg6,u,Ихлас
+k31,5bq,u,Нур
+xlu,3pj,u,
+lc7,1cc,u,Аджмаль
+km8,w9p,m,Нур-Ихлас
+kkp,h6a,u,
+4bs,xlx,u,
+fm0,o1k,m,Тауба
+d5b,lxf,m,Ихлас
+71,8ku,m,
+hdo,swb,m,Каусар
+lsa,zxu,m,Изге Ай
+kj0,ysi,m,Чишма
+94s,vfc,u,Омет
+dgm,9zf,m,
+dgp,9yn,u,
+jt2,6d7,u,Аль Кадыр
+ijp,uia,m,Джамиг
+eil,mjl,m,
+ewy,r4s,m,Абузар
+jij,y2b,m,Сююмбике
+fyr,pdx,m,Билал||Bilal
+wno,ytb,m,
+ilx,ulp,m,
+96e,dn2,u,
+int,wg8,m,
+ieb,stx,m,Рамазан
+dwm,o7s,m,Утыз Имяни
+8o6,m9r,m,
+7c7,kya,m,
+6n9,128q,m,
+zv,q2q,u,
+i8j,vw6,m,Туфан
+u5w,ofi,m,Тан
+fsf,tj5,m,Чаллы Яр
+j8n,1le,m,Соборная мечеть «Джамиг»||Cathedral Mosque «Jamig»
+ia9,sta,m,Мисбах

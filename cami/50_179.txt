@@ -1,0 +1,73 @@
+z2w,hof,m,Panjerpara Jami Mosque
+y42,hl8,m,Purbo Sikarpur Jami Mosque
+xz7,hko,m,Paharipara Jami Mosque
+xdt,gyp,m,North Borober Jami Mosque
+x4e,gwd,m,Dokkhin Borober Jami Mosque
+x64,h0n,m,Chotang mosque
+x5x,h4g,m,North Borober Jami Mosque
+wy7,gra,m,Sharkarpara Jami Mosque Borober
+x10,gth,m,Borober Bazar Jami Mosque
+wd6,klw,m,Noya Char Fokirpara Mosque
+wql,kxg,u,Diyar Char Munshipara
+wlm,l0z,m,Deyar Char Mosque
+wsi,krc,m,Diyarar Char Secondary School Jami Mosque
+ws6,kl8,m,Diyar Char Munshipara Mosque
+wx6,klk,m,Diyar Munshipara Mosque
+x2p,kpo,u,
+vag,ky3,m,Noya Char Tinjop Para Jami Mosque
+v2m,lnt,m,Shylet Para Nobin Pur Mosque
+tqy,jme,m,Noyachar South Para Jami Mosque
+u6e,l4h,m,Kolkepara Jami Mosque Tinshad
+uf3,kad,m,Noyachar East Modonpara Jami Mosque
+u8v,jmk,m,Noyachar West Modonpara Jami Mosque
+uhv,jiy,m,South Shankarpur Jami Mosque
+uot,jok,m,Shankarpur Jami Mosque Semibuilding
+v1r,kjd,m,Azmirpara Mosque Building
+vc3,jy1,m,Noyachar Kacha Bazar Mosque
+v9n,keh,m,Islamia Fajil Madrasha and Mosque
+11u9,k8s,u,Paikantari Jame Mosjid ( পাইকান্টারী জামে মসজিদ )
+12bj,k6j,u,Taher Member Para Jame Mosjid ( তাহের মেম্বার পাড়া জামে মসজিদ )
+12e9,km0,u,Thiroshi para Jame Mosjid ( তেররশি পাড়া জামে মসজিদ )
+11jg,k7y,u,Kharuvaj Akkasia Hafezia Madrasha ( খারুভাজ আক্কাছিয়া হাফেজিয়া মাদ্রাসা )
+11jm,k9b,u,Kodalkati Bazar Jame Mosjid ( কোদালকাটি বাজার জামে মসজিদ )
+11an,mmp,u,Dakkhin Chor Sajai Hatimara Bazar Jame Mosjid ( দক্ষিণ চর সাজাই হাতিমারা বাজার জ
+1271,lge,u,Chor Sajai Deowani Para Jonab Deowanir Bari songlogno Jame Mosjid ( চর সাজাই দেও
+12g2,li1,u,Moddho Chor Sajai Jame Mosjid ( মধ্য চর সাজাই জামে মসজিদ )
+122t,kgw,u,Sajai Sarkar Para Jame Mosjid ( সাজাই সরকার পাড়া জামে মসজিদ )
+1249,liz,u,Sajai Purba Para Jame Mosjid ( সাজাই পূর্ব পাড়া জামে মসজিদ )
+1113,k8e,u,Sajai Sadar Para Jame Mosjid ( সাজাই সদর পাড়া জামে মসজিদ )
+urj,k35,m,Santimoy Mosque
+5ze,mpn,m,Upazila Jame Masjid
+5qr,mwy,u,Doriabad jame mosjid
+ybv,h5g,m,Sikarpur Ashrayan Jami Mosque
+1074,e3q,u,
+ynr,o59,u,
+xoi,lnz,m,Purba Karatipara tin shed mosque
+5fv,4fl,u,
+3zl,ub,u,
+psy,2nb,m,Khankah Sarif Jam-E-Masjid
+psx,2nb,m,Khakah Sharif Jam-E Masjid
+e3c,soj,u,
+dba,suc,u,Mosjid-e-Noor
+do5,smc,u,
+e0b,sks,u,
+ec8,si2,u,
+eb5,s79,u,Eid Gah
+pzl,3x6,m,N.H. school Mosque
+r2f,3m0,u,
+ssz,264,m,Pachjumma Mosque and Madrasha
+t9b,2wx,m,Bangla Bazar Mosque
+dlt,s9l,m,
+eps,sgl,m,Bakshigonj Upzilla Model Mosque
+e8q,src,u,
+ely,s3b,u,
+e50,sei,u,
+epv,sgl,m,Upazila Model Mosque
+e6z,sqd,u,Eidgah
+ect,snc,u,
+10yh,e2y,u,
+v2m,lnt,m,Shylet Para Nobin Pur Mosque
+12d9,r2u,m,Jhao Bari Jame Mosque
+5qs,mwz,m,doriabad jame mosque
+7p5,rxn,u,Gaibandha Central Eid Gah
+7i7,s69,m,

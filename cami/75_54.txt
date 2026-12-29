@@ -1,0 +1,79 @@
+10gi,trz,u,
+yrm,sjt,m,Akıncılar Camii
+qmp,j6s,m,
+yqo,s8t,m,Kılıçaslan Camii
+7x9,109t,m,
+rn4,k0m,m,
+z4o,sed,m,Ayasuluk Kale Camii
+q7x,k8h,m,Mitat Bey Cami
+q82,k8h,m,
+i0p,jcc,m,Cumhuriyet Mahallesi Camii
+l8z,p5x,m,
+r8p,kv6,m,
+yoc,sga,m,İshak Bey Camii
+yjm,shp,m,Kuba Camii
+abi,drr,m,
+ifg,qcg,m,Ağaçlı Camii
+yip,sfi,m,Aydınoğlu Camii
+hzn,mqa,m,
+gdf,he0,m,
+yt6,se0,s,Alpaslan Mescidi
+9fn,gev,m,
+rrr,jw8,m,Kaleiçi Camii
+yvw,s8c,m,İsa Bey Camii
+mlx,vyx,m,
+ylf,sbm,m,
+tno,tcg,m,
+klp,ksu,m,
+iea,v28,m,Cami
+jdi,vy1,m,
+jug,v21,m,
+y3j,ta4,m,Hacı Kaçanlar Camii
+jxj,vl1,m,Hacılar Cami
+khh,vqg,m,Fevzi Paşa Cami
+12dv,ejk,m,Mevlana Cami
+s5m,kj4,m,Mimar Osman Aran Cami
+jff,k3a,m,
+hy1,m2w,m,
+gk9,hlo,m,
+ynu,snz,m,
+mfv,lie,m,
+rll,knb,m,
+rmo,k0w,m,Hanım Cami
+s7i,qob,m,Cami
+jh3,v88,m,Koca Cami
+ix6,vdy,m,Cami
+lxe,zps,m,Cami
+lds,yy9,m,Cami
+j05,vtg,m,Yavuz Cami
+j27,wpq,m,Cami
+k90,u6p,m,Yenikent Camii
+k4l,rou,m,Cami
+h0m,tyg,m,Cami
+hkv,um1,m,Cami
+ijh,v0n,m,Hacı Mestan Yüncüoğu Cami
+94v,dp4,m,
+tkk,w52,m,Cami
+yrz,stt,m,
+10c2,12k6,m,
+4uc,ru1,m,Cami
+3h2,u5p,m,
+7rq,119a,m,Cami
+fce,s4l,m,Hacı Ayşe Güleç Cami
+xv,ldt,m,
+rxz,ka8,m,Türkmen Cami
+i1b,n6y,m,
+iiw,ufv,m,Savuca Camii
+218,lfr,m,İlyas Bey Camii||İlyas Bey Mosque
+w0f,rwp,m,
+rrq,jwg,m,
+ts0,tie,m,Cami
+yns,xqk,m,
+kdx,mb2,m,Saraydamları Camii
+y4h,xep,m,Şirince Mahallesi Camii
+k7v,wgs,m,
+hd8,k5f,m,
+jec,uxr,m,
+iec,uaj,m,
+isa,ux2,m,
+qid,jy7,m,

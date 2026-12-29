@@ -1,0 +1,10 @@
+12k4,mg3,m,Aqsa Masjid
+12f5,46l,m,Ayesha Masjid
+1271,3m9,m,Makkah Masjid
+11nh,5t5,m,Jamiya Masjid Hanagandi
+11hp,5jz,m,Madeena Masjid
+tsn,8g7,m,Makka Masjid
+tmq,8n5,m,Madeena Masjid
+pui,lng,m,Jamia Masjid
+i7x,dho,m,Noorani Masjid (noorani Mohalla) Yadawad
+cpq,skr,m,Jamiya Masjid

@@ -1,0 +1,5 @@
+vri,tvi,m,Mezquita d'Oliva
+fvh,1zo,m,Mezquita Al-Quds Alcoy
+318,s8g,u,Centro Islámico Abu Bakar Siddiq
+34z,sb7,u,Centro Islámico Arrahma
+10ff,oae,m,Mezquita De Gandia. Asociación Cultural Islámica de la Safor

@@ -1,0 +1,738 @@
+yjb,laz,m,فيلكا (القرية التراثية)
+xf1,kwb,m,فتوح سلمان الحمود الصباح
+yrp,lax,m,شعيب
+y9e,lbf,m,البناي
+bb0,5te,m,فهد راجح البوص
+7n0,9hr,m,عبدالله المنير السهلي
+dd9,61k,m,ضاحية جابر العلي
+c2z,57m,m,أبو نائله
+7z9,90c,m,الهادي
+7qx,8dd,m,الصباحية
+87o,7ta,m,طلق عقاب
+ml9,5re,m,نبيل خالد جعفر وزوجته د. أمل مبارك الحساوي
+mow,6hi,m,مساعد عبيد المجرن
+pe6,2mg,m,مبارك الكبير
+m90,3j4,m,قصر بيان
+qri,2rg,m,قصر الشعب
+ly9,6qw,m,الشيخة بدرية الأحمد الجابر الصباح
+e5y,856,m,هادي العميش
+gzk,5r6,m,مركز شباب القصور
+hie,7s5,u,
+pc1,5cj,u,
+pxx,7b5,m,Musalla Masjid
+2y7,b0a,u,
+yzb,lbw,u,
+i3l,70q,u,قطعة 4||Block 4
+n8j,cu,m,مريم أحمد حسين|مريم أحمد حسن|Maryam Ahmad Hasan Mosque
+osu,1ew,m,مسجد إبراهيم الناصر الهاجري||Ibrahim Al-Hajri Mosque
+xev,kwa,m,فتوح سلمان الحمود الصباح
+xd4,n7j,m,الشيخ عبدالله الخليفة الصباح
+yp8,lkh,m,الإمام الشافعي
+7mu,9hn,m,عبدالله المنير السهلي
+7sj,9d7,m,عقبة بن عامر
+8kv,97v,m,الإيمان الخيري
+rw1,i3,m,عمر بن الخطاب رضي الله عنه
+rrh,5,m,مسجد خزنة المرتجي|خزنة عيد محمد المرتجي
+rls,138,m,مسجد سلطان عبدالله البطي بوطيبان||Sultan Al-Buty Mosque
+r64,jp,m,شريفة صقر عبدالله الصقر
+qmw,98,m,الشيخ محمد أحمد الخلف
+oo6,68,m,نورة أحمد الغيث
+ofp,ex,m,الربيعان
+o67,4k,m,عثمان عبدالوهاب عبدالعزيز العثمان
+nwt,rx,m,جابر بن عبدالله الأنصاري
+nsl,7t,m,ناصر عبدالوهاب عبدالعزيز القطامي
+okj,tt,m,عبدالله المبارك الصباح
+p1t,lo,m,عبدالله راشد الزبر||Abdullah Rashed Al Zuber
+p1b,n,m,مسجد السيد أحمد السيد عبد الله الرفاعي|مسجد السيد أحمد السيد عبدالله الرفاعي|Al-Sayed Ahmad Al-Sayed Abdallah Al-Rifai Mosque
+ph6,i9,m,مسجد جمعية الاصلاح الاجتماعية||Al Islah Communtity Center mosque
+sjp,k6,m,مسجد سليمان حمد عبدالمحسن الخميس||Sulaiman Al-Khamees Mosque
+yzg,lby,m,آل طاهر
+b54,6sq,m,خلف سالم النويشري
+ait,7ji,m,مستشفى العدان
+an1,71m,m,فاطمة الصلال
+avt,7er,m,العباس بن مرداس
+aus,71l,m,عثمان بن أبي العاص
+at2,6rv,m,راشد محمد العاطفي
+b7l,76r,m,أبو خيثمة الأنصاري
+bk0,7af,m,جميل يوسف النصر الله
+bgo,6ws,m,الإمام الحاكم
+bel,6gr,m,محمد صقر الصقر
+bu0,6jl,m,موزة اللقطان
+bwh,6yr,m,صفوان بن بيضاء الفهري
+c3p,6v7,m,منيا جلال سعود السهلي
+9ql,99w,m,عبدالله بن جبير||Abdullah Bin Jubair
+9oc,9mt,m,الصحابة||Al Sahaba
+9y9,9mq,m,التابعي طاووس اليماني||The Tabi Tawus Al Yamani
+a6x,9du,m,أبو حليفة الكبير||Abu Halifa Al Khaber
+a88,9ue,m,إسماعيل عليه السلام||Ismael
+8m2,7eh,m,صلبي شليويح العتيبي
+8oi,8aq,m,سعود خالد هذال بن نعيس المطيري
+8t2,8ff,m,مرزوق المشعان
+8vg,8wo,m,منصور بن شليويح
+8o7,8wa,m,جابر المري
+8k0,8hc,m,العجران
+8fl,91f,m,محمد هادي البادي الهاجري
+87i,8jh,m,سلطان بن صبيح الزعبي
+7zn,8g5,m,سلطان غازي العتيبي
+7z7,90d,m,الهادي
+7qw,8dg,m,الصباحية
+7j0,8y7,m,دخيل فهد العتيبي
+7i0,8ew,m,فهيد منصور الجعيدي
+7f7,88j,m,الملا زايد
+7m5,7jr,m,مبارك البخيت
+7ll,7y4,m,علي بن حزام الميع
+85q,7hd,m,محمد دهلوس الكريباني
+89q,807,m,حبيب بن زيد الأنصاري
+8ea,7ke,m,الشيخ محمد بن صالح بن عثيمين
+8h3,82i,m,أم القرى
+8o9,7pv,m,نفلة الحضيري
+8r3,820,m,عباس الرشيدي
+8vk,7ur,m,الرحمن
+8xr,810,m,حمود الحربي
+8v7,7jq,m,خلف العتيبي
+99o,80x,m,متروك وقاف العنزي وحرمه
+96f,8mc,m,لافي خالد الدويخ
+agy,9x2,m,موضي عبدالله الغانم وزوجها أحمد عيد الرمضان||Mudi Abdullah Al Gahnim & her husband Ahmad Ramadan
+amd,a56,m,بر الوالدين||Ber Alwaldain
+a0q,9yw,m,مبارك سعد الجري||Mubarak Saad Al Jeri
+9r5,78x,m,كلثوم بن الحصين||Kalthoum Bin Al Husain
+a1j,7ho,m,محمد بن عبدالوهاب الفيروز||Muhammad Bin Abdulwahab Al Firuz
+a7s,7s6,m,خالد عيد الدويخ||Khalid Eid Al duwikh
+abv,7z8,m,عبدالله بن مسعود رضي الله عنه||Abdullah Bin Msuod
+ade,8hs,m,مسجد الهيئة الخيرية||Charitable Organization mosque
+ab9,8m3,m,محمد سعود زبن اللميع||Muhammad saud Zain Al Lmaeia
+9ge,7s6,m,مسجد مشعل مياح جزا المطيري||Mishaal Mayah Jazza Al-Mutairi Mosque
+9mg,7oi,m,كعب بن عمير الغفاري||Kab Bin Umair Al Gfhari
+9ug,7rj,m,فروة بن عمرو الأنصاري||Farwa Bin Amru Al Ansari
+9si,847,m,محمد عايض العيبان||Muhammad Aied Al Eiban
+a15,88f,m,أوس بن الصامت||Aus Bin Somit
+a1i,8ly,m,ابو حميد الساعدي||Abu hmaid Al Saadi
+9nf,8pm,m,تميم بن ورقاء||Tamim Bin Warqaa
+9i5,8j1,m,عبيد القعمري وهوى صحن||Obaid Al Qamari & Hawa Sahn
+9jd,89p,m,جندب بن عبدالله البجلي||Handab Bin Abdullah Al Bajali
+5sk,692,m,نافل مهدي عايض||Nafil Mehdi Ayed
+66o,649,m,سعد بن خيثمة||Messad Bin Khaithamah
+5ri,5sd,m,عبدالعزيز بن باز||Abdullaziz Bin Baz
+5yh,5p2,m,سعد بن زيد||Saad Bin Zaid
+6dd,5uq,m,مسجد الإمام الرضا||Imam Ali Al-Ridha Mosque
+6j1,5rj,m,ابي حاتم الرازي||Abi Hatim Al Razi
+6qp,5u7,m,الشميلان||Al Shmailan
+7gb,5e0,m,أبو بكر الصديق رضي الله عنه||Abu Baker
+88o,59c,m,سعد بن عبيد بن النعمان||Saad Bin Ubaid Al Nuaman
+7p2,4o4,m,طارق بن أشيم الأشجعي||Tariq Bin Ashiam Al Ashjaeai
+74h,4j2,m,عائشة||Aisha
+71u,4p9,m,ابو عبيده||Abo Obida
+6sl,4xt,m,عمر بن الخطاب رضي الله عنه||Omar Bin Khatab
+6n3,4o5,m,النعمان بن ثابت||Al Numan Bin Thabt
+643,4wg,m,عمر بن عبدالعزيز||Omar Bin Abdulaziz
+6cc,55p,m,رفاعة بن عبدالمنذر (أبو لبابة)||Rifaa Bin Abdullmonther
+66g,5ay,m,الاحمدي الكبير||Al Ahmadi Al Khaber
+7uu,955,m,بن ضمين
+751,9au,m,حمود العتيبي
+7dz,9xz,m,هملان سعد الهملان
+782,a9l,m,أحمد عبدالله العجيل
+7ju,a3h,m,الصحابة
+7j8,adf,m,سعود زبن الميع
+80h,a5z,m,الإمام ابن سيد الناس
+80a,994,m,أبو لبابة الأنصاري
+8a0,995,m,فهد المبخوت
+8nt,9bw,m,عبدالله فهيد العصفور ونهى مرزوق السبيعي
+8sz,9rm,m,عاهد محمد صالح الخطيب
+8k9,9rc,m,عمرو بن سعيد العاص
+94g,a8n,m,علي اسراهيد الجبري ووالديه
+9jz,92b,m,طلال خليفة الجري||Talal Khlifa Al Jeri
+2q1,9ak,m,أنس بن مالك||Anas Bin Malik
+gu,7gx,m,الشيخة لطيفة خالد المالك الصباح||Shikah Ltefa Khaled Mallek Al Sabah
+bb2,5td,m,فهد راجح البوص
+c0d,5cz,m,هلة جميعان الحربي
+c3o,5lj,m,عبدالله بن بشير
+c36,57r,m,أبو نائله
+cal,5nd,m,دحية الكلبي
+cj2,5e8,m,صفوان بن أميه
+cdj,52p,m,سالم مولى أبو حذيفه
+cgh,4v3,m,شرحبيل بن حسنه
+cf0,4p0,m,مسفر المرهان
+ctj,597,m,أبو زيد الأنصاري
+cr1,4q6,m,سالم بن عبدالله بن عمر
+d29,558,m,القعقاع بن عمرو التميمي
+cy2,4w4,m,مسجد ضاحية الظهر||Dhahar Suburb Mosque
+d81,4sh,m,مسجد حصة ذعار القحطاني||Hissa Al-Qahtani Mosque
+dco,509,m,المثنى بن حارثة
+aui,9on,m,حزام بن عوف رضي الله عنه||Hezam Bin Aouf
+b10,9dj,m,سحمي فهد ماجد الهاجري||Sehmi Fahad Majid Al Hajri
+ao6,96f,m,هدى محمد السعد المنيفي||Huda Al Saad
+arp,8xk,m,أنور جري فهد الجري||Anwer Jeri Fahad Al Jari
+b0v,92w,m,الحاج أحمد عبدالله حسن الكندري||Ahmad Abdullah Hassen Al Kandri
+bho,8xl,m,مريم عبدالعزيز الدخان||Mariam Abdullaziz Al dokhan
+dqs,76m,m,محمد عبدالله الرويح||Mohammed Abdullah Al-Ruwaih Mosque
+dxe,84d,m,عبدالله العثمان||Abdullah Al-Othman
+dwg,8e2,m,بدرية سعد المغيصيب||Badria Saad Al Moqasib
+dop,8jc,m,سيف فرحان النامي||Saif Farhan Al Nami
+daz,8f8,m,وضيحة هليل غوينم||Wadhia Helil Guanm
+d4v,8gn,m,مريم الكندري||Marian Al Kandri
+d84,841,m,حمد الرشود العازمي||Hamad Al Rshoud Al Azmi
+cja,67k,m,عيد طلق عقاب
+c9j,60r,m,نوير راشد شبيب الميع
+ct5,728,m,نعيمة الدبوس
+c7z,75c,m,عبدالله بن جفين العجمي
+d5n,5xv,m,خالد عبدالله المحري
+d6n,5oz,m,سعد عمار شايع الهاجري
+di8,5hs,m,شده سالم ركدان العازمي
+du1,6in,m,مبارك راعي الفحما
+e5d,8ro,m,سعد مناور الهدبة||Saad Munawer Al Hedba
+dx0,8wl,m,ناصر عبدالعزيز الرميح||Naser Abdullaziz Al Rumah
+dpv,8xm,m,عبدالله المنير السهلي||Abdullah Al Munir Al Sahali
+djn,93h,m,صقر محمد الصقر||Saqer Muhammad Al Saqer
+dcu,9ah,m,الحمدان||Al Hamdan
+d8x,9iv,m,الردهان||Al Radhan
+cki,9d8,m,بداح محمد البداح وفاطمة مبارك الشريان||Badah Muhammad Al-Baddah and Fatima Mubarak Al-Sharyan
+cyo,8t7,m,خلف راشد الحربي||Khalaf Rashed Al Harbi
+d0p,91k,m,عبدالله محمد صياح||Abdullah Muhammad Sabah
+d9e,8ut,m,جمعان العتيبي||Jumaan Al Otaibi
+arv,8pp,m,نوير البويعي||Noir Al-Bouie
+ao6,8jj,m,عبدالله الخليفة||Abdullah Al Khalifa
+ai3,8d6,m,بلال بن رباح||Bilal Bin Rabah
+ak5,82w,m,عامر بن فهيرة||Amer bin Fahira
+auh,8eb,m,عبدالله سعد الحضيري||Abdullah Saad Al Hudaire
+b2k,8ni,m,هايف عبدالله الحويله||Haif Abdullah Al-Huwaila
+ay5,823,m,سعد بن الربيع الأنصاري||Saad bin Al-Rabee Al-Ansari
+ayq,7u0,m,نشميه لفى المطيري||Nashmiya Lafa Al-Mutairi
+b6t,7v1,m,ضاحية الرقة||Dahiat Al Reqqa
+bbw,84u,m,الحباب بن المنذر||Al Habab Bin Al Munthir
+bgj,8en,m,عامر بن ربيعة||Amer bin Rabia
+bon,8c3,m,فلاح مفلح العازمي||Mfleh Falah Al Azme
+bmj,83m,m,أبو بكر الصديق رضي الله عنه||Abu Baker Al Sediq
+bjm,7r5,m,حصة عبدالكريم محمد الصقر||Hessa Abdulkarim Mohammed Al-Saqer
+bn5,7kp,m,نوير محمد العواد||Noir Mohammed Al-Awwad
+bpv,7s7,m,عمير بن أبي وقاص||Omair bin Abi Waqqas
+bxx,843,m,عياش بن أبي ربيعة||Ayyash bin Abi Rabia
+c3a,8f9,m,فهيد حمد الهاشمي وزوجته منيرة مبارك العاوي||Fuhaid Hamad Al-Hashemi and his wife Munira Mubarak Al-Awi
+ca3,89i,m,فرحان النبهان||Farhan Al-Nabhan
+c9m,7wb,m,الشهداء||Al Shuhada
+c3t,7rf,m,أسيد بن حضير رضي الله عنه||Usaid bin Khudair
+bzo,7cm,m,عثمان بن عفان||Othman Bin Afan
+c7f,7gm,m,حضرم حسن العنقودي||Hadram Hassan Al-Anqoudi
+62g,afh,m,راشد حمد الزوير||Rashed Hamad Al Zuwair
+6eb,adg,m,السيد مطلق الخزام||Al Said Mutlaq Al Khazan
+6uj,a9b,m,مشاري الروضان||Mushari Al Rudan
+5wp,a4p,m,بدرية غانم الدبوس||Badriah Ganim Al Dabbus
+61z,a51,m,مزيد هلال العتيبي ق7||Meziad Halal Al Otebi B 7
+68t,a03,m,أحمد العبدالله العجيل||Ahmad Al Abdullah Al Ajiel
+6cd,9rb,m,مزيد هلال العتيبي ق8||Mezid Halal Al Otebi B 8
+6r2,9sr,m,موضي حميد محمد العتيبي||Moudi Hamid Mohammed Al-Otaibi
+6u1,9og,m,الإمام النسائي||Al Imam Al Nesaeai
+6t2,9cw,m,منيرة الهاجري||Muniera Al Hajri
+6s7,95j,m,ربعي بن عامر||Rubaei Bin Omar
+6o3,9jd,m,العصفور||Al Asfur
+6lq,991,m,عبدالله الجاسم الدبوس||Abdullah Al Jasim Al Dabbus
+6i3,92c,m,صقر حمود الصقر||Saqer Hamod Al Saqer
+6as,9a6,m,أبو موسى الأشعري||Abu Mosa Al Ashaari
+66r,9gm,m,عبدالله بن سلام||Abdullah Bin Salam
+645,950,m,خالد سالم المسعود وزوجته باسمة أحمد المسعود||Khaled Salem Al-Masoud and his wife, in name Ahmed Al-Masoud
+61r,8x0,m,خباب بن الأرت||Khabab bin Al Art
+5ta,8rl,m,طارق بن زياد||Tariq Bin Ziad
+5wc,9ed,m,أبو ذر الغفاري||Abu Dhar Al-Ghafari
+5yg,9nd,m,سالم العلي||Salem Al Ali
+5k6,9oh,m,سالم الكريدي الدوسري||Salem Al Kradi Al dosri
+5ld,95t,m,الزبرقان بن بدر||Al-Zabrqan bin Badr
+5qt,9j0,m,الهبدان||Al Habdan
+fup,5h4,m,معتق مقذل العازمي
+fds,6yq,m,عبدالله نواهي محمد العتيبي
+fk8,6pa,m,مجلس الوزراء
+e76,58t,m,علي ماطر مطيران
+e5g,5vy,m,أم المؤمنين عائشة بنت أبي بكر الصديق رضي الله عنهما
+ew0,70s,m,عبدالمحسن راشد المنيع
+ecr,7oh,m,جامع القدس
+ill,5p5,m,فخر الدين الرازي
+i43,5oh,m,الحارث بن مالك
+i3v,531,m,محمد بن علي بن أبي طالب (ابن الحنفية)
+hmx,4vz,m,سليمان أحمد الفهد وزوجته سبيكة سعود الفهد
+hcb,4vr,m,عامر بن البكير
+hcq,4hf,m,جمال الدين الأسنوي
+hr4,4f8,m,الإمام الشاطبي
+ibk,5aw,m,السيدة كوثر حميم إبراهيم الحميم
+ihi,50m,m,خنيس بن حذافة
+htv,4so,m,الشيخة موزة صباح الجابر الصباح
+ho5,64n,m,عمرو بن دينار
+hz6,64u,m,الحافظ ضياء الدين المقدسي
+i79,6ap,m,عبدالملك بن عبدالله بن يوسف (إمام الحرمين الجويني)
+inf,67c,m,سيف الدين قطز
+dhw,499,m,الإحسان (مقبرة صبحان)
+fii,3pk,m,الصحابي الجليل عبدالجبار بن الحرث
+en5,8li,m,حمد الصالح البراهيم
+ek6,8wp,m,هيا العبداللطيف الإبراهيم
+f8o,8pd,m,عبدالعزيز عبدالله السند
+ft4,8e7,m,منيرة يوسف النصر الله
+hp5,6iu,m,سيد حسن الزلزلة
+jn9,1ne,m,نادي الصيد والفروسية
+g4n,56c,m,عبدالعزيز محمد الشيحه
+gbf,5fk,m,أحمد العجيل
+g9z,6bc,m,الشيخة صبيحة العبدالله الأحمد الصباح
+g70,5ze,m,سلمى سعران الدماك
+emb,89m,m,منصور البذال
+euz,7tb,m,عبدالله خلف الساير الحربي
+fpo,7v8,m,أحمد المنصور
+fo5,7gi,m,عبدالله وعبدالرزاق علي المزيني
+e9n,8i8,m,الشيخ خليفة صباح الصباح
+gc7,735,m,فالح ناصر السبيعي
+gts,7mz,m,فهد عبدالعزيز المسعود
+gze,6yi,m,زياد العوضي
+hj0,74q,m,عيسى يوسف العثمان
+hhe,6ny,m,مروي ملفي الهدية
+ily,3x1,m,سليمان خلف مال الله|مروي ملفي الهدية
+ipn,46p,m,ثمامة بن أثال الحنفي
+ima,4gx,m,سعود فهد سالم العجمي
+iwb,4cw,m,زهره محمد بهجت زوجة يوسف محمد النصر الله
+ixk,3xs,m,تميم بن أوس الداري
+juh,3qt,m,حمد سالم جبر الهاجري
+jib,403,m,إبراهيم علي السبتي
+jrx,442,m,موزة يوسف النصر الله
+jy7,4hk,m,أبو بصير
+k5z,4qt,m,ثابت بن الضحاك
+j76,4bd,m,الإمام الترمذي
+jgr,4d2,m,أحمد ماجد الغانم
+j1m,4ke,m,مستورة زوجة سالم الدواي
+j9p,4md,m,الربيع
+ji6,4ob,m,الطفيل بن عمرو الدوسي
+iw2,50q,m,راشد رجا الخياط
+is0,58d,m,فضيلة عبدالوهاب السابج
+iyq,5bv,m,أمينة وشريفة محمد كلندر
+jbh,51h,m,وكيع بن الجراح
+jmx,58n,m,سفينة مولى رسول الله
+k12,57q,m,الهدهود والعوضي
+k66,5le,m,حسن أحمد إبراهيم
+jnr,5rb,m,معبد الخزاعي
+jhm,668,m,يوسف العبدالله وزوجته مريم الغنيمان
+jdu,6hz,m,فرح مشعل المرزوق
+k1g,677,m,أبو الفضل العباس بن علي بن أبي طالب
+k4u,3sf,m,عبدالله سليمان الكحلاوي
+j0d,5kq,m,رافع بن خديج الأنصاري
+ite,5rq,m,يعقوب يوسف إسماعيل
+j2e,5wr,m,سهل بن بيضاء
+izb,64u,m,منيرة عبدالعزيز الميلم
+j7s,619,m,أحمد الصباح السلمان الصباح
+i20,7p3,m,أحمد محمد الغانم
+hl6,h0,m,محمود شكري الألوسي
+o39,2rw,m,الصحابي الجليل حارثة بن النعمان
+ofe,3ba,m,مسجد البلوش
+gxi,5so,m,مركز شباب القصور
+ou0,1ug,m,مسجد وليد عيسى الشعيب||Walid Isa Al-Sh'aib Mosque
+p05,1kt,m,ناصر إبراهيم الناصر الهاجري
+ny5,1rm,m,هيا الحبيب
+ofd,4po,m,مسجد صهيب الرومي
+lgk,fr,m,مسجد صالح عبد الرحمن محمد العبدلي||Salih Al-Abdily Mosque
+l50,sl,m,الحاج عبدالله أحمد الجسمي
+lke,rb,m,الإمام الباقر
+kpm,4w,m,صقر ثنيان الغانم
+lsm,4x,m,الشايع
+p8q,70f,m,ديوانية الصيادين
+q54,6rl,m,أبو سفيان بن الحارث
+q9u,6ru,m,مسجد نادي السالمية||Salmiya SC Mosuqe
+qfj,7ib,m,مريم مبارك الحويله
+pls,6td,m,حصة عبدالعزيز عبدالرحمن بن سلوم ووالديها
+pd3,6r3,m,عيده سالم الجروان
+p6f,6pm,m,دلال عبدالله الجاسم
+psv,5vb,m,حزام خلف الأذينة
+q2f,5do,m,بدرية ناصر الجيعان
+qyk,1ci,m,أنور السيد أحمد السيد عبدالله الرفاعي
+p83,4eo,m,مجلس الوزراء - شارع عمان
+p0d,4se,m,مسجد هيا عبدالله الإبراهيم||Haya Abdallah Al-Ibrahim Mosque
+pc5,4qv,m,مجلس الوزراء
+p8b,4wm,m,مسجد الحاجة غنيمة عبدالعزيز المزيني||Ghanima Al-Muzainin Mosque
+pi6,4vx,m,محمد عبدالله الوهيب
+pbz,5cg,m,يزيد بن الحارث
+r5g,1ob,m,الملا عبدالقادر محمد السرحان
+rco,216,m,أحمد راشد الخياط
+qy6,2e4,m,يحيى محمد الأيوب
+qrh,2rb,m,قصر الشعب
+pe5,3kw,m,اليوسفين
+orj,3zj,m,حمزة بن عبد المطلب
+oso,4du,m,المهنا
+p2q,4d1,m,فهد ولولوة عيسى العثمان
+pc2,4d7,m,شعبان (جعفري)
+pqk,6o1,m,نورة سعد العبيد
+pue,6e6,m,حمود عيد الرومي
+q91,4lk,m,المقهى الشعبي
+pt7,3rn,m,عبدالله البحر
+q3o,3eu,m,الإرشاد الديني
+q4m,357,m,مسجد عروة بن الزبير||Urwa ibn Al-Zubayr Mosque
+pyi,38h,m,الإمام الحسين
+pu4,37n,m,الصحابة الكرام رضي الله عنهم
+prh,3af,m,القلاف
+phk,37b,m,الشيخ صالح الإبراهيم
+mst,zd,m,مسجد نورة عبدالعزيز الأحمد التويجري||Nura Al-Tuwaijri Mosque
+mw5,1aa,m,الجراح
+mg3,1q8,m,الشيخ سالم علي مالك الصباح
+mvq,1pu,m,سليمان السيد علي الرفاعي
+n82,1kk,m,الشيخة بيبي السالم المبارك الصباح
+msy,fm,m,منيف عبدالعزيز الخضيري
+mqk,q4,m,عبدالعزيز عبدالمحسن الراشد
+mjy,fp,m,منيرة خالد زيد الخالد
+n5e,138,m,خضير عبدالله الشهاب
+nd8,w8,m,الشيخة دلال مبارك مالك الصباح
+mog,2m,m,حصة زيد السبيعي
+kwo,25f,m,سليمان أحمد الستلان
+l5d,2gt,m,عبدالله محمد العلي
+kra,1y8,m,مسجد فاطمة محمد العبدالله||Fatma Al-Abdallah Mosque
+kvo,2q1,m,سلطان بن عريج المطيري
+l3t,1y7,m,فاطمة محمد إبراهيم الجسار
+kls,26m,m,سبيكة عبدالعزيز الدخان
+kpc,2h9,m,منصور يوسف علي الخليفي
+moe,6mv,m,دار سلوى
+mtq,4az,m,المنذر بن عمرو
+n2n,4ny,m,أبو سنان الأسدي
+mzy,3bq,m,حمده مطلق العازمي
+mcv,4tl,m,لولوة يوسف الزبن
+mwq,3qn,m,محمد أحمد الفضالة
+ne3,3aq,m,عبدالله علي التركي
+men,4h2,m,فضالة بن عبيد
+mpu,4y3,m,كعب بن عجرة
+mbz,4a0,m,عبدالله بن عمرو بن حرام
+ldt,2zy,m,مبارك عبدالله الجابر الصباح
+lnz,3u5,m,وضحة عبدالرحمن البحر
+lhb,3za,m,فوزية محمد حمد الوقيان
+l9k,3mm,m,عبدالله أحمد عبدالله الفرحان
+l06,3xq,m,عبد الوهاب الوزان
+lrd,298,m,فيصل سعود الزبن
+lo4,1tx,m,مسجد بدرية عمر الدرباس||Badriya Al-Dirbas Mosque
+m03,jf,m,منيرة البدر
+kwk,44p,m,سعد مبارك الجري
+kl5,3uh,m,أرض المعارض
+m4x,612,m,فاطمة الجميعان العازمي
+n1r,65i,m,عجنان قبلان بن داحي العازمي
+niv,583,m,ناصر سعد المصيليت
+nln,5j9,m,راشد الخياط
+nn6,5xn,m,زيد سعود البسيس
+nnu,6cj,m,مروي ملفي الهدية وزوجته منيرة حمود العبهول
+m9j,4ty,m,حمده فهد النجدي العازمي
+lz1,5dp,m,الصحابي الجليل عتبة بن غزوان رضي الله عنه
+kze,4ni,m,ناصر عبدالمحسن العبدالعالي وفاطمة أحمد الدعيج
+lq1,4nq,m,سبيكة فهد الزبن
+lnt,4aq,m,دلال باقر عبدالله
+lwc,492,m,محمود عيسى العصفور
+q4l,ai,m,الحاج محمد بن علي الدخان
+qjt,xr,m,العثمان
+q7j,1wn,m,علي إبراهيم القاضي
+q3m,22y,m,القطان
+q9e,2ax,m,مسجد خالد سالم الخشتي||Khalid Al-Khashti Mosque
+po7,2dv,m,عبدالعزيز سليمان العويد
+puu,2k0,m,المسلم
+ps1,2rn,m,مسجد سهو علي حمود السهو||Sahu Al-Sahu Mosque
+ppe,23o,m,عبدالحميد عبدالعزيز الصانع
+pid,1ro,m,محمد إبراهيم الشايجي
+ptb,1s2,m,الحاج إبراهيم حسين بوعركي
+q2e,1o4,m,مسجد البالول||Al-Balool Mosque
+qam,1d5,m,عبدالله ومهنا عبدالرحمن المهنا
+q6y,130,m,حصة عبدالله اللهيب
+q6w,u3,m,شيمه المطيري
+pyc,un,m,مسجد الزاحم||Al-Zahim Mosque
+ps1,rm,m,يوسف صالح الصقعبي
+puz,131,m,عبدالله راشد الزير
+pkt,vg,m,حمد بن صالح الرومي
+p9r,tx,m,فاطمة غلوم محمد الكردي
+p2z,120,m,النجاة
+p8e,15t,m,الغانم
+92s,7qd,m,عمرو بن العاص
+n0a,ds,u,
+d9k,8ui,m,جمعان العتيبي||Jumaan Al Otaibi
+toq,8w,m,مسجد تهاني خليفة الجري||Tahani Khalifa Al-Jari Mosque
+79d,4c9,u,
+6ub,8kd,u,
+lzw,320,u,
+p8d,5gt,m,فاطمة حمود المقهوي||Masjid
+pab,62q,m,مسجد خالد يوسف المرزوق||Khalid Yousef Al-Marzoug Mosque
+qw6,78k,m,الشيخ ناصر الصباح
+qnz,6zh,m,أبو سفيان بن حرب||Abi Sufyan Bin Harb Mosque
+of5,3lq,m,محمد عبدالله طالب الكندري||Abdallah Al-Kandari Mosque
+opq,2rb,m,مسجد أحمد علي المواش||Ahmad Ali Al-Mawwash Mosque
+ot4,393,m,مسجد عبد الله صقر القطان|مسجد صقر القطان
+xv1,l7w,m,أبو الدرداء
+93p,9ze,m,العترة الطاهرة (جعفري)
+4yi,3rk,m,
+yrn,lb0,m,شعيب
+mhw,10u,m,بدرية إبراهيم ناصر الهاجري
+6eb,adg,m,Al.Khazam Mosque|مسجد الخزام
+60r,auo,m,فهد سند عبدالهادي العجمي||Fahad Sanad Abdullhadi Al Ajmi
+8aw,9ld,u,
+7ni,9tz,m,عبيد زبن الميع
+8ak,9lc,m,غزيل سعد الهملان والدة مبارك وسلمان الدبوس
+8uf,a72,m,خليفة طلال الجري
+8rm,adj,m,براك فايز النخيش العتيبي
+p6e,65r,m,مسجد الإمام زين العابدين||Imam Zayn Al-Aabideen Mosque
+55,aj4,m,عبدالله حسين المبخوت||Abdullah Hussain Al Mabkot
+buh,8xm,u,
+6xs,3ti,m,بلال بن رباح رضي الله عنه||Bilal Bin Rabah
+69m,aod,m,نايف حمد الدبوس||Nayif Hamad Al Dabous
+61k,971,m,سعد الجدعان الهاجري||Saad Al Jadan Al Hajri
+6o2,a18,m,احمد بدر الحوطي||Ahmad Bader Al Houti
+b6r,9kf,u,خليفة العبد الله الصباح||Khalifa AlAbdullah AlSabah
+egm,78g,m,الإمام ابن المنذر||Abi Al-Monther Mosque
+fkb,5wk,m,طلحة بن عتبة الأنصاري
+i1i,4xj,m,سيد هاشم بهبهاني
+hpr,tq,m,فارس فريح الوقيان||Faris F. Alwagayan Mosque
+l8u,6mx,m,الحاج فلاح سعيد الجويسري||Falah Saad Al Juwaisari
+mp0,6hf,m,مساعد عبيد المجرن||Musaad Al-Mejrin
+lyf,6r4,m,الشيخة بدرية الأحمد الجابر الصباح
+qbj,5vf,m,عبدالله عبدالمحسن الفارس
+qhw,7bl,m,عبدالله راشد الزير||Abdulla Rashid Al Zair
+6y7,61r,u,
+7y8,9ws,m,إبراهيم هبدان عبدالرحمن الهبدان||Masjid Habdaan
+84g,8qx,m,عبيد فالح حزام اللميع ق1||Ubaid Faleh Al Mai
+chp,886,m,بلال بن رباح||Bilal Bin Rabah
+m23,242,m,مسجد الأنصار||Al-Ansar Mosque
+8x8,77w,m,خالد بن الوليد
+jub,6ek,m,صالح أحمد محمد الكندري
+cic,8vj,m,عبدالله المترك||Abdullah Al Matric
+7bj,8x0,m,عبدالله مطلق العتيبي وحرمه||Hamdan Ibraheem Gazi
+q37,5n0,m,نجيبه علي عبدالوهاب المطوع
+c88,98d,m,عبد الله حبيب الحمادي||Abdullah Habib Al Hamadi
+f26,3x9,m,الصحابي الجليل ربيعة بن كعب الأسلمي
+ott,5rm,m,إبراهيم مهنا عبدالرحمن المهنا||Uqba Bin Nafi' Mosque
+oaa,4zk,m,مسجد محمد عبدالله السعد المنيفي||Muhammad Al-Mulaifi Mosque
+ofc,5b5,m,مسحد مقامس||Maqamis Mosque
+ofn,5xw,m,مسجد الشيخ سعد عبدالله علي العصفور||Sa'ad Abdullah Al-Asfoor Mosque
+omz,52i,m,عمرو بن الجموح
+orl,5dz,m,مسجد سلمان الفارسي||Salmaan AlFarese Mosque
+o5q,5kj,m,أبو دجانه سماك الأنصاري
+o28,5yu,m,عبدالله بن عمرو بن العاص||Abdullah ibn Amr ibn Al-Aas Mosque
+o35,6ej,m,الإمام مسلم
+o18,557,m,أبو سعيد الخدري
+ns2,4qs,m,أسعد بن زرارة الأنصاري
+o75,4gs,m,النعمان بن المقرن||Al-Nu'maan ibn Muqrin Hussainiya
+oqn,6jx,m,مسجد قتيبة بن مسلم||Qutayba Bin Muslim Mosque
+osx,1ez,m,مسجد إبراهيم ناصر الهاجري||Ibraheem Nasir Al-Hajri Mosque
+os5,663,m,مسجد بن سلامة||Bin Salaama Mosque
+smv,hx,m,عباس ميرزا حسين (جعفري)
+bhx,9mo,m,الرحمن||AlRhman
+7a4,9n0,m,عبدالله العجيل||Abu Lebabh Al Ansari Mosque
+ohu,28r,m,الحاج السيد عبدالرحمن السيد يوسف الرفاعي|مسجد سيد عبد الرحمن الرفاعي|Sayyid Abdulrahmaan Al-Ri'fa'i Mosque
+oda,1nu,m,مسجد ثنيان الغانم||Thnayyan Al-Ghanim Mosque
+owx,241,m,مسجد موضي عبد اللطيف العثمان||Moodhi Abdullateef al-Uthmaan Mosque
+6gj,67i,m,عبدالله بن عباس||Abdullah Bin Abass
+qeh,3l2,m,المزيني
+py5,3yv,m,سليمان اللهيب
+qj2,5ol,m,سيد هاشم سيد عبد الله الرفاعي
+q6x,557,m,الأذينة
+kvx,6td,m,حبيبه عبداللطيف البناي
+lvo,6ds,m,فاطمة زوجة عبدالله الماص السلطان
+m95,6ik,m,محمد أحمد الجاسم
+mou,65m,m,مرزوقة مساعد حمود الحماد
+mvj,5vm,m,محمد كميخ العازمي||Kumaikh Al-Azmi Mosque
+ml8,5re,m,نبيل خالد جعفر وزوجته د. أمل مبارك الحساوي
+o3w,6qv,m,عبدالمحسن الناصر الخرافي ونورة أحمد الخرافي||Abdulmuhsin Al-Khurafi Mosque
+q3n,5y4,u,
+qfg,6v2,m,مسجد عبد الله علي رضا||Abdallah Ali Ridha Mosque
+pkx,56n,m,الشراح الصيهد||Al-Sharah Mosque
+pq0,733,m,الشيخ أحمد الخميس الخلف
+pog,6a6,m,محمد بن مدعج المدعج
+qi8,6ag,m,فهد السالم الصباح
+pxd,539,m,مسجد عبد الله خلف الشراح|عبدالله خلف الشراح|Abdallah Al-Sharrah Mosque
+pzn,671,m,مسجد علي ثنيان الأذينه|علي ثنيان الأذينه|Ali Thanayyan Al-Athina Mosque
+pue,4e7,m,الحاج عبدالوهاب محمد صالح التركيت||Masjid
+pay,3q1,m,إبراهيم محمد النصر الله وزوجته
+pll,4gw,m,يوسف عبدالعزيز الزبن||Masjid Al-Zibn
+p5v,2c4,m,د. هشام العبيدان
+o4c,d6,m,محمد عبدالرحمن البحر
+per,39,m,محمد عبدالمحسن الدعيج||Mohammad Abdulmohsen Al Duaij
+cyr,9lw,u,
+6zk,84f,m,طفلة حمود فهاد الزعبي
+sff,z,m,جامع الإمام علي النقي||Al-Naqi Mosque
+kw0,1ag,m,مسجد الشيخ جابر العلي السالم الصباح||Sheikh Jaber Al-Ali Al-Salim Al-Subah Mosque
+rj6,1m0,m,عمار بن ياسر||Amar Mosque
+qlr,1a1,m,الشيخة سبيكة دعيج السلمان الصباح
+q0k,9d,m,الشيخ خليفة العبدالله الخليفة الصباح
+q0r,j1,m,فهد سليمان الطخيم وإخوانه
+p7w,1hz,m,عبدالله فريح الفدا
+pe8,16y,m,حامد النصر الله
+qgi,le,m,جامع عبدالعزيز العلي الوزان||Abdulaziz Al-Wazzan Mosque
+q5o,2cq,m,مسجد عبد العزيز إبراهيم الغضفان||Abdilaziz Al-Ghadhfan Mosque
+ptf,2gn,m,عثمان بن عفان
+pp8,1d0,m,الحاج حمد ناصر البراك
+neu,698,m,أبي بن كعب
+qwb,c3,m,مسجد محمد سليمان الجراح||Muhammad Slaiman Al-Jarrah Mosque
+mit,49n,m,الشيخة مريم الجابر الصباح
+njz,3ke,m,الحاجة فاطمة فارس الوقيان||Fatimah Faris Al-Waqian Mosque
+no7,413,m,شريفة غانم الوقيان||Sharifa Mosque
+n6n,4b5,m,مسجد فهد يوسف عبدالعزيز الزبن|فهد يوسف عبدالعزيز الزبن|Yousef Al-Zibin Mosque
+lg0,5f6,m,الحاج عبدالرحمن بشر عثمان البشر
+dz5,6j7,m,عبدالعزيز أحمد عبدالعزيز الموسى السيف
+rv4,y2,m,مسجد البحارنة||Baharna Mosque
+rtd,182,m,عمر بن الخطاب رضي الله عنه
+rae,ue,m,مسجد الإمام مالك||Imam Malik Mosque
+qqr,281,m,الإمام أبي حنيفة||Al-Emam Abu Hunayfa Mosque
+p14,4kk,m,صالح ناصر الخنة
+pa9,4as,m,لطيفة النمش
+mfj,3wz,m,عبدالله يوسف شبكوه
+m6u,3px,m,عبدالعزيز البدر المطوع
+m4v,4bd,m,مسجد الإمام الحسن||Al-Imam Al-Hasan Mosque
+go6,5wu,m,ماضي العجمي
+8b6,885,m,الشيخ دعيج السلمان الصباح||Al-Subahiya
+7xa,84y,m,حمد حميد ملوح ووالديه
+6mc,aov,m,أحمد عبدالله المبارك||Ahmad Abdulla Al Mubarak
+84m,9ld,m,نوير مبارك الميع
+9bs,8ox,m,صالح لهيمس المري وحرمه||Saleh Lahmes Al Mari & his wife
+d6q,94j,m,محمد مهلهل الياسين||Muhammad Mohalhl Al Yasin
+i3i,636,m,الحسين بن علي بن أبي طالب
+gyr,78w,m,عبدالمحسن براك الزبن وجدته لؤلؤة جاسم الجبر
+jwf,5t1,m,عمر بن عمير رضي الله عنه
+jbv,5k5,m,طيبة يوسف النصر الله
+o4y,17v,m,مريم خليفة شاهين الغانم||Maryam Al-Shahen Mosque
+neo,55v,m,عبد الصمد معرفي||Abdulsamad Abdullah Marafi Mosque
+mb2,5av,m,منصور عبدالعزيز المسعود||Mansour Mosque
+lt3,5kk,m,عبدالله الفهد المشعان||Abdullah Mosque
+lza,523,m,عبدالله المشاري الروضان||Abdullah Mosque
+fnj,70l,m,حماد بن أبي زيد||Hammad Mosque
+fxn,6tg,m,محمد فلاح الدلك||Mohammed Mosque
+fyb,6ev,m,عقبة بن وهب||Oqba Bin wahab Mosque
+fv7,5qw,m,نور الدين زنكي||Noor Mosque
+frj,568,m,صفوان بن اليمان||Safwan Mosque
+fgh,530,m,رفاعة بن الحارث||Rafaa Mosque
+fb4,5tj,m,القاضي الباقلاني||Al Qadi Al Baqlani Mosque
+f76,5ie,m,أبو إسحاق الإسفراييني||Abi Eshaq Al-Asfrayni Mosque
+f4g,53j,m,سهل بن حنيف||Sahal Mosque
+fp9,6e1,m,الحافظ ابن شهاب الزهري||Al-Hafed Bin Shehab Al-Zehri
+fga,6dl,m,محمد بن كعب القرظي||Mohammed Mosque
+n63,5xr,m,موزة المجبل وأولادها محمد وعامر عيد الحشان||Mohammed Mosque
+n5a,5f2,m,مسجد مسلم حمود العميرة||Msallam al-Omaira Mosque
+doi,6ro,m,ذو الشمالين||Dalal Thu Al-Shamalen Mosque
+c8y,6dc,m,جرير الطبري
+clx,6k5,m,فاطمة ثنيان ثنيان الغانم||Fatimah Mosque
+cin,61f,m,الإمام محمد بن إسماعيل البخاري||Al-Emam Mosque
+cce,6a0,m,مهجع مولى عمر||Mahjaa Mosque
+cvd,5z7,m,يزيد بن الحارث||Yazeed Mosque
+cq6,66h,m,أبو الحسن الأشعري||Abo Mosque
+dn3,68e,m,أحمد بن عبدالله العجيل||Ahmed Mosque
+dly,5zp,m,فهد مبارك الجري||Fahad Mosque
+dhq,5rr,m,عبدالرحمن بن الصلت||Abdulrhman Mosque
+f5p,6cg,m,بريدة بن الحصيب||Buraidah Mosque
+f66,6p5,m,خزيمة بن أوس بن زيد بن آصرم||Khuzaymah ibn Aws Mosque
+euf,6h3,m,عبدالرحمن بن جوشن الغطفاني||Abdulrhman Mosque
+enj,6pg,m,محمد بن سعد بن منيع الزهري||Mohammed Mosque
+ei2,6c9,m,هشام بن عامر بن أمية بن زيد||Hisham Bin Aamer Bin Omaya Bin Zayed Mosque
+e7l,6oo,m,رافع بن عمرو الغفاري||Rafie Bin Amro Al-Gafari Mosque
+e3l,6gn,m,عمرو بن أخطب الأنصاري||Amro Bin Akhtab Al-Ansari Mosque
+eyp,63j,m,حارث بن النعمان||Mareath Mosque
+ewk,5s1,m,رافع بن الحارث||Rafie Mosque
+eoh,5qz,m,سنان بن أبي سنان||Senan Mosque
+edz,61t,m,الدكتور عبدالله محمد العتيبي||Dr. Abdullah Mohammed Al-Otaibi Mosque
+eez,5pf,m,كعب بن زهير||Kaab Bin Zuhair Mosque
+eom,56y,m,أبي سيف القين||Abi Sayf Al-Qain Mosque
+egl,5be,m,نعيم بن مسعود||Naeem Mosque
+dzy,5lw,m,محمد حماد الحماد||Mohammed Hamad Al-Hamad Mosque
+e0v,60v,m,ناشي مرضي العازمي||Al-Haj
+e3o,7az,m,كمال الدين بن الهمام||Kamal Al-Din Bin Al-Hamam Mosque
+ece,732,m,جمال الدين بن هشام||Jamal Mosque
+ekk,7gp,m,سعد الدين التفتازاني||Saad Mosque
+ev9,7dd,m,محمد بن إسحاق||Mohammed Mosque
+cmo,6vp,m,عبدالله زيد هلال العتيبي||Abdulah Mosque
+cfk,6wi,m,الضحاك بن مزاحم||Al-Dahak Mosque
+cbe,6uy,m,أوضاح علي الصباح||Awdah Mosque
+l46,52f,m,موضي حمد سالم العمر||Mudhi Mosque
+lg4,57c,m,الحاج محمد صالح الحمدان||Al-Haj Mosque
+nvs,3kk,m,مسجد عبدالوهاب العيسى||Abdulwahhab Al-Isa Mosque
+cza,6xi,m,الإمام يحيى بن معين||Mosque
+d5t,6vd,m,سعدون سعد مطلق العازمي||Sadon Mosque
+dcn,6vb,m,الإمام الغزالي||Al-Ghazaly Mosque
+ddk,623,m,ضاحية جابر العلي||Dajiyat Jaber Al-Ali Mosque
+dap,623,u,Jaber Fintas
+dbw,6cz,m,نصرة سعود ثومان العبهول||Nusra Mosque
+d43,6e4,m,الحافظ ابن أبي شيبة||Al-Hafed Mosque
+lb4,5v2,m,الحميدة||Al-Hamida Mosque
+rp1,rr,m,مسجد أحمد عبد الله الأيوب||Al-Ayoub Mosque
+n91,40u,m,الحاج يوسف مشاري الروضان||Al Haj Mosque
+nf8,4fn,m,حصة الهديب
+ksp,5c1,m,سليمان محمد الشمروخ||Sulaiman Mosque
+kw0,61l,m,عبدالرحمن ومهنا المهنا||Abdurrahman & M'hanna Al M'hanna Mosque
+h5l,6cu,m,الإمام ابن خزيمة||Al-Emam Mosque
+gyz,609,m,ابن الجوزي||Abi Faraj Al-Josi Mosque
+gun,6kw,m,الخطيب البغدادي||Al-Khateeb Al-Baghdadi Mosque
+gkn,68x,m,البراء بن عازب||Al-Baraa Bin Aazib Mosque
+gdl,6p7,m,مجاشع بن مسعود||Mojashie Bin Massoud Mosque
+g6j,6w1,m,مسجد سعد بن قويفل العجمي|سعد بن قويفل العجمي
+gcy,5rm,m,مهاجر بن أبي أمية
+gl0,5j7,m,الحافظ ابن كثير||Al-Hafed Bin Kather Mosque
+gwd,5i3,m,حرام بن ملحان||Haram Bin Mulhan Mosque
+gy0,57j,m,الحارث بن عمرو الأنصاري||Al-Hareth Bin Omar Al-Ansari Mosque
+grv,50w,m,إبراهيم عمر الملا||Ibrahim Mosque
+g96,4w9,m,صالح بن العباس بن عبدالمطلب||Saleh Bin Al-Abas Bin Abdulmutaleb Mosque
+gmv,4s7,m,ثعلبة بن عمرو بن محصن||Thalaba Mosque
+guu,4kj,m,صيفي بن عامر||Safa Bin Amer Mosque
+mqm,43w,m,عبدالله عبداللطيف بن عيسى الشعيب||Al Haj Abdullah Shoaib Mosque
+qyh,1x4,m,عبدالله عيد المرتجي
+m1t,1qs,m,مسجد عبدالعزيز الياسين وحرمه السيدة فريدة الياسين||Al Yaseen Mosque
+llj,3eo,m,محمد عيسى الصفران
+m4e,tk,m,محمد حمد الوقيان||Mohammed Al-Woqian Mosque
+m1x,1cy,m,مسجد حطين||Hitteen Mosque
+l52,bg,m,ناصر الهاجري
+ltl,132,m,يعقوب يوسف النفيسي||Yaqub Al-Nafisy Mosque
+dkq,83g,u,الإمام الدارمي||Al-Emam Al Darmi
+df7,859,u,سعود الجلال||Saud Al-Jalal
+df2,8kp,m,عبدالرزاق أحمد عبدالرزاق الهندي||Abdulrazak Ahmed Abdulrazak Al-Hindi Mosque
+coy,89v,u,فاطمة عبدالله الرويح||Fatimah Abdullah Al-Ruwaih
+cxr,7yh,m,حمد مبارك الهيم||Hamad Mubarak Al Heem
+dtv,7m7,m,عبدالعزيز عبدالمحسن العريفان||Abdulaziz Abdulmohsen Al-Arefan Mosque
+i9o,49b,m,الإمام ابن حزم
+ibo,4lu,m,القاضي عياض بن موسى بن عياض
+i3o,4kx,m,القاضي أبي يوسف (يعقوب بن إبراهيم)||Al Qadhi Abu Yousif Mosque
+hw6,4dh,m,العز بن عبدالسلام||Al Iz Ibn Abdulsalam Mosque
+86j,808,m,حمود شريده الشحومي||Habeb Bin Zaid Al-Ansari Mosque
+884,7t4,m,Talq Bin Aqab Mosque
+90j,8au,m,بيبي عبدالعزيز الرشيد البدر||Bibi Abdulaziz Al Resheed Al Bader Mosque
+7w3,7rk,m,مناحي عبدالمحسن المبارك||Abu Mosque
+7ot,7va,m,عبيد فالح حزام اللميع ق2||Ali Mosque
+7ei,7sj,m,حمود الصقر||Homoud Mosque
+78k,853,m,فهد سويد السويد||Fahad Mosque
+79g,8jk,m,أبو مسعود الأنصاري||Masaud Al- Ansari
+7mq,8ml,m,مسجد محمد الهديب||Mohammed Al-Hadeeb Mosque
+8fc,8qr,m,البراء بن مالك||Al-baraa Mosque
+8wu,8nj,m,عايضة مناحي الحباج||Ayda Mosque
+lnt,1er,m,مسجد حمد عبد المحسن المشاري||Hamad Almishari Mosque
+pds,2m9,m,مبارك الكبير
+sup,64,m,مسجد عبد الله إبراهيم بو حيمد||Abdallah Ibrahim Bu Haimad Mosque
+nwr,29k,m,مسجد هيا عبدالمحسن الرميح||Haya Abdalmuhsin Alrumaih Mosque
+6k4,3x6,u,
+7v6,4ci,m,علي بن أبي طالب رضي الله عنه||Ali Bin Abi Taleb
+cvy,9d3,u,سلطان السالم||Sultan Al Salem
+75z,5ki,m,منتزه الأحمدي||Al Ahmadi Resort Mosque
+e8,76e,m,أسامة سلطان أحمد سلطان الخلف||Osama Sultan Ahmed Sultan Al-Khalaf
+yj5,lav,m,فيلكا (القرية التراثية)||Failaka Mosque
+5up,923,m,عبدالرحمن المرداس||Abdullrhaman Al Merdas
+7ss,aa2,m,فاطمة حشان نايف الحشان العجمي|مسجد فاطمة حشان العجمي
+g3e,7um,m,يوسف يعقوب المطوع وموضي يوسف المطوع
+fdu,83n,m,شاهه عبدالعالي العتيبي
+g4o,7hi,m,فهد وفاطمة محمد الجافور
+g00,7l9,m,عبداللطيف عبدالعزيز المزيني
+f60,7hc,m,أحمد محمد البحر
+f2d,84a,m,معدي العديدي
+end,7zg,m,يوسف محمد علي العثمان
+gay,7dp,m,فاطمة حسن أحمد إبراهيم
+go1,73a,m,عائشة حسن أحمد إبراهيم
+h1r,7jw,m,عبدالرحمن عبدالله الزيد
+hbv,7hc,m,عبدالعزيز عبدالرزاق المطوع
+hnp,78l,m,غصاب محمد الزمانان
+hw0,71q,m,فهد إبراهيم عبدالرحمن التويجري
+ia3,6mr,m,صبيحة ساكت هلول العصيمي
+izw,6wb,m,بدرية دعيج السلمان الصباح
+hyx,7ax,u,عائشة عبدالله المحري
+dqn,7tb,m,محمد مصلح المورجي||Mohammed Musleh Al Mourge
+jau,6dw,m,سلطان بن عيسى
+hu2,59t,m,أشعث بن عبدالملك الحمراني
+hsj,5k5,m,عامر عبيد مانع العازمي
+fbq,3uf,m,الصحابي الجليل عقبة بن عمرو الأنصاري
+czk,4gt,m,الإمام عوف بن مالك
+d6c,4iy,m,الإمام ابن ماجه
+qhm,1k1,m,الرشيد
+ffe,7ro,m,منصور الربيع السبيعي
+pe6,4je,m,أحمد عبدالله المحري
+bbp,8v0,m,نافع مثال الحباج||Nafea Methal Al Hajaj
+8j9,a4t,m,عبدالعزيز عبداللطيف المنيس
+rg4,fz,m,مسجد هيا عبدالرحمن البحر||Haya Al-Bahar Mosque
+s90,1e,m,مسجد الشيخ مساعد العازمي||Mus'ad Al-Azmi Mosque
+s1d,5g,m,مسجد الأمانة العامة للوقف||Awqaf Mosque
+qwg,tf,m,علي بن أبي طالب
+rcs,5m,m,والدة عبدالله عبداللطيف العثمان
+pzu,70e,m,عبدالرحمن حسين محمد جاسم العسعوسي
+pdx,588,m,عائشه ناشي مرضي أبوعجل
+y9s,lbz,m,البناي
+qa5,2yp,m,شاهة عبدالرازق العبيد أرملة علي يوسف المزيني
+m2j,43e,m,مسجد موزة محمد سالم||Moza Mhammad Salim Mosque

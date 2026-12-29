@@ -1,0 +1,44 @@
+905,ftc,u,
+p0g,ob0,m,ILONSOY jom`e masjidi||Cathedral Mosque ILANSAI
+oct,ua1,m,DOMULLO AFANDI jom`e masjidi||Cathedral Mosque DOMULLA AFANDI
+p77,107g,m,HAZRAT ALI jom`e masjidi||Cathedral Mosque KHAZRAT ALI
+hjp,vot,m,SHAYX ATTOR VALIY jom`e masjidi||Cathedral Mosque SHEIKH ATTAR VALY
+kw3,xuk,m,XOJI MIYON ABDUSSAMAD jom`e masjidi||Cathedral Mosque Khoji Miyan Abdussamad
+stz,pdb,m,MULLO FAYZULLO jom`e masjidi||Cathedral Mosque MULLA FAYZULLA
+dj9,u2z,m,UMARI ODIL jom`e masjidi||Cathedral Mosque UMARI ADYL
+q9c,uy8,m,NURIL ISLOM jom`e masjidi
+nsf,m6q,m,HIKMAT jom`e masjidi||Cathedral Mosque KHIKMAT
+tfn,vfx,m,CHAMBIL jom`e masjidi||Cathedral Mosque CHAMBIL
+me5,pox,m,Abu Hanifa jom`e masjidi||Abu Hanifa Mosque
+buk,k2w,m,SHAYX ATTOR VALIY jom`e masjidi||Cathedral Mosque SHEIKH ATTOR VALI
+741,c53,m,RAHMONBERDI HOJI jom`e masjidi
+pn2,9wy,m,SO'FI OLLOHYOR jom`e masjidi||Cathedral Mosque SUFI OLLOYOR
+iuh,g79,m,SA`D IBN ABU VAQQOS jom`e masjidi||Cathedral Mosque SAAD IBN ABU VAKKAS
+duf,hu7,m,MINYON ABDUSAID jom`e masjidi||Cathedral Mosque MINYON ABDUSAID
+8na,drt,m,IMOM BUXORIY jom`e masjidi||Cathedral Mosque IMAM BUKHARI
+ggl,hmc,m,XO'JA BURXON jom`e masjidi||Cathedral Mosque of Khoja Burkhan
+f0r,e8l,m,QORLIQ jom`e masjidi||Cathedral Mosque KORLIK
+ibf,jbc,m,SAYYID MUXIDDINXON jom`e masjidi||Cathedral Mosque SAYID MUKHIDDINKHON
+lzz,111,m,ABDURAHMON IBN AVF jom`e masjidi||Cathedral Mosque ABDURAKHMAN IBN AVF
+fof,eu6,m,AXMAD YASSAVIY jom`e masjidi
+akf,gjw,m,AHADXON jom`e masjidi||Cathedral Mosque AHADKHON
+125,7wu,m,Umari Odil jom`e masjidi||Umari Odil Mosque
+2au,9ks,m,SHAYX IMOM A`ZAM jom`e masjidi||Cathedral mosque SHEIKH IMAM AZAM
+12t,mlv,m,Imomi A`zam Abu Hanifa jom`e masjidi||Cathedral Mosque of Imami Azam Abu Hanifa
+1eq,lbr,m,Domla Qosim jo`me masjidi||Cathedral Mosque of Domla Kosim
+3r4,kkz,m,Abubakr Siddiq jom`e masjidi||Cathedral mosque Abubakr Siddik
+750,qro,m,Eshmat o'g'li Mo'minbobo jom`e masjidi||Cathedral mosque Eshmat ugli Muminbobo
+95j,s4p,m,Tolli Ota jom`e masjidi|مسجد كاتدرائية طولي أوتا|Tolli Ota Cathedral Mosque
+hoj,ijr,m,XIDIRSHO OTA jom`e masjidi||Cathedral Mosque HIDIRSHO ATA
+xso,mxa,m,ABDURAXMON HOJI OTA jom`e masjidi||Cathedral Mosque ABDURAHMAN HAJI ATA
+3o2,px1,m,MENGTO'RA HOJI BOBO jom`e masjidi||Cathedral Mosque MENTURA HAJI BABA
+qy0,q19,m,ABU BAKR SIQQID jom`e masjidi||Cathedral Mosque ABU BAKR SIDDIK
+zsf,twk,m,
+ywu,tz7,m,HAZRATI MAVLAVIY jom`e masjidi||Cathedral Mosque KHAZRATI MAVLAVI
+u0r,129k,m,Xo‘ja Muhammad Porso jome' masjidi||Cathedral Mosque Khodja Mukhammad Porso
+w32,w5y,u,
+l3p,ubq,m,IMOM BUXORIY jom`e masjidi||Cathedral Mosque IMAM BUKHARI
+wxo,vva,m,DOMLA MUHAMMAD SHARIF jom`e masjidi||Cathedral mosque DOMLA MUHAMMAD SHARIF
+vth,yzy,m,jom`e masjidi
+qe5,vyb,m,Muhammadqul jom`e masjidi||Muhammadqul Mosque
+sbe,el5,m,Fayzobod jom`e masjidi||Fayzobod Mosque

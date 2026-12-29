@@ -1,0 +1,34 @@
+giu,eyb,m,Masjid Twiybah مسجد
+hf1,fmg,m,Masjid Al Khair
+gvj,ena,m,Hidaya Masjid
+gsv,e96,m,Mosque
+gs9,f0l,m,Masjid Al Hajj Faraj
+h2i,fg7,m,Bait-Un-Nur Mosque, Ahmadiyya Muslim Jamaat, Tanzania
+fp4,fbj,m,Ipogoro Masjid
+fht,7vq,m,Masjid Mosque
+eur,b13,u,Suud Gheith Islamic centre
+gra,df2,u,MASJID ASMAA Bint Muuman
+h3v,e8k,m,Masjid Al Karomah
+hcy,e7i,m,Masjid Taqwa
+hi4,eq5,m,Masjid Da'Awa, Ilala , iringa
+icm,e2q,m,Masjid MKWAWA UNIVERSITY
+igd,de4,u,Msikiti wa Bwawani
+j92,eu1,m,Ahmadiyya Mosque
+j6r,fdb,m,Masjid Al Ansaar - Mtwivila
+jda,g59,m,Masjid FURQAN
+k94,fuz,u,MASJID AL-RAHMA - MKIMBIZI
+gor,j5r,m,Masjid Aldaar Alnahdi (Islamicftz)
+hv5,ffb,u,MASJID ABUBADER
+hu5,ffq,m,Dhi Nureyn Islamic Foundation Dhinureyn مسجد
+k5w,iih,m,Masjid Muawiyah
+f5l,7q5,u,
+lc1,2qr,u,
+i7a,cd8,m,
+hf1,fme,u,
+h2i,fg7,m,Ahmadiyya Masjid Bait-Un-Nur
+hu0,ffr,u,Dhinureyn
+giu,eyj,u,
+fhu,7vq,u,Msikiti Kalenga
+jd7,g5b,m,Masjid Al Furqan
+iwi,g8a,m,Al-Masjid Noor
+hi0,eq7,u,

@@ -1,0 +1,27 @@
+r80,xlt,m,Masjid Al-Muhajirin
+vge,oeg,m,Masjid Al-Amaliah
+10h5,5fz,m,Masjid Al Muhajirin
+n7b,2ii,m,
+8wa,1289,m,Masjid Amal Bakti
+mg3,g33,m,
+q8o,122z,m,Masjid Pematang Gadung
+q46,12kk,m,Mushalla Dhoyupurrahmah
+q6c,12ct,m,
+ryl,u9i,m,
+s25,tum,m,Mushalla SMP 9
+s2j,spo,m,
+96t,125t,m,Masjid Jami' Al-Khairiyah
+64l,12ho,m,
+6xu,105i,m,Masjid Al-Fatah
+6ta,105u,m,
+bru,12aj,m,Masjid An Nur
+4y6,12bj,m,
+lyn,f5,m,Masjid Al-Iman
+m7n,60,m,Masjid Al-Hudha
+104y,fyc,m,Masjid Al-Amin
+s32,t0j,m,Masjid Nurush Sholihin
+s36,u5v,m,Masjid Miftahul Khatami
+xnx,i2f,m,Masjid Baitul Makmur
+z6a,h4l,m,Masjid Nurul Jalal
+6xk,120o,m,Masjid Al-Badar
+fs,11gu,m,Masjid Simpang Kertopati

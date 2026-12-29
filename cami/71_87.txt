@@ -1,0 +1,32 @@
+110c,14k,u,مزگەوتی شەهید جعفر حاجی صادق رۆژبیانی
+usg,nz1,u,مزگه‌وتی حاجی حسین بادینی||Haji Hossein Badini
+lvc,pbf,m,مزگەوتی چەڵتووک|مسجد جلتوک|Chaltuk Mosque
+l5t,60a,m,مزگەوتی گەورەی مەخموور||Makhmoor Grand Mosque
+lkk,xzt,u,مزگەوتی دەربەند||Darband Masjeed
+lcj,5l1,m,مزگه‌وتی مه‌لا اسماعیل||Mala Esmahil Mosque
+lg4,6ar,m,مزگەوتی سەید عومر||Sayd Oamr Mosque
+ow3,uba,m,مزگەوتى بيرةبات||BiraBat Mosque
+128m,mjj,u,
+kly,5yn,m,مزگەوت حاجی مەریەم||mosque Haji Maryam
+tya,lhz,m,مزگه‌ونی حاجی طابور||Haji Tabour Mosque
+w4l,hq1,m,مزگه‌وتی حاجی دزه‌یی||Haji Dzaei mosque
+wqg,i5c,m,مزگەوتی سەکینەت||Mosque sakenat
+wrx,rq6,u,مزگەوتی حاجی ڕەحمان بندیان
+tka,nu4,m,جامع شهداء الامرات
+kuh,6b8,m,مزگه‌وتی مه‌لا موسا||mala mussa Mosque
+lka,6t3,m,مزگه‌وت||Mosque
+urx,nyp,m,
+us7,nzr,m,
+wrc,rq4,m,
+slv,nnd,m,
+l5u,60a,u,
+l7x,6wv,m,مزگه‌ونی الله‌ اكبر||The Mosque of Allah Akbar
+sm2,nnb,u,مزگەوتی پیرخدری شاهۆ
+lgb,6ao,u,
+kly,5yn,u,
+lek,6gy,m,مزگه‌وتی ملا صالح||Mala Salih Mosque
+ow3,ubb,u,
+zns,3c6,u,مزگه‌وتی مه‌لا عثمان یابه||Mala Osman Yaba
+ovw,ub8,m,
+t27,non,u,
+tka,nu4,m,

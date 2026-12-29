@@ -1,0 +1,21 @@
+112q,10s7,m,جامع الزعيبات||Mosque
+esi,541,m,Mosquée Bir El Krayma||Mosque
+d9f,3q7,m,Mosquée El Hommer||Mosque
+1mt,ly7,m,Mosquée El Ghofrane||Mosque
+pfg,3hs,m,جامع بئر أولاد محمود||Mosque
+rpt,1sf,m,جامع أولاد علي||Mosque
+v78,sve,m,Mosquée Bechka
+h6j,4i0,m,Mosquée Bilel Ibn Rabeh
+ifz,6ua,m,جامع الفتح||Mosque
+4dz,o0j,m,جامع الشعال||Mosque
+in9,soa,m,جامع بولذياب||Mosque
+hm6,11vw,m,جامع الرحمة||Mosque
+l17,xw,m,جامع الغفران||Mosque
+fyf,1w0,m,Mosquée Bir Chouket||Mosque
+trk,67a,m,جامع سيدي الظاهر||Mosque
+uq0,5xx,m,جامع سيدي الظاهر 2||Mosque
+wyr,5qj,m,Mosquée Sidi Dhaher||Mosque
+dyu,xhr,m,جامع بن سهلون||Mosque
+7g,fgs,m,جامع أولاد الكيلاني||Mosque
+jo2,e6g,m,جامع اللطايفة||Mosque
+10bl,slf,u,

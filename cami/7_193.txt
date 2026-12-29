@@ -1,0 +1,428 @@
+iic,pw3,u,Mushalla Induk
+x2z,bwl,u,Msjid Al-Qudus
+hyz,pjt,u,
+hww,pdd,m,Mesjid Jamik Rawa
+h55,ohg,m,mesjid Baitul Khudus Gampong Pinang
+hhc,o0e,m,mesjidpancasila susoh
+o3x,k0d,m,Mesjid Baiturrahman
+q1k,j8z,u,
+l6w,okr,m,Mesjid Jamik Alue Sungai Pinang
+kca,owd,m,Mesjid Cot Mene
+l3x,ole,u,Msejid At-Taqwa
+mtq,lym,m,Mesjid At Taqwa Padang Sikabu
+lwm,nj9,m,Mesjid
+j87,o2u,m,Mesjid Saoe Nanggroe
+kwx,omc,u,MUSHALLA
+ivh,irq,m,Mesjid Lama Tuha
+jys,p1x,u,Mushalla
+je3,ory,u,MEUNASAH
+jhi,n4s,u,MESJID
+lzd,na4,u,MESJID
+l21,o5d,u,MEUNASAH AL- QUDUS
+l85,o71,u,MEUNASAH AL-MUJAHADAH
+l6h,oex,u,Meunasah Safinatul Salamah
+lix,osy,u,Meunasah Alue Seulaseh
+jo6,p7w,m,Mesjid Ladang Nubok
+v94,dhp,u,Pesantren Alue Mentri
+vq8,dbd,u,Dayah Cot Dirui
+vqp,dbn,u,TPA
+vzd,dt4,m,Mesjid Baitul Hidayah
+vu4,dkq,u,TPA Rukun Damee
+w1h,dxh,u,Dayah Genang Jaya
+s2x,hpl,u,
+t27,e5d,u,
+wjl,dcf,u,
+wsz,dz3,u,
+y5f,ddp,u,
+oxs,k4w,u,
+j2s,lhs,u,MUSHALLA ATTIN
+pcj,k9o,u,
+lsi,kdv,u,MESJID AL-QAWARI
+lsj,kdf,u,MUSHALLA
+p70,k99,u,
+jjh,lhx,u,MESJID BAITULSALAMI
+j64,lfm,u,MUSHALLA AL IKLAS
+o4t,k6w,u,MEUNASAH DUSUN TENGOH
+ot4,k65,u,
+mf5,lcw,m,Mesjid Mistahul 'Ullum
+m4r,mgq,m,Meunasah Rumah Panjang
+ns6,jpl,u,MESJID DARUL ADIL
+nsh,jpm,u,MEUNASAH DARUL ADIL
+nsr,jph,u,TPA DARUL ADIL
+n13,jjw,u,MESJID AL MUKHLISIN
+9tm,v4i,u,MESJID NURUL YAQIN
+83c,wvx,m,Mesjid Blang Manggeng
+7z4,wh4,u,MEUNASAH DARUSSAADAH
+8n1,vfx,m,Lokasi Mesjid Gampong Persiapan Pante Cermin
+sv6,fsl,u,MUSHALLA DAYAH PUSAKA
+oro,ju2,u,
+maf,lq9,u,MESJID
+n4v,lep,m,MESJID AT-TAQWA
+u4g,ecd,u,
+hu8,pi6,u,MUSHALLA
+ig7,r2g,m,mesjid setdakab
+idk,r8d,m,Mushalla
+ijw,pnl,m,mesjid at taqwa blagpidie
+j0l,pd9,m,mesjid
+h3b,omd,s,musalla
+jh6,r1r,m,mesjid gampong panton raya
+hxm,qt1,m,mesjid keude paya
+fqi,sy7,u,
+ibe,pyr,u,Mushalla Istighamah Kuta Tuha
+760,y8m,m,Mesjid Gelanggang Batee
+6gj,xpk,m,Mesjid Ujung Tanah
+hra,pc4,u,MUSHALLA
+5r8,10zg,u,MESJID
+g8i,rd1,u,
+gpc,rwl,u,BALAI ISTIQAMAH
+h4i,rs1,u,DAYAH
+g8k,q96,u,
+ci8,vg2,u,
+dxv,upx,u,
+cc6,vmc,u,
+i59,pmb,m,Mesjid al mukmin
+f93,s5f,u,MESJID UJONG TANOH
+fup,qxn,u,MESJID AL-HIDAYAH
+6uz,xie,u,
+hjw,ref,u,MUSHALLA
+h39,ota,u,
+ijm,q2z,u,MUSHALLA
+icg,q45,u,MUSHALA
+i97,q67,u,MUSHALLA
+i5l,ptp,u,MUSHALLA
+ig4,pmr,u,MUSHALLA
+if8,pnf,u,MUSHALLA PASAR BLANG PIDIE
+jbn,pmq,u,MEUNASAH GUHANG
+i8d,o4c,u,MESJID COT JEURAT
+i6l,peg,u,MUSHALLA
+bwm,vuo,u,
+iwd,ota,u,MESJID LHUNG TAROK
+78f,wua,m,mesjid an-najah
+7xw,wgn,u,DEYAH
+7ph,wby,u,MESJID AL-IKHLAS
+847,xc4,u,MASJID BAITUS QUDUS
+81x,wz3,u,MUSHALLA
+7bq,xyy,u,MESJID JAMIK NABAWI PADANG KEULELE
+7al,xyn,s,MUSALA
+6hi,y27,m,Mesjid Kuta Paya
+841,yh6,m,mesjid jamik meunasah sukon
+cmz,vqu,u,
+cpa,vwl,u,
+boa,v5q,u,MESJID NURUL HUDA
+bze,vq7,u,Dayah Pengajian
+bwl,vuq,u,Miftahul Jannah
+ao3,vqk,u,MESJID ISALAHUDIN
+c8x,v8k,u,DAYAH
+ao1,vne,u,TPA,suak nibong
+aml,vor,u,mussala
+dqs,usk,u,MESJID ROUDHATUS SALIHIN
+as8,wb7,u,mussala
+b7j,wn2,u,MESJID
+bbq,wng,u,DAIYAH
+g2p,spf,u,
+j51,n80,u,MESJID JAMIK AL IKLAS
+i5v,prd,u,dayah
+goj,oxa,u,MESJID JAMAAH AMALIAH
+ipi,pw4,m,Mesjid AL-MUSLIM
+gch,pbx,s,Musalla pante bali
+46g,127n,u,MESJID
+4ej,124l,u,MESJID
+irl,qch,u,Alhasan
+gm0,pf0,m,Mesjid Baitul Qairat
+itc,pqr,u,Mushalla Jalan Manyang
+ify,pso,m,Mushalla At-Taibah
+iik,mpk,u,
+goq,ouu,u,MUSHALLA KAUM IBU
+is2,pmr,s,Musalla
+it9,pox,u,
+ekc,tvl,m,Musalla Dusun Masjid
+an1,uui,u,MUSHALLA
+c0h,wg5,m,Mesjid Ainal Yaqin
+bzv,wek,u,
+hn5,nap,u,NURUL HUDA
+ah7,uvy,u,MESJID RAUZATUS SHALIHIN
+fhy,rtr,m,MESJID NURUL ISTIQAMAH
+fcd,rux,u,PESANTREN DARUL IKHLAS
+eff,tn8,s,musalla Nurul yaqin
+dj2,tmj,m,Masjid Darul Salihin Mon Mameh
+dmo,tl7,s,Musalla
+epz,tx4,u,
+h9q,og2,u,mushallah AL-IKHLAS
+ehg,srn,s,Musalla Safinatussalamah
+iui,ou0,u,DAYAH
+bky,vb0,u,MUSHALLA WANITA
+hyj,o2t,u,mushallah
+bop,vwn,m,mesjid
+ioj,q5k,u,Mushalla Nurul Ihsan
+itd,q18,u,Mushalla
+ium,q3d,u,PESANTREN KHAZANATUL HIKAM
+ikw,q6x,u,DAYAH ANNISA
+ijp,q91,u,Dayah Meulapeh
+6qe,xc6,u,
+g3c,soa,u,MEUNASAH RAUZATUL JANNAH
+f5h,tma,m,bangunan masjid
+810,zcp,m,
+8b7,zdv,m,
+iba,o3s,m,BALAI PENGAJIAN AL-MUTTAQIN
+i68,o1j,m,TPA AT-TAUBAH
+f14,tjo,s,musalla
+fkl,rjr,u,MESJID DUSUN KUTA MEURANDEH
+j56,qmy,u,Mushalla
+j7o,r2j,u,mushalla
+j29,po8,m,MESJID AGUNG BAITUL GHAFUR ABDYA
+pmi,jo2,m,Mesjid Gelanggang Gajah
+x30,bwk,m,Mesjid Al-Qudus
+gut,oga,m,Masjid Pusaka
+wsz,b2y,u,Mushalla
+ib5,psl,m,Masjid Jamik Blangpidie
+idk,r8c,u,
+hwv,pdd,u,
+har,o69,m,mesjid simpang lawang
+hh9,o0d,u,
+xmt,dm8,m,Mesjid Hidayatusshadiqin
+hkh,p1n,m,MESJID PANTE PIRAK-SUSOH
+nye,kro,m,Mesjid Kampung Tengah
+l6v,okq,u,Mesjik Jamik Alue Sungai Pinang
+kca,owb,u,
+l3w,olf,m,Mesjid At-Taqwa
+hvi,n7p,m,Mesjid AL Iman
+j22,pp3,u,
+jpg,nkm,m,Mesjid Ikulhung
+vhd,f4z,m,Mesjid Asy- Syarif
+mx7,m04,u,
+mtq,lyn,u,
+kjr,osf,u,
+j39,nnu,m,Mesjid Pdg Geulumpang
+j87,o2u,m,Mesjid Asoe Nanggroe
+jo7,p7v,m,Mesjid Ladang Neubok
+kww,omd,u,MESJID PANTE PIRAK-SUSOH
+iux,irq,u,
+iv0,irf,u,
+lwm,njb,m,Mesjid Alue Rambot
+lmj,nx5,u,Mushalla
+ld7,oev,u,Mushalla
+liv,osy,u,Mushalla
+lei,opv,u,MUSHALLA
+l6m,oex,m,Meunasah
+zk0,c4r,u,Mushalla
+yyc,cq9,m,MESJID BAITUL SALAMAH
+8s3,xtc,m,Mesjid Gampong Kedai
+8oi,xp0,m,mushalla aisyiah
+zl8,bie,u,
+jyw,p1v,u,
+lzd,na2,u,
+7fw,wuc,u,MUSHALA
+7lz,wpx,s,musalla
+81l,wac,m,Mesjid Nurul Iman Dusun Padang Manggis
+88t,vpd,m,Mesjid
+ous,k9i,u,Dayah Dusun 1
+oqq,k5q,m,Mesjid Jamik Safinatussalamah
+swx,gzv,m,
+qhj,iyr,m,Mesjid Baitul Makmu
+qke,is0,u,Mushalla Mu'alimin
+rjj,i5c,m,
+s2x,hpl,m,
+maf,lq9,m,
+oyh,khd,m,Mesjid At-Taqwa Pasar Kota Bahagia
+v62,eve,m,MESJID AL-IKHLAS
+uw6,eoe,m,TPA
+vhq,elu,s,Musalla Lhok Meukek
+93x,x7y,u,DAYAH GAMPONG PAYA
+6qd,xc4,m,Mesjid At-Taqwa Ladang Tuha I
+n13,jjv,m,Mesjid Al-Mukhlisin
+wjl,dcg,m,MESJID ASSALAMAH
+vzd,dt5,m,
+teq,f5g,m,
+u1i,esm,m,
+tnb,eaa,m,Pesantren
+t28,e5d,m,
+s08,gce,m,Mesjid
+skc,fjm,m,Mesjid
+q18,j8k,m,Mesjid Alue Peunawa
+8gk,v07,u,Mushalla
+9fo,ulm,m,Mesjid Gampong Lhok Pawoh
+9jw,uu3,u,
+pmi,jo2,m,Mesjid Gelanggang Gajah
+oud,jzy,u,Meunasah
+orv,ju4,m,Mushalla
+p1n,k17,u,MEUNASAH
+9g3,vay,m,Mesjid Gampong Pante Cermin
+o6w,km3,m,Masjid Krueng Panto
+yj5,at4,m,MESJID BAITUL QUDUS
+mgu,mik,u,Balai Pengajian
+mfq,mnk,u,Meunasah Tring Meuduro
+t5z,evh,m,TPA
+y5d,ddp,m,MESJID BAITUL QUDUS
+7yd,zs2,m,Mesjid Darussalam
+kgj,p3l,u,Mushalla
+9t0,xop,m,Mesjid Baiturrahman
+9ys,xf2,m,Mushalla Komplek Rumah Bantuan Tsunami Ladang Panah
+uu6,eot,m,MISJID BAITUL MAHDI
+l6i,of0,u,
+uw2,fsf,u,
+tu4,g85,m,AL-HIDAYAH
+lbw,okv,u,MUSHALLA NURUL YAQIN
+t85,goo,u,BAITUL QIRAM
+si8,hbc,u,MESJID NURUL IQSAN
+929,xws,m,Mesjid Syaikuna
+mg2,mgd,u,Meunasah Teungoh
+98n,w2h,m,Mesjid Baiturrahim
+ahk,x5d,m,Mesjid Al Abrar
+820,wfx,m,Mesjid Nurul Huda
+9tl,v4i,m,MESJID NURUL YAQIN
+96l,w2y,u,Mushalla
+9k4,uu9,u,
+cc2,vme,m,mesjid babussalamah
+8n8,xqq,m,Mesjid Ayah Gadeng
+ld3,oev,u,
+a3y,vrx,m,Mesjid Al Abrar
+a96,vpt,m,Mesjid Panton Makmu
+xib,dmd,m,Mesjid Al Ikhsan
+ash,yvt,m,Mesjid Gampong Padang
+9ip,y4t,m,Mesjid Baiturrahim
+9gu,x1i,u,
+9ig,x1a,m,Mesjid
+95h,xeq,u,MUSHALLA AMAL
+lnx,nwq,u,MESJID ALMUJAHADAH
+8w8,xw0,u,Mushalla
+wdy,eel,u,Pesantren Aneuk Geutanyo
+v7d,dgi,m,Mesjid Al-Istiqomah
+uic,dac,u,TPA Rukun Damee
+vhj,f57,u,
+v96,fap,m,Mesjdi At- Taqwa Muhammadiyah Babahrot
+v8o,eyd,u,PESANTREN ASSIIYAH
+qxk,il1,u,MESJID AL-ISRAQ
+mju,maj,u,Meunasah
+wsz,dz3,m,
+mc8,mla,m,Masjid Krueng Batee
+oo2,jf9,m,Mesjid Kuala Terubue
+pcx,k9w,m,Mesjid jamik Baiturahmah chik dipanto
+j2t,lhr,u,MUSHALLA ATTIN
+p6r,k8z,u,
+m0o,mgx,u,Balai Pengajian
+ofi,kvp,u,
+mna,mbs,u,manjid
+8rh,xqk,m,Mesjid Pesantren Al-Kahfi
+nux,ko1,m,mesjid kuba
+sv5,fsm,m,
+opo,jsl,u,PESANTREN DARUL HALIM
+8z9,xdi,m,Mesjid Al-Ikhlas
+8zx,xk1,m,Mesjid Jamik Manggeno
+8ee,xcm,m,Mesjid Istiqamah
+9qq,wpy,m,Mesjid Al-Ikhsan
+n4u,leq,u,MESJID AT-TAQWA
+nmh,lnv,m,MESJID BAITUL MAKMUR
+hu6,pi3,u,
+i76,pjh,m,
+8d5,yke,m,Mesjid Taqwa Lembah Sabil
+j0l,pd6,m,Mesjid Jamik
+jh6,r1t,m,masjid gampong panton raya
+fqh,sy5,m,MESJID NURUL YAQIN
+7np,ycd,u,Mushalla
+6gm,xpo,u,
+9wn,yhs,m,Baital Iklas
+9s3,yk0,m,Mushala
+9si,yk1,m,TPA
+5pc,10pw,u,
+h2n,ogx,u,
+g9b,q8y,s,musalla pusaka padang panjang
+hdu,ow6,m,mesjid durian rampak
+g8h,rd2,m,Mesjid Nurul Fatha
+ien,omq,u,Menasah Kuba
+g8j,q96,u,
+oxn,k44,m,Mesjid Al-Taqwa
+hoh,oz8,u,dayah
+gzl,rrx,u,MESJID JAMIK PUSAKA SANGKALAN
+ghu,r1x,m,MESJID BABUSSALAM
+8qp,y4h,u,202
+hdp,ra4,u,Dayah Darul A'fiyah
+hdn,rag,u,Dayah Darul A'fiyah
+hd4,rc4,m,Mesjid Jamik Pusaka
+ci8,vg1,m,Masjid Al-ikhlas
+c8x,v8k,u,
+i59,pmf,m,mesjid
+hub,q32,s,musalla
+6ux,xi8,m,Mesjid Jamid Ladang Tuha I
+hjv,ref,u,
+h5w,oq3,s,musalla Ar-raudha
+h55,ohf,u,
+j5z,q0c,m,MESJID SEUNALOH
+9cg,y74,u,masjit BAITUL RAHIM
+h46,rla,m,mesjid panti asuhan
+hcn,rep,u,MESJID. Al Ikhlas
+hde,rfm,u,mushala
+jbn,pmq,u,
+i6s,pvm,u,mushala
+iwa,otb,m,
+h76,onk,m,Mushalla Mawaddah
+76r,wu7,u,DAYAH
+6yr,wn2,u,TPA
+7pc,wbz,u,
+8iz,xpe,u,Mushalla
+8sp,xvq,m,Mushalla
+8um,xx7,m,Mesjid Jamik Gampong
+8sy,y1d,u,Mushalla
+92c,y0e,u,MUSHALLA
+7br,xz2,m,
+7aq,xys,u,
+i0w,qub,u,MUSHALLA
+7py,y80,m,
+cmw,vqs,u,meunasah drien tok saed
+bni,v4u,m,Dayah Tawajoh Mesjid
+boa,v5r,u,
+bwk,vup,u,
+bze,vq8,u,
+d5s,v3u,m,Masjid Al Ikhlas Suak Labu
+bkm,vg0,m,mesjid istiqamah
+cj6,uwi,u,
+chr,uwk,u,Mushalla
+coz,vc2,u,Mushalla
+fvq,sqs,m,Masjid Maulana
+fy5,spj,m,Masjid Pusaka
+g2o,spf,m,Mesjid jamik
+g6e,syl,u,Mushalla
+ghh,s9k,m,Masjid Mujaidin
+ge3,scj,s,Musalla
+iph,pw6,m,
+gr1,qdi,s,musalla
+h2x,qhj,u,Mushalla
+gl5,pl1,u,musalllah komplek
+fun,qxl,u,MESJID AL-HIDAYAH
+iil,mpj,u,
+gj7,r3o,u,MUSHALLA
+idy,pil,s,Musalla Al-Muqadis
+c3j,uog,m,Masjid Munawarah
+cbf,u4y,u,
+c4a,wj4,u,Dayah Adan
+fhy,rtr,m,
+edp,u2u,u,Mushala Darul Sejahtera
+hub,pi8,u,
+epw,tx3,m,masjid Tangan-tangan Cut
+h9x,ord,m,
+h7f,ouo,m,MUSHALLA
+f8w,s5e,u,MESJID UJONG TANOH
+87i,ynn,u,Dayah Maghfirah
+8hq,yf0,m,Masjid Jamik
+hb2,ocy,m,
+h9q,og2,u,mushallah AL-IKHLAS
+hmp,oar,u,mushalah
+bgd,urw,m,Mesjid Baburrahmah Padang Kawa
+bhf,uj3,u,komplek pesantren nurul hudha
+bkp,v0y,u,pesantren darul jalal
+i7z,ppl,s,MUSALLA MUALIMIN
+hbd,oq6,u,MUSHALLA
+7qf,yr7,u,TPA Nurul Hidayah
+e4p,uln,m,Masjid Ie Lhob
+ip7,q76,m,Mesjid Jamik Kuta Tinggi
+ho7,nkh,m,Mesjid CI
+h0r,od8,u,mushala
+fk1,t0y,u,MUSHALLA
+etv,syp,u,MUSHALLA
+fv5,sv8,u,MUSHALLA
+fqg,sys,u,MESJID NURUL YAQIN
+8rw,zmb,m,MESJID JAMIEK ALUE TRIENGGADENG
+7zx,ywv,m,DAYAH BAROE
+80z,zcq,m,MESJID ULEE TITI
+7zq,yxc,u,MESJID BAITURRAHIM
+git,s5v,s,Musalla Ujung Padang
+o6q,klx,m,

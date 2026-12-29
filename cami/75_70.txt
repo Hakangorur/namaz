@@ -1,0 +1,27 @@
+p3m,3u0,u,
+vx6,11js,m,Çamlıca Mahallesi Camii
+rva,75y,m,
+4i0,qau,m,Kabasakal Mahallesi Camii
+817,phw,m,Yetimli Köyü Camii
+1qx,xr7,m,Gireğiyeniköy Mahallesi Camii
+2mq,10kv,m,Kızıldam Mahallesi Camii
+12c9,6fc,m,
+lm3,z3n,m,Çubukharmanı Köykenarı Camii
+r50,128o,m,Balcıçakırı Mahallesi Camii
+rae,119t,m,Büyükçakır Değirmen Ocağı Camii
+lop,u0g,m,Kapuzbaşı Mahallesi Camii
+lhq,vs7,m,Büyükçakır Mahallesi Camii
+3lp,uie,m,Aladağ Merkez Camii
+o91,q64,m,Ulupınar Mahallesi Ulu Camii
+lid,z0w,m,Çubukharmanı Camii
+axr,6m,m,Dağdibi Köyü Cami
+uv,byr,m,Gerdibi Köyü Cami
+whd,5co,m,
+wft,522,m,
+q5o,58,m,
+rku,5fk,m,
+onu,40t,m,
+1x9,uns,m,Başpınar Mahallesi Camii
+1jf,u9x,m,Fatih Güzel Camii
+3zw,u3a,m,Mansurlu Mahallesi Camii
+7gh,n34,m,Dölekli Mahallesi Camii

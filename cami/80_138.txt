@@ -1,0 +1,38 @@
+ft1,la3,m,Noʻmon Ibn Sobit jomeʻ masjidi
+uzh,l1w,m,Dalvarzin jome’ masjidi
+1157,kb3,m,Amirov Dadaxon jome’ masjidi
+q8w,j05,m,Ittifoq jome’ masjidi
+m5j,hrm,m,Mulla Abdug‘offor xoji jome’ masjidi
+o36,ff8,m,Ulug‘bek jome’ masjidi
+nep,ctr,m,O‘zbekiston jome’ masjidi
+q5f,az7,m,Yangiobod jome’ masjidi
+ky9,f8o,m,Xos jome’ masjidi
+kzg,bau,m,Turkman jome’ masjidi
+l2x,9kd,m,Qushtamg‘ali jome’ masjidi
+p1y,7f2,m,Nayman jome’ masjidi
+qhr,6e5,m,Mulla Norqul jome’ masjidi
+s9n,6ve,m,Achamayli jome’ masjidi
+gdz,iui,m,Qora mozor jome’ masjidi
+l3z,1dg,m,Xaxrati Xixr jome masjidi
+oka,q8,m,Nasrulloxon jome masjidi
+srk,39s,m,Qul xoja Axmad Yassaviy jome masjidi
+sql,9b,m,Abduaxadxon jome masjidi
+wu4,4wv,m,1-Boyovut jome masjidi
+iko,a3c,m,Zayd binni Xorisa jome masjidi
+kvj,815,m,Ali ibn Abu Tolib jome masjidi
+fvm,k7o,u,No'mon ibn Sobit
+hep,bly,m,Nurli yo'l jome masjidi
+10g1,407,m,Ko'nchi jome masjidi
+yb3,64u,m,Hazrati Umar jome masjidi
+kul,mz,m,Tavba jome masjidi
+i5h,34,m,G'oyib ota jome masjidi
+h7s,i6x,m,Islomobod jome’ masjidi
+tbh,j50,m,Amir Xamza jome’ masjidi
+pp4,lmh,m,Xazrati Mulla jome’ masjidi
+wx2,ntc,u,
+h57,l1z,m,Oq jom’e’masjidi
+qwc,fk4,u,
+npz,nhi,u,
+jus,gsb,u,
+cl3,10lf,m,Jome masjidi
+cch,yp7,u,Мечет

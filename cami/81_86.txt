@@ -1,0 +1,44 @@
+8l7,725,m,Kümbet camii (Havariler Kilisesi)
+j8q,iea,m,
+qpn,pef,m,Merkez Camii
+qqp,pqi,m,Bahçeler Mahallesi Camii
+kbl,viy,m,
+nra,t8u,m,
+w5l,r7n,m,
+3za,3e2,m,
+87c,7mp,m,Sultan Alparslan Camii
+8h2,72v,m,Ali Ağa Camii, Kars
+8d4,705,m,
+8j7,72z,m,Hasan El Harakani Cami
+5i0,7c8,m,
+7ne,7ll,m,Işıklı Camii
+8qf,9j8,m,
+79c,66l,m,
+6ft,69v,m,
+6xk,6t6,m,
+6yg,7ts,m,Hafız Kurban Cami
+6lk,7vd,m,Hacı Silo Üreyil Cami
+4w7,1i4,m,
+95l,93n,m,
+6q2,3sb,m,
+65f,aix,m,
+882,78f,m,Merkez Cami
+89c,7yj,m,İstasyon Camii
+8e7,7pz,m,Hz. Ali Çarşı Camii
+7s4,853,m,
+78h,7u3,m,
+7v3,8wo,m,
+7sk,7nv,m,Fethiye Cami
+8v6,7wb,m,
+8vv,856,m,
+8me,7fc,m,
+8nb,73r,m,
+8l8,727,m,Kümbet Camii||Church of the Holy Apostles
+7hg,6wv,m,
+3gj,ke,m,
+67g,4z5,m,
+jea,s3v,m,
+8bu,7ia,m,
+1lg,bze,m,
+6lg,7b3,m,
+5x9,y7,m,

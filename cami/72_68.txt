@@ -1,0 +1,20 @@
+q75,nm,m,Sökün Köyü Eski Cami
+uf7,3us,m,Karadedeli Camii
+tbj,pz,m,Hüdede Cami
+tl5,1t1,m,Esenbel Camii
+si2,2ug,m,Arkarası Cami
+tj5,2jd,m,Olukbaşı Camii
+tcq,2df,m,Atayurt Camii
+t4z,ej,m,Esenbel Yeni Camii
+11zj,e0m,m,Yemişkumu Camii
+vhw,5hd,m,Emine Persentili Camii
+10ya,5q9,m,Hacı Ahmet Cami
+119s,69c,m,Kavaklı Camii
+xah,62q,m,Merdivensay Mahallesi Cami
+wle,6iu,m,Fatih Sultan Camii
+r3h,4ep,m,Altınkum Camii
+qcp,5kb,m,Mekan Camii
+zpl,b9k,m,Kızkalesi Mah. Merkez Camii
+sr5,40s,m,Gazi Çiftliği Camii
+12kq,27a,m,Firez Camii
+11cp,dh4,m,Merdivenlikuyu Camii

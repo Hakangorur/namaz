@@ -1,0 +1,20 @@
+idw,2fh,m,Jamia Masjid Ahle Hadees
+8va,kbt,m,Jamia Masjid Abu Bakar Siddiq
+z7e,2w,m,Ali Mosque Raza Abad
+12ba,lml,u,
+128v,lpg,u,
+12gn,lpi,u,
+10id,zzm,u,
+rk1,1vf,m,Jamia Masjid 24/2.r
+rw9,19a,u,Baba Wanan wali sarkar
+cu1,bw3,m,شاہی مسجد||Shahi Mosque
+csp,c0p,u,Imam Bargah Hebat Khan
+ikh,ov4,u,حضرت شاہ مقیم
+iop,ore,u,Syed Shah Muqeem
+2g3,by5,u,Faridia
+2fp,c3l,u,مدینہ
+28c,byt,u,
+5x9,prz,u,غوثیہ غلہ منڈی||Hanfia Ghosia Ghalla Mandi
+w54,168,u,ستگھرہ
+rk0,1vh,m,Jamia Masjid 24/2.r
+rgh,1ql,u,

@@ -1,0 +1,67 @@
+owy,boh,m,chokgonj jame mosque
+xgi,12kd,m,চৌধুরী বাড়ি জামে মসজিদ||Chowdhury Bari Jame Masjid
+vok,xtv,m,Chaudhury Bari Mosque
+11u8,l6z,u,Town Dewani Jame Mashjid
+10w5,jqx,m,Mostafapur Puran Bari Mosque
+mca,4ub,m,অমতলী মসজিদ||Amtali Mosque
+121q,66n,m,Dinarpur Sataeihal Boro Jame Masjid
+11gj,62u,u,Hazrat Shah Mushkil Hasan Mazar
+uar,4iq,m,Jame Masjid
+oui,27c,m,Doulatpur Dokkhinpara Jame Masjid
+oc3,1wm,m,Chargaon Jame Masjid
+mod,p0,m,Shaheb bari panjegana Masjid
+pz8,11yk,u,চাঁন পুর জামে মসজিদ
+106v,9x2,m,Binnigaon Jame Masjid
+10fs,kh8,m,Baitus Salam Jame Masjid
+104e,3xq,m,Khagaura Bazar Masjid
+10uk,kgk,m,Alhaz Alfata Jame Masjid
+1127,kgs,m,Masjid E Billal BTCL Jame Masjid
+11cx,khi,m,Darjir Mahal Jame Masjid
+11pf,k9t,m,Rashidbad Masjid
+11nm,l9d,m,Zila Parishad Masjid
+qmu,10rs,m,আমতলাবাজার জামে মসজিদ||Amtolabazar Jame Mosque
+qi9,10me,u,GURAIPHAR EIDGAH
+qhf,10mi,u,GURAIPHAR MOSJID
+i9l,1l9,u,Murarband Darbar Sharif
+p88,lzs,u,Lawachora Jame Mashjid
+10np,lf6,m,বনশ্রী জামে মসজিদ||Banashree Jame Masjid
+10yn,llq,m,মৌলভীবাজার সরকারি কলেজ জামে মসজিদ||Moulvibazar Government College Jame Masjid
+10xx,luz,m,
+n5u,hjy,m,Shahi Jame Masjid
+nck,hni,m,এলাহী জামে মসজিদ
+npf,ie3,m,Markaz Masjid
+pgs,teb,m,Jugibil Jame Mosjid
+nnq,i2v,u,Railway Jame Moshjid
+x3c,9qd,m,Shaharsree Jame Masjid
+10rf,k2y,u,খানকাহ ই চিস্তিয়া||Khanqa-e-Chishtia
+10w5,jqx,m,Mostafapur Puran Bari Mosque
+x37,9r9,u,Shaharsree Eidgah
+mej,crv,m,Satgaon Bazar Jame Masjid
+11hn,kpn,u,Moulvibazar Central Eidgah
+11jw,lau,m,Zila Parishad Jame Masjid
+yjb,k7w,m,Police lines Jame Masjid
+xhk,k33,u,Niteshwar Eidgah
+nr6,hgk,u,Sreemangal Eidgah
+nz1,iay,m,উপজেলা কেন্দ্রীয় জামে মসজিদ||Upazila Central Jame Mosque
+wrp,xx3,m,Fazalbagh Jami Mosque
+wt9,z66,u,Ashroygram Jame Mosjid
+xza,z1l,m,Tilagaon Jame Masjid
+12eq,112q,m,Mohajon Bari Masjid
+12h7,i5w,u,Shahbandar Eidgah
+zkw,iud,m,Khoja Masjid
+uhe,h6m,u,
+zjy,cpi,m,Udarai Jame Masjid
+1067,5rq,u,Paniumda Eidgah
+zzm,3xg,u,Khagaura Eidgah
+ndc,dab,m,Lamagaon Jame Masjid
+107j,5ob,m,Paniunda Central Mosque
+v6v,50a,u,Putijuri Bazar Eidgah
+oqs,29z,u,দৌলতপুর ঈদগাহ
+oq7,29o,m,Doulat Pur Jame Masjid
+nfm,idk,u,
+mnd,j1p,m,BTRI Jame Masjid
+11qi,kil,m,Paschim Bazar Jame Masjid
+11dv,9yn,m,Kagabala Mosque
+nxz,hxg,m,Sreemangal Jame Masjid
+nud,iii,m,Shyamoli Jame Masjid
+10mx,k5a,m,East Pagulia Jame Masjid

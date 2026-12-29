@@ -1,0 +1,177 @@
+4hq,o4u,m,مسجد سلطان البداد
+1rt,113g,m,مسجد م.إسحاق البكري
+366,hen,u,
+3iu,wk5,m,مسجد النهار
+5hy,smv,u,
+128h,e6x,m,مسجد علي بن أبي طالب
+100g,fsx,m,مسجد حذيفة بن اليمان
+2wp,hmt,m,مسجد بلال بن رباح
+srz,q2q,m,مسجد صخرة الكبير
+rh8,ofu,m,مسجد خليفة الشحومي
+qjp,oqa,u,
+op6,oxr,m,مسجد بِر الوالدين
+ogj,pfa,m,مسجد عدي ابن حاتم
+n2s,qqz,m,مسجد التوبة
+lzg,rno,u,
+ldu,sr7,m,مسجد السنة
+kv8,tew,m,مسجد الحسبة المركزية
+kuh,tyx,u,
+gcw,sqo,m,مسجد الحاج خليفة
+ekw,rev,u,
+diq,rbt,m,مسجد خليل الرحمن /المصطبة
+dbi,quq,m,مسجد عمر بن الخطاب
+cnd,qpw,m,مسجد خليل السيد
+8xe,tdu,u,
+k68,rgi,m,مسجد ابي بكر الصديق_رضي الله عنه_
+o7f,psr,m,مسجد النور
+2gp,x31,m,مسجد الخليفة الفاروق
+2gw,x3p,m,مسجد الخليفة الفاروق
+1x1,qnd,u,
+ij,xsl,m,
+3bz,uvc,m,مسجد الجامعة التطبيقية
+3oy,vst,m,مسجد سلمان الفارسي
+471,vno,m,مسجد الحاج محمد حمدان الحجاج
+40j,tf6,m,Abu Nuseir Mosque|مسجد ابو نصير
+11lc,u9f,m,the college mosque|مسجد الكلية
+8a8,n8g,m,
+1y7,q8w,m,مسجد صويلح||Swelih Mosque
+obs,q5f,m,المسجد العمري
+4hz,w81,u,
+75x,yeg,u,
+b5,rp9,m,مسجد الروضة
+3l,rr0,m,مسجد الروضة
+m11,o0a,m,مسجد ساكب القديم||The old Mosque of Sakib
+6lo,l4v,u,
+2ae,x1n,m,مسجد النبي محمد
+10sk,v9c,u,
+rvj,nb8,m,مسجد ام ياسين
+xc9,l01,m,مسجد زوبيا الكبير
+xhc,kod,m,مسجد زوبيا القديم
+z07,erv,m,ja'far al tayyar mosque
+11ai,f17,m,مسجد كفرالماء الكبير
+11rp,fba,m,مسجد أم المؤمنين
+rlq,tmf,m,مسجد ابو بكر الصديق
+rne,te2,m,مسجد عمر بن الخطاب
+2v0,hmj,m,مسجد
+48x,gz7,m,مسجد
+62w,gmb,m,مسجد زي
+3uw,j3c,m,مسجد بركة العامرية
+1070,fge,m,مسجد أبو حنيفة
+6l,x22,u,
+11k,t3l,u,
+l3c,v5f,u,الفرقان
+j32,ucs,u,ابن القيم
+jqj,vlz,u,النبي هود عليه السلام
+kxv,vei,u,اليرموك
+kdq,vjg,u,ابو هريرة
+jiz,ud4,u,الإمام الشافعي
+l56,vj0,u,سليمان الفارسي
+kuf,uvb,m,مسجد القِبلة
+kz6,uyn,u,الغفران
+jqd,ufi,u,التوبة
+jf4,8b9,u,الرضوان
+12ag,lfz,m,مسجد الاسكان ديريوسف
+11y8,n46,m,مسجد الحاج حسن
+123y,n31,m,مسجد عبد الرحمن الهاشمي ديريوسف
+11um,m0d,m,مسجد آل عليان مروان العمري
+11io,mwr,m,مسجد متعب بن رفاع رحمه الله
+12co,ttx,m,مسجد علي بن ابي طالب
+12hv,u39,m,مسجد وزاوية الشيخ الكردي
+12j5,uoi,m,مسجد عمر بن الخطاب
+12ha,11q3,m,مسجد الشيخ محمد بن بطي
+480,xzu,m,مسجد اسيا الشامي
+o16,jwa,u,المناره
+xs0,um2,m,مسجد عمر بن الخطاب
+11q6,c0a,m,مسجد الابرار
+11zf,c0t,m,مسجد التوبه
+128y,bzt,m,مسجد المكرمة الملكية جفين
+msy,t5t,m,مسجد فاطمة الزهراء
+jyj,rmf,m,مسجد ابو ذر الغفاري
+5ik,g44,m,مسجد النبي يوشع بن نون||Prophet Joshua Mosque
+su2,10k3,m,Mosqe Almushirafa
+o1a,jw9,m,المناره
+oim,qo5,m,مسجد الفوز
+s9e,c8m,m,مسجد هارون الرشيد
+sgo,10cy,m,مسجد الشيرفة
+vqt,fac,m,مسجد أم القرى
+11q2,c09,m,مسجد الابرار
+11zf,c0s,m,مسجد التوبه
+128x,bzu,m,مسجدالمكرمة الملكية جفين
+119w,em3,m,مسجد علي بن أبي طالب
+10jc,vis,m,مسجد الشامسي
+lb3,qjt,m,المسجد العمري
+5ln,qdh,m,Jerusalem Mosque
+ax,ztb,m,Mosa Al-Hadban mosque
+we,1025,u,
+7b,yz1,m,مسجد طارق بن زياد||tariq ben ziyad mosque
+46,1061,m,Muadh ibn Jabal Mosque
+vv9,fir,m,مسجد عامر بن الجراح
+viq,fzx,m,مسجد الزهراء
+vnc,gfs,m,مسجد عباد الرحمن
+vaa,gmp,m,مسجد العباس
+vdi,fcw,m,مسجد حصة
+vg5,fw1,m,مسجد صلاح الدين الايوبي||Salah Addin Great Mosque
+vi1,gnz,m,مسجد العين
+usg,gid,m,مسجد المكرمة الملكية
+vnp,fkx,m,مسجد ابو هريرة رضي الله عنه
+uz4,eti,m,مسجد الظهران
+vfb,e2b,m,مسجد رضا الوالدين
+vm6,h8z,m,مسجد القرامي
+vhw,fv8,m,مسجد القعقاع بن عمرو
+2us,u72,m,مسجد سليمان ناجي السويلميين
+1jr,xlo,m,مسجد ماريا القبطية
+rp3,lwm,u,
+tba,qt,u,
+tb4,ri,m,
+tbg,rc,m,
+3,wa9,m,مسجد مستشفى الملكة علياء||Queen Alia Hospital Mosque
+1dq,saq,m,مسجد الجامعة الأردنية||Jordan University Mosque
+19l,u9s,m,
+1cf,q18,u,المهاجرين والأنصار||Almuhajereen and alansaar
+258,pj1,u,
+8p,spa,m,مسجد طيبة
+yb,s2o,m,المرحوم الحاج سلمان كايد العساف||salim al assaf mosque
+1ec,rn4,u,Najih Khalaf|ناجح خلف
+1yb,s5i,m,مسجد الجبيهة||Al-Jubaiha Mosque
+4o6,ut8,m,Al-Falah Mosque|مسجد الفلاح
+2dg,qem,m,
+143,rw2,m,مسجد الفاروق
+27y,nsm,m,
+263,pfg,m,Sabraih Al Khateeb Masjed
+5s,s3u,m,kaied al assaf
+2f5,qwo,m,
+2sj,ru0,m,
+2o0,tpd,m,
+2lg,s49,m,
+4so,tml,u,Al Ansar
+3sl,t8k,m,
+53l,tb3,u,Noor Al Huda
+n0,s0j,m,مسجد سيد المرسلين
+4c5,stk,u,Hisham
+40f,uwu,m,
+49l,u7n,m,
+4fp,p9d,m,
+g8,txr,m,
+s5,uug,m,
+22a,ss1,m,مسجد الحاج التلاوي||Al Haaj Atillawi Mosque
+lil,udf,m,Al-Hashimi Mosque
+nni,jm4,m,الجامع العمري||Omari Masdjid
+y2j,e0h,m,جامع العرقوب
+30u,hdw,m,المسجد الكبير||Great Mosque of Salt
+366,hen,m,Haj Hamdi Mosque Alanis
+r2n,xga,u,
+wer,10cd,u,
+uzk,jw6,u,
+10az,kvc,u,
+11ul,m09,u,
+v4t,gp2,m,مسجد الخلفاء الراشدين
+v2l,g50,m,مسجد التقوى
+rer,xhi,u,
+xuh,fmt,m,مسجد الشهيد علي المقدادي
+xll,fa7,m,مسجد بيت ايدس القديم
+xct,f1n,m,مسجد حارة الوردة
+xri,f1e,m,جامع النصب
+xcj,ehm,m,جامع البلبيسي
+xn4,fat,m,مسجد المقداد بن عمرو
+tpy,gwz,m,مسجد عمار بن ياسر
+ju,tvt,u,

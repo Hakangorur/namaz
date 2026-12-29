@@ -1,0 +1,29 @@
+2lq,oz0,u,
+2g3,p72,u,
+2b3,pl1,u,
+2ey,pcv,u,
+28e,pcn,u,
+23m,pdt,u,
+1y4,pb3,u,
+1m2,pbe,u,
+br,n3r,u,
+ath,1n,u,
+94e,1lj,u,
+92k,16o,u,
+9fn,277,u,
+881,9sj,u,
+98,u5b,m,
+p1r,zq4,u,
+wkv,z32,u,
+mx,u6q,m,مسجد الرجحى
+b3,twp,m,مسجد ابن كثير
+dg,u8y,u,
+22,tre,u,
+1pp,t4c,m,مسجد المنطقة صناعية
+90,uc6,u,
+4h,tmz,m,مسجد عثمان بن عفان
+19j,szn,m,مسجد محمدعبدالله آلراشيد
+99k,1km,m,
+k1,mdt,s,مصلى العيد بالفرعه||Eid Musalla
+4h,tmz,m,مسجد عثمان بن عفان
+ahs,dr,u,

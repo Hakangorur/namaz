@@ -1,0 +1,40 @@
+2il,11x8,m,Mosquée Sidy Tall
+392,125l,m,Mosquée Salif Mbengue
+20x,11zl,m,Mosquée du Marché
+1y8,120z,u,
+1xs,11yq,u,
+2eu,125t,m,Mosquée de la Prison de Saint-Louis
+92,11vs,m,
+3q1,123o,u,
+1tt,11vy,u,
+21j,11vo,u,
+3rg,11y5,u,
+2g4,12b8,m,Grande Mosquée de Saint-Louis
+29k,126y,u,
+2de,125r,u,
+1mr,122p,u,
+1or,126m,u,keur cheikh suis Ahmed khoureychi
+1t1,127f,m,Masjid Al Ihsaan
+2uw,12df,m,
+264,1205,m,Mosquée Diaka Mouride
+27n,11ws,m,Mosquée Aladji Mawa
+1mo,11v3,m,Mosquée Galou Mar
+1xf,11yo,u,
+2pg,11y3,m,
+2jq,11y0,m,Mosquée Mame Ablaye Tidiane Niang
+2is,11wg,u,
+206,11z4,u,
+1s8,11wz,m,Mosquée Rue Gambetta
+czn,11rx,m,Mosquée de N'Diago مسجد اندياكو|مسجد اندياكو
+1gv,124f,u,
+1i4,11y6,m,Mosquée Adramé
+3lc,123b,m,Mosquée de Goxxu mbacc
+3fk,1258,m,mosquee idrissa mbengue
+318,121e,u,
+1iu,11vf,m,
+3q7,123x,u,
+3q1,123o,m,
+1gp,11x9,u,
+1rd,11zs,u,
+3qx,1241,u,
+1iv,11v9,m,

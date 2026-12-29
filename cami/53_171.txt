@@ -1,0 +1,29 @@
+kov,twr,u,महदैया कबरिस्थान||Mahadaiya Kabristan
+1112,24j,m,मस्जिद||Masjid
+qyj,y4,u,
+jvl,sb2,u,सानो मस्जिद
+mbh,qlr,m,नुरी जामा मस्जिद||Noori Jama Masjid
+h2q,rur,m,जाम्या मस्जिद||Jamya Masjid
+nch,r7y,u,मदरसा
+n3k,rkk,m,एक्वालिया मस्जिद||Ekwaliya Masjid
+n3o,rjw,m,फैजाने रजा मस्जिद||Faijane Rajaa Masjid
+hs7,pa8,m,नुरी मस्जिद||Noori Masjid
+mdn,pen,m,मस्जिद||Masjid
+nix,pz0,u,दाता गदाली साह मजार||Data Gadaali Sah Majaar
+n59,peg,m,बाबा मस्जिद मदरसा||Baba Masjid Madarsa
+n1r,pbg,u,बर्कते मदिना मदरसा||Barkate Madina Madarsa
+myt,pbh,m,नूरी जामा मस्जिद||Noori Jama Masjid
+s1b,1027,m,Nudi Masjid
+mg2,11vq,u,Sunni Idgah
+mfy,11iw,m,Madarsha Ahale Sunnat Rajaye Musatafa Nuri Masjid
+mj8,11lc,u,Islamic Mahjid
+min,11jp,u,Bhairab Babasthan
+me0,12fo,u,Mushlim Idgaah
+lhd,zky,u,Madarsha Gausea Rajaul Ulum
+li4,zmg,u,Madarsha Nuruholada Salfiya
+h8v,z03,u,Majjid
+b9b,lxz,m,Noori Jama Masjid
+bh0,mwh,u,Madarsa Jame Islamic Jaleshwor
+k32,shb,m,श्री गैसुल बारा मस्जिद||Shree Gaisul Bara Masjid
+k5m,tot,u,इदगाह महदैया||Idgah Mahadaiya
+kah,tsu,m,नुरी जामा मस्जीद||Noori Jama Mosque

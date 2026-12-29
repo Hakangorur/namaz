@@ -1,0 +1,27 @@
+8ly,fxv,u,Al Aman
+22z,t0d,m,Mosque Nour Al Medina|مسجد نور المدينة
+3f,ray,u,Centre islamique Bilal et culturel du Québec||Bilal Islamic & Cultural Centre of Quebec
+52o,vvl,u,Centre Communautaire Islamique
+3bp,l4y,u,Centre Aljisr
+2sy,yom,m,Baitul Ma'moor Mosque
+2eg,yd9,m,Mosquée Tawuba
+6nw,wh1,u,
+oh,sl8,m,Mosquée Al Falah
+38,sf5,m,Taiba Mosque
+x5,xeu,u,Fatima-Zohra
+29m,lfi,m,Mosquée Al-Rawdah
+4eu,pkh,u,Centre Culturel Khadimou Rassoul - Keur Serigne Touba - Nourou Darayni - Sope Se
+4ex,pkd,m,
+11y,ozf,m,Al-Andalous Islamic Center|مركز الأندلس الإسلامي
+5jt,nlc,m,Masjid Al Itissam
+22m,lr6,m,Madani Mosque|مسجد المدني
+s8,xrx,u,
+3zu,uxf,m,Al Qods
+1n6,msa,u,Centre Islamique du Quebec|مركز الإسلامي بكيبيك|islamic Center of Quebec
+3o4,iyk,u,Centre Culturel Islamique de Laval
+1q,rjn,m,Mosquée Baitul Mukarram
+3s,rku,m,Ahlilbait Mosque
+7mo,vk9,u,Centre Islamique Badr
+3nk,qje,u,Centre Islamique Libanais
+jf,di3,m,Masjid Makkah-Al-Mukarramah
+3uu,pkc,u,Fondation du Message de l’Islam||The Message of Islam Foundation

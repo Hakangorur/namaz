@@ -1,0 +1,5 @@
+bd5,2ca,m,
+g06,e59,m,جامع شهداء الواجب
+f6x,8xc,u,
+fnt,8zl,m,مسجد النجدي التاريخي||Najid historic mosque
+g7i,eji,m,

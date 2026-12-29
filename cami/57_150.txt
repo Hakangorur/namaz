@@ -1,0 +1,5 @@
+b8v,u3x,u,
+am6,tbf,m,Masjid-e-Aqsa
+at2,tdb,m,Ayesha Mosque
+az2,u5w,m,Maakka Masjid
+avk,ujj,m,Madina Masjid

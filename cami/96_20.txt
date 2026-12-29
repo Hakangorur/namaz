@@ -1,0 +1,16 @@
+p3a,2bn,u,Islamisches Kulturzentrum
+gcu,5ii,u,Türkisch-Islamischer Kulturverein
+h1d,896,m,Anadolu Camii
+m6m,zkw,u,Islamische Gemeinde Thannhausen
+ug5,bt,m,IGMG Neu-Ulm Camii
+jfh,rme,u,DITIB Türkisch Islamische Kultur Verein e.V.
+10p6,l6o,u,
+th2,o8q,m,Yunus Emre Moschee
+wf0,ce8,m,Kanuni Sultan Suleyman Camii
+nz4,c7k,m,Ahmed Yesvi Camii
+lac,6gf,m,DITIB - Mevlana Camii
+osj,3vz,m,IGMG-Moschee
+z70,l41,m,Ulu - Moschee
+z7j,l4g,m,
+xe8,vm4,m,DITIB Burgau
+tmg,1sv,u,VIKZ Neu-Ulm

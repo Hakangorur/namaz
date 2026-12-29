@@ -1,0 +1,4 @@
+10b4,pyl,m,Mesjid Al-Fatah
+znx,qmo,m,Mesjid Papkula
+10b4,pyl,m,Mesjid Al-Fatah
+znx,qmp,m,Mesjid Papakula

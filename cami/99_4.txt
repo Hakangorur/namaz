@@ -1,0 +1,7 @@
+vl3,niu,m,Mosquée Badr|مسجد بدر
+vax,ogb,m,Mosquée El Feth|مسجد الفتح
+vpe,nbn,m,Mosquée du 19
+vwr,iw4,m,Mosquée Al Mohssinine|مسجد المحسنين
+unf,mdh,m,Mosquée Annour
+t5b,pw6,m,Mosquée As-Sounnah|مسجد السنة
+w2g,oa1,m,Mosquée Chekkar

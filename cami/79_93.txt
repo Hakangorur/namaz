@@ -1,0 +1,18 @@
+1227,xay,u,Ağdam Cümə Məscidi
+71p,3an,u,Zabux Məscidi
+ke2,jku,u,Çöl Qala Məscidi
+k71,jkv,u,Aşağı Gövhər Ağa Məscidi
+k2j,jhn,u,Yuxarı Gövhər Ağa Məscidi
+11tp,euz,u,Dağıdılmış köhnə məscid
+10k8,gu7,u,Dağıdılmış məscid
+aca,393,u,Laçın şəhər məscidi
+iin,pq6,u,İmam Zeynülabidin Məscidi
+g3i,s85,u,Məscid
+1227,xb0,m,Cümə məscidi||Agdam Mosque
+k71,jkv,m,Aşağı Gövhər ağa məscidi||Lower Mosque
+k2j,jhm,m,Yuxarı Gövhər ağa məscidi||Upper Mosque
+k9x,jde,m,Saatlı Məscidi||Saatly Mosque
+xrf,dx9,u,Ağbaba məscidi
+r13,iku,u,Ağ Məscid
+x45,fsh,u,Köhnə məscid
+pm7,mk5,m,Kənd Məscidi

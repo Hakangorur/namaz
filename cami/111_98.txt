@@ -1,0 +1,122 @@
+rjs,62g,u,Тауфик
+nfs,frk,u,Ометлелэр
+8cj,n2b,s,Молельная комната||Prayer rooms
+l65,fjl,u,Бухарская
+orx,95p,u,
+nep,g80,u,Приход мечети Ометлеляр
+q7y,6oh,u,Ай-Нуры
+lzm,bk0,u,Жемчужина Веры Фатима
+11u3,nu5,u,
+kbp,hiq,u,Дин-Ислам
+4my,ow1,u,
+8lq,aib,u,
+nvl,tbn,u,
+tyl,sb9,u,
+j9k,m7y,m,Тан||Tañ Mosque
+n8a,p9z,u,Амина
+qg3,69e,u,Молельная комната
+ih2,hbk,u,Алтан имени Габдрахима Утыз Имяни
+v1d,p4k,m,Исламский центр Бердэмлек
+les,9vq,m,Закабанная мечеть
+t12,jcz,m,Ахтам
+jgz,huc,m,Хузейфа
+lu2,8u7,m,Мечеть Нурулла||Nurulla Mosque
+lu1,8tt,m,
+rjs,62e,m,
+o9o,ypw,m,
+yoh,7ct,m,
+o9p,ypj,m,мечеть имени Абдурахмана ибн Ауфа
+krj,8wk,m,Азимовская мечеть
+n3w,4t9,m,
+620,10pa,u,
+lfy,97i,m,Апанаевская мечеть||Apanaevskaya Mosque
+ll5,936,m,мечеть Аль-Марджани||Märcani Mosque
+l72,916,m,Бурнай||Burnay
+ldz,8ov,m,Голубая мечеть||Zangar Mosque
+lwn,8eu,m,Султановская мечеть||Sultan Mosque
+n8b,1kt,u,Азатдин Ирек
+elo,bm4,u,Камиль
+hio,e8v,u,Абу Али ибн Сина
+bij,m6f,m,
+p75,3hn,m,Рамазан
+iz4,b31,u,Приход Мечети имени Галимжана Баруди
+gmr,8v1,m,
+kht,8xu,m,Касымовская тюремная мечеть (ИК-2)
+lpf,8lb,m,Галеевская мечеть||"Galeev" mosque
+i0g,10h3,m,Мечеть "Кардашлар"
+mc4,hpp,m,Гаиля
+ur5,aff,m,Фатиха
+pw3,fss,m,Куддус
+ss6,2nu,m,Салихжан
+sp1,56f,m,Нур Ислам
+qut,h2f,m,Иман Нуры
+j7q,el6,m,Ризван
+ke3,jhm,u,Рашида
+ksn,kpb,m,Каусар
+kud,bb0,m,Энилер
+gkn,qn7,m,
+wgb,naa,m,
+vd1,oqz,m,
+kbq,him,u,Дин Ислам
+n0r,844,m,Кул-Шариф||Kul-Sharif mosque
+pbz,4o7,m,Ярдәм||Yärdäm
+hh4,bpw,m,Шамиль
+qg2,2i9,m,Сулейман
+fji,b26,m,Тынычлык
+nua,5ql,m,Раджаб
+w0,2gf,m,
+xh8,nh7,m,
+n4g,4t3,m,Бишбалта
+q7d,pqf,m,Шэриф
+ab0,gn1,m,
+lkq,aiv,m,Туган авылым||Tugan Avylym
+j2l,uo0,m,
+msl,9cd,m,Мечеть «Хэтер» («Память») Мемориально-культового комплекса МВД по РТ
+len,k5s,m,Билял
+rm4,inc,m,Габдельгаллям
+gid,7rw,m,Мечеть поселка Отары
+qfg,i3v,m,Ибрагим
+qcl,fc4,m,Муслима
+lsu,j55,m,Фархад
+qcf,frr,m,Шарафутдин
+szz,blo,m,Эмет
+oxm,6m3,u,Миргазиян
+vwu,bus,m,Кыйбла
+sx3,l89,u,Минзифа
+kr5,cxl,m,Мечеть поселка Аметьево
+10vf,top,m,
+nkz,kpa,m,Ислам Нуры
+oti,i21,m,Зайнулла
+9bi,u8t,m,
+ilx,l34,m,Хадича
+ebq,gk1,m,Ихлас Усады
+p65,hqt,m,
+drg,9fg,m,Мечеть поселка Петровский
+dmo,a2i,m,Атиляр
+bka,8ki,m,
+byb,o0d,m,
+bj6,m6k,m,
+tzm,rk6,m,
+y7n,2t1,m,
+pur,993,m,Булгар
+ok2,3yc,m,Рафик
+ksn,7us,m,Иске Таш||İske Taş Mosque
+olx,a8f,m,Казан Нуры||Kazan Nury
+ncd,8vn,m,Ирек
+jls,nex,u,Валидайн
+j9i,m7z,u,Тан
+mub,iam,m,Салах
+nbv,iy8,m,Ярулла
+ih5,hbz,m,Ал Тан имени Габдрахим Утыз –Имяни
+s1p,7kp,m,Рахматулла
+s02,hwb,m,Ислам
+i31,dz7,m,Гадел
+irz,to6,m,
+lt2,cbw,m,Рустам
+jqo,839,m,Аль-Иман
+8lo,aib,m,
+kiq,863,m,Розовая мечеть
+jzv,di3,m,Медина
+n5d,cxq,m,Рауза
+n5k,cxz,u,Рауза
+1086,2sb,m,

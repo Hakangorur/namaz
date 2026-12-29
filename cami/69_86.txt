@@ -1,0 +1,16 @@
+xwe,123k,m,جامع الشهيد
+x9s,vdf,m,جامع الصديق ابو بكر
+yhn,12hh,m,جامع الهادي||Al-Hadi Mosque
+yeh,11e0,m,مسجد الزبير بن العوام||Al-Zubair Bn Al-Awam Mosque
+xqw,123l,m,جامع الشهيد||Al-Shahid Mosque
+wjj,11r3,m,جامع السلام||Al-Salam Mosque
+ya8,11xc,m,جامع محمد رسول الله||Muhammad Rasul Allah Mosque
+y4k,11jt,m,جامع المحمود||Al-Mahmood Mosque
+x05,11rt,u,
+xl8,11n8,m,جامع العز بن عبدالسلام
+xbr,10xc,m,جامع الحميد
+xby,127x,m,جامع الرحمة الالهية
+x88,vrj,m,جامع النور
+x1p,vuy,m,سوق الصينية الجديد
+x2u,vxj,m,جامع أحمد السيد
+wn6,121i,m,جامع الفتاح||Al-Fattah Mosque

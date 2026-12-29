@@ -1,0 +1,5 @@
+icr,27s,m,上海浦东清真寺||Shanghai Pudong Mosque
+o11,v1,m,江湾清真寺||Jiangwan Mosque
+icq,27z,m,浦东清真寺||Pudong Mosque
+icl,27n,m,上海浦东清真寺||Shanghai Pudong Mosque
+o0x,v4,m,江湾清真寺||Jiangwan Mosque

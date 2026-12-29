@@ -1,0 +1,101 @@
+1no,zkw,u,
+1de,kzw,m,Džamija Vasići
+jvj,6yn,m,Džamija Rašljani
+62w,4uq,m,Džamija Mramor
+mcu,d9q,m,Stara džamija Ćoseta
+203,qr4,m,Džamija Seljublje
+g6h,1g2,u,
+ff5,1wr,u,
+p3,2el,u,
+m79,dwk,u,
+mc4,d4o,u,
+d0q,7w,u,
+5x3,iq,u,
+7yk,dnc,u,
+my,fzd,u,Mekteb Vršani
+9f1,4xo,u,
+du7,or,u,
+3xl,1d7,u,
+boq,5j9,u,
+d10,7t,u,
+4gv,kbq,m,Zadragačka džamija
+s7f,mud,u,
+6uh,zq1,u,
+fii,2u2,u,
+rhe,ngr,u,
+g51,tqm,m,Atik džamija
+22l,ixk,m,Džamija Simin Han
+tps,llq,u,
+201,qre,m,
+ll6,d2t,u,
+4e5,k8z,m,Čaršijska džamija
+4bw,kdu,m,Potočka džamija
+u31,ood,m,Džamija Gunja
+i6y,nyd,m,Džamija Ratkovići
+g0f,tj3,m,Čaršijska džamija
+g7l,tau,m,Džamija Kovačevića mahala
+43g,k1d,m,Hadži Huseinova (Poturmahalska) džamija
+4lu,2dq,m,Džamija Huskići
+n1h,hmw,m,Džamija Palanka
+asm,419,m,
+a91,4ea,m,
+ta1,nt0,m,Savska Atik džamija
+sxy,mca,u,
+t9s,nhh,m,Bijela džamija||White Mosque
+q6q,mgk,u,
+q6q,mgn,m,Džamija Omerbegovača
+mih,fbt,m,Džamija Ograđenovac
+mt,o7u,m,Džamija Babina Luka
+153,npm,u,Mekteb Babina Luka
+3,nbp,m,Džamija Kikači
+3dt,cp0,m,Džamija i kulturno-obrazovni centar Amber-hatun
+265,f0x,m,Džamija sluge dvaju harema Kralj Abdullah Bih Abdulah Aziz Ali Saud
+2t1,du9,m,Gazi Turali-begova (Poljska) džamija
+pcb,hha,m,Stara Džamija Brka
+pft,hc4,m,Džamija Brka Nova
+32u,ddu,m,Atik, Behram-begova džamija
+1yh,bqq,u,
+1zi,h75,m,
+h2c,o08,m,Džamija Džihani
+h8i,o2a,m,Džamija Brdo
+h4p,obl,m,Čaršijska džamija
+gsp,oqj,m,Džamija Mahale
+gyg,ram,m,Džamija Gajevi
+hhd,kdm,m,Džamija Brnjik
+ezp,e36,m,DŽamija G. Humci
+emj,f10,m,DŽamija D. Humci
+dck,hw6,m,DŽamija Nahvioci
+ij9,gvb,u,
+kvb,kq5,m,DŽamija Šatorovići
+qss,z6e,m,Džamija Azizija
+2vf,ddm,m,Jalska (Mehmedagina) džamija
+2zj,dkd,m,Čaršijska (Hadži Hasanova) džamija
+2sc,d6x,m,Brđanska džamija
+25l,du2,u,
+3ae,1wo,m,Džamija Turski Lukavac
+2u3,cyo,m,Mejdanska (Dželal vaiz Mehmed-Ali) džamija
+36c,dr6,m,Džindijska (Huseina Čauša) džamija
+2ui,gvo,m,Džamija Sepetari
+1qd,gf8,m,Svijetla džamija
+29v,baa,m,Džamija Mladije
+2yb,avj,m,Džamija Moluhe
+2n9,cet,u,
+3w1,ctx,m,Džamija Tušanj
+535,ez8,u,
+3y4,etf,m,Hadžijska džamija
+63j,6l6,u,
+4o3,k5i,m,Bijela džamija
+2fp,2i2,u,Islamski Centar Lukavac
+gl,qrg,m,Džamija Hrasno Donje
+28l,2ux,u,
+7vk,1156,u,
+snh,n2x,u,
+t4m,n64,m,Hadži Pašina džamija
+il0,j1f,m,
+kf2,c4d,m,Nožin-agina džamija
+ke8,bzq,m,Džamija Maoča stara
+knf,c30,m,Džamija Maoča nova
+loz,ev0,m,Džamija Gornji Rahić
+rf7,kiu,m,Džamija MZ Brod
+qt1,ytt,m,Begova džamija
+19c,63h,u,

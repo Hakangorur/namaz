@@ -1,0 +1,28 @@
+qn2,254,m,Magbaola Community Mosque
+sgp,5ac,m,Al Qudus Mosque
+hc0,ot7,u,
+rz2,2iv,m,Masjid Community Mosque
+srl,4ro,m,Makongoyama Community Mosque
+qk2,101,m,Masjid An Numaan Mosque
+q2c,1o4,m,Magbanamaty Community Mosque
+psp,1za,m,Ma-paira Central Mosque
+pv7,4j1,m,Garhun Community Mosque
+ptz,4wv,m,Songo Loko Community Mosque
+ntj,5i,m,Rogbere Community Mosque
+odm,4ho,m,Mahaine Community Mosque
+oa8,4nv,m,Maselor Community Mosque
+o6w,4gv,m,Masorie Community Mosque
+nqa,5lj,m,Rogbonga Community Mosque
+n08,3v,m,Makomba Community Mosque
+nft,1n1,m,Makoribondo Community Mosque
+myf,4e6,m,Fabaina Community Mosque
+mhu,3a9,m,Ma-fola Community Mosque
+m80,3x3,m,Gbowela Community Mosque
+mh9,4gt,m,Makono Community Mosque
+lr4,5f,m,Manalo Mosque
+lnc,2gp,m,Gbonkowalie Community Mosque
+lym,361,m,Ma-swar Community Mosque
+m08,4pn,m,Gbovehun Community Mosque
+km9,1ih,m,Basharia Mosque
+ko4,1ib,m,Fogbo Community Mosque
+mmh,1xq,m,Foiya Community Mosque

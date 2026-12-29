@@ -1,0 +1,41 @@
+2tw,lu3,s,Gebetsraum||Prayer Room
+1jq,38h,m,DITIB Moschee
+gv8,94b,m,DITIB - Mescidi Aksa Moschee
+nww,cg7,u,
+kh3,jgr,u,Islamische Gemeinschaft Stuttgart e.V.
+nlb,gnw,m,Al-Madina-Moschee
+15q,4zc,m,IGMG Moschee Tübingen
+s56,dvd,m,Atib Merkez Camii
+ng2,h2y,u,Islamisches Zentrum Stuttgart e.V.
+iad,nxe,u,Esslinger Kulturzentrum zur Integration-und Bildungsförderung e.V.
+knm,ddt,u,AL UMMA
+v8t,6ec,m,Ahi-Evran-Moschee
+nto,g31,u,Islamisches Kulturzentrum für Bosnier e.V.
+dbj,hja,m,Ulu Camii
+b24,yqv,m,Sultan Ahmet Moschee
+oxk,5du,u,DITIB Ditzingen
+e2n,s19,m,Kuba Moschee Köngen
+p4s,nbs,m,Nasir Moschee||Nasir Mosque
+mq8,dwr,m,VIKZ Moschee
+r5c,cw1,m,Ayasofya Moschee Kornwestheim
+o5h,h95,u,Khaled Ben El-Walid
+pql,czi,m,Islamische Gemeinde Zuffenhausen
+f8l,gg,m,Bosnische Moschee Böblingen/Sindelfingen
+ohb,d6i,u,künftige DITIB Mosche
+zjw,f8h,m,Fatih-Camii-Moschee
+g7g,nwq,u,Nuru Osmaniye
+zuk,5pe,u,Türkisch Islamischer Kultur- und Sportverein
+gw9,vk6,m,ATIB Plochingen - Türkisch-Islamischer Kulturverein e.V.
+knp,ddy,m,
+h39,7p,u,Milli Türk İşçiler Cemiyeti
+f7h,ge,m,Deutsch-Türkisches Kulturzentrum
+fav,f9,m,Ulu-Moschee
+fdo,gw,m,Islamische Kulturgemeinschaft
+rzg,34l,m,DITIB-HEMMINGEN e.V.
+hzf,oez,m,Yunus Emre Camii
+hpm,p4v,m,Moschee Esslingen Fatih Camii
+rz2,34m,u,DITIB-HEMMINGEN e.V.
+g8h,nx5,m,
+v28,ekk,u,Zentralmoschee Ludwigsburg
+knx,ddt,m,
+knw,de8,m,

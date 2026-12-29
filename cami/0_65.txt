@@ -1,0 +1,112 @@
+iyi,2wr,u,
+usi,9c9,m,Buwate Mosque
+tgt,9y3,m,Najeera Mosque
+jn2,ahm,u,
+z4s,527,m,Mosque
+zrh,49v,m,Kiti Mosque
+pdc,41h,u,
+tqn,101w,u,
+x5n,4fq,m,
+rd3,5gz,u,
+jhj,2st,u,MASJID JAMIA LUNYA
+sa8,82p,m,Kisaasi Mosque
+ngd,7ta,m,Masjid Jamia Mosque
+md8,4uv,u,
+i4v,3xd,u,
+paz,95v,m,MUBS Mosque
+lq0,4xx,u,
+ppf,4dn,m,Kasubi Mosque
+s2d,5d3,u,
+qbd,7kx,m,Kololo Jamia Mosque
+scw,xly,m,Luzira Mosque
+jze,oaz,u,
+ghy,3ec,u,Mashid Shazir
+sc2,ogx,u,
+jkk,a7c,u,
+mx9,3rl,u,
+sd5,9mo,u,
+112v,5kt,u,
+g83,3a5,u,
+jjg,a6w,m,Katongo Mosque
+re1,8tq,u,
+jtp,ajm,u,
+smm,5ka,u,
+jt2,ak2,u,
+r6t,9rx,m,Kyambogo University Mosque
+w7u,5da,u,
+s92,4d5,u,
+sfn,47p,u,
+s4i,4jq,u,
+s4q,4cn,u,
+sbj,4fq,u,
+r6o,c3d,u,
+tbk,4aa,u,
+r1w,cjd,m,Masjid Shuurah - Bweyogerere
+shq,avp,u,
+vkr,79u,m,Masjid Taqua
+mu3,601,u,
+ufw,crt,m,Janda.Mosque
+tlt,58p,u,
+tl9,4ln,u,
+nrk,bp3,m,Bbiina Mosque
+oc2,5af,m,Uganda National Mosque
+tbk,4aa,m,
+oc8,5af,m,
+mza,7xr,m,Kassam Mosque - Kabalagala Islamic Center
+jte,7hg,m,Answari Masjid
+x5r,4fk,m,
+y6h,e3,m,Kilyagonja Mosque
+nzk,7d4,m,Kibuli Mosque
+nqb,8bv,m,Masjid Shuurah Mosque
+nmp,7tg,u,
+jhh,2sv,u,
+pg8,5hx,m,University Mosque
+jt3,ak3,m,
+u2m,3m9,u,
+l7i,8xt,u,
+qi1,aaq,m,Nabisunsa Girls' School Mosque
+rwt,5s9,m,Kyebando Mosque
+o7x,5hf,u,Aga Khan Jamathkahna
+73z,4f,u,
+sd1,xly,u,
+sco,xm1,u,
+s1u,4qv,m,
+s1f,9l8,u,Majid Abubakar Swidq Kiwatule
+rfo,4sc,m,bwaise mosque(masjid jamiah)
+rv3,3zt,m,Kirwana Mosque
+sab,3ci,m,Lugoba Mosque
+jwd,39x,m,Ibun Masood Mosque
+nm7,5tj,m,Swidiq Mosque
+jn0,ahm,m,Ggaba Bunga Islamic Foundation
+jjs,a6f,m,
+sjy,5tf,m,
+jtk,ajp,m,
+lpx,4xt,u,
+wdz,2cm,m,KOFS Mosque
+jth,ajk,m,
+su2,4rb,m,
+rnt,6d2,m,
+s90,4da,m,Hajji Katerega Mosque
+sfq,47s,m,
+s44,4jg,m,
+rjp,4jy,m,
+s7u,7js,m,Masjid Yusuf Bakuuba
+pfx,5pe,m,
+pfi,5p4,m,
+lae,52g,m,
+sxh,5x3,m,
+nsa,7nn,m,Ummu Abdu Latif Mosque
+r6q,9g5,m,
+qfw,6xb,m,
+ssp,4n6,m,
+s8x,4og,m,
+rp5,4yz,m,
+s1x,4qq,m,
+tb9,4aa,m,
+st8,4nu,m,
+sbh,4ft,m,
+thl,505,u,
+rjw,jmq,m,
+piv,5lq,m,Wandegeya Mosque
+rkd,3o5,m,
+sse,1oz,u,

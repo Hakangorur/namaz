@@ -1,0 +1,33 @@
+1ma,vae,m,
+td,vw8,m,
+v5,rlc,m,
+1y0,yrz,m,Uzunkaya Köyü Camii
+1sy,xk8,m,
+1wl,wsf,m,Derepazarı Sahil Camii
+1wc,wuk,m,Derepazarı Merkez Camii
+1dn,wy1,m,Derepazarı Merkez Camii
+1ja,wao,m,Tersane Merkez Camii
+19v,vxq,m,
+1mh,ugo,m,
+nx,thh,m,
+wn,sjt,m,
+18b,t4i,m,
+75,tty,m,
+dz,yrs,m,
+11k,ycq,m,
+g5,sf1,m,
+bv,rox,m,
+2w1,11vw,m,
+hf,w2p,m,
+ow,xlw,m,
+11r,x8g,m,
+mr,12hb,m,
+2,t6y,m,
+1k5,11wc,m,
+2vt,12el,m,
+24p,yf7,m,Bürücek Köyü Camii
+278,10rw,m,
+1nj,t55,m,
+1vl,wo1,m,Sohtorik Camii
+256,xwa,m,
+ws,ruh,m,İyidere Merkez Camisi

@@ -1,0 +1,3 @@
+icc,708,u,Moschea di Monte San Giusto
+nn8,gwt,u,Centro Islamico Civitanova Marche
+el9,dib,u,Centro culturale islamico del Fermano

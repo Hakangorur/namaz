@@ -1,0 +1,14 @@
+1lz,g0j,m,Masjid Al Ihsan
+b05,90z,m,Masjid Al-Ikhlas
+jn8,8qd,m,Masjid Jami Al Makmuriyah
+59x,6qb,m,Masjid As-Sya'adah
+jfv,8oo,m,Mushalla Bahrul Ulum
+k4a,7vd,s,Musholla Darussalam
+k88,7sn,m,Masjid An Ni'mah
+qrx,5zh,m,Masjid Al Hidayah
+qpg,5yp,m,
+qqp,5ez,s,Musholla Al Muslimat
+r1s,59y,m,Masjid Al-Janatunnaim
+qn8,5aq,m,Masjid Al Falah
+qlz,567,s,Musholla At Taqwa
+qoa,565,s,Musholla Al Ummahat

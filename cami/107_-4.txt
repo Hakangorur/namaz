@@ -1,0 +1,241 @@
+mce,ig6,u,Madrassa Mahmoodia
+lhl,g75,m,Madinat Al-Zahra Grand Mosque
+mz1,g8c,u,Al-Mustafa Centre
+11s5,zmo,u,Harrogate Islamic Association
+pv6,gv7,m,Shipley Masjid Association
+o6b,10x6,u,Al-Towbah Islamic Centre
+eeo,sc1,m,Makki Madani Masjid
+h6e,959,u,Faizan-e-Madina
+mgf,hom,u,Islamic Mission College
+g66,q7k,s,Healey Musallah
+bo1,fz5,u,Faizan e Madinah
+oai,zzs,u,Jami al-Imam Ahmed Raza Khan Barelwi
+dq5,q4j,m,Baitut Tawheed Masjid
+exa,sir,m,Madni Masjid
+dh8,s0m,u,Darul Ilm
+gym,rj4,m,Masjid Ar-Rashideen
+nv6,11s6,u,The Al Noor
+ajg,fs8,m,Shah Jalal Masjid
+dr6,pu8,u,Faizan-e-Madinah
+egg,tw1,m,Masjid As-Salaam
+nyc,ztt,u,Al-Rahmah Faith Centre
+l9z,z5g,m,Al Madina Jam-e Masjid
+h94,a32,u,Islam Halifax
+gen,s6m,u,Al-Hashim Academy
+eqd,rou,u,Islamic Tarbiyah Academy
+mdz,ics,m,Masjid Doha
+b19,evr,m,Jamia Masjid Abu-Bakr & Islamic Centre
+ahd,f8c,m,Jam-E-Masjid-Bilal
+ngg,yhd,u,The Green Room
+nhs,10eh,m,Lincoln Green Mosque
+o0q,xc4,m,Al Madina Jamia Mosque
+mg6,hnf,m,Jamia Mosque Tabligh-ul-Islam
+ca6,gho,m,Markazi Jamia Masjid Riza Islamic Centre
+pwr,yqg,u,UKIM Iqra Centre Leeds
+dw6,qho,m,Anwar-E-Madina
+mas,gs6,m,Jamia Tabligh Ul Islam Masjid
+nxu,h91,m,Jamia Mosque Tabligh-Ul-Islam
+f60,rnr,m,Masjid Talha
+dr7,11jx,m,Markazi Jamia Masjid
+gnt,vcp,u,Upper Soothill Islamic Centre
+ezc,sq9,m,Masjid Salahuddin
+m8z,iko,m,Salahadin Mosque
+mkk,kwd,u,Baitul Hamd
+fvo,qqm,m,Baitul Atta Mosque
+myf,lam,m,Al-Amin Jame Masjid & Madrasha
+bna,gzs,u,Baitus Samad
+ehp,qjj,m,Masjid E Madani
+n4b,m0u,m,Jamia Masjid Ya Rasool Allah
+mn4,kyk,m,Abu Bakar Masjid
+ner,i5m,m,Muhammadi Masjid
+ssq,71g,m,Muhammadi Masjid
+nxt,kmx,u,Imam Yusuf Motala Academy
+lp0,gon,m,Masjid As-Sunnah
+a81,fm9,m,Hanfia Masjid
+h3h,9np,u,AICP Sunniyy Centre
+e3u,ch1,m,Elland Masjid
+exv,suy,m,Jamia Masjid Abu Bakr Siddique
+nzw,wy4,m,Makkah Masjid Mosque
+mcj,ij3,m,Jamia Masjid
+mdj,ia6,u,Astana Aliya Naqeebiya
+n6a,ihv,m,Masjid Nimrah
+m3y,im5,m,Shahjalal Masjid
+n82,in4,u,Madinatul Uloom
+mre,jxl,m,Jamia Masjid Faizan E Attar
+nch,inu,m,Tawakkulia Jamia Masjid & Islamia Madrasa
+mpv,hos,m,Masjid Nusrat Ul Islam
+ngm,hz6,m,Central Jamia Mosque
+mka,ktu,u,Ghausia Mehria
+ne4,k2s,u,Ghausia Chistia
+ndb,jto,u,Jamia Muhammadiyah Qadriyah
+m9h,hc6,m,Masjid Noorul Islam
+mq6,kfx,m,Jamiyat Tabligh-ul-Islam Mosque
+m7v,g8b,m,Tabligh-ul-Islam Mosque
+mgp,h54,m,Al Huda Masjid
+m3n,h9y,m,Jamia Masjid Milat E Islamia
+n0w,kng,m,UKIM Byron Masjid
+not,hws,m,Masjid-E-Quba
+ncx,hjg,m,Masjid Bilal
+ncg,kf9,m,Jamia Abu Hanifa Mosque
+lhy,i4y,u,Al Mahadul Islami
+les,it7,m,Madni Masjid
+lso,keg,m,Jamiyat Tabligh-ul-Islam Mosque
+lcw,ilr,m,Jamia Mosque Tabbligh-Ul-Islam
+ld0,i9k,m,Jamiya Masjid Tabligh-Ul-Islam
+l9r,ie8,u,Al-Hira Islamic Markaz
+lpy,gvz,m,Sultan Bahu Masjid
+nbg,gj1,m,Masjid-E-Umar
+nai,gjb,u,Girlington Muslim Welfare Association
+lbs,hjc,m,Masjid Umar
+nkq,gmm,m,Jamiyat Tabligh-Ul-Islam Mosque
+lit,gt6,u,Mazhar E-Islam Ghousia
+mmn,llp,m,Umm ul Qura Islamic Centre
+nz4,h12,u,Madrassah Misbahul Uloom
+njz,gaw,u,Islamic Center Auradey Naziria
+oi6,jfu,m,Iqra Masjid
+nop,lig,m,Sayyidah Aminah Jamia Masjid
+o4v,gql,m,Jamia Usmania Mosque
+nlp,lpn,m,Noor-ul-Islam Mosque
+mum,mbq,m,Masjid Ibraheem Education Center
+ore,hdq,m,Shipley Masjid
+os4,hj7,m,Jamiyat Tabligh-Ul-Islam Mosque
+l8u,fru,m,Masjid-At-Taqwa
+ou9,hfc,m,Jamia Masjid Shan-E-Islam
+kps,gcm,m,Faizan E Raza Masjid
+pcq,iy0,m,Masjid Ayesha
+nc1,e7i,u,Hussain Islamic Academy
+myv,jv5,m,Al Abrar Academy Masjid
+nlx,gp2,m,Masjid Noor
+mxj,kbe,u,Al Hikmah
+o0x,jmb,u,Bayt Al Qaim Centre
+nbz,h8r,m,Jamia Masjid Naqshbandia Aslamia
+ns2,hnv,u,Anjuman e Haideria
+nvf,icy,m,Masjid E Hamza
+n90,ibj,u,Mohiuddin Institute
+n7i,inc,u,Jaamiah Khatamur Rabiyeen
+mtj,ial,u,Sufat-ul-Islam Association
+njg,i7r,u,Bradford Islamic Centre
+oo7,hhq,u,Madrasah Abdullah Bin Masood
+npf,gun,m,Faizan e Makkah Masjid
+my0,kk8,u,Jalalabad Islamic Association
+mqr,le5,u,Jamia Muhammadia
+mzo,lfh,u,Madrassah Jamiah Farooqiah
+lcx,h49,m,Jamia Islamia Rizvia Mosque
+m0u,hlr,u,Hussainia Islamic Mission
+m3b,ka9,u,Madrasah Baitul Ilm
+rwu,6jh,m,Al-Amin Masjid
+nsr,x9o,m,Makki Masjid
+h4m,9li,u,Al Jamia Al Zahra
+h4t,9nn,u,Jeelaaniyy Building
+g9e,sln,u,Pakistan Muslim Welfare Society
+alb,g2r,m,Jamia Masjid Ghausia
+fol,shg,u,Madresah Taleemudeen
+e2u,r3i,u,Islam Dewsbury
+d8f,rsy,u,Raza Education Centre
+d8s,rxv,m,Masjid E Noor
+ge2,sal,m,Ummah Masjid
+dcp,sj9,m,Masjid Bilal
+ehj,qp9,m,Faizan E Madina Jamia Masjid
+tef,6aj,u,AlHikmah Project Keighley
+bb0,g8u,m,Masjid Usman
+aib,g1x,m,Madni Jamia Masjid
+duo,sfb,m,Masjid Al Hidayah
+dst,rz0,m,Masjid Heera
+fx4,qlm,m,Masjid Al-Hira
+dyw,si8,u,Madrassah Islamiyah
+g56,sgc,u,Madressa-E-Zinatul Islam
+gw0,9dm,m,Makki Masjid
+o73,10eg,u,Faizan e Madina
+c7g,gsm,m,Markazi Jamia Masjid Anwar-e-Madina
+c7k,gll,m,Masjid Ibrahim
+e2c,piw,u,Naqshbandiyya Mujaddadiyya Aslamiy
+fz1,rom,u,Jamia Ghausia Madressa
+sdg,6np,m,Abuzahra Mosque
+sel,6sd,m,Madinah Mosque
+c8l,g95,m,Masjid Omar
+e5w,sr3,m,Masjid e Umar
+e5f,seg,m,Masjid Ghausia
+bj8,g5x,m,Masjid Iman
+hdp,9d4,u,Madrasah Ghosia
+fpk,swy,u,Jamia Al Saeed
+h1y,8gz,m,Jami' Masjid Noorani
+d69,t27,m,Masjid Quba
+gmy,sk6,m,Masjid Taqwa Park Road
+dvf,pum,m,Jamia Masjid Ghausia
+s60,6tq,u,Al-Hidaayah Foundation
+a5h,ed4,u,The Eden Centre
+ge5,r3t,m,Masjid Quba
+gha,t4y,m,Dawatal Islam Mosque
+cab,ghk,m,Markazi Jamia Masjid Riza Islamic Centre
+sl6,7j4,m,Markazi Jamia Mosque
+mzj,iia,m,Bradford Central Mosque|Jamiyat Tabligh-ul-islam Central Mosque
+nl8,hru,m,Jamia Masjid Hanfia Mosque
+lmv,i0w,u,Al-Mustaqeem Centre
+m9w,h8p,u,Madrassah Noorul Islam
+n88,jpj,m,Al‐Mahdi Mosque
+mxm,ka4,u,Jamiyat Tabligh-ul-Islam
+kk2,i2b,s,Wibsey Musalla Jummah Salaah
+lur,f5j,s,Musalla Salaam
+kvm,dml,u,Al Hidaya Academy
+em6,rua,m,
+l7k,ir4,m,Markaz-E-Masjid Dar-Ul-Irfan
+liz,j5t,u,Al-Falah Centre
+n05,i6a,u,The IslamBradford Centre
+o4x,11ip,m,Markazi Jamia Masjid Bilal
+h7y,9uu,m,Jamia Masjid Madni
+gyg,8t9,m,Jamia Masjid Ahl-e-hadith
+sg4,6wp,m,Central Jamia Mosque & Madrisa (Highfield Branch)
+san,6wm,m,Shahjalal Jami Masjid & Jamia Quraniah
+m9m,jfk,m,Firdaws Mosque
+mz1,gr1,m,Adam Masjid
+n4m,fqg,u,Al-Hikam Institute
+dyt,soz,m,Markazi Mosque
+e73,sge,m,Masjid e Zakaria
+pjl,goc,u,Markaz Al-Furqaan
+og6,evo,m,Jamiyat Tabligh-Ul-Islam Mosque
+mt9,vy6,m,Jamia Masjid Ghousia
+mod,knl,u,Jami'ah-tul-Madinah
+mp4,kp0,m,Faizan e Madina Masjid
+mpj,kb4,m,Baitul Aman Jam-E Mosque
+g5r,se0,m,Masjid e Mahmoodiya
+em7,rus,m,Jamia Masjid Gulzar-E-Madina
+42b,12cm,u,Barnsley Muslim Community Centre
+l2r,ytg,m,Masjid Ibraheem
+l8n,yj6,m,Abu Huraira Masjid
+nu1,go7,m,Masjidur Raashideen
+mo0,kdb,m,Masjid Usman
+lxw,hst,m,Al-Jamia Suffa-Tul-Islam Grand Mosque
+aqg,fm1,m,Jamia Masjid Noor
+dt1,11e7,u,Al Markaz Ul Islami
+ocv,f5l,m,Masjid Nur
+fa8,r2x,m,Masjid Uthman
+n74,xye,u,AhlulBayt Cultural Centre
+mu8,lpx,m,Madni Jamia Masjid
+svy,70r,m,Ghousia Mosque
+g7t,rq5,m,Masjid Noorul Islam
+g7q,rm5,m,Masjid Noor
+fjo,s5s,m,Masjid Hilal
+nv8,y8b,s,Cemetery Lodge Prayer Room
+qz6,z3h,u,The Lingfield Centre
+fnl,sgo,m,Jame Masjid
+fj2,si7,m,Jumma Masjid
+n8t,lq3,u,Madrassa Abbassiya
+fae,rxp,m,Ilaahi Masjid
+lg5,y6n,u,South Leeds Al Noor
+lby,ygs,u,Kashmir Muslims Welfare Associatian Leeds
+obi,zsd,m,Al-Amin Masjid
+r05,10ol,u,Baab Ul Ilm Centre
+o66,10m4,u,Leeds Islamic Centre
+ogt,1118,m,Shahjalal Jamia Masjid
+od4,10ug,m,Masjid Quba
+ga3,p4a,m,Central Jamia Masjid Al-Haramain
+g6b,p4v,m,Makki Mosque
+g2y,p36,m,Kanzul Iman
+s35,782,m,Baitul Haleem Mosque
+g5p,s1y,m,Madina Masjid
+g7o,s2g,u,Madressa Islamiyah
+nnb,xbm,m,Leeds Grand Mosque
+n6r,dp5,m,Jamia Masjid
+cj4,gjm,m,Baitul Tauhid Mosque
+g6w,rz9,u,Madressa Islamiyah (Old Madressah)
+h7u,9zk,m,Jamia Masjid Ghousia

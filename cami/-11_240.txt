@@ -1,0 +1,312 @@
+tfd,i54,u,Islamic Centre of Sinjai
+meh,ny,m,Masjid Ikhwanusshafa
+sga,b3j,m,Masjid Nurul Iman Tana ToaE
+qp6,dyv,m,Masjid Asma Takkuro
+iry,6ux,m,Masjid Nurul Ilmi
+gub,8ko,m,Masjid Nurul Hayat Sapaere
+cga,56q,m,Masjid Nurul yaqin Pattoengan
+clf,4ps,m,Masjid Fatimah Pattoengan
+m1f,di1,u,Nurul Hasanah
+lze,df7,u,Al Firqatun Naajiah
+kmp,d71,u,
+kvm,d01,s,Musholla Al ikhlas
+l9a,dc4,m,Masjid Lappacilama 2
+lii,d7e,m,Masjid Lappacilama
+lxz,dz3,m,Masjid Muhammadiyah
+iwi,cc4,m,Masjid Besar Nurul Amal Bikeru
+jj8,c4o,m,Masjid Sunnatul Huda Cappa Buluq
+kj1,c30,m,Masjid Jabal Nur
+kso,cj6,s,Musholla
+ek5,pja,u,
+9s,l49,u,
+d8v,aeu,m,Mesjid Nurul Huda
+twy,lb6,m,
+d22,al8,m,Mesjid Jabal Taqwa||Jabal Taqwa Mosque
+cya,ams,m,Mesjid Siti Aisyah
+rjd,h59,u,
+8nq,ajd,u,
+8xe,cnm,m,Masjid Babussalam
+8y4,cyd,u,
+9eh,cps,m,Masjid Baburrahman
+8q1,9xe,u,
+98e,a4f,u,
+9mh,a4c,u,
+8mk,9b2,u,
+9m7,8hd,u,
+qlk,315,u,
+tpi,ld8,u,
+hmu,i95,s,Mushola
+qx7,h10,m,Masjid Nurul Iman Macconggi
+jrh,ayc,m,Masjid Nurul Mawaddah
+hxx,jqd,u,
+fj9,5d7,m,Masjid Al Mappajaji
+fjm,5up,u,
+p6y,gz9,u,
+mfg,bbp,u,
+lyk,byc,m,Masjid Nurul Amin
+myg,bb8,m,
+miq,bwj,u,
+jn0,cdx,u,
+k8j,f6p,u,
+nbp,b2v,s,Musholla Al ikhlas
+onk,b6o,m,masjid Jabal Nur Kerrasa
+nyf,bj0,m,Masjid Babussalam Sengkang
+on8,c9l,u,
+kwh,b0k,m,Masjid Abu Bakr AsShiddiq
+n1q,eaw,u,
+nkg,gcb,m,Masjid Salmah Hammade
+i6c,9r1,m,Masjid Raudatul Muflihin
+h71,b04,u,
+iqx,akm,m,Masjid Al Jihad
+igm,aot,m,Masjid Ar Rahman
+ifz,bvm,m,Masjid Al Munawwarah Tuppu E
+m8j,8om,u,
+jtz,7rg,m,Masjid Nur Afiah Bontomanai
+ira,7km,m,Masjid Al Huda
+irq,6uw,u,
+hsk,8jb,m,Masjid Nuruttaubah Bilalang
+hfb,8x7,m,Masjid Bilalang
+jyv,c8n,u,
+fcw,6nd,m,Masjid Babul Khair
+hx5,bjd,u,
+lu3,dxe,u,
+jd9,d25,m,Masjid Babussalam
+jmh,d2h,u,
+ius,e65,m,Masjid Tanaeja
+1dg,p1i,u,
+7bf,jla,u,
+k4q,j43,m,
+bn,lkk,m,Masjid Miftahul Jannah
+mt,m3n,m,Masjid Babut Taubah
+ra,mia,m,Masjid Nurul Ahmad
+dpa,s57,u,
+d1u,s37,u,
+dd5,s6f,m,Masjid H.M. Yahya
+ctw,rye,m,Masjid Nurul Furqon
+di4,spp,u,
+8jk,2ae,u,
+8jj,2ae,u,
+aq2,o6g,m,Masjid Nurul Imam
+ami,nxy,m,Masjid Babul Khaer
+d4o,ah9,u,
+dbq,a90,m,Mesjid Ashaf Abdullah
+con,aq1,m,Masjid Nurul Afiat
+d84,as8,u,
+d2v,b2s,u,
+fbg,apk,u,
+fmy,aya,u,
+2fi,g1g,u,
+2ko,g3a,u,
+210,461,m,
+3ke,28d,u,
+3ns,1r3,u,
+3t2,1fz,u,
+428,sf,m,
+47i,pc,m,
+4h5,sj,m,
+42v,21l,u,
+4go,1w7,m,
+4r2,24h,u,
+4ge,1l1,m,
+54o,1rb,m,
+5fl,1gj,u,
+5ku,1a6,m,
+iwk,cc6,m,
+ism,bf1,m,mesjid Nurul Khasanat
+trz,knr,u,
+s2i,irz,u,
+bng,sqb,u,
+u8p,kmc,m,
+vrr,fsc,u,
+wyi,hf0,m,
+xss,ftl,u,
+y9w,ex2,u,
+1kh,5xm,m,
+1gc,5sf,m,
+2n,5oa,m,
+ui,4k2,m,
+7s,5jv,m,
+oi,5yf,m,
+yt,4v7,m,
+11a,5x9,m,
+gd,5vs,m,
+248,6zk,m,
+2x1,7e1,m,
+25p,7s0,m,
+2g9,7jg,m,
+174,7ei,m,
+8gq,2ej,u,
+2nq,6dy,m,
+86u,2mi,u,
+1tq,683,m,
+3qx,4y4,m,
+3iq,5hf,m,
+tsk,ltf,u,
+q31,2is,m,
+q44,216,m,
+p4f,2kk,m,
+ohd,293,m,
+nif,1i5,m,
+mcd,2ba,m,
+mnd,26z,m,
+lww,15h,m,
+ld5,1e7,m,
+mym,e3,m,
+m72,5b,m,
+lyg,q9,m,
+m0g,js,m,
+mhw,c0,m,
+meo,ny,m,
+msb,10u,m,
+me6,6a,m,
+jvw,12e,m,
+ktj,e,m,
+km1,140,m,
+pho,c9h,m,Masjid Ta'mirul Islamiyah
+mom,j8c,m,mesjid
+ljb,j1z,m,mesjid
+lpq,im8,m,mesjid
+mi5,i8m,m,mesjid
+114e,1gv,m,
+z71,3m3,u,
+xd2,b7m,m,
+qmy,cwg,m,
+pjy,bmt,m,mesjid
+q8v,bo1,m,mesjid
+p7x,c04,m,mesjid
+q2e,d5z,m,mesjid
+qp5,dyw,m,
+p5k,egi,m,mesjid
+rqt,by6,m,mesjid
+p18,dzg,m,mesjid
+12af,g3z,m,
+10ii,h2w,m,
+znd,feb,m,mesjid
+12jn,l7q,m,Masjid Besar Ar-Rasyadi
+kp9,eur,m,mesjid
+j05,fb4,m,mesjid
+juz,fkr,m,Masjid Al Aqsha
+jvm,gbk,m,mesjid
+kxt,f9t,m,mesjid
+iuj,f30,m,mesjid
+jv2,et8,m,mesjid
+l90,epr,m,mesjid
+icr,g0c,m,mesjid
+ksx,gen,m,mesjid
+kge,h8b,m,mesjid
+iwi,hxn,m,mesjid
+j6f,gvc,m,mesjid
+jp7,h7c,m,mesjid
+qbw,jis,m,
+q6b,imu,m,
+u7y,l0v,u,
+twg,jrw,u,
+uc7,kuq,m,Masjid Baburrahman
+u53,iun,u,
+12ju,895,m,mesjid
+vzr,e07,m,
+ssn,j9m,m,Masjid Samiih
+t0f,jjs,m,Masjid Agung Nujumul Itjihad
+w5s,fet,u,
+xl7,f60,u,
+wor,f92,u,
+qps,fdk,m,
+r35,if3,m,Masjid Biladun Naim
+s4n,jfs,u,
+rsh,ipk,u,
+rco,j1e,m,Masjid Lambassang Indah
+sa7,hos,m,Masjid Darul Hayat
+12hj,a9l,m,
+myk,g6n,m,Masjid al Ijtihad
+o3o,fcy,m,
+nhd,esf,m,mesjid
+p8g,h9d,u,
+qma,h6d,u,
+r6d,i2n,u,
+vnw,hdj,u,
+dzh,9ip,u,
+7k1,2b3,u,
+p7j,39o,u,
+ixw,17z,u,
+iww,8d,u,
+ubc,c7l,u,
+uq2,c38,u,
+usx,b5v,u,
+v22,ail,u,
+omg,dpc,u,
+rtn,b2d,u,
+qo1,arn,u,
+sqq,cvm,u,
+gsj,gcp,u,
+fw2,f5r,u,
+ga0,fga,u,
+eql,a8m,u,
+fqp,bf1,u,
+i79,1k,u,
+ihy,3h,u,
+rll,ait,u,
+q10,b45,u,
+pan,dd7,u,
+nuu,8lw,m,Masjid Rayatul Musabaqah
+o13,89n,u,
+mce,6h6,u,
+n2r,bso,m,Masjid Nurul Ikhlas Batuleppa
+mxi,c4v,u,
+lxy,dz3,m,
+m1f,di1,m,
+n0g,b4f,m,
+nnt,aro,m,
+o4c,alh,u,
+mj2,9e4,u,
+k7d,bgm,m,Masjid Babussalam
+kcs,atn,m,Masjid Nurul Jannah
+khi,a86,u,
+kx9,dw4,u,
+jvw,dvh,u,
+jhc,dmu,u,
+k9q,d2c,m,
+jld,ej3,u,
+i82,e73,u,
+cjw,316,u,
+din,4xp,u,
+cn4,3s5,u,
+d8q,5po,u,
+h4a,dq1,m,Masjid Jami
+ga7,d3r,u,
+g8f,dy1,u,
+j6o,cmj,m,
+ltp,8gp,u,
+icg,aa6,m,masjid Babussalam
+h0r,94v,m,Masjid Amar Makruf
+ips,90q,m,Masjid At Taqwa
+fg7,53v,m,Masjid Da'watul Muhallafah
+fu9,3o4,m,Masjid Darul Afthar Barambang
+lzf,df8,m,
+kvm,d01,m,
+l9c,dc4,m,
+lii,d7d,m,
+jt5,cwx,m,
+is5,cd6,m,
+k7h,bwk,u,
+ksn,cj4,m,
+kev,d4r,m,
+mpz,dnm,m,Masjid An Nur
+j4v,c9x,m,Asmaul Husna Mosque
+mym,cto,m,
+560,48s,u,
+1av,o28,u,MASJID NURUL JANNAH
+w0h,hau,u,
+vt7,gqf,u,
+2se,vmi,m,Masjid
+2sl,vhy,m,Masjid Desa Buhu Bundang
+2rt,v8l,u,
+2tg,uxb,u,
+22u,vmf,u,
+2df,wpo,u,
+214,wt4,u,
+1q9,wza,u,
+2zo,um6,u,
+k8u,fwz,m,Masjid Nurul Khair
+asv,4au,m,Masjid Fastabikul Khairaat Kindang
+tnl,jpi,u,
+tpz,jxy,u,

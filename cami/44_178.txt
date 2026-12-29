@@ -1,0 +1,161 @@
+yo7,u20,u,Hadda fultola mosjid
+10as,ru7,u,Vagba east para baitul aman jame mosjid
+108p,rc8,u,Vagba jannatul bakir jame majsid
+1036,rg9,u,Vagba morol para jame mosji
+zx7,qlz,u,Vagba west para salam jame mosjid
+zgn,rvn,u,Hadda west para jame mosjid
+ytl,pt7,u,Baitul Mamur Jame Mosjid
+xpk,p6p,u,Sataliya jame mosjid
+x33,pl2,u,Sataliya south para jame mosjid
+wo0,q8o,u,Kalikapur east para jame mosjid
+wnc,qoj,m,Mohesshoripur East Side Jame Mosque
+w1j,qiz,u,Kalikapur morol bari jame mosjid
+w1c,qfh,u,Kalikapur jame mosjid
+wmm,rgl,m,Dorigon Mohesshoripur Jame Mosque
+x5r,ryp,u,Tetultola jame mosjid
+wdz,rjc,u,Shikari Bari Jame Mosjid
+vyk,rgb,u,Gilabari Jame Mosjid
+vck,qrf,u,Pach Shatanila Jame Mosjid
+uvu,qsv,u,Tetultola east side nurani jame mosjid
+v1d,qlg,u,Tetultola arakan jame mosjid
+vrs,p3m,u,Kalikapur gazibari mosjid
+v4g,qe6,u,Kalikapur jame mosjid
+v51,q8g,u,Debduni and choukuni jane mosjid
+v5e,op7,u,Choukuni north jame mosjid
+uhn,opc,u,Choukuni mid jame mosjid
+u6g,p22,u,Choukuni south jame mosjid
+u98,pmg,u,Baburabad jame mosjid
+uo7,r9a,u,Dorigon Gilabari Shahi Jame Mosjid
+tx4,qva,u,Tetultola middle side jame mosjid
+ulh,r4g,m,Shatani Jame Mosque
+uk2,s3i,m,Hashania Jame Mosque
+urf,pt7,u,Baburabad south side jame mosjid
+mb4,mse,m,Kashi Hatkhola Jame mosque
+mmh,m9e,m,Katmarchar Southpara Mosque
+nd1,mz8,m,Dighipara Jame Mosque
+n75,m51,m,Katmarchar sardar bari jame mosque
+ngh,mfs,m,Al-Aksha Jame Mosque
+nl6,n9x,m,Hazrat M. S. Jame Mosque
+o0q,ncm,m,Shahi Jame Mosque
+nqs,n1a,m,Bedkashi Darussalam Jame Mosque
+nx2,msd,m,Bedkashi Kachari bari Jame Mosque
+o0i,mdn,m,Katmarchar Sheikh bari Almamur Jame Mosque
+p49,oca,m,Baitul Nur Jame Mosque
+nk3,oia,m,Patharkhali Darus Salam Jame Mosque
+nq7,o9k,m,Baitul Aman Jame Mosque
+nh7,phz,m,Patharkhali Jame Mosque
+o3u,nnr,m,Ultor Bedkashi Borobari Jame Mosque
+kde,o2o,m,Padmapukur Baitus Salam Jame Mosque
+kkw,oo5,m,Padmapukur Karigorpara Alhera Jame Mosque
+mmn,njj,m,South Gazipara Jame Mosque
+my8,nev,m,Gazipara Jame Mosque
+ncm,ntv,m,Katkata Mosque
+11yl,xyh,m,Mosque and Madrasha
+10lz,zrc,m,Sutarkhali Ahle Hadis Jame Mosque
+10ep,zex,m,Sutarkhali Dhalibari Jame Mosque
+1142,xu0,m,Sutarkhali Bainpara Jame Mosque
+105i,xpw,m,Naliyan Madhyapara jame Mosque
+zwg,xjp,u,
+zk6,xrz,m,Naliyan Central Jame Mosque
+zbg,yg7,m,Dhalibari Jame Mosque
+zgd,ysk,m,North Kalabagi Aleh-hadis Jame Mosque
+zf3,yw1,u,Nad Box South Kalabagi Gazi bari Eidgah
+zga,yzo,m,Sanabari Mosque
+zgp,zt3,m,kalabagi Notun Bazar Jame Mosque
+ypj,ynw,m,Meherpur Jame Mosque
+yf4,ycq,m,Sanabari Jame Mosque
+xow,yjf,m,East Kalabagi Gazibari Jame Mosque
+xl9,y38,m,Khan para alehe hadis jame mosque
+wp4,xve,m,South kalabagi Kamar Bari jame mosque
+spq,ksm,u,Lokha Pangekhana
+th1,ki2,u,Gobindapur Madhyapara Pangekhana
+si1,pkd,m,Mothbari Hazat Muhammad (S.A.W) Jame Mosque
+syg,q85,m,Mothbari Police Camp Baitul Nur Jame Mosque
+qud,pgu,m,Kashiabad Forest Station Jame Mosque
+qyl,pa5,m,South Mothbari Jannatul Makki Jame Mosque
+rgf,o85,m,Maharajpur Dhalipara Jame Mosque
+rjt,oa9,m,South Mothbari Jame Mosque
+rml,o6x,m,Quba Jame Mosque in Maharajpur East Para Mosque
+ryw,o3c,m,East Maharajpur Gazi Bari Jame Mosque
+s2f,o6l,m,Sana Sardar Morol's house Jame Mosque
+s3d,mir,m,Middle Bill Ahle Hadis Jame Mosque
+s6p,mnh,m,Ideal Village Baitul Mukarram Jame Mosque
+smq,mty,m,Gazi Bari Ahle Hadis Jame Mosque
+sq5,n4y,m,Motbariya Maharajpur Baitus Salat Jame Mosque
+shf,nf4,m,Alek Molonda Jame mosque
+sfk,nn9,m,Maharajpur Baitul Mukarram Jame Mosque
+sef,nsr,m,Hazrat Ali ( R ) Anhu Panjakhana Mosque
+sf7,nvq,m,Mothbari Moroler Chalk Gazi bari Jame Mosque
+t6q,nlo,m,Baitul Masub Jame Mosque
+thk,nw3,m,Hayatkhali Bazar Mosque
+s15,lhz,m,Dhalibari Panjagana Jame Mosque
+sqv,md9,m,Maharajpur Morol Bari Jame Mosque
+sh9,m0g,m,Maharajpur Al Modina Jame Mosque
+shw,lpm,m,Uttor Modinabad and Poshchim Moharajpur Jame Mosque
+sms,lmq,m,Kalna Southpara Jami Mosque
+spo,lck,m,Kalna Madhyapara Baitun Najat Jami Mosque
+td5,mfp,m,Srerampore Jame Mosque
+tfe,mfz,m,Srerampore Jame Mosque
+to3,mde,m,Antabunia Baitul Aman Jame Mosque
+tlw,m7t,m,Kalna North Para Jame Mosque
+tnc,lp6,m,Kalna Antobunia Shimla's Ait Jame Mosque
+tig,llk,m,Shimla's Ait Macce Jame Mosque
+tgt,ld6,m,Meghar's Ait Purbpara Panjkhana Mosque
+tun,l8w,m,Hazrat Ali (ra) Mosque
+u0z,lub,m,Shimla's Eye Antabuuna Baitul Aman Jami Mosque
+u83,lyy,m,Deyara Panjegana Mosque
+uk5,mjd,m,Deyaria East para Jame Mosque
+uov,mxv,m,Deyara East Para Baitur Nur Jame Mosque
+vn6,mgf,m,Lakhikhkhla Jami Mosque Old Structure
+skv,jnb,m,Madina Bad Jannatul Jame Mosque
+tcg,jj2,m,Dashalia Jami Mosque
+td1,jyq,m,Dahahalia Baitul Mamur Jami Mosque
+t5g,kmo,m,Meghar Ait Jami Mosque
+tth,k1s,m,Madarbariya Panjegana Mosque
+tsd,kjf,m,Govindpur Baitus Salam Jami Mosque
+twz,kf6,m,Atra Baitun Noor Jami Mosque
+vbw,k8m,m,Jaipur Jami Mosque
+uys,l0t,m,Deyara West Para Jami Mosque.
+ujt,l3r,m,Shimla's Ait Dyara Baitul Mamur Jami Mosque of Joypur Shimla's
+uba,lde,m,Deyara West Para Panjegana Mosque.
+uqw,lum,m,Deyaria Purbpara Jame Mosque
+v9s,lpt,m,Deyara Matherbaria Khatune Jame Mosque
+vqe,lih,m,Madarbariya Sanapara Jami Mosque
+w1k,lfe,m,Madarbariya Alaksa Jami Mosque
+jt3,ogx,m,Holud bunia jame masjid
+j9q,per,m,Molla bare jama masjid
+j9v,q32,m,Jorshing Al Arafa Jame Masjid
+j35,qlq,u,Jorshing sharbajonin durga mondir
+j3b,qpk,m,Jor Shing Jame Masjid
+imc,qgs,u,Jor sheaink gaje bare jama mosjid
+iep,puf,m,Jor shing gramer alfasani jame masjid
+huv,pka,m,Angty harea jannatul baki jame masjid.
+qvz,m91,u,Koyra Bazar Panjegana Mosjid
+qzb,m1k,u,Al-hera Jame Mosjid
+qom,mfj,u,Mosjide Abu Bakor
+qiv,mfk,u,Kopotakkha Moha Biddaloy songlonghno eidgah
+qnu,n0r,u,1 No Koyra Al-Helal Jame Mosjid
+qw6,mug,u,Mosjide Baitun Nur
+kon,f1a,u,Baitur Rahamot Jame Mosjid
+q6g,86z,u,
+nl5,8d7,m,Bongshipur Shahi Mosque
+pp6,885,u,Fultola Jame Mosjid
+jpf,enb,u,
+kxl,fn8,u,
+w5a,949,m,সরদার বাড়ি মসজিদ
+k3a,evm,m,
+ghw,ou5,m,Golkhaly morol bare mosque
+qxn,p6h,u,South Mothbari Malibari Eidgah Field
+sq2,mxu,u,Serajiya Eidgah Field
+ui8,mid,u,Deyara East Para Eidgah
+ts3,kj3,u,Govindapur Eidgah Maidan
+twn,kf1,u,Atra Baitun Noor Eidgah Maidan
+vjp,llq,u,Madarbariya Amenia Madrasa Eidgah Field
+ktu,f28,u,
+g6b,9n9,u,
+isv,j8f,u,Dumuria Gazibari Baitul Am Zame Mazid
+v9t,lpp,u,
+uom,mam,u,
+uyu,l0r,m,
+tfe,mfv,u,Sreerampur Jame Mosjid
+to4,mdd,m,Antabunia Baitul Aman Jame Mosque

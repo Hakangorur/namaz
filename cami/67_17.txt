@@ -1,0 +1,29 @@
+b0g,12dm,m,
+64w,qa0,m,الجامع الكبير||Great Mosque
+8w3,w4x,m,مسجد بشلي
+5gh,tsp,m,Mosquée Beni Mhammad||Mosque
+i05,y9p,m,Mosquée El Mansoura Est||Mosque
+1s5,pkr,m,Mosquée Klibia||Mosque
+2d8,p7c,m,Grande Mosquée de Zarsin||Mosque
+62j,qq6,m,Mosquée Omar Ibn Al Khattab||Mosque
+947,zp1,m,الجامع الكبير بالمساعيد||Great Mosque
+dqe,ths,m,جامع الرحمة||Mosque
+gl9,v4f,m,Mosquée Tenbib||Mosque
+hmx,wbl,m,جامع الفتح بالرابطة||Mosque
+hxp,wj8,m,جامع النصر بالرابطة||Mosque
+hzo,v0z,m,Mosquée Ain Slim||Mosque
+ikb,rzi,u,
+g5i,10f9,u,KHALED BEN WALID
+gcw,10dh,u,
+fav,10e1,u,
+eeg,1046,u,
+fr1,10ly,u,Aljamaa alkabir
+5j1,10w8,u,Sidi Hamed Bougabrin
+7y0,vwb,m,جامع الرحمة||Mosque
+6ui,vic,m,مسجد كلوامن
+l4k,s6r,m,
+l85,r3h,m,
+l83,r3n,m,
+l7v,r0y,m,
+l81,r1g,m,
+lcq,qrl,m,

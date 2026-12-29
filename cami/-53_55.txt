@@ -1,0 +1,61 @@
+rid,116a,u,Northcliff Jummah Musjid
+e8j,pfd,u,
+dtq,rz2,s,Musallah Khadija
+dl5,roe,m,Omar Farouk Masjid
+i1a,128m,m,Masjid Quba Ridgeway
+e3y,p9v,m,Jamia Masjid
+c35,rsh,m,Masjid Siddique
+egd,pde,u,Musjid-us-Salaam
+njs,12dz,u,
+esu,pbf,u,Lenasia Eidgah
+c6q,s22,u,Al Tawheed Islamic Centre
+e4q,qxn,m,Shanul Islam Masjid
+p72,vs5,m,Florida Masjid
+okz,y09,m,Maraisburg Masjid
+nvm,z8i,m,Bosmont Masjid
+edd,rot,m,Masjidus Saaliheen
+avo,uo4,u,
+8w6,s5a,m,Masjid Bilal
+ewy,pp5,m,Masjid Al-Fatah
+eq3,p57,u,Musjid Sheikh Zakariyyah
+92k,rfh,u,
+dxq,p8p,m,Masjid Al Muhajireen wal Ansaar
+cqg,pzv,m,Masjid E Ashraf
+cvk,rjx,m,Masjid Muawiyah
+d5l,qx7,u,
+8ch,qnk,u,
+8vj,rbg,m,Masjid Abdullah Bin Masood
+coz,smg,m,Masjid Safiyah
+dd1,pil,m,Banglawali Masjid
+cqq,pza,m,
+eds,pqk,m,Masjid ash-Shākirīn
+aic,v63,u,
+csd,pq5,m,Masjid Khalid bin Waleed
+d00,swi,m,Masjid Hamzah
+fq1,ve2,u,
+p70,vrx,u,
+p7x,vsf,m,
+m5m,10rj,m,Masjid-Al-Rahman
+dt7,pn3,m,Saaberie Jumma Masjid
+dyx,pvs,m,Rainbow Masjid
+enc,pvd,m,Masjid Quwwatul Islam
+egh,pdh,m,
+egc,qc3,m,Nurul Islam
+fzd,t0g,m,
+pey,j5u,m,Masjid-e-Taqwa
+pjc,jzv,m,Azaadville Jameea Masjid
+pqr,jhd,m,Masjid Ansaar
+cz3,prj,m,Saaberie Chishty Masjid
+e40,rm6,m,Masjid Shaikh Abdul Qadir Jilani
+eoi,p9u,m,Sufi Masjid
+dl5,roi,m,Omar Farouk Masjid
+d81,rn2,m,Jamia Razvia Masjid
+fni,r7a,m,Lenasia Janaza Facility
+e49,p9y,m,
+e3o,p9s,m,
+e45,p9a,m,
+e3y,p91,m,
+e3v,p9a,m,
+962,qgt,u,Sham-Ul Islam Trust
+8yr,r26,m,Masjid Taqwa
+dlb,qqx,m,Masjid Bilaal

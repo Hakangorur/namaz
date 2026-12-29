@@ -1,0 +1,8 @@
+ubi,wcm,u,
+1216,sna,u,
+11ya,swe,u,
+10lq,1275,u,
+ubi,wcm,m,
+1216,sn9,m,
+11ya,swg,m,
+10lq,1275,m,

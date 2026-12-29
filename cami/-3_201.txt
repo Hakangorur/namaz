@@ -1,0 +1,51 @@
+wki,lbo,u,
+4pr,7e2,s,Mushollah
+bt9,103i,m,Masjid Ar-Rahman
+nm0,6sd,m,Masjid Baiturrahim
+n4q,62a,m,Masjid Taqwa Asam Kumbang
+lu9,rmk,m,
+din,ysn,m,Ihya
+ahq,10np,m,
+aj0,10lg,s,Surau Al-Muhajirin
+gks,wh5,m,Masjid Miftahul Jannah
+mhk,r8e,m,
+yac,lt2,m,Masjid Nurul Yaqin
+wsi,m30,u,
+xno,lze,m,
+wkh,lbp,m,
+vth,lwa,m,
+vix,lr7,m,
+vdd,luk,u,
+v56,ls1,u,
+v8j,lk1,u,
+kpr,3ea,u,
+vac,c30,u,
+yef,hpc,u,
+yo8,kuw,u,
+ybe,l7b,u,
+yjh,m2w,u,
+1079,kdv,u,
+yv4,m73,u,
+pb8,pwh,u,
+c0u,zsy,m,Nurul Ikhsan
+g7t,wr3,m,Masjid Ukhuwwah Ulu Suliti
+8j6,11me,m,
+eph,xkp,u,
+i04,usq,m,
+ivv,ttj,m,
+bxu,63f,m,Masjid kbar Baiturrahman
+b8f,5y9,m,Mushalla Jabal Qubis
+pcj,8kc,u,
+p9e,8ix,u,
+oqi,7pr,u,
+oq7,7pw,u,
+oij,7rg,u,
+o2a,7kk,u,
+pow,8tf,u,
+r45,9zz,u,
+qpi,cv3,u,
+lts,4uk,u,
+12fp,ado,m,
+7a1,1271,m,Istiqomah
+yw6,g0f,m,
+4ub,7a7,s,Musholla Nurul Iman

@@ -1,0 +1,591 @@
+qh,m8k,m,جامع الرازي
+g6,n9k,m,مسجد الزيتونة
+1to,ljj,m,جامع نافذ افندي
+1xp,lt6,m,جامع العدس
+231,oxh,m,جامع محمد الاوس
+2l8,oym,m,جامع أبو عبيدة بن الجراح
+1rn,gxp,m,جامع حسيبة
+298,i9o,m,جامع نور الهداية
+2e8,ij8,m,مسجد الوزان
+4vu,ozf,m,مسجد عمرو بن العاص
+4v6,ord,m,جامع ابراهيم الخليل
+4u9,oky,m,مسجد الرحمن
+3h0,pr7,m,مسجد العمري
+1yv,nns,m,جامع الثناء
+2yp,irg,m,جامع دمر الكبير
+3l6,nga,m,جامع الانور المحمدية
+3aa,nhq,m,جامع سعيد باشا
+3jt,nbd,m,مسجد ابو دجانة الانصاري
+3c1,ngs,m,جامع الكناني
+2wc,n9s,m,جامع صلاح الدين
+2sp,mxj,m,جامع حمو ليلا
+2xe,moy,m,جامع خالد بن الوليد
+2p1,mir,m,جامع الملا رمضان البوطي
+2b8,hjg,m,جامع الابرار
+2gd,hzd,m,جامع التقوى
+2r9,i4m,m,مسجد خالد بن الوليد مشروع دمر
+3pv,p1v,u,الحسن
+1se,gdu,m,lمسجد الفرقان
+35e,pgt,m,مسجد دمشق الاسلامي
+3dd,py1,m,جامع ابو بكر الصديق
+2yg,gvl,m,جامع الرحمن
+35q,pv1,m,جامع الحسن
+5h4,mty,m,مسجد علي بن أبي طالب
+q7,ny1,m,مسجد فاطمة الزهراء
+2pf,pss,m,مسجد التقوى
+2ub,py8,m,جامع الرحمن
+3h1,glh,m,جامع عمر بن عبد العزيز
+2im,mg5,m,جامع سكر
+2lj,m7t,m,مسجد الشيخ ابراهيم
+2j8,lue,m,جامع الزهراء
+2lo,ly8,m,جامع الاتراك
+2ho,lst,m,مسجد وحسنية السيدة الزهراء
+2ol,m2w,m,جامع التقوى
+2oq,m7x,m,جامع سيدنا ابي بكر الصديق
+2sq,mbp,m,جامع الاربعين
+3t2,gfy,m,مسجد الهداية
+2cc,mgg,m,جامع عبد الغني النابلسي
+29e,mbs,m,جامع الحاجبية
+3nf,h3l,m,مسجد الأصيل
+3ou,h0u,m,جامع المحمدي
+46e,gt2,m,مسجد الهداية
+49i,gwo,m,جامع الرحمن
+3lx,g1p,m,مسجد الفيصل
+3fu,ezi,m,مسجد الحبيب بن زيد الأنصاري
+2m8,ekk,m,مسجد القدسي
+37w,eg7,m,مسجد عبد الله بن ناصر
+2m1,eko,m,مسجد القدسي
+2j7,e2j,m,مسجد علي بن أبي طالب
+2nb,dlk,m,مسجد الكزبري .
+44r,apl,m,جامع حمزة
+5a5,dq5,m,مسجد ابو بكر الصديق
+5t1,ep9,m,مسجد عمر بن الخطاب
+6ur,no2,m,مسجد عمر الفاروق
+89z,eui,m,جامع عين الخضراء
+16t,9qc,m,جامع العمري
+rs,9n6,m,جامع الكريم
+8dx,nwm,m,مسجد التل الكبير
+1s0,nh0,m,جامع الأرناؤوط
+8j3,nwc,m,مسجد الفردوس
+82p,o3p,m,جامع خالد بن الوليد
+1ba,86x,u,مدينة يعفور الجديدة
+64j,mub,m,جامع عثمان بن عفان
+8kd,o3d,m,مسجد الصحابة
+8n8,no1,m,مسجد الرحمن
+91v,o80,m,مسجد ابو بكر الصديق
+8eu,oe7,m,جامع علي بن ابي طالب
+8jy,od2,m,جامع الرفاعي
+7cl,p17,m,جامع البدر
+5or,mjb,m,جامع الاسراء
+il,nc2,m,جامع العجمي
+lr,ok0,m,جامع أبي بن كعب الأنصاري
+m6,n7m,m,جامع زاوية الهنود
+96,ns8,m,جامع الإيمان
+ht,ngq,m,جامع الياغوشة
+yw,pqp,m,جامع الدباغات
+1nr,pkp,m,جامع العرفان
+1gn,r94,m,جامع خالد ابن الوليد
+16h,s65,m,جامع سيدنا ابي بكر الصديق
+10x,rhi,m,جامع الهدى
+qx,st2,m,جامع الرحمان
+pq,sk7,m,جامع الحمد والرضا
+8k,pbp,m,جامع الهدى
+h,pud,m,جامع عبدالله بن عمر
+1zq,lal,m,جامع ظبيان
+21o,l5x,m,جامع الهداية
+21p,lmi,m,جامع أبو عبيدة بن الجراح
+1ba,mi6,m,جامع الاسعاف الخيري
+1wx,l9f,m,جامع الباني
+13x,mml,u,مقام الأمير عز الدين أيبك المعظمي
+9i,lg8,m,جامع عثمان بن عفان
+s6,nnk,m,جامع الجوزية||Al-Jawziyya Mosque
+wb,nzl,m,جامع فتحي
+d6,l7n,u,مدرسة
+89l,10du,u,
+cad,5yn,m,جامع الاحسان||Alehsan mosque
+q1,oe3,m,جامع العريشة
+pt,o1m,u,المآذنة البيضاء
+90,ngy,u,مقام راس العباس وال البيت
+1tx,lo1,m,جامع الأفرم
+1ie,lbs,m,مسجد أنس بن مالك||Anas Bin malek mosque
+1ze,lpd,m,جامع الدر المحمدي|جامع الدري المحمدي
+1x1,m7k,m,جامع الجسر الأبيض||Al Jisr Al Abyad Mosque
+11f,nnp,m,مسجد العمري||Omeri Mosque
+12l,ns2,m,مسجد الحمزاوي
+1u1,o7f,m,مسجد الحسين||Al Husain
+17w,myr,m,جامع الورد الكبير||Al Ward Grand Mosque
+1q0,krs,m,جامع الخير‎
+25l,o4m,m,جامع القصور
+1pa,ouv,u,سعد بن معاذ||Saad bin Mouath
+29n,m81,u,التكية السليمية||Salimiyya Takiyya
+2w9,4je,m,جامع بلال||Bilal Masjed
+29u,m7u,u,مقام الشيخ محيي الدين بن عربي||Maqam Ibn Arabi
+4es,t2s,m,مسجد أم المؤمنين عائشة|جامع عائشة بنت أبي بكر|Mosque of Ayesheh bint Abi Bakr
+4bc,svi,m,جامع عقيل بن أبي طالب||Mosque of Aqeel Bin Abi Talib
+4ko,sff,m,جامع الحسن||Mosque of AlHusn
+4lw,s69,m,جامع الشيخ موسى||Mosque of Shaikh Mussa
+4jq,rzi,m,جامع المحاسنة||Mosque of AlMahasneh
+4jz,s35,m,جامع الشيخ برق||Mosque of Shaikh Barq
+4fj,s5p,m,الجامع العمري|جامع العمري|Mosque of Omar
+4r0,s2f,m,جامع غبور||Mosque of Gabbor
+4au,s2f,m,جامع الزهراء|جامع فاطمة الزهراء|Mosque of Fatima AlZahraa
+4sy,sbx,m,جامع الإمام الشافعي|جامع الشافعي|Mosque of AlShafiye
+4zq,smm,m,جامع صلاح الدين||Mosque of Salahuddin
+59f,sxi,m,جامع سيدنا محمد||Mosque of Prophet Muhammad
+59q,s9y,m,جامع الإيمان||Mosque of AlIman
+480,shh,m,جامع العجمي|جامع الكريم|Mosque of AlAjami
+43u,s9h,m,جامع عبدالله بن عمر||Mosque of Abdullah Bin Omar
+3tq,s0n,m,جامع أبوبكر الصديق||Mosque of Abu Bakr Alsiddique
+5de,uvm,m,جامع الزين
+htg,km4,m,مسجد بيسان
+5do,ufh,m,مسجد النعسان
+c5t,iup,m,Al-sahaba mosque|مسجد الصحابة
+c8d,j4r,m,Al-lsalam mosque|مسجد السلام
+cqw,jc3,m,Al-Abrar Mosque|جامع الأبرار
+cov,j50,m,The Great Mosque of Halboun|جامع الحلبون الكبير
+cq5,j3p,m,Al-Shibani Mosque|مسجد الشيباني
+s7m,vl5,u,
+s4d,w8h,u,
+rrp,vr8,u,
+s4s,w1c,u,
+9hx,jx8,m,|جامع الدريج الفوقاني
+9a3,k7i,m,Omar bin Abdul Aziz Mosque|جامع عمر بن عبدالعزيز
+5or,udf,m,مسجد الهدى
+5qn,uaw,m,مسجد حليمة
+8k0,jsa,m,Al-Taqwa Mosque|مسجد التقوى
+v6l,117d,u,
+uzn,10s2,u,
+56h,utt,m,مسجد المحمود
+50i,ust,m,مسجد علي بن أبي طالب (الكحلوس)
+o7f,caw,u,
+nim,br4,u,
+gl7,800,u,
+h64,7xc,u,
+hfp,7dp,m,جامع الجسر||Bridge Mosque
+hbl,7go,u,
+h8i,796,u,
+kvd,asl,u,
+168,m09,m,جامع الحسن
+g2o,86p,u,
+23v,md3,m,جامع المغربية
+hl7,99z,u,
+hwn,83g,u,
+cq,mx9,m,Al-Tawrizi Mosque|جامع التوريزي
+68,mry,u,عبدالرحمن بن عوف||Abdul Alrahman Ibn 'Awf
+eb,mqs,m,Zayd bin Thabit Mosque|جامع زيد بن ثابت
+9v,n94,m,Naqshbandi Mosque|جامع النقشبندي
+115,n04,m,Sayif Aldin Yalbugha Mosque|جامع سيف الدين يلبغا‎
+80,myi,m,Al-imam Al-Zahbi Mosque|جامع الإمام الذهبي
+hv,m1j,m,جامع مصعب بن عمير||Mus'ab Bin 'Umeir Mosque
+gvm,9rn,m,جامع الرحمن
+5ur,us3,m,مسجد الرحمة
+5qk,uip,m,Al-Rawda Mosque
+5gj,vdz,m,مسجد البغدادي الشرقي
+58a,uhg,m,مسجد الفتح
+3c0,rqd,m,جامع غبير
+31h,rje,m,جامع علي بن ابي طالب
+2rr,rjp,m,مسجد السلام
+2rz,ru4,m,مسجد حفظة
+2xe,s5v,m,مسجد الفتح
+2ic,s0b,m,مسجد الصحابة
+2co,rih,u,
+20n,rhm,m,مسجد زملكا الكبير
+26a,r6r,m,مسجد الشهداء
+20q,qt4,m,مسجد أبو بكر الصديق
+1xa,r54,u,
+c2j,eg6,u,
+bnj,ea8,u,
+8uq,ec2,m,مسجد ابو بكر الصديق
+90g,cnh,m,مسجد محمد حبيب
+95i,bwv,m,جامع ابو زيدان
+8uw,bv8,m,مسجد علي بن ابي طالب
+del,9ig,m,الجامع العتيق
+df8,9d8,m,جامع ابو هريرة
+h41,9t4,m,مسجد النوري
+xd,6nu,m,جامع عابدين
+mq8,bas,u,
+wj,mtw,m,جامع المولوية
+hs,nni,m,جامع الباشورا
+8nd,nxy,m,جامع بلال بن رباح
+2bj,mfk,m,جامع الدكتور راتب النابلسي
+k10,udg,u,
+xc,n5h,m,مسجد الناعورة
+2fb,mbm,m,جامع الحنابلة
+s3,moo,m,جامع الحلبوني
+15d,osu,u,
+24v,t52,u,
+4o7,run,m,جامع الرحمن||Mosque of AlRahman
+1m,n89,m,جامع باب مصلى الكبير
+2p,nid,m,جامع سعد بني أبي وقاص
+6el,rwr,m,جامع حمزة
+9cu,86q,m,مسجد النبي هابيل||Nabi Habeel Mosque
+1e5,o03,m,جامع الأقصاب||Aqsab Mosque
+qa,n6b,m,جامع درويش باشا||Darwish Pasha Mosque
+mb,k6v,m,مسجد أسامة بن زيد||Osama Bin Zaid Mosque
+6gc,scp,m,مسجد وثانوية حمزة بن عبد المطلب
+4zs,hiu,m,سعد بن معاذ|مسجد عمار بن ياسر|ammar ben yaser
+vt,tkm,m,مسجد الحسن||Al-Hasan Mosque
+yz,t8t,m,مسجد خالد بن الوليد||Khaled Ibn Al-Waleed Mosque
+x1,tz3,m,جامع جسرين الكبير
+4nv,oxc,m,مسجد جعفر الطيار
+bhf,n9w,m,جامع الحسنين
+ao1,mw4,m,جامع علي بن ابي طالب
+b7v,nmy,m,جامع الرضوان
+1ws,l1j,m,جامع الكناني
+kt,11kn,u,
+1gc,o42,m,جامع الفردوس||Fardoos Mosque
+14e,mb1,m,مسجد ومقام فروخ شاه
+rv,k01,m,جامع المزة الكبير||Al Mezzeh Grand Mosque
+e6f,xpk,u,
+eit,xah,u,
+e5x,x64,u,
+eee,wul,u,
+ec5,x4r,u,
+eqv,x03,u,
+5jw,vba,m,مسجد حوى
+6sw,f47,m,جامع الشامسي
+786,ffp,m,جامع اشرفية الوادي الكبير
+6eg,f0e,m,مسجد علي بن علي طالب
+2ee,mel,m,جامع البظنا
+2t,mvu,m,جامع الحيواطية
+5dp,upf,m,مسجد طه
+5ju,v2v,m,مسجد حسيبة
+5a3,uiq,s,مصلى الفتح
+161,nqe,m,جامع الجوزة
+vy,my3,m,جامع تنكز||Tnkz Mosque
+pk,mxc,m,مسجد العجلوني
+xs,mhj,m,جامع التقية||Tekkiye Mosque
+29w,lv8,m,جامع الإمام زين العابدين||Zain Al Abdeen Mosque
+2f8,ly9,m,جامع نبي الله ذي الكفل
+1cr,nm6,m,جامع طلحة بن عبيد الله
+nk,ng8,m,جامع القلعي
+o6,nmh,m,جامع الخريزاتية
+3vm,gc7,m,مسجد العرفان||Al Erfan Mosque
+8x6,nkr,m,جامع الكوثر
+76z,nsa,m,جامع المنشية|مسجد المنشية
+8v7,nuv,m,جامع الدعوة
+13o,xy0,u,
+1q0,tmk,u,
+1e1,tli,u,
+1r1,tr5,u,
+1iy,tl3,u,
+6fh,w5f,u,قبة عامري||Qubbat `Amiri
+xf,qzy,m,جامع طلحة والزبير||Talha & Al-Zubir mosque
+21a,m0b,m,جامع العفيف
+20g,hbu,m,دمر مسجد العادل
+ok,nq3,m,مسجد الحبوبي
+kl,nt9,m,مسجد المليحي
+li,nrz,m,مسجد الناصري
+1ax,l11,m,جامع سعد بن معاذ
+1pq,l3x,m,مسجد المرابط Al ‎Morabet Mosque|مسجد المرابط|Al ‎Morabet Mosque
+7gf,nz0,m,جامع عمر بن الخطاب
+1du,ouz,u,
+ig,n96,m,جامع حسان بن ثابت
+oq,mt1,m,جامع خالد بن الوليد
+o3,n33,m,مسجد الطالوي
+39z,ni1,m,جامع سعيد باشا||Said basha mousqe
+27b,lfz,m,جامع السلم والرضوان||Al-Rudwan Mosque
+4zz,u8r,m,مسجد التوحيد
+25c,loo,m,مسجد البشير||Al-Bashir mosque
+g3,mwl,m,جامع السلخدية
+1r9,mei,m,جامع دك الباب
+8hk,o6w,m,جامع الفاروق
+7z5,o2z,m,جامع النور
+7u5,oan,m,جامع الفرقان
+7o8,nl2,m,جامع فاطمة الزهراء
+7p7,o2a,m,مسجد المصطفى
+7kb,on7,m,جامع الفرقان
+ff4,sq7,m,جامع صيدنايا الكبير||Grand Mosque of Saidnaya
+bjt,xrb,m,جامع الفاروق||Al-Farooq Mosque
+bkn,xm8,m,جامع الأفرم||Al-Afrm Mosque
+bff,y1n,m,مسجد حفير التحتا الجديد||New Hafir Al Tahta Mosque
+bls,x5j,m,جامع القيوم||Qayoom Mosque
+13n,ode,u,
+18w,m7t,m,جامع الحسن
+d2,ju9,m,جامع الزهراء
+yp,km8,m,جامع الخجا
+1im,mje,m,جامع الشهداء
+2ld,oy0,m,
+3tr,oq3,m,
+113,n05,m,جامع سيف الدين يلبغا‎||Saif Al-Din Yalbugha Mosque
+6ox,ueb,u,
+w6,nnt,m,الجامع الأموي
+403,nx2,m,
+3vz,o7w,m,جامع الرحمة||Arrahmeh Mosque
+s1,mol,m,
+1ej,lih,m,
+1ei,lif,m,جامع بدر||Badr Mosque
+134,l0q,m,مسجد كيوان
+3i,mex,m,جامع عمار بن ياسر
+35,kau,m,
+399,gob,m,جامع الصحابة||Al-Sahabeh Mosque
+167,nhf,m,جامع التوبة||Al-Tawba mosque
+roa,2mm,m,
+4hg,p0r,m,مسجد السلام||Salam Mosque
+rgn,23x,m,
+t5k,27q,m,
+qxx,11h,m,
+quz,38c,m,
+qqu,2ed,m,
+4nk,p44,m,الجامع الكبير - جامع ابو برزة
+2ld,oyh,m,
+1o4,lu1,m,جامع الروضة
+1r0,mej,m,جامع دك الباب Duk Al-Bab Mosque||Duk Al-Bab Mosque
+1ja,n2s,m,جامع مصطفى لالا باشا
+nl,n83,m,مسجد ومدرسة السيبائية
+155,mw5,u,
+1g8,o45,m,
+3t9,oqe,m,جامع عبدالله ابن العباس||Al-Abbas Mosque
+zq0,27d,m,
+wtf,4bd,m,
+wqq,apq,m,
+vuq,ajf,m,
+zth,1da,m,
+10oi,dxx,m,Al Rahman Mosque
+12jc,ebu,m,Imam Ouzai Mosque
+yc3,2qq,m,
+v7y,9f7,m,
+116z,bnx,m,
+102p,1zj,m,
+w5f,gy,m,
+wfa,14m,m,
+10b5,6zo,m,
+11vy,ace,m,
+zir,9fy,m,
+xqh,7sx,m,
+vsq,57l,m,
+t42,5hg,m,
+t34,7ci,m,
+wk8,1yq,m,
+1rz,kj4,m,جامع الحمد
+rl,jzx,u,
+129b,djn,m,
+wgs,63l,m,
+126v,2xc,m,
+11cr,1od,m,
+r2k,em3,m,
+slf,cdq,m,
+v4w,33v,m,
+5i1,uxg,m,مسجد دوما الكبير||Grand Mosque of Duma
+wdk,38k,m,
+1fs,ns7,m,جامع الفاروق||Alfarook Mosque
+4lx,s63,m,جامع الشيخ موسى||Mosque of Shaikh Mussa
+4jz,s35,m,جامع الشيخ برق||Mosque of Shaikh Barq
+4jq,rzj,m,جامع المحاسنة||Mosque of AlMahasneh
+4o9,rul,m,جامع الرحمن||Mosque of AlRahman
+4qy,s2d,m,جامع الغبور|جامع غبور|Mosque of Gabbor
+4zq,smn,m,جامع صلاح الدين||Mosque of Salahuddin
+59h,sxk,m,جامع سيدنا محمد||Mosque of Prophet Muhammad
+59r,s9u,m,جامع الإيمان||Mosque of AlIman
+4eu,t2t,m,جامع عائشة||Mosque of Ayesheh
+n90,lnh,m,
+5dd,uvk,m,جامع الزين
+hth,km4,u,
+5do,ufc,m,مسجد النعسان
+c5t,iup,m,
+c8e,j4s,m,
+cqy,jc3,m,Al-Abrar Mosque|جامع الأبرار
+cou,j50,m,The Great Mosque of Halboun|جامع الحلبون الكبير
+cq5,j3p,m,Al-Shibani Mosque|مسجد الشيباني
+s48,w8g,m,
+9hv,jx2,m,
+9a2,k7i,m,Omar bin Abdul Aziz Mosque|جامع عمر بن عبدالعزيز
+si4,vtm,u,
+5on,udh,m,مسجد الهدى
+8k0,jsa,m,Al-Taqwa Mosque|مسجد التقوى
+uzm,10s1,m,
+59f,uyb,u,
+hhm,82a,m,جامع المحطة الزبداني||Al-Mahatta Mosque
+5gf,ve7,m,مسجد البغدادي الشرقي
+3bv,rqf,u,
+31i,rje,u,
+2wy,s5g,u,
+2i5,rzp,u,
+2cj,rit,u,
+268,r6u,u,
+2lm,n3c,u,
+c2g,eg7,u,
+8uq,ec3,u,
+90g,cnh,u,
+8uw,bv9,u,
+h42,9td,u,
+csd,95k,m,
+57x,ibr,m,مسجد ضاحية الفردوس
+570,vr6,m,مسجد ابي عبيدة بن الجراح
+b6s,mk3,m,جامع فاطمة الزهراء
+886,o5z,m,جامع معاذ بن جبل
+866,o4u,m,جامع العريض
+hj,nmd,m,جامع الشيخ مسعود
+5bg,vv0,u,
+2t3,nfd,m,جامع طارق بن زياد||Tarik Bn Zyad
+33j,m7u,u,مقام الاربعين
+b2,oe8,m,جامع بلال بن رباح
+1gm,n8q,m,جامع محمد الزنكي
+45c,oo2,m,جامع الخنساء
+396,goj,m,
+2yd,gvf,m,Al-Rahman Mosque
+2y0,fa3,m,جامع الأحمد||Al-Ahmed Mosque
+2m6,ekq,m,جامع القدسي||Al-Qudsi Mosque
+3hc,fke,m,مسجد العرفان||Al-Orfan Mosque
+3gh,ezh,m,مسجد حبيب بن زيد الأنصاري||Habeeb Ben Zayed Al-Ansari Mosque
+37m,eg9,m,جامع عبد الله بن ناصر
+5oo,mj4,m,
+3t3,oqk,m,
+43z,ofq,m,جامع القزاز||Kazaz Mosque
+3w0,o7w,m,
+3hh,nsa,m,جامع عبد الحكيم
+1pd,p2w,m,جامع علي بن أبي طالب
+1o2,s69,u,
+1wm,lg1,m,جامع الشمسية
+22k,lfa,m,جامع الخياط
+2ig,mme,m,جامع أبو النور
+2oa,mpb,m,جامع ومدرسة الركنية
+7y,myi,m,جامع الامام الذهبي
+9j,lg9,m,مسجد عثمان بن عفان
+3j,mez,m,
+2kv,oyp,m,
+1yl,nnj,u,
+2w6,n9v,m,جامع صلاح الدين الأيوبي||Salah Al Deen Al Aubi
+1sw,n55,m,جامع الإيمان||Iman Mosque
+8i,j5x,m,جامع الفتح
+11f,k0l,u,
+37a,phk,m,جامع الغفران
+26a,q6i,u,
+34u,rzw,u,
+2rz,ru2,u,
+20s,qt0,m,مسجد سيدنا أبو بكر الصديق رضي الله عنه
+20n,rho,m,مسجد زملكا الكبير
+1wu,r59,m,مسجد التوبة
+2rs,rjl,u,
+3tr,s0l,m,جامع أبوبكر الصديق||Mosque of Abu Bakr Alsiddique
+4hc,p0u,m,
+3d9,py2,m,جامع الصحابة ابو بكر الصديف||Mosque of the companions Abu Bakr
+9u,n95,m,جامع النقشبندي||Naqshbandi Mosque
+8l,pbs,u,
+i,pu5,u,
+33x,igy,u,
+1x2,gr6,m,مسجد النعمان بن بشير||Al Nauman Bin Bashir Mosque
+1ma,msg,m,جامع بعيرة
+1n2,mk6,m,جامع أنيس الأنصاري
+3tc,ucz,m,جامع حمزة بن عبد المطلب
+rgv,8bf,m,
+219,moy,m,جامع العثمان
+4q,m6p,m,جامع الشيخ عبد الكريم الرفاعي||Sheikh Abdul Karim Al-Rifai Mosque
+hw,m1n,m,جامع مصعب بن عمير||Mus'ab Bin 'Umeir Mosque
+20w,olo,m,الحمزة والعباس||Hamza wal abbas
+w6,nnt,m,الجامع الأموي||Omayyad Mosque
+2g4,hzb,u,
+120,ojd,m,جامع الشيخ رسلان
+ti,olk,m,مسجد الصحابي ضرار بن الأزور
+ib,o34,m,مسجد الإحسان||Masjid Al-Ihsan
+wy,mtd,m,جامع وتكية المولوية||Wtkya Al Molaoya Mosque
+t0,nmw,m,الفارسية||Al-Farissiyya Mosque
+149,mt0,m,مسجد الطاووسية||Tawooseeyeh Mosque
+1sx,qrh,m,مسجد الحسن
+1hx,qmc,m,جامع سيدنا مصعب بن عمير رضي الله عنه
+1h5,qrr,m,جامع أهل الصفا
+10k,rgr,m,جامع الهدى
+22c,rmw,m,مسجد الشيخ عسكر
+avo,msf,m,جامع الصديق
+al4,mfo,m,جامع العثمان
+b06,n98,m,جامع منين الكبير
+3h0,glf,m,جامع عمر بن عبد العزيز
+3lx,g1n,m,جامع الفيصل||Al-Faisal Mosque
+3p1,h0t,m,Al-Mouhamadi Mosque
+39h,xp0,u,
+69f,rgr,m,جامع المهدي||Al Mehdi Mosque
+vs,11hv,u,
+1ij,11hi,u,
+253,yzx,u,
+5c4,vk1,m,جامع إبراهيم الخليل
+3zb,uxh,u,
+6ea,vgx,u,
+6yc,vrf,u,
+9ct,857,u,
+4fd,xxd,m,جامع خالد بن الوليد
+5i6,uxv,m,مسجد دوما الكبير
+4fq,xsf,m,جامع عمر بن الخطاب
+4d3,y1x,u,
+8p5,ofk,m,جامع الحسنين
+922,o80,m,
+7ru,orw,m,
+7yh,pq3,u,
+8v6,nuv,m,
+8x5,nkr,m,
+8do,nwi,m,جامع التل الكبير
+7pj,o16,m,
+7dl,nrf,m,مسجد||Masjid
+76z,nsb,u,
+42u,gd0,m,مسجد عبد الرحمن بن عوف
+42w,gmx,m,مسجد الهداية||Al-Hedaya Mosque
+2g6,h8p,m,مسجد البوطي
+3n1,gk2,m,Al-Oumari Mosque
+2s,mvy,m,جامع الحيواطية
+6a,ms3,m,جامع عبد الرحمن بن عوف
+e5,mqs,m,جامع زيد بن ثابت||Zayd Bin Thabit Mosque
+m2,na8,m,جامع سنان باشا||Sinan Pasha Mosque
+10y,ne5,u,
+2tr,snc,u,
+3gm,sc6,u,
+3er,swy,u,
+29t,lve,u,حسينية الإمام زين العابدين
+2f7,ly8,u,
+2sm,mxq,m,جامع حمو ليلى
+31g,n5c,m,جامع يونس آغا
+4av,s2f,m,جامع الزهراء|جامع فاطمة الزهراء|Mosque of AlZahraa
+st,mzh,u,
+qx4,sgn,m,
+25z,tjo,u,
+ue,klx,m,مسجد البشير||Al-Bashir Mosque
+5ng,vnw,m,Alansar|جامع الأنصار
+43t,s9k,m,جامع عبدالله بن عمر||Mosque of Abdullah Bin Omar
+16a,m07,m,جامع الحسن
+4sz,sbw,m,جامع الشافعي|جامع الإمام الشافعي|Mosque of AlShafiye
+47y,shh,m,جامع العجمي|جامع الكريم|Mosque of AlAjami
+4bc,svh,m,جامع عقيل بن أبي طالبي||Mosque of Aqeel bin Abi Talib
+4km,sfc,m,جامع الحسن|مسجد صايم بيك|Mosque of Sayem Bek
+2wu,uto,u,
+321,va5,u,
+2z2,v42,u,
+4fg,s5n,m,جامع العمري|الجامع العمري|Mosque of Omar
+13m,xxz,m,
+1dp,tlb,u,
+1py,tma,u,
+1qu,tra,u,
+1is,tlb,u,
+22c,tku,u,
+56p,uts,m,مسجد المحمود
+srw,ckx,m,
+srm,8ru,m,مسجد الإمام الحسن عليه السلام
+spf,8n9,m,
+t6g,74y,m,
+5qj,uav,u,
+5ix,u3r,u,
+5a6,u4t,u,
+5g5,v23,m,جامع الشيخ علي
+5dm,upp,u,
+5jt,v2z,u,
+5r5,v6m,u,
+5jz,vbb,u,
+50j,usv,m,مسجد الكحلوس
+4yd,uxr,u,
+519,v97,u,
+5gr,vnj,m,جامع الساعور
+5uy,urn,m,مسجد الرحمة
+5zk,v30,m,جامع الفوال
+638,uag,u,
+62g,tao,u,
+53q,ukv,m,مسجد البغدادي الغربي
+505,u90,u,
+17u,r3p,u,
+2vo,mzf,m,جامع كردان
+xhg,bht,m,مسجد الإمام الحسين (ع)
+xhs,bsw,m,مسجد الإمام علي (ع)||Imam Ali Mosque
+zau,cs9,m,
+11kd,drz,m,مسجد الخضر
+3zs,nx0,m,جامع أحد
+3i6,ovo,m,جامع إبراهيم الخليل
+3jr,oh9,m,جامع الحسنين||Alhasnen mosque
+qc,m8k,u,
+cq,mx7,m,جامع التيروزي
+ssu,7yp,m,مسجد النبي شيث

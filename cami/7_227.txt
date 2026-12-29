@@ -1,0 +1,3 @@
+rdn,gu5,m,Masjid Al-Jabbar
+swa,u3a,m,Masjid Almukarrabin
+si5,tqe,s,Surau

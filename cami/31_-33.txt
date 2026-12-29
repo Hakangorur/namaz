@@ -1,0 +1,191 @@
+7a3,cjd,u,
+7pi,cf2,u,
+460,rt1,u,
+1yr,joq,u,
+18m,oom,u,
+9cv,l76,m,Mosquée de Thiokhna
+9pi,llp,m,Mosquée Sokhna Astou Sy
+abb,lmf,m,Mosquée Bathie Kébé
+aeg,lr8,u,
+3pr,gpt,u,
+3xh,gnc,u,
+4vp,i2k,u,
+e0t,ibk,u,
+elm,oq9,u,
+flf,hob,u,
+g4z,mnp,u,
+gio,hau,u,
+hw4,hv7,u,
+j3y,ihq,u,
+jrt,mp2,u,
+kfl,iqg,u,
+lig,itv,u,
+glx,3yz,u,
+7d9,llv,u,
+9gp,huo,u,
+9dq,l6n,m,Grande Mosquée de Louga
+11t2,ol,u,
+11p7,jo,u,
+127v,zj,u,
+5ze,v3k,m,Mosquée de Ndogal Dieng
+c5v,cs6,m,Mosquée de Banghadji Samb
+fdf,7ze,u,
+9z6,jxw,u,
+11j5,ub,u,
+11px,xn,u,
+ek0,9eq,m,Mosquée de Sam Ndiaye
+1t5,8dd,m,Mosquée de Bandegne Ouolof
+26t,9qu,m,Mosquée de Palene Selediane
+76t,ca4,u,
+9h2,hng,u,
+eli,oqd,u,
+gz6,njq,u,
+j5c,qed,u,
+460,rt1,m,
+1ys,joq,m,
+18m,oom,m,
+aea,lnq,m,Mosquée Alpha Moussa Ka
+aob,lof,m,Mosquée Moussa Sow
+1ca,ws9,u,
+11xh,vi,u,
+11y1,kf,m,
+11wj,ls,u,
+12il,ii,m,
+11g2,ih,m,
+11t0,p6,u,
+11qc,qc,u,
+11pw,xn,m,
+6m0,ria,u,
+8fi,oad,u,
+90h,t28,u,
+ayv,upp,u,
+agy,spn,u,
+apw,tui,u,
+dkd,tmq,u,
+dc4,tkc,u,
+dmt,tdm,u,
+gb3,z36,u,
+g6d,ypf,u,
+drw,10cx,u,
+bnx,yrt,u,
+bz1,yim,u,
+cdt,xyj,u,
+cml,xys,u,
+7h8,w9x,u,
+4n9,znb,u,
+7vt,10il,u,
+85c,119l,u,
+7qf,11jd,u,
+ch6,zo0,u,
+3h2,10fg,u,
+6tc,11jc,u,
+imk,1291,u,
+ipi,12j1,u,
+dul,12fs,u,
+w7m,hvx,m,Grande Mosquée de Mpal
+121v,11c,u,Diouma yeurmandé
+121k,11f,u,Diouma Yeurmandé
+12el,11g,u,
+12j8,u7,u,
+12i1,xu,u,
+a5p,ldc,u,
+9mw,l7s,m,Mosquée de la Gare
+an3,l7u,u,
+pll,lir,u,
+r45,m3g,m,Mosquée de Keur Méïssa Gaye
+9lo,k6a,m,Grande Mosquée El Hadji Djily Mbaye
+8jv,ku4,u,
+6e3,gb8,u,
+4kg,gv3,u,
+5bv,exp,m,
+752,8v7,m,
+687,mv5,m,
+176,gr0,m,
+rx,bj6,m,
+51z,jei,m,
+1wx,etw,m,
+6w1,bzu,m,Grande mosquée Keur Ndiaye Peulh
+26m,9qs,m,
+6hz,aqg,m,
+1t1,8de,m,
+20f,gnq,m,
+6qc,gau,m,
+du2,bc7,m,Mosquée de Santiou Baïti Rip
+dnx,aa6,m,Mosquée de Mbaye Mbaye Bal
+bsu,hbn,m,
+d2s,geq,m,
+8dr,fau,m,
+12h9,t7,m,Mosquée en construction
+11mh,4jl,u,
+v8j,6qt,u,
+luh,4lv,u,
+vhf,fx9,u,
+y25,q0s,m,Mosquée de Keur Mandiaye Bakari
+yg1,sus,m,Mosquée de Rimbakh
+u64,5r7,m,Mosquée de Gantour
+wk1,adt,m,Mosquée de Ndiakhip
+y4a,ccc,m,Mosquée de Keur Seya
+xcq,d3b,m,Mosquée de Keur Amadou Ndiaye
+x4a,dkf,u,
+ten,eqw,m,Mosquée de Mbaye Mbaye Tout
+tco,fb0,m,Mosquée de Mbaye Mbaye Peul
+s5r,btd,m,Mosquée de Mbatias Dièye
+tn5,96y,m,Mosquée de Yamane Sog
+t6i,ark,m,Mosquée d'Iba Bala
+q8f,asb,u,Moquée de Mérina Sal
+pxz,a5e,m,Mosquée de Khelkom Diaw
+nrx,8s4,m,Mosquée de Deuk Bourey
+p05,jvg,u,
+n6z,58h,m,Mosquée de Madayana
+mx0,6uf,m,Mosquée de Maka Taré
+jtc,5s3,m,Mosquée de Ndiayène
+k39,5v2,u,
+hvm,630,m,Mosquée de Ngoufat
+jm4,8ar,u,
+g9d,5pj,m,Mosquée de Ndiambou Fal
+ftq,72q,m,Mosquée de Baïti Guèye Sylla
+fd4,84x,m,Mosquée de Médina Thiolom
+fk0,9fv,m,Mosquée de Darou Ndiaye
+eqn,9oi,m,Mosquée de Niandoul
+f4t,ecj,m,Mosquée de Sine Wad
+c5v,cs7,m,
+bzw,diw,m,Mosquée de Yourouklène
+bf2,f09,m,Mosquée de Modou Khari
+aj9,fg9,m,Mosquée de Diéri Nakhal
+a9g,fcb,m,Mosquée de Nakhal
+9qu,j64,m,Mosquée de Dagathie Drop
+gyc,301,m,Grande Mosquée de Léona
+gqo,3nj,m,Mosquée de Tiar Sène
+ht6,3kc,m,Mosquée de Tiowor
+i6j,2fr,m,Mosquée de Gabane Wolof
+a2t,lvm,m,Mosquée Mouride
+97w,mjt,m,
+tcz,l0y,m,Mosquée de Ngadji Sar
+qnt,mua,m,Mosquée de Niari Dakhar
+pkx,mc0,m,Mosquée de Tiambéné Samb
+pdu,oju,u,
+mon,nuo,m,Mosquée de Mbékhal Peul
+y9f,lb5,u,
+yzd,m2b,u,
+zjb,ols,m,Mosquée de Teud Biti Ndogal
+pm7,l8z,u,
+r6c,pu3,m,Mosquée de Keur Ibra Niang
+oih,lmy,m,Mosquée de Diakha Loum
+n4d,lid,m,Mosquée de Kalamine Sar
+uf0,tto,m,Mosquée de Vendou
+tta,u9u,m,Mosquée de Ngayène Sar
+14a,ycq,m,Mosquée d'Ouarak
+601,p4k,m,Mosquée de Nganiakh Dieng
+3xk,nxu,m,Mosquée de Khanda
+9if,mrw,u,
+9hj,mff,m,
+fdf,7ze,m,
+12hu,bs,m,
+12fc,k2,m,
+9gx,msl,m,mosquée de travaux
+12as,rb,u,
+12es,yc,u,
+11uw,ah,m,
+11q6,9z,m,
+11r4,l3,m,
+7d9,lly,m,

@@ -1,0 +1,46 @@
+fnd,bmu,u,
+rix,exo,m,جامع الشيخ عبدالله بن صالح العثيم
+vzy,b66,u,
+vzj,bez,u,
+rkj,gjw,m,
+rhh,h52,m,
+s07,hj9,m,جامع ابن رخيص
+ss1,frm,m,جامع الجمل
+rfe,gkb,u,
+rfj,gkh,m,مسجد الدوار
+shp,ft9,m,مسجد التويجري
+svl,ffc,u,
+t2k,fj7,u,
+tah,fki,u,
+t2c,fok,u,
+t05,flp,u,
+t0z,fe7,u,
+ryf,gdd,u,
+q3i,gwy,u,
+qm7,gna,u,
+q9c,glj,u,
+q5a,gfs,u,
+qa8,hfh,u,
+qdf,i1o,u,
+qe4,hl9,u,
+qgw,htq,u,
+qut,i25,u,
+qpp,i41,u,
+q3f,h56,u,
+qec,h4q,u,
+qgk,gyq,u,
+qtw,gii,u,
+r2a,gk4,u,
+qyx,gd7,u,
+qvz,g60,u,
+qpn,g5f,u,
+qu1,gdq,u,
+qe3,gpa,u,
+q8p,h0p,u,
+sdx,6zn,m,جامع الطلعه
+kig,l0w,m,مسجد الشتوي
+ks3,kou,m,مسجد العواد
+m2v,jqx,m,مسجد الدهلاوي
+s09,hjk,u,
+yu3,1098,u,
+seg,gcw,s,مصلى العيد

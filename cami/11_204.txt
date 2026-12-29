@@ -1,0 +1,157 @@
+ilp,110i,u,ملصى ڤوندوق التقوى
+ikl,11fx,s,Surau Petronas Seberang Kerteh
+3m9,f9x,u,
+mzm,hie,m,Masjid Al-Hidayah
+oai,bsx,s,Surau Dataran Muhibbah, Taman Barakah
+jun,euc,m,Masjid Mukim Pangkal Meleret
+x48,is5,u,
+wal,gx1,u,
+1085,ew1,m,Masjid Mukim Beting Pauh
+zym,6cd,u,
+et3,ge6,u,
+gba,g6h,u,
+kr9,gzw,m,Masjid Al-Ihsan
+o4b,hc2,m,Masjid Ubudiah
+pdy,hck,m,Masjid Iburahman
+vt9,j01,u,
+11nt,j39,m,Masjid Al-Ikhlas
+r9l,ny,u,
+jbx,12h3,m,Masjid Kampung Pengkalan Sentol
+iqb,11hl,s,Surau Perumahan Awam Seberang Jerteh
+kor,1013,m,Masjid Air Terjun
+uzg,10mm,u,
+ryg,11p4,u,
+l2y,11vh,s,Surau Kampung Denger
+e1l,1247,m,Masjid Haji Isa||Haji Isa Mosque
+27v,fch,m,Masjid Krai
+xyj,j2k,u,
+lfy,gwe,s,Surau Ustaz Abdullah Taman Riong
+sx0,i3n,m,Masjid Ar-Rahman
+wo4,lrn,u,
+pko,vqg,m,Masjid Al-balaghul Mubin
+u2t,107d,m,Masjid As-Syakirin
+y39,w9e,m,Masjid Mukim Beris Lalang
+m65,w4o,u,
+zfv,p5p,m,
+zdp,ob7,m,Masjid Mukim Alor Bakat
+wg9,ilh,u,
+mat,bn2,u,
+y9v,eqe,m,Masjid Ar-Rahman
+oio,ztg,m,Masjid Al-Makmur Kampung Gong Depu
+ntr,i3,m,Masjid Raudhatul Iman
+nzy,35d,m,Masjid Mukim Batang Merbau
+h3v,12h1,m,
+gui,11sk,m,Masjid Kampung Lubuk Kawah
+hqn,11v9,m,
+o4p,5ht,m,Madrasah Nurul Mubin
+ns0,6bb,m,
+juo,euj,m,
+lby,u9a,m,
+kt1,wqe,m,Masjid Haji Chik
+oya,se8,s,Surau Al Falah
+q6g,uiw,m,
+k0d,xar,m,Masjid Ibrahimi
+jh4,xde,s,Surau Haji Daud
+it1,yda,m,Masjid Kampung Lak Lok||Kampung Lak Lok Mosque
+iov,zff,m,Masjid At-Taqwa
+ibw,11zc,m,Masjid Pakistan
+sdo,q7n,m,Masjid Mukim Bukit Abal
+j0n,g3z,m,Masjid Mukim Penakah
+m8a,11u5,m,
+ksq,11qp,m,Masjid Haji Ishak (Masjid Kampung Denger)
+k2i,11sg,s,Surau
+h9p,11we,m,
+t9n,11st,s,Surau As-salam
+j80,is2,m,
+9hs,iq7,m,Masjid Al-Solehin Mukim Kebun Kuala Pertang
+5w6,kcg,m,Masjid Mukim Enggong Kuala Krai Kelantan
+8ns,l5b,m,Masjid Mukim Chenulang
+q1d,qv8,s,Surau Nur Hidayah
+pxr,qmm,m,Masjid Mukim Panggong
+g4u,epe,u,
+gxg,eit,m,Masjid Mukim Jakar
+3w2,fdf,m,Masjid Guchil 6
+mvf,v51,m,Masjid Al-Makmur
+wfc,qgn,m,
+wmi,kki,m,Masjid Mukim Batu Tinggi
+wnn,fx5,m,
+vw0,e6v,m,
+wal,d5i,m,
+wtr,aia,m,
+xco,rjh,m,
+ybj,6td,m,
+xay,cyd,m,
+x6t,enk,m,
+z8g,kkg,m,
+zou,fn6,m,
+z81,dax,m,
+10sz,grg,m,
+zvi,i45,m,
+10yq,mh8,m,
+10wv,p2u,m,
+10md,tdt,m,
+10rf,9jk,m,
+10hg,bae,m,
+10cs,ct2,m,
+11q8,ddn,m,
+12gj,s9c,m,
+1296,viz,m,
+11s8,tvy,m,
+11ga,oe8,m,
+11kk,kzy,m,
+11ai,jxf,m,
+11g7,i2s,m,
+12gl,q71,m,
+12iq,ebu,m,
+12e8,h13,m,Masjid Mukim Beta Hulu
+127q,ar7,m,
+c6l,gch,m,
+c6o,gco,u,
+w4j,iv6,m,Masjid Ayesha
+z42,j7c,m,Masjid Umar Abdul Aziz
+rqp,hki,m,
+d3z,gae,m,
+a7l,fsw,m,
+jy3,l48,u,Pusat Pemikaran & Kefahaman Islam
+ikj,11j2,m,Masjid Ulul Albab (Masjid Kayu Seberang Jerteh)
+ikw,10gr,m,Masjid As-Solihin
+iqn,yfd,m,
+icc,12d9,m,Masjid Hadhari Jerteh
+nst,b7y,m,Masjid Ismail Petra
+ort,9yg,m,
+kb7,gqh,m,
+azz,12hu,m,
+azm,12hu,u,
+lfw,gwe,s,Surau Taman Riong
+uky,pm9,m,
+ev4,11ja,m,
+fcl,11s7,m,Masjid Penggawa Wan Embong||Penggawa Wan Embong Mosque
+l3r,hvg,m,مسجد الفرقن
+jqe,11o7,m,Masjid Tok Has
+jsx,lhz,m,Masjid Al-Bakti
+k1o,mih,m,Masjid Al-Raudah
+k1n,mia,m,
+qcb,9ke,u,
+zgy,xnc,m,
+t2x,121a,m,
+psz,v36,m,Masjid Pasir Puteh
+ib5,1287,m,
+j1o,zjx,s,Surau
+inc,yub,s,Surau
+ieu,ybe,s,Surau
+iqs,yfi,m,Masjid Kampung Lak Lok||Kampung Lak Lok Mosque
+z0i,n3p,m,Masjid Mukim Mahligai
+zh4,l25,m,
+zok,mu5,m,Masjid Mukim Kedai Melor
+ydo,nei,m,Masjid Haji Abdullah
+w5c,opt,m,Masjid Jamek Mukim Bukit Tanah
+tu0,q50,m,
+sn7,qhp,m,
+rve,quv,m,
+qod,s7b,m,Masjid Mukim Padang Pak Amat
+ugs,p52,m,Masjid At-Taqwa
+lep,wbf,m,Masjid Tok Wan Mukim Wakaf Lichong
+s7l,11vy,m,مسجد الحسنى
+pee,wlo,m,Masjid Mukim Gong Chapa
+yur,xyh,s,Musalla
+xc1,yum,m,

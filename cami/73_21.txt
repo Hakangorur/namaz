@@ -1,0 +1,58 @@
+rsv,t2n,u,Zaouiat ech Chebane
+ptk,sin,m,Mosquée Chaibine||Mosque
+u9b,ncz,m,جامع الزقاق||Mosque
+uf0,sjh,m,جامع تزغران||Mosque
+r6l,vei,m,جامع هنشير التركي||Mosque
+tab,ua8,m,جامع عمر بن الخطاب||Mosque
+ruk,vvt,m,جامع منزل عيسى||Mosque
+rnx,z5x,m,جامع كاف الشامي||Mosque
+qsd,yqw,m,جامع سيدي عبد المنعم||Mosque
+q7o,vu2,m,جامع الرعينين||Mosque
+qrp,wd7,u,
+mio,10dt,m,جامع الصقالبة||Mosque
+ol8,u5b,m,جامع لزدين||Mosque
+niz,xcv,m,جامع القبة||Mosque
+obb,w4a,m,جامع الغريس||Mosque
+r6u,10iw,m,جامع بني عبد العزيز||Mosque
+wr5,qe8,m,جامع بير الجدي||Mosque
+xkp,sh8,m,جامع زاوية المقايز||Mosque
+wlx,xc3,m,جامع بلال بوكريم||Mosque
+whm,xh1,m,الجامع الشرقي||Mosque
+w5j,z8p,m,جامع ملول||Mosque
+hjo,z3g,m,جامع منزل حر||Mosque
+h97,za2,m,جامع التقوى||Mosque
+kge,wd3,m,جامع النور||Mosque
+mvg,s9r,m,جامع الوديان||Mosque
+r4t,r1a,m,جامع سيدي حسون||Mosque
+9rc,rzt,m,جامع الرحمة||Mosque
+7pn,mt2,m,جامع الهداية||Mosque
+8gg,ky3,m,جامع الرحمة||Mosque
+jfd,ln5,m,Mosquée de Fartouna||Mosque
+4md,2bf,m,Mosquée Belli Gare||Mosque
+381,ls9,u,
+3o1,glq,u,
+1i4,m3k,u,
+mmz,9oc,m,Mosquée Bir Mroua||Mosque
+trr,kmh,m,مسجد الرتيبة
+nub,c3t,m,Mosquée Sidi Issa||Mosque
+gof,hgn,u,
+5wt,rlt,m,مسجد سيدي عيسى
+62a,rnf,m,مسجد سيدي عبد الرحمان
+b3j,5sw,u,
+dq,dml,m,مسجد عين كميشة
+laj,10ya,m,جامع الرحمة||Mosque
+li6,11e8,m,جامع الإحسان سيدي عبد السلامMosquée alihsèn||Mosque
+pk4,8nt,m,جامع الرحمة||Mosque
+iy9,8ph,m,مسجد بدار
+h5q,2bi,m,مسجد المرجة
+5b8,rja,m,جامع الرحمة||Mosque
+5sa,qei,m,جامع بني عيشون||Mosque
+ofz,588,m,Mosquée de Korbous
+5r7,rkf,m,الجامع القبلي||Mosque
+62t,rz7,m,Mosquée Al Fath||Mosque
+7g9,su4,m,Mosquée Al Tawba||Mosque
+lnx,11jk,m,Mosquée Tijania||Mosque
+lp0,11ra,m,Grande Mosquée de Menzel Temime||Mosque
+70g,nq,m,Mosquée Cité Erriadh||Mosque
+jfb,ln4,u,
+goa,hha,u,

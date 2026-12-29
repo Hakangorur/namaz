@@ -1,0 +1,41 @@
+ia,en1,m,
+vk,euw,m,
+108,i8m,u,
+150,hkk,m,
+omg,22a,m,Mişrag Mosque
+2ic,hvo,m,Şurtazî mosque
+15m,ijm,m,
+1ow,i3p,m,
+1z4,hvi,m,جامع الكوثر
+153,hko,m,
+1eb,hd8,m,جامع السلام
+1k2,hmb,m,
+1j9,hxa,m,
+1ep,ied,m,
+23w,ial,m,
+28k,jhy,m,مسجد الحاج حمود العليوي
+1gy,joo,m,جامع عمر بن عبد العزيز||Omar bin Abdulaziz Mosque
+1mq,ju0,m,
+136,jw8,m,
+we,jq7,m,
+1ad,kq9,m,
+5u,jkt,m,
+5w,k9i,m,
+vw,kej,m,
+3fo,i88,m,
+3m1,7uj,m,
+466,8zf,m,
+bdu,3uo,m,
+5gd,8ox,m,
+9st,11m9,m,
+2rd,11hv,m,
+2d6,yms,m,
+d6,iem,m,
+1,izm,u,Jam' el Kabir
+gi,kgd,m,
+n8,kpo,u,
+ko,kxi,u,
+183,k8l,m,
+2ta,ir7,u,
+hv,k09,m,
+4i8,bnv,u,

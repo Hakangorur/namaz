@@ -1,0 +1,41 @@
+cnt,11j0,u,
+chj,bpn,u,
+cgc,8y2,u,
+hc8,1074,u,Хъзър Баба
+ij8,ug9,m,Джамия Три могили
+20y,in0,m,Джамия Мишевско
+11e,ljl,m,Джамия Папрат
+8bf,nkx,m,
+7z6,eoz,m,
+9p3,eiu,m,
+9ld,d9n,m,
+o0z,ogh,m,
+53h,ve6,m,
+ame,qzt,m,Kırcaali Yeni Cami
+ikb,ma7,m,
+dq1,mls,m,
+pd2,m1y,m,
+que,fme,m,
+qow,bt4,m,
+p3x,s2u,m,
+lsv,lwh,m,
+gqd,ke8,m,
+gle,m50,m,
+mt4,hjg,m,
+6fv,aby,m,Eğridere Camii
+b45,s9h,m,Джамия Кърджали
+rph,qc5,m,
+ham,ztc,u,
+d18,tvy,m,
+juj,qx4,m,
+rhe,103n,u,
+rhf,103w,u,
+ph3,zqs,u,
+mee,11ic,m,Джамия
+jaa,7ur,m,Джамия
+73c,gj0,m,
+7vl,lht,u,
+pny,pq4,m,Джамия Караманци||Karamantsi Mosque
+dub,cqa,u,
+8fc,s9t,u,
+7v2,ros,u,

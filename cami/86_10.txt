@@ -1,0 +1,19 @@
+p61,rxw,m,Mosquee Islâh
+pv9,rtn,m,Mosquée Mariam
+lxo,z9y,m,mosquée du bosquet
+n5x,sqj,m,Mosquée des Grands Carmes
+n8n,t9s,m,Mosquée Bilal Ben Rabah
+ncw,suo,m,Mosquée al-Taqwa|مسجد التقوى
+o75,svo,m,La Grande Mosquée de la Sounna|مسجد السنة الكبير
+nz9,t4i,m,Mosqué El Imane
+paz,u80,m,Mosquée de Font Vert|مسجد فون فير
+rxb,oha,m,Mosquée de l'Estaque
+n7v,t2t,u,
+nzk,t3y,u,
+p4w,vrn,m,
+lcn,vhx,m,Mosquée En-Nasr|مسجد النصر
+hl9,v56,m,Al Fourqane la cayolle|الفرقان الكايول
+my1,t5v,u,
+ms0,tcl,m,Mosquée Tahara|مسجد الطهارة
+nis,soz,m,Mosquée Khalid Ibn Al Walid|مسجد خالد بن الوليد
+p4o,vrm,m,Mosquée des Cèdres|مسجد الأرز

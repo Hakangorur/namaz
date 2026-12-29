@@ -1,0 +1,5 @@
+pr,bcd,u,北关清真寺
+wal,zb,u,
+xrd,ph,u,
+x17,rd,u,香泉清真寺
+ygb,1fb,u,

@@ -1,0 +1,309 @@
+pyf,wx3,u,Après le pont
+pf6,830,u,
+pb2,89e,u,
+p4i,8o3,u,
+ow1,96t,m,Mosquée Ibn Abass
+p0h,92g,u,
+p82,9rd,m,Mosquée Oumar Bin Katab
+p8v,9ir,m,Mosquée Aboubakar Sidik
+p5b,9es,m,Mosquée Hamza
+sol,10dn,u,
+nrg,11qj,m,Mosque de Treichville
+qxw,zw1,m,Grande Mosquée
+wm1,11mv,m,Grane Mosquée d'Abobo
+pgo,ybx,m,Mosquee de Toits-Rouges
+qyt,10s6,m,Mosquée du Marché Gouro
+r3e,10wz,m,Mosquée El Hadj Mohamed Taofiq
+wtc,11j3,u,
+rt0,10jh,u,
+rh3,10vd,u,As Sahaba
+we8,120f,u,
+wbm,11ju,m,Mosquée Petro Ivoire
+yg9,xvk,u,
+qwg,whp,u,
+uk9,11qy,m,Mosquee Sa'Ad ibn Wakass
+uiz,110r,m,UNA mosquée
+oup,yn7,m,Mosquée du Koweit
+t1k,11nf,m,Mosquée du Pailler
+r32,zus,m,Mosquée Salam 1
+x51,10r4,m,Mosquée Blanche
+r1k,102a,m,Mosquée Itihao
+r2o,111c,m,Mosquée Mankono 2
+ok9,txk,m,Mosquée Al Fourquane
+y4r,12cc,u,
+wy3,11i6,u,
+rm3,yua,m,
+phk,wcv,u,
+nvb,yjg,m,Mosquée Sikasso
+rcv,woi,u,
+r9d,y1q,u,Oumar Boun Katoib
+sbr,12kt,u,
+scj,12hg,u,
+saf,12hd,u,
+rv6,wfu,u,
+qil,x40,u,Espace Islamique
+qyw,xwd,m,Mosquée Abou Bark Siddik
+rgo,wp7,u,
+r6w,wsr,m,Mosquée Abou Haraira
+qre,wyi,m,Mosquée Kenya
+qy4,xwd,m,Mosquée Abou Barkrine Asudik
+sc1,121f,u,
+qxt,woy,u,
+r2y,xf1,u,
+rbp,xqu,u,
+rh4,xj7,u,
+r4z,woq,u,
+r0n,wmo,u,
+rhu,w1l,u,
+ra7,wci,u,
+q7f,w3e,m,Mosquée Darou-Salam
+shx,12hf,u,
+r6c,ybb,u,
+rp1,x8x,u,
+qy4,xg5,u,
+r6g,x3s,u,
+r5g,x4l,u,
+qhz,wl4,m,Mosquée Bamba
+qsm,wha,u,
+qsg,wf2,m,Mosquée UOSMANE
+qr3,wan,u,
+qh6,wci,u,
+q58,wjt,u,
+q00,wr3,u,
+pxz,wu7,u,
+qyu,x4z,m,Mosquée: Nour Adou Brahman
+tdi,v70,u,
+qyd,xah,u,
+r0v,x93,u,
+to8,uq3,u,
+tdh,v4l,u,
+tfd,uwb,u,
+tei,uw1,u,
+ts4,v45,u,
+swu,12e6,u,Numa Toulahi
+sgl,wzq,u,
+s8n,wrz,u,
+sgm,wf2,u,
+s8j,wcn,m,Mosquée Zawiyate Sankara Moussa
+t4g,v9z,u,
+ssf,1282,u,
+qek,wpe,u,
+q9v,wmq,u,
+qen,wku,u,
+sku,uwx,u,
+qer,uay,u,
+t0u,usq,m,Mosquée Daris-Salame
+q6b,xoa,u,El hadj Mory Doumbia
+sbq,v9g,u,
+qgi,ulr,m,Mosquée Al-Mouya Hidine
+qaz,ujw,u,
+qrg,uph,u,
+qjv,uhu,u,
+qcf,ubv,u,
+qm4,w9i,u,
+qqa,w23,u,
+qrz,va1,m,Mosquée Hamza
+r9i,vdy,u,
+qgo,u6a,u,LMosquée firdaussoul islam
+qi8,u0j,u,
+r8o,vov,u,
+q9i,v1s,m,Mosquée Du Maroc
+r1u,vba,m,Mosquée raddja
+r5g,vrf,u,
+r8x,v71,u,
+y4g,yva,m,Mosquée Taqwa Marahoué
+xqo,zlo,u,
+xuk,z69,u,
+xsy,yyo,u,
+xys,xt6,m,Mosquée Aminata
+xy0,xnu,m,Mosquée vod-ci
+y09,xil,m,Mosquée Sabil Nadjah
+y4r,y2z,m,Mosquée Bilal
+xnx,y9c,m,Mosquée Sekou Diarrassouba
+y8r,ygr,u,
+y4c,yjz,u,
+xvb,yl8,m,Mosquée Anonkoua II Masjid Takiwa I
+xaq,y2x,m,Grande Mosquée Coopération Turquie Ankara
+xfo,y8r,m,Mosquée Sakina
+x6l,y31,m,Mosquée Aboubaker
+x71,xhl,u,
+wzc,xkr,m,Mosquée Adja Sylla
+xnc,zjp,u,
+xmz,109v,u,
+xb9,100q,u,
+x66,zvd,u,
+x4b,ymw,m,Mosquée Iklas Kocthe
+x0h,zla,u,
+x43,100j,u,
+wqh,yqf,u,
+x06,yqc,m,Mosquée Nigériane
+x2g,10mw,u,
+x1b,10ph,m,Mosquée Hiziboulaye
+wgz,z2b,u,
+wlp,ysw,m,Mosquée La Barakate
+wyf,10p0,u,
+wkr,yff,u,
+yz9,y44,m,Mosquée Bilal
+xcr,wm9,m,Mosquée Traoré Adja
+x6k,wob,m,Mosquée El Alassane
+x23,wmx,u,
+x49,wrr,u,
+xbx,10az,u,
+xbx,105v,u,
+xjq,zy9,u,
+x0a,x9o,u,
+xeu,wka,m,Mosquée Lacina Kone
+xns,ws1,u,
+xj7,wr6,u,
+wt7,10nk,u,
+yoc,ye5,u,
+yrq,xpt,u,
+wqr,10oj,m,Mosquée Haidara
+yk7,yii,u,
+xp3,x73,m,Mosquée Konaté
+ycj,y77,u,
+xgy,1081,u,
+yie,xo1,u,
+y6h,x1d,u,
+xzn,wze,m,Mosquée Nour
+y5x,x25,m,Mosquée Nabil
+y8s,xms,m,Mosquée Souleymane
+x6i,w2r,u,
+y9t,wcz,u,
+y0n,wop,m,Mosquée Houda
+y9h,xn4,u,
+ybh,xc7,u,
+z4s,x2m,u,
+ytn,xad,m,Mosquée Nouroul Islam
+ydi,xgd,m,Mosquée Koné
+yfx,xf6,u,
+ymb,xbt,u,
+y1v,x81,u,
+yks,xac,u,
+y89,yym,u,
+y9o,zcj,u,
+y47,wsx,u,
+yqc,y2g,u,
+yuv,yoc,u,
+ym9,xk5,u,
+ywy,yol,u,
+z1l,ym2,u,
+zk3,yrd,m,Mosquée Sanogo
+yrx,wj9,u,
+yya,z4k,m,Mosquée Nadjat Bamba
+x9i,100l,u,
+xnc,yf4,u,
+xms,yfs,u,
+yb5,z1u,m,Mosquée De La Paix Adja Korotoum Djakité
+y30,z6h,m,Mosquée de la gare
+y1w,w3q,u,
+yhv,yrf,u,
+zih,yi6,u,
+z7v,ygp,m,Mosquée Salam
+xst,y6o,u,
+xu8,y6i,u,
+xx9,y5x,m,Mosquée Djedja
+xtj,y0o,m,Mosquée Salam
+y8i,ybc,u,
+z42,z0m,u,
+z85,yrk,m,Mosquée Akira Bismirabika
+yw9,yvu,m,Mosquée Mori Bamba
+yxw,yui,u,
+z4i,zbm,m,Mosquée Faridaws
+y5z,z20,m,Mosquée El Hadj Ibrahima
+xaw,10eu,m,Mosquée Moussa Bakayoko
+wmz,10eo,m,Mosquée Oumar Sako
+wn1,10ke,m,Mosquée Djibril Diaby
+nzk,11vw,u,
+obv,uhr,m,Mosquée du centre rawyan de Yopougon
+wkg,11oi,u,
+rpd,10hv,u,
+qyu,wcz,m,Mosquée Farouk
+wci,1072,m,Grand mosquée de Sagbé céleste
+qdz,vft,u,
+qgb,vga,u,
+m7j,124e,u,
+10ib,104k,u,
+z8u,yk9,u,
+p6r,vqz,m,Mosquée Aicha Niangon Sud de Yopougon
+p5q,wvm,u,Carrefour Lycée
+pzu,wxd,u,Après le pont
+ohe,vkv,u,
+ohc,9nm,m,Mosquée Fatimat Zhara An Mour
+y1l,11ww,u,
+w8l,11k3,u,
+wct,1192,u,
+vwu,11i5,u,Centre De Mémorisation Du Saint Coran
+vp9,11u2,u,
+vvj,11tq,u,
+wj7,11uf,u,Nour Mohamed
+xb4,11gs,u,
+rdf,wbu,m,Grande mosquée de Banco 2
+q8l,10il,u,
+qcs,10ch,u,
+qcf,10b5,u,
+qn8,10b3,m,Mosquée Ro
+q8e,10c1,u,
+q8y,10b2,m,Mosquée Aicha
+qgj,10et,u,
+q81,10ca,u,
+q8y,10bx,u,
+qeu,10ba,u,
+qa8,10d6,u,
+qks,10d6,u,
+po6,xb7,u,
+poz,xat,u,
+qo2,10f5,u,
+wlx,12de,u,
+wwn,12gm,u,
+web,12df,m,Mosquée Hamza
+yhe,11h6,m,Mosquée Hamzar
+y2c,10gb,u,
+xy2,10mk,u,
+xxx,10vw,u,
+xk5,10ru,u,
+r6j,w2o,u,
+vq5,11nc,m,La Mosquée Môrôba
+vvu,11od,u,
+vyk,11i4,u,
+x4s,ymy,u,
+ri6,11mj,m,MOSQUEE DU CAMP AGBAN
+nzr,12bd,m,Mosquée Mohammed VI
+g5c,67d,u,
+qc1,10oz,u,
+r9l,114o,m,
+12df,yj8,u,
+ks7,k13,u,
+qp4,111a,u,
+s52,10zg,m,Grande Mosquée de Williamsville
+rbi,vt3,m,Mosquée Aboubakar Sidik
+mio,12ib,m,Mosquée du CHU de Treichville
+wju,1114,m,Grande Mosquée Salam d'Abobo
+q9j,v1y,m,Mosquée du Maroc
+qs9,v9l,u,IMMEUBLE SYLLA 1
+rk5,11li,m,
+wvn,116d,u,
+wbp,11k4,m,
+onc,11d6,m,Mosquée du Plateau
+ur8,11kc,u,
+ufj,11og,m,Mosquee Kone
+r9v,10ja,m,Grande Mosquée d'Adjamé
+qqw,vtl,m,Mosquée Bilal Port-Bouet 2
+wmw,11m4,m,
+wmp,11mp,m,
+wli,11o4,m,
+nrd,11qk,m,
+now,11ji,m,
+nnj,11jx,m,
+rb4,x8k,u,
+urk,11kc,m,Mosquee Sunnite
+s5s,10zj,m,Grande Mosquée de Williamsville
+ry6,x92,m,
+q3r,u90,u,
+xql,11s9,u,
+vb9,114e,u,
+wyb,11ig,m,
+q93,10bd,m,
+q8t,x71,u,
+q4l,xlm,m,Mosquée Selmer
+q8z,10b3,m,

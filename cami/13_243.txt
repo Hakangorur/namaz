@@ -1,0 +1,29 @@
+fml,10ex,u,
+xm1,12g3,m,Baitul Ahad Mosque
+d4v,8ck,m,
+95g,40s,m,
+7dl,nu7,m,
+eud,zlb,m,
+dd1,whf,m,
+fd3,zod,m,
+gcl,1099,m,
+343,shi,m,
+cb1,wyn,m,
+3nv,sm0,m,Masjid Maahad Al-Islami
+g6g,10k6,m,Kaumpurnah Mosque
+fm3,1002,m,
+3ax,s8d,u,
+3cs,sh9,u,
+3eo,srf,u,
+3iw,sh3,m,
+3og,s87,m,Masjid (Musalla)
+3ui,s78,m,Masjid (Musalla)
+2x0,tu4,m,Masjid Babus Salam
+eh2,ys9,m,
+f2x,zl8,m,Geras Mosque
+g5w,yhq,m,
+cf8,6s6,m,
+c7l,6yi,m,
+i2d,yru,m,
+yxs,zm8,m,
+f6q,zzn,m,

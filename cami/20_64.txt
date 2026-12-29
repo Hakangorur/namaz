@@ -1,0 +1,4 @@
+xnc,fhz,u,
+xnc,fie,m,Central Mosque of Melut
+xnj,fi3,u,
+xnh,fio,u,

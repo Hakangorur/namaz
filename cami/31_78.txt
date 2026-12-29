@@ -1,0 +1,16 @@
+8mc,113f,m,Masjid Sahaba|مَسْجِد ٱلصَّحَابَة|Mosque of the Companions
+8kx,ylc,m,المسجد المركزي مصوع
+8fe,yy2,m,مسجد
+8cj,10jx,m,مسجد المرغني
+8av,10o5,m,Sheikh Hanafi Mosque مسجد الشيخ حنفي|مسجد الشيخ حنفي|Sheikh Hanafi Mosque
+8g2,10oh,m,Shaafi Mosque مسجد الشافعي|مسجد الشافعي|Shaafi Mosque
+89f,ynq,m,مسجد مصوع
+96g,wqc,m,مسجد
+2w1,yzt,m,مسجد حرقيقو
+8n2,1131,m,
+8et,10ri,m,مسجد حمال الانصاري
+1t2,bt3,m,
+1sk,btc,m,مسجد الصحابة
+1sr,btl,m,
+77g,10vs,m,المسجد القديم
+gth,wjy,m,مسجد إمبرمي

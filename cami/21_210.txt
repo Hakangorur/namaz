@@ -1,0 +1,5 @@
+hc0,9lh,m,Nhà thờ Hồi giáo Ehsan|مسجد الإحسان|Al Ihsan mosque
+g8d,9x5,m,Mubarak Mosque
+x8v,4l2,u,Thánh đường Al-Mukarramah
+gyq,a2n,m,Masjid Al Nia' Mah
+eoi,c2v,u,Thanh duong hoi giao Jamiul Aman

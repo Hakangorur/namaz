@@ -1,0 +1,251 @@
+1t,j1l,u,
+nya,n5,m,Mosque
+hjd,bbb,m,جامع البشينات
+iiz,elt,m,مسجد
+ik9,fwg,u,
+j0z,7yb,u,
+irs,h03,u,
+hed,fkl,u,
+b0y,95a,u,
+de1,cb3,u,
+58y,gir,u,
+id0,o2w,u,
+is2,gki,u,
+hmm,eej,u,
+iwn,glh,u,
+efv,10q,u,
+i2m,lvj,m,Mosque
+lwv,wj,m,مسجد
+mgz,79,m,مسجد
+hgw,jwn,m,مسجد
+fp0,u8q,m,جامع مولاي محمد
+fu2,uuw,m,مسجد
+kx2,2qa,u,مركز بئر التركي لتحفيظ القرآن
+k87,589,m,مسجد
+gcs,113u,m,مسجد القدس
+ghj,lre,m,مسجد
+fs7,okg,m,مسجد
+fat,qtb,m,مسجد القاضي|مسجد|Mosque
+ih8,729,m,مسجد التقوى
+g78,xv1,m,مسجد
+g76,n3d,m,مسجد
+g7y,y39,m,مسجد
+fe8,rzy,m,مسجد
+jgq,mw9,u,
+jl1,h6a,m,مسجد الصفاء
+jxv,85s,m,مسجد
+97v,v02,u,الكراتيه||Korratya
+5,8cl,m,مسجد الشورى
+36k,kc6,m,مسجد
+mh9,10x,m,مسجد عباد الرحمن||ebad alrhman mousqe
+ota,1tu,m,مسجد
+9mb,si3,u,
+c1a,ayj,m,جامع الاضواو
+ep8,wjb,m,مسجد ابوجطيلة||Mosque
+k21,q48,u,
+jqg,ssu,u,
+ctl,qv7,u,
+dk0,vt4,u,
+5mo,v3l,u,
+5np,tji,u,
+5em,txm,u,
+5xz,126y,u,
+74b,si8,u,
+5kr,una,u,
+g4h,8gu,u,
+fij,658,u,
+6qi,3tx,u,
+q2,5eo,u,
+dto,90r,u,
+6er,11v2,u,
+c89,720,m,مسجد منطقة ثلاثة||Mosque
+156,gu8,m,مسجد||Mosque
+7i7,kj7,m,مسجد الحواتم||Mosque
+atd,kn8,m,مسجد|مسجد حواتم ابوسالمة|Mosque
+dt0,kww,m,مسجد الرحمن||Mosque
+6m7,ggv,m,مسجد القلعة||Mosque
+750,gjh,m,مسجد|مسجد الخلفاء الراشدين|Mosque
+700,j8z,m,مسجد عبانات التلة||Mosque
+b2h,kqr,m,مسجد الرواشدية||Mosque
+beq,kzw,m,مسجد الاقصي||Mosque
+d04,l65,m,مسجد الشريدات العتيق||Mosque
+f3u,qnp,m,مسجد قصر الخيار السوق||Mosque
+aj8,hgq,m,مسجد ابوبكر الصديق||Mosque
+a94,ff8,m,مسجد||Mosque
+ezv,j96,m,مسجد موسي بن نصير||Mosque
+c9g,isg,m,مسجد||Mosque
+dxa,jbu,m,مسجد||Mosque
+ft6,bv6,m,مسجد المساعيد||Mosque
+guo,ck5,m,مسجد الزرداب||Mosque
+ja3,9pl,m,مسجد الفتوح||Mosque
+ly9,b0b,m,مسجد فاطمة الزهراء||Mosque
+i0w,dse,m,مسجد||Mosque
+i5s,cxh,m,مسجد||Mosque
+j5s,bsm,m,مسجد||Mosque
+je4,hsh,m,مسجد الخضراء||Mosque
+l2k,9f3,m,مسجد حمزة||Mosque
+ln1,dd2,m,مسجد السماح||Mosque
+jfp,lk1,m,مسجد||Mosque
+kpf,g2d,m,مسجد القدس||Mosque
+jdf,z57,m,مسجد المواشير||Mosque
+k3i,h27,m,مسجد سيدي فارس||Mosque
+jt9,i0u,m,مسجد العتائقية||Mosque
+jit,il8,m,مسجد الرسالة||Mosque
+j0k,j85,m,مسجد||Mosque
+jqj,nlx,m,مسجد سيدي عمير||Mosque
+kn5,r4z,m,مسجد النور||Mosque
+jgk,uq0,m,مسجد السلام||Mosque
+hzm,yft,m,مسجد المعاصر||Mosque
+fkq,x67,m,مسجد شهيد المحراب||Mosque
+ds9,woy,m,مسجد المديورة||Mosque
+d3s,xab,m,مسجد معاذ بن جبل||Mosque
+ehh,s0i,m,مسجد القراقر||Mosque
+cd6,gon,u,
+4kk,v1r,u,
+2aw,wh6,u,
+556,y7p,u,
+526,x8f,u,
+1ft,yex,u,
+2zn,1006,u,
+1ro,o57,u,
+bdf,2wp,u,
+94l,1zn,u,
+7sj,61p,u,
+bv0,5n4,u,
+7xw,417,u,
+b21,jas,u,
+c67,n7l,u,
+cus,eg3,u,
+gzn,c1j,u,
+fl5,e90,u,
+biw,ig7,u,
+fd1,l4u,u,
+8su,8up,u,
+an5,agj,u,
+mou,30k,u,
+mn6,2dt,u,
+e7r,hv8,u,
+8mg,n52,u,
+5pu,plo,u,
+7jh,ri7,u,
+5wn,r6z,u,
+6tc,rko,u,
+2d0,cnj,u,
+gq,duk,u,
+64v,eev,u,
+4ru,e1g,u,
+4jo,bk7,u,
+e8d,r3t,u,
+d41,sa0,u,
+cwp,ugp,u,
+f1a,uyw,u,
+ffi,vl8,u,
+kuh,hye,u,
+bs4,me0,u,
+fzg,qk8,u,
+goa,vq9,u,
+f5o,zm4,u,
+6ei,tmo,u,
+ae5,11aw,u,
+b8h,vjk,u,
+cwa,rp8,u,
+h55,x5m,u,
+igj,10jy,u,
+isv,r86,u,
+dn5,1np,u,
+di1,3pu,u,
+9i7,7us,u,
+lmf,2qh,u,
+l59,4w2,u,
+jxd,122,u,
+m45,1v0,u,
+jy6,1px,u,
+mni,1nd,u,
+l0w,yj,u,
+j1a,f3q,u,
+jxn,dhb,u,
+kcy,ejf,u,
+ehp,yoh,u,
+e2s,ytw,u,
+eeb,10hu,u,
+iku,uq7,u,
+fzn,tcj,u,
+ik1,ts6,u,
+ij9,k2f,u,
+hs4,zbc,u,
+h2a,ams,u,
+c4o,pm8,u,
+ehx,n2r,u,
+ccq,qmx,u,
+e77,o1e,u,
+eqk,pjo,u,
+et4,xok,u,
+3ao,m6t,u,
+579,nuz,u,
+gq8,c2e,u,
+er6,5of,u,
+ege,2im,u,
+mje,6dt,m,مسجد الرحمة
+m9u,c9w,u,
+ljp,fj1,u,
+ezu,j94,u,
+d5l,7rx,u,
+46z,q8f,u,
+d3q,xa7,u,
+fkr,x66,u,
+dsa,wox,u,
+gx2,ppd,u,
+nf,vaq,u,
+i0w,dsc,u,
+ff4,9sr,u,
+fe5,amq,u,
+94t,1zl,u,
+7y0,414,u,
+7ss,61k,u,
+8w5,6bo,u,
+ak7,6m8,u,
+b15,95g,u,
+cuq,eg7,u,
+cda,goh,u,
+e7p,hv1,u,
+fi4,lb6,u,
+67j,w3a,u,
+b1u,jam,u,
+7um,vr2,u,
+7hd,ve7,u,
+3fb,pvw,u,
+1wb,q9e,u,
+3e3,rbf,u,
+emu,vp0,u,
+dtn,rb3,u,
+dup,smr,u,
+nxf,ny,u,
+nxe,nb,u,
+nxv,nm,u,
+iha,72c,u,
+f61,zlo,u,
+e1j,y17,u,
+9a8,a3l,u,
+g3m,ihh,u,
+g07,jtz,u,
+2e,3cd,u,
+q3,5ei,u,
+fv5,wbt,u,
+ffr,vyr,u,
+ffg,vld,u,
+f19,uyy,u,
+e3q,uhs,u,
+cto,qv2,u,
+93x,das,u,
+74z,gja,u,
+eui,gph,u,
+jta,i0n,u,
+je9,hsd,u,
+jis,il8,u,
+k3i,h29,u,
+jvn,fgw,u,
+2kx,sak,u,
+5es,rxv,u,
+efs,112,u,
+jyc,1pl,u,
+lsu,3pd,u,

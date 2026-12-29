@@ -1,0 +1,73 @@
+sb6,10pl,m,Jamia Masjid Ayesha Sadiqa
+pl3,10b6,m,Jamia Masjid Bilal Ambor
+dpf,ghi,m,Masjid Haleema Sadia Banda Ghazan
+doj,g9k,m,Masjid Khilafat E Rashida Banda Ghazan Khan
+f9r,id6,m,
+trr,z97,m,Bilal Mosque
+tmw,zcd,m,Hafeez Shaheed Mosque
+fcr,ia8,m,Masjid Al-Haram
+fkg,it3,m,Khulfa-e-Rashideen Mosque
+jv,10i8,u,Majid e Bilal
+r90,w4s,m,جامع مسجد فیضان مدینہ سہرا میل
+qrh,ylg,m,مسجد شیسہ موڑ
+uao,zvg,m,Haq Char yar Masjid
+bwi,jqu,m,Khula Fa E Rashideen Mosque
+u5m,zy5,m,جامع مسجد صدیقیہ و تجوید القرآن
+qno,f9b,m,جامع مسجد تبلیغی مرکز مانسہرہ
+chb,i0k,m,عمر مسجد نڑیاں||Umer Masjid Narian
+cmr,jr7,m,مسجد خضرا||Masjid E Khizra
+crn,k2i,m,جامع اسمانیہ مسجد||Jame' Masjid E Usmania
+b31,ggp,m,
+bc8,gbs,m,
+tm1,hsn,m,مسجد بٹریڑ||Batrair Masjid
+rmm,10j7,m,Syed Saheli Sarkar Darbar's Mosque
+e5b,hsb,m,Irrigation colony Masjid
+b8v,gpm,m,قوت الاسلام مسجد
+big,fyz,m,البدر مسجد تبلیغی مرکز
+ewb,hns,m,الہی مسجد
+f6f,i3c,m,مسجد
+f3p,i1s,m,مسجد
+e80,hjt,m,قباء مسجد
+27q,au3,u,
+xvf,126g,m,مسجد||Mosque
+qie,zxy,m,مسجد بلال||Bilal Masjid
+khh,i9u,m,Qalander-Abad City Main Masjid
+od9,10xf,m,Al Dawa Water Rescue Masjid
+3ql,h74,m,Barseen Masjid
+3jp,gw2,m,bandi atai khan's masjid
+bdm,fur,m,Shahzada Masjid
+fgl,hp1,u,
+fbp,i5g,u,
+fi8,hrb,u,
+ffr,ij7,m,مسجد سعد بن ابی وقاص رض||Saad bin Abi Waqas (RA) Mosque
+l99,gow,u,
+lct,gvl,u,
+fcz,ipe,m,Mehmoodia Mosque
+fco,j2i,m,COMSATS Mosque
+yf9,hmf,m,Jamia masjid mujahidabad
+yk2,hth,m,jamia masjid abubakar ra
+tky,108a,m,
+djc,hau,m,Masjid Noor
+cye,hei,m,Masjid Al-Ali
+d6r,i1c,m,Billal Masjid
+ba1,gvg,m,
+dm2,hkq,m,Sethi Masjid
+cyw,ham,m,Jamia Masjid Supply
+ekg,ikl,m,Jamia Masjid Commerce College
+f2w,ik7,m,Jamia Masjid Tayyeba
+ex0,i6p,m,Jamia Masjid Mandian
+hak,igu,m,
+10l1,lkq,u,
+10l9,llh,u,Darbar Pir Syed Nadir Ali Shah (Baji Sarkar)
+d76,jyu,u,Ilyasi
+by6,gtc,u,
+bdo,hao,m,Makki Mosque
+f3r,htd,m,Jamal e Muawiya Masjid
+wl6,j0g,m,Hu Mosque
+t20,10eh,m,
+rlw,10uh,m,Jalalabad Masjid
+asi,kzi,u,Masjad e Quba
+g3k,hpx,m,DSP Masjid
+tm1,hsm,m,مسجد بٹریڑ
+qy0,zh2,m,Naluchi mosque
+rs,6uv,m,Masjid Usman Ghani

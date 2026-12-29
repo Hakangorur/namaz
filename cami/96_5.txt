@@ -1,0 +1,5 @@
+1an,gac,m,Mosquée Fatih
+1gx,get,u,
+1d0,gn1,m,Mosquée Ismaïl
+10s,h59,m,
+uqm,z1b,m,Mosquée Turque

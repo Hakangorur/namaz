@@ -1,0 +1,89 @@
+id7,r8b,u,
+9b5,zi,m,
+apc,1hy,m,
+c4f,21c,m,
+drn,28u,m,
+epe,2bj,m,
+hrx,3h3,m,
+4z2,dgx,u,
+p2m,341,u,
+j81,umr,u,
+lmf,x5y,u,
+kmr,vh0,u,
+jel,s4t,u,
+jx5,scp,u,
+3k7,k40,m,Masjid Al Ihsan
+4kq,idt,u,
+23p,fdt,u,
+ocf,p9b,u,
+nv0,q7w,u,
+ozd,p9q,u,
+o6k,o2j,u,
+nao,nbx,u,
+p93,p71,u,
+10nc,qn,m,Masjid Nur Hidayah
+3dn,jqw,u,
+4eg,o37,u,
+4zu,n83,u,
+hhl,nly,u,
+hk3,m1p,u,
+mr6,wi2,m,
+m0j,vp5,m,Masjid Nurul Yaqin
+x6s,uvn,u,
+yii,umh,u,
+zou,scf,u,
+107n,rt4,u,
+t06,uqs,u,
+u8v,ut0,u,
+uh2,ul4,m,Masjid Raya Al Huda Mubarak
+rve,vni,u,
+tij,v9m,u,
+11b1,sh5,u,
+ydj,t5s,u,
+ks,f1y,m,
+1p8,fay,m,
+8hg,6p,m,
+83j,8d,m,
+1bf,9tn,m,
+te,7xm,m,
+lv,jk9,m,Mesjid
+10cj,seb,m,
+nt5,v5q,u,Raodatul Mukminin
+nf4,vkb,u,
+lje,qa7,m,mesjid
+k6q,wcl,m,
+n6w,wi4,m,
+ltt,v5a,u,
+l9i,ujp,u,
+m6g,ur0,u,
+jb2,s4r,u,
+kl4,tte,u,
+ki2,tdf,u,
+mw9,t3o,u,
+nav,wr8,u,
+77,nxf,u,MASJID KAMPUNG 1
+bx,nun,u,MASJID KAMPUNG 3
+1ik,qx0,u,MASJID KAMPUNG
+o47,txm,u,MASJID KAMPUNG 3
+p4s,to6,u,MASJID KAMPUNG 2
+pfi,say,u,AREA MASJID
+mus,wco,m,Masjid Besar Al Muttaqin
+mi7,w9l,u,
+n8r,wbl,u,
+mz1,w0e,u,
+mqi,w0v,u,
+ndk,vxu,u,
+hrj,qpm,u,
+is4,ruo,u,
+gbz,q8q,u,
+3pf,52q,m,Mesjid Besar At-Taqwa Anabanua
+42a,4z2,m,Mesjid Al-Ikhlas Muhammadiyah
+5dj,4t9,u,
+2bq,ff3,m,Masjid Al Jabbar
+2y5,ir8,u,
+46h,ket,u,
+559,kys,m,Masjid Daar At Tauhid
+bvx,nd3,u,
+d6f,oz6,u,
+1je,a31,m,
+4q3,kkj,m,

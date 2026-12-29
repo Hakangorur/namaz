@@ -1,0 +1,9 @@
+t2s,rze,m,Sayid Sholikorboy masjidi||Sayid Niaz Sheliker Mosque
+t5c,ruz,u,Медресе Кутлу Мурвд Инака||Медресе Кутлу Мурад Инака
+xz1,xmg,u,
+t0h,rr7,m,Bog'bonli masjid||Bagbanli Mosque
+t4n,rru,m,Juma masjid||Friday Mosque (Juma Mosque)
+t3u,rmr,m,Said Ota masjidi||Said Ata Mosque
+t37,rpi,m,Yar Muhammad Devon masjidi||Yar Mohammed Divan (Sayid Ata) Mosque
+t45,rwe,m,Oq masjid||Ak Mosque
+t1j,qyp,m,Мечеть Чилли-Авлия

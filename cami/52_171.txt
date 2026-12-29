@@ -1,0 +1,12 @@
+j03,122g,m,Abu Bakr Masjid
+j4i,120q,m,Al-Hera Masjid
+gwx,127w,u,
+31u,7pc,m,Sunni Madina Masjid Bangra Bihar
+l3z,s21,m,Mangarthu Sunni Jama Masjid
+ivi,122x,u,
+iwx,122r,m,
+j02,122g,m,
+j4i,120r,m,
+gps,12dn,m,Jama Masjid
+ga9,12fb,u,
+gog,12eq,u,

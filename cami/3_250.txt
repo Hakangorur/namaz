@@ -1,0 +1,6 @@
+dc4,4th,m,Masjid Babussalam|مسجد باب السلام
+d43,2m5,u,
+6ai,brr,m,Masjid Al Bayaan Batu Putih|مسجد البيان
+ch4,8oc,m,Masjid Nurul Iman Tamba Permai|مسجد نور الإيمان
+ewo,ul,u,
+ddl,4ij,m,Masjid Nurul Bilad|مسجد نور البلاد

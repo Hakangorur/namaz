@@ -1,0 +1,116 @@
+1ve,356,m,Aşağı Şimşirli Mahalle Camii
+18g,3ms,m,Kaplıca Mahallesi Camii
+r2s,p8u,m,Paryante Camii
+r9m,piu,m,Yukarı Hacılar Camii
+a00,6q0,m,
+a0o,9ji,m,
+4yk,1sk,m,
+6od,2pk,m,
+aa1,1b4,m,
+bkk,ty,m,
+cyf,1uw,m,
+d5f,2b5,m,
+dnr,59x,m,
+jru,c0z,m,
+k2r,bhg,m,
+kzn,gkc,m,
+j6b,h8l,m,
+u9d,ypm,m,
+j5r,hca,m,Beydere Köyü Eski Camii
+u39,xgs,m,
+y0v,z8v,m,
+u67,10cd,m,
+tbi,10q9,m,
+sxv,1133,m,
+3p3,hbg,m,
+51b,z3c,m,
+m4l,ekh,m,Mayisine Camii
+iy8,dfn,m,
+g5n,d2d,m,
+glq,cjf,m,
+h2g,gcj,m,
+ha4,gf6,m,
+a54,e64,m,
+awz,9fn,m,
+a8x,cdf,m,
+9pk,4nv,m,
+9qi,3y4,m,
+8w4,5q8,m,
+w3p,11t8,m,
+uxd,10nv,m,
+p34,se3,m,Yukarı Şahinler Camii
+s7z,10ho,m,
+l00,s92,m,
+l8s,ucm,m,
+l41,tl2,m,
+oge,tba,m,
+q7b,w5d,m,
+px9,v9v,m,
+tbv,v1o,m,
+v7z,yvp,m,
+tvx,yjf,m,
+b1l,bo3,m,
+91i,6ua,m,
+9ct,6wk,m,
+9iv,2f,m,
+ojs,qds,m,
+ogx,omt,m,
+655,3b9,m,
+8cv,4ag,m,
+1te,45m,m,Güroluk Köyü Camii
+18e,3mt,m,Kaplıca Mahalle Camii
+mqp,kct,m,Armoni Camii
+4b3,26,m,Aşağı Çamlıca Camii
+nzt,pb8,m,
+t06,t9u,m,
+7ue,24c,m,
+dcj,6ii,m,
+u6s,12fp,m,
+r1a,nfz,m,Arhavi Yeni Camii
+1vd,358,m,Aşağı Şimşirli Mahalle Cami
+r5y,nrk,m,Arhavi Merkez (Musazade) Camii
+kmw,ajw,m,
+l1k,b1d,m,Merkez Camii
+lif,xa0,m,
+lzj,ydw,m,
+uaq,wbu,m,
+100t,11z7,m,
+e24,7ah,m,
+872,6ss,m,
+lt9,c7y,m,Hacı Yahya Cami
+od7,nui,m,Kavak Köyü Camii
+ng2,ma6,m,
+n02,fyi,m,Yalı Cami
+w1i,zwc,m,
+jjg,izg,m,
+fe1,eas,m,
+84e,3bb,m,
+95t,3ww,m,
+bbk,2dm,m,
+cdp,20f,m,
+cvn,36c,m,Armağan Köyü Camii
+m2n,dm1,m,Liman Mahallesi Cami
+oq6,ix6,m,
+5nq,r0,m,
+3sn,7g,m,
+f3k,3a,m,
+g8f,3hu,m,
+h78,5m5,m,
+no0,oz0,m,
+m7l,h80,m,
+flt,2cr,m,
+6i7,26z,m,
+amm,2s7,m,
+ljw,tb0,m,
+rgr,wij,m,
+cf0,ou,m,
+71r,80o,m,
+6sb,7ew,m,
+nm7,h46,m,
+9mi,6gx,m,
+qn8,nyd,m,
+pds,nfu,m,
+s4y,zki,m,
+s4z,yho,m,
+v7n,x5a,m,Ortahopa Cami
+m48,sfu,m,Dikyamaç Köyü Camii

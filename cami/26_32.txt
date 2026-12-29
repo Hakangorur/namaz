@@ -1,0 +1,3 @@
+uho,ww,m,Mosquée Ibn Taymiyyah|مسجد ابن تيمية
+ui2,13w,m,Mosquée Ahmad ibn Hanbal|مسجد أحمد بن حنبل
+v3b,x4,m,Mosquée de l'Institut Imam Malik مسجد معهد الإمام مالك بن أنس

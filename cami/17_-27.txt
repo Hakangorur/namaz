@@ -1,0 +1,11 @@
+npo,u97,m,Central Mosque
+net,u01,u,
+apn,l2q,u,
+akk,lfw,u,
+a27,luk,m,Tintafor Central Mosque
+mxa,tm0,m,
+8vw,myd,u,
+8ke,o0s,m,Masoila Mosque
+7ei,ni7,u,
+7eh,ni7,u,
+atb,lhp,u,

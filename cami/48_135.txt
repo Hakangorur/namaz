@@ -1,0 +1,10 @@
+nc6,83t,m,جامعہ مسجد
+nav,85b,m,جامعہ مسجد نورانی شریف
+n5d,89f,m,مسجد المدینہ
+6zu,8um,m,Jamia Masjid Sajan Wari
+6ue,911,u,
+7lw,7ba,u,
+7ko,7nd,u,
+7kt,7rj,u,
+7sn,7w2,u,
+7zb,7wa,u,

@@ -1,0 +1,3 @@
+csk,ztn,m,
+csk,zu0,u,下街清真寺
+cxe,ywz,m,上街清真寺||Shangjie Mosque

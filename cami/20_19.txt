@@ -1,0 +1,33 @@
+m9l,m6n,m,Imam Malik Masjiddu
+lbv,mrc,u,A.T.B.U Juma'at
+nru,pkp,u,Masallacin Izala
+lvx,mwh,m,masjid
+m1w,mne,m,masjid
+koq,mq0,u,
+mb0,m59,m,masjid
+m57,m8n,u,
+lwv,mac,u,
+ly9,m31,u,
+mjb,nbr,u,
+mo5,lob,u,
+mu5,net,u,
+l3x,mws,u,
+l6m,msw,u,
+lmh,n6s,u,
+ls3,n5o,u,
+ohk,pn8,u,
+ohl,pog,u,
+mjb,m2m,u,
+mm4,lzu,u,
+mmq,lrf,u,
+ofs,pu6,u,
+o68,pt9,u,
+obz,pq8,u,
+mhs,lyf,m,Sabon Kaura Juma'at Mosque;Masallacin Sarki
+mhq,m99,u,Masallacin Rimi
+mft,m3y,u,Masallacin Bababa
+of0,qyt,m,
+nxh,qng,u,Masallacin Kofar Fada
+jpi,kul,m,Rector Masjid
+jz5,l4e,m,Old Masjid
+jxs,l97,m,New Masjid

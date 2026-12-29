@@ -1,0 +1,90 @@
+rg6,961,m,
+j5m,rz5,m,
+px,yu7,m,Ördübek Camisi
+axd,tr4,m,Bayralar Merkez Camii
+b4b,u3i,m,
+d3p,u92,m,
+hfw,wkd,m,
+ibc,xzb,m,
+4pn,z6g,m,
+12c4,3gp,m,
+122k,30r,m,
+1245,3zc,m,
+12i5,3wv,m,
+7mm,j8j,m,
+7q3,ipc,m,
+6mw,dsj,m,
+gsb,zpx,m,
+guw,jiw,m,
+h4c,jsb,m,
+h69,k6l,m,
+h5h,kiz,m,
+gky,kej,m,
+7r9,nnz,m,
+8kp,hds,m,Dutyakası Cami
+8wk,iaj,m,
+39z,fze,m,
+38c,dtn,m,
+1zs,bfw,m,
+ios,vwc,m,Karyağdı Camii
+kr2,pbs,m,
+mjp,np7,m,
+kks,mr0,m,
+59t,cta,m,
+3la,aio,m,
+by6,rtb,m,
+oae,cs7,m,
+o33,ch2,m,
+o2p,7vf,m,
+m2u,7wg,m,
+qic,2gq,m,
+d48,poj,m,
+e5j,oen,m,
+f52,lqd,m,
+yuq,nch,m,
+10r9,o31,m,
+rcm,v7r,m,
+10y2,ho,m,
+11g5,22b,m,
+iqu,vym,m,Ketenci Ömer Paşa Camii
+hlk,vp1,m,
+n61,eg,m,
+hu9,xe3,m,Hasan Sarıbaş Camii
+yqt,wl5,m,Cami
+10nq,ndd,m,
+zt1,10ve,m,Cami
+wq8,ev2,m,Cami
+weg,ikp,m,Cami
+wvd,hpz,m,Cami
+90u,n38,m,Cami
+cam,o41,m,Cami
+h2x,kcd,m,Cami
+mt0,mu5,m,Cami
+ifj,w9s,m,Yeşil Cami
+44y,cza,m,
+43g,dih,m,
+4b6,frc,m,
+452,cbx,m,
+3w7,d44,m,
+al7,opk,m,
+69z,lbe,m,
+fz6,w3u,m,
+i6z,vn0,m,
+hxs,wrd,m,
+lpb,zd9,m,
+ngm,an,m,
+yvj,8d0,m,
+49k,f55,m,
+htc,wcv,m,
+ij0,yf3,m,Yenimahalle Camii
+hlz,u9b,m,
+ifc,w0p,m,
+nef,bpc,m,
+swu,3wq,m,
+iqw,w7x,m,Hanedanlar Camii
+iy4,w6m,m,Bağdat Camii
+j0w,w1v,m,Kütük Cami
+j4x,w71,m,Tatlılar Cami
+h9e,wtf,m,
+ixx,vnw,m,
+q80,5ur,m,

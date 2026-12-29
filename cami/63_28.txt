@@ -1,0 +1,132 @@
+ie3,8s,u,
+hly,6zj,u,
+mx1,5hv,m,مسجد بن تليس الاثري
+n63,5vl,u,
+lul,3nl,m,مسجد ابناء بلعيد
+lvz,3gg,m,مسجد الصفا
+iys,j6,m,مسجد الدعيكي||AL Sanad mosque
+pf0,770,m,مسجد السلام
+olo,6ai,m,مسجد أولاد أبوراوي
+l9c,1oe,m,مسجد الحسن و الحسين||Masjid
+ji7,ri,m,مسجد الفتح||masjid
+ie1,2gf,m,مسجد البقيع||Fidraj mosque
+i38,xg,m,مسجد القرية||masjid al qarya
+kb9,3af,m,مسجد الغزالات||Mosque
+jgr,2av,m,مسجد الخلفاء الراشدين||Mosque
+iws,1x,m,مسجد ق||QAF mosque
+kmf,1ye,m,مسجد التلالسة||Bin Telles Mosque
+ogr,9ks,m,مسجد سيدي جلال||Sidi Jallal Mosque
+knf,2hy,m,مسجد الجدارة||al Jadarah Mosque
+pll,lc2,m,مسجد إيليس||Elees Mosque
+jzy,1vm,m,مسجد||Masjid
+kgu,1dz,m,مسجد الحصنة|جامع الحصنة|Masjid
+k0o,3rp,m,مسجد الحدادة||Mosque
+lf8,3d,u,
+n1n,5hk,m,مسجد المغاربة||Magariba Mosque
+hiv,3xs,m,مسجد الغوارات||Al Ghawarat Mosque
+ly3,47g,u,
+p1t,605,u,
+jdx,1rp,u,
+kxo,2i6,m,مسجد الجدارة الحديث||Al Jadara New Mosque
+njm,62i,m,مسجد لبدور||Labdur Mosque
+mlp,6hy,m,مسجد أولاد بوراس||Awlad Bu ras Mosque
+mgp,5nr,m,مسجد العطيات||Utaiyat Mosque
+l66,44l,u,
+m5q,3jv,m,مسجد الشلابطة||Shalabta Mosque
+ms7,5mw,m,مسجد اليعقيب||Ya’aqib Mosque
+owv,6zq,u,
+mpb,57a,u,
+k5n,vi,m,مسجد الحلمة||Al Halam Mosque
+kzv,1nq,u,
+jf4,3kr,m,مسجد باب السلام||Bab Al Salam Mosque
+izm,2qd,m,مسجد أبوهريرة||Abu Huraira
+jy3,1g2,u,
+k0z,8r,u,
+hy2,11w9,u,
+llb,prt,m,مسجد||Mosque
+kkp,w6u,m,مسجد الحسين||Mosque
+kf6,x7z,m,مسجد حمزة بن عبدالمطلب||Mosque
+jjd,2o,m,مسجد الزلابة
+kt2,2v5,m,مسجد الفرقان||Al Forqan Mosque
+k0m,iw,u,
+kfn,4zb,u,
+lr5,4f0,u,
+oo5,8nf,u,
+ib3,1ht,m,مسجد||Mosque
+jqz,1ta,m,مصلي المديرية||Mosque
+jo0,275,u,
+jge,4an,u,
+irq,1tu,u,
+kvd,5f9,m,
+6g0,zmc,m,
+j8m,3dn,m,
+i80,2rv,u,
+kdw,3v3,m,
+lr4,4f0,m,
+kzs,1nt,m,
+pc0,7ly,u,
+ip5,346,u,
+ie2,8q,m,
+it6,45e,u,
+hj4,111w,u,
+jrj,1a3,m,مسجد الزاوية||Al Zawia Mosque
+je0,1rn,u,
+knl,2hx,m,
+ox0,6zr,m,
+kz7,s9q,u,
+kte,tbl,u,
+ii5,118v,u,
+iyu,j1,m,
+i3k,xg,m,
+iwy,1y,m,
+hiy,3xq,m,
+ogs,9kt,m,
+lfc,3i,m,
+mgr,5o0,m,
+mgn,5iu,u,
+mlz,6i9,m,
+mdf,6cf,u,
+kfm,4zb,m,
+lka,4mz,u,
+kwy,40b,m,مسجد الفقهاء||Mosque
+l6b,44j,m,
+jf2,3kw,m,
+izj,2q7,m,
+jgu,2aw,m,
+kb9,3ae,m,
+p5k,8sx,u,
+ov1,9f3,m,
+pkh,85f,u,
+pf1,76z,m,
+kr6,11l,u,
+kgv,1dx,m,
+ksm,1pz,u,
+kmd,1yb,m,
+l9b,1oe,m,
+lwe,pq,m,
+kxq,2i2,m,
+kt1,2v8,m,
+lvz,3gi,m,
+lbj,30a,u,
+lug,3nm,m,
+m5s,3ju,m,
+ly9,47g,m,
+mpd,57b,m,
+k0t,3rp,m,
+n1r,5hq,m,
+msb,5n1,m,
+njo,62q,m,
+onh,4x1,m,
+oku,5kv,m,مسجد التوحيد
+p1x,60c,m,
+omc,6aw,m,
+oun,6ix,m,
+k0x,8u,u,
+k85,j1,u,
+k0o,iv,u,
+k5h,vd,m,
+k01,1vm,m,
+ji8,rg,u,
+ie1,2ge,m,مسجد البقيع
+plp,lc4,m,
+46h,mpp,u,

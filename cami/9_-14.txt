@@ -1,0 +1,52 @@
+iti,rln,m,Mosquée Hamza Lac Pavé
+lbj,pmb,u,
+kuj,qz2,m,Mosquée Firdaous
+l7q,r1r,u,Moquée Atakwa: La Crainte De Dieu
+l5j,pt0,u,
+lck,phl,u,
+kv0,pqh,u,
+kxm,rcw,u,Moquée Seweke 2
+koa,rdu,m,Mosquée de Seweke
+lyu,qz2,u,
+m82,qxd,m,Petite Mosquée de l'Abattoir
+leq,qqb,m,Mosquée Du Marché
+lhj,q46,u,
+ljk,qqf,u,
+k5a,pqz,m,Mosquée Bleu Blanc
+lmk,qho,u,
+k2h,ps7,u,
+jxq,ptr,u,
+jwe,pre,u,
+lvy,r57,m,Mosquée Salam de Sotref
+lnd,r6h,u,
+i0i,r6o,u,
+iud,qyi,u,
+la2,qpm,m,Mosquée Fadiga
+l99,oet,u,
+ki6,otv,u,
+kl2,ovj,u,
+id7,sjv,m,Mosquée Libanais
+kdr,oxe,m,Mosquée Ousmane Bun Affan
+l2l,qn5,u,
+kpy,q14,u,
+kmv,qap,u,
+l6n,pym,u,
+lnx,qq1,u,
+khb,pyp,u,
+ksq,qn7,m,Mosquée Kanté du Bardot
+od0,rjh,u,
+kzb,qan,u,
+kf1,o8d,u,Bait-Ul-Rahim
+ker,rha,m,Petite Mosquée Seweke 5
+ktf,odp,m,Mosquée Dafci
+l7d,qaj,u,
+lgc,qeh,u,
+jwt,o3g,u,
+jw8,p17,u,Mos Al-Isra'a
+lca,qf8,u,
+kms,qvk,u,
+kwp,qqf,u,
+kgs,qjr,u,
+bk7,5ru,u,
+j9i,s4a,m,Mosquée Balmer Cité
+lbp,rcf,u,

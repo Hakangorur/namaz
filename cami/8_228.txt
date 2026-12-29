@@ -1,0 +1,28 @@
+11zr,3ft,s,Surau Al-Kausar, ILP Miri
+vyg,1ee,m,
+z6f,3u4,m,
+zjk,6j,s,Surau
+wbg,191,s,Surau
+om8,2d3,s,Surau Darul Islam
+10vy,36n,s,Surau Al-Muhajir
+ojy,ld,s,Surau Al-Anbiyaa
+x3o,1md,s,Surau Darul Husna
+y9u,gg,s,Surau Darul Hijrah
+yel,1jh,s,Surau Al-Hidayah Tab Cinaq
+woi,128,s,Surau
+11gu,xh,s,Surau
+11fk,126,m,
+1162,3up,s,Surau
+1192,3vp,s,Surau
+xd5,10b,m,
+107k,qh,m,Masjid An-Naim Lutong
+t8r,yi,m,
+dqa,ocv,m,masjid AS salam marudi
+yte,3du,s,Surau Al-Jawahir
+12hm,1ab,s,Surau Abu Bakar Assidiq
+10jd,2ty,m,Masjid Ar'Rayyan Permyjaya|مسجد الريان ڤرماي جاي
+zy6,29x,m,Masjid Al-Ummah
+11gl,2ep,m,Masjid Darul Iman
+v6e,70,s,Surau Hidayatullah
+nni,1ug,m,Masjid Darul Hana
+wzk,f2,m,Masjid Darul Ehsan

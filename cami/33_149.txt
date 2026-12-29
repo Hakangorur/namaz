@@ -1,0 +1,25 @@
+knc,lmh,u,Pir Dargha Kasarkhind, Pathar Mala, Arag
+o7b,bfn,m,Hazrat shah Nyamatullah dargah and masjid
+o7f,bgn,m,Masjid
+qb8,bai,m,Namaj Masjid
+sfh,965,u,Kupwad Darga
+ses,6nr,m,Mohammad Angloliya Masjid
+irz,76c,m,Habibiya Mosque
+i4r,7vj,m,Jama Masjid Shirol
+pec,bf9,m,Mangalwar Peth Masjid
+ext,gx1,m,Quba Masjid
+ars,wc9,m,Bilal Masjid K - Kittur
+9zj,r4r,m,Masjid-e-ammar
+9gi,run,m,Shams Masjid
+92l,gi6,m,Jama Masjid Allahu Akbar
+7k3,11i,m,Sunnat Jamat Jamiya Masjid Afaraj Mohalla..borgaun
+4le,2gs,m,Jumma Masjid
+48m,2c2,m,Madina Masjid
+2g4,7zc,m,Jama Masjid
+25r,7v9,m,Darga Masjid
+y0,21q,m,Jama Masjid
+l5,l8i,u,Shahi Idgah Raibag
+1b,l4r,m,Masjid e Yusuf
+qp8,6yf,m,Haji Amin Masjid
+oo9,b5j,m,Darga Masjid
+oxx,a16,m,NURANI MASJID

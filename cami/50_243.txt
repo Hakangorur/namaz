@@ -1,0 +1,3 @@
+25k,2mi,m,臺北清真寺||Taipei Grand Mosque
+3aq,2my,s,穆斯林祈禱室||Muslim prayer room
+1i0,25m,m,台北文化清真寺||Taipei Cultural Mosque

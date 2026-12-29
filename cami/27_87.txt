@@ -1,0 +1,7 @@
+6tb,1239,u,
+xe7,ttx,s,مصلى العيد شرقي عردن||Eid prayer ground in Sharqi Urdan
+xpt,u8q,m,جامع الخلفاء الراشدين||Mosque of the Rightly Guided Caliphs
+xp2,tw2,m,جامع الرحمن||Al Rahman Mosque
+xe5,tw8,m,جامع الغفران||Al Ghufran Mosque
+kef,a,m,
+11ak,qug,u,

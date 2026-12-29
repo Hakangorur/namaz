@@ -1,0 +1,13 @@
+xcb,5ao,m,O'zar jom'e masjidi
+uro,dcp,u,Место для намаза||Place for praying(Namaz)
+v1f,awd,m,Xonobod jome’ masjidi||Khanabad
+sao,dq4,m,Abduqoxxor Maxsum jome’ masjidi
+vcv,hx6,m,Qoraxitoy jome’ masjidi
+ujj,tfp,m,Mulla Umar Oxun jome’ masjidi
+tcb,oaf,m,Chilqori jome’ masjidi
+t5r,j12,m,Qo‘rg‘on shams jome' masjidi
+vfe,xse,m,Payg‘ambar ota jome’ masjidi
+peq,11,m,Ko‘l ota jome’ masjidi
+tmh,6z9,m,Hilol jome' masjidi
+rl6,8l8,m,Ramazoni Sharif jom`e masjidi
+12ey,2be,u,Shodmalik Ota ziyoratgohi||Shadmalik Ata

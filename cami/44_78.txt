@@ -1,0 +1,42 @@
+ft3,90d,u,
+x8c,rzu,u,
+urj,6ms,u,
+wna,yjv,u,
+tnx,r9o,u,
+sun,rbg,u,
+c0v,q22,m,جامع الملك عبد العزيز
+lkk,745,u,
+qlq,9e1,u,
+qma,9hl,u,
+ouk,asc,m,
+p0q,avu,m,
+otu,b9y,m,
+onn,b6g,m,
+otw,b15,m,
+4fp,99w,u,
+p0r,8a6,m,
+9qs,wc3,m,مسجد الأنوار
+qxh,bry,u,
+m7k,8tk,u,
+wi2,epa,m,
+m8f,8pc,u,
+llh,8j5,u,
+kbn,8nd,u,
+k04,924,u,
+ql3,p4w,u,
+8tp,o8n,u,
+kot,8kr,u,
+ngn,8g1,u,
+nwo,817,m,مسجد الحرم الجامعي||15: Campus Mosque
+ohj,7d8,m,Island Mosque
+o34,7qc,m,مسجد الملك عبدالله||King Abdullah Mosque
+9j6,vw5,m,مسجد حبيب الطياري
+9c2,vpp,s,مصلى العيد
+9ce,vsh,m,مسجد الخير
+9l0,w4y,m,جامع الطلعة
+9it,wbr,u,
+97x,wvk,m,مسجد عمر بن الحطاب
+us9,6mk,m,Sharbatly Mosque
+nos,972,s,Service Area Musalla
+eo,s6q,m,جامع حي النزهة
+k1,sef,m,مسجد الطيبين بحي النزهة

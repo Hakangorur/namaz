@@ -1,0 +1,133 @@
+1hp,ob0,m,Laskarhati Roadpara Waktiya Mosque, Laskarhati, Godagari, Rajshahi
+6pq,lz4,m,Upazila Jame Mosque
+7t5,lq0,m,BWDB Jame Mosque
+8cb,mqo,m,Chapainawabganj Horticulture Jame Mosque, Chapai Nawabganj
+7xo,m3b,m,BGB Jame Masjid, Nawabganj, Chapai Nawabganj
+73s,km2,u,
+egk,bk6,u,কালুপুর মধ্যপাড়া আহলে হাদিস জামে মসজিদ.
+804,hg1,m,Waqtia Mosque, Moharajpur
+r5v,kph,u,Lalapur Jame Mosjid, Boalia
+95g,foq,m,Shirotola Waqtia Mosque
+a4s,f4l,m,School Mosque
+p8j,xll,u,সিরাজপুর জামে মসজিদ
+pv1,xtg,u,
+rqg,lvw,u,Bangabari (Daripata) Central Jame Mosjid
+rq7,lmo,u,Bangabari Paglapara Jame Mosjid
+rhh,m87,u,Daripata Waktia Mosjid
+rkr,m2l,u,বাংগাবাড়ী আহলে হাদীস জামে মসজিদ
+rsl,lo5,u,পশ্চিম বাঙ্গাবাড়ী আহলে হাদীস জামে মসজিদ
+rfs,m0z,u,অজগরা জামে মসজিদ
+rwx,lbn,u,ইসলামপুর জামে মসজিদ
+rl7,lqv,u,কোপরাটোলা মসজিদ
+sai,pys,u,রামদাস ব্রীজ জামে মসজিদ
+n9t,b03,m,Kailabari Jame Mosque
+6pd,lxl,u,Shorupnogor Jame Mosjid স্বরূপনগর জামে মসজিদ
+7ke,lq7,m,Alinagar relakoyatara Jama Masjid আলীনগর রেলকোয়াটার জামে মসজিদ
+7nt,law,m,Dhaka Stand Jama Masjid ঢাকা ষ্ট্যান্ড জামে মসজিদ
+7v5,jbx,m,Baroghoria Old Waqtia Mosque
+8a7,gs2,m,Chunakhali Trimahani Mosque
+8op,gag,m,Nichuduni Jame Mosque
+99g,fir,u,JHILLI PARA MOSJID ঝিল্লি পাড়া মসজিদ
+a73,f1j,u,Ranihati Central Eid Gah রাণীহাটি কেন্দ্রীয় ঈদগাহ
+boe,d33,m,Waqtia Mosque
+bqc,cy5,m,ওয়াক্তিয়া মসজিদ Waqtia Mosque
+bxk,cr6,m,Rasulpur Jame Mosque
+du4,bxv,u,লাকী হল মসজিদ
+fch,ce1,u,জ্বিনপীর দরগা মসজিদ।
+jbw,n0x,m,Chandpara Jame Mosque চাঁদ পাড়া জামে মসজিদ
+71n,mmu,m,Gonka Jame Mosque
+zgp,zsc,m,Bakoil Moddhopara Jame Masjid
+hls,g56,u,চাতরা জামে মসজিদ
+4d,o4a,m,Foridpur Roadpara Jame Mosque, Godagari, Rajshahi
+1ar,o63,m,Domkuli Jame Masjid
+204,oad,m,Basudebpur Road Mosque
+273,o5u,m,Basudebpur Central Mosque, Basudebpur, Rajshahi
+396,nw6,u,Kashimpur Hajipara Mosjid, Rajshahi - Nawabganj Hwy
+6iz,m3t,u,উপরাজারামপুর মোড় জামে মসজিদ
+6sy,m6h,m,Sorupnagar College Para Masjid
+7cg,lo4,m,Model Masjid and Islamic Foundation Chapai Nawabganj
+7fe,lc8,m,Coart Jame Mosque কোর্ট জামে মসজিদ
+7n9,lu1,m,Upazila Model Mosjid, Sadar
+7uy,lsq,m,Fire Service Jame Mosque
+872,mb6,m,Kalyanpur Jame Masjid, Chapainawabganj
+8np,moz,m,Noyagola School Jame Mosque, Chapai Nawabganj
+8rm,mpq,m,Nayagola Hat Jame Mosque নয়াগোলা হাট জুম্মা মসজিদ
+72y,km9,u,আরামবাগ জামে মসজিদ
+e13,c0t,m,Shibganj Government Model High School Masjid
+f4q,c98,m,Shibganj Upazila Model Mosque
+dhu,cr1,m,Israil Mor Jame Mosque
+d5k,cms,u,Jalmachmari Miapara Eidgah Moydan
+d64,cnc,u,Jalmachmari Miapara Eidgah Moydan
+se8,jj4,m,PIRGACHI JAME MOSQUE, Bholahat
+ron,k0e,m,Daldali Jame Masjid, Bholahat
+r6s,kpy,m,Lalapur Boro Jame Mosjid
+q2l,lzo,m,Kalupur Jame Mosque, Boalia
+paw,m5s,m,Boalia Jam-e-Mosque
+ros,y96,m,Adda bazaar central mosque, Nachol - Adda Rd
+8jm,gb1,m,Chokbaharam Jamea Mosjid. চকবহারম জামে মসজিদ
+96t,fu7,u,Nayalavanga Ahshan Ullah Dakhil Madrasa
+97w,fw4,m,Ahshan Ullah Jame Mosjid, Shirotola to Chochpara Link Rd
+9qh,fjk,m,Horinagar Tatipara Mosjid
+q26,xuj,u,
+ocf,xyd,u,
+pda,wr8,u,
+ntu,11qn,m,
+ru0,akx,m,Tantipara Masjid
+re1,arz,m,Lotan Masjid
+shr,a5q,m,Kadam Rasul Masjid
+sd9,a4v,m,Cicka Masjid
+tma,7i,u,Darbarpur Eidgah
+rf,ofd,u,Kamarpara Jame Moshjid কামারপাড়া জামে মসজিদ
+2h0,oas,m,Sluice Gate Central Mosque স্লুইসগেট কেন্দ্রীয় মসজিদ
+427,nnt,m,Hatnabad Central Mosque হাতনাবাদ কেন্দ্রীয় জামে মসজিদ
+4il,njy,m,Baliaghata Jame Masjid 2
+4ry,nhp,u,Uttar Baliaghatta Waktia Mosjid
+4wu,nhg,m,Dariapur Hatapara Dotala Jame Masjid,Nawabganj, Rajshahi
+529,ncu,m,Mahajon Para Oktia Masjid
+5b8,nas,u,Dariapur Moddhopara Jame Mosjid
+5hm,n6h,m,Dariapur Puratunpara Jame Masjid, Rajshahi - Nawabganj Hwy
+5j2,mt1,u,Haripur Jame Mosjid হরিপুর জামে মসজিদ
+6wm,lo9,m,Shahibag Mosque
+712,lsu,m,Shah Neyamutullah College Mosque
+78n,lt5,u,Belepukur Waktiah Mosjid-North
+7jg,lk0,m,Nakhrajpara jame Mosque
+6xe,l1l,u,সোনারমোড় জামে মসজিদ
+6yn,kon,u,বাইতুল মামুর জামে মসজিদ
+75v,key,m,PTI Mosque পিটিআই মসজিদ
+78s,k4e,m,Hazi Jame Mosque হাজী জামে মসজিদ
+7ct,k8u,m,Babri Jame Masjid বাবরী জামে মসজিদ
+7c5,k7g,m,Beltola Jamee Masjid
+7g3,jvi,m,Rehaichar Mosque রেহাইচর মসজিদ
+7kx,jrb,m,Bridge Jamee Masjid,Puraton C&B Ghat Rd, Nawabganj
+7uu,jgp,u,বারোঘরিয়া বাজার জামে মসজিদ
+85u,gz2,u,Gora Stand Jame Mosjid
+8vq,fyt,u,Boltola jame mosjid
+9bx,fo7,u,Shirotola Jame Mosjid শিরোতলা জামে মসজিদ
+9hc,fkr,m,Horinagor Mosque-01
+a7r,f23,u,Ranihati Bazar Central Jame Mosjid রাণীহাটি বাজার কেন্দ্রীয় জামে মসজিদ
+apy,dq2,u,Jukto Radhakantapur Jame Mosjid যুক্ত রাধাকান্তপুর জামে মসজিদ
+bij,dfo,u,ছত্রাজিৎপুর গোরস্থান মার্কাজ মসজিদ
+bkb,da9,m,Satrajitpur Central Jame Mosque
+c6e,co7,m,Waqtia Mosque
+dp1,c11,u,মার্কাজ মসজিদ (০১নং হালকা)
+ecb,c5b,m,Shibganj Central Mosque মার্কাজ মসজিদ
+hga,d8d,m,Kansat Central Mosque কানসাট কেন্দ্রীয় জামে মসজিদ
+hif,d4a,m,কানসাট কলোনী জামিয়া মসজিদ||Kansat Colony Jamia Mosque
+hyu,da1,u,কানসাট মিলিক জামে মসজিদ
+p0w,q46,u,ধুলাউড়ি জামে মসজিদ
+oy5,pj0,u,খোয়াড় মোড় জামে মসজিদ
+ouh,pda,u,Rohomotpara Minar Jame Mosjid
+o9y,ow7,m,Prosadpur Fajil Degree Madrasa Mosque
+lq6,lr4,m,Stand Jame Masjid
+k88,mp1,m,Dihitola Jame Masjid
+k36,n18,u,চকপুস্তম জামে মসজিদ
+jlb,n7v,u,Chokpustom Jame Mosjid চকপুস্তম জামে মসজিদ
+iw3,mp5,u,Baganpara Jame Mosjid বাগান পাড়া জামে মসজিদ
+ilh,mjv,u,Kholsi Munshi Bazar Jame Mosjid খোলসী মুন্সীবাজার জামে মসজিদ
+6jf,mkn,u,Sehala Kolony Jame Mosjid
+67u,mcr,m,Power Grid Waqtia Mosque
+4we,p4x,m,Mohanpur Dargah para Central Mosque and Eidgah
+4w1,pl9,m,Al-Aman Jame Masjid
+5e6,plr,m,Soddol Para Jame Masjid
+o7g,b1t,u,Sona Mosjid
+pnf,aj8,m,||Darasbari Mosque

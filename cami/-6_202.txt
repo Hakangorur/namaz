@@ -1,0 +1,51 @@
+t78,q94,u,MESJID AL HIDAYAH
+12ff,6je,m,Masjid Jamik Al-Ikhlas
+12i5,6jv,m,Masjid Al-Iklas
+w2o,ltz,m,Masjid Al-Falaq
+qpv,odw,m,
+yjd,7wi,m,Masjid Agung
+xyl,80r,m,Masjid Jamik Nurul Falah
+xv9,860,m,Masjid Al-Ikhlas Muhammadiyah
+xwy,84o,m,
+dss,v4n,m,Masjid Nurul Yaqin
+dgl,wly,m,Masjid Nurul Ikhlas
+dk7,w4l,m,Masjid Darussalam
+gdu,v0t,m,
+hcu,un9,m,Masjid Al-Muhajirin
+8q2,z1e,s,Musholla Al-Hidayah
+7hk,wve,m,Masjid Al-Hikmah
+8mh,x2y,m,Masjid Al-Furqon
+qkm,nyo,m,Masjid At-Taqwa
+ruw,leh,m,
+plh,i3a,m,Masjid Baiturrahman
+11my,57e,m,Masjid Al Ikhlas
+11rz,5dv,u,
+vkr,97x,u,
+u1v,b3v,u,
+uol,ba8,u,
+ubi,c8w,u,
+wmv,91j,u,
+wkc,927,m,Masjid Jamik Al-Falah
+w6c,9ae,m,
+x9q,8kw,m,Masjid Al-Muttaqin
+xvw,7yi,u,
+vtx,8uh,u,
+ryw,c4n,u,
+uk5,grl,u,
+it8,ptm,m,Masjid Jamik
+7a8,xsl,m,
+8wi,y6j,m,Masjid Darussalam
+sbd,nz0,m,Masjid Al-Fallah
+t7l,r41,m,Masjid Darussalam
+w5p,klo,m,Masjid Baiturrahman
+x0q,n0n,m,Masjid Al Hikmah
+w2q,lu2,m,
+10il,p9p,m,Masjid Jamik Al-Mukminin
+10qn,pne,u,
+10l3,pvd,u,
+10d1,om7,u,
+dl,126m,u,
+f3,1269,u,
+7h,128a,u,
+61,11ze,u,
+7a5,xs6,m,Masjid Al-Muhajirin

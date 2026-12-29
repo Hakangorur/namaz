@@ -1,0 +1,14 @@
+zmu,1205,m,Kingswood Masjid
+y48,wac,m,Bristol Jamia Mosque
+zna,xqp,m,Bristol Central Mosque
+10bk,xn2,m,Shah Jalal Jame Masjid
+10hn,y2q,u,Jalalabad Islamic Centre
+103l,y4f,m,Greenbank Masjid
+yzj,xq8,m,Tawfiq Masjid & Centre
+1009,wi3,m,||Masjid Ibn Seereen
+zfg,wf2,u,Al-Baseera Bristol Centre
+106u,wl9,m,Hazrat Bilal Centre
+10so,zme,m,Faizan-E-Madinah
+127f,wuk,u,Shahporan
+10ip,1072,u,Qur'an Academy
+101t,xll,m,Easton Jamia Masjid

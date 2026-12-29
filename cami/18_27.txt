@@ -1,0 +1,59 @@
+11zr,dud,m,Grand Mosque de Mbor
+wkg,b65,m,Mosque de Wouro Bocki
+vnr,c49,m,Mosque de Foui
+of2,czw,m,Mosquée Centrale de (Haussare) de Be
+ucb,g93,m,Mosque de Louegero
+u8a,fs9,m,Mosque de Babaye
+nw9,d0e,m,Mosquée de Lamido de Be
+s4a,exa,m,Mosquée de Torroye II
+pg4,5zg,m,Mosque de Bouli Mal Alim
+zhf,jb,m,Mosque de Banaye
+qw5,5q2,m,Mosquée de Bouli Mango
+rg0,4ze,m,Mosque de Mbora
+xzn,5su,m,Mosque de Ouro Bouba Ampte
+tfm,1oc,m,Mosque de Doumde Godouji
+10ge,2zu,m,Mosque de Kirombo
+xnd,6dd,m,Mosquée de Djelani
+uxi,6xz,m,Mosque de Guidijaro
+x7g,58h,m,Mosque de Ouro Baeka
+xmg,6g2,m,Mosque de Central de Djimetta Dolla
+so3,2y7,m,Mosque de Nguebeke
+v5g,ur,m,Mosque de Dolere I
+twe,hh,m,Grand Mosque de Pitoa
+u1i,9s,m,Mosque de Pitoa
+3ly,dkq,m,Mosquée quartier arabe
+3l8,djh,m,Mosquée djiporde
+3k0,dpm,m,Mosquée du bord
+3mg,dgs,m,Mosquée quartier arabe
+3oh,dfq,m,Mosquée quartier arabe
+3r3,dgy,m,Mosquée quartier arabe
+3pq,djs,m,Mosquée de darsalam
+47f,cse,u,
+3vn,ddb,u,
+44d,czy,u,
+3vk,czg,u,
+3vx,cs6,u,
+43p,cvs,u,
+45d,crt,m,Mosquée djipporde
+3y2,cza,u,
+43o,d3b,u,
+41g,d4r,u,
+41b,d17,u,
+3vq,d3s,u,
+3sg,d1x,u,
+3n4,d57,u,
+3qe,d8g,m,Mosquée du marché
+3kp,cpb,u,
+3nn,ctl,u,
+3rb,cyq,u,
+3ng,d0h,u,
+3pk,d2u,u,
+3sd,d61,u,
+38w,bdf,u,
+2g6,aix,u,
+2ym,b8x,u,
+2vm,bkw,u,
+2gc,aj0,u,
+xnc,6dg,m,
+xmd,6g0,m,
+11zz,dul,u,

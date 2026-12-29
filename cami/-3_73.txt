@@ -1,0 +1,87 @@
+iup,syw,m,Madarasatu Umar Alfaruk Mosque
+j0e,sxf,m,Masjidulaqsa Islamic Centre
+id5,rif,m,Mathare Mosque
+eae,mis,m,lindi mosque
+7i1,nyh,u,
+j3r,s6z,m,N.Y.S and Mosque
+int,sid,u,ZAmzam Madrassa Centre
+hvq,qny,u,
+j7x,u3i,m,Korogocho mosque
+j92,tvh,u,Al-falah
+jdb,u4q,m,Masjid Aqsa
+iaj,olr,m,Masjid AlJumairah
+kg2,vdn,u,raima
+dt3,ttk,u,
+egu,qz9,u,
+gv1,ote,m,Khoja Mosque
+jcc,u8t,u,
+j9x,tw7,u,
+eke,slt,m,masjidnuur_lungalunga
+gqa,osn,u,SYED ABDULLAH SHAH
+jzv,tqn,m,Daarusalam mosque and madrasa
+k14,ufs,u,
+jdp,tbe,m,Riverside mosque
+com,dhn,m,Embulbul mosque
+qlg,zer,m,Ruiru Mosque
+ajm,c3j,m,Ngong Mosque
+j31,u4t,u,
+cg3,igv,m,Al-Anwaar Mosque
+dm8,p11,m,Memon Mosque
+df1,pod,u,
+es7,lyq,m,Al- Maida Mosque
+edj,o1z,u,
+lxh,on5,m,Runda Mosque and Community Centre
+gjt,ll9,m,DAR UL ARQAM MOSQUE
+ili,ph7,m,City Park Estate Mosque
+huf,pms,m,Ahmadiyya Mosque
+ez4,p4d,m,Nairobi West Mosque
+h12,q9h,m,Starehe Boys Centre Mosque
+vt1,i8o,m,Githiga Mosque
+eav,mir,m,Lindi Mosque
+eru,m16,m,D.C Mosque
+eoc,m1w,m,Makina Mosque
+efi,mrt,m,Laini Saba Mosque
+eiv,mf7,m,Kambi Muru Mosque
+eq8,lab,m,Ayany Mosque
+elg,lre,m,Masjid Jamia Salama Mosque
+eng,lmz,m,Alaqsa Mosque
+euq,mbd,m,Makina mosque
+ez5,m0w,u,Kambi Madrasa
+8cf,xod,m,Redir Saad Jamia mosque
+jpn,s8v,m,GSU Mosque
+idt,qe9,m,Muthaiga Mosque And Madrasah
+nbu,wjh,m,Kahawa Barracks Mosque
+fvt,ufc,m,Donholm Mosque
+eqf,mae,u,Makongeni Madrasa
+gzj,ina,m,Masjid Noor Riruta
+g8a,j98,u,
+fpj,vhx,m,Masjid Noor (Mosque)
+e9c,ul0,m,Fedha Mosque
+ern,ur9,m,Masjid Fawzan Mosque
+feq,lot,m,Adams's Arcade Mosque
+eai,tjh,m,Al-Huda Mosque kwa Njenga
+dtl,ttz,m,Taqwa Mosque
+ekg,slq,m,Lunga Lunga Mosque
+ek8,s4y,m,Kingstone Mosque
+f7a,nb2,m,Madina Centre Mosque Nairobi
+nbt,wjk,u,Kahawa Baracks
+gvd,ot4,m,Khoja Mosque
+orh,uaj,m,Kamiti Mosque
+hnb,qcf,m,Al Amin Mosque
+gph,or0,m,Jamia Mosque
+is4,o05,m,Parklands Mosque
+had,kq5,u,
+g2d,v4h,m,Taqwa mosque
+obl,x0m,m,KU Mosque
+g0p,n2c,m,Hurlingham Mosque
+dx3,pfh,m,Masjid Salaam
+5o3,ed9,u,
+eza,v2s,u,
+dk7,ouj,m,Masjid Bukhari
+ehu,p00,m,Masjid Noor South C
+ajn,c3q,m,NGONG MOSQUE
+e98,ukz,m,
+e8t,ul4,m,
+dm7,p11,m,Memon Mosque
+i4f,quh,s,Main prayer hall
+eo2,q7o,m,Masjid Al-Huda

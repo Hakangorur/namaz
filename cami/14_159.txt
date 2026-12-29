@@ -1,0 +1,15 @@
+h02,qvr,m,Masjid Fazl||Fazl Mosque
+t4x,svn,m,kottaramulla jumma masjid
+gt7,qzx,m,Negombo Grand Mosque
+gv,unc,m,Mobole Jumma Masjid
+c9d,xz8,m,Nadun Uyana Mosque
+cey,xxu,m,Munas Watta Mosque
+ck7,xwe,m,Takkiya Mosque
+csh,xl1,m,Aluth Para Mosque
+k6s,qf7,m,Poruthota Mosque||Mosque
+b19,uoi,m,Raddolugama Jummah Palliya
+cix,xpn,m,Jumma Masjid Mosque
+cyw,yjw,u,
+gj9,pzu,m,Kamachchode Jumma Mosque
+1129,pbm,m,
+gf7,q6o,u,

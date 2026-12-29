@@ -1,0 +1,14 @@
+tgz,xue,m,Jamia Masjid|مسجد الجامع
+tw2,xmh,u,Hazrath Wahed Shah Qadri Shaheb Dargha
+t5j,xg7,u,Eidgah
+t50,xol,m,Masjid e Kazmia|مسجد الكاظمية
+tdd,xno,m,Quadriya Masjid|مسجد القادرية
+t7a,z2f,m,Kanaypalli Masjid
+snv,xf7,m,Masjid Moinuddin|مسجد معين الدين
+t67,y00,m,Mecca Masjid|مسجد مكة
+tkt,xt0,m,Rahmania Masjid|مسجد الرحمانية
+sk8,xsx,m,Madina Masjid
+sid,10vv,u,Mehbub-e-Subhani Dargha
+idt,mnw,m,Jamia Masjid
+i8d,mxc,m,Noori Masjid
+6sq,bzs,u,Jarman Khaleelbasha

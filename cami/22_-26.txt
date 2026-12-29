@@ -1,0 +1,64 @@
+klm,10mc,m,Mosquée de Gnaly
+n19,xrw,m,Mosquée Dampo centre
+c3u,vud,m,Mosquée Kollè
+bxx,wrp,u,Koubhéhoun dow
+oim,wbg,m,Mosquée de Doghi
+l2p,125m,u,Mosqsué de Ndiguel
+x8f,ord,m,Mosquée de Lélouma
+xxh,o2y,m,Mosquée de Thiaghé
+vxx,p8o,m,Mosquée de Diâla
+zeq,py1,m,Mosquée de Ley-hoolo
+vpi,o9r,u,
+pzo,fsr,u,
+llc,ack,u,
+ldi,ctq,m,Mosquée Naddhal
+8u,krk,u,
+qww,wpo,u,
+qqg,umn,u,
+zav,g0c,u,
+qwj,dxn,m,Mosquée Bhoully
+sr7,ex4,m,Mosquée Djidala
+11hx,zqs,u,
+11si,x3l,u,
+f4k,z5i,m,Grande Mosquée de Timbi Madina
+fsy,za1,u,
+mh6,llg,u,
+rp2,si8,u,
+qfz,11l0,u,
+k4y,11f5,u,
+g7s,vne,m,Mosquée Broual
+7qh,kt8,u,
+75l,lgw,u,
+hkw,rgx,u,
+h2p,p5u,u,
+ady,t0q,u,
+eb4,s04,u,
+502,stq,u,
+cjt,xqo,u,Gadha manson
+cr3,y2o,m,Grande mosquée de Sonké
+his,nzl,u,
+fsh,y6s,u,
+7b6,ux6,u,
+z6i,n2o,m,Mosquée de Poyé
+xv4,mmu,m,Mosquée de Kénéry
+xp9,mpj,m,Mosquée de fête de Kénéry
+10xu,oa2,m,Mosquée de Djinkan
+xxi,o2x,m,
+j8g,apw,m,
+xcx,8bv,m,
+1133,8vh,m,
+nwb,d17,m,
+1k,mqq,u,
+8u,krl,m,
+w53,rg0,m,
+8t6,e05,m,
+kq4,hn5,m,
+12kr,xe2,m,
+1233,yi6,m,Mosquée Ndantahoye
+1129,12br,u,
+rsb,e3y,m,Mosquée Thiaguel
+ezn,10ad,m,
+pzk,fsb,u,
+g7v,vn0,m,Mosquée
+kib,gj6,u,
+dwp,vw9,u,

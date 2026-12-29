@@ -1,0 +1,45 @@
+h44,rjr,m,Tawi Masjid Jammu
+hsu,sjp,m,مسجد احمدیہ جموں||Ahmadiyya Mosque Jammu
+mze,uoy,m,Imam Jamia Masjid Jagati
+fqc,tos,u,
+k7v,uig,m,Masjid Farooq e Azam
+1m,3vj,m,Press Club Mosque
+ioh,sfu,m,Masjid Al Hijri
+ebi,rvf,m,Jamia Masjid Rani Talab Digiana
+haz,taf,m,Bahu Mosque
+j3j,qkj,m,Jamia Masjid Bilal
+hsw,se5,m,Jamia Masjid Khatikaan Talab
+10z,4bo,u,Noor
+1so,37c,m,Khwaja Safdar Mosque
+8m,269,u,Mubarak
+ug,415,u,Usmania
+1a1,47b,u,Naqshbandiya
+kap,uvm,u,
+1up,b0,u,Jamia Sirate Mustaqeem
+cof,twi,u,
+1ie,4g1,m,Cantonement Mosque
+mzk,uol,m,Imam Jamia Masjid Jagati
+1ql,ko,u,
+u6,1lw,m,Sunahri Masjid
+mz,11g,u,Darbar Saiyen Manna
+e6,266,m,جامعہ الامیر||Jamia Al Ameer
+39,1t1,m,Masjid Baitul Mukarram
+kp,x2,m,Masjid Lal Shah
+q7,wq,u,Darbar
+x6,bt,u,
+eu,wb,u,Eid Gah
+x,1mk,u,
+c5,1mg,m,مسجد بلال||Bilal Masjid
+wo,1ua,m,مسجد بلال||Bilal Masjid
+1kf,1ip,u,Jamia Aysha
+2q2,5ao,u,
+ioh,sfu,m,Masjid Al Hijri
+j3h,qkj,m,Jamia Masjid Bilal
+ebi,rvg,u,
+j20,ry3,m,Anjuman-E-Haidery Imam Bargah Mosque
+lhq,rfl,u,
+haz,tag,m,Bahu Mosque
+hsu,se9,m,Jamia Masjid Khatikaan Talab
+4v,2ot,m,
+5k,1i4,u,Toheed (Ahl-e-Hadees)
+cob,twi,u,

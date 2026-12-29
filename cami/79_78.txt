@@ -1,0 +1,76 @@
+jwm,11dn,m,
+8e4,2dg,m,
+byu,87u,m,
+m8t,r7l,m,
+jtf,wuy,m,
+v3i,v6i,m,
+z9d,xjl,m,
+10cn,v57,m,
+10fz,q6m,m,
+10rt,ldg,m,
+1143,zoq,m,
+11xk,tu2,m,
+jcq,10fo,m,
+7rz,35n,m,Mektepönü Mahallesi Camii
+7os,3hk,m,Aşağıgedik Mahallesi Camii
+7ur,1yg,m,Göğüsbağı Mahallesi Camii
+7kb,35n,m,Pörhenkbaşı Mahallesi Camii
+k4u,11n2,m,
+jsp,zug,m,
+k3d,10j0,m,Fatih Sultan Mehmet Han Cami
+kau,11xy,m,
+jc0,zth,m,Muhammediye Cami
+isb,12kp,m,
+imk,11ve,m,
+j7j,12d8,m,Ulu Cami
+j7l,11mt,m,Cami Kebir Cami
+i5s,11ux,m,Ulu Cami
+isy,1156,m,Sümer Cami
+izi,10tq,m,Halitpaşa Kardeşler Camii
+ikr,zxw,m,Bilali Habeşi Cami
+ii1,110g,m,Şeker Cami
+k9l,106p,m,Saliha Hatun Cami
+iw5,10ht,m,
+jkc,zz5,m,Hamidiye Cami
+jp9,10hq,m,
+kzc,zso,m,
+ly3,x4z,m,
+l4t,xx8,m,
+kjc,yc7,m,
+i23,ui6,m,
+gah,x4w,m,
+jjn,10wb,m,
+mh2,wvo,m,
+mwe,w1z,m,
+n7j,vl9,m,
+jba,117o,m,
+ji3,1268,m,
+nu8,t74,m,
+jf4,11jp,m,
+iy7,126r,m,Boyacılar Cami
+nin,ve6,m,
+lto,xso,m,
+l47,z47,m,
+jpo,11xp,m,Yenimahalle Cami
+icu,11ig,m,
+i78,tyv,m,
+ip9,zpa,m,
+kcp,zsz,m,
+j02,zsr,m,
+ld6,zgv,m,
+kfn,10h8,m,
+ksl,z5h,m,
+l1z,wi9,m,Ertuğrul Gazi Mahalle Camii
+l6w,wru,m,
+n0w,vh2,m,
+nlx,uie,m,
+onw,vtc,m,
+mpa,wj5,m,
+icr,11r9,m,Kandilli Cami
+jfh,um2,m,
+7w4,2sp,m,Gülabibey Camii
+me3,wnk,m,
+m8u,xhf,m,
+lj0,xev,m,
+jzi,yyv,m,
+ino,11c9,m,

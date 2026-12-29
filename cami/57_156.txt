@@ -1,0 +1,12 @@
+hdf,leo,u,Majid Bilal
+he3,lfe,m,Safia Masjid
+hc6,lha,m,Lal Masjid
+h8f,ln4,u,Majid Bagh Wali
+h8r,lo9,m,Masjid Bagh wali NABAWAN
+h7m,lo9,m,Masjid NABAWAN
+h38,lk8,m,Masjid Gehri Wali
+h14,lkn,m,Masjid Kala Shaheed
+gw3,lms,m,Jama Masjid
+gr8,loj,m,Jama Masjid Hasanpur
+h4m,lv8,u,Majid Angoor wali
+hai,lml,m,Masjid Pathar wali

@@ -1,0 +1,346 @@
+1j6,999,u,
+1ok,91i,u,
+1xs,aty,u,URHC Dan Gao
+4k4,7j1,u,Shafi
+2sm,6en,m,Mosquée
+fy4,g79,u,
+4t4,7sl,u,
+6uk,5y2,u,
+v,6u6,m,Mosquée
+141,dbx,m,Mosquée
+a0,6x4,m,Mosquée FSJP
+7s,6dj,m,Mosquée FSS
+j,6ub,m,Mosquée EMIG
+24,7lj,m,Mosquée Aret Bus
+5f,7le,m,Mosquée cité Mère
+92,7dh,m,Mosquée FAST
+5c,790,m,Mosquée FLSH
+15,7ax,m,Mosquée Agro
+5t,727,m,Mosquée ENS
+2ek,790,u,
+3zj,8oj,m,Mosquée de Vendredi
+2fl,9vm,m,Mosquée
+32b,7pn,u,
+2ji,dbq,u,
+1kr,748,m,Mosquée
+j8,8sx,m,Mosquée
+4a,91u,m,Mosquée
+71,8uz,m,Mosquée
+cu,8q2,m,Mosquée
+t8,9as,m,Mosquée
+rh,95e,m,Mosquée
+ze,90b,m,Mosquée
+43i,6qw,m,Mosquée
+2i0,4y5,u,
+2jv,5ag,u,
+66m,9r6,u,
+1gb,b81,m,Mosquée
+1dj,b4q,m,Mosquée de vendredi Al Yatama
+1p0,bn1,m,Mosquée
+cr,fba,m,Mosquée kobontafa
+2ka,8ah,u,
+332,647,m,Mosquée de prière de vendredi
+6gl,9gv,m,Mosquée Markaza Balla Baba Étage
+4ty,awz,u,
+4oa,asu,u,
+4pi,ay8,u,
+4qc,aus,u,
+4so,ax5,u,
+4lp,awj,u,
+13m,9mb,u,
+vz,9xc,m,Mosquée
+4f4,ajt,u,
+2yb,9hg,m,mosquée Sotruni
+2nx,9us,m,Mosquée Rimbo
+4rp,8ip,m,Mosquée de vendredi Cité Chinoise
+375,9rj,m,Mosquée GEG 11
+34l,946,u,
+3u7,7uq,m,Mosquée de Vendredi
+12z,bi8,m,Mosquée Famey
+3u4,a72,u,
+3gr,ark,u,
+4qb,aky,m,Mosquée 3 Portes
+2s1,d0q,m,Mosquée Ar-rayyan
+4rc,asq,u,
+55c,az9,u,
+4f5,ajt,u,
+524,af2,u,
+548,ada,m,Mosquée Ahmadiyya
+4b2,4oy,u,
+1xo,77p,u,
+eu,aad,m,Mosquée Commune 3
+182,aoj,u,
+136,ai6,m,Mosquée CEG 4
+154,cqa,m,Mosquée Al Imam Hafs
+2dt,eor,m,Grande Mosquée
+56,78q,u,
+408,5gr,u,
+40t,5h8,u,
+sp,9ec,u,
+5r,7lh,u,
+2n,7oo,m,Mosquée WIFI
+59,7j3,m,Mosquée Almoustapha
+5p,7ha,u,
+5t,773,m,Mosquée Flsh
+5j,720,u,
+ad,6x7,u,
+1h,7as,u,
+cn,7cy,u,
+0,6pa,u,Emig
+6v,6qm,m,Mosquée EMIG 2
+7h,6dr,u,
+2fk,95g,m,Mosquée Abi Oubeida
+2fm,9ex,m,Mosquée Moustâche
+2gf,94q,u,
+2h2,9ar,m,Mosquée
+166,97o,m,|مسجد
+14x,b0y,u,
+10f,7w6,u,
+11z,7q4,u,
+2kp,9eu,m,Mosquée la Réussite
+2gs,9gf,m,Mosquée Elh. Suisse
+k2,5yz,m,Mosquée Shéhu Lamordé
+ck,60h,u,
+di,5vf,u,
+f4,5rp,u,
+hl,64k,u,
+91,63x,u,
+7ws,gm1,u,
+7v,5vr,u,
+3eo,58b,m,Mosquée Markaza Tabligh
+2uc,66x,u,
+2a1,6d9,u,
+39j,4yi,m,Mosquée Koira Kano Transition 5
+29p,9g3,m,Mosquée Moussa Souleymane
+2ae,9fi,u,
+2b3,98i,u,
+2ec,9cw,m,Mosquée Malam Maazou
+2i3,9en,m,Mosquée Almahjir
+2l3,9iz,u,
+ez,5wz,u,
+my,6uh,u,
+3n1,5tf,m,Mosquée chez Ibrahim Adamou
+af,6ak,u,
+ac,60m,u,
+gu,5lk,u,
+3jm,8fn,m,|مسجد
+3ox,8ac,m,Maazou Bin Djabal|مسجد
+1dp,9f9,u,
+393,4v4,u,
+38x,4y8,u,
+p4,a18,u,
+76,9jf,u,
+n8,a1m,m,Mosquée Attaqwa
+aq,adq,u,
+1tr,9fj,m,|مسجد
+17r,9km,u,
+3x,a44,u,
+9u,a3w,u,
+b7,a5u,m,Mosquée Bilal Ibn Rabah
+dp,abg,u,
+qw,ck4,m,Mosquée Blanche Bassora|المسجد الأبيض باسورا
+2a2,9l0,u,
+2cw,9mz,u,
+2e4,7zb,u,
+1m3,9io,u,
+1p6,9jm,u,
+241,9e1,u,
+25z,9em,u,
+1hc,9hn,u,
+7f,aik,u,
+5l,aij,u,
+c5,agk,u,
+cy,ati,u,
+d2,arc,u,
+79,akv,u,
+3bl,3lz,m,Mosqué Koubia
+3k9,3u3,u,
+480,52d,m,Mosquée
+4qi,5jk,m,
+38w,ayq,u,
+1hs,92t,u,
+1l5,94d,u,
+20q,9cd,u,
+1vt,996,u,
+1vf,98p,u,
+1pt,9dl,m,|مسجد
+1h9,98k,m,Mosquée Cheick Imam Ibn Hambali
+1kw,9ay,m,|مسجد
+3cr,8d9,u,
+3gm,8e9,u,Al Mouhadjirine
+mj,b98,u,
+1bb,9vp,u,
+1uu,9rb,u,
+19a,9th,u,
+t0,ary,u,
+2kg,9pq,u,
+14z,aqs,u,
+v7,ari,u,
+10t,aum,u,
+16w,ap6,u,
+278,a8p,u,
+28e,9rw,u,
+15s,8v1,u,
+4if,66w,u,
+2it,dse,u,
+2ev,doa,u,
+2f8,dxe,u,
+2ti,dwa,u,
+397,8mv,u,
+3fa,8b9,u,
+3av,8ey,u,Tiemogo
+1q9,9l3,m,Mosquée Ben Wakass|مسجد بن وكاس|Ben Wakass Mosque
+40n,6bk,u,
+3lb,80r,u,
+3gb,810,u,
+3cs,87v,u,
+4ne,aka,u,
+4kd,ahq,u,
+3w6,8fj,m,
+27f,81q,u,
+2gt,7cp,u,
+f,7dr,u,
+271,5zq,u,
+3jj,8b6,u,
+3aj,8ko,u,
+3ka,84b,u,
+5k3,9s2,u,
+4r2,83f,u,
+520,91w,u,
+3i6,955,u,
+3nu,926,u,
+3pr,94o,u,
+3da,8eb,u,
+59q,7ha,u,
+59g,6xk,m,Mosquée Abdoulamine
+1rr,986,u,
+2y5,9vb,u,
+2y5,9wr,u,
+3x6,9xu,u,
+3ha,87f,u,
+3ig,8ox,u,
+3ml,8ix,u,GEG Franco-arabe
+556,9eg,u,
+4us,9rp,u,
+454,1i1,u,
+ey,b01,u,
+3dn,8fs,u,
+73j,8cd,u,
+2eg,8b0,u,
+2dz,8d3,u,
+nw,994,u,
+1rs,6ob,m,Mosquée
+28o,7e6,u,
+1w5,7st,m,Mosquée CEG 5
+2ns,79y,u,
+2ui,68j,u,
+2ds,5m8,u,
+182,epf,u,
+4mk,4sw,m,Mosquée
+2ee,adk,u,
+3fr,6i9,u,
+35t,6u2,u,
+39y,9e1,u,
+4gm,agj,u,
+3cj,93m,u,
+403,9e5,u,
+6v,a8y,m,Mosquée cité Fayçal
+4zu,7w9,m,Mosquée
+3ef,8hc,u,
+yj,8p6,u,
+t6,9qm,m,|مسجد
+3bn,8ax,u,
+3d9,87c,u,
+3it,7y9,u,
+1l5,8r0,u,
+2kj,b3b,u,
+7d3,8vp,m,Mosquée Kangaweydo
+7g9,8zj,u,
+32v,7gq,u,
+3uu,8d0,u,
+41g,607,u,
+5zs,7b7,m,Mosquée de Abari||Mosquee Masjid AL ABRAR
+5n6,61h,m,Mosquée
+26h,7w4,u,
+28p,7w7,m,Mosquée Chez Oriba
+c6,8wu,m,Mosquée de Vendredi
+7e,76a,m,Mosquée Soeurs Flsh
+2ia,8ir,u,Masquée Kalifa Saoud Ibrahim
+5m,7j0,u,
+3cs,2br,u,
+3x0,6rx,u,
+3fh,8n3,u,
+3nk,7wz,u,
+472,5kn,m,Djami'a Mosquée Mouss'Ab Ibn Oumaïr
+1fv,799,m,Mosquée de l'INS Niger
+3b4,86n,u,
+7ae,861,u,
+5f9,75f,u,
+6wx,71i,m,Mosquée filles
+3ye,66d,u,
+3ot,awr,u,
+nh,alx,u,Kalid Bn Walid
+1u5,4yc,u,
+2bk,50n,m,Mosquée de vendredi
+1bs,7fp,u,
+1cd,7d9,u,
+2n8,4zr,m,Mosque de vendredi
+17y,8j7,m,
+173,8hi,u,
+2vd,ar6,u,
+307,anv,m,Grande Mosquée Bonkaney
+3gr,21n,u,
+4ec,47o,m,Mosquée
+74r,8ti,u,
+55b,486,u,
+58h,888,m,Mosquée de vendredi
+4vn,bog,u,
+5g0,6a4,u,
+36k,5o2,u,Morgue Cimetière Yantala
+476,7fa,m,Mosquée
+4yn,5rg,u,
+3m9,az5,u,BZB2
+1rb,7d7,m,Mosquée du Château 1
+1a1,dob,m,
+5qu,27f,m,
+49u,3ax,m,
+2ib,8ir,m,
+14t,8ju,m,
+7e,769,m,
+5g,78o,m,
+4ob,asu,m,
+4f4,ajt,m,
+376,9rj,m,
+2yb,9hg,m,
+34l,946,m,
+55,78p,m,
+5r,7lh,m,
+6v,6qm,m,
+2p,7oo,m,
+2nx,9us,m,
+11w,7q3,m,
+2kn,9et,m,
+3ek,58d,m,
+367,6k7,m,Mosquée Yantala 12
+1ol,91j,m,
+3k9,84b,m,
+29p,9g4,m,
+2ed,9cu,m,
+1pg,a95,m,Grande Mosquée de Niamey|مسجد نيامي الكبير|Great Mosque of Niamey
+pj,6r5,m,Mosquée Nowaré
+1hf,883,m,
+11m,8g3,m,
+2fj,95c,m,
+2f9,95a,m,
+3z,bwd,m,
+1n3,8zm,m,Mosquée Tchana
+1w2,7ss,m,
+pz,9vz,m,Doulla Tondi Djingara
+3hp,62g,m,Mosquée de vendredi Riyad
+4km,7qd,m,
+1q3,772,u,
+2il,7pd,u,
+30y,dmq,m,
+2c,c4p,m,
+6y4,6yt,m,
+1fv,799,m,

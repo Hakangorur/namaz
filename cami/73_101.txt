@@ -1,0 +1,42 @@
+qx1,hh7,m,مسجد امام حسین
+j7h,saa,m,مسجد جامع سیاورز||Siavraz Village Mosque
+k29,qxd,m,مسجد قلعه گردن
+mlj,l67,m,مسجد ایثارده
+wjq,cea,u,
+qts,exu,m,مسجد لرسانور
+lws,3zj,u,امام زاده سید حسن
+s1b,lxo,m,مسجد امام رضا
+mv1,s75,u,حسینیه و کتابخانه ی عمومی
+o4e,u2s,m,مسجد سبزه میدان (پنج تن آل عبا)
+onj,t3a,u,ولی عصر
+lv9,sqj,m,مسجد خرم آباد
+s8t,iz5,m,مسجد قدس||Qods Mosque
+y7i,b85,m,مسجد امام حسن مجتبی علیه السلام
+vaf,cfe,m,مصلی نماز جمعه رامسر||Mosalla
+k5k,t6j,m,مسجد شهید اباد
+k2b,qxe,m,
+j7f,sae,m,
+pg4,oou,m,
+pnj,nw9,m,
+my4,vla,m,
+o4k,u2x,m,
+n6e,ndq,m,
+hy9,q89,m,
+bdo,kqj,u,
+ayr,jrf,u,
+b4y,hxh,u,
+a80,irm,u,
+9ll,id6,u,
+tw7,f1j,u,
+s9s,gvn,u,
+sac,h6y,u,
+yfl,a1x,u,
+xlh,9u3,u,
+r5t,nml,m,مسجد جامع ولیعصر شیرود
+r8q,htb,m,
+ly8,sxf,m,
+msx,tf5,m,
+map,u5q,m,
+n0p,rma,m,
+vyj,9t4,u,
+pt1,jqq,m,

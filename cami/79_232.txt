@@ -1,0 +1,26 @@
+10ug,n41,u,北京市海淀区海淀清真寺
+syb,zx1,m,松榆清真寺||Songyu Mosque
+1c3,o5r,u,榆垡清真寺
+gls,b7n,m,常庄清真寺
+glt,b8f,m,
+gly,b5l,m,
+gli,b61,m,
+10ug,n3j,m,海淀清真古寺|مسجد خاي ديان|Haidian Mosque
+tnv,rod,u,
+tnu,ro1,u,
+tnt,rms,u,
+xp0,698,m,
+y07,xfa,m,东直门外清真寺||Dongzhimenwai Mosque
+tny,rnl,m,北京牛街礼拜寺||Niujie Mosque
+ajv,4ll,u,窦店清真寺
+mci,pv9,u,
+s0v,uky,m,沙子口清真寺||Shazikou Mosque
+wwv,wwa,m,南豆芽清真寺|مسجد ناندويا|Nandouya Mosque
+yux,utp,m,北京市安外清真寺||Beijing Anwai Mosque
+ys1,sun,m,法源清真寺||Fayuan Mosque
+uil,w6m,m,花市清真寺||Huashi Mosque
+wjw,vp0,m,东四清真寺|مسجد دونقساي|Dongsi Mosque
+wjy,vpn,m,东四清真寺||DongSi Mosque
+qvy,ll5,m,丰台清真寺
+104a,spp,m,马甸清真寺||Madian Mosque
+104a,spq,m,

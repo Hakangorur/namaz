@@ -1,0 +1,8 @@
+l5g,tpw,m,مسجد امام رضا||Emam Reza Mosque
+lay,t8r,m,مسجد جامع||Jame Mosque
+lgh,tih,u,هیئت حسینی
+lgp,ths,m,مسجد امام موسی ابن جعفر||Emam Mosabn Jafar Mosque
+l6g,t3q,u,هیئت علی ابن ابطالب
+mam,rr8,u,امام زاده سید ابوالقاسم||syeed abol ghasem
+lni,u1a,m,مسجد امیرالمؤمنین
+m89,up5,m,مسجد امیرالمؤمنین

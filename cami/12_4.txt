@@ -1,0 +1,63 @@
+w07,pzl,m,Mosquée Oumar Ibn Khattab
+rcq,mux,m,Mosquée
+rl0,6el,u,
+rzl,scv,u,
+spm,xyv,u,
+u8p,r1h,m,Mosquée centrale de Godomey
+t2i,10di,m,Mosquée centrale d'Avotrou
+rx6,upd,m,MOSQUÉE CENTRALE DE CADJEHOUN
+tz1,p7t,u,
+smz,al4,u,
+yni,obe,m,Mosquée de Tokan
+vew,qlm,m,Mosquée nahicodji
+skh,wld,u,
+t4n,zmg,u,Ecole coranique Markaz CHABAB DEEN
+srx,zhg,m,Mosqué Alahou latif
+tbe,xxx,m,Mosquée Rahmatou Laye
+thc,u4j,m,Mosquée lumière de l'islam
+wkl,owp,m,Mosquée Ya Allahou
+117s,wb9,m,
+slu,10xf,u,
+tv4,wnf,m,Mosquée Iwalessin
+slb,1012,u,
+slb,zvj,u,
+tx7,kz9,u,
+scc,xmo,u,
+s0v,w46,u,
+s01,w4q,u,
+s5z,w1n,u,Mankandjoula
+zav,riv,m,Mosquée centrale Aganmadin
+s2f,vw5,u,
+xk9,qgk,m,Mosquée Medine 2
+119i,miz,u,
+tin,x9o,u,
+t21,yai,u,
+rjv,t24,u,
+u6z,uw8,u,
+y7z,ok4,u,
+uyk,muf,u,
+rml,629,u,
+wto,oml,u,
+v2k,nhy,u,
+105l,utr,m,Mosquée Ahmadya de Ganvié
+zwl,u9x,m,Mosquée Guedevié
+xze,r0i,m,Mosquée SOS-Calavi
+u0d,ygw,m,Mosquée centrale segbeya
+z6r,rg1,u,
+u69,mu0,m,Petite Mosquée de Cocotomey-Fandji
+rj8,wwp,m,Mosquée Zongo Cotonou
+s6a,w5y,u,
+se0,11hz,u,
+sle,1013,m,Mosquee AKINOCHO
+rix,6cv,u,
+rs5,xe8,m,Mosqué centrale de Joncquet
+t4w,zmi,m,Mosqué Centrale Senadé
+rya,z7u,m,Mosquée Centrale
+sa8,111z,u,
+svq,11jn,m,
+tev,11qf,u,
+u1q,nw3,m,Mosquée Centrale de Cocotomey
+10es,q48,u,
+sqg,vqw,m,La Mosquée de l'Étoile
+szl,vk8,m,Mosquée Centrale d'Agontikon
+ry4,10kb,u,

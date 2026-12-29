@@ -1,0 +1,120 @@
+11q7,12ih,m,Мечеть
+ij3,8o0,u,
+nkp,25j,m,Османюрт Мечеть
+tcb,vo5,m,Джума Мечеть
+ia1,hts,m,Центральная Джума Мечеть||Central Juma Mosque
+628,51w,m,Центральная мечеть
+62s,5br,m,Квартальная мечеть
+5co,55i,m,Верхняя мечеть
+546,59b,m,Квартальная мечеть
+5re,4jt,m,Квартальная мечеть
+qct,l5z,u,
+12h4,9bt,u,КАМЫШ-КУТАН ЛОЛОГОНИТЛЬ
+6xx,5va,m,Красная мечеть
+i9y,7ft,u,
+f6f,svo,m,Мечеть
+fjp,nws,u,
+1qe,pz5,m,
+nm9,2ky,u,
+gsq,rmv,u,
+11q7,12ij,u,
+sed,wf7,m,Мечеть Расул
+iwe,64b,m,Мечеть
+inj,68m,m,Мечеть
+csi,bp0,u,
+nkn,25f,m,Османюрт Мечеть
+m3u,ch5,m,Мечеть
+573,aga,u,
+tn5,96r,m,Мечеть
+esm,nq8,m,Мечеть
+dgo,q9w,u,
+78d,5px,u,
+ktw,i50,u,
+pvc,p6y,u,
+g2y,s9y,m,Джума-мечеть
+jkr,3r6,u,
+ijj,5pd,m,Мечеть
+zlj,des,u,
+1046,jmc,u,
+11u8,8ui,u,
+101c,emo,m,Мусульманская мечеть
+tn7,jw4,m,Джума мечеть
+l5r,hot,u,
+omv,eem,u,
+qex,80k,m,Мечеть
+jtr,h1j,u,
+mwc,hkt,u,
+mmc,jtj,u,
+ibb,qdg,u,
+i41,qo0,u,
+7fo,klq,m,Мечеть имени Жаная
+kx8,vxc,u,2в
+htf,6r3,u,
+3ul,jda,u,
+3zf,jf7,u,
+j65,7xm,u,
+grc,tnk,u,
+f08,sn8,m,Джума мечеть
+628,51w,u,
+62t,5bq,u,
+5cn,55k,u,
+546,59d,u,
+5re,4ju,u,
+2gw,wp2,m,Мечеть
+fip,uvv,u,
+f1u,uw5,u,
+r8x,ij,u,
+q6a,cf,u,
+qwf,iv,u,
+o7b,37q,u,
+due,11f3,m,мечеть
+d9u,ruf,m,квартальная мечеть
+bbo,7dw,m,мечеть
+bbn,7eq,u,медресе
+frq,2ps,u,
+72p,jrr,u,
+n3a,gxl,u,
+mvn,ha2,u,
+g3t,esm,u,
+fxc,2o0,m,Мечеть
+fil,281,m,Мечеть
+eph,105b,m,
+go5,rw4,u,-
+676,piu,u,
+67c,pqg,u,
+6nw,ovi,u,
+5wv,prt,u,
+l5r,bx,m,Мечеть
+6cy,pbf,u,
+6b2,pji,u,
+kj5,v1s,m,
+gk8,si6,u,
+efn,o05,m,мечеть
+fid,o78,m,Мечеть
+hbv,rq2,u,-
+5hs,qp0,u,
+eet,ohe,u,
+f1n,u41,u,
+vk3,81r,m,Мечеть
+6h,abp,m,Мечеть
+i9z,hez,m,Мечеть
+q96,r47,u,
+ff5,eem,u,
+qep,rif,u,
+qfs,r3u,u,
+q7w,qkn,u,
+5ob,evc,u,
+npg,s3f,u,
+qz0,rn3,u,
+nj1,rsg,m,МЕЧЕТЬ
+ibr,q20,u,
+f4h,o90,m,Мечеть
+fdi,o50,m,Мечеть
+es6,os8,m,мечеть
+ebk,zzr,u,медресе 14
+ecu,zxw,m,
+6tl,5po,m,Мечеть/Центр
+6ni,4ib,m,Мечеть
+6t3,4wp,m,Верхняя Мечеть села
+8nj,6jy,m,Мечеть
+1je,qdj,u,

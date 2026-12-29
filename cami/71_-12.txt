@@ -1,0 +1,219 @@
+khh,bh4,m,مسجد الريان
+kn0,btv,m,Mosquée Mekki Nassiri
+hyo,f38,u,
+t22,116r,u,
+l1i,hqv,m,Masjid Malabata Mall
+g88,ev0,m,مسجد الكنبورية
+la8,hns,m,مسجد زينب أم المؤمنين
+mg9,5xb,u,Prayer area
+mgc,dxj,m,Mosquée Al-Hafa مسجد الحافة|مسجد الحافة
+mb4,e8l,m,مسجد بوقنادل
+lp7,d7y,m,مسجد النور
+lig,e01,m,مسجد أبو بكر الصديق
+m0o,dfa,m,Mosquée Al-Imam Muslim مسجد الإمام مسلم|مسجد الإمام مسلم
+srg,11ki,u,
+m8p,eda,u,
+lxu,dix,s,Salle de prière
+kwn,dqj,m,Masjid Merja
+hsc,bbb,m,Masjid Complexe Nour
+iq3,cbt,m,Masjid Fadl llah
+iwv,bpl,m,Masjid Al Nour
+kn1,d9z,m,Masjid Ibn Battuta مسجد ابن بطوطة|مسجد ابن بطوطة
+l79,d4j,u,
+ju6,fxp,m,مسجد أبو عبيدة إبن الجراح|مسجد أبو عبيدة ابن الجراح|Masjid Abu Ubaidah Ibn Al Jarrah
+j5p,ck0,u,
+icc,dpw,u,
+hp4,e3x,u,
+llf,ilq,m,Masjid Abaqeel
+e52,53f,m,Masjid Alliances Darna
+k0k,g4f,m,Mosquée Arrifi مسجد الريفي|مسجد الريفي
+m2t,eiv,m,||Masjid
+m8h,egh,m,Mosquée de la Kasbah|جامع القصبة
+m1e,eor,m,Grand Mosquee||Grand Mosque of Tangier
+tbf,12ae,u,
+m1q,ep4,m,
+hy4,9gz,m,
+i8i,8d3,m,Mosquée de cité universitaire
+l11,hg9,m,
+kcw,b2j,u,
+kf9,gr2,m,Mosquee El Fath
+k9k,irl,m,مسجد الرسالة
+31f,c2,m,Mosquee Briech
+rnn,10w0,u,
+ql6,zoq,u,
+qlv,10js,u,
+qd8,yaf,u,
+h4t,1218,u,
+ota,10zs,u,
+mm3,yv4,u,
+m3z,zdj,u,
+muj,zu9,u,
+l0d,xa8,u,
+ixs,1096,u,
+b4b,paj,u,
+dql,o97,u,
+nuf,k6n,u,Morabito Sidi Mnari
+njj,k6a,m,مسجد المنار
+ode,s36,u,
+luf,s34,u,
+8j0,zjc,u,
+9tw,y81,u,
+aw9,y9x,u,
+c5h,rce,u,
+c4y,s4s,u,
+lqf,izq,m,مسجد الأنوار
+h7s,ass,m,Mosquee Saada
+j1b,e2y,u,
+i5i,e30,u,
+kjo,b6w,u,
+k67,c64,u,
+gqm,4ot,u,
+fwd,4pl,m,Mosquee Riad Al Andalous
+mwd,kzc,m,Mosquee Nouinouich
+1af,elo,m,Mosquee Dar Flaq
+h7u,et8,m,
+kdp,cet,m,Masjid Karama
+la5,hnn,u,
+hyk,9gi,m,Masjid Bab al-Andalus
+tbe,12a8,m,
+jyb,dqe,m,Mosquée Al-kantara مسجد القنطرة|مسجد القنطرة
+kbi,da6,m,Mosquée Al-7ofra مسجد الحفرة|مسجد الحفرة
+k2v,dg3,m,Mosquée Al-azhar مسجد الأزهر|مسجد الأزهر
+caq,b7c,m,Mosquee Bougdour
+lie,e79,m,Masjid al-Masli مسجد المصلى|مسجد المصلى
+m2o,ekt,m,Masjid Jadida
+kwu,e3f,m,Mosquée Al Andalous
+mc3,ew4,m,Mosquée Du Port
+lx6,ed2,m,Mosquée Sidi Bou Abib|مسجد سيدي بو عبيد
+59m,10vf,u,
+19w,5c1,m,
+3ot,y9x,u,
+kxe,cuf,m,Masjid Val Fleuri
+lfd,cxw,m,Mosquée Imam Chatibi
+m0e,d0s,m,Masjid al Mouahedin
+m7t,9x4,m,Masjid Al-Saud
+l6g,dcn,m,Masjid Al Houda
+kxx,equ,m,Mosquée Badr مسجد بدر|مسجد بدر
+ksm,fdf,m,مسجد السوريين Mosquée Souriyine|مسجد السوريين
+j7l,eza,m,Masjid Al Arbaiin مسجد الأربعين|مسجد الأربعين
+hwl,91h,m,Mosquée Boukhalef
+i6g,b0m,u,
+jga,d4f,m,Masjid Nasr
+jcl,dgm,m,Masjid Berouaka
+kj7,dm4,m,Mosquée Tariq Ibn Ziad مسجد طارق بن زياد|مسجد طارق بن زياد|Grand Mosque of Tangier
+me8,d8g,m,Mosquée Marchan|مسجد مرشان
+jgd,cls,m,Masjid Um Al-Qura
+iyc,dl1,m,Masjid Al Khair
+jhm,eeb,m,Mosquée Jirari|مسجد الجيراري
+hce,egg,m,Mosqué El Hlou
+jgb,dsq,m,المسجد الجديد (أمراح) ببنديبان
+jsw,efu,m,Masjid Mabrouka
+k7e,eco,m,مسجد التقوى
+jvb,euq,m,Masjid Ard Daoula
+k2p,fct,m,Masjid Bouhout
+ji7,fyh,m,Masjid Fatima Fihria مسجد فاطمة الفهرية|مسجد فاطمة الفهرية
+ilg,cmp,u,
+ik9,cwh,m,Masjid Al-hedaya
+ium,ctn,u,
+iyb,cfo,m,Masjid oum lmouminine
+j05,bl4,m,Masjid Hay Al hassani
+juz,coj,m,Masjid Imam Malek
+kat,co1,m,Masjid Riad
+jt0,cer,m,Masjid Al Ghurfa
+jp0,be8,m,Masjid Bilal
+igl,a96,m,Masjid Zemmouri
+ju0,bbv,m,Masjid Al Rahma
+ker,bph,m,Masjid Bab Al Andalouss
+lz6,du8,u,
+m7y,c5i,m,Mosquée Mokraa
+m27,bhq,m,Mosquée Hadj Maricano
+kx0,ao2,m,Masjid Al Khayati
+k72,aw3,u,
+ke1,apx,u,
+k8u,cu1,u,
+kv5,d8v,m,المسجد القديم فال فلوري
+k36,glg,u,
+k8v,gkc,m,Masjid Arrahma مسجد الرحمة|مسجد الرحمة
+kc3,g47,u,
+k2h,gas,m,mosque addoha
+jfv,fj8,m,Masjid Bilal مسجد بلال|مسجد بلال
+j1t,ewz,u,
+j10,f58,u,
+j6f,fc0,u,
+jj1,f4w,u,
+jpd,e5v,u,
+j6m,elm,u,
+ivf,epf,m,Mosquée Al-sey Amin مسجد السي أمين|مسجد السي أمين
+imz,eqb,u,
+idd,exy,m,Masjid Rgaie
+l9v,cna,u,
+jwb,d7h,m,Masjid Ilalif
+kfr,dot,u,
+lcp,cyu,u,
+ift,d1r,u,
+in9,d5j,u,
+ip1,de7,u,
+is5,dvr,m,Masjid Bani yussef
+ivu,dy0,u,
+j9y,e2r,m,Masjid Imam Chadli|مسجد الإمام الشاذلي
+jfd,erf,m,Mosquée at-Tauba مسجد التوبة|مسجد التوبة
+jkl,dl2,u,
+jhv,dd6,u,
+j3s,dfi,u,
+iwb,d97,u,
+j4a,d87,m,Masjid an-Nour
+j14,czj,u,
+jr0,do5,m,Masjid Omar Bin Abdul Aziz مسجد عمر بن عبد العزيز|مسجد عمر بن عبد العزيز
+jg2,e1j,u,
+i3r,de8,u,
+idm,eo6,u,
+ifq,esw,u,
+inp,ed2,u,
+iuv,ehd,u,
+k8s,brb,m,Masjid Ocean مسجد المحيط|مسجد المحيط
+izz,ffe,m,Masjid Khalid ibn al-Walid مسجد خالد بن الوليد|مسجد خالد بن الوليد
+jm1,eiv,m,Masjid Bir Chaïri مسجد بئر اشعيري|مسجد بئر اشعيري
+j7h,f6b,u,
+hrw,f0d,u,
+kux,hmy,m,مسجد أمراح
+kv2,hur,m,مسجد الرحمان
+kle,ia5,m,Masjid Larbi Ahemdi مسجد العربي أحمدي|مسجد العربي أحمدي
+k8k,ihc,m,مسجد حمزة
+kp2,jbg,u,
+m11,ift,m,Masjid Malabata مسجد مالاباطا|مسجد مالاباطا
+l4i,ake,m,Mosquee Arrahman
+lck,a32,u,
+ivs,5sc,u,
+fmn,6wh,u,
+fwp,6az,u,
+fqj,7t6,u,
+idn,8j7,m,Mosquée Al-Irfane مسجد العرفان|مسجد العرفان
+ja4,a4v,u,
+jf3,ab1,u,
+hd6,ijt,u,
+iib,i4f,m,Masjid al-Hamd مسجد الحمد|مسجد الحمد
+izq,gv1,m,Masjid as-Sayeed Mgoogh مسجد السيد مغوغة|مسجد السيد مغوغة
+jan,h2s,u,
+jh0,gtl,m,Masjid Bilal مسجد بلال|مسجد بلال
+j78,her,u,
+jdb,gpu,m,Masjid al-Khadrah مسجد الخضراء|مسجد الخضراء
+lvv,e0b,u,Sidi Bouâarakia سيدي بوعراقية|سيدي بوعراقية
+lok,dxe,m,Mosquée Mohamed V|مسجد محمد الخامس
+ine,fir,m,Masjid al-Majd|مسجد المجد
+m94,6zm,u,
+kc9,fqb,u,
+hyn,f39,m,مسجد لطف الله
+idx,f7x,u,
+jkm,bs6,m,
+irf,8qw,m,
+g84,84n,m,
+58y,tkp,m,
+838,11p5,u,
+qlo,10jr,u,
+683,11gg,u,
+nvz,o5h,u,
+o97,owi,u,
+mxk,119l,u,
+cpa,11mk,u,
+cqi,11r4,u,
+m8h,egf,m,

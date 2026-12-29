@@ -1,0 +1,37 @@
+dm9,qy8,m,جامع علي بن ابي طالب
+b5d,iv4,m,جامع رقية
+b8i,if8,m,مسجد الشيماء
+bpx,jdx,m,مسجد الفرقان
+bpu,j0b,m,الجامع الكبير
+by9,iku,m,جامع الشيخ علي
+bxj,i0j,m,جامع الصحابة
+c82,i2h,m,مسجد الرحمن
+cb0,idh,m,مسجد طيبة
+ccw,ipi,m,مسجد المصطفى
+c46,iu8,m,جامع الإيمان
+c4s,j9c,m,جامع بلال
+ceq,jkf,m,مسجد الرجاء
+brv,iro,m,مسجد العمري
+boi,is6,m,جامع عزيز
+bm4,iz4,m,مسجد النجدي
+sl,kme,u,
+vy0,jpr,u,
+vwg,jzn,m,جامع الرحمن
+voy,k6m,u,
+1ug,hkv,m,مسجد الغفري||Ghafari
+2c3,h9f,m,مسجد الفردوس||Masjed Alfirdaous
+1xi,gtq,m,مسجد عمار بن ياسر||Amar Bin Yaser
+2po,hkm,m,مسجد طيبة||Tayba Mosquee
+3gn,juv,m,جامع عمر بن عبد العزيز||Omar Bin Abd El Aziz
+7lb,khg,m,جامع البلدية||Baladiyah Masjed
+2mf,hvs,m,جامع الصفا والزمزم||Al Safa Wa Al Zamzam Masjed
+1do,ht7,m,جامع المبارك||Al Moubarak Masjed
+1r7,hry,m,جامع سنان باشا||Senan Basha Masjed
+1rs,i0n,m,جامع الخضر||Al Khuder Masjed
+1ad,hel,m,جامع الصديق||Alsdeek Masjed
+1vf,iqn,m,جامع بدر||Bader Masjed
+1ni,d3v,u,
+6pb,ci6,u,
+vej,jxl,u,
+tvj,1fo,u,
+vyl,3vd,m,

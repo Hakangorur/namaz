@@ -1,0 +1,645 @@
+6uu,pjy,u,سفید
+6w7,po8,u,مدینہ
+6uu,pvs,u,حنیفیہ
+6tl,py2,u,Sufi Allah Dita
+6mw,n83,u,نگینہ
+5xx,mht,u,Munshi
+5zu,mqh,u,Karamwali
+4uq,mzz,u,Hassan bin Ali
+5l5,p2u,u,Allah Wali
+5la,oos,u,
+5xd,pck,u,Quds
+5e5,pmn,u,
+5qe,pq7,u,شہیداں||Shaheedan
+5o9,oun,u,Hanfia Farooqia
+4yw,nro,u,مبارک
+6ku,ntf,u,Bairi Wali
+2wd,iz2,m,Jamia Masjid Madrassa Ashiq e Rasool
+3bu,wo9,m,Jamia Masjid Gulzar e Habib
+6gx,t0r,u,تلاب والی
+5yw,rbv,m,Jamia Masjid Darbar-a-Mujajdi
+58n,p33,u,
+3mx,l5t,m,Jammah Masjid-ul-Zubair
+3vo,lkv,m,Jammah Masjid Abdullah
+5su,t7j,u,چھوٹے میاں درس
+5qy,t5l,u,Janazagah Chotay Mian
+5mr,syu,u,کوثر||Kausar
+5os,sv2,u,حضرت عمر فاروق||Hazrat Umar Farooq
+5t4,shw,u,نوار مدینہ قاسمیہ||Anwaar-e-Madina Qasimia
+7mk,12cc,u,Dhobi Mohalla
+7jv,12kg,u,Naqshe Lasani
+7sf,11zo,u,Farooq-e-Azam
+7vm,11wg,u,Ali Haider Karar
+7u0,11un,u,Bahar e Madina
+1hg,mjd,u,مدینہ
+1uq,qmi,m,Main Market Mosque
+1o6,qfm,m,B Block Mosque
+2ma,vqn,u,Qardoba
+2wh,vvq,u,Sector B
+2v6,wdd,u,Sector A
+2l5,wd7,u,Sector D
+4r3,wwx,m,Haji Pura Masjid
+8rg,mh2,m,Tayyaba Masjid
+31c,p5i,m,Qasr-e-Batool Mosque & Imambargah
+2cp,shr,u,Fortress
+3es,r1o,m,Mall Masjid
+0,sa6,m,Khalid Masjid
+3yj,udg,m,پی اے ایف کالونی مسجد||PAF Colony Masjid
+32,vkk,m,Masjid Al Aqsa
+ba,lds,m,Masjid AIT
+3bf,pe5,m,جامع مسجد|مسجد جامع|Jamia Masjid
+3ae,ow1,u,
+6ps,oyy,u,اقصی
+28q,m98,m,Masjid Al-Firoz
+eb,oc1,m,مسجد بلال||Bilal Masjid
+1cb,m72,u,محمدی
+1fb,lta,u,
+110,l8i,m,Abu Bakr Masjid
+1hp,m16,u,
+jk,pvo,u,
+15u,prw,u,
+d4,nal,u,
+xq,msg,u,
+4me,lws,u,Sabri
+41f,ltv,m,Masjid Ya Rasool Allah
+5hr,tro,m,Shahkamal Mosque & Graveyard
+1w8,on4,m,جامعہ مسجد محمدیہ حنفیہ
+1wc,ojv,m,جامعہ مسجد توحید الحدیٽ
+53u,tws,m,Maki Masjid
+58e,tvc,m,Abu Haneefa Masjid
+4yi,t7g,u,Imam Bargaah
+4i5,lm6,m,Umar (Unchi Masjid)
+4j2,ll1,m,Ayesha (Choti Masjid)||Masjid Ayesha (Choti Masjid)
+9r8,lqp,m,Nazd Masjid Khalil
+4vg,ta4,m,Masjid Anwar e Madina
+11dv,gzl,m,Jamia Masjid Azeem
+115q,gqm,u,
+111y,gw6,m,Jama Masjid Anwar-e-Madina
+10tb,gn5,m,Masjid Mehbob-e-Haque
+10tz,h2k,u,Imambargah
+10uc,h3b,m,Jamiya Masjid Siddique
+10uc,h74,m,Jamya Masjid Umer Islami
+10rm,h7j,m,Muslim Masjid
+10pf,h61,m,Masjid Ahl e Hadees
+zru,hep,m,Makki Mosque
+zii,h9z,m,Masjid Quba
+o3l,jey,m,Jamia Masjid Farooqia Ghosia
+naf,jjp,u,
+n0g,jph,m,Jama Masjid Hira
+mvm,jok,m,مسجد بلال||Bilal Masjid
+mvx,jq5,u,
+mns,jpp,m,Lal Masjid
+mmo,joi,m,Jamia Muhammadi Masjid
+lwc,jpq,m,Jamia Masjid Farooqia
+k00,k4u,u,
+j6v,k9e,u,
+iq2,kb8,u,
+i0d,kdd,m,Azra Masjid
+hps,kkj,u,
+g3y,kvu,u,
+dpi,l9y,m,Jamia Masjid Bilal Ranatown
+bde,lxx,m,Jamia Mosque
+bd7,lso,m,Jamia Mosque Imamia
+ayr,lt2,m,Jamia Masjid Muhammadia Ghousia
+9u9,m9o,m,Jamy Masjid Al Minar
+9ov,m9d,u,
+9hj,mau,m,Jamia Masjid Noori
+9bi,m9u,u,Jamat-I-Islami
+8tf,mfj,m,Jamia Masjid Zanib
+8u9,mlw,m,Jamia Masjid Nimrah Hanfi
+8o9,mno,m,Jamia Masjid Fatima
+8sz,n4h,u,Amar Bil Maroof
+9nm,msi,u,Qazi Park
+99j,j2p,m,Jamia Masjid Madni
+8vo,kud,u,Imam Bargah Ali Shah-e-Mardan
+928,ls5,u,Muhammadia
+913,luf,u,Faisal
+ihu,i5,m,Jamia Masjid Seydna Bilal
+ir0,hm,u,Gulzar-e-Madina
+g7y,h8,u,Faizan-E-Madina
+fky,1lv,m,Jamia Masjid Rizwia
+7ww,n85,u,Ahle Hadees
+77v,n8y,u,لال||Lal
+6z2,nfg,u,Darbar-e-Waris
+694,nor,u,قباء||Quba
+6ac,nq1,u,المجاہد||Al-Mujahid
+8ab,neg,m,مسجد بلال||Bilal Masjid
+7rx,o7p,m,Jamia Masjid Hanfia Siddiqia
+7eo,oao,m,Ghousia Masjid Lari Adda
+6nv,oza,u,مولانا احمد علی لاہوری||Maulana Ahmed Ali Lahori
+5wc,oh2,u,Lal
+5pv,myo,m,Tauheed Masjid
+5n7,mqu,m,Masjid Ahle Hadees
+5mk,mkn,u,Lateefiah
+8j,pkr,u,Bab-ul-Mustjab
+4sb,mlf,m,Madeena||Jaamia Madeena Masjid
+1ma,r0z,m,Jamia Masjid Hanfiyah
+3v3,rkq,u,Ibrahim
+3p9,rk2,u,
+1mi,krk,u,Tajdar e Ambiya
+42h,smv,m,Fountain Mosque
+4ch,olx,u,Nimrah
+4tx,qx8,u,Qadariya
+4qk,qws,u,Madni
+57i,pe7,u,Amjad Sahib
+573,pee,u,Rehmania
+54i,pgt,u,Allah Wali
+5vl,pqe,u,اسٹریلیا||Australia
+5fd,qmo,u,Farooq-e-Azam
+5k5,r3j,m,Jamia Mosque Hanafia
+40z,pdm,m,Garden Mosque
+5ht,omq,u,Anwar Majeed
+7ir,om8,m,Panj Pir Mosque
+5fr,ms2,u,Ashrafia
+3hg,wdx,u,Majid Alzizia AhalHadees
+2op,nss,u,Jamia Ghous ul Uloom
+7bg,qxd,u,Ghousia
+76t,r4n,u,Hanafia
+5tj,pgy,u,Imam Bargah Aliya Khatoon
+5nb,oee,u,موتی||Moti
+4gl,rao,u,دار الذکر||Dar-ul-Zikr
+43o,sgg,u,Hanfia Farooqia
+41u,s7z,u,Muhajireen
+3lt,tgi,m,Bhawan Daas Complex Mosque
+3n4,tmz,u,Ghosia
+35x,t42,m,Cantonment Board Mosque
+3if,t4h,u,Farooq-e-Azam
+3ln,t7r,u,Hafiz Mansoor
+3lg,t4e,u,Qasim Khan
+5oc,oq8,u,Sohail
+529,ons,u,KEMNU
+52l,mqg,u,Hamdia Rizvia
+4ld,nd5,u,Bait-ul Mukarram
+4d1,nek,u,Ehsan
+4bt,nc8,u,Imam Bargah Gulistan Panjitan
+4c5,nmp,u,Qadsia
+4k2,o2v,u,Hazrat Ataullah
+3zc,owr,u,Ibrahim
+333,omw,u,Shama
+58j,mhf,u,Abdali
+5tm,m56,u,Khalida
+696,mlz,u,Quba
+68g,mhs,u,Farooq-e-Azam
+6ja,mkd,u,Gumbad-e-Khizra
+6py,mn5,u,Rehmat-e-Rahimia
+6rd,mqh,u,Tajdar-e-Madina
+6nz,myj,u,اللہ والی||Allah Wali
+6ud,n4e,u,Abu Bakr
+6qg,ngh,u,Barkat Bibi Hanfia Barelvia
+6pa,ngm,u,Imam Bargha Zainat-al-Hussain
+6nl,nim,u,Shameem
+6ex,n5q,u,Al-Rai
+6c7,n06,u,Kareemia
+85m,mif,u,Sultania
+6d3,p0v,u,Nimaad Graan
+6hy,oc4,u,کریم بخش||Kareem Bakhsh
+6ew,o7v,u,عثمان||Usman
+629,nya,u,مولانا روحی||Maulana Roohi
+5yu,oen,u,Tarro Moran
+69f,oaz,u,شیخ امام الدین خان||Sheikh Imamuddin Khan
+64f,o6i,u,نظامیہ رضویہ||Nizamia Rizvia
+63m,o8i,u,Abdia Gulab
+5z7,o6h,u,شیر ربانی||Sher Rabbani
+5x3,o6l,u,Muslim
+6el,ogh,u,Ghousia Gujjran
+64u,oo1,u,فاروق اعظم||Farooq-e-Azam
+6fc,ogs,u,Tauheed
+6an,p9n,u,
+6ns,ph8,u,Maulana Ahmad Ali Lahori
+6lk,phb,u,Nimrah
+6pv,pkd,u,Lal
+6hn,pon,u,Bab-e-Jannat
+6cw,pu3,u,ضیاء||Zia
+6fb,qfb,u,Sultani
+6nw,qnj,u,Nomania
+6y5,r21,u,Gulzar-e-Madina
+6xo,r6l,u,Noorani
+75f,rt4,u,Arshad Iqbal
+74k,s37,u,Muhammadia Rizwia Darbar Wali
+6vt,s4b,u,Bahar-e-Islam
+70s,s8p,u,Bilal Jani Pura
+61z,otw,u,Baqar Ali Imambara
+68y,ozt,u,Ibrahim
+7ve,q7i,u,Firdous
+7dv,ogg,u,Ganj Bakhsh
+7gq,nos,u,Bait-ur-Rehman
+7lw,nse,u,Grand
+7n2,nzo,u,Al Baqiyat Al Salihat
+7po,ntk,u,
+7z8,nh7,u,Muqaddas Hanfia
+7vl,ndi,u,Anwar-e-Madina
+6ad,p2g,u,Shah Hamdan
+5ta,p1s,u,المبارک||Mubarak
+4sk,pyr,u,شملہ پہاڑی||Shimla Pahari
+4f9,o60,u,Hanfia
+5j1,nbh,u,Anwar
+591,pob,u,Police Lines
+4z9,pmh,u,Riaz ul Jannah (Ahl e Sunnat)
+6nz,or9,u,Ramazan
+6ff,pau,u,مدینہ||Madina
+6mg,oq4,u,Kabootar Shah
+5ah,ov9,u,Noor
+5fc,p4v,u,Usmania
+5jd,qdf,u,Hanfia Ghousia
+4oo,r2n,u,Chaudhry Karam
+475,rui,u,
+457,rzy,u,Qubra
+3kz,rvu,u,Iqbal
+2iz,rs7,u,گلشن رسول||Gulshan-e-Rasool
+26m,rjx,u,رحمانیہ||Rehmania
+yr,re5,u,Ghalib Market
+qf,rk9,u,Qadriya Rizvia
+1r3,p73,u,Hassan
+2s6,on2,u,Nagina
+2oq,oea,m,مسجد بلال||Bilal Masjid
+2r2,obx,u,Pir Ghazi
+2gh,o2j,u,Miraj Din
+2dq,oca,u,Jattan Waali
+1xy,msa,u,Bayt al-Ahzan|بَيْت ٱلْأَحْزَان
+2dq,nps,u,عکس نبوی||Aqsa-e-Nabvi
+2ew,nvo,u,Sharif
+385,n7i,m,مسجد بلال||Bilal Masjid
+36d,nkm,u,Sharif
+4i3,qfp,u,Habibullah
+588,q09,u,Farishton Wali
+55m,q2f,u,Bagh Wali
+5ao,pjy,u,Takiya Wali
+5a3,pkp,u,Subhania Rizvia
+56z,pj1,u,Ghousia
+294,qg2,u,Imrania
+1s6,s1v,u,عسکری 2||Askari 2
+78l,n18,u,وزیر الاسلام||Wazir-al-Islam
+6w8,n7w,u,
+641,mru,u,Riaz
+57w,muk,u,Noor
+576,mxx,u,Siddiqiya
+5e5,n9z,u,Noor-e-Mustafa
+5de,myj,u,Fazlia Usmania
+56w,mnw,u,Sahib-Uz-Zaman
+4nk,mhw,u,Anwar-e-Toheed
+4ov,meo,u,Ghousia
+4jn,mkj,u,Noorani
+4g6,m2g,u,Abu Bakr
+4j4,m5o,u,Taj
+4od,lur,u,Abu Bakar Siddiqui
+4s3,lxd,u,Takiya Rajan
+4sz,lr5,u,Sher-e-Rabbani
+4ad,ls9,u,Qubba (Ahle Hadees)
+460,lrp,u,Taleem ul Quran
+407,m4a,u,Hayat-un-Nabi
+3v6,m7n,u,Muqadas
+3vy,mff,m,مسجد بلال||Bilal Masjid
+47q,mcc,u,Ghousia Ashrafia
+3m5,mb0,u,Gulzar-e-Madina
+3rz,l2i,m,Jammah Masjid e Madina
+43t,lc1,u,BIlal
+3wv,n8t,u,Ghousia
+3v5,nad,u,Mamoor
+3pg,mvb,u,P&T
+3is,mqy,u,عالی||Aali
+3dn,mlo,u,Mubarik
+39l,mim,u,Gulzar-e-Madina
+38i,mby,m,مسجد بلال||Bilal Masjid
+376,mug,u,Darbar Haji Abdul Kareem
+5v1,ohp,u,Sabeel Wali
+5oi,o3q,u,Talwar
+5g6,p00,u,Aman
+65t,pco,u,Hasneen
+6cd,pbx,u,Hanfia Nabwia
+6e9,phd,u,Sabz
+87e,lvg,u,Masoom Shah
+c60,nle,u,Darbar Sharif Alhaj Pir Mohammad Ramzan
+6c3,zhl,m,Jamia Masjid Tulspura
+4gs,yqs,u,Dolo Doggar
+7a7,n3y,u,عمر فاروق||Umar Farooq
+71r,mp5,u,بابا جھنڈے شاہ||Baba Jhanday Shah
+6bp,or8,u,قبر والی گلی
+6bx,opt,u,
+6dt,onm,u,
+6cg,oo8,u,
+6bz,oyv,u,اللہ جوایا||Allah Jawaya
+69q,oxo,u,احسن||Ahsan
+69y,oyh,u,ابراہیم خلیل||Ibrahim Khalil
+6a7,p0w,u,نمرہ||Nimrah
+6ec,oqq,u,
+6cx,opw,u,بابا رحمان شاہ
+6cp,oqd,u,Sonewala
+6ez,osu,u,Katri Wasi
+6f1,ou7,u,
+6ez,ov4,u,Nivi Gali
+6et,ovz,u,
+6da,oto,u,
+6by,ovd,u,Shah Murad
+6db,ovc,u,
+6a3,osq,u,حنفیہ تکیہ سادھواں||Hanafira Takia Sadhuan
+t3,lhz,u,ابوبکر صدیق
+2gr,m7y,u,انجمن حمایتِ اسلام
+20j,mo1,u,فاروقیہ
+6do,p4a,u,سفید||Sufaid
+1nd,ot2,u,سعید
+1sd,o7r,u,Barkaat-e-Madina
+2ad,ntv,u,Hanfia Ghosia
+62b,oy0,u,
+5ym,ohp,u,Shahalmi Laal
+6aq,or7,u,چینیاں والی||Chinian Wali
+6ec,nu9,u,نورانی||Noorani
+2f,k3g,m,Kosar Masjid
+9ul,lsp,m,Masjid Saddiquea
+67y,o55,u,پٹولیاں والی
+6ad,o5u,u,پتھرانوالی||Pathranwali
+5z1,ons,u,بکن خان||Bukan Khan
+67x,oyk,u,عاشقان رسول||Ashiqan-e-Rasool
+5cy,ovs,u,معظم حنفیہ غوثیہ||Moazzam Hanafia Ghousia
+4v9,pdj,u,سنی حنفی
+6g1,p0p,u,مولانا تاج دین||Maulana Taj Din
+6fg,p6t,u,نلکے والی||Nalkay Wali
+6h7,ob0,u,مدینہ||Madina
+6g6,p26,u,حکیم پیر بخش||Hakim Pir Bakhsh
+6l7,nx0,m,جامعہ نعمانیہ رضویہ||Jamia Noumania Rizvia
+6hv,p9u,u,بی بی
+5xf,ocm,u,
+601,o7r,u,
+664,oan,u,
+66h,ofn,u,
+685,oj1,u,
+67h,oh8,u,مہاجر||Mahajir
+66l,nrr,u,ملا الہی||Mullah Ilahi
+650,nsa,u,محمدی||Muhammadi
+67t,nys,u,Dhobi Mashki
+6ja,oz5,u,
+6ll,p32,u,
+6jg,oit,u,
+6ls,onx,u,
+6gc,ok4,u,
+6cz,o7v,u,
+652,oxt,u,بلال||Bilal
+68q,orl,u,جلال||Jalal
+67i,os8,u,
+616,opr,u,جموں||Jammu
+4of,rsx,u,تاج دین||Taj Din
+5p8,oib,u,نور||Noor
+5oh,one,u,تاجے شاہ||Tajay Shah
+5ds,ope,u,المکرم||Al-Mukarram
+5nh,nw0,u,Ghous al Azam
+3z0,o3l,u,Saadi Park
+3u7,o1g,u,Haji Meraj Din
+48w,nb5,u,کھوکھر||Khokhar
+476,n63,u,نورانی||Noorani
+3xe,mrc,u,Khajoor Wali
+6wc,orl,u,Ibrahim
+6mv,sdq,u,بارہ دری والی||Bara Dari Wali
+6l5,s9p,u,سید شاہ شہاب الدین نہرا||Syed Shah Shahab ul din Nehra
+6kb,s2v,u,
+69m,nuo,m,اونچی مسجد||Oonchi Mosque
+6ss,nxj,m,بادشاہی مسجد|مسجد بادشاهي|Badshahi Mosque
+6fg,pwn,u,شمسیہ||Shamsia
+503,qgm,u,Naemia
+6tp,o7i,m,موتی مسجد||Moti Masjid
+6f2,p4v,u,امام برگاہ حویلی الف شاہ
+1de,vt8,m,Airport Masjid
+6f4,oyx,m,مسجد وزیر خان||Wazir Khan Mosque
+639,ni0,u,داتا دربار||Data Darbar
+6px,oip,m,مریم الزمانی بیگم شاہی مسجد||Mosque of Mariyam Zamani Begum
+6ev,oo0,m,سنہری مسجد||Sunehri Mosque
+6h0,nwv,u,سیدہ مبارک بیگم امام بارگاہ||Imam Bargah Mubarak Begum
+6ev,p7o,u,Sultania Qasaban
+6a8,nzq,u,حبیبیہ غوثیہ||Habibia Ghousia
+6i6,ogy,u,خالد||Khalid
+67p,ouz,u,انجمن حسینیہ خواجگان نارووالی||Khawajgan Narowali
+64w,ovz,u,نثار حویلی||Nisar Haveli Imambargah
+676,ovf,u,ملاں مجید||Mullan Majeed
+65p,ouq,u,نواب صاحب||Nawab Sahab
+6de,p2m,u,سید دیدار علی شاہ||Syed Deedar Ali Shah
+5dl,ojy,u,دائی لاڈو||Dai Lado
+6nc,nrn,u,عبدﷲ کابلی||Abdullah Kabuli
+4u4,nto,u,حدیبہ||Hudaiba
+6ac,sds,u,مرکز بلال پارک||Markaz Bilal Park
+7gv,11vd,m,Masjid Gulazar-e-Madina
+2ui,n3x,m,Mosque Noorani Hanifa
+2vy,myn,m,Jamia Masjid Umer Farooq
+65o,z2r,m,Mosque B Block
+620,10r0,u,
+5m6,ym5,u,
+664,zmg,u,
+284,wdm,m,
+q3u,k0m,m,||Masjid Ummul Qura
+5ih,ovu,m,اونچی مسجد||Unchi Masjid
+4so,lqs,m,Jamia Mosque Sher e Rubbani
+4ce,nwe,m,
+3wk,o7q,u,
+3vr,o83,u,
+7jv,x3f,m,Ibrahim Mosque
+4as,ny7,u,
+2ex,orn,u,
+3kj,oev,u,
+4yw,q84,u,بی بی پاک دامن||Bibi Pak Daman
+2pr,mr5,m,Mosque Baba Lal Shah
+23d,m97,m,Muhammadi Masjid
+20m,kc9,u,
+4al,wte,m,Jamia Masjid Ghousia
+459,wvi,m,Jamia Masjid Gulzar-e-Madina
+3nf,uas,u,
+7b,vxz,m,جامع مسجد|مسجد جامع|Jamia Masjid
+92,vm8,u,
+4a2,xaw,u,
+49d,x74,u,
+47i,x4x,u,Littan wali sarkar
+4r7,xf0,m,Jamia Masjid Peer Naseer
+4k5,xe5,m,Masjid Bilal
+4n3,x7b,u,
+4d3,xhq,u,
+4od,wv4,u,Islamic Madrasa Girl
+4ny,wvb,u,
+4wi,wtf,u,
+489,wki,m,Ghousia Masjid-o-Madr'usa
+3ye,mhn,m,Jamia Masjid Barkhurdaran
+rf,p1u,u,
+33,vky,u,Masgid Al Aqsa
+5ya,nnv,u,
+4q4,oov,u,شہداء||Shuhada
+651,szk,m,Masjid Al-Firdous
+58p,n6a,u,Secretariat
+7gc,q70,u,Tayyaba
+4ja,mpa,u,Ahle Hadees
+cy,nqq,u,
+yc,kop,m,
+5a,jfd,u,
+ab,j5b,u,
+d3,k60,m,Rizwan Masjid
+dp,lli,m,Masjid Abu Huraira (Mosque)
+jj,mdx,u,
+209,m7p,u,
+30m,o6l,m,Rehman Masjid
+5z2,obk,m,جامعہ کریمیہ نیویں مسجد||Neevin Mosque
+10tf,gy7,m,Masjid Farooq e Azam
+7cc,noo,u,Nimra
+1hf,pyi,m,فورمن کرسچین کالج مسجد||Forman Christian College Masjid
+2m9,vqk,m,Mosque Sector C/E
+2v3,wdf,m,Askari X, Sector A Mosque
+6p6,opx,u,Imambara
+5s1,q5z,m,Dai Anga Mosque
+5z6,ng3,u,کربلا گامے شاہ||Imambargah Karbala Gamay Shah
+689,rxw,m,شاہی جامع||Shahi
+5vj,pt3,u,نوری||Noori
+5eg,p52,m,Dargah Mosque
+6t1,u82,m,Bohar Wali Mosque
+6bv,qd7,u,Boharh Wali
+6bv,qd7,m,Boharh Wali
+4oc,vgr,m,Ali Muhammad Shrine Mosque
+4so,vo7,m,Gujja Peer Shrine Mosque
+5gk,t5d,m,Bara Mian Sahib Shrine Mosque
+3ye,udo,m,پی اے ایف کالونی مسجد
+3xg,p14,u,Badri (Dawoodi Bohra)
+4r7,nvd,u,Imambargah Khaima-e-Sadaat
+4xg,qoo,u,Shah Abu al-Khair
+4xx,qkw,m,Jan Muhammad Hazoori Dargah Mosque
+4ut,qia,u,Musafir Khana
+5a3,prq,m,Saleh Sindhi Mosque
+5a3,prq,u,
+652,otx,u,شیعاں کشمیریاں
+5sy,ohy,u,Shab Bhar
+71h,n2g,u,Gulzar-e-Madina
+5pm,ngh,u,Tibbah of Baba Fareed Ganj Shakar
+5dz,o12,m,جامعہ نیلا گمبد||Jamia Nila Gumbad
+5ox,no5,m,GCU Mosque
+4kp,phq,m,Noorbakhshia Mosque
+4il,qrk,u,
+4xo,r29,u,Mehrab Wali
+4jp,q0o,u,Ismaili Jamaat Khana
+4hq,p2t,u,Qudsia
+1t5,m48,m,
+r,wmx,u,Markaz Al-Hadi
+2j,vto,m,
+28n,wta,m,Masjid Baba Jalal
+2lt,up4,u,Yaadgar-e-Shuhada
+1xh,tlt,m,Jamia Masjid Zarar aka Sher Khan Masjid
+1aw,xbu,m,Jamia Masjid Ahl-e-Hadees
+1aa,x9s,m,Jamia Masjid Norani Faizan Madina
+1dl,th6,m,پی اے ایف مسجد||PAF Masjid
+1eb,xgr,m,Jamia Masjid Baitul Ateeq
+2wg,vvo,m,Askari Sector B Masjid
+2l8,wd9,m,Askari Sector D Jamia Masjid
+18c,ucy,m,Jamia Mosque Iqbal Camp
+1ov,t0j,m,مسجد محبوبیہ||Masjid Mehboobia
+1ox,sq5,m,Masjid Nusratul Islam
+l3,sgx,m,Masjid Askari Villas
+1ih,yn7,m,C Block Masjid
+rw,xpz,m,DHA Phase 8 Masjid
+25e,sr4,m,مسجد قدسی||Masjid Qudsi
+hv,xm7,m,Masjid O Imam Bargah Sehajpal
+fp,xlf,m,Jamia Masjid Sehajpal
+2ro,t8s,m,Habib Road Mosque
+1rv,ybn,m,D-Block Mosque
+1he,z6g,m,جامع مسجد|مسجد جامع|Jamia Masjid
+1g4,zog,m,Jamia Masjid Umer-e-Farooq
+20q,ytb,m,جامع مسجد|مسجد جامع|Jamia Masjid
+10z,tri,u,
+f4,tp1,u,Jamia Mazaharul Uloom
+3p8,xpw,m,Mehfooz Shaheed Garrison Mosque
+4eq,yhm,m,جامع مسجد|مسجد جامع|Jamia Masjid
+123,uej,m,Jamia Masjid Anwar E Madina
+60r,yb3,m,Jamia Masjid Anwaar-e-Madina
+69s,yrx,m,Grand Mosque
+oz,ucg,m,New Mazhar Lines Masjid
+5sz,z4v,m,Jamia Masjid Alkareem
+5m7,z09,m,Masjid Qubaa Royal Garden
+7sr,zqp,m,Garrison Garden Mosque
+7h7,zz8,m,Jamia Masjid M.Asad
+7m6,10ly,m,Al Raheem Garden Phase IV Mosque
+7h8,yuk,m,Sotar Mill Jamia Masjid
+7tz,yyz,m,Jamia Masjid Ahle Hadees
+7iz,10va,m,Jamy Masjid Sarwariya Naqshbandiya
+920,znq,m,Natt Mosque
+7cl,11ma,m,Jamia Masjid Bahar-E-Madina
+795,1190,m,Jamia Masjid Siddiqia Dar-ul-Taqwa
+75k,11bg,m,Jamia Masjid Faizan E Madina
+5su,wql,u,
+3ba,v3m,m,Jamia Masjid Nizam ul Islam
+3q4,vdi,m,Mosque Fairoz
+3gq,v26,m,Jamia Masjid Madani
+5w8,ws1,m,Jamia Masjid Qadria
+5z5,wm0,m,Jamia Masjid Gulzar-e-Madina
+5o0,wwj,m,Jamia Masjid Faredia
+5rz,x3i,m,Jamia Masjid Siddique-e-Akbar
+5r8,xj8,m,Jamia Masjid Miraj-ul-Nabi
+5q5,xel,m,Jamia Masjid Noor-e-Mustafa
+61j,xfe,m,Jamia Masjid Bilal
+65j,x9y,m,Jamia Masjid Tauhidiya
+6rd,x7n,m,Masjid Khuda Baksh
+6ns,x4x,m,جامع مسجد|مسجد جامع|Jamia Masjid
+6oe,wkg,m,Jamia Masjid Faiz-e-Mustafa
+6la,wlf,m,Jamia Masjid Hanfia Ghousia
+8n0,wh4,m,Fatima Zohra Masjid
+8jr,vpa,m,Jamia Masjid Noor
+8m5,vfy,u,Markazi Aastana-e-Aalia Saifia
+8di,vd7,m,Jamia Masjid Bilal
+7mc,v4r,m,Jamia Masjid Muhammad Ali
+7ou,v2c,m,Jamia Masjid ShadiPura
+76r,vkd,m,Jamia Masjid Farooqia Iqbal
+7af,wil,u,Baba Ameer Shah Darbar
+86u,ufs,m,جامع مسجد|مسجد جامع|Jamia Masjid
+82i,uib,m,Takiya Wali Masjid Mehmood Booti
+3kc,khf,u,Salkeen Lahore
+3tw,kkd,u,
+3ww,kjy,m,Al-Azizah Masjid
+8gw,qh1,m,Jamia Masjid Sultania
+8iz,qpl,m,Jamia Masjid Darbar Syed Haider
+8m8,pf1,m,Jamia Masjid Ghosia
+4lb,uug,m,آمنہ مسجد||Amina Masjid
+4co,v9y,m,Jamia Masjid Habib E Kibriya
+4gu,vgb,u,Jamia Ghosia
+4hg,v3h,m,بابری مسجد||Babri Masjid
+47i,w8m,m,Al-Falah Masjid
+48s,w3a,m,Jamia Masjid Hammad
+3fp,ws5,u,
+3pr,wyv,m,Aik Minar Wali Masjid
+41g,u05,m,Madni Masjid
+82a,j4c,m,Jamia Masjid Ghousia
+7u4,ihl,m,Noor Masjid
+7ki,j0o,m,Jamia Masjid Anwar-e-Madina
+7l0,jgj,m,Jamia Masjid Umer Farooq
+2wx,ktv,m,Jamia Masjid Ghosia
+33b,koa,m,Jamia Masjid Babu Sabu
+3ax,l0a,m,Masjid Ibrahim
+343,l1x,m,Abu Bakar Masjid
+2wn,lbi,m,Masjid Jamia Rasool
+4zl,o7i,u,شاہ چراغ||Shah Chiragh
+6nj,n3f,u,مدنیہ||Madania
+2fi,o4h,u,Takia Lehri Shah
+2i6,o74,u,Kamboh
+326,nhr,u,Aqsa Jameel
+2mb,ngd,m,Khizra Masjid
+2lu,zmk,u,Jamia tul Madina Paragon City
+1vd,zla,u,
+1mj,r0s,m,Jamia Hanfiyah Masjid
+h,wdc,m,Masjid Eden Avenue Ext.
+178,qoy,m,Hijaz Mosque
+17b,qzz,m,
+ebx,5iw,m,
+bae,dj0,m,
+bg,le6,m,Allah wali Masjid(Mosque)
+c6,l2r,u,
+2yj,lot,m,Jaffria Imam Bargah
+oj,ra8,u,Shane islam
+5zq,o17,u,جمال مصطفی||Jamal Mustafa
+6d2,okg,u,Hazrat Ahmad Ayaz
+6dj,oku,u,Booray Wali
+6o3,nw6,u,امام بارگاہ مائی عیداں||Imambargah Mai Eidan
+6jd,nss,u,مولانا غلام یاسین والی||Maulana Ghulam Yasin Wali
+6jc,pwt,u,Qari Mumtaz
+6kz,qb6,u,Punj Peer
+5yt,ot1,m,صالح کمبوہ مسجد||Saleh Kamboh
+7q2,qcg,u,Balag-ul-Tawheed
+7g7,nxn,u,Lal (Wahhabi)
+5hv,pe1,u,Shahai
+4f1,o21,u,سردار جہان||Sardar Jahan
+3zy,ole,u,Tauheed
+5sy,nl0,u,Muhammadiya
+4zl,pde,u,Imambargah Gulistan-e-Zahra
+4kj,os1,u,Shams
+3zd,n1e,u,Al-Hilal
+4u1,p9i,u,Faletti's
+54k,p8s,u,Qudsia
+5uc,olo,u,باغ والی||Bagh Wali
+5w5,ox0,u,Thanddi Khoi
+5m9,pp3,u,حضرت بلال||Hazrat Bilal

@@ -1,0 +1,4 @@
+kma,toh,m,مسجد ابوالفضل
+ko9,tm4,m,مسجد حضرت ابولفضل||Hazrat-e Abolfazl Mosque
+neo,y93,u,الرسول
+nld,xwb,u,پنج تن آل عبا
