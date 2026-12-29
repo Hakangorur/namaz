@@ -41,9 +41,10 @@ const dYaz=()=>{if(dCal>=0)dSus();const G=$('dic'),K=$('ddg'),L=dL(),son=dI>=L.l
  else if(dSon){d('Bir dua daha',()=>dGit(-1,0),'iki');d('Kapat',()=>$('du').close(),'iki')}
  else{d('Geri',dGeri,'cik ger_');lis?d('Sırayla oku',()=>dGit(dG,0),'ana'):d('Âmin',dAmin,'ana')}
  for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.querySelector('h2').focus({preventScroll:true})};
-const dGit=(g,i)=>{clearTimeout(dAmT);dAmT=0;dSon=0;buzz(8);dG=g;dI=i<0?g<0?0:dIlk():i;dYaz()},
+let dDon=0,dLst=0;
+const dGit=(g,i)=>{clearTimeout(dAmT);dAmT=0;dSon=0;buzz(8);dG=g;dI=i<0?g<0?0:dIlk():i;if(g<0||dI<0)dLst=1;if(g<0)dDon=0;dYaz()},
  // Bir üst sayfa: dua, içindekiler, giriş. Listesi olmayan başlıkta önceki dua. Telefonun geri tuşu da burayı çağırır
- dGeri=()=>dIlk()==0?dI>0&&!dSon?dGit(dG,dI-1):dGit(-1,0):dSon||dI<0?dGit(-1,0):dGit(dG,-1);
+ dGeri=()=>dDon&&(dG<0||dI<0||!dI&&!dSon&&!dLst)?$('du').close():dIlk()==0?dI>0&&!dSon?dGit(dG,dI-1):dGit(-1,0):dSon||dI<0?dGit(-1,0):dGit(dG,-1);
 // Âmin: okuma biter, yazı söner, tanecikler dua edenin elinden pencereye yükselir; sonra sıradaki dua gelir. Son duada seher aydınlanır, tanecikler usulca iner.
 // Sayılmaz, kaydedilmez, kabul edildiği söylenmez. Beklemek istemeyen yeniden dokunur
 const dIler=()=>{clearTimeout(dAmT);dAmT=0;if(!$('du').open)return;if(dI<dL().length)return dGit(dG,dI+1);dSon=1;dYaz();const W=$('dcv').clientWidth,H=$('dcv').clientHeight;DN.at(Array.from({length:46},()=>nT(nR(0,W),nR(-.12,.3)*H,0,nR(16,38),nR(4,8),nR(1.1,2.8),.9,{k:'d',t:-nR(0,2.4)})))},
@@ -51,7 +52,7 @@ const dIler=()=>{clearTimeout(dAmT);dAmT=0;if(!$('du').open)return;if(dI<dL().le
 const dAmin=()=>{if(dCal>=0)dSus();if(dAmT)return dIler();nrG().d++;sakla();buzz([10,40,16]);sesle('isik');const n=$('dnr');if(!still){n.classList.remove('yan');void n.offsetWidth;n.classList.add('yan');$('du').classList.add('amin');$('du').style.setProperty('--i',(dI+1)/(dL().length+1));dUc()}dAmT=setTimeout(dIler,still?150:1350)};
 // Dua sesle okunurken oda sesle birlikte ısınır: u 0-1, okunan kısım
 const dNur=u=>{if($('du').open&&dG>=0&&!dSon)$('du').style.setProperty('--i',(dI+Math.max(0,Math.min(1,u))*.9)/(dL().length+1))};
-const dAc=()=>{dSon=0;dG=-1;dI=0;$('du').showModal();dYaz();sesDurum();kick()};
+const dAc=()=>{dSon=0;dDon=0;dG=-1;dI=0;$('du').showModal();dYaz();sesDurum();kick()};
 $('du').addEventListener('cancel',e=>{if(dG>=0){e.preventDefault();dGeri()}});$('du').addEventListener('close',()=>{clearTimeout(dAmT);dAmT=0;if(dCal>=0)dSus();DN.kapat();$('dic').replaceChildren();sesDurum();kick()});$('dua').onclick=dAc;
 // Başka ekrandan bir başlığı doğrudan açar (Mevlit'in sonu): dBaslik('Hatim ve mevlitten sonra')
-const dBaslik=ad=>{const g=DGR.findIndex(x=>x[0]==ad);dAc();if(g>=0)dGit(g,0);return g>=0};
+const dBaslik=(ad,don)=>{const g=DGR.findIndex(x=>x[0]==ad);dAc();if(g>=0)dGit(g,0);if(don){dDon=1;dLst=0;geriAc('du',()=>{dDon=0;don()})}return g>=0};

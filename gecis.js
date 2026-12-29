@@ -1,3 +1,22 @@
+// TELEFONUN GERİ TUŞU. Her basış yalnız bir ekran geri gider; en dışta uygulamadan çıkılır.
+// Android'de tarayıcı, bir pencerede art arda birkaç geriden sonra pencerenin iç sayfasına bakmadan hepsini kapatır (cancel olayı artık önlenemez).
+// Bu yüzden her dokunuştan sonra bir bekçi (CloseWatcher) bırakılır: geri tuşu bekçiyi kapatır, o da geriBir'i çağırır. Bekçi yoksa (iPhone) eski yol sürer.
+const pencSira=[],pencUst=()=>{for(let i=pencSira.length-1;i>=0;i--)if(pencSira[i].open)return pencSira[i];return document.querySelector('dialog[open]')};
+// Üstteki pencerede bir geri; pencere yoksa Defterim'den ana ekrana. Yapacak iş yoksa false (mağaza uygulaması o zaman kapanır)
+let gerSon=-1e9,gerNo=0;
+const geriBir=()=>{const d=pencUst();gerSon=performance.now();if(d){if(d.dataset.gid)return true;const e=new Event('cancel',{cancelable:true});if(d.dispatchEvent(e))d.close();return true}if(S.b){$('def').click();return true}return false};
+{const goster=HTMLDialogElement.prototype.showModal,bek=[],W=window.CloseWatcher;
+ HTMLDialogElement.prototype.showModal=function(){const i=pencSira.indexOf(this);if(i>=0)pencSira.splice(i,1);pencSira.push(this);gerNo++;return goster.call(this)};
+ const at=f=>{for(let i=bek.length-1;i>=0;i--)if(f(bek[i]))bek.splice(i,1)[0].w.destroy()};
+ // Tarayıcı aynı basışta hem bekçiyi hem pencereyi kapatmak isterse ikincisi sayılmaz
+ addEventListener('cancel',e=>{if(!e.isTrusted||e.target.tagName!='DIALOG')return;if(performance.now()-gerSon<30){e.preventDefault();e.stopImmediatePropagation();return}gerSon=performance.now();
+  // İlk açılış ve mezhep sorusu cevapsız kapanmaz: tarayıcı zorla kapatırsa yeniden açılır
+  const d=e.target;if(!e.cancelable&&(d.id=='ilk'||d.id=='us')){e.stopImmediatePropagation();d.addEventListener('close',()=>setTimeout(()=>{if(!d.open&&(d.id=='us'?S.usS!=2:!S.il))d.showModal()}),{once:true})}},true);
+ addEventListener('close',e=>{if(e.target.tagName=='DIALOG')at(b=>b.d==e.target)},true);
+ if(W)addEventListener('click',e=>{if(!e.isTrusted)return;const n=gerNo;setTimeout(()=>{const d=pencUst();at(b=>!b.d&&!S.b);
+  // Bu dokunuş pencere açtıysa ya da kapatıyorsa bekçiyi tarayıcı kendisi tutar
+  if(n!=gerNo||d&&d.dataset.gid||!d&&!S.b||bek.length>11)return;
+  try{const w=new W(),b={w,d};w.onclose=()=>{const i=bek.indexOf(b);if(i>=0)bek.splice(i,1);if(performance.now()-gerSon<30||b.d!=pencUst())return;geriBir()};bek.push(b)}catch{}},0)},true)}
 // Ekran geçişleri: yapraklar (yap) ve tam ekranlar (tam_) aşağı inerek kapanır, tutamaktan aşağı çekilince de kapanır. Kapatma düğmesi her ekranda altta durur.
 for(const d of document.querySelectorAll('dialog.yap,dialog.tam_')){
  const kapa=HTMLDialogElement.prototype.close,yap=d.classList.contains('yap'),t=d.querySelector('.tutmac');
