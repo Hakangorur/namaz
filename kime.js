@@ -6,12 +6,13 @@ const KIM=[
 {ad:'Bağımlılıktan kurtulmak istiyorum',k:'Sağlık Bakanlığı Alo 191 ve Alo 171; Yeşilay Danışmanlık Merkezi (YEDAM)',n:{h:'Yardım alabileceğin hatlar',a:['<b>Alo 191.</b> Uyuşturucu için. Gece gündüz açıktır.','<b>115 YEDAM.</b> Alkol, kumar, internet, sigara ve madde için.','<b>Alo 171.</b> Sigarayı bırakmak için. Gece gündüz açıktır.'],not:['Yakının için de 191’i ya da 115’i arayabilirsin.'],f:1}},
 {ad:'Can tehlikesi var',k:'112 Acil Çağrı Merkezi',n:{h:'Hemen 112’yi ara',a:['Sağlık, polis, jandarma ve itfaiye için tek numaradır.','Konuşamayacak durumdaysan 112’ye mesaj at.'],f:1}}
 ];
-// Kime sorayım?: Namaz Hocası'nın son satırı. Yalnız Türkçe ve Türkiye seçiliyken görünür, mezhebe bağlı değildir. Hiçbir şey kaydedilmez, numaralar düz yazıdır.
+// Kime sorayım?: Namaz Hocası'nın son satırı. Yalnız Türkçe ve Türkiye seçiliyken görünür, mezhebe bağlı değildir. Hiçbir şey kaydedilmez, danışma hatları dokununca aranır, 112 düz yazıdır.
 const kmVar=()=>DIL=='tr'&&yerCc()=='TR';let kmI=-1;
 const kmGit=i=>{kmI=i;kmYaz();buzz(8)},kmGeri=()=>kmI<0?$('kmd').close():kmGit(-1);
+const kmTel=s=>s.replace(/(Alo )?\b(190|183|191|171|115)\b/g,(m,a,n)=>`<a class="kmt" href="tel:${n}">${m}</a>`);
 const kmYaz=()=>{const O=$('kmi'),d=KIM[kmI],n=d?.n;O.replaceChildren();
  if(!d){O.innerHTML='<h2 tabindex="-1">Kime sorayım?</h2><p class="yan">Sana lazım olanı seç.</p>';KIM.forEach((x,i)=>O.append(snDg(x.ad,()=>kmGit(i))));O.insertAdjacentHTML('beforeend','<p class="kay">Hatlar kurumların kendi bilgilerinden alındı.</p>')}
- else O.innerHTML=`<p class="yan">${d.ad}</p><h2 tabindex="-1">${n.h}</h2>${n.y?`<p class="uy">${n.y}</p>`:''}${snAd(n.a)}${(n.not||[]).map(x=>`<p class="uy">${x}</p>`).join('')}<p class="kay">Kaynak: ${d.k}.</p>`;
+ else O.innerHTML=`<p class="yan">${d.ad}</p><h2 tabindex="-1">${kmTel(n.h)}</h2>${n.y?`<p class="uy">${n.y}</p>`:''}${snAd(n.a.map(kmTel))}${(n.not||[]).map(x=>`<p class="uy">${kmTel(x)}</p>`).join('')}<p class="kay">Kaynak: ${d.k}.</p>`;
  $('kmk').replaceChildren(snDg('Geri',kmGeri));O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})};
 const kmAc=()=>{if(!kmVar())return;hKapa();geriAc('kmd',()=>hocaAc());$('kmd').showModal();kmGit(-1)};
 $('kmd').addEventListener('cancel',e=>{if(kmI>=0){e.preventDefault();kmGeri()}});

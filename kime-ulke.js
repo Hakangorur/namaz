@@ -61,7 +61,7 @@ const kmUlk=()=>{const c=yerCc();return DIL=='tr'&&c=='TR'||!KML[DIL]||!KMU[c]?'
 let kmQ='';
 const kmUYaz=()=>{const cc=kmUlk(),L=KML[DIL],O=$('kmi');O.translate=$('kmk').translate=false;O.replaceChildren();let ad='';try{ad=new Intl.DisplayNames([DIL],{type:'region'}).of(cc)}catch(e){}
  if(!kmQ){O.innerHTML=`<h2 tabindex="-1">${L.t}</h2><p class="yan">${ad&&ad!=cc?ad+'. ':''}${L.s}</p>`;kmKon(cc).forEach(q=>O.append(snDg(L[q],()=>kmUGit(q))))}
- else{const k=kmKonu(cc,kmQ,L);O.innerHTML=`<h2 tabindex="-1">${L[kmQ]}</h2>${k.y?`<p class="uy">${k.y}</p>`:''}${k.l.map(x=>`<p class="kmh">${x.ad==x.no[0]?'':`<b><bdi>${x.ad}</bdi></b><br>`}<span class="kmn">${x.no.map(kmNo).join(' / ')}</span>${x.a.length?`<br>${x.a.join(' ')}`:''}</p>`).join('')}${k.not.map(x=>`<p class="uy">${x}</p>`).join('')}`}
+ else{const k=kmKonu(cc,kmQ,L);O.innerHTML=`<h2 tabindex="-1">${L[kmQ]}</h2>${k.y?`<p class="uy">${k.y}</p>`:''}${k.l.map(x=>`<p class="kmh">${x.ad==x.no[0]?'':`<b><bdi>${x.ad}</bdi></b><br>`}<span class="kmn">${x.no.map(n=>kmQ=='c'||/[a-z]/i.test(n)?kmNo(n):`<a class="kmt" href="tel:${n.replace(/\D/g,'')}">${kmNo(n)}</a>`).join(' / ')}</span>${x.a.length?`<br>${x.a.join(' ')}`:''}</p>`).join('')}${k.not.map(x=>`<p class="uy">${x}</p>`).join('')}`}
  O.insertAdjacentHTML('beforeend',`<p class="kay">${kmQ=='r'?kmKonu(cc,kmQ,L).alt+'<br><br>':''}${cc=='AU'?L.f.replace('26','27'):L.f}</p>`);
  $('kmk').replaceChildren(snDg(L.g,kmUGeri));O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})};
 const kmUGit=q=>{kmQ=q;kmUYaz();buzz(8)},kmUGeri=()=>kmQ?kmUGit(''):$('kmd').close();
