@@ -34,8 +34,9 @@ const ezYaz=()=>{const s=([k,a,m,,n])=>`<button data-e="${k}" aria-pressed="fals
 <h3>Başka ülkelerde</h3><p class="alt_">Suriye ve Mısır’da da makamla okunur. Sudan’da beş sesli diziler, Endonezya’da başka ezgi düzenleri duyulur.</p>
 <p class="not">Kaynak: TDV İslâm Ansiklopedisi, Ezan maddesi. Fatih Koca, Ankara Üniversitesi İlahiyat Fakültesi Dergisi, 2015. Dünya için Mohamad Zatari, The Attic.</p>
 <p class="not">${ezE?'Kayıtlar dinlemek içindir, vaktin girdiğini bildirmez. Ezanların sözlerini yazılımla cümle cümle denetledik, bir din görevlisi henüz dinlemedi. ':''}Sazların makamını ses ölçümüyle belirledik, bir musiki hocası henüz dinlemedi. Dinlemek internet ister.</p>
-<details><summary>Kayıtlar ve lisans</summary><p>Ses düzeylerini eşitledik, küçülttük. Ezanları okuyanlar kayıtlarını kendileri paylaştı.</p>${K.map(([,a,m,,,o,u,l])=>`<p>${a}, ${m}: ${o}, ${l}. ${u}</p>`).join('')}</details>`;
+<details><summary>Kayıtlar ve lisans</summary><p>Ses düzeylerini eşitledik, küçülttük. Ezanları okuyanlar kayıtlarını kendileri paylaştı.</p>${K.map(([,a,m,,,o,u,l])=>`<p>${a}, ${m}: ${o}, ${l}. ${u}</p>`).join('')}</details>`;ezAlt()};
+const ezAlt=()=>{
  const b=document.createElement('button');b.textContent=ezN?'Geri':'Kapat';b.className='tek';b.onclick=()=>$('ezd').close();$('ezk').replaceChildren(b);$('ezi').scrollTop=0;ezIsa();$('ezi').querySelector('h2').focus({preventScroll:true})};
-const ezAc=()=>{ezN=$('du').open;if(ezN){$('du').close();geriAc('ezd',dAc)}$('ezd').style.setProperty('--em',`url(manzara/g-${['sabah','ogle','ikindi','aksam','yatsi'][S.t]||'aksam'}.webp)`);$('ezd').showModal();ezYaz();sesDurum()};
+const ezAc=kr=>{ezN=$('du').open;if(ezN){$('du').close();geriAc('ezd',dAc)}$('ezd').style.setProperty('--em',`url(manzara/g-${['sabah','ogle','ikindi','aksam','yatsi'][S.t]||'aksam'}.webp)`);$('ezd').showModal();kr?kqYaz():ezYaz();sesDurum()};
 $('ezi').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(b)ezCal(b.dataset.e)});
 $('ezd').addEventListener('close',()=>{EZS.pause();EZS.removeAttribute('src');ezK='';ezB=ezH=0;$('ezi').replaceChildren();sesDurum()});
