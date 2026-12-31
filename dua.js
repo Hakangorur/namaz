@@ -40,7 +40,7 @@ const dYaz=()=>{if(dCal>=0)dSus();const G=$('dic'),K=$('ddg'),L=dL(),son=dI>=L.l
   if(B.length==1)B[0][0]=`<b>Kısa hikâyeler</b><small>${HSZ[DIL]?'Bir dakikalık sesli hikâyeler':'Kısadan hisse'}</small>`;B.forEach(([ad,f,c])=>d(ad,f,`iki ${c}${B.length==1?' tum':B.length==3?' uc':''}`));d('Kapat',()=>$('du').close(),'cik')}
  else if(dSon){d('Bir dua daha',()=>dGit(-1,0),'iki');d('Kapat',()=>$('du').close(),'iki')}
  else{d('Geri',dGeri,'cik ger_');lis?d('Sırayla oku',()=>dGit(dG,0),'ana'):d('Âmin',dAmin,'ana')}
- for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.querySelector('h2').focus({preventScroll:true})};
+ dDuz();for(const e of[G,K]){e.classList.remove('gir');void e.offsetWidth;e.classList.add('gir')}G.querySelector('h2').focus({preventScroll:true})};
 let dDon=0,dLst=0;
 const dGit=(g,i)=>{clearTimeout(dAmT);dAmT=0;dSon=0;buzz(8);dG=g;dI=i<0?g<0?0:dIlk():i;if(g<0||dI<0)dLst=1;if(g<0)dDon=0;dYaz()},
  // Bir üst sayfa: dua, içindekiler, giriş. Listesi olmayan başlıkta önceki dua. Telefonun geri tuşu da burayı çağırır
