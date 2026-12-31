@@ -421,6 +421,33 @@ header #soz:is(.iyo_,.iyk_) .iyt[aria-expanded=false]{background:#0009;padding:0
 @media(max-width:389px){html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg):has(>.gri){gap:6px;padding-inline:14px}html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg):has(>.gri)>.cik{padding:0 4px}html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg)>.ana{padding:0 4px;font-size:16.5px!important}}
 @media(max-width:339px){html[lang=ru] :is(#ogd,#kdg,#du.adim #ddg)>.ana{font-size:15.5px!important;letter-spacing:-.02em}html[lang=ru] #hus #cin button{padding:0 8px}}
 @media(max-width:429px){.buyuk #hev>button{flex-wrap:wrap;align-content:center;gap:2px 14px;padding-block:10px}.buyuk #hev>button>small{flex-basis:100%;text-align:start}}
+</style><style id="tsrm">/* Tasarım dili, küçük paket (31 Ara 2026). Kural: yana ok başka sayfa açar, aşağı ok altında açılır. */
+/* 1 basınca her düğme aydınlanır */
+:is(dialog,main) :is(button,summary):not(.tutmac):active{filter:brightness(1.35)!important;transition-duration:.06s!important}
+/* 2 sayfa açan satırlar: yana ok */
+#hji>button:not(:has(svg)):has(b),#yki>button:not(:has(svg)),#dic .dls_ button,#mvl button{position:relative!important;padding-inline-end:40px!important}
+#hji>button:not(:has(svg)):has(b)::after,#yki>button:not(:has(svg))::after,#dic .dls_ button::after,#mvl button::after{content:""!important;position:absolute;inset-inline-end:17px;top:50%;width:9px;height:9px;margin:-5px 0 0;border:solid #fff;border-width:2px 2px 0 0;transform:rotate(45deg);opacity:.8}
+[dir=rtl] #hji>button:not(:has(svg)):has(b)::after,[dir=rtl] #yki>button:not(:has(svg))::after,[dir=rtl] #dic .dls_ button::after,[dir=rtl] #mvl button::after{transform:rotate(-135deg)}
+#dic .dls_ button{display:grid!important;align-content:center;justify-content:start!important;justify-items:start;gap:1px!important}
+#dic .dls_ small{text-align:start!important}
+/* 3 altında açılan satırlar: aşağı ok */
+#gu.zk details>summary,#hsi .bas{position:relative!important;padding-inline-end:40px!important}
+#gu.zk details>summary{list-style:none!important;display:flex!important;align-items:center;text-decoration:none!important}
+#gu.zk details>summary::-webkit-details-marker{display:none}
+#gu.zk details:not(details details)>summary{min-height:54px;padding-inline-start:16px!important;border-radius:16px;background:#ffffff14;box-shadow:inset 0 0 0 1px #ffffff3d}
+#gu.zk details:not(details details){border:0!important;margin:0 0 8px!important;padding:0!important}
+#gu.zk details>summary::after,#hsi .bas::after{content:""!important;position:absolute;inset-inline-end:17px;top:50%;width:9px;height:9px;margin:-8px 0 0;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);opacity:.8}
+#gu.zk details[open]:not(details details)>summary{margin-bottom:8px!important}
+#gu.zk details[open]>summary::after,#hsi .bas[aria-expanded=true]::after{transform:rotate(225deg);margin-top:-2px}
+#hsi .bas{flex-wrap:wrap;gap:0 10px!important}#hsi .bas small{flex:none}
+#hsi .bas b{color:#fff!important}
+/* 4 derste Kapat çerçeveli */
+#og.h-ad #ogd .cik{box-shadow:inset 0 0 0 1.5px #ffffff57!important}
+#ogu #nod{display:flex;align-items:center;gap:7px;white-space:nowrap;flex:none}[dir=rtl] #ogu #nod{direction:rtl}
+/* 5 satırda tek kalan kart iki sütuna yayılır */
+#klk button.gen_{grid-column:1/-1}#klk button.gen_ img{aspect-ratio:2.4;object-fit:cover;object-position:50% 62%}
+/* 6 tesbihte açıklama en az 14 */
+#tor #tan,#tor #tnt{font-size:max(14px,3.3cqh)}
 </style></head><body><i class="alz" aria-hidden="true"></i><i class="alz" aria-hidden="true"></i>
 <canvas id="c" aria-hidden="true"></canvas><canvas id="ncv" aria-hidden="true"></canvas>
 <main>
@@ -1231,7 +1258,7 @@ const sehirSor=()=>{icDol('i','');$('i-dg').textContent=dilAdi(DIL);$('i-dg').la
 if(ilkMi){if('standalone'in navigator&&!navigator.standalone&&navigator.maxTouchPoints>1)ekrAc();else sehirSor()}else{S.sonC=0;if(S.kk&&S.kk[0]==S.gun&&!S.oz&&!S.d[S.kk[1]]&&!S.z[S.kk[1]]){S.t=S.kk[1];S.m='dondu';gecik=S.t<S.n?1:0}ui();setTimeout(tekVakit,1500)}
 // Sürüm: sw.js'teki sayı ile aynı yazılır (surum.py). Uygulama arka planda günlerce açık kalabildiği için öne gelince yenisi varsa sayfa kendini yeniler.
 // Pencere açıkken, namaz ekranında, Defterim'de ve müzik çalarken yenilenmez; her sürüm için bir kez dener.
-const SURN=133;$('sur').textContent=(DIL=='tr'?'Sürüm ':'v')+SURN;let surB=0;const surBak=async()=>{if(document.hidden||window.Capacitor||location.protocol!='https:'&&!window.surDene||Date.now()-surB<6e5)return;surB=Date.now();
+const SURN=134;$('sur').textContent=(DIL=='tr'?'Sürüm ':'v')+SURN;let surB=0;const surBak=async()=>{if(document.hidden||window.Capacitor||location.protocol!='https:'&&!window.surDene||Date.now()-surB<6e5)return;surB=Date.now();
  try{const m=/namaz-(\d+)/.exec(await(await fetch('sw.js',{cache:'no-store'})).text()),y=m?+m[1]:0;if(y<=SURN||localStorage.getItem('namaz-surum')==y||document.hidden||document.querySelector('dialog[open]')||S.b||S.mu&&ses||!['sor','oldu'].includes(S.m)||yV==S.t||bnVar()){if(y>SURN)surB=0;return}localStorage.setItem('namaz-surum',y);location.reload()}catch{}};
 document.addEventListener('visibilitychange',surBak);setInterval(()=>{tazele();if($('ay').open)shYaz()},20000);document.addEventListener('visibilitychange',tazele);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&$('ay').open)shYaz()});
 if('serviceWorker'in navigator&&location.protocol=='https:')dilNot(DIL).catch(()=>{}).then(()=>navigator.serviceWorker.register(AYSIZ?'sw.js?d=id':'sw.js')).catch(()=>{}),navigator.serviceWorker.addEventListener('controllerchange',()=>dilTam()),navigator.serviceWorker.controller&&setTimeout(()=>dilTam(),8e3);
