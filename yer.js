@@ -76,10 +76,10 @@ const ayYer=()=>{yolNot();const k=yer_(),d=!!k[3];$('a-tr').hidden=d;$('a-dn').h
    $('a-kun').textContent=(o||or)&&!k[3].k?'Bulunduğun ülkenin kurumu':o||k[3].k?'Caminin takvimi hangisiyse onu seç':'Bu ülkenin resmî hesabı bizde yok. Caminin takvimi farklıysa ona uy';$('a-as').value=k[3].as?1:0;$('a-asl').hidden=yolu()>0||DUN.TEKIK.includes(DUN.kod(k))}},
  hesapSec=async()=>{const y=[...S.yer];y[5]=$('a-ku').value;y[6]=+$('a-as').value;try{await DUN.yukle(DUN.yap(y))}catch{$('a-kun').textContent='Bu hesap için bir kez internet gerekli';return}S.yer=y;yerEkle(y);ilSec(y[0]);ayYer()};
 $('a-ku').onchange=$('a-as').onchange=hesapSec;$('a-ye').onclick=()=>yerAc('ana');$('a-iy').onclick=()=>S.iy?ikAc():yerAc('iki');$('i-ye').onclick=$('i-yr').onclick=()=>yerAc('ana');
-// Ana ekrandaki tek satır: ikinci şehrin saati ve sıradaki vakti. İkinci şehir yoksa ve kişi seçtiği yerde değilse kimin vakti olduğu yazar
+// Ana ekrandaki tek satır: ikinci şehrin saati ve sıradaki vakti. İkinci şehir yoksa yerin adı, kişi orada değilse kimin vakti olduğu yazar
 const iVak=(k,x=Date.now())=>{const z=DUN.tz(k),g=yerGun(x,z),v=hesapla(k[0],g);return{z,g,v,y:hesapla(k[0],gunEk(g,1))[0]}},
- ikS=()=>{const e=$('iks'),k=S.iy&&yerBul(S.iy);if(!S.il||!k&&DUN.orada(yer_())||!$('yol')||S.b||S.oz&&!k){e.hidden=true;return}e.hidden=!['sor','oldu'].includes(S.m)||yV==S.t;if(e.hidden)return;
-  if(!k){const t=`Vakitler ${yerAd(yer_())} için`;if(e.dataset.n!=t){e.dataset.n=t;e.textContent=t}return}
+ ikS=()=>{const e=$('iks'),k=S.iy&&yerBul(S.iy);if(!S.il||!$('yol')||S.b||S.oz&&!k){e.hidden=true;return}e.hidden=!['sor','oldu'].includes(S.m)||yV==S.t;if(e.hidden)return;
+  if(!k){const t=DUN.orada(yer_())?yerAd(yer_()):`Vakitler ${yerAd(yer_())} için`;e.classList.toggle('yr',DUN.orada(yer_()));if(e.dataset.n!=t){e.dataset.n=t;e.textContent=t}return}e.classList.remove('yr');
   const x=Date.now(),{z,v,y}=iVak(k,x),i=[0,2,3,4,5].findIndex(j=>v[j]>x),t=`${yerAd(k)} ${saat(x,z)}, ${i<0?'sabah':V[i].toLocaleLowerCase('tr')} ${saat(i<0?y:v[[0,2,3,4,5][i]],z)}`;if(e.dataset.n!=t){e.dataset.n=t;e.textContent=t}},
  ikAc=()=>{const a=yer_(),b=S.iy&&yerBul(S.iy),L=[a,b].filter(Boolean),x=Date.now(),D=L.map(k=>iVak(k,x)),A=['Sabah','Güneş','Öğle','İkindi','Akşam','Yatsı'];$('ikb').textContent=b?'İki şehrin vakitleri':'Vakitler '+yerAd(a)+' için';
   const T=$('ikt'),hu=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e},sa=(...h)=>{const r=document.createElement('tr');r.append(...h);return r},g0=anah(D[0].g);
@@ -105,6 +105,6 @@ const MERCI={KW:'Kuveyt’te Zekât Evi ölçüyü 85 gram 24 ayar altın ya da 
  yurtRk=()=>{if(yer_()[3])for(const i of['ze-us','ze-uk','ze-eu','ze-ek','ze-g','ze-y']){const e=$(i);if(e)(e.closest('label')||e).hidden=true}},
  paraB=()=>yer_()[3]?'':' lira',sorB=()=>yer_()[3]||DIL!='tr'?'güvendiğin bir hocaya':'190’a';
 $('gun').addEventListener('click',yurtNot);
-S.dil=S.dil||DIL;window.ikHaz=1;$('a-yol').addEventListener('change',()=>setTimeout(()=>{ayYer();ikS()}));setTimeout(seferSor,1100);ikS();setInterval(()=>{if(!document.hidden)ikS()},2e4);
+S.dil=S.dil||DIL;window.ikHaz=1;$('a-yol').addEventListener('change',()=>setTimeout(()=>{ayYer();ikS()}));setTimeout(seferSor,1100);addEventListener('load',()=>ui(),{once:true});ikS();setInterval(()=>{if(!document.hidden)ikS()},2e4);
 // Yakın camiler haritada seçilen dilin kelimesiyle aranır
 if(DIL!='tr'&&$('kca'))$('kca').href=$('kca').href.replace('query=cami','query='+encodeURIComponent({fr:'mosquée',de:'Moschee',id:'masjid',ar:'مسجد',ur:'مسجد',fa:'مسجد',az:'məscid',bn:'মসজিদ',ms:'masjid',hi:'मस्जिद',sw:'msikiti',ha:'masallaci',ru:'мечеть'}[DIL]||'mosque'));
