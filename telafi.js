@@ -222,7 +222,7 @@ tCiz=()=>{const[b,p,h]=tAc(),d=$('tel');$('telb').textContent=b;$('telp').innerH
  for(const x of $('teli').querySelectorAll('#tgn button'))x.onclick=()=>{const g=+x.dataset.g,G=S.op||[];S.op=G.includes(g)?G.filter(z=>z!=g):[...G,g];x.setAttribute('aria-pressed',S.op.includes(g));buzz(8);sakla();tYz();$('teli').querySelector(`#tgn [data-g='${g}']`)?.focus({preventScroll:true})};
  tAdB();oTak();
  {d.scrollTop=0;if(d.open)$('telb').focus({preventScroll:true})}},
-tBag=()=>{tEkB();for(const x of $('teli').querySelectorAll('[data-t]'))x.onclick=()=>{const t=x.dataset.t;buzz(8);if(t=='namaz')return tDis('hes',hesAc);tEk={};tGec.push(tY);tY=/^\d+$/.test(t)?[...tY,+t]:['bas',t];tCiz()};
+tBag=()=>{tEkB();for(const x of $('teli').querySelectorAll('[data-t]'))x.onclick=()=>{const t=x.dataset.t;buzz(8);if(t=='namaz')return tDis('hes',()=>hesAc('Kılamadığım namazlar'));tEk={};tGec.push(tY);tY=/^\d+$/.test(t)?[...tY,+t]:['bas',t];tCiz()};
  for(const x of $('teli').querySelectorAll('[data-r]'))x.onclick=()=>{const r=x.dataset.r;buzz(8);if(r=='hes')return tDis('hes',()=>{hesAc();$('orc').closest('label').scrollIntoView({block:'center'})});tDis('gu',()=>{$('gun').click();rehGit(r,r=='fit')})}},
 // Başka pencereye geçer; o kapanınca aynı Telafi sayfasına dönülür
 tDis=(id,f)=>{const y=tY,h=tGec,T=$('tel'),alt=[...document.querySelectorAll('dialog[open]')].filter(d=>d!=T);T.dataset.git=1;T.addEventListener('close',()=>setTimeout(()=>{delete T.dataset.git;f();geriAc(id,()=>telAc(y,'',h),alt)},30),{once:true});T.close()},

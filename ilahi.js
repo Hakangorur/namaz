@@ -12,7 +12,7 @@ const ilCal=()=>{if(!ILS.paused)return ilSus();KBS.pause();sus();if(!ILS.getAttr
 ILS.onended=()=>{ilI=-1;ilSus()};
 const ilYaz=()=>{const G=$('ili'),K=$('ilk_'),d=(ad,f,c,id)=>{const b=document.createElement('button');b.textContent=ad;b.className=c;if(id)b.id=id;b.onclick=f;K.append(b)};K.replaceChildren();ilI=-1;
  const x=ILM[ilK];
- if(x){G.innerHTML=`<h2 tabindex="-1">${x.ad}</h2><p class="alt_">${x.alt}</p>${x.m.map(([a,c,e],i)=>`<section data-i="${i}">${x.dil==DIL?'':`<p class="tr_">${c}</p>`}<p class="fa_" lang="${x.dil}" dir="auto" translate="no">${a}</p>${e?`<small>${e}</small>`:''}</section>`).join('')}<p class="not">${x.dil==DIL?'':'Türkçesi bizim çevirimizdir. Bir din görevlisi henüz okumadı. '}Bu bir şiirdir, âyet ya da hadis değildir.</p><p class="not">${x.kay}</p>`;
+ if(x){G.innerHTML=`<h2 tabindex="-1">${x.ad}</h2><p class="alt_">${x.alt}</p>${x.m.map(([a,c,e],i)=>`<section data-i="${i}">${x.dil==DIL?'':`<p class="tr_">${c}</p>`}<p class="fa_" lang="${x.dil}" dir="auto" translate="no">${a}</p>${e?`<small>${e}</small>`:''}</section>`).join('')}<p class="not">${x.dil==DIL?'':'Türkçesi bizim çevirimizdir. Metni henüz bir din görevlisi okumadı. '}Bu bir şiirdir, âyet ya da hadis değildir.</p><p class="not">${x.kay}</p>`;
   d(ILM.length>1?'Geri':ilN?'Geri':'Kapat',()=>ILM.length>1?ilGit(-1):$('ild').close(),'cik');d('Dinle',ilCal,'ana','ilc')}
  else{G.innerHTML='<h2 tabindex="-1">İlahi ve kaside</h2>'+ILM.map((y,i)=>`<button data-m="${i}"><b>${y.ad}</b><small>${y.yer}, ${Math.floor(y.s/60)} dk ${y.s%60} sn</small></button>`).join('');
   d(ilN?'Geri':'Kapat',()=>$('ild').close(),'tek')}

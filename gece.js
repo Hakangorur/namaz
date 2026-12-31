@@ -31,7 +31,7 @@ const gcAc=()=>{if(!gcVar())return;gcGitti=0;const a=gcAdim(),g=gcBu(),d=DUA[g[4
  O.innerHTML=`<h2 tabindex="-1">${g[0]}</h2>${g[1]?`<p>${g[1]}</p>`:''}${g[2]?`<p class="gca">“${g[2]}”</p><p class="gcy">${g[3]}</p>`:''}
 <section><p>${g[5]}</p><p class="gcr" lang="ar" dir="rtl" translate="no">${d[2]}</p><p>${d[1]}</p><p>${d[0]}</p><p class="gcy">${d[3]}</p><button id="gcs"${dVar(g[4])?'':' style="display:none"'}>Anlamını dinle</button></section>
 <section><p>${g[6]}${yolu()==2?'':' Dua etmek için abdest gerekmez.'}</p>${a?`<p>${a[0]}</p><button id="gck" class="ana">Kılacağım inşallah</button>`:''}</section>
-<section><p>Yalnız değilsin. Güvendiğin birini aramaktan çekinme.</p>${gcKimAd()}<p class="gcy">Bu sayfayı din görevlisi okumadı.${dVar(g[4])?' Duanın anlamı yapay sesle okunur.':''}</p></section>`;
+<section><p>Yalnız değilsin. Güvendiğin birini aramaktan çekinme.</p>${gcKimAd()}<p class="gcy">Metni henüz bir din görevlisi okumadı.${dVar(g[4])?' Duanın anlamı yapay sesle okunur.':''}</p></section>`;
  if($('gckm'))$('gckm').onclick=()=>{buzz(8);gcKim()};
  $('gcs').onclick=()=>{buzz(8);gcCal()};if(a)$('gck').onclick=()=>{if(a[1]){gcGitti=1;gcSus();$('gcd').close();S.b=0;S.t=S.n;kalk()}else{buzz(12);$('gck').textContent='Allah kolaylaştırsın. Telefonu bırakabilirsin'}};
  $('gcd').showModal();O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})};
@@ -44,5 +44,5 @@ const gcYas=O=>{O.innerHTML=`<h2 tabindex="-1">Yakınını yeni kaybettiysen</h2
 ${typeof GCA=='undefined'?'':`<h3>Söyleyecek söz bulamazsan</h3><p class="gcr" lang="ar" dir="rtl" translate="no">${GCA.istirca[2]}</p><p>${GCA.istirca[1]}</p><p class="gca">“${GCA.istirca[0]}”</p><p class="gcy">Bakara 156</p>`}
 <h3>Günler geçerken</h3><p>Acının herkeste aynı olan bir sırası yoktur. Bir gün ağır basar, bir gün işine dönebilirsin. İkisi de olağandır.</p><p>Onun için hâlâ yapabileceklerin var: ${trVar()?'dua etmek, onun adına sadaka vermek, dostlarını arayıp sormak. Hepsi Yakınım için listesinde duruyor.':'dua etmek ve onun adına sadaka vermek gibi. Bunlar Yakınım için listesinde duruyor.'}</p>`;
  O.append(snDg('Onun için dua et',()=>{$('ykd').close();dBaslik('Vefat edenlerimiz',()=>{yaAc();yaGit(['yas'])})}));
- O.insertAdjacentHTML('beforeend',`<p style="margin-top:18px">Aylar geçtiği hâlde günlük işlerini yapamıyorsan bir hekime anlat.</p>${gcAcil()}<p class="gcy">Bu sayfayı din görevlisi okumadı.</p>`)};
+ O.insertAdjacentHTML('beforeend',`<p style="margin-top:18px">Aylar geçtiği hâlde günlük işlerini yapamıyorsan bir hekime anlat.</p>${gcAcil()}<p class="gcy">Metni henüz bir din görevlisi okumadı.</p>`)};
 if(S.il)ui();
