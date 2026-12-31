@@ -1,6 +1,6 @@
 // Gece ekranı: gece ana ekranda tek satır, gündüz Dua'nın içinde. Adı yalnız GCAD'da yazar. Yedi gecelik içerik sırayla döner (GCA.gece, ayet.js); aynı gece sabittir. "Yakınını yeni kaybettiysen": Yakınım için listesinin başında.
 // Bütün diller ve mezhepler (dunya-dili/KAYNAK-gece.md). Türkçe, Türkiye ve Hanefî dışındaki farklar gcL, gcAdim, gcAcil ve gcYas içinde. Âyetler GCA'da, ayet.js içinde. Hiçbir şey kaydetmez, saymaz, "affedildin" demez, duygu sormaz.
-// En alttaki insan desteği ve 112 satırı kalır (Hakan 26 Aralık'ta bu hâliyle onayladı).
+// Gece ekranında acil numara ve kişinin hâlini varsayan söz yazılmaz (Hakan, 31 Aralık: yaftalıyor). İnsan desteği cümlesi ve "Kime sorayım?" kalır.
 const GCAD='Gönül ferahlığı';
 // S.gun yatsının ait olduğu gündür: gece yarısından sonra da değişmez. Dönen: [başlık, âyetten önceki söz, âyet, yeri, DUA numarası, duaya giriş, kısa söz]
 // Âyetsiz ülkelerde yalnız hadis duaları; Caferî'de yalnız Kur'an duaları (öteki hadisler Sünnî kitaplardandır). İkisi birdense ekran yoktur
@@ -15,12 +15,15 @@ const gcVar=()=>gcL().length>0,gcGece=m=>S.n==4&&S.t==4&&(S.oz||m=='sor'||m=='ol
 const gcAdim=()=>{if(S.oz)return null;const n=S.n;
  if(n!=.5&&!S.d[n]){if(n==1&&yerGun().getDay()==5)return null;return n==4?[yolu()?'Yatsıyı kılmadıysan onunla başlayabilirsin.':'Yatsının vakti imsaka kadar sürüyor. Kılmadıysan onunla başlayabilirsin.',1]:[`${['Sabah','Öğle','İkindi','Akşam'][n]} namazının vakti girdi. Kılmadıysan onunla başlayabilirsin.`,1]}
  return n==0||n==2||yolu()==2||kerahat()?null:['İstersen abdest al, iki rekât namaz kıl.',0]};
-// 112 satırı küçük ve en alttadır, kaldırılmaz (Hakan 26-27 Aralık: kısa ve nötr olsun, kimseyi zan altında bırakmasın; kendine zarar sözü yazılmaz)
+// Yalnız yas ve karar sayfalarında: kısa ve nötr (Hakan 26-27 Aralık; kendine zarar sözü yazılmaz)
 const GC112='Acil durumda 112’yi arayabilirsin.';
 // Türkiye dışında o ülkenin tek acil numarası (kime-ulke/acil.json, "can" alanı, iki yerden okundu). Listede olmayan ülkede numara yazılmaz
 const GCN={DE:'112',AT:'144',FR:'15',BE:'112',NL:'112',GB:'999',US:'911',AU:'000',ID:'119',MY:'999',IN:'112',PK:'1122',BD:'999',EG:'123',SA:'997',AE:'998',IR:'115',AZ:'112',MA:'15',DZ:'14'};
 const gcAcil=()=>{const c=yerCc(),n=c=='TR'?'112':GCN[c];
  return`<p class="gcy">${DIL=='tr'&&c=='TR'?GC112:n?`Acil durumda bu numarayı arayabilirsin: <bdi dir="ltr" translate="no">${n}</bdi>`:'Acil durumda bulunduğun yerin acil numarasını arayabilirsin.'}</p>`};
+// "Kime sorayım?" geçişi (hatlar orada; o ülke ve dilde yoksa düğme de yok). Geri gelince bu sayfaya dönülür
+const gcKimAd=()=>typeof kmVar!='undefined'&&kmVar()?'<button id="gckm">Kime sorayım?</button>':typeof kmUlk!='undefined'&&kmUlk()?`<button id="gckm" translate="no">${KML[DIL].t}</button>`:'',
+ gcKim=()=>{gcSus();if(kmVar())kmAc();else kmUAc();$('gcd').close();geriAc('kmd',gcAc)};
 const gcSes=new Audio();gcSes.preload='none';let gcGitti=0,gcNo=18;
 const gcSus=()=>{if(!gcSes.paused)gcSes.pause();const b=$('gcs');if(b)b.textContent='Anlamını dinle';sesDurum(1)};gcSes.onended=gcSus;
 const gcCal=()=>{if(!gcSes.paused)return gcSus();gcSes.src=dYol(gcNo);$('gcs').textContent='Durdur';sesDurum(.4);gcSes.play().catch(e=>{if(e.name=='AbortError')return;gcSus();$('gcs').textContent='İnternet gerekli'})};
@@ -28,8 +31,8 @@ const gcAc=()=>{if(!gcVar())return;gcGitti=0;const a=gcAdim(),g=gcBu(),d=DUA[g[4
  O.innerHTML=`<h2 tabindex="-1">${g[0]}</h2>${g[1]?`<p>${g[1]}</p>`:''}${g[2]?`<p class="gca">“${g[2]}”</p><p class="gcy">${g[3]}</p>`:''}
 <section><p>${g[5]}</p><p class="gcr" lang="ar" dir="rtl" translate="no">${d[2]}</p><p>${d[1]}</p><p>${d[0]}</p><p class="gcy">${d[3]}</p><button id="gcs"${dVar(g[4])?'':' style="display:none"'}>Anlamını dinle</button></section>
 <section><p>${g[6]}${yolu()==2?'':' Dua etmek için abdest gerekmez.'}</p>${a?`<p>${a[0]}</p><button id="gck" class="ana">Kılacağım inşallah</button>`:''}</section>
-<section><p>Yalnız değilsin. Bu gece ağır geliyorsa güvendiğin birini uyandır ya da ara.</p>${gcAcil()}<p class="gcy">Bu sayfayı din görevlisi okumadı.${dVar(g[4])?' Duanın anlamı yapay sesle okunur.':''}</p></section>`;
- if(S.n<4)O.querySelector('section:last-child p').firstChild.data='Yalnız değilsin. Ağır geliyorsa güvendiğin birini ara.';
+<section><p>Yalnız değilsin. Güvendiğin birini aramaktan çekinme.</p>${gcKimAd()}<p class="gcy">Bu sayfayı din görevlisi okumadı.${dVar(g[4])?' Duanın anlamı yapay sesle okunur.':''}</p></section>`;
+ if($('gckm'))$('gckm').onclick=()=>{buzz(8);gcKim()};
  $('gcs').onclick=()=>{buzz(8);gcCal()};if(a)$('gck').onclick=()=>{if(a[1]){gcGitti=1;gcSus();$('gcd').close();S.b=0;S.t=S.n;kalk()}else{buzz(12);$('gck').textContent='Allah kolaylaştırsın. Telefonu bırakabilirsin'}};
  $('gcd').showModal();O.scrollTop=0;O.querySelector('h2').focus({preventScroll:true})};
 $('gcb').onclick=()=>{gcSus();$('gcd').close()};$('gcd').addEventListener('close',()=>{gcSus();$('gci').replaceChildren()});
