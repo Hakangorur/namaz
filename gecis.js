@@ -6,7 +6,9 @@ const pencSira=[],pencUst=()=>{for(let i=pencSira.length-1;i>=0;i--)if(pencSira[
 let gerSon=-1e9,gerNo=0;
 const geriBir=()=>{const d=pencUst();gerSon=performance.now();if(d){if(d.dataset.gid)return true;const e=new Event('cancel',{cancelable:true});if(d.dispatchEvent(e))d.close();return true}if(S.b){$('def').click();return true}return false};
 {const goster=HTMLDialogElement.prototype.showModal,bek=[],W=window.CloseWatcher;
- HTMLDialogElement.prototype.showModal=function(){const i=pencSira.indexOf(this);if(i>=0)pencSira.splice(i,1);pencSira.push(this);gerNo++;return goster.call(this)};
+ HTMLDialogElement.prototype.showModal=function(){const i=pencSira.indexOf(this);if(i>=0)pencSira.splice(i,1);pencSira.push(this);gerNo++;goster.call(this);
+  // Odak, ekran okuyucudan gizli tutamakta kalmasın: pencerenin başlığına gider
+  const ilkO=document.activeElement;if(ilkO?.classList.contains('tutmac')&&this.contains(ilkO)){const h=this.querySelector('h2');if(h){h.tabIndex=-1;h.style.outline='none';h.focus({preventScroll:true})}if(document.activeElement==ilkO){this.tabIndex=-1;this.style.outline='none';this.focus({preventScroll:true})}}};
  const at=f=>{for(let i=bek.length-1;i>=0;i--)if(f(bek[i]))bek.splice(i,1)[0].w.destroy()};
  // Tarayıcı aynı basışta hem bekçiyi hem pencereyi kapatmak isterse ikincisi sayılmaz
  addEventListener('cancel',e=>{if(!e.isTrusted||e.target.tagName!='DIALOG')return;if(performance.now()-gerSon<30){e.preventDefault();e.stopImmediatePropagation();return}gerSon=performance.now();
